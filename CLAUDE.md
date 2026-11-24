@@ -113,3 +113,4 @@ every Thai content change needs the same change in `content/en/`; finish with bu
 6. **Publish**: see "Build + publish"; `files` = data.js + data_en.js (+ logos.js / map.js / earth_*.webp when they changed).
 7. **Git**: `output/` is ignored (generated). The repo holds personal notes (content/profile.json, `ev` lines in institutes.json), so keep the
    GitHub repo private unless the user says otherwise. Commit or push only when asked.
+   **Never add a `Co-Authored-By: Claude …` line (or any other Claude/AI attribution) to commit messages or PR descriptions** — the user's rule (2026-11-24).
