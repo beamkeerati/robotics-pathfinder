@@ -1,0 +1,159 @@
+{
+  "inst": "tsinghua",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "International master's 2027 in 54 schools/departments; 40 English-taught programmes (28 English-taught master's) near robotics: Electronic Information (Dept. of Electronic Engineering), Advanced Computing (Dept. of CS), Intelligent Instrument and Equipment and AI for Material Engineering (SIGS Shenzhen), Vehicle and Mobility, Global Manufacturing and Analytics; the Departments of Mechanical Engineering, Automation and the College of AI are in the catalog (the teaching language of each department is not visible in the detail)",
+      "language": [
+        "Language is set per programme in the catalog's 'Remarks of Application'; there is no central figure",
+        "Applicants who are not native English speakers must submit TOEFL/IELTS as the school requires",
+        "HSK is not required for English-taught programmes (depending on the school); CGS applicants must have HSK under the scholarship rules, and native Chinese speakers are also not exempt from HSK for CGS",
+        "SIGS (Shenzhen) 2027 page states IELTS 6.5 / TOEFL 85 (before 21 Jan 2026) or 4.5 (after) as found, but the figures look inconsistent; check against the catalog"
+      ],
+      "academic": [
+        "Bachelor's degree or equivalent (the qualification must pass CSCSE verification before registration, otherwise the admission is void)",
+        "Not of Chinese nationality (strict rules for former Chinese nationals); pass the physical examination",
+        "No central minimum GPA is stated; some programmes require work experience"
+      ],
+      "special": [
+        "The central page does not require supervisor acceptance for the master's; contact the department/programme office",
+        "You can apply with 2 preferences (the second is opened if the first fails)",
+        "Selection by a committee; those who pass are invited to an interview/overall assessment",
+        "The official page sets no publication requirement for the master's"
+      ],
+      "docs": [
+        "Personal statement (in the system)",
+        "Bachelor's diploma + CSCSE verification report",
+        "Transcript (+ GPA certificate if no GPA is stated)",
+        "Language results (HSK/English)",
+        "2 recommendation letters from an associate professor or above, or a senior expert",
+        "Passport + nationality status documents; colour scans, phone photos are not accepted"
+      ],
+      "deadlines": [
+        {"label": "Overall 2027 application round", "date": "", "note": "Sep 2026 – Feb 2027 depending on the department (see Remarks of Application); for the 21 Jan–17 Feb 2027 holiday period, submit 2–3 weeks earlier"},
+        {"label": "First round for CGS applicants", "date": "", "note": "Mid-Dec 2026"},
+        {"label": "SIGS (Shenzhen) 2027", "date": "2027-05-15", "note": "Opens 15 Sep 2026"}
+      ],
+      "fees": "Application fee RMB 800 (non-refundable; cannot be paid by the CGS scholarship). Tuition 2027 for the master's, taught in Chinese/bilingual, science-engineering RMB 33,000/year; English-taught: Electronic Information 39,000, Advanced Computing 39,000, Intelligent Instrument and Equipment 33,000, Vehicle and Mobility 78,000 for 2 years in total. Accident insurance RMB 800/year; Beijing dormitory RMB 40/bed/day (double room)",
+      "how": "See the 2027 catalog and the department's Remarks of Application → apply at yzbm.tsinghua.edu.cn/intlLogin and pay the application fee → submit nationality status documents by the deadline → assessment/interview → if you want a scholarship, the system selects only from those who are pre-admitted",
+      "src": [
+        {"title": "Admission to Graduate Programs of Tsinghua University 2027 (International)", "url": "https://yz.tsinghua.edu.cn/en/info/1035/1581.htm"},
+        {"title": "2027 Graduate Application Reminders", "url": "https://yz.tsinghua.edu.cn/en/info/1035/1583.htm"},
+        {"title": "Tuition Fees of Graduate Programs for International Students 2027", "url": "https://yzbm.tsinghua.edu.cn/publish/s05/s0501/detail/bb745c8c-e817-4532-8cc1-70fa21bae1b5"},
+        {"title": "Graduate Programs in English", "url": "https://yz.tsinghua.edu.cn/en/Programs/Graduate_Programs_in_English.htm"}
+      ]
+    },
+    "phd": {
+      "programmes": "International PhD 2027; robotics-related: Departments of Mechanical Engineering, Automation, Precision Instrument, Electronic Engineering, Computer Science and Technology (fully English-taught), College of AI, Tsinghua SIGS; most engineering PhDs can be taught in English (9 fully English-taught PhDs); bachelor's graduates are admitted directly to the PhD in 39 departments/schools, 4–5 years",
+      "language": [
+        "Per each department's remarks in the catalog (Chinese: minimum HSK, English: TOEFL/IELTS as the department requires)",
+        "Those who studied in Chinese can request an HSK exemption with the department's consent; CGS applicants must have HSK under the scholarship rules (HSK results are valid for 2 years)"
+      ],
+      "academic": [
+        "Master's degree or equivalent (or a bachelor's in the 39 departments offering direct PhD)",
+        "CSCSE verification of the qualification before registration",
+        "No central minimum GPA is stated"
+      ],
+      "special": [
+        "The central page does not require a supervisor letter; check the department/programme",
+        "A research experience summary or research plan must be submitted",
+        "The official page sets no publication requirement",
+        "Those who pass the documents are invited to an overall assessment, mostly a public interview"
+      ],
+      "docs": [
+        "personal statement + research plan/experience",
+        "Bachelor's and master's diplomas + CSCSE report",
+        "Transcripts for both the master's and bachelor's",
+        "2 recommendation letters (for a bachelor's entering the PhD directly, they must state the candidate can do a direct PhD)",
+        "Language results, passport, nationality status documents"
+      ],
+      "deadlines": [
+        {"label": "Overall 2027 application round (entry Sep 2027)", "date": "", "note": "Sep 2026 – Feb 2027 depending on the department; no dates yet for the 2029 round"}
+      ],
+      "fees": "Application fee RMB 800. Tuition 2027: science/engineering PhD (taught in Chinese/bilingual) RMB 40,000/year; English-taught PhD such as Computer Science and Technology RMB 40,000/year. The pages read do not state that PhD students automatically receive a stipend from the institution",
+      "how": "Check the department's 2027 PhD catalog → apply at yzbm.tsinghua.edu.cn/intlLogin → submit nationality documents → interview assessment → if you want CGS, apply after pre-admission as announced",
+      "src": [
+        {"title": "Application Instructions for Bachelor's Degree Holders to Pursue Doctoral Degrees (2027)", "url": "https://yz.tsinghua.edu.cn/en/info/1035/1582.htm"},
+        {"title": "How to Apply (Tsinghua Graduate Admissions)", "url": "https://yz.tsinghua.edu.cn/en/Admissions/How_to_Apply.htm"},
+        {"title": "Tuition Fees 2027", "url": "https://yzbm.tsinghua.edu.cn/publish/s05/s0501/detail/bb745c8c-e817-4532-8cc1-70fa21bae1b5"}
+      ]
+    },
+    "intern": {
+      "programmes": "Short-term Research and Study: research labs open to short-term students/researchers, e.g. ShuGuang Lab (soft/origami robotics), Learning & Neural Systems Group (ML for control), AIMS Lab (marine robotics, SIGS)",
+      "language": ["The official page does not state a language score"],
+      "academic": ["Conditions vary by lab (PhD, master's, bachelor's, or short-term researchers)"],
+      "special": ["Contact the lab directly; some labs' positions are open until filled"],
+      "docs": ["Not stated on the page"],
+      "deadlines": [{"label": "AIMS Lab / SIGS", "date": "", "note": "open until filled"}],
+      "fees": "The page states no fees or financial support",
+      "how": "Contact the lab owner at the email on the page, then see the How to Apply/Application Portal page",
+      "src": [
+        {"title": "Short-term Research & Study (Tsinghua)", "url": "https://yz.tsinghua.edu.cn/en/Programs/Short_term_Research___Study.htm"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Chinese Government Scholarship (CGS) Type A (Bilateral, via embassy)",
+      "levels": ["ms", "phd"],
+      "amount": "Amount not stated on the Tsinghua site (see CSC)",
+      "covers": "Normally: tuition, free dormitory or accommodation allowance, living allowance, health insurance (Full) or some items (Partial)",
+      "eligibility": "Apply through an outside body such as the Chinese embassy; high-tuition programmes can be applied to but you must pay the difference yourself",
+      "special": "CGS cannot be combined with other scholarships (except one-off awards); if you are still waiting for the Type A result you must not apply for Type B; if Type A is rejected, Type B is considered only for some outstanding candidates and only before the school's deadline; if you have enrolled but did not get Type A, ask the Type A body",
+      "deadline": "",
+      "deadline_note": "Per the embassy; CGS applicants going through the university should apply to Tsinghua before mid-Dec 2026",
+      "url": "https://yz.tsinghua.edu.cn/en/Financial_Aid/Frequently_Asked_Questions.htm"
+    },
+    {
+      "name": "Chinese Government Scholarship (CGS) Type B (Chinese University Program) via Tsinghua",
+      "levels": ["ms", "phd"],
+      "amount": "Amount not stated; duration master's 1–3 years, PhD 3–4 years",
+      "covers": "Full: tuition, dormitory/accommodation allowance, living allowance, insurance; Partial: some items",
+      "eligibility": "Selected only from those already pre-admitted; there are age criteria and HSK is required under the scholarship rules; joint-degree programmes and many high-tuition programmes do not nominate for Type B",
+      "special": "One-nomination rule: if one university has nominated you, another university cannot nominate you again; a professor's/school's recommendation is no guarantee and the CSC makes the final decision; for Type B, those already enrolled without the scholarship cannot apply again (open only to those applying for admission); results usually come out Jul–Aug; not exempt from HSK even if a native Chinese speaker",
+      "deadline": "",
+      "deadline_note": "First round mid-Dec 2026 (exact date not stated)",
+      "url": "https://yz.tsinghua.edu.cn/en/Financial_Aid/Frequently_Asked_Questions.htm"
+    },
+    {
+      "name": "Tuition Scholarships (Beijing Government Scholarship for International Students; Tsinghua University Tuition Scholarship)",
+      "levels": ["ms", "phd"],
+      "amount": "Full or partial tuition waiver for 1 academic year (no figure stated)",
+      "covers": "1 year of tuition; the BGS normally also includes health insurance",
+      "eligibility": "Competitive, selected from those pre-admitted; applied for each year",
+      "special": "Those who did not get it can reapply the following year; results usually come out Jun–Aug",
+      "deadline": "",
+      "deadline_note": "No date stated",
+      "url": "https://yz.tsinghua.edu.cn/en/Financial_Aid/Financial_Aid_System.htm"
+    },
+    {
+      "name": "Bai Xian Asia Institute (BXAI) Asian Future Leaders Scholarship Program (AFLSP) 2027",
+      "levels": ["ms"],
+      "amount": "Not stated on the page read",
+      "covers": "Not stated",
+      "eligibility": "Full-time students from Asia entering a master's programme in academic year 2027-2028",
+      "special": "Not stated",
+      "deadline": "",
+      "deadline_note": "Not stated",
+      "url": "https://yz.tsinghua.edu.cn/en/Financial_Aid/Scholarship_Application.htm"
+    },
+    {
+      "name": "Teaching / Research / Management Assistantships (current students)",
+      "levels": ["ms", "phd"],
+      "amount": "Not stated",
+      "covers": "Not stated",
+      "eligibility": "Current graduate students",
+      "special": "Open at the start of each semester",
+      "deadline": "",
+      "deadline_note": "Start of the semester",
+      "url": "https://yz.tsinghua.edu.cn/en/Financial_Aid/Financial_Aid_System.htm"
+    }
+  ],
+  "unverified": [
+    "No CGS stipend figure found on the Tsinghua site (it is sent to the CSC); no figures found for the Beijing Government Scholarship or for PhD-level payments by Tsinghua",
+    "The 2027 catalog by programme (Mechanical, Automation, College of AI) would not load (No data), so the teaching language, language scores, closing dates and supervisor requirements for robotics programmes are unconfirmed",
+    "Tsinghua's scholarship FAQ text refers to 2023 in places (it says to apply before 15 Dec 2023) but the page is still live; the reapplication/one-nomination rules are taken from this page and the new year's rules should be checked again",
+    "No PhD publication criteria, minimum GPA, or postdoc/job information found; the Schwarzman and Asian Future Leaders scholarship details were not read; the IELTS/TOEFL figures found for SIGS look contradictory",
+    "No official rule found on reapplying for the CSC in a later round after an unsuccessful attempt, other than the case stated above (Type A rejected → Type B only for some)"
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "inst": "ritsumeikan",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Graduate School of Science and Engineering (GSSE), major 'Advanced Mechanical Engineering and Robotics' (courses: Mechanical Engineering, Robotics, Micro Systems Technology), English-based Degree Program at the Biwako-Kusatsu Campus. Other majors: Electrical, Electronic and Computer Systems; Mathematics and Physics; Architectural, Environmental and Civil Engineering",
+      "language": [
+        "English-based Regular Admissions (GSSE): TOEIC L&R 785 · TOEFL iBT 4.5 (new score scale, as printed in the guidelines) · IELTS 5.5 · Duolingo 100; scores must be no more than two years old at the application start date",
+        "Other tests are not accepted; only single-date TOEFL scores (no MyBest). If you cannot take a test, submit an official letter from your current or former university certifying an English-medium programme",
+        "MEXT (University Recommendation) route: every section and the total must be CEFR B2 or higher (TOEIC L&R / TOEFL iBT / IELTS / Duolingo), or a degree taught in English"
+      ],
+      "academic": [
+        "Bachelor's degree (16 years of schooling, or a degree of at least 3 years) or expected before enrolment; admission is revoked if not completed by 25 Sep 2027",
+        "The GSSE guidelines state no minimum GPA, university ranking or GRE",
+        "Applicants judged equivalent despite not meeting the above must be 22 and request an individual preliminary screening by 4 Mar 2027"
+      ],
+      "special": [
+        "You must contact the prospective supervisor and get pre-counseling on your research plan before applying; the professor must enter their name on the Research Plan (without it the plan is invalid)",
+        "If a professor's email is not public, use the Pre-Matching Application form",
+        "Selection is by document screening; no written exam or interview is mentioned in the guidelines. The official page does not require publications",
+        "No bond or Japanese-language requirement found for the English programme"
+      ],
+      "docs": [
+        "Via the Ritsu-Mate system: photo, Personal Information (Form GSSE 1), Research Plan (Form GSSE 2 signed by the professor), certificate of (expected) graduation, transcript",
+        "English score report, Declaration of Financial Resources (Form GSSE 4; attach proof if you hold a scholarship), passport data-page copy, bank transfer receipt (overseas transfers)",
+        "The Research Plan must be written by the applicant; generative AI is prohibited (it may be treated as academic misconduct)"
+      ],
+      "deadlines": [
+        {
+          "label": "September 2027 entry (English-based Regular Admissions) - apply 1-15 Apr 2027 via Ritsu-Mate",
+          "date": "2027-04-15",
+          "note": "Results 3 Jun 2027; individual preliminary screening requests by 4 Mar 2027; the September 2029 schedule was not read"
+        }
+      ],
+      "fees": "Application fee ¥5,000 · admission fee ¥200,000 (AY2027) · GSSE tuition (excluding the Mathematics course) ¥675,900 per semester = ¥1,351,800 per year (years 1 and 2); miscellaneous membership fees are extra (AY2027 amounts not read). MEXT recipients are exempt from admission fee and tuition",
+      "how": "Check the List of Professor's Course Affiliation and talk to a professor, get the Research Plan signed, apply online in Ritsu-Mate with documents and the fee, results on 3 Jun 2027 for September 2027 entry. For a MEXT scholarship, apply through the MEXT-based admissions route instead",
+      "src": [
+        {
+          "title": "GSSE Application Guidelines, September 2027 enrollment",
+          "url": "https://www.ritsumei.ac.jp/gr/file/202709se.pdf"
+        },
+        {
+          "title": "GSSE admissions: degree-seeking students",
+          "url": "https://en.ritsumei.ac.jp/gsse/admission/info.html"
+        },
+        {
+          "title": "Ritsumeikan Tuition and Fees AY2027",
+          "url": "https://www.ritsumei.ac.jp/file.jsp?id=505240"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "GSSE doctoral level: all four majors are offered as English-based Degree Programs, including 'Advanced Mechanical Engineering and Robotics' at the Biwako-Kusatsu Campus",
+      "language": [
+        "English-based Regular Admissions (GSSE): TOEIC L&R 785 · TOEFL iBT 4.5 (new score scale, as printed in the guidelines) · IELTS 5.5 · Duolingo 100; scores must be no more than two years old at the application start date",
+        "Other tests are not accepted; only single-date TOEFL scores (no MyBest). If you cannot take a test, submit an official letter from your current or former university certifying an English-medium programme",
+        "MEXT (University Recommendation) route: every section and the total must be CEFR B2 or higher (TOEIC L&R / TOEFL iBT / IELTS / Duolingo), or a degree taught in English"
+      ],
+      "academic": [
+        "Master's degree or equivalent, or expected before enrolment (for September 2027, completion by 25 Sep 2027). A master's finishing in August 2029 fits the September 2029 round under the 'expected' rule (inferred from the 2027 guidelines)",
+        "Those with at least two years of research after the bachelor's, or aged 24+, may request an individual preliminary screening by 4 Mar 2027",
+        "No GPA or GRE rule found in the guidelines"
+      ],
+      "special": [
+        "You must contact the prospective supervisor and get pre-counseling on your research plan before applying; the professor must enter their name on the Research Plan (without it the plan is invalid)",
+        "If a professor's email is not public, use the Pre-Matching Application form",
+        "Selection is by document screening; no written exam or interview is mentioned in the guidelines. The official page does not require publications",
+        "No bond or Japanese-language requirement found for the English programme"
+      ],
+      "docs": [
+        "Via the Ritsu-Mate system: photo, Personal Information (Form GSSE 1), Research Plan (Form GSSE 2 signed by the professor), certificate of (expected) graduation, transcript",
+        "English score report, Declaration of Financial Resources (Form GSSE 4; attach proof if you hold a scholarship), passport data-page copy, bank transfer receipt (overseas transfers)",
+        "The Research Plan must be written by the applicant; generative AI is prohibited (it may be treated as academic misconduct)"
+      ],
+      "deadlines": [
+        {
+          "label": "September 2027 entry (English-based Regular Admissions) - apply 1-15 Apr 2027 via Ritsu-Mate",
+          "date": "2027-04-15",
+          "note": "Results 3 Jun 2027; individual preliminary screening requests by 4 Mar 2027; the September 2029 schedule was not read"
+        }
+      ],
+      "fees": "Application fee ¥5,000 · admission fee ¥200,000 · tuition for all graduate schools ¥250,000 per semester = ¥500,000 per year (AY2027, three standard years); miscellaneous membership fees extra. No university salary for doctoral students found. MEXT recipients are exempt from admission fee and tuition",
+      "how": "Same as master's: contact a professor, get the signed Research Plan, apply in Ritsu-Mate, results (3 Jun 2027 for September 2027 entry). Applicants who want MEXT use the MEXT-based admissions route (the university recommends those who pass)",
+      "src": [
+        {
+          "title": "GSSE Application Guidelines, September 2027 enrollment",
+          "url": "https://www.ritsumei.ac.jp/gr/file/202709se.pdf"
+        },
+        {
+          "title": "Ritsumeikan Tuition and Fees AY2027",
+          "url": "https://www.ritsumei.ac.jp/file.jsp?id=505240"
+        },
+        {
+          "title": "GSSE admissions: degree-seeking students",
+          "url": "https://en.ritsumei.ac.jp/gsse/admission/info.html"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Research Student (exchange research student) of GSSE: offered only to graduate students (master's or doctoral) from partner universities listed on the Global Network page; bachelor's students are not eligible",
+      "language": [
+        "The page states no language score"
+      ],
+      "academic": [
+        "Must be a graduate student at a partner university (I did not check whether Kookmin is on the list)"
+      ],
+      "special": [
+        "Your home institution's representative sends your CV and research plan to the university; supervisors can be found on the Researchers page; supervisor consent is not mentioned",
+        "Non-degree research student enrolment is not possible under MEXT University Recommendation"
+      ],
+      "docs": [
+        "Eight items: application form, recommendation letter, declaration, research proposal (Word), CV, passport copy, photos, flight itinerary if available, sent by express post and email to the Administrative Office"
+      ],
+      "deadlines": [],
+      "fees": "Not found on the web",
+      "how": "Through a partner university's representative: send the documents, Ritsumeikan applies for the COE (over a month), then apply for the visa; the BKC International House dorm is available. Contact se-admw1@st.ritsumei.ac.jp",
+      "src": [
+        {
+          "title": "GSSE Research Students",
+          "url": "https://en.ritsumei.ac.jp/gsse/admission/research.html"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "MEXT Scholarship, Embassy Recommendation (Research Students) via the Embassy of Japan in Thailand",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Per month: master's ¥144,000 · doctoral ¥145,000 · preparatory/non-regular students ¥143,000 (MEXT FY2027 guidelines; plus ¥2,000-3,000 regional supplement in some regions)",
+      "covers": "Examination, admission and tuition fees waived, economy airfare per MEXT rules, monthly allowance; the first 6 months are Japanese-language preparation for those who need it; duration equals the standard length of the course",
+      "eligibility": "Born on or after 2 April 1992; bachelor's degree (16 years of schooling) for master's, or master's for doctoral; citizen of a country with diplomatic relations with Japan; willing to learn Japanese; previous MEXT grantees must meet a three-year gap rule",
+      "special": "Apply through the Embassy of Japan in Thailand (Japanese and English written tests plus interview); MEXT makes the final decision. After the embassy screening, request an acceptance letter from Ritsumeikan by emailing one combined PDF to cger-bkc@st.ritsumei.ac.jp. Name a desired professor on the survey (no prior consent needed, and the university may assign another); GSSE is taught in English, with no Japanese required.",
+      "deadline": "2026-09-01",
+      "deadline_note": "Ritsumeikan acceptance-letter step: contact by 1 Sep 2026 for the 2026 entry (the latest round on the page). The Embassy of Japan in Thailand's own deadline was not found (the embassy site could not be opened)",
+      "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf"
+    },
+    {
+      "name": "MEXT Scholarship, University Recommendation (Ritsumeikan University, GSSE)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "¥143,000-145,000 per month (per Ritsumeikan's outline document; subject to change with the budget)",
+      "covers": "Admission fee and tuition waived during the award; one-way economy ticket to Kansai International Airport (return ticket per MEXT conditions); 2 years master's, 3 years doctoral; bring ¥200,000-250,000 for the first 5-6 weeks",
+      "eligibility": "Citizen of a country with diplomatic relations with Japan; born on or after 2 April 1992; CGPA of at least 2.30/3.00 on MEXT's scale (the university calculates it); English at CEFR B2 or higher or an English-taught degree; prior permission for supervision from a faculty member (per the September 2026 guidelines)",
+      "special": "Only one university can recommend you; passers of the first screening who do not receive MEXT are not allowed to enrol; per the outline document, anyone receiving or scheduled to receive another government or organisation scholarship, including from the home country, is ineligible (check any award you already hold before applying). Passers are capped by MEXT's allocation; applicants from listed countries (Thailand is on the Southeast Asia list) get preference; no application fee",
+      "deadline": "2025-12-11",
+      "deadline_note": "Latest GSSE round published = September 2026 entry: email application 20 Nov-11 Dec 2025; first results 5 Feb 2026; final results late Jun 2026. For September 2027 entry the GSSE guidelines are not out yet (the page says they may come later; the GSSE page gives a tentative mid-December 2026 deadline). General timeline: MEXT results Jun-Jul, then arrival in mid-September",
+      "url": "https://en.ritsumei.ac.jp/admissions/file/RU_SciEngn_MEXTUniRecAppGuidelines.pdf"
+    },
+    {
+      "name": "Ritsumeikan University Tuition Reduction Scheme for International Students (Graduate Students, Category I)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "100% tuition reduction for the standard programme length",
+      "covers": "Tuition only (no monthly stipend)",
+      "eligibility": "Self-financed international students on a 'Student' visa, chosen for outstanding entrance-exam scores",
+      "special": "Recipients are notified with their entrance-exam results (no separate application). The scheme for AY2027 and beyond is undecided and may be partly discontinued or revised",
+      "deadline": "",
+      "deadline_note": "No application date",
+      "url": "https://www.ritsumei.ac.jp/gr/202709-E-E-Entrance_Examination_Guidelines_E_for_public_use.pdf"
+    },
+    {
+      "name": "Ritsumeikan University graduate scholarships (SEISEKI-YUSHUSHA, KENKYU-SHOREI) and Research Grant for Doctoral Students",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Amounts not stated on the page I read",
+      "covers": "Tuition reduction (first- and second-year SEISEKI-YUSHUSHA, KENKYU-SHOREI levels S/A/B) and research funds for doctoral students",
+      "eligibility": "SEISEKI-YUSHUSHA: outstanding entrance results; KENKYU-SHOREI: excellent research achievement; Research Grant: doctoral students (or year 3+ of integrated programmes). The page does not say whether international students are eligible",
+      "special": "",
+      "deadline": "",
+      "deadline_note": "No application date stated",
+      "url": "https://en.ritsumei.ac.jp/ru_gr/g-career/financial/"
+    },
+    {
+      "name": "Monbukagakusho Honors Scholarship for Privately-Financed International Students (JASSO) — Ritsumeikan",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "¥48,000 per month (graduate level)",
+      "covers": "Monthly stipend for 12 months (April entry) or 6 months (October entry); does not cover tuition",
+      "eligibility": "Privately financed international student with 'Student' status, good grades and financial need; JLPT N2 / EJU Japanese 200+ or CEFR B2+ in English; support from home not above ¥90,000/month; any supporter in Japan earns under ¥5 million/year",
+      "special": "Not open to MEXT holders or recipients of foreign government scholarships. You cannot apply directly; the university nominates within its quota. Recipients join a career-path survey and sign monthly attendance. Someone holding a foreign government award (e.g. GKS) does not qualify while holding it At Ritsumeikan: apply after enrolment through the university's nomination in a designated period; per the guidelines, most nominated scholarships take only one or two students per foundation",
+      "deadline": "",
+      "deadline_note": "Ritsumeikan: the application period is set after enrolment, with no date given on the page",
+      "url": "https://www.ritsumei.ac.jp/gr/202709-E-E-Entrance_Examination_Guidelines_E_for_public_use.pdf"
+    },
+    {
+      "name": "RARA Student Fellowship Program (RARA x SPRING), Ritsumeikan University",
+      "levels": [
+        "phd"
+      ],
+      "amount": "Not found on the web",
+      "covers": "Not found on the web",
+      "eligibility": "The announcement does not say whether international students can apply",
+      "special": "The AY2026 call was expected in winter (around Dec-Jan); changes follow JST/MEXT revisions to research-activity support. Ask rara@st.ritsumei.ac.jp",
+      "deadline": "",
+      "deadline_note": "No fixed date on the page",
+      "url": "https://en.ritsumei.ac.jp/ru_gr/g-career/news/detail/?id=17"
+    },
+    {
+      "name": "JSPS Research Fellowships for Young Scientists (DC1 / DC2)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "¥200,000–230,000 per month (same range for DC1 and DC2) + Grant-in-Aid for JSPS Fellows of up to ¥4.5 million (per the JSPS page)",
+      "covers": "Monthly living allowance plus a separate research grant; the page I read does not mention tuition or airfare",
+      "eligibility": "Must already be enrolled in a doctoral course in Japan: DC1 = first year, DC2 = second or third year (as of 1 April of the first fiscal year). The official page says there is no nationality requirement for DC, so foreign nationals can apply",
+      "special": "Applications go through the home university, which sets an earlier internal deadline than JSPS. You must find the host researcher yourself. Not open to anyone who is not yet a doctoral student in Japan (so usable only after enrolling)",
+      "deadline": "2026-06-03",
+      "deadline_note": "FY2027 round (closed 3 June 2026, 17:00 JST at JSPS; universities set earlier internal dates). The next round is expected in the same season (inferred from the pattern, not stated on the page)",
+      "url": "https://www.jsps.go.jp/english/e-pd/index.html"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Standard)",
+      "levels": [
+        "postdoc"
+      ],
+      "amount": "¥362,000 per month + settling-in allowance ¥200,000 (per the FY2026 guidelines)",
+      "covers": "Round-trip economy airfare, monthly allowance, settling-in allowance, overseas travel insurance; 12 to 24 months; separate research grant (Grant-in-Aid) through the host",
+      "eligibility": "Citizen of a country with diplomatic relations with Japan; doctoral degree obtained within six years before the fellowship starts; Japanese citizens and foreigners with permanent residence in Japan are not eligible",
+      "special": "The host researcher in Japan submits the application through the institution (you need a host first). Amounts come from the FY2026 guidelines and may change",
+      "deadline": "2026-08-28",
+      "deadline_note": "FY2027 round 1 (host submits to JSPS by 28 Aug 2026; results late Dec 2026; 120 fellowships). Round 2 closes 23 Apr 2027 (results early Aug 2027; 120 fellowships)",
+      "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/appliguidelines.html"
+    },
+    {
+      "name": "Royal Thai Government Science and Technology Scholarship (NSTDA / OCSC)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Amount not stated on the page I read",
+      "covers": "Full tuition, monthly living allowance, medical insurance, research support and airfare (overseas study). Tracks: PhD 3-4 years, M.Sc.-PhD 4-5 years, M.Sc. 1-2 years. The page names Japan as one of the main destinations",
+      "eligibility": "The page does not state age or GPA limits (see the yearly OCSC announcement). General track is for bachelor's or master's graduates",
+      "special": "Must return to work for a designated Thai government agency, university or research institute, typically for as long as the scholarship; non-completion means repaying funds plus interest. I did not read whether it can be held alongside other awards",
+      "deadline": "",
+      "deadline_note": "Per the NSTDA page (indicative, confirmed yearly by OCSC): apply Sep-Nov, written exam Dec-Jan, interview Feb-Mar, results Apr-May",
+      "url": "https://stscholar.nstda.or.th/en-scholarships/"
+    }
+  ],
+  "unverified": [
+    "The GSSE MEXT (University Recommendation) guidelines for September 2027 entry (not yet published on the check date; only Life Sciences was out)",
+    "Embassy of Japan in Thailand's deadline (th.emb-japan.go.jp returned HTTP 403)",
+    "AY2027 miscellaneous membership fees, and rent/NHI rates specific to Kusatsu",
+    "Amounts of internal awards (SEISEKI-YUSHUSHA, KENKYU-SHOREI, RARA) and international students' eligibility",
+    "Schedule for the September 2029 round (not yet published)",
+    "No university postdoc/job route found on the pages I read. ADB-JSP at Ritsumeikan is only for the Graduate School of Economics, so it is not listed for GSSE; JISPA and CSC were not read (CSC is for Chinese nationals)",
+    "Not checked whether Kookmin University is on Ritsumeikan's partner-university list"
+  ]
+}

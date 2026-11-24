@@ -1,0 +1,60 @@
+{
+  "inst": "nvidia",
+  "directory": {"title": "NVIDIA Research - Seattle Robotics Lab / GEAR / Learning and Perception Research lab pages", "url": "https://research.nvidia.com/labs/lpr/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "srl",
+      "name": "Seattle Robotics Lab (SRL)",
+      "pi": "Yashraj Narang (Team Leader)",
+      "dept": "NVIDIA Research",
+      "url": "https://research.nvidia.com/labs/srl/",
+      "fields": ["manipulation", "rl", "control", "planning", "humanoid"],
+      "fit": "medium",
+      "focus": "ทีมวิจัยหุ่นยนต์ของ NVIDIA ที่ Seattle ทำทั้งงานพื้นฐานและงานประยุกต์ครอบคลุม perception, task and motion planning, control, reinforcement learning, imitation learning, simulation และ human-robot interaction ประกาศ intern ปี 2027 ระบุงาน manipulation / loco-manipulation บนแขนกล mobile manipulator humanoid และมือ dexterous (ไม่ใช่ legged locomotion โดยตรง)",
+      "members": "หน้าเว็บแสดงรายชื่อบางส่วน: Team Leader 1 · Faculty Scientist 1 (Tucker Hermans) · นักวิจัย/วิศวกรประมาณ 16 · technician 1 · intern ปี 2026 จากหลายมหาวิทยาลัย รวมเฉพาะรายชื่อที่แสดงประมาณ 18 คน (รายการระบุว่าเป็นบางส่วน)",
+      "members_n": 18,
+      "intl": "intern ปี 2026 มาจากหลายมหาวิทยาลัยทั่วโลก (เช่น Toronto, KAIST, TU Darmstadt, Zurich, King's College London) บ่งชี้ว่ารับนักศึกษาต่างชาติ ส่วนประกาศไม่ได้พูดเรื่องวีซ่า",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (หน้าแล็บมีส่วน Intern Alumni แต่ไม่ได้นับจำนวนปลายทาง)",
+      "join": "สมัคร 'Research Intern, Robotics - Summer 2027' ผ่านระบบ careers ของ NVIDIA (Eightfold/Workday); ตำแหน่งนี้ระบุว่าต้องเป็นนักศึกษา PhD ที่มีผลงาน first-author ระดับ RSS/CoRL/ICRA/NeurIPS ฯลฯ ที่ Santa Clara หรือ Seattle; งานประจำสมัครผ่านหน้า careers เดียวกัน",
+      "levels": ["intern", "job", "phd"],
+      "recent": ["ผลงานที่ประกาศอ้างถึง: DeXtreme, Factory, IndustReal, MimicGen (รายชื่อผลงานที่ประกาศ intern ปี 2027 อ้างถึง)", "SHAC, NeRD, cuRobo", "ประกาศ Research Intern, Robotics - Summer 2027"],
+      "src": [
+        {"title": "NVIDIA Seattle Robotics Lab", "url": "https://research.nvidia.com/labs/srl/"},
+        {"title": "PhD Research Intern, Robotics Summer 2027 (job board mirror)", "url": "https://jobs.anitab.org/companies/nvidia/jobs/94475558-research-intern-robotics-summer-2027"}
+      ],
+      "unverified": ["ประกาศ intern อ่านจากเว็บ mirror (anitab) ไม่ใช่หน้า careers.nvidia.com โดยตรง", "ไม่มีข้อความเรื่องวีซ่า/work authorization ในหน้าที่อ่านได้", "จำนวนสมาชิกเป็นรายชื่อบางส่วนบนหน้าเว็บ"]
+    },
+    {
+      "id": "gear",
+      "name": "GEAR (Generalist Embodied Agent Research)",
+      "pi": "Jim Fan, Yuke Zhu",
+      "dept": "NVIDIA Research (Learning and Perception Research group)",
+      "url": "https://research.nvidia.com/labs/gear/",
+      "fields": ["humanoid", "rl", "manipulation", "perception", "legged"],
+      "fit": "medium",
+      "focus": "สร้าง foundation model สำหรับ embodied agent ทั้งในโลกเสมือนและโลกจริง หัวข้อ: multimodal foundation models, หุ่นยนต์ general-purpose (locomotion และ dexterous manipulation), foundation agents, simulation/synthetic data ผลงานเด่น GR00T (foundation model สำหรับ humanoid), Eureka (ออกแบบ reward ด้วย LLM), Voyager, VIMA, MineDojo",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าแล็บระบุตำแหน่งเปิดรับ researcher/engineer ด้าน robotics, foundation models, simulation ผ่านเว็บ careers ของ NVIDIA (ไม่พูดถึง internship บนหน้านั้น)",
+      "levels": ["job", "intern"],
+      "recent": ["GR00T (humanoid foundation model)", "Eureka: human-level reward design via coding LLMs", "EgoScale: scaling human video to unlock dexterous robot intelligence"],
+      "src": [
+        {"title": "NVIDIA GEAR lab", "url": "https://research.nvidia.com/labs/gear/"},
+        {"title": "NVIDIA Learning and Perception Research (parent group)", "url": "https://research.nvidia.com/labs/lpr/"}
+      ],
+      "unverified": ["จำนวนสมาชิก", "ช่องทาง intern เฉพาะ GEAR", "สถานที่ตั้งทีมไม่ได้ระบุบนหน้าแล็บ"]
+    }
+  ],
+  "funding": [
+    "NVIDIA Graduate Fellowship: ได้ถึง USD 60,000 ต่อทุน จ่ายผ่านมหาวิทยาลัยของนักศึกษา (stipend, tuition, mandatory fees) ต้องผ่านปี 1 ของ PhD แล้ว และต้องฝึกงานภาคฤดูร้อนแบบ in-person ที่สำนักงานวิจัย NVIDIA (ประเทศที่รองรับ: US, Canada, Germany, Sweden, Finland, Switzerland, Israel, Taiwan, Singapore) รอบ 2027-28 ปิดรับ 2026-10-30",
+    "Research intern ของ NVIDIA: ประกาศ Summer 2027 ที่ Santa Clara/Seattle จ่าย USD 38-94 ต่อชั่วโมง (ขึ้นกับชั้นปี/ประสบการณ์)"
+  ],
+  "funding_src": [
+    {"title": "NVIDIA Opens Applications for 2027-2028 Graduate Fellowships", "url": "https://blogs.nvidia.com/blog/applications-open-graduate-fellowship-awards-2026"},
+    {"title": "NVIDIA Graduate Fellowship page", "url": "https://research.nvidia.com/graduate-fellowships?ncid=em-anno-418307"}
+  ],
+  "notes": "ทีมหุ่นยนต์ของ NVIDIA Research อยู่ที่ Seattle (Seattle Robotics Lab) และ Santa Clara (ตามประกาศ intern) GEAR อยู่ในกลุ่ม Learning and Perception Research (หัวหน้ากลุ่ม Jan Kautz) ประกาศ intern ที่อ่านได้ปี 2027 ระบุว่าต้องเป็นนักศึกษา PhD ดังนั้นระหว่างเรียน ป.โท เส้นทาง intern ตรงที่สุดคือประกาศระดับ MS/PhD ของทีม Isaac/humanoid (ประกาศปี 2026 ที่เคยเห็นเปิดให้ MS หรือ PhD แต่ปิดรับแล้ว) ชื่อทีม Isaac ไม่ได้ยืนยันจากหน้าทางการในรอบนี้"
+}

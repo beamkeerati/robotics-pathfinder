@@ -1,0 +1,203 @@
+{
+  "inst": "dgist",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Robotics and Mechatronics Engineering (RME: mechanism/manipulation, AI-based motion control, physical AI, dual-arm/quadruped/biped/humanoid, SLAM, soft/micro robots), Electrical Engineering and Computer Science (EECS), Artificial Intelligence (Interdisciplinary Studies), Interdisciplinary Engineering ฯลฯ; ทุกวิชาสอนเป็นภาษาอังกฤษ; มี Master's, Doctoral และ Integrated MS & PhD",
+      "language": [
+        "ผลสอบภาษาอังกฤษไม่บังคับ และไม่มีคะแนนขั้นต่ำ (บังคับเฉพาะ New Biology และ TIM AIMS track ที่ขั้นต่ำ TOEFL iBT 60 / IELTS 5.5 / TOEIC 700)",
+        "ถ้าส่ง: รับเฉพาะผลทางการ (TOEIC, TOEFL, IELTS, TEPS ฯลฯ)",
+        "ยกเว้น: จบหลักสูตรในประเทศภาษาอังกฤษเป็นหลัก 18 ประเทศ (US, UK, Canada, Australia ฯลฯ) หรือในประเทศที่ภาษาอังกฤษเป็นภาษาราชการ หรือเคยได้รับเข้า DGIST Graduate School แล้ว",
+        "TOPIK ไม่ต้องใช้สมัคร; แต่นักศึกษานานาชาติต้องเรียนวิชาภาษาเกาหลีอย่างน้อย 1 วิชาเพื่อจบ (ยกเว้นผู้มี TOPIK 3 ขึ้นไป)",
+        "สัมภาษณ์: ถาม/ตอบทั้งภาษาอังกฤษและเกาหลี (ตามไกด์ RME ปี 2026)"
+      ],
+      "academic": [
+        "ปริญญาตรีหรือคาดว่าจะได้ภายใน ก.พ. 2027 (Spring) / ส.ค. 2027 (Fall)",
+        "ไกด์ระบุว่าไม่มี GPA ขั้นต่ำ และต่างสาขาก็สมัครได้",
+        "ผู้ทำงานอยู่ต้องสมัครทุน General Scholarship (ลาออกก่อนรับเข้าจึงใช้ทุนรัฐบาล/DGIST ได้)"
+      ],
+      "special": [
+        "ป.โท RME: การติดต่ออาจารย์ก่อน 'ไม่บังคับแต่แนะนำ' (FAQ); บังคับเฉพาะ Interdisciplinary Engineering",
+        "สัมภาษณ์ RME: พรีเซนต์ภาษาอังกฤษราว 3 นาที (ป.โท) เรื่องประสบการณ์วิจัย/ผลงาน/แผนวิจัย + ถามพื้นฐานหุ่นยนต์ และความกระตือรือร้นวิจัย; จัดออนไลน์ได้สำหรับผู้อยู่นอกเกาหลีถ้าขอล่วงหน้า",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์; ส่ง 'other certificates' ประกอบได้",
+        "Integrated MS&PhD: ภาควิชาอาจรับเข้าเป็นป.โทแทนตามผลประเมิน"
+      ],
+      "docs": [
+        "Application form + Statement of Purpose ผ่านระบบออนไลน์ UwayApply (ภาษาอังกฤษหรือเกาหลี)",
+        "ใบปริญญา (หรือใบคาดว่าจะจบ) + transcript ฉบับภาษาอังกฤษ (หรือแปลรับรอง) รวมเป็น PDF เดียว; ต้อง apostille หรือรับรองโดยสถานทูตเกาหลี",
+        "จดหมายแนะนำ: ไม่จำกัดจำนวน ผู้เขียนส่งตรงด้วยอีเมลสถาบันมาที่ admission@dgist.ac.kr ตามแบบฟอร์ม ภายในช่วงรับสมัคร",
+        "ส่งฉบับจริง apostille ทางไปรษณีย์หลังประกาศผล; ผู้จบจีนต้องมีรายงาน CHSI"
+      ],
+      "deadlines": [
+        { "label": "รอบ Fall 2027 (เริ่ม ก.ย. 2027): สมัคร 8–22 เม.ย. 2027", "date": "2027-04-22", "note": "ผลคัดเอกสาร 18 พ.ค.; สัมภาษณ์ 24–31 พ.ค.; ผลสุดท้าย 15 มิ.ย. 2027 (ตารางหัวข้อไกด์ปี 2027)" },
+        { "label": "รอบ Spring 2027 รอบที่ 3 (ปิดแล้ว)", "date": "2026-11-19", "note": "สมัคร 5–19 พ.ย. 2026; ผลสุดท้าย 12 ม.ค. 2027" }
+      ],
+      "fees": "ผู้ได้ Government Scholarship ได้ยกเว้นค่าเล่าเรียนเต็ม (3,840,000 KRW/ภาคเรียน) + เบี้ยเลี้ยงขั้นต่ำ 9,600,000 KRW/ปี (ป.โท) + incentive ตามผลงาน. ค่าสมัคร: ไกด์ไม่ระบุ. หอพัก Biseul Village ห้องเดี่ยว 220,000 KRW/เดือน (ห้องคู่ 170,000)",
+      "how": "ดูรายชื่อแล็บที่เว็บ DGIST International Graduate Admissions → (แนะนำ) ติดต่ออาจารย์ → สมัครผ่าน UwayApply พร้อมให้ผู้แนะนำส่งจดหมายภายในช่วงรับสมัคร → ผลคัดเอกสาร → สัมภาษณ์ (ออนไลน์ได้) → ส่งเอกสาร apostille → CoA และวีซ่า D-2",
+      "src": [
+        { "title": "DGIST 2027 Graduate School Admission Guide (PDF)", "url": "https://kecla.org/uploads/board/attach1/20260714134907.pdf" },
+        { "title": "DGIST International Graduate Admissions — Timeline", "url": "https://dgist.ac.kr/iadm/sub02_01_01.do" },
+        { "title": "DGIST International Graduate Admissions — Scholarships", "url": "https://dgist.ac.kr:443/iadm/sub02_01_02.do" }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral และ Integrated MS&PhD ใน Robotics and Mechatronics Engineering (RME), EECS, AI, Interdisciplinary Engineering ฯลฯ — สอนภาษาอังกฤษทั้งหมด",
+      "language": [
+        "ข้อกำหนดเดียวกับป.โท: ไม่บังคับ/ไม่มีคะแนนขั้นต่ำ (เว้น New Biology และ TIM AIMS)",
+        "ถ้าส่งผลสอบ ต้องเป็น official certificate; ยกเว้นผู้จบจากประเทศเจ้าของภาษา/ที่อังกฤษเป็นภาษาราชการ",
+        "ต้องผ่านวิชาภาษาเกาหลี 1 วิชา (ยกเว้น TOPIK 3+) เพื่อจบ",
+        "สัมภาษณ์เป็นอังกฤษ/เกาหลีบางส่วน"
+      ],
+      "academic": [
+        "ปริญญาโทหรือคาดว่าจะได้ภายใน ก.พ./ส.ค. 2027 ตามรอบ; ต้องแนบ transcript ทั้งป.ตรีและป.โท",
+        "ไม่มี GPA ขั้นต่ำตามไกด์"
+      ],
+      "special": [
+        "RME ระดับเอก: ต้องติดต่ออาจารย์ในสาขาที่สนใจก่อนยื่นใบสมัคร (บังคับ) และต้องระบุชื่อแล็บที่อยากเข้าใน Statement of Purpose",
+        "EECS/Energy: ต้องระบุงานวิจัยที่สนใจ 1–3 ด้านใน SoP; Brain Sciences ต้องติดต่ออาจารย์ก่อน",
+        "สัมภาษณ์ RME: พรีเซนต์ภาษาอังกฤษราว 5 นาที (ปริญญาเอก) เรื่องประสบการณ์วิจัย ผลงาน และแผนวิจัย",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์"
+      ],
+      "docs": [
+        "เหมือนป.โท: ใบสมัคร, SoP, ปริญญา+transcript ทั้งป.ตรีและป.โท (English, apostille/เกาหลี consular), จดหมายแนะนำ (ไม่จำกัดจำนวน), other certificates",
+        "ผลสอบภาษาอังกฤษ optional"
+      ],
+      "deadlines": [
+        { "label": "รอบ Fall 2027: สมัคร 8–22 เม.ย. 2027", "date": "2027-04-22", "note": "สำหรับรอบเข้า ก.ย. 2029 ยังไม่ประกาศ; DGIST มี 4 รอบต่อปีการศึกษา (Spring 1/2/3 + Fall)" }
+      ],
+      "fees": "Government Scholarship: ค่าเล่าเรียนเต็ม 3,840,000 KRW/ภาคเรียน + เบี้ยเลี้ยงขั้นต่ำ 14,040,000 KRW/ปี (PhD) + incentive. ถ้าเข้าสาขาที่ใช้ DGIST Scholarship (Interdisciplinary Eng., AI, BSE, QIS, TIM) ขั้นต่ำ 22,000,000 KRW/ปี (PhD) แต่ต้องจ่ายค่าเล่าเรียนเองก่อน (หน้าทางการระบุเป็น stipend เท่าค่าเล่าเรียน + ขั้นต่ำ). ค่าสมัครไม่ระบุในไกด์",
+      "how": "เลือกแล็บจากเว็บ DGIST → ติดต่ออาจารย์ (บังคับสำหรับ RME PhD) → สมัครผ่าน UwayApply ช่วงเปิดรับ → ผลคัดเอกสาร → สัมภาษณ์ → ส่งเอกสาร apostille → รับ Certificate of Admission",
+      "src": [
+        { "title": "DGIST 2027 Graduate School Admission Guide (PDF)", "url": "https://kecla.org/uploads/board/attach1/20260714134907.pdf" },
+        { "title": "DGIST International Graduate Admissions — Timeline", "url": "https://dgist.ac.kr/iadm/sub02_01_01.do" }
+      ]
+    },
+    "intern": {
+      "programmes": "(1) DGIST Research Internship for International Students (6 สัปดาห์ ฤดูร้อน) ใน 7 ภาควิชา รวม RME และ EECS; (2) Undergraduate Summer Research Exchange Program (USREP) ผ่านสถาบันคู่ความร่วมมือ",
+      "language": [
+        "ต้องมีภาษาอังกฤษระดับสูง (ใบประกาศระบุ 'high levels of English proficiency' ไม่ระบุคะแนน)"
+      ],
+      "academic": [
+        "ป.ตรีปี 3–4 (เรียนครบอย่างน้อย 4 ภาคเรียนตอนสมัคร) GPA สะสม 75% ขึ้นไปของสเกลมหาวิทยาลัย",
+        "ต้องยังเรียนอยู่และจะเรียนต่ออย่างน้อย 1 ภาคเรียนหลังฝึกงาน — ใบประกาศเขียนสำหรับ 'Undergraduate' เท่านั้น ไม่ได้ระบุว่านักศึกษาป.โทสมัครได้"
+      ],
+      "special": [
+        "USREP: ต้องส่ง research proposal ผ่านมหาวิทยาลัยต้นสังกัด แล้วอาจารย์เจ้าของแล็บ DGIST พิจารณารับ",
+        "นักศึกษาเลือกแล็บที่สนใจ (รับสมัครรอบ 2026 ให้ระบุแล็บ 2 อันดับในฟอร์ม — ตามผลค้นหาไม่ใช่หน้าที่เปิด)"
+      ],
+      "docs": [
+        "Application form (ออนไลน์), Certificate of enrollment, Academic transcript, Recommendation letter (ส่งตรงโดยอาจารย์ที่ปรึกษา/อาจารย์)"
+      ],
+      "deadlines": [
+        { "label": "Summer 2026 Research Internship (ผ่านไปแล้ว): สมัคร 10 ก.พ. – 4 มี.ค. 2026 16:00 KST", "date": "2026-03-04", "note": "ฝึกงาน 29 มิ.ย. – 7 ส.ค. 2026; จดหมายแนะนำภายใน 11 มี.ค. 2026; รอบ 2027 ยังไม่ประกาศ" }
+      ],
+      "fees": "ไม่มีค่าโปรแกรม; ได้ support รวมไม่เกิน 1,560,000 KRW สำหรับที่พักและอาหาร (ทุน 552,000 + ค่าหอ 378,000 + เบี้ยเลี้ยงรายวัน 630,000); หอพักในมหาวิทยาลัย; USREP: ยกเว้นค่าโปรแกรม แต่ผู้เข้าร่วมจ่ายค่าเดินทาง ที่พักและอาหาร ประกันเอง",
+      "how": "สมัครออนไลน์ผ่านหน้า DGIST Research Internship (QR ในใบประกาศ) ช่วง ก.พ.–มี.ค. → อาจารย์ที่ปรึกษาส่งจดหมายแนะนำ → แล็บ/ภาควิชาคัดเลือก (IPA ไม่ตัดสินแทน). ติดต่อ: intl_internship@dgist.ac.kr",
+      "src": [
+        { "title": "2026 Summer DGIST Research Internship for International Students (leaflet ที่ ITS โพสต์)", "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2026/02/Leaflet-2026-Summer-Graduate-School-Research-Internship.pdf" },
+        { "title": "DGIST — Undergraduate Summer Research Exchange Program (USREP)", "url": "https://www.dgist.ac.kr/eng/sub06_03_03_01.do" }
+      ]
+    },
+    "postdoc": {
+      "programmes": "InnoCORE Research Group (MSIT + KAIST, GIST, DGIST, UNIST): กลุ่มที่ DGIST/GIST/UNIST ร่วมตามข่าว KAIST ปี 2025 — Bio-Integrated Physical AI, Early Diagnosis of Brain Diseases (AI+Nano Convergence), Intelligent Hydrogen Technology Innovation, AI-Space Solar Power",
+      "language": [
+        "ไม่พบเกณฑ์คะแนนภาษาในหน้าที่เปิดได้"
+      ],
+      "academic": [
+        "ข่าวระบุเป้า postdoc สาย AI+S&T; เกณฑ์ปริญญาเอกภายใน 5 ปีมาจากประกาศกลุ่มอื่นของโครงการ (ดู KAIST/GIST) ไม่ใช่ประกาศ DGIST"
+      ],
+      "special": [
+        "หน้าที่เปิดได้ของ DGIST ไม่มีประกาศสมัครโดยตรง — ใช้ศูนย์รวม innocore-jobfair.com และอีเมล innocore@kaist.ac.kr"
+      ],
+      "docs": [
+        "ไม่พบรายการเอกสารเฉพาะของ DGIST"
+      ],
+      "deadlines": [],
+      "fees": "เงินเดือนฐานของโครงการ: รายงาน KAIST ระบุมากกว่า 90 ล้านวอนต่อปี + ทุนจากการจับคู่บริษัท/โครงการวิจัย (ตัวเลขนี้ไม่ได้มาจากประกาศ DGIST โดยตรง)",
+      "how": "ติดตามประกาศ InnoCORE ที่ innocore-jobfair.com และหน้ากลุ่มวิจัยที่ DGIST; สมัครผ่านขั้นตอนของโครงการ (job fair/Expression of Interest ตามที่ KAIST ใช้)",
+      "src": [
+        { "title": "KAIST News: InnoCORE Research Group Launched (ระบุกลุ่มของ DGIST/GIST/UNIST)", "url": "https://news.kaist.ac.kr/newsen/html/news/?mode=V&mng_no=47970&GotoPage=1&skey=keyword&sval=Jobfair" },
+        { "title": "Korea Herald: InnoCORE aims to foster next generation", "url": "https://www.koreaherald.com/article/10510559" }
+      ]
+    },
+    "ug": {
+      "programmes": "ป.ตรีนานาชาติ College of Transdisciplinary Studies (รับรวมก่อนเลือกสาขา); สอนภาษาอังกฤษทั้งหมด",
+      "language": [
+        "หน้าทางการที่เปิดได้ไม่ระบุคะแนนขั้นต่ำ (ผลค้นหาจากหน้ารองระบุว่าเป็นรอบ 2026 ที่ใช้ภาษาอังกฤษ)"
+      ],
+      "academic": [
+        "ไม่พบหน้า Eligibility ของรอบ 2027 ที่เปิดอ่านได้ (เว็บ iuadm มีหัวข้อ Eligibility แต่เนื้อหาไม่ได้โหลด)"
+      ],
+      "special": [
+        "ผู้รับเข้าเรียนได้ทุนค่าเล่าเรียนเต็มและค่าครองชีพรายเดือนทุกคน (รอบ 2026)"
+      ],
+      "docs": [
+        "ไม่ได้เปิดรายการเอกสาร (หน้า Required Documents ไม่ถูกโหลด)"
+      ],
+      "deadlines": [
+        { "label": "รอบ 2026 (ผ่านไปแล้ว): สมัคร 3 ธ.ค. 2025 – 3 ก.พ. 2026 18:00 KST", "date": "2026-02-03", "note": "ผลประกาศ 6 พ.ค. 2026; รอบ 2027 ยังไม่ยืนยัน (แหล่งบุคคลที่สามอ้าง 28 ม.ค. 2027)" }
+      ],
+      "fees": "ค่าสมัครไม่ระบุ; ทุนครอบคลุมค่าเล่าเรียนเต็มและ living support ตามประกาศ (ไม่มีตัวเลข)",
+      "how": "สมัครผ่านระบบ studyinkorea.go.kr ตามหน้า DGIST International Undergraduate Admissions; ติดต่อ iug@dgist.ac.kr / +82-53-785-5145",
+      "src": [
+        { "title": "DGIST International Undergraduate Admissions (หน้าหลัก)", "url": "https://www.dgist.ac.kr/iuadm/" },
+        { "title": "Korean Education Center in Canada: 2026 DGIST Undergraduate/Graduate Admissions for International Students", "url": "https://www.cakec.com/single-post/2026-dgist-undergraduate-graduate-admissions-for-international-students?lang=en" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "DGIST Government Scholarship (ทุนรัฐบาลเกาหลีผ่าน DGIST)",
+      "levels": ["ms", "phd"],
+      "amount": "เบี้ยเลี้ยงขั้นต่ำ 9,600,000 KRW/ปี (ป.โท), 14,040,000 KRW/ปี (PhD) + incentive ตามผลงานวิจัย",
+      "covers": "ค่าเล่าเรียนเต็ม (3,840,000 KRW/ภาคเรียน); หอพัก Biseul Village จ่ายเอง (ห้องเดี่ยว 220,000 KRW/เดือน)",
+      "eligibility": "ใช้กับทุกภาควิชา ยกเว้น Interdisciplinary Engineering และ Graduate School of Engineering Practice; ไม่ต้องสมัครแยก ต้องเลือกประเภททุนถูกในใบสมัคร; ผู้ทำงานอยู่ต้องลาออกก่อนรับเข้า",
+      "special": "'ส่วนใหญ่นักศึกษานานาชาติสมัครทุนรัฐบาลเว้นแต่ตกลงกับอาจารย์ไว้ล่วงหน้า'; ผู้เลือกผิดประเภททุนรับผลเอง",
+      "deadline": "2027-04-22",
+      "deadline_note": "ตามรอบสมัคร Fall 2027",
+      "url": "https://dgist.ac.kr:443/iadm/sub02_01_02.do"
+    },
+    {
+      "name": "DGIST Scholarship (ทุน DGIST/ทุนวิจัยภายนอก)",
+      "levels": ["ms", "phd"],
+      "amount": "เบี้ยเลี้ยงขั้นต่ำ 15,000,000 KRW/ปี (ป.โท), 22,000,000 KRW/ปี (PhD) + incentive",
+      "covers": "ตามหน้าทางการ ผู้รับต้องชำระค่าเล่าเรียนก่อน และได้ stipend เสริมเท่าค่าเล่าเรียน",
+      "eligibility": "เฉพาะ Interdisciplinary Engineering, AI, Biomedical Science & Engineering, Quantum Information Science และ TIM (RME อยู่ในประเภททุนรัฐบาล); ติดต่อภาควิชา/อาจารย์เรื่องสิทธิ์",
+      "special": "",
+      "deadline": "2027-04-22",
+      "deadline_note": "ตามรอบสมัคร Fall 2027",
+      "url": "https://dgist.ac.kr:443/iadm/sub02_01_02.do"
+    },
+    {
+      "name": "DGIST Research Internship for International Students (support)",
+      "levels": ["intern"],
+      "amount": "ไม่เกิน 1,560,000 KRW สำหรับที่พักและอาหาร (ทุน 552,000 + ค่าหอ 378,000 + เบี้ยเลี้ยง 630,000) ตลอด 6 สัปดาห์",
+      "covers": "ไม่มีค่าโปรแกรม; หอพักในมหาวิทยาลัย; กิจกรรมวัฒนธรรมเกาหลีและทัศนศึกษาอุตสาหกรรม; ตั๋วเครื่องบินไม่ได้ระบุ",
+      "eligibility": "ป.ตรีปี 3–4 (4 ภาคเรียนขึ้นไป) GPA 75%+; ภาษาอังกฤษระดับสูง",
+      "special": "",
+      "deadline": "2026-03-04",
+      "deadline_note": "ปิดรับรอบ 2026 แล้ว; รอบ 2027 คาดว่าช่วง ก.พ.–มี.ค. แต่ยังไม่ประกาศ",
+      "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2026/02/Leaflet-2026-Summer-Graduate-School-Research-Internship.pdf"
+    },
+    {
+      "name": "InnoCORE Global Postdoctoral Fellowship (DGIST/GIST/UNIST/KAIST)",
+      "levels": ["postdoc"],
+      "amount": "รายงานระบุเงินเดือนฐานมากกว่า 90 ล้านวอนต่อปี (ตัวเลข KAIST News)",
+      "covers": "จ้างเป็น postdoc ในกลุ่มวิจัย InnoCORE + เงินสนับสนุนจากการจับคู่บริษัท/โครงการวิจัย",
+      "eligibility": "ข่าวระบุสาย AI+S&T; เกณฑ์ปริญญาเอก 5 ปีมาจากประกาศ KAIST/GIST",
+      "special": "สมัครผ่านขั้นตอนโครงการ (job fair / expression of interest)",
+      "deadline": "",
+      "deadline_note": "ยังไม่มีประกาศที่เปิดอ่านได้ของ DGIST",
+      "url": "https://news.kaist.ac.kr/newsen/html/news/?mode=V&mng_no=47970&GotoPage=1&skey=keyword&sval=Jobfair"
+    }
+  ],
+  "unverified": [
+    "ไกด์ปี 2027 ที่อ่านเป็นไฟล์ PDF ที่โฮสต์บน kecla.org (สมาคมการศึกษาเกาหลี) ไม่ใช่โดเมน dgist.ac.kr; ตารางวันที่ตรงกับหน้าทางการ dgist.ac.kr/iadm/sub02_01_01.do",
+    "ค่าสมัครบัณฑิตศึกษา DGIST: ไม่พบในไกด์ (ไม่ระบุ)",
+    "เกณฑ์ที่ปรึกษาป.โท RME และรูปแบบสัมภาษณ์ปี 2027: ข้อความ RME เฉพาะแผนกอ่านจากไกด์ปี 2026 (ไกด์ 2027 มีข้อกำหนด PhD ต้องติดต่ออาจารย์เหมือนกัน)",
+    "ป.ตรีนานาชาติ DGIST ปี 2027: วันที่ คุณสมบัติ คะแนนภาษา และเอกสารที่เป็นทางการไม่พบ (หน้า iuadm โหลดได้เฉพาะเมนู; รอบ 2026 มาจากโพสต์ของสำนักงานการศึกษาเกาหลีในแคนาดาที่คัดลอกประกาศ DGIST)",
+    "InnoCORE ของ DGIST: ไม่พบประกาศรับ postdoc ที่ DGIST โดยตรง ส่วนฝึกงาน/นโยบายอื่นของ DGIST (งาน research engineer) ไม่พบ",
+    "ใบประกาศฝึกงานฤดูร้อน 2026 อ่านจากภาพใบปลิวที่โฮสต์บน its.ac.id (โดเมนบุคคลที่สาม) ไม่ใช่เว็บ DGIST โดยตรง; ยังไม่ทราบว่ามีโปรแกรมฝึกงานสำหรับนักศึกษาป.โทแยกหรือไม่",
+    "GKS ที่ DGIST: ไม่พบหน้าทางการที่ระบุ"
+  ]
+}

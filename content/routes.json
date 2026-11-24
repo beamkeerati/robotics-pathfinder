@@ -1,0 +1,181 @@
+{
+ "routes": [
+  {
+   "nm": "GKS",
+   "cc": "KR",
+   "st": "won",
+   "pill": "ใช้แล้ว · สำเร็จ",
+   "note": "ยื่นทั้ง Embassy Track และ University Track → จบที่ R&D Track @ Kookmin",
+   "levels": [
+    "ms",
+    "phd"
+   ]
+  },
+  {
+   "nm": "HRH (ทุนพระราชทานฯ)",
+   "cc": "RU·CN",
+   "st": "won",
+   "pill": "ใช้แล้ว · Skoltech ได้",
+   "note": "ใช้ยื่น Skoltech + XJTU — ฟอร์มปี 2026 อยู่ในโฟลเดอร์",
+   "levels": [
+    "ms",
+    "phd"
+   ]
+  },
+  {
+   "nm": "CSC",
+   "cc": "CN",
+   "st": "listed",
+   "pill": "ยื่นที่ XJTU · ไม่ผ่าน",
+   "note": "กติกาตามโน้ต: เลือกยื่นได้แค่ 1 มหาลัยเท่านั้น",
+   "levels": [
+    "ms",
+    "phd"
+   ]
+  },
+  {
+   "nm": "ทุนเมือง · ทุนมหาลัย",
+   "cc": "CN",
+   "st": "route",
+   "pill": "จดไว้",
+   "note": "ตัวเลือกสำรองฝั่งจีน — จ่ายเองเป็นทางสุดท้าย (ตามโน้ต)",
+   "levels": [
+    "ms",
+    "phd"
+   ]
+  },
+  {
+   "nm": "Fulbright",
+   "cc": "US",
+   "st": "route",
+   "pill": "จดไว้",
+   "note": "เส้นทางอเมริกา",
+   "levels": [
+    "ms",
+    "phd"
+   ]
+  },
+  {
+   "nm": "Chevening · Gates",
+   "cc": "UK",
+   "st": "route",
+   "pill": "จดไว้",
+   "note": "เส้นทางสหราชอาณาจักร",
+   "levels": [
+    "ms"
+   ]
+  },
+  {
+   "nm": "MOE · ICDF",
+   "cc": "TW",
+   "st": "route",
+   "pill": "จดไว้",
+   "note": "ไต้หวัน — มีโควตารอบ 1st Quarter (ตามโน้ต)",
+   "levels": [
+    "ms",
+    "phd"
+   ]
+  },
+  {
+   "nm": "DAAD EPOS",
+   "cc": "DE",
+   "st": "route",
+   "pill": "จดไว้",
+   "note": "เส้นทางเยอรมนี",
+   "levels": [
+    "ms"
+   ]
+  },
+  {
+   "nm": "InnoCORE",
+   "cc": "KR",
+   "st": "route",
+   "pill": "Postdoc · ต้องมี PhD",
+   "levels": [
+    "postdoc"
+   ],
+   "src": [
+    {
+     "title": "Korea Herald — InnoCORE launch (มิ.ย. 2025)",
+     "url": "https://www.koreaherald.com/article/10510559"
+    },
+    {
+     "title": "InnoCORE job fair (เว็บทางการ)",
+     "url": "https://www.innocore-jobfair.com"
+    }
+   ],
+   "note": "ทุน postdoc ของรัฐบาลเกาหลีที่ KAIST · GIST · DGIST · UNIST — ฐาน USD 66,000/ปี (ข่าวปี 2025) · สมัครผ่าน innocore-jobfair.com"
+  },
+  {
+   "nm": "ENS International Selection",
+   "cc": "FR",
+   "st": "route",
+   "pill": "ปิดรับ 15 ธ.ค. 2026",
+   "levels": [
+    "ug",
+    "ms"
+   ],
+   "src": [
+    {
+     "title": "ENS-PSL — International selection",
+     "url": "https://www.ens.psl.eu/en/node/1427"
+    }
+   ],
+   "note": "€1,000/เดือน 36 เดือน + ห้องพักในแคมปัส · อายุต่ำกว่า 26 ณ วันเปิดรับ · เข้า L3 หรือ M1 ที่ ENS-PSL ปารีส"
+  },
+  {
+   "nm": "INSAIT PhD Fellowship",
+   "cc": "BG",
+   "st": "route",
+   "pill": "Rolling",
+   "levels": [
+    "phd"
+   ],
+   "src": [
+    {
+     "title": "INSAIT — PhD programme",
+     "url": "https://insait.ai/phd/"
+    }
+   ],
+   "note": "€39,684 gross/ปี สูงสุด 5 ปี · รับคนจบ ป.ตรี ได้ (เรียน ป.โท ในช่วง 2 ปีแรก)"
+  }
+ ],
+ "routepins": [
+  {
+   "id": "tw",
+   "nm": "MOE·ICDF",
+   "lat": 23.7,
+   "lon": 120.97,
+   "views": [
+    "cn"
+   ]
+  },
+  {
+   "id": "uk",
+   "nm": "CHEVENING·GATES",
+   "lat": 52.8,
+   "lon": -1.9,
+   "views": [
+    "eu"
+   ]
+  },
+  {
+   "id": "de",
+   "nm": "DAAD EPOS",
+   "lat": 51.1,
+   "lon": 10.45,
+   "views": [
+    "eu"
+   ]
+  },
+  {
+   "id": "us",
+   "nm": "FULBRIGHT",
+   "lat": 39.0,
+   "lon": -98.0,
+   "views": [
+    "na"
+   ]
+  }
+ ]
+}

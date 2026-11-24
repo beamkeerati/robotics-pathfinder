@@ -1,0 +1,24 @@
+{
+  "inst": "cityu",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "ทุน Hong Kong PhD Fellowship Scheme (HKPFS) ที่ RGC มอบทั่วฮ่องกงต่อปีการศึกษา (ทุกมหาวิทยาลัยรวมกัน ทุกสัญชาติ)",
+      "value": "ประมาณ 300 ทุนต่อปีการศึกษา (ไม่ระบุจำนวนผู้สมัครและส่วนแบ่งของแต่ละมหาวิทยาลัย)",
+      "year": "ไม่ระบุปี (หน้าเว็บปัจจุบัน)",
+      "official": true,
+      "note": "ตัวเลขจากหน้าบัณฑิตวิทยาลัย HKU ที่อ้าง RGC; ไม่มีจำนวนผู้สมัครหรือส่วนแบ่งของ CityU; หน้าของ CityU เปิดอ่านไม่ได้ จึงอ้างหน้าของ HKU",
+      "src": {
+        "title": "Hong Kong PhD Fellowship Scheme (HKU Graduate School)",
+        "url": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme"
+      }
+    }
+  ],
+  "signals": [],
+  "read": "ประเมินว่าทุน HKPFS ใช้ได้ที่ CityU แต่แข่งขันทั่วฮ่องกงราว 300 ทุน",
+  "unverified": [
+    "ส่วนแบ่ง HKPFS ที่ CityU",
+    "จำนวนผู้สมัครและผู้ผ่าน PhD ของ CityU"
+  ]
+}

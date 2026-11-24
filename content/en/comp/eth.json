@@ -1,0 +1,65 @@
+{
+ "inst": "eth",
+ "checked": "2026-11-24",
+ "items": [
+  {
+   "level": "ms",
+   "what": "ETH Excellence Scholarship & Opportunity Programme (ESOP) for master's: number of recipients",
+   "value": "57 scholarships awarded in 2026 (programme target at least 50-60 scholarships per year) · number of applicants not published",
+   "year": "2026",
+   "official": true,
+   "note": "Number of applicants not found, so the rate cannot be calculated; the scholarships are funded entirely by donations",
+   "src": {
+    "title": "ETH Zurich Foundation: ESOP",
+    "url": "https://ethz-foundation.ch/en/projects/topics/talents/esop/"
+   }
+  },
+  {
+   "level": "phd",
+   "what": "IMPRS-IS (Max Planck Intelligent Systems with ETH Zurich through the Max Planck ETH CLS) 2026 intake",
+   "value": "1,015 complete applications from 77 countries · 213 invited to interview · 85+ offers made so far",
+   "year": "2026",
+   "official": true,
+   "note": "The CLS itself does not publish figures; these figures are IMPRS-IS's, which is one of MPI-IS's main channels",
+   "src": {
+    "title": "IMPRS-IS welcomes 10th generation of doctoral researchers",
+    "url": "https://imprs.is.mpg.de/news/imprs-is-welcomes-10th-generation-of-doctoral-researchers-after-record-setting-recruitment-round"
+   }
+  },
+  {
+   "level": "phd",
+   "what": "ELLIS PhD Program (can be combined with ETH/EPFL/MPI-IS), whole programme",
+   "value": "2,111 complete applications (~4,500 registered) · 121 accepted, about 5.7% of complete applications",
+   "year": "2025/26",
+   "official": true,
+   "note": "The percentage is calculated from two figures ELLIS published, not a figure ELLIS states itself",
+   "src": {
+    "title": "ELLIS: Welcoming the 2025/2026 ELLIS PhD Program Cohort",
+    "url": "https://ellis.eu/news/welcoming-the-20252026-ellis-phd-program-cohort-following-record-application-growth"
+   }
+  },
+  {
+   "level": "intern",
+   "what": "ETH Student Summer Research Fellowship (D-INFK): acceptance rate",
+   "value": "The number of applicants or recipients is not published; the programme page says only that it is two months of research in the summer",
+   "year": "2026",
+   "official": true,
+   "src": {
+    "title": "ETH Student Summer Research Fellowship",
+    "url": "https://inf.ethz.ch/studies/summer-research-fellowship"
+   }
+  }
+ ],
+ "signals": [
+  "Search results (full page not opened) say ETH always bases master's admission on the bachelor's degree and that meeting the minimum criteria does not guarantee a place",
+  "There are no official applicant/admit statistics at university level or for the Robotics, Systems and Control programme; the websites found are third-party estimates that contradict each other (6% to 56%), so they are not used"
+ ],
+ "read": "Assessed that the realistic route at ETH is a PhD through joint programmes (CLS/IMPRS-IS/ELLIS), which accept about 6-8% of complete applications worldwide; for the master's and internships there are no official figures to assess",
+ "unverified": [
+  "ETH master's acceptance rate (overall/international/Robotics, Systems and Control): no official figure found",
+  "Number of ESOP applicants",
+  "Number of applicants and recipients of the Student Summer Research Fellowship",
+  "Number of applicants/recipients of the ETH AI Center / RobotX fellowship (search results found only that 5-8 PhD positions are open, full page not opened; RobotX not found)",
+  "Annual intake of the Max Planck ETH CLS specifically"
+ ]
+}

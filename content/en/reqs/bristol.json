@@ -1,0 +1,91 @@
+{
+  "inst": "bristol",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "Engineering Mathematics PhD (School of Engineering Mathematics and Technology; topics include robotics, dynamics and control, machine learning, AI), taught in English, studied at Clifton, up to 4 years full-time. Robotics is still at the Bristol Robotics Laboratory (BRL), a partnership with UWE. The FARSCOPE CDT (robotics) is closed to new applications",
+      "language": ["Profile E: IELTS Academic 6.5 overall and no less than 6.0 in every skill (Listening/Reading/Writing/Speaking); IELTS for UKVI 6.5 / 6.0 in every skill", "PTE Academic (test centre) 67 overall with no skill below 64", "TOEFL iBT (taken up to 20 Jan 2026) 88 overall: R20 L19 S22 W22; from 21 Jan 2026 the web page shows '4.5 overall / 4.5 every skill' (new scale, check yourself before the test)", "The result must be no older than 2 years before the start date"],
+      "academic": ["Merit at master's level or equivalent in a relevant field; applicants without a master's can be considered if they have a first-class bachelor's honours degree", "Must show readiness for research study"],
+      "special": ["You must contact a potential supervisor and fill in a Supervisor Suitability Form before applying; the primary supervisor must not be honorary/visiting/emeritus/RA/SRA", "The official page sets no publication requirement (but Lepora states in his profile that international applicants may need publications if they did not graduate from Bristol)", "ATAS: the Engineering Mathematics page and the apply page do not mention ATAS; ask admissions (uob-pgradmissions@bristol.ac.uk) whether the research topic needs it — unconfirmed", "EPSRC DLA funding: international students no more than 30% per cohort per grant"],
+      "docs": ["As the official page states: see the programme's admissions statement; Supervisor Suitability Form; the number of referees is not stated on the apply page (enter referees' emails in the system)", "Files must not have a password or macros"],
+      "deadlines": [
+        {"label": "Sep 2027 entry – Overseas applicants", "date": "2027-07-31", "note": "Programme application deadline; if seeking university funding you must apply much earlier"},
+        {"label": "Bristol PGR Scholarship / EPSRC DLA – 2026/27 entry round (latest announced round)", "date": "2026-01-19", "note": "The 2027/28 round is not yet announced on the page; expected around Jan 2027 (an estimate, not a fact)"}
+      ],
+      "fees": "Overseas full-time £28,300 per year (Engineering Mathematics page, reviewed annually; budget for increases of up to 8%/year); 25% discount for Bristol alumni. No application fee found on the programme page (the apply page says some programmes have one). Thai applicants are Overseas, so funding that covers tuition is needed.",
+      "how": "Choose and contact a supervisor (use the email list on the programme page) → fill in the Supervisor Suitability Form → apply online in Bristol's PG application system, choosing funding source 'University of Bristol Scholarship' or 'EPSRC' if seeking funding → wait for an offer, then confirm language/ATAS if necessary.",
+      "src": [
+        {"title": "Engineering Mathematics (PhD/MSc by Research)", "url": "https://www.bristol.ac.uk/study/postgraduate/research/engineering-mathematics/"},
+        {"title": "Profile E language requirements", "url": "https://www.bristol.ac.uk/study/language-requirements/profile-e/"},
+        {"title": "PGR scholarships", "url": "https://www.bristol.ac.uk/science-engineering/postgraduate-research/pgr-scholarships/"},
+        {"title": "Applying for postgraduate study", "url": "https://www.bristol.ac.uk/study/postgraduate/apply/"}
+      ]
+    },
+    "intern": {
+      "programmes": "Bristol Summer – STEM Research Internships (Centre for Study Abroad, in English) for international undergraduate students; in 2026 the projects were in Neuroscience, Psychology, Veterinary, Dental, Medical, with no robotics/engineering projects. Not suitable for Beam, who will be a master's student in that period",
+      "language": ["Profile E (IELTS 6.5 / 6.0 in every skill) or a degree taught in English; CET-4/CET-6 not accepted"],
+      "academic": ["Age 18+, an international bachelor's student who has studied for at least 2 years, GPA equivalent to 60–63% UK / C ECTS / 3.0 out of 4.0"],
+      "special": ["2027 dates and fees not yet announced (2026: 5 Jul–15 Aug, fee £6,495 paid by the student)", "No scholarship; a 10% discount only for early-bird/partners/applying to two programmes/groups of 10+", "The Widening Participation summer research internships are open only to UK students (not relevant to Beam)", "Research internships in BRL labs: no open project for international students found; you must email a professor directly"],
+      "docs": ["A short statement of motivation (2026: no more than 250 words), transcript, language proof (from search results, not a full page read)"],
+      "deadlines": [{"label": "Bristol Summer 2027 early-bird", "date": "", "note": "The page says 'early-bird ends 1 March (to be confirmed for 2027)' and places are first-come first-served"}],
+      "fees": "£6,495 (2026) paid by the student; 2027 to be confirmed later",
+      "how": "Register interest/apply through the Bristol Summer website (cfsa-inbound@bristol.ac.uk) — suited to bachelor's students; for Beam the only possible way is to write to a professor at BRL asking to be a visiting researcher, a procedure the official page does not describe",
+      "src": [{"title": "STEM Research Internships – Bristol Summer", "url": "http://www.bristol.ac.uk/centre-for-study-abroad/bristol-summer/undergraduate/research/"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Bristol Postgraduate Research Scholarship (Science / Engineering)",
+      "levels": ["phd"],
+      "amount": "UKRI-rate stipend £20,780 per year (2025/26 rate) + research expenses up to £2,100 per year (£8,400 total)",
+      "covers": "Full tuition (Home or Overseas) for 4 years",
+      "eligibility": "8 Science and 8 Engineering scholarships (2026/27 round); Home and Overseas are considered equally; detailed criteria are on each programme page (not read)",
+      "special": "Choose funding source 'University of Bristol Scholarship' in the application; figures are for the 2026/27 round",
+      "deadline": "2026-01-19",
+      "deadline_note": "Deadline for the 2026/27 entry round (latest announced); the 2027/28 round is not yet announced",
+      "url": "https://www.bristol.ac.uk/science-engineering/postgraduate-research/pgr-scholarships/"
+    },
+    {
+      "name": "EPSRC Doctoral Landscape Award (DLA) at Bristol",
+      "levels": ["phd"],
+      "amount": "Stipend £20,780 per year (2025/26) + research expenses up to £7,000 total",
+      "covers": "3.5 years; Home-rate tuition (overseas awardees must check whether the difference is covered; this page says 'covers Home fees')",
+      "eligibility": "12 Science and 16 Engineering scholarships (2026/27); overseas applicants no more than 30% per cohort per grant",
+      "special": "Choose funding source 'Engineering and Physical Science Research Council' in the application; the overseas fee difference is not confirmed on the page read",
+      "deadline": "2026-01-19",
+      "deadline_note": "Deadline of the 2026/27 round; the 2027/28 round is not yet announced",
+      "url": "https://www.bristol.ac.uk/science-engineering/postgraduate-research/pgr-scholarships/"
+    },
+    {
+      "name": "FARSCOPE CDT (EPSRC Future Autonomous and Robotic Systems) – closed to new applications",
+      "levels": ["phd"],
+      "amount": "Stipend £16,062 (2022/23 cohort, tax-free)",
+      "covers": "Tuition, stipend, research budget for equipment/conferences; joint Bristol+UWE degree; the first year is taught",
+      "eligibility": "About 10 places per year; international students could take up to 30% of fully funded places; no need to find a supervisor beforehand",
+      "special": "Bristol's CDT page says it is closed to new applications — no open robotics CDT found; figures are from an old round",
+      "deadline": "2023-03-01",
+      "deadline_note": "Old round (Round 2 of the 2023 cohort); there is no new round",
+      "url": "https://www.farscope.bris.ac.uk/application-faqs"
+    },
+    {
+      "name": "China Scholarship Council – University of Bristol PhD",
+      "levels": ["phd"],
+      "amount": "Stipend per CSC",
+      "covers": "Full tuition from Bristol + stipend + return airfare from CSC; up to 48 months, up to 60 scholarships",
+      "eligibility": "Permanent residents of China, age 35 or under — Beam is not eligible",
+      "special": "Must return to China for 2 years after graduating",
+      "deadline": "2026-11-30",
+      "deadline_note": "12:00 noon UK time",
+      "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/china-scholarship-council/"
+    }
+  ],
+  "unverified": [
+    "ATAS: no ATAS text found on Bristol's PhD page (the gov.uk page tried returned 404), so it is not confirmed whether Thai applicants need it — ask admissions",
+    "Bristol PGR / DLA funding round for 2027/28 entry (not yet announced) and the detailed criteria of each scholarship",
+    "Number of referees and the documents actually required (the PhD programme's admissions statement could not be read)",
+    "Application fee",
+    "MSc Robotics, postdoc, job levels: the official pages were not read, so they are not included",
+    "Scholarships specific to Thai or ASEAN students at Bristol: none found",
+    "Think Big scholarship / alumni scholarship: not checked"
+  ]
+}

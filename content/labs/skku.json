@@ -1,0 +1,109 @@
+{
+  "inst": "skku",
+  "directory": {"title": "SKKU Department of Intelligent Robotics: Faculty list", "url": "https://robot.skku.edu/robot_en/faculty.do"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "robotics-innovatory",
+      "name": "Robotics Innovatory",
+      "pi": "Hyouk Ryeol Choi",
+      "dept": "School of Mechanical Engineering / Department of Intelligent Robotics",
+      "url": "https://swb.skku.edu/roboticsinnovatory/People/greetings.do",
+      "fields": ["legged", "control", "rl", "manipulation", "soft", "field"],
+      "fit": "high",
+      "focus": "แล็บใหญ่ของ Prof. Hyouk Ryeol Choi (IEEE Fellow) งาน quadruped ซีรีส์ AiDIN I-VIII (series elastic actuator, torque-controllable modular actuator) และ MRWALLSPECT IV; หัวข้อปัจจุบัน: torque-controllable actuators, vision-based locomotion, MPC, RL control; โครงการ Hyundai Rotem 2022-2024 (locomotion บนภูมิประเทศหยาบ); นอกจากนี้มีมือหุ่นยนต์ เซ็นเซอร์/แอคชูเอเตอร์ soft/artificial muscle, robot vision",
+      "members": "PhD 17 · MS 12 · รวม 29 คน (นับจากหน้า Ph.D Candidate และ Master Candidate); ใน 29 คน ผู้ทำหัวข้อ quadruped/legged locomotion 13 คน (PhD 8, MS 5)",
+      "members_n": 29,
+      "intl": "มีชื่อที่ดูเป็นนักศึกษาต่างชาติหลายคนในหน้าสมาชิก (เช่น Bui Minh Thang, Ulan Temirlan, Marsha Haya Aqila, Nguyen Duc Hoang Anh) เว็บมีภาษาอังกฤษ",
+      "alumni": "135 รายการ (ปี 1997-2026): ราว 109 ไปบริษัท · 9 ไปมหาวิทยาลัย/PhD ต่างประเทศ (เช่น UNLV, Delft, Oregon State, Tokyo Tech, Qatar University) · 9 ไปสถาบันวิจัย (KIMM, KIST, KITECH, KETI, ADD ฯลฯ) · 7 ไม่ระบุ; บริษัทหลัก: LG รวม 22 (LG Electronics 16) · Hyundai กลุ่มรวม 21 (Hyundai Motors 12) · Samsung รวม 15 (Samsung Electronics 13) · Aidin Robotics 12 · KNR 7 · Doosan กลุ่ม 3",
+      "join": "ไม่พบหน้า recruiting บนเว็บ; ควรอีเมลอาจารย์ก่อน (ผ่าน SKKU Office of International Student Services intlgrad@skku.edu สำหรับการสมัครทั่วไป)",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Large-scale parallel RL for quadruped recovery from overturning (Korea Robotics Conference 2023)",
+        "MPC-based integrated control framework for a quadruped mobile manipulator (Korea Robotics Conference 2024)",
+        "Hyundai Rotem project: rough-terrain locomotion control from 3D ground data (2022-2024)"
+      ],
+      "src": [
+        {"title": "Robotics Innovatory greetings", "url": "https://swb.skku.edu/roboticsinnovatory/People/greetings.do"},
+        {"title": "Quadruped walking robot", "url": "https://swb.skku.edu/roboticsinnovatory/quadruped.do"},
+        {"title": "Ph.D Candidates", "url": "https://swb.skku.edu/roboticsinnovatory/People/Ph.D_Candidate.do"},
+        {"title": "Master Candidates", "url": "https://swb.skku.edu/roboticsinnovatory/People/Master_Candidate.do"},
+        {"title": "Alumni", "url": "https://swb.skku.edu/roboticsinnovatory/People/Alumni.do"},
+        {"title": "SKKU Robotics faculty list", "url": "https://robot.skku.edu/robot_en/faculty.do"}
+      ],
+      "unverified": ["postdoc/นักวิจัย", "ตำแหน่งว่างและวิธีสมัครของแล็บ", "ทุน RA", "ตัวเลขศิษย์เก่ามาจากการสรุปหน้าเว็บ (ยอดบริษัท/สถาบันเป็นค่าประมาณ)"]
+    },
+    {
+      "id": "lair",
+      "name": "Lab. of Artificial Intelligence and Robotics (LAIR)",
+      "pi": "Hyeonwoo (Henry) Yu",
+      "dept": "Department of Intelligent Robotics",
+      "url": "https://lair.skku.edu/",
+      "fields": ["rl", "slam", "perception", "planning", "legged"],
+      "fit": "medium",
+      "focus": "ผสาน AI กับหุ่นยนต์: robot perception, SLAM, navigation/exploration, locomotion, generative model, VLM, embodied AI / robot foundation model, reinforcement learning (keywords ของแล็บ)",
+      "members": "Postdoc 1 · PhD 3 · MS-PhD 8 · MS 5 · รวม 17 คน (หน้า Researcher)",
+      "members_n": 17,
+      "intl": "",
+      "alumni": "หน้าระบุ 1 คน (Jiung Yeon, MS) — ไม่ทราบปลายทาง",
+      "join": "หน้าแรกรับผู้สมัครหลักสูตร MS-PhD integrated หรือ PhD ที่สนใจ robotics, deep learning, LLM/VLM, vision, RL; ติดต่อ hwyu2019 (at) gmail (dot) com",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": [],
+      "src": [
+        {"title": "LAIR home", "url": "https://lair.skku.edu/"},
+        {"title": "LAIR PI", "url": "https://lair.skku.edu/people/pi"},
+        {"title": "LAIR researchers", "url": "https://lair.skku.edu/people/researcher"}
+      ],
+      "unverified": ["หุ่นยนต์ที่ใช้", "ผลงานล่าสุด", "ศิษย์เก่าและปลายทาง"]
+    },
+    {
+      "id": "iirlab",
+      "name": "Interactive & Intelligent Robotics Lab (IIR Lab)",
+      "pi": "Uikyum Kim",
+      "dept": "Department of Intelligent Robotics",
+      "url": "https://iirlab.skku.edu",
+      "fields": ["manipulation", "humanoid", "control", "medical"],
+      "fit": "low",
+      "focus": "มือหุ่นยนต์ anthropomorphic, dexterous gripper, แขนหุ่นยนต์, เซนเซอร์แรง/สัมผัสหลายแกน, interactive force control และหุ่นยนต์ผ่าตัดทางไกล",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "เว็บระบุว่าต้องทำ undergraduate research internship ในแล็บก่อนเข้าเป็นนักศึกษาบัณฑิต; ติดต่อ uikyum@skku.edu",
+      "levels": ["intern", "ms", "phd"],
+      "recent": [],
+      "src": [{"title": "IIR Lab", "url": "https://iirlab.skku.edu"}],
+      "unverified": ["จำนวนสมาชิก", "ศิษย์เก่า", "ผลงานล่าสุด"]
+    },
+    {
+      "id": "amrl",
+      "name": "Advanced Mobility and Robotics Lab (AMRL)",
+      "pi": "Kyunam Kim",
+      "dept": "School of Mechanical Engineering / Department of Intelligent Robotics",
+      "url": "https://sites.google.com/view/amrl-skku/members/professor",
+      "fields": ["aerial", "planning", "other"],
+      "fit": "low",
+      "focus": "Advanced Air Mobility, mobile robots และ multimodal AI (หน้าเว็บให้เพียงชื่อหัวข้อ)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าเว็บมีประกาศ 'WE ARE HIRING' ให้ติดต่อ Prof. Kim ที่ kyunam.kim [at] skku [dot] edu",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [{"title": "AMRL professor page", "url": "https://sites.google.com/view/amrl-skku/members/professor"}],
+      "unverified": ["จำนวนสมาชิก", "ศิษย์เก่า", "ผลงานล่าสุด", "หุ่นยนต์ที่ใช้"]
+    }
+  ],
+  "funding": [
+    "GKS University Track: NIIED 2026 guideline ระบุ SKKU เป็น Type A (general track) มี Office of International Student Services intlgrad@skku.edu เป็นช่องติดต่อ; แต่หน้า OISS ของ SKKU เรื่องทุน ไม่ได้ระบุ GKS ระดับบัณฑิตศึกษา (กล่าวถึงเฉพาะโปรแกรม self-sponsored ระดับปริญญาตรี) — ต้องสอบถาม OISS",
+    "SKKU STEM Scholarship (ผู้เข้าใหม่สาย science/engineering/medicine ต้องมีอาจารย์ SKKU แนะนำ): ลดค่าเรียนได้สูงสุด 100% ตามการประเมินของภาควิชา/คณะ; คงทุนด้วย GPA 3.8 ขึ้นไปพร้อมคำแนะนำอาจารย์ หรือมีบทความ SCI ระหว่างเรียน; ใช้ร่วมกับ SKKU Scholarship ไม่ได้",
+    "Merit-based Scholarship for International Graduate Students: GPA ภาคก่อน 3.8 ขึ้นไป ลดค่าเรียน 20-50% (ผู้เข้าปี 2023 ขึ้นไป)",
+    "เงินช่วยเหลือจากแล็บ (RA stipend): ไม่พบข้อมูลบนเว็บ"
+  ],
+  "funding_src": [
+    {"title": "SKKU OISS scholarships", "url": "https://oiss.skku.edu/oiss/scholarship.do"},
+    {"title": "NIIED 2026 GKS-G Application Guidelines (copy hosted on esteri.it)", "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"}
+  ],
+  "notes": "แล็บ SKKU ที่ตรงสายขามากที่สุดคือ Robotics Innovatory (Prof. Choi) — มีนักศึกษาต่างชาติและศิษย์เก่ากว่า 100 คน (ส่วนใหญ่ไป LG/Hyundai/Samsung/Aidin Robotics). RISE Lab (Prof. Hyung Pil Moon, rise.skku.edu) จัด Legged Robot Challenge ICRA/IROS 2023-2026 แต่เว็บไม่มีข้อมูลสมาชิก/PI จึงไม่ใส่เป็นรายการเต็ม."
+}

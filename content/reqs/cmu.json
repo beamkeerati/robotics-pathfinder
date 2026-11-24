@@ -1,0 +1,275 @@
+{
+  "inst": "cmu",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "MS in Robotics (MSR) 24 เดือน เน้น research + thesis · MS in Robotic Systems Development (MRSD) 21 เดือน เน้นพัฒนาระบบ/ธุรกิจ · MS in Computer Vision (MSCV) 16 เดือน; สอนภาษาอังกฤษ; ที่ Pittsburgh",
+      "language": [
+        "ผู้ที่จะใช้วีซ่า F-1 หรือ J-1 และภาษาแม่ไม่ใช่อังกฤษต้องส่งคะแนน TOEFL (แนะนำ) / IELTS / Duolingo",
+        "SCS ไม่ให้ waiver ภาษาอังกฤษ แม้เรียนในมหาวิทยาลัยที่สอนเป็นอังกฤษ; Medium-of-Instruction certificate ใช้แทนไม่ได้",
+        "คะแนนต้องไม่เก่ากว่า 2 ปี (สำหรับผู้ไม่มีปริญญาตรีจากสหรัฐ; รอบ 2027 = สอบหลัง 1 Sep 2024)",
+        "ช่วงคะแนนของผู้ได้รับเข้าส่วนใหญ่: TOEFL iBT 105–114 · IELTS 7–8 · Duolingo 130–155 (หน้าไม่ได้ระบุคะแนนขั้นต่ำตายตัว)",
+        "TOEFL code 4256 dept 78; IELTS ส่งแบบ e-delivery"
+      ],
+      "academic": [
+        "ปริญญาตรีสาขาใดก็ได้ แต่ต้องมีพื้นฐานคณิต (calculus, linear algebra, numerical analysis, probability) · CS (programming, data structures, algorithms) · ฟิสิกส์/วิศวะ (mechanics, dynamics, E&M, optics)",
+        "MSR: GRE ไม่บังคับ (ถ้าส่งจะถูกอ่าน); MRSD: General GRE 'REQUIRED' ตามหน้า MRSD; คะแนน GRE เก่าเกิน 5 ปีไม่รับ",
+        "MRSD: ประสบการณ์ 1–3 ปีใน industry/รัฐ/แล็บ 'PREFERRED'"
+      ],
+      "special": [
+        "MSR ไม่มีทุน RI: ต้อง self-supporting; RA จากอาจารย์เป็นครั้งคราวไม่รับประกัน; MSR ต้องหา advisor เองภายในปลาย October",
+        "จบ MSR แล้วไม่ได้รับเข้า PhD อัตโนมัติ ต้องสมัคร PhD ใหม่ตามขั้นตอนปกติ",
+        "ไม่มีรับ spring/summer และไม่มี conditional offer; ไม่รับเอกสารเพิ่มหลังปิดรับ; ผลประกาศส่วนใหญ่ปลาย February",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์"
+      ],
+      "docs": [
+        "transcript (ส่ง unofficial ตอนสมัคร), resume/CV, statement of purpose 1–2 หน้า",
+        "MRSD: จดหมายแนะนำ 3 ฉบับ (จำนวนสำหรับ MSR ไม่ได้อ่านจากหน้า RI)",
+        "ชำระค่าสมัคร (ไม่มีค่าสมัครไม่ถูกประมวลผล)"
+      ],
+      "deadlines": [
+        {
+          "label": "MSR / MRSD – เข้าเรียน Fall 2027 (early, ค่าสมัครลด)",
+          "date": "2026-11-18",
+          "note": "3 p.m. EST; early deadline ไม่ใช่ early decision"
+        },
+        {
+          "label": "MSR / MRSD – เข้าเรียน Fall 2027 (final)",
+          "date": "2026-12-09",
+          "note": "3 p.m. EST; portal เปิด 9 Sep 2026"
+        }
+      ],
+      "fees": "ค่าสมัคร $100 ต่อโปรแกรม ($80 ถ้ายื่นก่อน 18 Nov 2026); tuition 2026-27: SCS master's $62,200/ปี ($31,100/เทอม) ตาม SFS; MRSD $67,000 + fees (ไม่เก็บ tuition ช่วง summer internship); หน้า RI MSR (ปี 2022) บอกว่า MSR ใช้อัตราเดียวกับ SCS PhD ($52,000/ปีตาม SFS) จึงยืนยันตัวเลข MSR ที่แท้จริงไม่ได้",
+      "how": "ศึกษา faculty ที่สนใจ → สมัครออนไลน์ผ่าน SCS/RI graduate portal (เลือก Robotics MS) → ส่ง transcript, CV, SOP, ผลภาษา, จดหมายก่อน 9 Dec → ผลปลาย Feb. นักศึกษาต่างชาติที่ต้องการ I-20/DS-2019 ต้องแสดงหลักฐานเงินทุนปีแรก",
+      "src": [
+        {
+          "title": "MSR – How To Apply",
+          "url": "https://www.ri.cmu.edu/education/academic-programs/master-of-science-robotics/how-to-apply/"
+        },
+        {
+          "title": "MSR – Tuition and Funding",
+          "url": "https://www.ri.cmu.edu/education/academic-programs/master-of-science-robotics/tuition-and-funding/"
+        },
+        {
+          "title": "MSR FAQ",
+          "url": "https://www.ri.cmu.edu/education/academic-programs/master-of-science-robotics/faq/"
+        },
+        {
+          "title": "MRSD – Apply",
+          "url": "https://mrsd.ri.cmu.edu/apply/"
+        },
+        {
+          "title": "MRSD – Tuition",
+          "url": "https://mrsd.ri.cmu.edu/tuition-information/"
+        },
+        {
+          "title": "SCS Graduate Admissions Overview",
+          "url": "https://www.scs.cmu.edu/education/graduate-admissions"
+        },
+        {
+          "title": "SFS 2026-27 SCS tuition",
+          "url": "https://www.cmu.edu/sfs/tuition/graduate/scs.html"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral Program in Robotics (PhD) ของ Robotics Institute, 5–6 ปี (coursework, qualifiers, research, dissertation); รับ fall เท่านั้น; นักวิจัยหุ่นยนต์ยังรับ PhD ผ่าน ECE / MechE ได้ (LeCAR และ Robomechanics ระบุ); สอนภาษาอังกฤษ ต้องอยู่ที่ Pittsburgh",
+      "language": [
+        "ผู้ที่จะใช้วีซ่า F-1 หรือ J-1 และภาษาแม่ไม่ใช่อังกฤษต้องส่งคะแนน TOEFL (แนะนำ) / IELTS / Duolingo",
+        "SCS ไม่ให้ waiver ภาษาอังกฤษ แม้เรียนในมหาวิทยาลัยที่สอนเป็นอังกฤษ; Medium-of-Instruction certificate ใช้แทนไม่ได้",
+        "คะแนนต้องไม่เก่ากว่า 2 ปี (สำหรับผู้ไม่มีปริญญาตรีจากสหรัฐ; รอบ 2027 = สอบหลัง 1 Sep 2024)",
+        "ช่วงคะแนนของผู้ได้รับเข้าส่วนใหญ่: TOEFL iBT 105–114 · IELTS 7–8 · Duolingo 130–155 (หน้าไม่ได้ระบุคะแนนขั้นต่ำตายตัว)",
+        "TOEFL code 4256 dept 78; IELTS ส่งแบบ e-delivery"
+      ],
+      "academic": [
+        "GRE ไม่บังคับ (RI: 'GRE scores are optional')",
+        "หน้า RI ระบุเพียงพื้นฐานคณิต/CS/ฟิสิกส์ตามด้านบน และไม่ได้เขียนว่าต้องมีปริญญาโท; (หน้า CS Department ของ CMU ซึ่งเป็นภาควิชาอื่น ระบุว่าไม่ต้องมีปริญญาโท)",
+        "ไม่พบเกณฑ์ GPA ขั้นต่ำหรืออายุบนหน้า RI"
+      ],
+      "special": [
+        "หน้า RI ไม่บังคับให้มี advisor ก่อนสมัคร; แล็บที่อ่าน (LeCAR, Pathak, Robomechanics) ให้ 'เขียนชื่ออาจารย์ในใบสมัคร' และแทบไม่ให้อีเมลก่อนสมัคร (LeCAR: ไม่ต้องอีเมลก่อนปิดรับ; Robomechanics: ไม่พบผู้สมัครก่อนรับเข้า)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์; SOP 1–2 หน้า ต้องเฉพาะเจาะจง; SCS แนะนำให้ใช้ AI เพียงจำกัด",
+        "ไม่มี spring admission; ทุกโปรแกรมต้องเรียนที่ campus (ไม่มี remote PhD ตามหน้า CS Dept)",
+        "ไม่พบข้อมูลเรื่อง bond หรือ service obligation"
+      ],
+      "docs": [
+        "transcript ทุกสถาบัน (unofficial ตอนสมัคร, official เมื่อรับเข้า)",
+        "CV/resume, statement of purpose 1–2 หน้า",
+        "จดหมายแนะนำ 3 ฉบับ อย่างน้อย 2 จากอาจารย์/นายจ้างล่าสุด (ตามหน้า CS Dept; SCS PhD ทั่วไปอาจใกล้เคียงแต่ยังไม่ยืนยันหน้า RI)",
+        "ผลภาษาอังกฤษ"
+      ],
+      "deadlines": [
+        {
+          "label": "SCS PhD – เข้าเรียน Fall 2027 (early, ค่าสมัครลด)",
+          "date": "2026-11-18",
+          "note": "3 p.m. EST"
+        },
+        {
+          "label": "SCS PhD – เข้าเรียน Fall 2027 (final)",
+          "date": "2026-12-09",
+          "note": "3 p.m. EST; สำหรับ Fall 2029 คาดว่ารอบเดียวกันคือต้นพ.ย.–ต้นธ.ค. 2028 (ประมาณจากรอบนี้ ไม่ใช่ประกาศ)"
+        }
+      ],
+      "fees": "ผู้ได้รับเข้า PhD ได้ Graduate Fellowship ครอบคลุม tuition (SCS PhD ตั้งไว้ $52,000/ปี 2026-27), activity fees และ stipend; หน้า RI ไม่ระบุจำนวน stipend; ค่าสมัคร $100 ($80 ก่อน early deadline); มี fee waiver ให้ขอในใบสมัคร",
+      "how": "เลือก faculty ที่ตรงสาย → สมัครออนไลน์ผ่าน SCS graduate portal เลือก Robotics PhD (สมัครได้สูงสุด 3 doctoral programs) → ส่งเอกสารและผลภาษาก่อนกำหนด → ผลมักออก Feb–Mar; ไม่ต้องขอ financial aid แยก",
+      "src": [
+        {
+          "title": "RI PhD – How To Apply",
+          "url": "https://www.ri.cmu.edu/education/academic-programs/doctoral-robotics-program/how-to-apply"
+        },
+        {
+          "title": "SCS Graduate Admissions Overview",
+          "url": "https://www.scs.cmu.edu/education/graduate-admissions"
+        },
+        {
+          "title": "CSD Doctoral Admissions (ภาควิชา CS – ใช้เทียบ)",
+          "url": "https://csd.cmu.edu/academics/doctoral/admissions"
+        },
+        {
+          "title": "RI academic programs overview",
+          "url": "https://www.ri.cmu.edu/education/"
+        },
+        {
+          "title": "SFS 2026-27 SCS tuition",
+          "url": "https://www.cmu.edu/sfs/tuition/graduate/scs.html"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "RISS (Robotics Institute Summer Scholars) – 10 สัปดาห์ที่ Pittsburgh สำหรับ undergraduate; ทางอื่น: visiting student / visiting scholar ตามการเชิญของแล็บ (ตัวอย่าง LeCAR มี visiting MS ปี 2025)",
+      "language": [
+        "หน้า RISS ไม่ได้ระบุคะแนนภาษา"
+      ],
+      "academic": [
+        "RISS: ต้องเป็น undergraduate ปัจจุบัน; นักศึกษา master/PhD/professional, dual bachelor's–master's ในช่วง master's, post-baccalaureate, gap-year ไม่มีสิทธิ์",
+        "ต้องเรียนครบอย่างน้อย 2 ภาคเรียน full-time และเหลืออย่างน้อย 1 ภาคหลังโปรแกรม",
+        "ต่างชาติ: ต้องเรียน full-time ในสถาบันที่ตั้งในสหรัฐและมีสิทธิ์ CPT; ผู้เรียนนอกสหรัฐสมัครได้เฉพาะผ่านเส้นทางพันธมิตรของ RISS"
+      ],
+      "special": [
+        "Beam จะเป็นนักศึกษาโทที่เกาหลีระหว่างช่วงนี้ จึงไม่เข้าเกณฑ์ RISS ตามข้อความบนหน้า FAQ",
+        "ทางเลือกคือเขียนอีเมลหาแล็บโดยตรง: LeCAR รับ visiting MS/postdoc ให้ส่ง CV/transcript/ประสบการณ์วิจัย/ต้องการทุนหรือไม่; visiting undergrad ต่างชาติต้องอยู่ > 6 เดือน; Robomechanics รับคนนอก CMU น้อยมาก",
+        "หน้า RISS ไม่ได้ระบุประเภทวีซ่า J-1 (ระบุเพียงว่ามีที่ปรึกษา immigration ของ CMU)",
+        "ผู้เข้าโครงการ 35–45 คนต่อปี; ที่พักต้องหาเอง ไม่มีหอพัก CMU"
+      ],
+      "docs": [
+        "RISS: resume ≤ 2 หน้า, transcript ภาษาอังกฤษ, จดหมายแนะนำ 1–3 ฉบับจากอาจารย์ที่ปรึกษา, statement of purpose ≤ 2 หน้า"
+      ],
+      "deadlines": [
+        {
+          "label": "RISS ฤดูร้อน 2027 (1 Jun – 6 Aug 2027)",
+          "date": "2027-01-20",
+          "note": "3 p.m. ET; ผลส่วนใหญ่ก่อน 1 Apr — Beam ไม่เข้าเกณฑ์"
+        }
+      ],
+      "fees": "ไม่มีค่าเล่าเรียน; ผู้เข้าร่วมได้รับ scholarship ตาม offer letter (หน้าไม่ระบุจำนวน); ไม่ใช่ค่าจ้างรายชั่วโมง",
+      "how": "RISS: สมัครออนไลน์ 1 Nov – 20 Jan. สำหรับ Beam: ส่งอีเมลหาอาจารย์ที่สนใจ (LeCAR / Robomechanics / Pathak) โดยอ่านหน้า Join ของแต่ละแล็บก่อน",
+      "src": [
+        {
+          "title": "RISS FAQ",
+          "url": "https://riss.ri.cmu.edu/faq"
+        },
+        {
+          "title": "RISS Apply",
+          "url": "https://riss.ri.cmu.edu/apply/"
+        },
+        {
+          "title": "LeCAR Join",
+          "url": "https://lecar-lab.github.io/join"
+        },
+        {
+          "title": "Robomechanics – How to Join",
+          "url": "https://www.cmu.edu/me/robomechanicslab/contact.html"
+        }
+      ]
+    },
+    "postdoc": {
+      "programmes": "ตำแหน่ง postdoc ตามแล็บ (ไม่มีโปรแกรมกลางที่อ่านพบ): LeCAR ประกาศรับ postdoc robot learning; Robomechanics ไม่มีตำแหน่งว่างขณะนี้",
+      "language": [],
+      "academic": [
+        "ต้องจบ PhD (ไม่ได้ระบุเพิ่มบนหน้าแล็บ)"
+      ],
+      "special": [
+        "LeCAR/Robomechanics: ให้อีเมลหาอาจารย์โดยตรง; LeCAR ขอ CV/transcript/ประสบการณ์วิจัย/ต้องการทุนหรือไม่"
+      ],
+      "docs": [
+        "CV และเอกสารตามที่อาจารย์ขอ"
+      ],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูลเงินเดือน postdoc บนหน้าที่อ่าน",
+      "how": "อีเมลหาอาจารย์พร้อม CV; ตรวจประกาศ postdoc บนหน้า Join ของแล็บ",
+      "src": [
+        {
+          "title": "LeCAR Join",
+          "url": "https://lecar-lab.github.io/join"
+        },
+        {
+          "title": "Robomechanics – How to Join",
+          "url": "https://www.cmu.edu/me/robomechanicslab/contact.html"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "RI Robotics PhD Graduate Fellowship",
+      "levels": [
+        "phd"
+      ],
+      "amount": "ไม่ระบุจำนวนบนหน้า RI",
+      "covers": "tuition, activity fees และ stipend ทุกปีการศึกษาจนจบ; dependency allowance 10% ของ base stipend ต่อผู้ติดตามที่มีสิทธิ์",
+      "eligibility": "ผู้ได้รับเข้า Robotics PhD (หน้า CS Dept ระบุว่าทุนพื้นฐานเท่ากันทั้งนักศึกษาในประเทศและต่างชาติ)",
+      "special": "ต่ออายุเมื่อ good standing; ไม่ต้องยื่นขอ financial aid แยก",
+      "deadline": "2026-12-09",
+      "deadline_note": "ใช้ใบสมัครเข้า PhD (รอบ Fall 2027 ปิด 9 Dec 2026)",
+      "url": "https://www.ri.cmu.edu/education/academic-programs/doctoral-robotics-program/how-to-apply"
+    },
+    {
+      "name": "RI supplemental stipend for external funding",
+      "levels": [
+        "phd"
+      ],
+      "amount": "ไม่ระบุ",
+      "covers": "เงินเสริม stipend ให้นักศึกษาที่หา fellowship หรือทุนรัฐบาลต่างประเทศจากภายนอก CMU ได้",
+      "eligibility": "นักศึกษา PhD ที่ได้ทุนภายนอก (ทุนที่ Thai citizen สมัครได้ต้องตรวจเอง)",
+      "special": "แนะนำให้สมัคร Fellowship Resource Advising Center ของ CMU",
+      "deadline": "",
+      "deadline_note": "ไม่มีวันปิดเดียว ขึ้นกับทุนภายนอกแต่ละแห่ง",
+      "url": "https://www.ri.cmu.edu/education/academic-programs/doctoral-robotics-program/how-to-apply"
+    },
+    {
+      "name": "RISS scholarship (Robotics Institute Summer Scholars)",
+      "levels": [
+        "intern"
+      ],
+      "amount": "ไม่ระบุ (อยู่ใน offer letter)",
+      "covers": "การเข้าร่วมโครงการ 10 สัปดาห์ (1 Jun – 6 Aug 2027); ที่พักหาเอง",
+      "eligibility": "เฉพาะ undergraduate ที่ยังเรียนอยู่; นักศึกษา master/PhD ไม่มีสิทธิ์",
+      "special": "ไม่ใช่ค่าจ้าง; ต่างชาติต้องเรียนในสหรัฐและมีสิทธิ์ CPT หรือใช้เส้นทางพันธมิตร",
+      "deadline": "2027-01-20",
+      "deadline_note": "รอบฤดูร้อน 2027 (ปิด 3 p.m. ET)",
+      "url": "https://riss.ri.cmu.edu/faq"
+    },
+    {
+      "name": "MSR / MRSD – ไม่มีทุนจาก RI",
+      "levels": [
+        "ms"
+      ],
+      "amount": "—",
+      "covers": "RI ไม่มี scholarship/fellowship สำหรับ MSR; RA เป็นครั้งคราวและไม่รับประกัน",
+      "eligibility": "—",
+      "special": "ต้อง self-supporting",
+      "deadline": "",
+      "deadline_note": "—",
+      "url": "https://www.ri.cmu.edu/education/academic-programs/master-of-science-robotics/tuition-and-funding/"
+    }
+  ],
+  "unverified": [
+    "จำนวน stipend ของ Robotics PhD (หน้า How To Apply ไม่ระบุ; handbook PDF เปิดไม่ได้ผ่านเครื่องมือ)",
+    "จำนวนจดหมายแนะนำและเงื่อนไข GRE ของ MSR/PhD จากหน้า RI โดยตรง (หน้า RI ชี้ไปหน้า SCS Admissions)",
+    "ทุนรัฐบาลไทยหรือทุนที่ Thai citizen ถือที่ CMU ได้ (ไม่พบหน้าทางการระบุ) และทุนที่เฉพาะพลเมืองสหรัฐ",
+    "ประเภทวีซ่าของ RISS (หน้าไม่ระบุ J-1/F-1)",
+    "เส้นทาง job / research staff ของ RI (ไม่ได้เปิดหน้าสมัครงาน)",
+    "เกณฑ์ undergraduate (BS in Robotics) สำหรับนักศึกษาต่างชาติ",
+    "ค่าสมัครและ tuition ของ MSR ปี 2027-28 ที่แน่นอน"
+  ]
+}

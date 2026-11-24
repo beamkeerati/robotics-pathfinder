@@ -1,0 +1,152 @@
+{
+  "inst": "stanford",
+  "directory": {"title": "Stanford Robotics Center — Labs (18 labs listed)", "url": "https://src.stanford.edu/labs"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "tml",
+      "name": "The Movement Lab (TML)",
+      "pi": "Karen Liu",
+      "dept": "Computer Science (ตามบทความ Stanford Engineering) · Stanford Robotics Center",
+      "url": "https://tml.stanford.edu/",
+      "fields": ["humanoid", "legged", "rl", "control"],
+      "fit": "high",
+      "focus": "พัฒนาการเคลื่อนไหวทั้งตัวที่ประสานกันและมีประสิทธิภาพสำหรับตัวละครดิจิทัลและหุ่นยนต์จริง ครอบคลุม control policy สำหรับ humanoid และหุ่นยนต์ช่วยเหลือ การจำลองเชิงตัวเลขและ optimal control การสร้างแบบจำลองการเคลื่อนไหวมนุษย์ และ exoskeleton ที่คาดการณ์การเสียสมดุล (จากหน้า SRC และบทความ Stanford Engineering); ผลงานเดิมของกลุ่มมี RL และ sim-to-real สำหรับหุ่นยนต์สองขา (ตามผลค้นหา ไม่ได้เปิดอ่านเอกสารโดยตรง)",
+      "members": "ไม่พบข้อมูลบนเว็บ (เว็บไซต์แล็บโหลดเป็นหน้า loading ไม่แสดงรายชื่อ)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้า SRC ไม่ระบุขั้นตอนเข้าแล็บ PhD ต้องสมัครผ่านภาควิชา (CS หรือภาคที่เกี่ยวข้อง) ตามรอบ Autumn ก่อน แล้วค่อยจับคู่ advisor",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [
+        {"title": "SRC — The Movement Lab", "url": "https://src.stanford.edu/labs/tml-brs3n"},
+        {"title": "Stanford Engineering — Meet a few roboticists", "url": "https://engineering.stanford.edu/news/meet-few-roboticists-designing-tomorrows-technology-new-robotics-center"}
+      ],
+      "unverified": ["จำนวนสมาชิก", "alumni", "รายชื่อผลงานล่าสุด", "ช่องทาง/เงื่อนไขรับนักศึกษา", "หน้า Members ของเว็บแล็บโหลดไม่ได้เนื้อหา"]
+    },
+    {
+      "id": "asl",
+      "name": "Autonomous Systems Laboratory (ASL)",
+      "pi": "",
+      "dept": "Stanford Robotics Center (ภาควิชาไม่ระบุในหน้าที่อ่าน; ภาค AA ระบุ Marco Pavone ในกลุ่ม Dynamics, Guidance, Control, and Autonomy)",
+      "url": "https://stanfordasl.github.io/",
+      "fields": ["control", "legged", "humanoid", "rl", "planning"],
+      "fit": "medium",
+      "focus": "ควบคุมและออกแบบระบบอัตโนมัติ รวม control theory, optimization และ machine learning หัวข้อบนเว็บแล็บ: Robot Foundation Models, Embodied AI Agents, Physical AI Safety, Optimal and Learning-based Control และ Applied Autonomy (space robotics, legged และ humanoid systems, รถ, manipulation)",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้าโฮมไม่แสดงจำนวน)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "เว็บแล็บมีลิงก์ Join ไปที่ FAQ แต่ไม่ได้อ่านเนื้อหา PhD สมัครผ่านภาค AA (Autumn 2027 ปิด 1 ธ.ค. 2026) หรือภาคที่เกี่ยวข้อง",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [
+        {"title": "ASL home page", "url": "https://stanfordasl.github.io/"},
+        {"title": "SRC — ASL", "url": "https://src.stanford.edu/labs/asl-lab-dgyan"},
+        {"title": "AA PhD Admissions", "url": "https://aa.stanford.edu/academics-admissions/graduate-admissions/phd-admissions"}
+      ],
+      "unverified": ["ชื่อ PI บนหน้าแล็บ", "จำนวนสมาชิก", "alumni", "ผลงานล่าสุด", "เนื้อหาหน้า Join/FAQ"]
+    },
+    {
+      "id": "khatib-robotics",
+      "name": "Robotics Lab (Stanford AI Lab)",
+      "pi": "Oussama Khatib",
+      "dept": "Computer Science",
+      "url": "https://cs.stanford.edu/group/manips/",
+      "fields": ["humanoid", "control", "manipulation"],
+      "fit": "medium",
+      "focus": "ควบคุมและ manipulation เพื่อให้หุ่นยนต์ทำงานกับมนุษย์ในสภาพแวดล้อมไม่เป็นโครงสร้าง ผู้ก่อตั้ง operational space control และ potential fields; หุ่นยนต์เด่นคือ Ocean One (humanoid ใต้น้ำ) และแนวคิด Supraped; สร้างแบบจำลองการเคลื่อนไหวมนุษย์ให้หุ่นยนต์เคลื่อนที่คล้ายกัน",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้าโฮมระบุชื่อเพียงไม่กี่คน)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าแล็บระบุว่าผู้สมัคร PhD และ advanced MS ต้องสมัครและเข้าเรียนที่ Stanford ก่อน; นักศึกษา MS/BS แนะนำให้เรียนวิชา robotics เบื้องต้นหรือติดต่อสมาชิกแล็บเพื่อ independent study",
+      "levels": ["ms", "phd"],
+      "recent": ["Ocean One (humanoid underwater robot) ภารกิจ 2016 และ 2022 ตามหน้าโฮม"],
+      "src": [
+        {"title": "Robotics Lab home", "url": "https://cs.stanford.edu/group/manips/"},
+        {"title": "SRC — Robotics Lab", "url": "https://src.stanford.edu/labs/robotics-lab-eeth8"}
+      ],
+      "unverified": ["จำนวนสมาชิก", "alumni", "รายชื่อผลงานล่าสุดแบบมีปี/งานประชุม"]
+    },
+    {
+      "id": "iris",
+      "name": "Intelligence through Robotic Interaction at Scale (IRIS)",
+      "pi": "",
+      "dept": "Stanford Robotics Center · SAIL · ML Group",
+      "url": "https://irislab.stanford.edu/",
+      "fields": ["rl", "manipulation", "other"],
+      "fit": "medium",
+      "focus": "พัฒนาอัลกอริทึมให้หุ่นยนต์เรียนรู้พฤติกรรมอัจฉริยะผ่านการโต้ตอบ ด้วย deep reinforcement learning, meta-learning และ self-supervised learning จาก raw sensory input",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้า People โหลดไม่ได้)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ (มีหน้า Contact แต่ไม่ได้อ่าน)",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [
+        {"title": "IRIS lab home", "url": "https://irislab.stanford.edu/"},
+        {"title": "SRC — IRIS", "url": "https://src.stanford.edu/labs/iris-lab-pp2ft"}
+      ],
+      "unverified": ["ชื่อ PI บนหน้าที่อ่าน", "จำนวนสมาชิก", "alumni", "วิธีเข้าแล็บ", "ผลงานล่าสุด"]
+    },
+    {
+      "id": "bdml",
+      "name": "Biomimetics and Dexterous Manipulation Lab (BDML)",
+      "pi": "",
+      "dept": "Stanford Robotics Center (ภาควิชาไม่ระบุ)",
+      "url": "http://bdml.stanford.edu/",
+      "fields": ["manipulation", "soft", "other"],
+      "fit": "low",
+      "focus": "เทคโนโลยีแรงบันดาลใจจากธรรมชาติ: กาวแบบ gecko, actuator, มือหุ่นยนต์, เซนเซอร์; หุ่นยนต์ ReachBot (ปีนหลายแขนขา), หุ่นยนต์ปีน/กระโดด/บิน; เว็บไม่ได้กล่าวถึงหุ่นยนต์เดินด้วยขา",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [
+        {"title": "BDML home", "url": "http://bdml.stanford.edu/"},
+        {"title": "SRC — BDML", "url": "https://src.stanford.edu/labs/bdml-lab-akw7c"}
+      ],
+      "unverified": ["PI", "จำนวนสมาชิก", "alumni", "วิธีเข้าแล็บ", "ผลงานล่าสุด"]
+    },
+    {
+      "id": "biomechatronics",
+      "name": "Stanford Biomechatronics Lab",
+      "pi": "Steve Collins",
+      "dept": "Stanford Robotics Center (ภาควิชาไม่ระบุ)",
+      "url": "https://biomechatronics.stanford.edu/",
+      "fields": ["legged", "control", "hri", "medical"],
+      "fit": "medium",
+      "focus": "อุปกรณ์สวมใส่ (exoskeleton, prosthesis emulator) ปรับปรุงประสิทธิภาพการเดิน/วิ่งและการทรงตัว ด้วย human-in-the-loop optimization รวมถึงหุ่นยนต์เดินประหยัดพลังงาน (efficient walking robots) และ electroadhesive clutch; ชื่อ PI อนุมานจากข้อความ 'Prof. Collins' ในหน้าโฮม",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (มีหน้า Alumni แต่ไม่ได้อ่าน)",
+      "join": "มีหน้า 'Joining the Lab' แต่ไม่ได้อ่านเนื้อหา",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [
+        {"title": "Biomechatronics Lab home", "url": "https://biomechatronics.stanford.edu/"},
+        {"title": "SRC — Biomechatronics Lab", "url": "https://src.stanford.edu/labs/biomechatronics-lab-msjym"}
+      ],
+      "unverified": ["ภาควิชา", "จำนวนสมาชิก", "alumni", "เงื่อนไขเข้าแล็บ", "ผลงานล่าสุด"]
+    }
+  ],
+  "funding": [
+    "PhD ภาควิชา Mechanical Engineering ระบุว่า 'All PhD students are fully funded' (fellowship แข่งขันบางส่วน, แนะนำให้ขอทุนภายนอก เช่น NSF GRFP ซึ่งต้องใช้สัญชาติ/สถานะสหรัฐ — หน้า ME ไม่ได้ระบุเงื่อนไขนี้ ข้อมูลนี้มาจากความรู้ทั่วไป ควรตรวจซ้ำ)",
+    "PhD ใน School of Engineering (หน้า AA): ทุกคนที่อยู่ในสถานะดีได้รับเงินสนับสนุนอย่างน้อยเท่า RA 20 ชั่วโมงต่อสัปดาห์ บวกค่าเล่าเรียน ผ่าน fellowship, RA/TA หรือ training grant — ไม่ระบุจำนวนเงิน",
+    "Knight-Hennessy Scholars: ทุนเต็มสูงสุด 3 ปี + stipend ค่าครองชีพ + ค่าเดินทางปีละ 1 ครั้ง; ผู้สมัครสัญชาติใดก็ได้ ต้องจบปริญญาตรีใบแรกภายใน 7 ปี (Autumn 2027 = ปี 2020 ขึ้นไป) และสมัครแยกจากภาควิชา; รอบ Autumn 2027 ปิด 6 ต.ค. 2026 (ผ่านแล้ว)",
+    "MS ส่วนใหญ่จ่ายเอง: ภาค ME ระบุว่านักศึกษา MS ส่วนมาก self-funded ผู้ช่วยสอน/วิจัยปี 1 หายาก"
+  ],
+  "funding_src": [
+    {"title": "ME — Admissions FAQ", "url": "https://me.stanford.edu/admissions/admissions-frequently-asked-questions"},
+    {"title": "AA — PhD Admissions", "url": "https://aa.stanford.edu/academics-admissions/graduate-admissions/phd-admissions"},
+    {"title": "Knight-Hennessy Scholars FAQ", "url": "https://knight-hennessy.stanford.edu/admission/faqs-frequently-asked-questions"}
+  ],
+  "notes": "Stanford ไม่มีแล็บ legged locomotion ชัดเจนในรายชื่อ SRC (18 แล็บ); แล็บที่ใกล้ที่สุดคือ Movement Lab (humanoid/RL/optimal control) และ ASL (มี legged และ humanoid ใน Applied Autonomy). นักศึกษาสมัครเข้าภาควิชา (ME, CS, EE, AA ฯลฯ) ไม่ใช่เข้าแล็บโดยตรง และสมัครได้เพียง 1 โปรแกรมต่อปี. หน้า Members/Alumni ของหลายแล็บโหลดไม่ได้เนื้อหาจึงไม่มีตัวเลขสมาชิก."
+}

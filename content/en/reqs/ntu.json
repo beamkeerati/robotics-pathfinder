@@ -1,0 +1,387 @@
+{
+  "inst": "ntu",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "MSc in Robotics and Intelligent Systems (MAE/College of Engineering, coursework, taught in English, 1–2 years full-time; 10 courses or 8 courses + dissertation); coursework MSc in Mechanical/Electrical at MAE/EEE; MSc in Artificial Intelligence and MComp in Applied AI (CCDS); and Master by Research (MEng/MSc by research) in MAE/EEE/CCDS, which carries the NTU Research Scholarship",
+      "language": [
+        "MSc Robotics & Intelligent Systems: if your bachelor's was not taught in English you need IELTS 6.0 or above, or TOEFL iBT 85 or above (PBT 563 / CBT 223)",
+        "A scanned copy of the scores can be submitted; no paper copy is needed",
+        "MComp Applied AI / MSc Data Science: search results show an IELTS 6.5 criterion for the MSDS; the MSc AI criterion is not yet confirmed",
+        "Master by research: use the Research Programmes Admission Guide page (TOEFL/IELTS required if the bachelor's was not taught in English; the page states no minimum score and no exemptions); scores must be no more than 2 years old"
+      ],
+      "academic": [
+        "MSc Robotics & Intelligent Systems: a good engineering bachelor's (Aerospace, Mechanical, Electrical or a related field); meeting the minimum does not guarantee admission",
+        "Master by research: Honours (Distinction) or equivalent; the College of Engineering states a minimum CGPA of 4.0/5.0 or equivalent (search results from another student page state 3.5/5.0; check again with the school)"
+      ],
+      "special": [
+        "The MSc Robotics & Intelligent Systems is a self-financed programme with no MOE subsidy, so international students pay in full, and the Service Obligation is not open to coursework",
+        "There is a MAE Graduate Scholarship (100% or 50% off tuition; you must keep a CGPA of 3.50 every semester); submit a separate form to mae-mscadmissions@ntu.edu.sg by 31 Mar 2027",
+        "Master by research: you need a supervisor; the NTU Research Scholarship has no bond but requires a Graduate Assistantship (international students)",
+        "The official page sets no publication requirement for the coursework MSc"
+      ],
+      "docs": [
+        "Official degree certificate/transcript (with English translation if not in English)",
+        "2 recommendation letters from lecturers or supervisors (MSc Robotics)",
+        "Statement of purpose",
+        "TOEFL/IELTS results (if required)",
+        "Application fee S$50 (non-refundable); acceptance deposit S$5,000 (deducted from tuition, not refunded if you decline)"
+      ],
+      "deadlines": [
+        {"label": "MSc Robotics & Intelligent Systems, Aug 2027 intake (closing)", "date": "2027-03-31", "note": "Opens 1 Oct 2026; the MAE Graduate Scholarship closes on the same day"}
+      ],
+      "fees": "MSc Robotics & Intelligent Systems AY2026-27: S$56,682.18 for the whole programme (including 9% GST; S$1,889.41 per AU); application fee S$50; deposit S$5,000. MComp in Applied AI AY2027/28 about S$68,016 (from search results, the official page not yet read)",
+      "how": "Check MAE's programme page -> apply online through NTU's application portal (1 Oct 2026 – 31 Mar 2027 for the Aug 2027 intake) and upload documents -> if you want a tuition reduction, send the MAE Graduate Scholarship form to mae-mscadmissions@ntu.edu.sg by the same date. For a master by research, contact a professor first and apply through the Research portal",
+      "src": [
+        {"title": "NTU MSc Robotics and Intelligent Systems", "url": "https://www.ntu.edu.sg/cee/admissions/graduate/detail/master-of-science-(robotics-and-intelligent-systems)"},
+        {"title": "NTU Research Programmes Admission Guide", "url": "https://www.ntu.edu.sg/admissions/graduate/research-programmes"},
+        {"title": "NTU College of Engineering minimum requirements (graduate)", "url": "https://www.ntu.edu.sg/engineering/coe-admissions/minimum-subject-requirements-graduate"},
+        {"title": "NTU Service Obligation", "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/service-obligation"}
+      ]
+    },
+    "phd": {
+      "programmes": "PhD by research in Mechanical & Aerospace Engineering (MAE), Electrical & Electronic Engineering (EEE: Intelligent Systems & Control), CCDS (Computing/Data Science/AI) under the College of Engineering; the Interdisciplinary Graduate Programme (IGP), which needs 2 supervisors from different Schools; the Nanyang-DSO Graduate Programme (Singapore citizens only). Taught and researched in English; 2 intakes per year (Aug / Jan)",
+      "language": [
+        "TOEFL or IELTS required if the bachelor's was not taught in English, with scores no more than 2 years old at application; the Research Programmes page states no minimum score and no exemptions",
+        "EEE PhD: TOEFL iBT 100 (PBT 600 / CBT 250) or IELTS 6.5 or above; can be waived with evidence (letter/certificate) that the bachelor's was taught in English",
+        "College of Engineering: those with 1st Class Honours or equivalent can use an interview in place of an English test",
+        "MAE PhD: the programme page says a 'good TOEFL/IELTS' is needed but gives no figure"
+      ],
+      "academic": [
+        "A strong bachelor's, minimum Honours (Distinction) or equivalent; a master's is not required",
+        "The College of Engineering states a minimum bachelor's CGPA of 4.0/5.0 or equivalent",
+        "EEE international applicants need at least upper second-class honours or equivalent",
+        "GRE/GMAT not required (if submitted, must be no more than 5 years old); EEE lists Verbal and Quant of 149 or above each, 319 in total, and AW 3.5 as supporting criteria",
+        "The official page states no maximum age"
+      ],
+      "special": [
+        "You must name a preferred supervisor in the application, and NTU strongly recommends contacting a professor before applying; IGP needs a main/co-supervisor from different Schools",
+        "A short video essay is required (up to 3 minutes for IGP) for programmes in the College of Engineering / College of Science / IGP; those who submit a video are considered first",
+        "A research proposal is required; the official page sets no publication requirement (an abstract can be submitted if you have one)",
+        "Selection is holistic: academic record, research/work experience, proposal and more; no bond requirement in the NTU Research Scholarship / NPGS / PGA",
+        "International students receiving a scholarship must do a Graduate Assistantship (teaching or lab support)",
+        "The NPGS and PGA scholarships are nomination only and involve an interview"
+      ],
+      "docs": [
+        "Passport copy",
+        "Degree certificate and official transcript (stating the grading system and honours) with English translation",
+        "2 referee reports (referees must use an institutional email, not Gmail etc.; they have 14 working days to submit the report)",
+        "Personal statement, CV, research proposal",
+        "Abstract of research work (if any) and TOEFL/IELTS/GRE results",
+        "Video essay (for the College of Engineering)"
+      ],
+      "deadlines": [
+        {"label": "Aug 2027 intake (Semester 1)", "date": "2027-01-31", "note": "Portal opens 1 Oct 2026; NPGS (nomination) closes during 1 Nov–31 Dec 2026; IGP advises applying at least 4 months ahead"},
+        {"label": "Jan 2027 intake (Semester 2)", "date": "2026-07-31", "note": "Closed; portal opened 1 Jun"}
+      ],
+      "fees": "Application fee S$50 per application (non-refundable). Lab-based PhD tuition AY2026-27 per year (including GST): unsubsidised S$48,370; international students doing a 3-year Service Obligation / in the Graduate Assistantship Programme S$23,250 (the table in the PDF states this for the MOE PGR scholarship). Holders of a Research Scholarship/NPGS/PGA/Yunqi get a tuition waiver and a monthly stipend (see the scholarships section)",
+      "how": "Choose a supervisor from RRC/MAE/EEE/CCDS and email them -> prepare a video essay and research proposal -> apply online through the NTU graduate admissions portal (tick your scholarship interest in the application) with 2 referees -> most scholarships are considered with the application, with no separate form (NPGS/PGA need the School to nominate you)",
+      "src": [
+        {"title": "NTU Research Programmes Admission Guide", "url": "https://www.ntu.edu.sg/admissions/graduate/research-programmes"},
+        {"title": "NTU MAE PhD", "url": "https://www.ntu.edu.sg/mae/admissions/programmes/graduate-programmes/detail/mae-phd"},
+        {"title": "NTU EEE PhD", "url": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/eee-doctor-of-philosophy-(ph.d)-programme"},
+        {"title": "NTU IGP How To Apply", "url": "https://ntu.edu.sg/graduate-college/admissions/programme/interdisciplinary-graduate-programme/how-to-apply"},
+        {"title": "NTU Research tuition fees AY2026-27", "url": "https://www.ntu.edu.sg/media/docs/nielibraries/gpl-documents/graduate-tuition-fees/graduate-fees-ay2026-2027/research-fees-ay2026_new-intakes6ce372fe6bb84ca8beb4c56431ea033a.pdf?sfvrsn=c25b3e6c_3"}
+      ]
+    },
+    "intern": {
+      "programmes": "Visiting Research Student (Non-Graduating Non-Exchange) in all NTU fields; EEE's Non-Graduating Research Programme (minimum 6 months); CCDS's Short-Term Internship for Non-NTU Students; Global Connect Fellowship (2 months, paid)",
+      "language": [
+        "The EEE Non-Graduating page states no minimum English score (CSC applicants must pass an English interview with a professor)",
+        "The Global Connect Fellowship page states no English criterion"
+      ],
+      "academic": [
+        "Must be a PhD/Master's student at a reputable university and remain enrolled throughout the research period; the research project must be part of the degree requirements and approved by the home university",
+        "EEE expects a good academic record and publications; the home supervisor must agree",
+        "Global Connect Fellowship: bachelor's or master's (by research) students graduating in 2027 or 2028 (2027 round), preferably STEM and interested in a PhD at NTU"
+      ],
+      "special": [
+        "You must first find an NTU professor who agrees to host you (through a hosting form that the professor sends to the research office)",
+        "The Student's Pass does not allow work or receiving a salary/allowance; there is no on-campus housing",
+        "NTU gives no funding for visiting research students/CCDS internships; the Global Connect Fellowship gives S$5,000 + free accommodation",
+        "Full-time work, at least 40 hours/week (Visiting Research Student)"
+      ],
+      "docs": [
+        "Official transcript in English, copy of the passport page, white-background photo (CCDS)",
+        "Endorsement form from the home university",
+        "Hosting form from the NTU professor (EEE)"
+      ],
+      "deadlines": [
+        {"label": "Global Connect Fellowship, Jul–Aug 2027 round", "date": "2027-02-15", "note": "Applications 15 Jan – 15 Feb 2027; results announced at the end of May 2027"},
+        {"label": "CCDS short-term internship", "date": "", "note": "Apply at least 3 months before the start"},
+        {"label": "EEE Non-Graduating Research", "date": "", "note": "Can start 3 months after the professor submits the hosting form"}
+      ],
+      "fees": "Visiting Research Student: registration S$153 (one-off), lab-based research fee S$2,292 per 6 months (non-lab S$1,885), miscellaneous fees per semester, Student's Pass fee S$45+S$60 (including 9% GST per the page). EEE Non-Graduating: S$151 + research fee S$2,271 (1 semester) or S$4,542 (2 semesters). The Global Connect Fellowship charges no fees and pays S$5,000",
+      "how": "Find a professor in the matching field on the faculty directory/RRC page and email them with a CV and plan -> have the professor submit the hosting form -> apply through the NTU portal (visiting research / non-exchange) with the endorsement form from the home university. For the 2-month scholarship, apply for the GCF during 15 Jan–15 Feb",
+      "src": [
+        {"title": "NTU Visiting Research Students (Non-Graduating Non-Exchange)", "url": "https://www.ntu.edu.sg/education/student-exchanges/visiting---research-opportunities"},
+        {"title": "NTU EEE Non-Graduating Research Programme", "url": "https://ntu.edu.sg/eee/admissions/programmes/graduate-programmes/non-graduating-research-programme"},
+        {"title": "NTU CCDS Short-Term Internship for Non-NTU Students", "url": "https://ntu.edu.sg/computing/admissions/undergraduate-programmes/short-term-internship-for-overseas-undergraduates"},
+        {"title": "NTU Global Connect Fellowship", "url": "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship"},
+        {"title": "NTU Global Connect Fellowship programme details", "url": "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship/programme-details"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "Presidential Postdoctoral Fellowship (PPF, the current round is the Wallenberg-NTU PPF); NTU AI-for-X Postdoctoral Fellowship; Lee Kuan Yew Postdoctoral Fellowship (LKYPDF); Research Assistant Professorship; Research Fellow positions in labs",
+      "language": ["The official page states no language score (work is in English)"],
+      "academic": [
+        "PPF: PhD within 5 years; excellence and readiness for independent research; no nationality restriction ('from Singapore and around the world')",
+        "AI-for-X: a STEM PhD awarded in 2023 or later; an NTU faculty member must be the Project Mentor; start work by 31 Mar 2027",
+        "LKYPDF: a recent PhD, or at most 1 previous postdoc; no nationality stated"
+      ],
+      "special": [
+        "PPF: salary up to S$80,000 per year + research grant up to S$100,000 per year; 1 year at NTU and another 1 year at the WASP group in Sweden (Wallenberg-NTU); housing grant and relocation allowance",
+        "AI-for-X: research grant S$250,000, up to 4 years, salary figure not stated",
+        "LKYPDF: grant up to S$180,000, 3 years, 'attractive remuneration' with no figure",
+        "No bond stated for these 3 awards; the official pages set no minimum number of publications, but your top-3 publications must be submitted"
+      ],
+      "docs": [
+        "Cover letter, CV with a full publication list",
+        "PhD transcript or certificate in English",
+        "Research proposal of up to 2 pages (using the template)",
+        "2 referees (one must be the PhD advisor)",
+        "3 publications (PDF) and a support letter from the mentor (AI-for-X)"
+      ],
+      "deadlines": [
+        {"label": "Wallenberg-NTU Presidential Postdoctoral Fellowship 2027", "date": "2026-12-31", "note": "Referee report due 7 Jan 2027"},
+        {"label": "NTU AI-for-X Postdoctoral Fellowship 2026 cycle", "date": "2026-10-30", "note": "Closed; next round awaiting announcement"},
+        {"label": "Lee Kuan Yew Postdoctoral Fellowship", "date": "2026-02-06", "note": "The round of 25 Nov 2025 – 6 Feb 2026 is closed"}
+      ],
+      "fees": "No application fee (not stated on the page); the positions are fully salaried",
+      "how": "Apply online through the NTU Online Application Portal with the documents above; contact email ntuppf@ntu.edu.sg (PPF) or FA-RSO@ntu.edu.sg (AI-for-X). Applicants should contact a mentor/professor at NTU first (required for AI-for-X)",
+      "src": [
+        {"title": "NTU Presidential Postdoctoral Fellowship (PPF)", "url": "https://www.ntu.edu.sg/research/research-careers/presidential-postdoctoral-fellowship-(ppf)"},
+        {"title": "NTU AI-for-X Postdoctoral Fellowship", "url": "https://www.ntu.edu.sg/research/research-careers/ntu-ai-for-x-postdoctoral-fellowship"},
+        {"title": "NTU Lee Kuan Yew Postdoctoral Fellowship", "url": "https://www.ntu.edu.sg/research/research-careers/lee-kuan-yew-postdoctoral-fellowship-%28lkypdf%29"},
+        {"title": "NTU research careers (Fellowships & Awards)", "url": "https://www.ntu.edu.sg/research/research-careers"}
+      ]
+    },
+    "job": {
+      "programmes": "Research Fellow / Research Associate / Research Engineer positions in NTU labs and centres (e.g. RRC, ARC, MAE, EEE, CCDS)",
+      "language": ["Work is in English; the official page states no score"],
+      "academic": ["Criteria depend on each job posting (the Research Careers page does not state them)"],
+      "special": ["NTU's Research Careers page has no details on how to apply for RF/RA/RE positions; contact the F&A office (Dir-FA-RSO@ntu.edu.sg) or use the NTU Careers portal"],
+      "docs": ["As per each job posting"],
+      "deadlines": [],
+      "fees": "Not found on the web",
+      "how": "See postings on NTU Careers or ask the lab directly; international staff need an Employment Pass (the conditions were not checked this round)",
+      "src": [
+        {"title": "NTU research careers", "url": "https://www.ntu.edu.sg/research/research-careers"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "NTU Research Scholarship (RSS)",
+      "levels": ["ms", "phd"],
+      "amount": "From Jan 2026: international PhD students S$3,000/month, Master's S$2,900/month (Singapore citizens S$3,800; PR PhD S$3,400 / Master's S$3,000); after passing the Qualifying Exam/Confirmation you may get up to S$500/month more",
+      "covers": "Full-year tuition + monthly stipend; first award is 1 year, renewed according to progress, up to 2 years (Master's) or 4 years (PhD)",
+      "eligibility": "Full-time applicants to a graduate research programme; Honours (Distinction) or equivalent; all nationalities",
+      "special": "No bond; international students must do a Graduate Assistantship (teaching/lab support); NTU may change the amount with advance notice",
+      "deadline": "",
+      "deadline_note": "No separate closing date: tick your scholarship interest in the application (following the round deadline of 31 Jan 2027 for Aug 2027)",
+      "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/rss"
+    },
+    {
+      "name": "Nanyang President's Graduate Scholarship (NPGS)",
+      "levels": ["phd"],
+      "amount": "From Jan 2026: international students S$4,300/month (SC S$5,300, PR S$4,800); overseas conference allowance up to S$5,000 per fiscal year, books S$500/year, IT S$1,500 one-off, thesis S$600",
+      "covers": "Annual tuition + monthly stipend + priority for on-campus housing; first 1 year, renewable up to 4 years",
+      "eligibility": "All nationalities; Honours (Highest Distinction) or equivalent; full-time PhD entry at NTU",
+      "special": "No bond; nomination only and an interview; must do a GAP; submit a research proposal + 2 referees",
+      "deadline": "2026-12-31",
+      "deadline_note": "AY2027–2028 main application period 1 Nov – 31 Dec 2026 (NIE 2 Nov – 30 Dec)",
+      "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs"
+    },
+    {
+      "name": "Provost Graduate Award (PGA)",
+      "levels": ["phd"],
+      "amount": "International students S$4,300/month (SC S$5,300, PR S$4,800); overseas conference allowance up to S$3,000 per fiscal year",
+      "covers": "Annual tuition + monthly stipend + conference allowance; renewable up to 4 years",
+      "eligibility": "All nationalities; Honours (Highest Distinction) or equivalent",
+      "special": "No bond; nomination only + interview; must do a GAP",
+      "deadline": "",
+      "deadline_note": "The page states no closing date; use the normal admission round (31 Jan 2027 for Aug 2027)",
+      "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/pga"
+    },
+    {
+      "name": "Yunqi PhD Scholarship in Science and Technology",
+      "levels": ["phd"],
+      "amount": "International students S$3,000/month before the QE and S$3,500 after the QE (SC S$3,800/4,300; PR S$3,400/3,900)",
+      "covers": "Tuition (figure is on a separate page) + monthly stipend; first 1 year, renewed each semester, up to 4 years",
+      "eligibility": "All nationalities; full-time PhD at NTU in Science and Technology; meet the normal PhD admission criteria",
+      "special": "Must not work or hold other awards without approval; there is an interview; no bond stated",
+      "deadline": "",
+      "deadline_note": "The page states no closing date; apply through the NTU portal and tick the Scholarship box",
+      "url": "https://www.ntu.edu.sg/graduate-college/admissions/scholarships/yunqi-phd-scholarship-in-science-and-technology"
+    },
+    {
+      "name": "Wilmar PhD Scholarship (Food Research / AI in food and agri-tech)",
+      "levels": ["phd"],
+      "amount": "International students S$3,000/month before the QE and S$3,500 after the QE",
+      "covers": "Monthly stipend; tuition links to another page",
+      "eligibility": "All nationalities; full-time PhD at NTU in Food Research (AI in food/nutrition/agriculture)",
+      "special": "Not a robotics field (AI-food projects only); no other awards allowed; no bond stated",
+      "deadline": "",
+      "deadline_note": "The page states no closing date",
+      "url": "https://www.ntu.edu.sg/graduate-college/admissions/scholarships/wilmar-phd-scholarship"
+    },
+    {
+      "name": "NTU Interdisciplinary Graduate Programme (IGP) + Research Scholarship",
+      "levels": ["phd"],
+      "amount": "An NTU Research Scholarship allocated by the School at application (see the rates under the NTU Research Scholarship entry); some projects have specific awards (e.g. DTC in energy)",
+      "covers": "4-year full-time PhD; tuition + monthly stipend according to the award received",
+      "eligibility": "Meet NTU's PhD criteria; a video essay of up to 3 minutes is required; apply at least 4 months ahead",
+      "special": "Needs a main/co-supervisor from different Schools; awards may be limited in number; the main IGP page gives no award details",
+      "deadline": "2027-01-31",
+      "deadline_note": "Aug 2027 intake; Jan intake 31 Jul",
+      "url": "https://ntu.edu.sg/graduate-college/admissions/programme/interdisciplinary-graduate-programme/how-to-apply"
+    },
+    {
+      "name": "AI Singapore (AISG) PhD Fellowship",
+      "levels": ["phd"],
+      "amount": "Up to S$6,700/month (per the AISG page); search results from the NUSGS page state S$6,300 for international students (unconfirmed); conference allowance up to S$8,000",
+      "covers": "Monthly stipend + full tuition + other allowances; up to 4 years at NUS/NTU/SMU/SUTD",
+      "eligibility": "No nationality restriction (ASEAN citizens are encouraged); full-time PhD in fundamental AI research; or PhD year 1–2",
+      "special": "The university must nominate you (no direct application); you must publish at top AI venues set by AISG; the page states no bond",
+      "deadline": "2026-10-22",
+      "deadline_note": "Jan 2027 round: the AISG Nomination Portal closed 22 Oct 2026 (closed); NTU accepted Jan 2027 applications until 31 Jul 2026; the Aug 2027 round awaits announcement",
+      "url": "https://aisingapore.org/research/phd-fellowship/"
+    },
+    {
+      "name": "Singapore International Graduate Award (SINGA)",
+      "levels": ["phd"],
+      "amount": "The official page could not be opened (404): search results/brochures report differently: S$2,200→S$2,700 after passing the QE, or S$2,700→S$3,200; check with singa_enquiries@hq.a-star.edu.sg before relying on it",
+      "covers": "4-year PhD at A*STAR/NTU/NUS/SMU/SUTD; full tuition + stipend + airfare (per search results)",
+      "eligibility": "International students who are not Singapore citizens/PR, in science & engineering; a bachelor's or master's with good honours",
+      "special": "Search results say there is no bond; apply through A*STAR's SINGA portal (no need to apply again through the university portal unless asked); the current status on the A*STAR site cannot be confirmed (not on the new Scholarships page)",
+      "deadline": "",
+      "deadline_note": "Search results: 1 Dec for the Aug round (the official page states 1 Dec 2025 for Aug 2026) and 1 Jun for the Jan round; the Aug 2027 round is not yet confirmed from the official page",
+      "url": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa"
+    },
+    {
+      "name": "A*STAR Graduate Scholarship (AGS) at NTU",
+      "levels": ["phd"],
+      "amount": "International students: STEM S$3,600/month; Specialised (Semiconductor/Quantum/Computing) S$5,000/month (SC S$4,500/S$6,200; PR S$4,100/S$5,600)",
+      "covers": "Full tuition + stipend + allowances for books/computer/conferences/thesis + overseas attachment of up to 12 months; up to 4 years",
+      "eligibility": "Second-Class (Upper) Honours or above in a relevant field; must be admitted to a PhD at a Singapore autonomous university; the page says international applicants must have graduated or be about to graduate with a bachelor's/master's from a Singapore autonomous university",
+      "special": "Non-citizens/PR must work for a company in Singapore for 3 years after graduating; must have both an A*STAR supervisor and an NTU professor; at least 2 interview rounds; decision takes about 5 months",
+      "deadline": "",
+      "deadline_note": "Cycle 1 closes 1 Feb (another listing page says 15 Feb) and Cycle 2 closes 10 Aug; the official pages have inconsistent dates, check again",
+      "url": "https://www.a-star.edu.sg/scholarships/home/scholarships/ags--scholarship"
+    },
+    {
+      "name": "EDB Industrial Postgraduate Programme (EDB-IPP) at NTU",
+      "levels": ["phd"],
+      "amount": "Salary S$4,000/month (fixed), up to S$192,000 in total per PhD/EngD or S$96,000 per MbR; applicants must have a company base salary of at least S$4,500",
+      "covers": "Full tuition + salary + employer CPF; PhD/EngD up to 5 years, MbR 3 years",
+      "eligibility": "Only Singapore citizens or PR who are employees of the grant-receiving company and matriculate by 31 Jan 2027 (Thai citizens are not eligible)",
+      "special": "Not available to Thai citizens; no other awards at the same time; a support letter from the company is needed",
+      "deadline": "2027-01-31",
+      "deadline_note": "Must matriculate by 31 Jan 2027",
+      "url": "https://www.ntu.edu.sg/graduate-college/admissions/programme/industrial-postgraduate-programme-(ipp)"
+    },
+    {
+      "name": "Nanyang-DSO Graduate Programme (NDGP)",
+      "levels": ["phd"],
+      "amount": "S$4,000/month + top-up S$2,000 + CPF; S$5,000 for books/thesis/IT; conference allowance in/outside the country",
+      "covers": "Tuition for 4 academic years (AY2027–2030); overseas attachment of up to 12 months",
+      "eligibility": "Singapore citizens only; Honours (Distinction) or above; interest in defence research",
+      "special": "Not open to Thai citizens; no bond per the page",
+      "deadline": "",
+      "deadline_note": "Aug 2027/Jan 2028 round applications 1–30 Sep 2026 (closed) by email to TL-HR@ntu.edu.sg",
+      "url": "https://www.ntu.edu.sg/temasek-labs/work-with-us/scholarships"
+    },
+    {
+      "name": "MAE Graduate Scholarship (MSc coursework, Robotics & Intelligent Systems)",
+      "levels": ["ms"],
+      "amount": "Tuition reduction of 100% (full) or 50% (partial) at the committee's discretion, excluding miscellaneous fees",
+      "covers": "Part or all of the MSc coursework tuition (S$56,682.18 AY2026-27); does not reduce the application fee or deposit",
+      "eligibility": "MAE MSc applicants; academic record, work experience and awards are considered; there may be an interview",
+      "special": "You must keep a CGPA ≥ 3.50 every semester; no bond stated; submit a separate form by email",
+      "deadline": "2027-03-31",
+      "deadline_note": "Aug 2027 round; send the form to mae-mscadmissions@ntu.edu.sg",
+      "url": "https://www.ntu.edu.sg/cee/admissions/graduate/detail/master-of-science-(robotics-and-intelligent-systems)"
+    },
+    {
+      "name": "MOE Tuition Grant + Service Obligation (subsidised tuition for international research students)",
+      "levels": ["phd", "ms"],
+      "amount": "Lab-based PhD tuition AY2026-27 for international students doing a Service Obligation S$23,250/year (compared with S$48,370 unsubsidised)",
+      "covers": "Subsidised tuition throughout the programme's maximum candidature",
+      "eligibility": "International students in a research degree who choose the subsidised rate; those who have previously received an MOE subsidy for a degree at the same or a lower level are not eligible; NTU will open it when MOE approves and there is industry demand",
+      "special": "You must work for a company in Singapore for 3 years after graduating (Service Obligation); 2 sureties aged 21 to under 65; not open to coursework; those with a full scholarship (RSS etc.) do not need it",
+      "deadline": "",
+      "deadline_note": "State your wish in the application/at pre-matriculation; the contract signing date is not yet announced (Jan 2027 intake)",
+      "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/service-obligation"
+    },
+    {
+      "name": "Global Connect Fellowship (GCF)",
+      "levels": ["intern"],
+      "amount": "S$5,000 for 2 months (1 Jul – 31 Aug 2027)",
+      "covers": "Free accommodation (Yunnan Garden campus) + allowance",
+      "eligibility": "Final-year bachelor's or master's (by research) students graduating in 2027 or 2028, preferably STEM; interested in research and a PhD at NTU; good GPA",
+      "special": "The graduation-year requirement of 2027/2028 may not cover master's students graduating in 2029; check the next round; no bond stated",
+      "deadline": "2027-02-15",
+      "deadline_note": "Jul–Aug 2027 round applications 15 Jan – 15 Feb 2027; results announced at the end of May",
+      "url": "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship/programme-details"
+    },
+    {
+      "name": "Presidential Postdoctoral Fellowship (PPF) / Wallenberg-NTU PPF",
+      "levels": ["postdoc"],
+      "amount": "Salary up to S$80,000/year + research grant up to S$100,000/year + relocation allowance and housing grant",
+      "covers": "Wallenberg-NTU round: 1 year at NTU + 1 year at the WASP group in Sweden; 5 positions in AI/ML/big data/software-security/mobility & autonomy",
+      "eligibility": "PhD within 5 years; no nationality restriction; start work by 31 Dec 2027",
+      "special": "2 referees required (one a PhD supervisor); no bond stated",
+      "deadline": "2026-12-31",
+      "deadline_note": "2027 round; referee report 7 Jan 2027",
+      "url": "https://www.ntu.edu.sg/research/research-careers/presidential-postdoctoral-fellowship-(ppf)"
+    },
+    {
+      "name": "NTU AI-for-X Postdoctoral Fellowship (AI4X-PDF)",
+      "levels": ["postdoc"],
+      "amount": "Research grant S$250,000; 'competitive' salary with no figure stated",
+      "covers": "Up to 4 years; AI platform/computing; Project Mentor + AI Mentor; co-funded with the NRF Postdoctoral Award",
+      "eligibility": "STEM PhD awarded in 2023 or later; proposals that use AI to solve scientific problems; an NTU faculty member as mentor; start work by 31 Mar 2027; no nationality stated",
+      "special": "No bond stated",
+      "deadline": "2026-10-30",
+      "deadline_note": "2026 round (closed); next round awaiting announcement",
+      "url": "https://www.ntu.edu.sg/research/research-careers/ntu-ai-for-x-postdoctoral-fellowship"
+    },
+    {
+      "name": "Lee Kuan Yew Postdoctoral Fellowship (LKYPDF)",
+      "levels": ["postdoc"],
+      "amount": "'attractive remuneration' with no figure stated + research grant up to S$180,000",
+      "covers": "3 years",
+      "eligibility": "Recent PhD graduates or those with at most 1 previous postdoc position from a reputable university; no nationality stated",
+      "special": "No bond stated",
+      "deadline": "2026-02-06",
+      "deadline_note": "Round of 25 Nov 2025 – 6 Feb 2026 (closed)",
+      "url": "https://www.ntu.edu.sg/research/research-careers/lee-kuan-yew-postdoctoral-fellowship-%28lkypdf%29"
+    },
+    {
+      "name": "NTU ASEAN Undergraduate Scholarship",
+      "levels": ["ug"],
+      "amount": "Fully subsidised tuition after deducting the Tuition Grant + living allowance S$5,800/year + accommodation S$3,000/year + one-off computer allowance S$1,750",
+      "covers": "The whole regular full-time bachelor's programme",
+      "eligibility": "Citizens of ASEAN countries (Thailand included) who are not Singapore citizens or PR; outstanding results in A-Level/Polytechnic/IB/Year 12; activities + leadership",
+      "special": "No bond apart from the 3 years of the Tuition Grant; early termination requires repayment; not relevant to Beam, who already holds a bachelor's (reference only)",
+      "deadline": "",
+      "deadline_note": "Uses the bachelor's admission period; interviews Mar–May",
+      "url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/asean-undergraduate-scholarship"
+    }
+  ],
+  "unverified": [
+    "PhD tuition specific to MAE/EEE (read only from NTU's combined PDF table; the column order is unclear, check again)",
+    "Minimum IELTS/TOEFL scores for the MAE PhD and CCDS PhD (the pages give no figures); only EEE states 6.5/100",
+    "Minimum CGPA: the College of Engineering page that could be read says 4.0/5.0 but search results from another page say 3.5/5.0",
+    "SINGA: every a-star.edu.sg official page URL returned 404 this round; the stipend figures come from search results/brochures and conflict; it is not confirmed that the Aug 2027 round is still open",
+    "MSc in Artificial Intelligence (CCDS) tuition/language criteria/closing date; the MComp in Applied AI S$68,016 comes from search results",
+    "NTU scholarships listed on the scholarships page but whose details were not read: INSTEP LPDP-NTU, LPDP-NTU Graduate Scholarship (Indonesia), Hermes-Epitek (Singapore citizens only, Master by research S$3,500), VinGroup (Vietnamese only; has a bond), Lee Kuan Yew Scholarship/PSC Masters (Singapore civil service), NTU-MOET Project 89 (Vietnam, business), APEC/Ngee Ann/NIE etc. - no ASEAN or Thailand-specific graduate scholarship that could be used was found",
+    "No graduate scholarship for coursework master's for international students on the MSc Robotics (other than the MAE Graduate Scholarship) found",
+    "No Commonwealth/Lien Ying Chow/Lee Kong Chian scholarship for Thai students found on NTU's official pages",
+    "No publication/age requirements for the PhD found on the official pages (except the MARS Lab, which states its own in the labs file)",
+    "Route to permanent positions (RF/RA/RE) and salaries: the Research Careers page has no details",
+    "NTU Research Scholarship/NPGS/PGA: the exact closing date of the Aug 2027 round for PGA and Yunqi is not stated",
+    "IGP: the public page states no language score/award directly; the DTC research scholarship belongs to the energy programme only (not read)"
+  ]
+}

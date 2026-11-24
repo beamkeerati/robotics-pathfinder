@@ -1,0 +1,39 @@
+{
+  "inst": "sii",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "ผู้สมัครและผู้ได้รับคัดเลือกของ Shanghai Innovation Institute (SII) รวมจากกิจกรรมคัดเลือกค่าย 5 ครั้ง ใน 45 สาขา (ไม่แยก PhD/ปริญญาโท และไม่ระบุรุ่น)",
+      "value": "ผู้สมัครมากกว่า 3,300 คน · ได้รับคัดเลือกมากกว่า 800 คน (ค่ายคัดเลือก 5 ครั้ง)",
+      "year": "2025",
+      "official": false,
+      "note": "China Daily รายงาน ก.ย. 2025 อ้างข้อมูลของสถาบัน; ไม่ระบุสัดส่วนนักศึกษาต่างชาติ",
+      "src": {
+        "title": "China Daily — Shanghai Innovation Institute first anniversary (15 Sep 2025)",
+        "url": "https://www.chinadaily.com.cn/a/202509/15/WS68c7d679a3108622abca0dad_2.html"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "จำนวนผู้ให้คำปรึกษา (mentor) ของ SII",
+      "value": "อาจารย์ประจำ 81 คน · อาจารย์พิเศษมากกว่า 130 คน · mentor จากอุตสาหกรรมมากกว่า 120 คน",
+      "year": "2025",
+      "official": true,
+      "note": "หน้าข่าวของรัฐบาลเซี่ยงไฮ้ (วันครบรอบ 1 ปี) ผู้เผยแพร่เป็นหน่วยงานรัฐ ไม่ใช่ SII เอง; ใช้ประเมินขนาดรุ่นเท่านั้น",
+      "src": {
+        "title": "Shanghai Innovation Institute marks first anniversary with AI innovations",
+        "url": "https://english.shanghai.gov.cn/en-IndustrialInnovation-Scitechcenter/20250916/4d6fd38abb7a4ebeaadda4aeac20da8b.html"
+      }
+    }
+  ],
+  "signals": [
+    "SII คัดเลือกผ่านค่ายฝึกเข้มข้นและแฮกกาธอน ไม่ได้ใช้คะแนนวิชาการเป็นหลัก (ตามรายงานสื่อ)"
+  ],
+  "read": "ประเมินว่า SII ให้ความสำคัญกับความสามารถจริง ซึ่งเหมาะกับคนที่มีงานหุ่นยนต์ขา/RL แต่ไม่พบว่าเปิดรับนักศึกษาต่างชาติในรูปแบบเดียวกันหรือไม่",
+  "unverified": [
+    "จำนวนรับแยก PhD/ปริญญาโท และโควตาต่างชาติ",
+    "ขนาดรุ่นเมื่อเปิดรับครั้งแรก",
+    "จำนวนผู้เข้าค่ายคัดเลือกแต่ละครั้ง"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "inst": "dfki",
+  "directory": {
+    "title": "DFKI Robotics Innovation Center (RIC) — Research teams และ Facilities",
+    "url": "https://robotik.dfki-bremen.de/en/startpage.html"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "mc",
+      "name": "Mechanics & Control Team (+ Underactuated Lab / RealAIGym)",
+      "pi": "Dennis Mronga",
+      "dept": "DFKI Robotics Innovation Center (RIC), Bremen",
+      "url": "https://robotik.dfki-bremen.de/en/research/teams/mechanics-control",
+      "fields": [
+        "legged",
+        "humanoid",
+        "rl",
+        "control"
+      ],
+      "fit": "high",
+      "focus": "สร้างหุ่นยนต์ไดนามิกที่คล่องแคล่วและทนทาน: model-predictive และ whole-body control สำหรับ quadruped/humanoid, RL (RealAIGym 'AI Olympics' บน underactuated double pendulum, IROS 2024), optimal control, adaptive control (ประมาณมวล/CoM ของ quadruped ที่แบกน้ำหนัก, IROS 2025), co-design ของโครงสร้างกับ controller; ใช้ Unitree Go2 (ทดสอบภาคสนามที่ Vulcano อิตาลี) และ Underactuated Lab",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "RIC เรียกตัวเองว่ามี international character; งานตีพิมพ์เป็นอังกฤษ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้านี้ไม่มีตำแหน่งว่าง; หน้า Job Offers บอกว่าผู้มีคุณสมบัติโดดเด่นส่งใบสมัครมาได้แม้ไม่มีประกาศ (ric-bewerbung@dfki.de); เรื่องเอกติดต่อ ric-sek@dfki.de; ประกาศบน Job Offers (ล่าสุดที่เห็น 2026-11-19) ไม่มีตำแหน่ง researcher",
+      "levels": [
+        "intern",
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "RealAIGym AI Olympics (IROS 2024; IEEE RAM)",
+        "Adaptive control quadruped mass/CoM identification (IROS 2025)",
+        "QP solver benchmark for legged control (ICRA 2025)"
+      ],
+      "src": [
+        {
+          "title": "Mechanics & Control team",
+          "url": "https://robotik.dfki-bremen.de/en/research/teams/mechanics-control"
+        },
+        {
+          "title": "RIC start page",
+          "url": "https://robotik.dfki-bremen.de/en/startpage.html"
+        },
+        {
+          "title": "RIC Job offers",
+          "url": "https://robotik.dfki-bremen.de/en/about-us/career/job-offers"
+        }
+      ],
+      "unverified": [
+        "จำนวนและรายชื่อสมาชิก",
+        "บทบาทของ Shivesh Kumar (ปรากฏเป็นผู้เขียน/เครดิต; หัวหน้า Underactuated Lab ไม่ได้ระบุบนหน้า)",
+        "alumni",
+        "ว่ามีงาน RL locomotion บน quadruped ของทีมจริงหรือไม่ (หน้าระบุ RL บน double pendulum)"
+      ]
+    },
+    {
+      "id": "rh5",
+      "name": "RH5 humanoid (VeryHuman project)",
+      "pi": "",
+      "dept": "DFKI RIC, Bremen",
+      "url": "https://robotik.dfki-bremen.de/en/research/robot-systems/rh5",
+      "fields": [
+        "humanoid",
+        "legged",
+        "control",
+        "planning"
+      ],
+      "fit": "medium",
+      "focus": "humanoid RH5 สูง 2 ม. หนัก 62 กก. สถาปัตยกรรม serial-parallel hybrid ความเร็วสูงสุด 0.5 ม./วินาที สำหรับภารกิจระยะยาวในสิ่งแวดล้อมของมนุษย์ (เช่นสถานีบนดวงจันทร์); งานวิจัย: whole-body trajectory optimization ด้วย differential dynamic programming (DDP), เดินแบบ contact-stability DDP, teleoperation ด้วย exoskeleton+VR; หน้าระบุว่า 'ระบบนี้ไม่ได้ใช้งานจริงแล้ว'; โครงการ VeryHuman (2020–2024) เรียนรู้/ตรวจสอบพฤติกรรม humanoid; หน้าไม่ระบุ RL",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่ระบุทีมผู้ดูแล (ผู้ติดต่อคือ Communications & Media); ใช้ช่องทางสมัครของ RIC",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "RH5 whole-body trajectory optimization with DDP",
+        "VeryHuman (06.2020–05.2024)"
+      ],
+      "src": [
+        {
+          "title": "RH5 humanoid",
+          "url": "https://robotik.dfki-bremen.de/en/research/robot-systems/rh5"
+        }
+      ],
+      "unverified": [
+        "ทีมที่ดูแล RH5 ปัจจุบัน",
+        "สมาชิก",
+        "alumni"
+      ]
+    },
+    {
+      "id": "ric",
+      "name": "Robotics Innovation Center (RIC) & University of Bremen Robotics Group",
+      "pi": "Frank Kirchner",
+      "dept": "DFKI Bremen / University of Bremen Faculty 3 (Mathematics and Computer Science)",
+      "url": "https://robotik.dfki-bremen.de/en/startpage.html",
+      "fields": [
+        "field",
+        "other",
+        "manipulation",
+        "legged"
+      ],
+      "fit": "low",
+      "focus": "ศูนย์หุ่นยนต์เคลื่อนที่บก/ทะเล/อากาศ/อวกาศ แปดทีม (Mechanics & Control, Interaction & Learning, Quantum Computing, Maritime, Space, Terrestrial, Intelligent HealthCare Systems, Software Backbone); มี Locomotion Lab, Underactuated Lab และ exoskeleton (LEEDD, ExoAssist); ทำงานใกล้ชิดกับ Robotics Group ของ University of Bremen (ก่อตั้ง 2002)",
+      "members": "RIC มีพนักงานมากกว่า 100 คน + นักศึกษาช่วยงานมากกว่า 100 คน (หน้า Information for Applicants); Robotics Group ของ Uni Bremen ราว 17 คน + 8 นักศึกษาช่วยงาน",
+      "members_n": 100,
+      "intl": "ระบุว่าเป็นแผนกวิจัยที่มี 'international character'; ประกาศงานบางส่วนเป็นเยอรมัน",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้า Career มีหัวข้อ Job Offers, Doctoral Studies, Undergraduate Thesis; Doctoral Studies: หัวข้อวิทยานิพนธ์ทำร่วมกับ DFKI ผ่านทุน/แหล่งทุนอื่น ติดต่อ ric-sek@dfki.de (ยังไม่มี topic offers ลงไว้); ใบสมัครทั่วไป ric-bewerbung@dfki.de; มี M.Sc. thesis เรื่อง dynamic legged locomotion ด้วย multi-modal models + optimal control ลงไว้บนหน้าแรก",
+      "levels": [
+        "intern",
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "M.Sc. thesis offer — dynamic legged locomotion using multi-modal models and optimal control",
+        "RH5 Pedes humanoid assistance robot"
+      ],
+      "src": [
+        {
+          "title": "RIC start page",
+          "url": "https://robotik.dfki-bremen.de/en/startpage.html"
+        },
+        {
+          "title": "Working at the RIC — information for applicants",
+          "url": "https://robotik.dfki-bremen.de/en/about-us/career/information-for-applicants"
+        },
+        {
+          "title": "Doctoral studies at RIC",
+          "url": "https://robotik.dfki-bremen.de/en/about-us/career/doctoral-studies"
+        },
+        {
+          "title": "University of Bremen Robotics Group",
+          "url": "https://robotik.dfki-bremen.de/en/about-us/university-of-bremen-robotics-group"
+        }
+      ],
+      "unverified": [
+        "ตัวเลขพนักงานเฉพาะสาย locomotion",
+        "alumni",
+        "ทีม Interaction & Learning (ไม่ได้เปิด)",
+        "งาน legged อื่นนอก Mechanics & Control (ทีม Terrestrial เป็น mobile manipulation ไม่ใช่ legged)"
+      ]
+    }
+  ],
+  "funding": [
+    "ไม่พบหน้าที่ระบุ pay scale ของ DFKI RIC (DFKI เป็น GmbH ไม่ใช่มหาวิทยาลัย — จึงไม่ยืนยันว่าใช้ TV-L E13); หน้า Doctoral Studies บอกว่าวิทยานิพนธ์ทำด้วย 'scholarships or other funding'",
+    "หน้า Information for Applicants ไม่ระบุเงินเดือน ภาษา หรือเส้นทางเอกผ่าน University of Bremen"
+  ],
+  "funding_src": [
+    {
+      "title": "Doctoral studies at RIC",
+      "url": "https://robotik.dfki-bremen.de/en/about-us/career/doctoral-studies"
+    },
+    {
+      "title": "Information for applicants",
+      "url": "https://robotik.dfki-bremen.de/en/about-us/career/information-for-applicants"
+    }
+  ],
+  "notes": "RIC เป็นแผนกของ DFKI GmbH ไม่ใช่มหาวิทยาลัย — ปริญญาเอกต้องลงทะเบียนผ่านมหาวิทยาลัย (ปกติ University of Bremen ที่ Kirchner หัวหน้ากลุ่ม) แต่หน้าที่อ่านไม่อธิบายขั้นตอน; ประกาศงานบนเว็บ RIC เป็นภาษาเยอรมันเป็นส่วนใหญ่ จึงควรส่งใบสมัครเป็นอังกฤษและถามภาษาทำงานล่วงหน้า"
+}

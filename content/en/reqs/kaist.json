@@ -1,0 +1,261 @@
+{
+  "inst": "kaist",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Master's and integrated Master's-PhD at Daejeon: Robotics Program (Robotics, AI, Machine Learning, Unmanned System, Smart Future Mobility), Mechanical Engineering, Electrical Engineering, School of Computing, Aerospace Engineering (including the Space Exploration Eng. Program), etc.  Taught in English (the language of communication and teaching for international students is English).",
+      "language": [
+        "EPT is required unless you meet a waiver: TOEFL iBT 83 (taken before 21 Jan 2026) or 4.5 (taken on or after 21 Jan 2026, new scale)",
+        "IELTS Academic overall 6.5 (IELTS Online accepted, One Skill Retake not accepted)",
+        "TOEIC (L&R) 720 · TEPS 326 · ITP not accepted · TOEFL MyBest not accepted · scores must be issued before the application deadline",
+        "Waiver 1: citizen of, or bachelor's degree or higher from an institution in, one of 19 countries (Australia, Canada, Ireland, NZ, UK, USA, Malta, Jamaica, etc.) — Thailand is not on the list",
+        "Waiver 2: citizen who completed an English-medium programme in one of about 43 listed countries (India, Singapore, Philippines, Pakistan, etc.) + a medium-of-instruction certificate — Thailand is not on the list",
+        "Waiver 3: expected to complete a regular KAIST programme itself",
+        "TOPIK: the official page does not require it for the application (KLPT/TOPIK can be used as supplementary proof of ability)"
+      ],
+      "academic": [
+        "Must hold, or expect to receive, a bachelor's degree (equivalent to the Korean 4-year degree) from an accredited institution by the start date",
+        "The official page does not set a minimum GPA, age or GRE/GATE (GRE can be submitted as supplementary evidence, ETS code 4558)",
+        "Must not hold Korean nationality (dual nationals cannot apply through the international track)"
+      ],
+      "special": [
+        "Master's: you must enter up to 3 professors of interest; in general you do not need to contact a professor first, but some programmes require it (see that programme's page)",
+        "EE and School of Computing: strongly recommended to find an advisor in advance and put the name in the application if you already have one",
+        "The official page does not require publications — you can upload them as evidence of excellence (optional), only those with confirming documents",
+        "Statement of Purpose (max 5,000 bytes) + 7 short answers (max 500 bytes each); interviews only if the department contacts you",
+        "Integrated Master's-PhD: the department may admit you as a master's student instead if it judges you are not yet ready"
+      ],
+      "docs": [
+        "Identity documents + ID/passports of both parents + family status certificate (a birth certificate is acceptable)",
+        "Certified degree certificate/transcript combined into one PDF (apostille recommended from the time of application; those who receive an offer must submit the apostilled/embassy-certified original)",
+        "EPT result (or choose a waiver) · CV (no prescribed form)",
+        "2 recommendation letters from writers using an institutional/work email (submitted only through the KAIST system)",
+        "PDF files only, max 3 MB per file · no paper documents needed at application"
+      ],
+      "deadlines": [
+        { "label": "Fall 2027 round (opens 7 Jan – closes 5 Feb 2027)", "date": "2027-02-05", "note": "According to KAIST's Timeline page; opening/closing times are Korea time" },
+        { "label": "Spring 2027 round (already closed)", "date": "2026-09-01", "note": "Applications were open 18 Aug – 1 Sep 2026" }
+      ],
+      "fees": "Application fee USD 80 (non-refundable; the fee is waived only for waiver applicants from LDC countries, which Thailand is not). Tuition 9,559,000 KRW/semester (2026 table in the Fall Regular guide), but KAIST Scholarship recipients get a full waiver for 4 semesters (master's) / 10 semesters (Integrated). Living costs besides tuition average 5,350,000 KRW per 6 months (dormitory about 700,000/6 months)",
+      "how": "See the Eligibility and Timeline pages → apply online at gradapply.kaist.ac.kr (5 steps: programme/personal information → education history and recommenders → SOP → CV → pay the application fee) → tick KAIST Scholarship in the funding source field → the system emails the recommenders after payment → wait for the result/interview → those with an offer send apostilled documents",
+      "src": [
+        { "title": "KAIST International Graduate Admissions — Eligibility Requirements", "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility" },
+        { "title": "KAIST International Graduate Admissions — Timeline", "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines" },
+        { "title": "KAIST 2026 Fall Regular International Graduate Application Guide (PDF, latest version that could be opened)", "url": "https://admission.kaist.ac.kr/wz/api/board/44/2156/download/1" },
+        { "title": "KAIST Graduate Application Portal", "url": "https://gradapply.kaist.ac.kr/" }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral and integrated Master's-PhD (about 4+ years / 5 years) in the same departments as the master's: Robotics Program, Mechanical Engineering, Electrical Engineering, School of Computing, Aerospace Engineering, etc.  English.",
+      "language": [
+        "Same requirements as the master's: TOEFL iBT 83 (old) / 4.5 (new scale from 21 Jan 2026), IELTS Academic 6.5, TOEIC 720, TEPS 326",
+        "Waiver: citizen/graduate of one of the 19 native-English countries, or an English-medium programme in one of 41 listed countries (Thailand is not on the list)",
+        "No new waiver for holding a Korean master's degree: the official page does not say a degree from Korea is a reason to waive the EPT (only graduates of KAIST's own regular programme are exempt)",
+        "TOPIK: the official page does not require it for the application"
+      ],
+      "academic": [
+        "A master's degree (or higher), or expected by the start date; Integrated uses the bachelor's",
+        "The official page does not set a minimum GPA or age",
+        "Korean nationals cannot apply through this track"
+      ],
+      "special": [
+        "You must name 1 advisor from the department you apply to in the application (STEP 1) — the guide says 'strongly recommended to contact the professor before applying' (it does not say mandatory)",
+        "The official page does not require publications; you can include them as evidence of excellence (confirming documents needed), and there is an SOP of max 5,000 bytes",
+        "Integrated: do the master's first, then move up to the PhD without submitting a master's thesis; full scholarship for 10 semesters; KPS is paid from the start of the PhD stage",
+        "Those who contacted a professor in advance and have a professor willing to take them often get research funding (RA) on top of the base stipend — the amount depends on the professor/department"
+      ],
+      "docs": [
+        "Same as the master's: applicant + parents' identity, family certificate, degree/transcript (both bachelor's and master's must be included), EPT, CV, SOP",
+        "2 recommendation letters (instructor/advisor/supervisor)",
+        "Major-specific documents are uploaded in the Supporting Documents by Major field if the major requires them",
+        "Those with an offer must submit the apostilled/embassy-certified original"
+      ],
+      "deadlines": [
+        { "label": "Fall 2027 round (opens 7 Jan – closes 5 Feb 2027)", "date": "2027-02-05", "note": "For Beam, the round starting Sep 2029 is not yet announced; usual pattern: Spring applications Aug–Sep, Fall applications Jan–Feb" }
+      ],
+      "fees": "Application fee USD 80. Regular tuition 9,559,000 KRW/semester (2026) but the KAIST Scholarship waives it fully for 8 semesters for the PhD, with a monthly allowance that depends on the department/professor/research, and national health insurance. PhD students receive an allowance/stipend through the scholarship, not as salaried employees",
+      "how": "Choose a professor from the department site/KAIST Research Portal → email the professor (recommended) → apply at gradapply.kaist.ac.kr and tick KAIST Scholarship → pay USD 80 → the professor/department evaluates and may interview → receive the offer and submit apostilled documents",
+      "src": [
+        { "title": "KAIST International Graduate Admissions — Eligibility Requirements", "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility" },
+        { "title": "KAIST 2026 Fall Regular International Graduate Application Guide (PDF)", "url": "https://admission.kaist.ac.kr/wz/api/board/44/2156/download/1" },
+        { "title": "KAIST International Student Scholarship", "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship" }
+      ]
+    },
+    "intern": {
+      "programmes": "(1) Summer KAI-X Research Internship (7 weeks in summer) — but it takes only Basic Sciences, not engineering/robotics; (2) Visiting Student Researcher of the KAIST International Office — research internship in a KAIST lab as agreed with the professor.",
+      "language": [
+        "Visiting Student Researcher: TOEFL iBT 80 or equivalent (the official page does not give an equivalent IELTS score)",
+        "KAI-X: the official page does not state a language score"
+      ],
+      "academic": [
+        "KAI-X: 3rd–4th-year bachelor's or master's students of overseas universities, in Basic Sciences",
+        "Visiting Student Researcher: has studied full-time at the home university for at least 1 year and has a GPA of 3.0/4.3 or above or equivalent"
+      ],
+      "special": [
+        "Visiting Student Researcher: you need permission first from the head of the KAIST lab you want to join (contacting the lab is the first step)",
+        "KAI-X: in 2026 there were over 2,000 applicants (per the web page), so it is highly competitive; the official page does not list documents",
+        "There is an 'overseas university' condition — Beam is studying at Kookmin in Korea, so check with KAIST whether he is eligible"
+      ],
+      "docs": [
+        "Visiting Student Researcher: the lab's form, then apply online as directed by the International Relations Team",
+        "KAI-X: the official page does not list documents (an older announcement page mentions an essay, transcript, recommendation letters)"
+      ],
+      "deadlines": [
+        { "label": "KAI-X Summer 2026 (already passed): apply 19 Jan – 15 Feb 2026", "date": "2026-02-15", "note": "Programme ran 1 Jul – 13 Aug 2026; the 2027 round is not yet announced (usually Jan–Feb)" },
+        { "label": "Visiting Student Researcher", "date": "", "note": "No fixed closing date: apply at least 3 months before the internship starts" }
+      ],
+      "fees": "KAI-X: no programme fee; airfare reimbursed by region up to 1,000,000 KRW, on-campus dormitory and a living allowance of 600,000 KRW. Visiting Student Researcher: application fee USD 350 and tuition up to 1,000,000 KRW (negotiate with the professor, paid to KAIST) — no salary on the official page",
+      "how": "KAI-X: per the call for applications in early year (Jan–Feb) at kai-x.kaist.ac.kr. Visiting Student Researcher: contact the lab's professor to agree first → fill in the lab form → apply online as advised by the International Relations Team → pay USD 350",
+      "src": [
+        { "title": "Summer KAI-X Research Internship", "url": "https://kai-x.kaist.ac.kr/experience-internship" },
+        { "title": "KAIST Visiting Student Researcher Program", "url": "https://io.kaist.ac.kr/m/mobi/research_app.do" }
+      ]
+    },
+    "postdoc": {
+      "programmes": "InnoCORE Research Group postdoctoral fellowship (a MSIT programme with KAIST, GIST, DGIST, UNIST; overall target of 400 postdocs). KAIST groups announced in 2025: Hyper-scale Language Model Innovation, AI-based Intelligent Design-Manufacturing Integration, AI-Innovation Drug, AI-Transformed Aerospace. Working language is English.",
+      "language": [
+        "No required language score in the announcement that could be read (good communication skills are needed)"
+      ],
+      "academic": [
+        "PhD obtained within the last 5 years (cases beyond that may be considered individually)",
+        "Foreigners must meet E-3 visa conditions; no age or gender limit; overseas experience is an advantage, not required",
+        "The official page does not set specific publication requirements"
+      ],
+      "special": [
+        "Full-time 1-year contract, renewable each year for up to 5 years in total, employed directly by KAIST",
+        "You can apply to several centers/groups but be admitted to only one",
+        "The announcement that could be read is the 2026 round and is rolling (may close early) — rules may change before Beam finishes his PhD (around 2033+)"
+      ],
+      "docs": [
+        "Step one: submit an Expression of Interest (online form), mandatory",
+        "Those who pass the initial screening submit a CV, research statement, 2 recommendation letters",
+        "1–2 interview rounds, then document checks before hiring"
+      ],
+      "deadlines": [
+        { "label": "KAIST InnoCORE Research Centers (2026 round, rolling)", "date": "2026-06-19", "note": "The announcement says it closes 19 Jun 2026 but it may close earlier; for research in the next round see innocore-jobfair.com" }
+      ],
+      "fees": "Salary KRW 90 million per year including the institution's contribution (a KAIST report says 'more than 90 million won' plus funding from company matching/research projects); other benefits: the announcement says only '+ benefits' with no details",
+      "how": "Register/view the research groups at innocore-jobfair.com and the job fair → submit an Expression of Interest → submit CV/research statement/recommendation letters when called → 1–2 interview rounds. Contact the secretariat: innocore@kaist.ac.kr",
+      "src": [
+        { "title": "KAIST InnoCORE Research Centers Postdoctoral Researcher Recruitment 2026 (Nature Careers)", "url": "https://www.nature.com/naturecareers/job/12858423/kaist-innocore-research-centers-postdoctoral-researcher-recruitment-2026-/" },
+        { "title": "Join the 2025 InnoCORE Global Postdoctoral Fellowship (KSI KAIST)", "url": "https://ksi.kaist.ac.kr/m03_01/16" },
+        { "title": "KAIST News: InnoCORE Research Group Launched", "url": "https://news.kaist.ac.kr/newsen/html/news/?mode=V&mng_no=47970&GotoPage=1&skey=keyword&sval=Jobfair" }
+      ]
+    },
+    "ug": {
+      "programmes": "International bachelor's (admitted as first-years without a declared major, choosing a major at the end of semester 2; no per-department quota) in English.",
+      "language": [
+        "Must submit 1 EPT result: TOEFL iBT 83 (4.5 new scale from 21 Jan 2026), IELTS Academic 6.5, TOEIC 720, TEPS 326 (these figures come from the 2027 guide cited by search results — the guide file itself was not opened)"
+      ],
+      "academic": [
+        "Graduated or will graduate from high school by 28 Feb 2027 (Spring, Early only) or 31 Aug 2027 (Fall, Early/Regular)",
+        "Not a Korean national; transfers are not accepted, you must apply as a first-year; you must not hold degree-student status elsewhere when enrolling"
+      ],
+      "special": [
+        "The official page says online interviews are held only for some applicants ('Interview is NOT required for all applicants')",
+        "A recommendation letter is required (submitted through the system)"
+      ],
+      "docs": [
+        "Document details are in the Application Guidelines/Letter of Recommendation (that page's content was not read)"
+      ],
+      "deadlines": [
+        { "label": "Regular round (entering Fall 2027): apply by 14 Jan 2027 18:00", "date": "2027-01-14", "note": "The Calendar page still has 2023 headings and the table does not label columns clearly — confirm with creative.adm@kaist.ac.kr. The Early round closed 22 Oct 2026; Regular results announced 25 Mar 2027" }
+      ],
+      "fees": "Bachelor's tuition per the COA page (year not stated; page copyright 2022): 3,433,000 KRW/semester (6,866,000/year). Application fee: not stated on the official page that could be opened",
+      "how": "Apply online through the KAIST system in the Early or Regular round and tick 'KAIST scholarship' in the funding source field; admitted students get the scholarship automatically (admission and funding are decided separately)",
+      "src": [
+        { "title": "KAIST International Undergraduate — Eligibility", "url": "https://admission.kaist.ac.kr/intl-undergraduate/before/sub02" },
+        { "title": "KAIST International Undergraduate — Application Timeline", "url": "https://admission.kaist.ac.kr/intl-undergraduate/application" },
+        { "title": "KAIST International Undergraduate — Cost of Attendance", "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/coa" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "KAIST International Student Scholarship (KAIST Scholarship)",
+      "levels": ["ms", "phd"],
+      "amount": "The monthly allowance has no stated base figure (depends on the department, advisor and research involvement; if there is research work the professor may add to it)",
+      "covers": "Full tuition waiver for 4 semesters (master's) / 10 semesters (Integrated) / 8 semesters (PhD) + full national health insurance; airfare is not mentioned",
+      "eligibility": "International applicants in all departments (except the GDI-GTIP track); no separate application, tick KAIST scholarship in the funding source field",
+      "special": "Decided together with the admission result, based on achievements/potential from the application",
+      "deadline": "2027-02-05",
+      "deadline_note": "Uses the same deadline as the Fall 2027 application round",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship"
+    },
+    {
+      "name": "KAIST Global Presidential Scholarship (KGPS)",
+      "levels": ["ms"],
+      "amount": "1,000,000 KRW per month",
+      "covers": "Full tuition + monthly allowance for 4 regular semesters",
+      "eligibility": "KAIST scholarship applicants at the master's/Integrated level; the department nominates only highly competitive candidates, no separate application",
+      "special": "",
+      "deadline": "2027-02-05",
+      "deadline_note": "Considered automatically with the Fall 2027 round",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship"
+    },
+    {
+      "name": "KAIST Prestige Scholarship for International PhD Students (KPS)",
+      "levels": ["phd"],
+      "amount": "300,000 KRW per month",
+      "covers": "Full tuition + allowance for 8 regular semesters (Integrated admits receive it when they start the PhD stage)",
+      "eligibility": "KAIST scholarship applicants at the PhD/Integrated level; the department head nominates and the college dean makes the final selection",
+      "special": "No separate application",
+      "deadline": "2027-02-05",
+      "deadline_note": "Considered automatically with the Fall 2027 round; the PhD part for the 2029 round is not yet announced",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship"
+    },
+    {
+      "name": "Global Korea Scholarship (GKS) — University Track / Embassy Track at KAIST",
+      "levels": ["ms", "phd"],
+      "amount": "Full tuition + monthly allowance + 1 economy round-trip airfare (the KAIST page gives no amounts; see studyinkorea.go.kr)",
+      "covers": "As stated above; those without TOPIK level 5 or above must study Korean for 1 year first (not required for those entering a Global Network program)",
+      "eligibility": "International students who meet KAIST's and NIIED's GKS criteria; apply through KAIST (University Track) or the embassy (Embassy Track)",
+      "special": "Beam is already a GKS scholar — the official page does not say whether someone who received GKS before can apply again at the PhD level (check with NIIED)",
+      "deadline": "",
+      "deadline_note": "Opens in February each year (the page gives no date)",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/GKS"
+    },
+    {
+      "name": "KAIST Collaborative Excellence Scholarship — Global Educational Program for Samsung Semiconductor (Global EPSS)",
+      "levels": ["ms", "phd"],
+      "amount": "Monthly allowance USD 1,000–1,500 (by year of study); PhD receives a one-time 3,000,000 KRW",
+      "covers": "Full tuition + allowance + Samsung internship + guaranteed employment at Samsung Electronics",
+      "eligibility": "Students from top universities in Malaysia, Thailand and Vietnam only; Electrical Engineering department; Fall Regular round only; research on semiconductor design/devices/processes",
+      "special": "Obligation: must work at Samsung Electronics for at least twice the number of years the scholarship was received; apply to KAIST and choose 'Global EPSS' in the funding source field",
+      "deadline": "2027-02-05",
+      "deadline_note": "Fall Regular round only (check whether the 2027 'Fall Regular' round matches the Jan–Feb 2027 application window)",
+      "url": "https://admission.kaist.ac.kr/wz/api/board/44/2156/download/1"
+    },
+    {
+      "name": "KAIST Scholarship (international bachelor's)",
+      "levels": ["ug"],
+      "amount": "350,000 KRW per month (living allowance)",
+      "covers": "Full tuition waiver for 8 semesters + health insurance",
+      "eligibility": "Those admitted through the international track, no separate application; must keep a GPA of 2.7/4.3 or above after the first year",
+      "special": "Admission and funding are decided separately (as cited by search results from KAIST documents)",
+      "deadline": "2027-01-14",
+      "deadline_note": "Follows the Regular round for Fall 2027",
+      "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist"
+    },
+    {
+      "name": "InnoCORE Global Postdoctoral Fellowship (KAIST)",
+      "levels": ["postdoc"],
+      "amount": "KRW 90 million per year (including the institution's share)",
+      "covers": "Full-time employment for 1 year, renewable up to 5 years",
+      "eligibility": "PhD within 5 years; foreign applicants must meet E-3 visa conditions",
+      "special": "You can apply to several groups but be admitted to only one; publications are not required in the announcement that could be opened",
+      "deadline": "2026-06-19",
+      "deadline_note": "The 2026 round (rolling) closed 19 Jun 2026; the next round is not yet announced",
+      "url": "https://www.nature.com/naturecareers/job/12858423/kaist-innocore-research-centers-postdoctoral-researcher-recruitment-2026-/"
+    }
+  ],
+  "unverified": [
+    "KAIST master's/PhD: the full Fall 2027 guide could not be opened yet (we have the Fall 2026 Regular guide published on the KAIST site and the Eligibility/Timeline pages for the 2027 round); the tuition of 9,559,000 KRW/semester comes from the 2026 guide",
+    "Tuition and repeat GKS eligibility for the PhD of someone who is already a GKS scholar: not found on the official pages",
+    "Details of programmes that require contacting a professor first for the master's (Robotics Program, ME): the per-department programme pages were not opened; EE and School of Computing recommend finding a professor first",
+    "KAIST research engineer/staff recruitment (level job): no official page found describing a route for foreigners, so it is not included",
+    "InnoCORE: the site innocore-jobfair.com returned 404/403 when opened; information comes from the Nature Careers announcement (KAIST's announcement), the KSI KAIST page and KAIST news; a third-party blog mentions an 'AI Robotics (5D AI-RI)' center but this was not confirmed from official pages",
+    "KAIST bachelor's: the Admission 2027 guide PDF and the Application Guidelines page were not opened — the EPT figures come from search results; the bachelor's application fee was not found; the Calendar table still has 2023 headings",
+    "KAIST master's/PhD living costs on the Cost of Attendance page are a 2023 table (2026 figures from the guide are used instead)"
+  ]
+}

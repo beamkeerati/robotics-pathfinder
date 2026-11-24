@@ -1,0 +1,39 @@
+{
+  "inst": "googledm",
+  "directory": {"title": "Google DeepMind - Gemini Robotics and Careers pages", "url": "https://deepmind.google/models/gemini-robotics/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "gemini-robotics",
+      "name": "Google DeepMind Robotics (Gemini Robotics)",
+      "pi": "",
+      "dept": "Google DeepMind",
+      "url": "https://deepmind.google/models/gemini-robotics/",
+      "fields": ["manipulation", "humanoid", "perception", "rl", "other"],
+      "fit": "medium",
+      "focus": "ทีมหุ่นยนต์ของ Google DeepMind พัฒนา Gemini Robotics: โมเดล vision-language-action (Gemini Robotics 2.5), embodied reasoning (Gemini Robotics ER 2) และ On-Device 2 ที่รันบนตัวหุ่นยนต์ ร่วมกับพันธมิตรฮาร์ดแวร์ Agile Robots, Apptronik และ Boston Dynamics หน้าเว็บไม่ระบุชื่อทีมย่อยหรือ legged locomotion โดยตรง",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "DeepMind มีสำนักงานที่ London, Bay Area, Bangalore, Cambridge (US), Montreal, New York City, Paris, Tokyo, Toronto, Zurich (รายการจากหน้า careers; ไม่ได้ระบุว่าทีมหุ่นยนต์อยู่ที่ใด)",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ตำแหน่งงานสมัครผ่านเว็บ Google Careers (บริษัท DeepMind); นักศึกษาสมัคร Student Researcher Program (ระดับ BS/MS/PhD, 12-24 สัปดาห์, สมัครตามระดับปริญญาและที่ตั้ง, พิจารณาข้ามทีม AI ของ Google รวม Google Research)",
+      "levels": ["intern", "job", "phd"],
+      "recent": ["Gemini Robotics 2.5 (VLA)", "Gemini Robotics ER 2 (embodied reasoning)", "Gemini Robotics On-Device 2"],
+      "src": [
+        {"title": "Gemini Robotics", "url": "https://deepmind.google/models/gemini-robotics/"},
+        {"title": "Google DeepMind Careers", "url": "https://deepmind.google/about/careers/"},
+        {"title": "Student Researcher Program", "url": "https://deepmind.google/student-researcher-program/"}
+      ],
+      "unverified": ["ชื่อทีมหุ่นยนต์ย่อย หัวหน้าทีม จำนวนสมาชิก", "ตำแหน่งหุ่นยนต์ที่เปิดอยู่ปัจจุบัน (หน้า Google Careers อ่านรายการงานไม่ได้)", "ข้อความวีซ่าของ Student Researcher Program", "ที่ตั้งของทีมหุ่นยนต์ (หน้าทางการไม่ระบุ)", "โปรแกรม residency: ไม่พบหน้าทางการที่อ่านได้ในรอบนี้"]
+    }
+  ],
+  "funding": [
+    "Student Researcher Program เป็น paid internship (ตามหน้าโครงการ ไม่ระบุจำนวนเงิน)",
+    "Google PhD Fellowship: มีโซน East Asia 1 ปี USD 10K, Southeast Asia ถึง 3 ปี USD 10K ต่อปี ฯลฯ ต้องให้มหาวิทยาลัยเสนอชื่อ; ยังไม่ยืนยันว่าเกาหลีใต้อยู่ในโซนใด"
+  ],
+  "funding_src": [
+    {"title": "Google PhD Fellowship", "url": "https://research.google/programs-and-events/phd-fellowship/"},
+    {"title": "Student Researcher Program", "url": "https://deepmind.google/student-researcher-program/"}
+  ],
+  "notes": "ปี 2026 หน้า DeepMind careers ระบุตำแหน่ง Research Scientist (โดยทั่วไปมี PhD), Research Engineer, Software Engineer และขั้นตอนสัมภาษณ์ 4 ขั้น ข้อความเรื่อง visa sponsorship ไม่พบในหน้าที่อ่านได้ ควรเช็คในประกาศแต่ละตำแหน่ง หน้า Gemini Robotics ไม่ได้ระบุว่าทีมทำ legged locomotion เหมาะกับ RL/ควบคุมในเชิง robot learning และ foundation model มากกว่า"
+}

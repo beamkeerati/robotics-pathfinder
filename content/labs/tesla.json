@@ -1,0 +1,37 @@
+{
+  "inst": "tesla",
+  "directory": {"title": "Tesla Optimus postings (job-board mirrors; tesla.com/careers returned 403 to automated reading)", "url": "https://www.career.com/job/tesla-motors-inc/reinforcement-learning-engineer-locomotion-optimus/j202506260348407025714"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "optimus-locomotion",
+      "name": "Optimus - Locomotion RL / Controls (humanoid)",
+      "pi": "",
+      "dept": "Tesla Optimus (Palo Alto, CA)",
+      "url": "https://www.career.com/job/tesla-motors-inc/reinforcement-learning-engineer-locomotion-optimus/j202506260348407025714",
+      "fields": ["humanoid", "legged", "rl", "control"],
+      "fit": "high",
+      "focus": "ตำแหน่ง Reinforcement Learning Engineer, Locomotion, Optimus: สร้าง end-to-end RL policy สำหรับการเคลื่อนไหวทั้งตัว ออกแบบ observation/action/reward จากหลักฟิสิกส์ ปรับปรุง sim-to-real และส่งมอบ policy ให้หุ่นยนต์ humanoid จำนวนมาก; ตำแหน่ง controls ใช้ C++ และหัวข้อเช่น MPC, SLIP, zero-moment control (จากประกาศ mirror)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "ประกาศที่อ่านได้ไม่มีข้อความเรื่องวีซ่า/sponsorship; สำนักงานอยู่ Palo Alto, CA",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "สมัครผ่าน tesla.com/careers (เปิดอ่านอัตโนมัติไม่ได้ ตอบ 403) ตำแหน่งงานประจำ RL Locomotion โพสต์ 2026-04-16 ปิด 2026-05-15 (หมดอายุแล้ว); internship Optimus ออกเป็นรอบ (Summer/Fall) ที่ Palo Alto ขั้นต่ำ 12 สัปดาห์ full-time on-site",
+      "levels": ["intern", "job"],
+      "recent": ["Reinforcement Learning Engineer, Locomotion, Optimus (full-time, หมดอายุ)", "Internship, Reinforcement Learning Engineer, Optimus (Summer 2026, หมดอายุ)", "Software Engineer, Controls, Optimus (ตำแหน่งที่พบในรายการ mirror)"],
+      "src": [
+        {"title": "RL Engineer, Locomotion, Optimus (mirror)", "url": "https://www.career.com/job/tesla-motors-inc/reinforcement-learning-engineer-locomotion-optimus/j202506260348407025714"},
+        {"title": "Internship RL Engineer, Optimus Summer 2026 (mirror)", "url": "https://www.career.com/job/tesla-motors-inc/internship-reinforcement-learning-engineer-optimus-summer-2026/j202602170648286115435"}
+      ],
+      "unverified": ["หน้า tesla.com/careers ทุกหน้าตอบ 403 จึงใช้ mirror (career.com) เท่านั้น", "ไม่พบชื่อหัวหน้าทีม จำนวนสมาชิก หรือศิษย์เก่า", "ประกาศ controls (MPC/SLIP) มาจากผลค้นหา ไม่ได้เปิดอ่านเต็ม"]
+    }
+  ],
+  "funding": [
+    "ไม่พบทุนการศึกษา/fellowship ของ Tesla; internship เป็นงานมีเงินเดือน (จำนวนเงินของ intern ไม่ระบุในหน้าที่อ่านได้)",
+    "ตำแหน่ง RL Engineer, Locomotion, Optimus ระบุเงินเดือน USD 140,000-420,000 ต่อปี รวมหุ้น/โบนัส (ตามประกาศ mirror)"
+  ],
+  "funding_src": [
+    {"title": "RL Engineer, Locomotion, Optimus (mirror)", "url": "https://www.career.com/job/tesla-motors-inc/reinforcement-learning-engineer-locomotion-optimus/j202506260348407025714"}
+  ],
+  "notes": "งานหุ่นยนต์ humanoid Optimus อยู่ที่ Palo Alto, CA ตามประกาศ (ตำแหน่ง manufacturing/test ของ Optimus มีที่ Austin TX และ Sunnyvale CA ตามผลค้นหา) ประกาศ internship ระบุว่าสำหรับนักศึกษาที่กำลังเรียนอยู่ และผู้ที่ไม่กลับไปเรียนให้สมัครงานประจำ; ผู้ถือวีซ่านักศึกษาต้องเช็คกับโรงเรียนเรื่อง CPT เพราะต้องทำงาน 40 ชม./สัปดาห์ on-site (ข้อความนี้เป็นของนักศึกษาในสหรัฐ ไม่ได้พูดถึง sponsorship สำหรับผู้อยู่นอกสหรัฐ) ไม่มีหน้าทางการของ Tesla ที่อ่านได้ในรอบนี้ ข้อมูลทั้งหมดจึงควรตรวจซ้ำที่ tesla.com/careers"
+}

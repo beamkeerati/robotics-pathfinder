@@ -1,0 +1,268 @@
+{
+  "inst": "kyoto",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Graduate School of Informatics (Systems Science, Intelligence Science and Technology, Social Informatics ฯลฯ; มี International Program สอนเป็นอังกฤษใน Intelligence Science and Technology, Social Informatics และ Communications and Computer Engineering) และ Graduate School of Engineering (Mechanical Engineering and Science, Aeronautics and Astronautics ฯลฯ; เอกสารรายละเอียดของกลุ่มเครื่องกลมีเฉพาะภาษาญี่ปุ่น) — ข้อมูลด้านล่างอ้างอิง Informatics รอบ April 2027",
+      "language": [
+        "Informatics ทุกหลักสูตร (รวม Systems Science) ต้องส่ง TOEFL หรือ TOEIC (ไม่รับ IELTS ในระดับ ป.โท รอบนี้) แทนการสอบภาษาอังกฤษข้อเขียน; ไม่มีคะแนนขั้นต่ำที่ระบุ แต่คะแนนถูกแปลงเป็นคะแนนสอบ (Systems Science 60 คะแนน)",
+        "ใช้ได้เฉพาะผลสอบที่ไม่เกิน 2 ปีก่อนวันปิดรับสมัคร (TOEFL iBT รวม Home Edition; ไม่รับ TOEFL ITP/Essentials หรือ IP test)",
+        "ไม่ส่งคะแนนภายในกำหนด = ได้ 0 คะแนนภาษาอังกฤษ; ส่งในวันสอบไม่ได้",
+        "ข้อสอบเขียนของ Systems Science ใช้ข้อสอบคณิตศาสตร์และวิชาเฉพาะ (Control Engineering, Probability and Statistics ฯลฯ); ไม่พบข้อกำหนดภาษาญี่ปุ่นในไกด์ฉบับอังกฤษ"
+      ],
+      "academic": [
+        "ปริญญาตรีหรือคาดว่าจะจบก่อนเข้าเรียน (หลักเกณฑ์ตรวจคุณสมบัติจริงทำหลังประกาศผล)",
+        "ผู้จบจากมหาวิทยาลัยนอกญี่ปุ่นควรผ่านการตรวจประวัติการศึกษาของ Admissions Assistance Office (AAO) ของ Kyoto ก่อน",
+        "ไม่พบเกณฑ์ GPA ขั้นต่ำหรือ GRE ในไกด์ที่อ่าน"
+      ],
+      "special": [
+        "ไกด์ของ Informatics แนะนำให้ติดต่ออาจารย์ในกลุ่มที่สนใจก่อนสมัครเพื่อเช็กความสอดคล้อง แต่ไม่ได้บังคับให้มีหนังสือยินยอม",
+        "สอบข้อเขียน (Mathematics + specialized subjects) และสอบปากเปล่า ณ เมือง Kyoto (สอบ 1-2 ส.ค. 2026 สำหรับรอบ April 2027)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์",
+        "Graduate School of Engineering: ต้องกรอกแบบฟอร์ม Statement of Prospective Supervisor และ Statement of Preferred Research Course; รายละเอียดการสอบอยู่ในเอกสารภาษาญี่ปุ่นเท่านั้น (ไม่ได้อ่านเนื้อหา)"
+      ],
+      "docs": [
+        "แบบฟอร์มสมัคร, transcript ฉบับจริง, หลักฐานภาษาอังกฤษ (TOEFL/TOEIC), สำเนาพาสปอร์ต/Residence Card, หลักฐานชำระค่าสมัคร",
+        "Informatics: ผู้อยู่นอกญี่ปุ่นชำระค่าสมัครด้วยบัตรเครดิตออนไลน์ (ใช้บัตรของผู้อื่นได้) และส่งเอกสารทางไปรษณีย์หรือด้วยตนเอง"
+      ],
+      "deadlines": [
+        {"label": "Informatics ป.โท รอบเข้า April 2027 (ชำระค่าสมัคร/ส่งเอกสาร)", "date": "2026-06-19", "note": "ช่วงรับ 5-19 มิ.ย. 2026 · สอบ 1-2 ส.ค. 2026 · ประกาศผล 17 ส.ค. 2026"},
+        {"label": "Graduate School of Engineering ป.โท รอบเข้า April 2027 (ส่งเอกสารถึงคณะ)", "date": "2026-06-10", "note": "ลงทะเบียนออนไลน์และชำระเงิน 27 พ.ค.-9 มิ.ย. 2026 (17:00); หน้าเว็บมีปีพิมพ์ 2025 ปนในจุดหนึ่ง ควรตรวจกับ guideline"}
+      ],
+      "fees": "ค่าสมัคร 30,000 เยน (Informatics, + ค่าธรรมเนียมชำระเงิน 671 เยน); ค่าแรกเข้า 282,000 เยน; ค่าเล่าเรียน 535,800 เยน/ปี (หน้า FAQ ไม่ระบุปีงบประมาณ); ผู้รับทุน MEXT ได้รับค่าสมัครคืนหลังลงทะเบียนเรียน",
+      "how": "ผ่านการตรวจประวัติที่ AAO (ผู้จบนอกญี่ปุ่น) → ติดต่ออาจารย์/กลุ่มที่สนใจ → สมัครออนไลน์และชำระค่าสมัครในช่วง มิ.ย. → สอบข้อเขียนและปากเปล่าใน ส.ค. ที่ Kyoto. ผู้ถือทุน MEXT ต้องสอบเข้าให้ผ่านเช่นกัน",
+      "src": [
+        {"title": "Informatics: Guidelines for Admission to the Master's Program (April 2027)", "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/master-2027-4-en.pdf"},
+        {"title": "Graduate School of Engineering: Guidelines for Applicants to 2027 Master's Program", "url": "https://www.t.kyoto-u.ac.jp/en/admissions/graduate/exam1/01master2027_e"},
+        {"title": "Kyoto University FAQ: application, admission and tuition fees", "url": "https://www.kyoto-u.ac.jp/en/education-campus/faq/2-2"}
+      ]
+    },
+    "phd": {
+      "programmes": "Graduate School of Informatics: Systems Science (กลุ่ม SS-1 Mechanical Systems Control · SS-3 Integrated Dynamical Systems (optimal control) · SS-6 Learning Machines (Robotics, humanoid motor learning) · SS-7 Reinforcement Learning ฯลฯ รับปี April 2027 รวม 7 ที่ใน Systems Science), Intelligence Science and Technology และ Social Informatics (สอนเป็นอังกฤษได้ใน International Program); Graduate School of Engineering ภาควิชา Mechanical Engineering and Science / Aeronautics and Astronautics (สอบเดือน ส.ค. เข้า Oct หรือ Apr)",
+      "language": [
+        "Systems Science (ป.เอก): ไกด์ระบุ 'There are no English requirements for the Doctoral Program'",
+        "Intelligence Science and Technology และ Social Informatics: ส่ง TOEFL, TOEIC หรือ IELTS Academic (ไม่เกิน 2 ปี) แทนข้อสอบภาษาอังกฤษ — คะแนนแปลงเป็น 50 คะแนน; ผู้ที่เรียน ป.โทอยู่/จบ ป.โทจาก Graduate School of Informatics ของ Kyoto ได้รับยกเว้น",
+        "Communications and Computer Engineering: รับเฉพาะ TOEFL หรือ TOEIC",
+        "ข้อสอบ/การนำเสนอตอบเป็นภาษาญี่ปุ่นหรืออังกฤษได้ (Systems Science, IST); ไม่พบข้อกำหนดภาษาญี่ปุ่นอื่น ๆ ในไกด์ฉบับอังกฤษ"
+      ],
+      "academic": [
+        "ปริญญาโทหรือเทียบเท่า (จบภายใน มี.ค. 2027 สำหรับรอบ April 2027); มีเส้นทางพิจารณาเป็นรายบุคคลถ้าไม่มีปริญญาโท (อายุ 24 ปีขึ้นไปหรือทำวิจัยอย่างน้อย 2 ปีหลังจบตรี พร้อมผลงานวิชาการ) ต้องยื่นตรวจคุณสมบัติล่วงหน้า (ครั้งล่าสุดภายใน 18 พ.ค. 2026)",
+        "ไม่พบเกณฑ์ GPA ขั้นต่ำหรือ GRE"
+      ],
+      "special": [
+        "ไกด์แนะนำให้ติดต่ออาจารย์ในกลุ่มที่ต้องการก่อนสมัครเพื่อเช็กความสอดคล้องของหัวข้อ; เลือกกลุ่มสมัครได้เพียง 1 กลุ่ม",
+        "ต้องส่ง Statement of Research Progress (ไม่เกินประมาณ 10 หน้า A4, ใช้วิทยานิพนธ์ ป.โทแทนได้) และ Research Plan 2 หน้า A4",
+        "Systems Science สอบข้อเขียนวิชาเฉพาะ 2 ข้อ (ข้อละ 100 คะแนน) และสอบปากเปล่า 200 คะแนน (นำเสนอความคืบหน้าและแผนวิจัยภายใน 15 นาที); ตัดสินจากคะแนนสองส่วนนี้และโควตาของกลุ่ม",
+        "IST: ข้อสอบ short essay 100 คะแนน + ปากเปล่า 200 คะแนน (+ ภาษาอังกฤษ 50)",
+        "มี Special Selection สำหรับนักศึกษาต่างชาติ ต้องแนบจดหมายแนะนำที่ผนึกซองจากสถาบันที่จบล่าสุด",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ (ผู้สมัครกลุ่ม working professionals ส่งผลงานได้ไม่เกิน 3 ชิ้น)",
+        "ผู้ที่จบนอกญี่ปุ่นควรผ่านการตรวจประวัติของ AAO ก่อน; สอบ ณ Kyoto (ไม่พบข้อมูลสอบทางไกล)"
+      ],
+      "docs": [
+        "แบบฟอร์มสมัคร/รูปถ่าย, transcript ฉบับจริง, Statement of Research Progress, Research Plan (2 หน้า A4)",
+        "สำเนาพาสปอร์ต, หลักฐานภาษาอังกฤษ (ถ้าหลักสูตรกำหนด), หลักฐานชำระค่าสมัคร, จดหมายแนะนำ (กลุ่ม Special Selection นักศึกษาต่างชาติ)",
+        "ตอนลงทะเบียนเรียนต้องมีหลักฐานสถานะวีซ่านักศึกษา (Residence Certificate)"
+      ],
+      "deadlines": [
+        {"label": "Informatics ป.เอก รอบเข้า April 2027 (ชำระค่าสมัคร/ส่งเอกสาร)", "date": "2026-06-19", "note": "ช่วงรับ 5-19 มิ.ย. 2026 · สอบ 1-2 ส.ค. 2026 · ตรวจคุณสมบัติรายบุคคลภายใน 18 พ.ค. 2026; ไม่ได้อ่านกำหนดรอบ October (สอบ ก.พ.)"},
+        {"label": "Engineering ป.เอก (สอบเดือน ส.ค. เข้า Oct/Apr) และรอบที่สอง (ก.พ. เข้า Apr)", "date": "", "note": "หน้าสรุปรอบสอบระบุเดือนเท่านั้น ไม่พบวันที่รับสมัครของ ป.เอก ในหน้าที่อ่านได้"}
+      ],
+      "fees": "ค่าสมัคร 30,000 เยน (+ ค่าธรรมเนียม 671 เยน); ค่าแรกเข้า 282,000 เยน; ค่าเล่าเรียน 535,800 เยน/ปี (หน้า FAQ ของ Kyoto ไม่ระบุปี); นักศึกษา PhD ไม่ได้รับเงินเดือนเป็นพนักงานตามหน้าที่อ่าน — รายได้มาจากทุน (MEXT, DoGS SPRING, JSPS DC ฯลฯ)",
+      "how": "ผ่านการตรวจประวัติที่ AAO → ติดต่ออาจารย์ที่ต้องการ (เช่น Morimoto Lab กลุ่ม SS-6) → เตรียม Research Plan และ Statement of Research Progress → สมัครออนไลน์/ส่งเอกสารช่วง มิ.ย. → สอบเขียนและปากเปล่า ส.ค.; ถ้าต้องการทุน MEXT ต้องผ่านสถานทูตญี่ปุ่นและได้ Letter of Provisional Acceptance จากอาจารย์ก่อน",
+      "src": [
+        {"title": "Informatics: Guidelines for Admission to the Doctoral Program (April 2027)", "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/doctor-2027-4-en.pdf"},
+        {"title": "Informatics: Admission (application guidelines)", "url": "https://www.i.kyoto-u.ac.jp/en/admission/application"},
+        {"title": "Graduate School of Engineering: Examination Types and Schedules", "url": "https://www.t.kyoto-u.ac.jp/en/admissions/graduate/overview"},
+        {"title": "Kyoto University FAQ: application, admission and tuition fees", "url": "https://www.kyoto-u.ac.jp/en/education-campus/faq/2-2"}
+      ]
+    },
+    "intern": {
+      "programmes": "Research student (นักศึกษาวิจัยไม่ใช่นักศึกษาปริญญา) ใต้อาจารย์ที่ยอมรับ; Short-term international student (ไม่เกิน 3 เดือน); โปรแกรมพิเศษ เช่น Amgen Scholars (เฉพาะ ป.ตรี), KU-STAR (เฉพาะนักศึกษาจากอินเดีย/ออสเตรเลีย)",
+      "language": [
+        "หน้า research student ของ Engineering ไม่ระบุข้อกำหนดภาษา; Informatics ไม่ระบุในไกด์ที่อ่าน",
+        "Amgen Scholars: TOEFL iBT 72 หรือ IELTS 5.5 (ผู้ที่ไม่ใช่เจ้าของภาษา)"
+      ],
+      "academic": [
+        "Short-term international student: ต้องเป็นนักศึกษา ป.ตรีหรือ ป.โทที่มหาวิทยาลัยนอกญี่ปุ่น",
+        "Research student: ต้องจบปริญญา (หรือเรียนครบ 16 ปี) และต้องมีสถานะ College Student ในญี่ปุ่น",
+        "Amgen Scholars: นักศึกษา ป.ตรี ในเอเชียที่เรียนจบปี 1 แล้ว — ป.โทและ ป.เอกไม่มีสิทธิ์"
+      ],
+      "special": [
+        "ต้องหาอาจารย์ที่ตกลงรับเองก่อน (Kyoto มีฐานข้อมูล Activity Database for Education and Research)",
+        "Research student ที่จบจากมหาวิทยาลัยนอกญี่ปุ่นต้องผ่านการตรวจเบื้องต้นกับ Admissions Assistance Office ก่อน; หน้า Engineering ระบุว่าที่นั่งจำกัดจึงแข่งขัน",
+        "Informatics: ต้องได้รับการอนุมัติเบื้องต้นจากอาจารย์/รองศาสตราจารย์ก่อนยื่นเอกสาร; สมัครได้ตลอดปี",
+        "แล็บ HRI (Kanda) ไม่รับ research student ที่มาเพื่อเตรียมสอบอย่างเดียว",
+        "Short-term student ไม่สามารถลงเรียนเอาหน่วยกิตได้ ที่พักไม่การันตี"
+      ],
+      "docs": [
+        "แบบฟอร์มสมัคร, หนังสือรับรองการศึกษา, transcript, จดหมายแนะนำ/หนังสืออนุมัติจากสถาบันต้นสังกัด (ถ้าแล็บกำหนด)",
+        "Informatics research student ใช้ Application Form for Research Student ตามไกด์ปี 2027-2028"
+      ],
+      "deadlines": [
+        {"label": "Amgen Scholars Kyoto 2027 (เฉพาะ ป.ตรี)", "date": "2027-02-01", "note": "เปิดรับ 1 พ.ย. 2026; โปรแกรม 4 มิ.ย.-5 ส.ค. 2027; ผลประกาศปลาย มี.ค. 2027"},
+        {"label": "KU-STAR India 2026 (รอบล่าสุด; สำหรับนักศึกษาอินเดียเท่านั้น)", "date": "2026-01-27", "note": "ไม่ได้ให้เบี้ยเลี้ยงรายวัน; ไม่ใช่โปรแกรมสำหรับนักศึกษาไทย"}
+      ],
+      "fees": "Short-term international student: ค่าเล่าเรียน 29,700 เยน/เดือน (ยกเว้นตามข้อตกลงระหว่างมหาวิทยาลัยหรือโปรแกรมพิเศษ); ค่าครองชีพประมาณ 70,000 เยน/เดือน และค่าเช่าอพาร์ตเมนต์ระยะสั้น 80,000-100,000 เยน/เดือน; Research student: ค่าแรกเข้า 84,600 เยน + 29,700 เยน/เดือน (หน้า FAQ); ต้องซื้อประกันเดินทาง/สุขภาพเอง",
+      "how": "หาอาจารย์ที่ยอมรับผ่าน Activity Database → ถามสำนักงานภาควิชาว่ารับ short-term student หรือไม่ → ได้รับความยินยอมจากอาจารย์ → ส่งเอกสาร (บางแห่งต้องมีจดหมายอนุมัติจากสถาบันต้นสังกัด). มหาวิทยาลัยแจ้งว่าโปรแกรมระยะสั้นที่เปิดให้นักศึกษาต่างชาติมีไม่มาก",
+      "src": [
+        {"title": "Kyoto University: Short-term international students", "url": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/non-degree-programs/short-term-international-students"},
+        {"title": "Graduate School of Engineering: Research students and special research students", "url": "https://www.t.kyoto-u.ac.jp/en/admissions/international/exam4"},
+        {"title": "Informatics: Admission Guidelines for International Research Students 2027-2028", "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/en/admission/application/ap_form_res_student_en.pdf"},
+        {"title": "Kyoto University Amgen Scholars Program", "url": "https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars/"},
+        {"title": "KU-STAR Program (India 2026)", "url": "https://www.kugd.k.kyoto-u.ac.jp/en/ku-star-program/"},
+        {"title": "HRI Lab: Join Us", "url": "https://www.robot.soc.i.kyoto-u.ac.jp/en/join-us/"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "ตำแหน่ง postdoc ของแต่ละแล็บ (เปิดเป็นครั้งคราวตามงบ) และทุน JSPS Postdoctoral Fellowships for Research in Japan ที่มี Kyoto เป็น host",
+      "language": ["ไม่พบข้อกำหนดภาษาบนหน้าที่อ่าน"],
+      "academic": [
+        "JSPS Standard Program: ได้ปริญญาเอกภายใน 6 ปีก่อนวันเริ่มทุน (หรือคาดว่าจะได้ก่อนเริ่ม), เป็นพลเมืองประเทศที่มีความสัมพันธ์ทางการทูตกับญี่ปุ่น, ผู้ถือสัญชาติญี่ปุ่นหรือ permanent resident ไม่มีสิทธิ์"
+      ],
+      "special": [
+        "แล็บ HRI (Kanda) ระบุว่า postdoc เปิดเป็นครั้งคราวตามงบ ให้ติดต่อแล็บผ่านหน้า Access",
+        "ทุน JSPS ต้องมี host researcher ที่ Kyoto สมัครแทน (open call) หรือผ่านองค์กรเสนอชื่อในต่างประเทศ"
+      ],
+      "docs": ["ไม่พบรายการเอกสารบนหน้าที่อ่านได้ (ดูไกด์สมัคร JSPS)"],
+      "deadlines": [],
+      "fees": "ทุน JSPS Standard: 362,000 เยน/เดือน + settling-in 200,000 เยน + ตั๋วเครื่องบิน + ประกันเดินทาง (ดูรายการทุน); ตำแหน่ง postdoc ของแล็บไม่พบเงินเดือนบนหน้าเว็บ",
+      "how": "ติดต่ออาจารย์ที่ Kyoto เพื่อเป็น host และให้ host ยื่นใบสมัคร JSPS ในรอบ Open Call; หรือสมัครตำแหน่ง postdoc ที่แล็บประกาศ",
+      "src": [
+        {"title": "HRI Lab: Join Us", "url": "https://www.robot.soc.i.kyoto-u.ac.jp/en/join-us/"},
+        {"title": "JSPS: Postdoctoral Fellowships for Research in Japan (Standard Program)", "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/index.html"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "MEXT Japanese Government Scholarship: Embassy Recommendation (Research Students)",
+      "levels": ["ms", "phd"],
+      "amount": "ป.โท 144,000 เยน/เดือน · ป.เอก 145,000 เยน/เดือน · non-degree 143,000 เยน/เดือน · +3,000 เยน/เดือนถ้าวิจัยในเมืองเกียวโต (2,000 เยนถ้า Uji/Inuyama)",
+      "covers": "ยกเว้นค่าสอบ ค่าแรกเข้า ค่าเล่าเรียน; ตั๋วเครื่องบินไป-กลับ 1 เที่ยว; จนจบหลักสูตรตามระยะมาตรฐาน; (non-degree ได้สูงสุด 2 ปีรวมภาษาญี่ปุ่น 6 เดือน)",
+      "eligibility": "จบหรือกำลังจะจบ ป.ตรีขึ้นไป อายุไม่เกิน 34 ปี ณ 1 เม.ย. ของปีที่มาถึง; คัดเลือกโดยสถานทูตญี่ปุ่นในประเทศของผู้สมัคร แล้ว MEXT พิจารณา",
+      "special": "ต้องได้ Letter of Provisional Acceptance จากอาจารย์ที่ Kyoto (ขอผ่าน AAO) และสอบเข้าหลักสูตรให้ผ่านด้วย; Kyoto ระบุว่าผู้รับทุน MEXT ส่วนใหญ่มาทางสถานทูต; ขอ Letter ปีนี้ได้ถึง 2026-09-01 (JST); แล็บ HRI ของ Kanda รับเฉพาะ MEXT แบบสถานทูต; ข้อกำหนดเฉพาะของสถานทูตไทยไม่ได้อ่าน",
+      "deadline": "2026-09-01",
+      "deadline_note": "วันสุดท้ายขอ Letter of Provisional Acceptance รอบ 2026 (เข้าเรียนปี 2027); ตารางทั่วไป: สมัครที่สถานทูตเดือน เม.ย. · คัดเลือกรอบแรก พ.ค.-ส.ค. · ผลประกาศ ม.ค.-มี.ค.; ไม่พบกำหนดของสถานทูตญี่ปุ่นประจำไทย",
+      "url": "https://www.kyoto-u.ac.jp/en/education-campus/procedures/scholarships/mext"
+    },
+    {
+      "name": "MEXT Scholarship: University Recommendation (General Program / Special Selection)",
+      "levels": ["ms", "phd"],
+      "amount": "เท่ากับทุน MEXT ข้างต้น (144,000 / 145,000 เยน/เดือน)",
+      "covers": "เหมือนทุน MEXT (ค่าเล่าเรียน ค่าสอบ/แรกเข้า ตั๋วเครื่องบิน)",
+      "eligibility": "General Program: Kyoto ระบุว่าคาดว่าจะยกเลิกตั้งแต่ปีการศึกษา 2027 และจะไม่รับสมัครสำหรับผู้เข้าเรียนปี 2027; Special Selection: สมัครเข้าหลักสูตรพิเศษที่ MEXT อนุมัติแล้วให้มหาวิทยาลัยเสนอชื่อ (หลักสูตรเปลี่ยนทุกปี)",
+      "special": "ไม่ได้ตรวจว่ามีหลักสูตรด้านหุ่นยนต์ในรายการ Special Selection; ไม่เหมาะวางแผนสำหรับปี 2029 จนกว่า Kyoto จะประกาศ",
+      "deadline": "",
+      "deadline_note": "ไม่มีรอบ General Program สำหรับปี 2027; Special Selection แต่ละหลักสูตรมีกำหนดเอง",
+      "url": "https://www.kyoto-u.ac.jp/en/education-campus/procedures/scholarships/mext"
+    },
+    {
+      "name": "JASSO Honors Scholarship for Privately-Financed International Students (Monbukagakusho Honors Scholarship)",
+      "levels": ["ms", "phd"],
+      "amount": "48,000 เยน/เดือน (ข้อมูล เม.ย. 2026)",
+      "covers": "เงินเดือนเท่านั้น (ระยะเวลาไม่ได้ระบุบนหน้าที่อ่าน)",
+      "eligibility": "นักศึกษาต่างชาติทุนส่วนตัวที่ได้รับการรับเข้ามหาวิทยาลัยในญี่ปุ่น; ต้องมีสถานะ 'student'",
+      "special": "สมัครผ่าน Kyoto เท่านั้น (ห้ามสมัครตรงกับ JASSO หรือมหาวิทยาลัย); ผู้ที่ได้ MEXT ไม่ใช่กลุ่มเป้าหมาย; ต้องคืนเงินเดือนที่ได้รับหากสถานะวีซ่าเปลี่ยน",
+      "deadline": "",
+      "deadline_note": "หน้า Kyoto ไม่ระบุวันที่ ให้ดูคำสั่งของ graduate school/คณะต้นสังกัดบน KULASIS",
+      "url": "https://www.kyoto-u.ac.jp/en/current/how-to/financial-aid/scholarships-for-international-students"
+    },
+    {
+      "name": "University-nominated private foundation scholarships (ประมาณ 90 โครงการ)",
+      "levels": ["ms", "phd"],
+      "amount": "30,000-180,000 เยน/เดือน ตามแต่ละมูลนิธิ",
+      "covers": "ตามแต่ละโครงการ",
+      "eligibility": "ต่างกันตามมูลนิธิ: บางโครงการจำกัดสาขา บางโครงการต้องมีภาษาญี่ปุ่น และหลายโครงการใช้ร่วมกับ MEXT ไม่ได้",
+      "special": "แต่ละโครงการรับ 1-2 คนผ่านการเสนอชื่อของคณะ/graduate school; วันปิดของคณะจะเร็วกว่าของมูลนิธิกว่า 1 เดือน; นักศึกษาทุนส่วนตัวได้ลำดับก่อน MEXT; มีทุนที่สมัครตรงประกาศบน KULASIS",
+      "deadline": "",
+      "deadline_note": "กำหนดโดยแต่ละ graduate school/คณะ",
+      "url": "https://www.kyoto-u.ac.jp/en/current/how-to/financial-aid/scholarships-for-international-students"
+    },
+    {
+      "name": "DoGS SPRING Program (Kyoto University Division of Graduate Studies; JST SPRING)",
+      "levels": ["phd"],
+      "amount": "ไม่พบข้อมูลบนเว็บ (ประกาศ 26 ม.ค. 2026 ระบุว่ารายละเอียดปี AY2027 เป็นต้นไปยังไม่กำหนด; จะประกาศบนเว็บของ DoGS)",
+      "covers": "ประกาศระบุว่า 'Research Incentive Grant' สำหรับนักศึกษาต่างชาติจะยังสนับสนุนต่อ",
+      "eligibility": "นักศึกษา PhD ของ Kyoto (รอบ AY2026 ยังรับนักศึกษาต่างชาติ); เงื่อนไขปีหลังจากนี้ยังไม่ประกาศ",
+      "special": "โครงการอยู่ระหว่างทบทวน (JST ทบทวน SPRING และ Kyoto ทบทวนระบบสนับสนุนในฐานะ candidate 'University for International Research Excellence'); ต้องสมัครหลังเข้า Kyoto หรือผ่านรอบ Early-offer; ไม่พบโครงการชื่อ SPRING GX ของ Kyoto",
+      "deadline": "",
+      "deadline_note": "ไม่พบกำหนดของรอบปี 2027+; ประกาศแจ้งว่ากำหนดการ AY2026 Autumn selection จะแจ้งทางเว็บ DoGS",
+      "url": "https://www.kugd.k.kyoto-u.ac.jp/wp-content/uploads/2026/01/announce20260126en.pdf"
+    },
+    {
+      "name": "JSPS Research Fellowships for Young Scientists: DC1 / DC2",
+      "levels": ["phd"],
+      "amount": "200,000-230,000 เยน/เดือน",
+      "covers": "DC1 3 ปี · DC2 2 ปี (ไม่รวมค่าเล่าเรียน)",
+      "eligibility": "ไม่จำกัดสัญชาติ ต้องเรียน PhD ในญี่ปุ่น: DC1 = ปี 1, DC2 = ปี 2-3 ณ 1 เม.ย. ของปีที่เริ่มทุน; ต้องหาที่ปรึกษา/host เอง",
+      "special": "ผู้รับทุน MEXT หรือทุนรัฐบาลต่างประเทศที่ได้ DC ต้องสละทุนเดิม (ตามหน้า JSPS ของสถาบันอื่นที่อ่าน); สมัครผ่านมหาวิทยาลัยต้นสังกัดซึ่งมีวันปิดภายในที่เร็วกว่า",
+      "deadline": "2026-06-03",
+      "deadline_note": "รอบ FY2027: มหาวิทยาลัยส่งถึง JSPS ภายใน 3 มิ.ย. 2026 17:00 (รอบปิดแล้ว); รอบ PhD ปี 2029 จะอยู่ในรอบ FY2030 ประมาณ เม.ย.-มิ.ย. 2029",
+      "url": "https://www.jsps.go.jp/english/e-pd/index.html"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Standard Program)",
+      "levels": ["postdoc"],
+      "amount": "362,000 เยน/เดือน (ผู้ได้ปริญญาเอกแล้ว)",
+      "covers": "12-24 เดือน; settling-in allowance 200,000 เยน; ตั๋วเครื่องบินไป-กลับ; ประกันเดินทาง (ผู้ที่อยู่ในญี่ปุ่นแล้วไม่ได้ตั๋ว/settling-in)",
+      "eligibility": "ได้ปริญญาเอกภายใน 6 ปีก่อนวันเริ่มทุน; เป็นพลเมืองประเทศที่มีความสัมพันธ์ทางการทูตกับญี่ปุ่น; ไม่ใช่ผู้ถือสัญชาติญี่ปุ่น/permanent resident; ห้ามเคยได้ Standard program",
+      "special": "host researcher ที่ Kyoto ต้องยื่นใบสมัคร (Open Call) หรือสมัครผ่านองค์กรเสนอชื่อในประเทศ; host แต่ละคนยื่นได้ไม่เกิน 3 ใบ; หน้า JSPS ไม่ได้ระบุเรื่องประเทศไทยโดยเฉพาะ",
+      "deadline": "",
+      "deadline_note": "ไม่พบวันที่ในหน้าที่อ่าน (มีหน้า Application Schedule (Open Call) ที่ไม่ได้เปิดอ่าน)",
+      "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/index.html"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Short-term PA: ASEAN and Africa)",
+      "levels": ["intern", "postdoc"],
+      "amount": "362,000 เยน/เดือน (ผู้ได้ปริญญาเอก) หรือ 200,000 เยน/เดือน (ยังไม่ได้ปริญญาเอก) + research support สูงสุด 70,000 เยน/เดือน (host ขอ)",
+      "covers": "1-12 เดือน; ตั๋วเครื่องบินไป-กลับ; settling-in 200,000 เยน (เมื่ออยู่ตั้งแต่ 3 เดือน); ประกันเดินทาง",
+      "eligibility": "พลเมืองหรือ permanent resident ของประเทศสมาชิก ASEAN (รวมไทย); ได้ปริญญาเอกนอกญี่ปุ่นภายใน 6 ปี หรือกำลังเรียน PhD และคาดว่าจะจบภายใน 2 ปีหลังเริ่มวิจัยในญี่ปุ่น; ได้ครั้งเดียวต่อคน",
+      "special": "สมัครผ่านองค์กรเสนอชื่อในต่างประเทศเท่านั้น (ไม่มี open call); host ต้องเป็นนักวิจัยของสถาบันที่ MEXT กำหนดและมีสิทธิ์ขอ KAKENHI (เช่น อาจารย์ที่ Kyoto); ไม่ได้ตรวจว่าองค์กรเสนอชื่อของไทยคือหน่วยงานใด",
+      "deadline": "",
+      "deadline_note": "กำหนดโดยองค์กรเสนอชื่อแต่ละประเทศ ไม่พบวันที่บนหน้า JSPS",
+      "url": "https://www.jsps.go.jp/english/e-fellow/e-asean-africa-s/index.html"
+    },
+    {
+      "name": "Kyoto University Amgen Scholars Program",
+      "levels": ["intern"],
+      "amount": "180,000 เยน (จ่าย 2 งวด งวดละ 90,000 เยน)",
+      "covers": "ตั๋วเครื่องบินชั้นประหยัดไปโอซากะ; ที่พักในเกียวโต; เบี้ยเลี้ยงคมนาคมไป Katsura/Uji; ผู้เข้าร่วมซื้อประกันสุขภาพเอง",
+      "eligibility": "นักศึกษา ป.ตรีในมหาวิทยาลัยเอเชียที่เรียนจบปี 1 แล้ว; ป.โทและ ป.เอกไม่มีสิทธิ์; TOEFL iBT 72 หรือ IELTS 5.5; สาขาที่ระบุเป็นชีววิทยา เคมี สถิติ chemical/biomolecular engineering — ไม่พบสาขาหุ่นยนต์",
+      "special": "รับประมาณ 10 คน; ต้องเข้า Asia Symposium; สนใจเรียนต่อ PhD; เบี้ยเลี้ยงอื่นไม่ระบุ",
+      "deadline": "2027-02-01",
+      "deadline_note": "รอบ 2027: เปิด 1 พ.ย. 2026 ปิด 1 ก.พ. 2027 15:00 JST; โปรแกรม 4 มิ.ย.-5 ส.ค. 2027; ผู้สมัครที่ตอนนี้เรียน ป.โทจึงไม่มีสิทธิ์",
+      "url": "https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars/"
+    },
+    {
+      "name": "Kyoto University tuition exemption and admission fee exemption/deferment",
+      "levels": ["ms", "phd"],
+      "amount": "ยกเว้นเต็มหรือครึ่ง (หน้าไม่ระบุสัดส่วนหรือเกณฑ์รายได้)",
+      "covers": "ค่าเล่าเรียน (นักศึกษา ป.โท/เอก) และค่าแรกเข้า (ยกเว้นเฉพาะระดับบัณฑิต; ชะลอได้ทุกระดับ)",
+      "eligibility": "นักศึกษาบัณฑิตที่ผลการเรียนดีแต่มีความยากลำบากทางการเงิน หรือประสบเหตุตามที่กำหนด; นักศึกษาต่างชาติถือว่าเป็นผู้รับผิดชอบค่าใช้จ่ายเอง",
+      "special": "ไม่รับใบสมัครล่าช้า; ผู้ถูกลงโทษทางวินัยใน 6 เดือนไม่มีสิทธิ์; ต้องยื่นล่วงหน้า (pre-application) สำหรับค่าแรกเข้าของนักศึกษาใหม่",
+      "deadline": "2026-10-02",
+      "deadline_note": "รอบเทอมสอง ปีการศึกษา 2026-27: ส่งข้อมูลผ่าน EOAS 11 ก.ย.-2 ต.ค. 2026 แล้วส่งเอกสาร 5-9 ต.ค. 2026 (หน้าจัดวันที่ไว้ใต้หัวข้อเทอมสอง ควรยืนยันกับ Student Affairs Division)",
+      "url": "https://www.kyoto-u.ac.jp/en/current/how-to/tuition/tuition-exemption"
+    },
+    {
+      "name": "ADB-Japan Scholarship Program (ADB-JSP) at Kyoto University",
+      "levels": ["ms"],
+      "amount": "ไม่พบข้อมูลบนเว็บ (ไม่ได้อ่านหน้าอัตราทุน)",
+      "covers": "ไม่พบข้อมูลบนเว็บ",
+      "eligibility": "ที่ Kyoto มีเฉพาะหลักสูตร Global Environmental Studies (International Environmental Management), Agriculture (Special Course), Engineering (International Course in Management of Civil Infrastructure / Urban and Regional Development), Economics และ i-MBA — ไม่มีหลักสูตรหุ่นยนต์ จึงใช้กับสาขา Beam ไม่ได้",
+      "special": "ใช้ได้เฉพาะหลักสูตร ป.โทที่ ADB กำหนด",
+      "deadline": "",
+      "deadline_note": "ไม่พบกำหนดบนหน้าที่อ่าน",
+      "url": "https://www.adb.org/work-with-us/careers/japan-scholarship-program/institutions"
+    }
+  ],
+  "unverified": [
+    "กำหนดรับสมัครและเงื่อนไขของ MEXT embassy recommendation ที่สถานทูตญี่ปุ่นประจำไทย (หน้าสถานทูตเปิดอ่านไม่ได้ HTTP 403)",
+    "ทุนฝั่งไทย (เช่น ก.พ./OCSC, ทุนรัฐบาลไทยอื่น ๆ) ที่ใช้เรียน Kyoto ได้ ไม่พบหน้าที่ยืนยัน",
+    "ไม่พบทุน SPRING GX ของ Kyoto และไม่พบโปรแกรมฝึกงานวิจัยสำหรับนักศึกษา ป.โทต่างชาติแบบ UTRIP ที่ Kyoto (KU-STAR จำกัดอินเดีย/ออสเตรเลีย, Amgen เฉพาะ ป.ตรี)",
+    "รายละเอียดการสอบ ป.โท/ป.เอก ของ Graduate School of Engineering (เอกสารภาษาญี่ปุ่น), วันรับสมัครรอบ ป.เอก และรอบ October ของ Informatics",
+    "ค่าเล่าเรียน/ค่าแรกเข้าของปีที่เฉพาะเจาะจง (หน้า FAQ ไม่ระบุปี; Admissions Guide 2026-27 ตารางค่าธรรมเนียมอ่านไม่ได้) และหน้า research student ของ Engineering ระบุค่าใช้จ่ายราว 1.5 ล้านเยน/ปีซึ่งไม่สอดคล้องกับ 29,700 เยน/เดือน จึงไม่นำมาใช้",
+    "ระดับ ป.ตรี (Kyoto iUP, Special Selection) และเส้นทางงาน/research engineer ไม่ได้ตรวจ",
+    "ระยะเวลาและเงื่อนไขรายละเอียดของ JASSO Honors Scholarship"
+  ]
+}

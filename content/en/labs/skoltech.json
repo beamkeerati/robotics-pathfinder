@@ -1,0 +1,63 @@
+{
+  "inst": "skoltech",
+  "directory": {"title": "Skoltech – Center for Engineering Systems and Sciences (list of laboratories)", "url": "https://skoltech.ru/en/center/engineering"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "isrlab",
+      "name": "Intelligent Space Robotics Laboratory (ISR Lab)",
+      "pi": "Dzmitry Tsetserukou",
+      "dept": "Center for Engineering Systems and Sciences",
+      "url": "https://skoltech.ru/en/laboratories/intelligent-space-robotics-laboratory",
+      "fields": ["humanoid", "manipulation", "aerial", "hri", "rl", "driving"],
+      "fit": "medium",
+      "focus": "A very broad robotics lab: UAV control and navigation, wheeled and walking robots, humanoids and robot dogs, cobots, haptics/VR, heterogeneous swarms and LLM/VLA models for robots (e.g. Prometheus teleoperation for manipulators/humanoids, UAV-VLA, RaceVLA, CognitiveOS). Skoltech news does not mention a dedicated legged locomotion group",
+      "members": "Not found on the web (the lab page has Faculty/Research Scientists/Students tabs but shows no names or numbers, only the lab head)",
+      "members_n": null,
+      "intl": "The website is in English; collaboration with IISER Bhopal and Hamad bin Khalifa University (from Skoltech news)",
+      "alumni": "Not found on the web",
+      "join": "The lab page has a heading 'MSc and PhD studies' but no content appears; the only channel given is the lab head's email d.tsetserukou@skoltech.ru. Apply through Skoltech's MSc/PhD programme and write to the professor first",
+      "levels": ["ms", "phd"],
+      "recent": ["Intelligent Space Robotics Lab: 2 papers at ICRA 2026 (Skoltech news)", "4 papers accepted at IROS 2026 (Skoltech news)", "UAV-VLA / RaceVLA / METDrive / HoverAI / GuideTouch (projects named in Skoltech news)"],
+      "src": [
+        {"title": "ISR Lab page", "url": "https://skoltech.ru/en/laboratories/intelligent-space-robotics-laboratory"},
+        {"title": "Skoltech news: swarm robotics, UAV control, autonomous driving", "url": "https://skoltech.ru/en/news/swarm-robotics-simplified-uav-control-and-autonomous-driving-research-and-projects-skoltech-roboticists"},
+        {"title": "Center for Engineering Systems and Sciences", "url": "https://skoltech.ru/en/center/engineering"}
+      ],
+      "unverified": ["Number and names of members", "Where alumni go", "Details of the lab's MSc/PhD admission", "Whether it really does legged locomotion (the lab page says only 'humanoid robots and robotic dogs')"]
+    },
+    {
+      "id": "mobilerobotics",
+      "name": "Mobile Robotics Lab (Skoltech)",
+      "pi": "Gonzalo Ferrer",
+      "dept": "Skoltech (Center for Engineering Systems and Sciences)",
+      "url": "https://sites.skoltech.ru/mobilerobotics/",
+      "fields": ["slam", "planning", "perception", "rl"],
+      "fit": "low",
+      "focus": "Towards full autonomy of mobile robots: sensor fusion, point cloud alignment, 3D mapping / localization / SLAM, visual odometry, path planning, human motion prediction, RL and uncertainty estimation; projects such as EgoWalk (a robot navigation dataset), social robot navigation with constrained optimization",
+      "members": "Head/faculty 1 · researchers 2 · PhD 13 · MS 13 · 29 in total (counted from the People page); 6 PhDs have graduated",
+      "members_n": 29,
+      "intl": "The website is in English; the student list has several foreign names, but nationality is not stated",
+      "alumni": "The People page counts 6 PhD graduates (2022–2025) and about 46 past members (MSc/engineers/researchers/interns, 2019–2025) but does not say where they work",
+      "join": "Email Professor Ferrer with a summary of your interests and a CV (for Skoltech MSc/bachelor's students), or send a motivation letter + CV to join the lab; no specific openings; the MS student list includes the AI Robotics programme",
+      "levels": ["ms", "phd"],
+      "recent": ["EgoWalk: A Multimodal Dataset for Robot Navigation in the Wild", "Unified Promptable Panoptic Mapping with Dynamic Labeling Using Foundation Models", "Social robot navigation through constrained optimization (uncertainty-based objectives, sim and real)"],
+      "src": [
+        {"title": "Lab home", "url": "https://sites.skoltech.ru/mobilerobotics/"},
+        {"title": "People page", "url": "https://sites.skoltech.ru/mobilerobotics/people/"},
+        {"title": "Positions page", "url": "https://sites.skoltech.ru/mobilerobotics/positions/"},
+        {"title": "Research page", "url": "https://sites.skoltech.ru/mobilerobotics/research/"}
+      ],
+      "unverified": ["Alumni job positions", "Robots/platforms used (the website does not say)", "Lab head's position (the website does not state it directly; Ferrer is the only faculty member and the recipient of application emails)"]
+    }
+  ],
+  "funding": [
+    "MSc scholarship: living allowance 'starting from 40,000 rubles/month' (Skoltech's official admissions page; obtained through competitive selection)",
+    "PhD scholarship: living allowance 'starting from 75,000 rubles/month' (official admissions page)",
+    "International students have insurance under Skoltech's policy (admissions page); search results say the FAQ states that admitted MSc/PhD students receive full tuition and need not apply for a scholarship separately, but the FAQ page itself could not be opened, so the tuition point is unconfirmed"
+  ],
+  "funding_src": [
+    {"title": "Skoltech admissions", "url": "https://skoltech.ru/en/admissions"}
+  ],
+  "notes": "The admissions page says the current MSc/PhD application round is closed and to come back in the autumn for 2027 entry; there are 'MSc: AI Robotics' and 'MSc: Engineering Systems: Aerospace, Robotics, and Digital Engineering' programmes but no robotics-specific PhD is listed; no direct legged locomotion/RL locomotion lab was found at Skoltech, so it suits as a supplementary option; the institute is in Russia, so visa/travel/international collaboration restrictions should be checked separately (not checked in this task)"
+}

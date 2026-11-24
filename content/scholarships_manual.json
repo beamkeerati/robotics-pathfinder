@@ -1,0 +1,90 @@
+{
+ "note": "Hand-entered awards read directly from the funder's own announcement pages (same shape as scholarships.json; src = official). Past rounds are kept on purpose: the site shows them as the latest closed round and projects the next one.",
+ "checked": "2026-11-24",
+ "scholarships": [
+  {
+   "id": "pit-ntu-2027", "src": "official",
+   "title": "ทุนพระราชทานฯ ปริญญาเอก NTU ปีการศึกษา 2570 (HRH–NTU Scholarship)",
+   "org": "มูลนิธิเทคโนโลยีสารสนเทศตามพระราชดำริฯ (princess-it.org)", "cc": "SG", "country": "สิงคโปร์",
+   "levels": ["phd"], "deadline": "2026-12-06", "deadline_type": "date", "open": "2026-10-05",
+   "amount": "3,000 SGD ต่อเดือน เพิ่มเป็น 3,500 SGD เมื่อสอบผ่าน Qualifying Exam",
+   "cover": "ยกเว้นค่าลงทะเบียนเรียน · ระยะเวลาไม่เกิน 4 ปี · ไม่มีข้อผูกพันการชดใช้ทุน · หลักสูตรภาษาอังกฤษ",
+   "slots": "5 ทุน", "fee": "",
+   "link": "https://www.princess-it.org/scholarship/ntu/2027-ntu/2027-ntu-announce-apply/",
+   "inst": ["ntu"], "host": "",
+   "why": "เปิด 10 สาขา รวม School of Mechanical and Aerospace Engineering (MAE), School of Electrical and Electronic Engineering (EEE) และ College of Computing and Data Science · สำหรับคนไทย คัดเลือกผ่านมูลนิธิฯ"
+  },
+  {
+   "id": "pit-xjtu-2026", "src": "official",
+   "title": "ทุนพระราชทานฯ ปริญญาโท XJTU ปีการศึกษา 2569 (HRH–XJTU Scholarship)",
+   "org": "มูลนิธิเทคโนโลยีสารสนเทศตามพระราชดำริฯ (princess-it.org)", "cc": "CN", "country": "จีน",
+   "levels": ["ms"], "deadline": "2026-01-30", "deadline_type": "date", "open": "2025-12-13",
+   "amount": "3,000 หยวนต่อเดือน",
+   "cover": "เป็นทุนของ China Scholarship Council (CSC): ยกเว้นค่าลงทะเบียนเรียน ค่าที่พักในมหาวิทยาลัย และค่าประกันสุขภาพ · ระยะเวลาไม่เกิน 2 ปี (3 ปีในบางสาขา) · ไม่มีข้อผูกพันการชดใช้ทุน · หลักสูตรภาษาอังกฤษ",
+   "slots": "3 ทุน", "fee": "",
+   "link": "https://www.princess-it.org/scholarship/xjtu/2026-xjtu-announce-apply/",
+   "inst": ["xjtu"], "host": "",
+   "why": "เปิด 8 สาขา รวม Mechanical Engineering, Control Science and Engineering, Computer Science and Technology และ Electrical Engineering · สำหรับคนไทย คัดเลือกผ่านมูลนิธิฯ · รอบปี 2569 ปิดแล้ว (ประกาศผล 4 เม.ย. 2026)"
+  },
+  {
+   "id": "pit-skoltech-2026", "src": "official",
+   "title": "ทุนพระราชทานฯ ปริญญาโท Skoltech ปีการศึกษา 2569 (HRH–Skoltech Scholarship)",
+   "org": "มูลนิธิเทคโนโลยีสารสนเทศตามพระราชดำริฯ (princess-it.org)", "cc": "RU", "country": "รัสเซีย",
+   "levels": ["ms"], "deadline": "2026-04-24", "deadline_type": "date", "open": "2025-12-06",
+   "amount": "ค่าใช้จ่ายรายเดือน (ประกาศไม่ระบุจำนวน)",
+   "cover": "ยกเว้นค่าลงทะเบียนเรียน · ค่าประกันสุขภาพและประกันการเดินทาง · ค่าประกันชีวิตและอุบัติเหตุ · ค่าเดินทางระหว่างประเทศ · ระยะเวลาไม่เกิน 2 ปี · ไม่มีข้อผูกพันการชดใช้ทุน",
+   "slots": "3 ทุน", "fee": "",
+   "link": "https://www.princess-it.org/scholarship/skoltech/2026-skoltech-announce-apply/",
+   "inst": ["skoltech"], "host": "",
+   "why": "เปิด 3 สาขา: Energy Systems, Materials Science, Data Science — ไม่มีสาขาหุ่นยนต์โดยตรง · สำหรับคนไทย คัดเลือกผ่านมูลนิธิฯ · รอบปี 2569 ปิดแล้ว"
+  },
+  {
+   "id": "pit-skku-history", "src": "official",
+   "title": "ทุนพระราชทานฯ ปริญญาเอกและวิจัยหลังปริญญาเอก SKKU (รอบปี 2558–2561)",
+   "org": "มูลนิธิเทคโนโลยีสารสนเทศตามพระราชดำริฯ (princess-it.org)", "cc": "KR", "country": "เกาหลีใต้",
+   "levels": ["phd", "postdoc"], "deadline": "", "deadline_type": "varies_by_faculty", "open": "",
+   "amount": "ปริญญาเอกไม่เกิน 5 ทุนต่อปี และวิจัยหลังปริญญาเอกไม่เกิน 5 ทุนต่อปี",
+   "cover": "SKKU ถวายทุนเป็นระยะเวลา 4 ปี (พ.ศ. 2558–2561) ด้านนาโนเทคโนโลยี 3 สาขา: Graphene, Supercapacitor, Three-dimensional printing technology",
+   "slots": "", "fee": "",
+   "link": "https://www.princess-it.org/scholarship/skku/",
+   "inst": ["skku"], "host": "",
+   "why": "หน้าของมูลนิธิฯ ไม่มีประกาศรับสมัครรอบใหม่ — เก็บไว้เป็นประวัติว่าเคยมีทุนสายนี้ ควรสอบถาม scholarship@princess-it.org ว่ายังเปิดอยู่หรือไม่ · ไม่ใช่สาขาหุ่นยนต์"
+  },
+  {
+   "id": "pit-sutd-2026t2", "src": "official",
+   "title": "ทุนพระราชทานฯ ปริญญาเอก SUTD ปีการศึกษา 2569 ภาคเรียนที่ 2 (HRH–SUTD Scholarship)",
+   "org": "มูลนิธิเทคโนโลยีสารสนเทศตามพระราชดำริฯ (princess-it.org)", "cc": "SG", "country": "สิงคโปร์",
+   "levels": ["phd"], "deadline": "2026-09-04", "deadline_type": "date", "open": "2026-07-31",
+   "amount": "3,100 SGD ต่อเดือน เพิ่มเป็น 3,600 SGD เมื่อสอบผ่าน Qualifying Exam",
+   "cover": "ยกเว้นค่าลงทะเบียนเรียน · ระยะเวลาไม่เกิน 4 ปี · ไม่มีข้อผูกพันการชดใช้ทุน · หลักสูตรภาษาอังกฤษ",
+   "slots": "2 ทุน", "fee": "",
+   "link": "https://www.princess-it.org/scholarship/sutd/term2-2026-sutd-announce-apply/",
+   "inst": [], "host": "Singapore University of Technology and Design (SUTD)",
+   "why": "เปิด 4 กลุ่ม: Engineering Product Development (EPD), Engineering Systems and Design (ESD), Information Systems Technology and Design (ISTD), Science, Mathematics and Technology (SMT) · ต้องมีเกรดเฉลี่ย ป.ตรี ไม่ต่ำกว่า 3.25 · มีรอบภาคเรียนที่ 1 และ 2 ทุกปี"
+  },
+  {
+   "id": "pit-ucd-2026", "src": "official",
+   "title": "ทุนพระราชทานฯ ปริญญาโท University College Dublin ปีการศึกษา 2569 (HRH–UCD Scholarship)",
+   "org": "มูลนิธิเทคโนโลยีสารสนเทศตามพระราชดำริฯ (princess-it.org)", "cc": "IE", "country": "ไอร์แลนด์",
+   "levels": ["ms"], "deadline": "2026-04-10", "deadline_type": "date", "open": "2026-02-02",
+   "amount": "มหาวิทยาลัยรับผิดชอบค่าเล่าเรียน",
+   "cover": "หลักสูตรปริญญาโท 1 ปี · ฝ่ายไทย (กองงานในพระองค์ฯ) รับผิดชอบค่าใช้จ่ายในการดำรงชีวิตรวมค่าที่พัก · ไม่มีข้อผูกพันการชดใช้ทุน",
+   "slots": "2 ทุน", "fee": "",
+   "link": "https://www.princess-it.org/scholarship/ucd/2026-ucd-announce-apply/",
+   "inst": [], "host": "University College Dublin (UCD)",
+   "why": "เปิด College of Engineering and Architecture, College of Science และ School of Agriculture & Food Science · รอบปี 2569 ปิดแล้ว"
+  },
+  {
+   "id": "pit-ustc-2027", "src": "official",
+   "title": "ทุนพระราชทานฯ ปริญญาโท USTC ปีการศึกษา 2570 (HRH–USTC Scholarship)",
+   "org": "มูลนิธิเทคโนโลยีสารสนเทศตามพระราชดำริฯ (princess-it.org)", "cc": "CN", "country": "จีน",
+   "levels": ["ms"], "deadline": "2027-01-10", "deadline_type": "date", "open": "2026-10-30",
+   "amount": "3,000 หยวนต่อเดือน (ประมาณ 13,500 บาท) เมื่อผลการเรียนเป็นไปตามเกณฑ์",
+   "cover": "ค่าธรรมเนียมการศึกษา · ค่าประกันสุขภาพ · ที่พักในมหาวิทยาลัยหรือเงินสนับสนุนค่าที่พัก · ระยะเวลาไม่เกิน 3 ปี · หลักสูตรนานาชาติ",
+   "slots": "4 ทุน", "fee": "",
+   "link": "https://www.princess-it.org/scholarship/ustc/2027-ustc-announce-apply/",
+   "inst": [], "host": "University of Science and Technology of China (USTC)",
+   "why": "ปีการศึกษา 2570 เปิดเฉพาะ 2 สาขา: Quantum Information Science และ Chemistry — ไม่ตรงสายหุ่นยนต์"
+  }
+ ]
+}

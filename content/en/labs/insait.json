@@ -1,0 +1,39 @@
+{
+  "inst": "insait",
+  "directory": {"title": "INSAIT Vision Group – People page", "url": "https://vision.insait.ai/people/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "vision",
+      "name": "Vision Group at INSAIT (Computer Vision & Robotics)",
+      "pi": "Luc Van Gool",
+      "dept": "INSAIT, Sofia University 'St. Kliment Ohridski'",
+      "url": "https://vision.insait.ai",
+      "fields": ["rl", "manipulation", "perception", "other"],
+      "fit": "medium",
+      "focus": "A computer vision and multimodal AI group with a robotics strand: robotics foundation models for physical AI — VLA, dexterous manipulation, sim-to-real transfer, embodied perception and learning from human/robot experience (projects such as LADDER, AR-VLA). Legged locomotion is not mentioned",
+      "members": "4 faculty · 5 postdoc/research scientist · 23 PhD · 32 people in total (counted from the People page; excluding 2 visitors); the page tagged Robotics lists 4 PhD students (Nikolay Nikolov, Giuliano Albanese, Anna-Maria Halacheva, Sombit Dey)",
+      "members_n": 32,
+      "intl": "The working language is English; the member list covers many nationalities (names from many countries) but nationalities are not stated",
+      "alumni": "Not found on the web",
+      "join": "PhD applications are accepted on a rolling basis through the INSAIT platform: CV, degree certificate, transcript, motivation letter of at most 2 A4 pages, (recommended) 2 recommendation letters, English test results if available; results within 2 months, with a technical interview with an interested advisor; at the time of checking there were 'PhD, Computer Vision' and 'Postdoc, Computer Vision' positions (onsite in Sofia); those holding only a bachelor's do a Master's in the first two years with full funding",
+      "levels": ["phd", "postdoc"],
+      "recent": ["LADDER (ladderrobotics.ai) — a robotics project linked from the group page", "AR-VLA (arvla.insait.ai) — vision-language-action work", "No list of papers found on the pages that could be opened"],
+      "src": [
+        {"title": "Vision Group home", "url": "https://vision.insait.ai"},
+        {"title": "People page", "url": "https://vision.insait.ai/people/"},
+        {"title": "Openings", "url": "https://vision.insait.ai/openings/"},
+        {"title": "PhD Computer Vision opening", "url": "https://vision.insait.ai/openings/phd-computer-vision/"}
+      ],
+      "unverified": ["Where alumni go", "List of latest papers (the LADDER/AR-VLA projects were not opened)", "Other INSAIT groups related to robotics (none found on the pages read)", "No MS/intern positions stated on the openings page (only PhD and postdoc)"]
+    }
+  ],
+  "funding": [
+    "INSAIT PhD funding: a full fellowship of €39,684 per year (gross) per the Vision Group PhD opening page; up to 5 years (about the first 2 years focused on exploratory research, then up to 3 more years focused on the thesis)",
+    "Those with only a bachelor's do a master's in the first two years with full funding; if there is an external adviser, you typically spend about 3 months/year in that lab, all paid by INSAIT"
+  ],
+  "funding_src": [
+    {"title": "INSAIT Vision Group – PhD Computer Vision opening", "url": "https://vision.insait.ai/openings/phd-computer-vision/"}
+  ],
+  "notes": "The degree is awarded by INSAIT at Sofia University; eligibility: bachelor's/master's (or expected before the start) in CS, data science, mathematics, physics, statistics or electrical engineering (for robotics, explain in the letter how it relates to EE/CS); it is an institute focused on PhD/postdoc, not a robotics-specific MS programme; external search results mention a separate Graduate Research Fellowship (not confirmed from an official page)"
+}

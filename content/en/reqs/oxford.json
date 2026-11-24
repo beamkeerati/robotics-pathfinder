@@ -1,0 +1,67 @@
+{
+  "inst": "oxford",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "DPhil in Engineering Science (Department of Engineering Science, ORI) and the EPSRC CDT in Autonomous Intelligent Machines and Systems (AIMS, programme code 004018; 4 years: year 1 has taught courses of one course per week, about 16 courses, and 2 research projects, one with industry; years 2-4 DPhil research; a 2-3 month industry internship), taught in English",
+      "language": ["Oxford uses Higher/Standard level depending on the course; the level for the DPhil Engineering Science and the exact IELTS score were not confirmed from official pages (search results from a secondary source say IELTS 7.0); see unverified"],
+      "academic": ["Master's/bachelor's with first-class results or equivalent, as is normal at Oxford (not confirmed on the pages that could be read)", "ATAS: Oxford states that ATAS may apply to some science and engineering Master's/DPhil programmes, and the department will tell you after you receive an offer whether it is required (depends on the research topic)"],
+      "special": ["AIMS: students choose a project and main supervisor at the start of year 2 from a list of approved supervisors (ENG/CS) or propose their own project", "Normal DPhil: should contact a supervisor first (not confirmed from Oxford pages)", "The AIMS page does not state any required publications"],
+      "docs": ["Document list not confirmed (the Oxford admissions pages return 403)"],
+      "deadlines": [
+        {"label": "DPhil in Engineering Science, 2027-28 entry (first funding deadline)", "date": "2026-12-02", "note": "12:00 UK time, per search results of the official programme page, not read directly (403)"}
+      ],
+      "fees": "Overseas tuition for the DPhil Engineering Science in 2025-26 = GBP 33,370 per year (course information sheet 2025-26 per search results); 2026-27/2027-28 not confirmed; there is also a separate college fee, amount not confirmed; Clarendon or CDT scholarship holders do not pay tuition",
+      "how": "Choose a group in the Oxford Robotics Institute (e.g. Havoutis or Fallon) → apply online for the DPhil in Engineering Science before the funding deadline to be automatically considered for Clarendon, or apply to the AIMS CDT at aims.robots.ox.ac.uk (open for October 2027 entry; closing date not stated on the page)",
+      "src": [
+        {"title": "AIMS CDT: Study", "url": "https://aims.robots.ox.ac.uk/study"},
+        {"title": "ORI home", "url": "https://ori.ox.ac.uk/"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Clarendon Scholarships",
+      "levels": ["ms", "phd"],
+      "amount": "Living grant at least equal to the UKRI minimum doctoral stipend (2025-26 about GBP 20,780 per a secondary source; 2027-28 not yet announced)",
+      "covers": "Full tuition (Home and Overseas) + living grant as stated on the Oxford page (from search results)",
+      "eligibility": "Open to all nationalities; considered automatically if you apply by the course's funding deadline; excludes holders of a deferred 2027-28 offer or Oxford students continuing the same degree",
+      "special": "Some scholarships are shared with colleges/departments; no separate application",
+      "deadline": "2026-12-02",
+      "deadline_note": "Follows the funding deadline of the DPhil Engineering Science course (search results, not read directly)",
+      "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants"
+    },
+    {
+      "name": "EPSRC CDT AIMS studentship",
+      "levels": ["phd"],
+      "amount": "Search results state a stipend of GBP 31,000 for the TechExpert pilot (Home fee status); not confirmed for international students",
+      "covers": "Full 4-year studentship, as the AIMS page links to EPSRC/industry studentships",
+      "eligibility": "The AIMS page does not state eligibility for international students or a cap; UKRI generally limits international students to about 30% (secondary source)",
+      "special": "Email aims-cdt@robots.ox.ac.uk per search results; has industry studentships (e.g. MathWorks starting Oct 2027)",
+      "deadline": "",
+      "deadline_note": "The AIMS page says it is open for Oct 2027 entry, no closing date stated",
+      "url": "https://aims.robots.ox.ac.uk/study"
+    },
+    {
+      "name": "Global Rhodes Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "Not stated on the pages that could be read",
+      "covers": "Not stated on the pages that could be read",
+      "eligibility": "For countries without a constituency (Thailand has none of its own per search results)",
+      "special": "The Rhodes House page states that the Board of Trustees has suspended the awarding of Global Rhodes Scholarships with immediate effect",
+      "deadline": "",
+      "deadline_note": "Suspended as of 2026-11-24",
+      "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/global/eligibilitycriteria/"
+    }
+  ],
+  "unverified": [
+    "Exact IELTS/TOEFL score for the DPhil Engineering Science (secondary source in search results: IELTS 7.0; the Oxford pages return 403)",
+    "College fee, application fee, application documents, number of referees, minimum GPA",
+    "Whether a supervisor is required before applying",
+    "Overseas tuition for 2026-27 and 2027-28",
+    "ATAS: not confirmed whether a robotics DPhil requires ATAS (the Oxford page says the department tells you after an offer)",
+    "AIMS cap on international students and the exact stipend",
+    "College scholarships Thai students can use, and other scholarships such as Oxford-Thai, were not checked",
+    "Oxford's ms level (MSc/MEng) was not checked"
+  ]
+}

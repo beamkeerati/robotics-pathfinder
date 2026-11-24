@@ -1,0 +1,120 @@
+{
+  "inst": "vistec",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Master of Engineering Program in Information Science and Technology (International Program) ที่ School of Information Science and Technology (IST) — หน้าทางการไม่ระบุสาขาหุ่นยนต์หรือ AI โดยตรงและไม่ระบุภาษาสอน (ชื่อ 'International Program'); ที่อื่น: School of Energy Science and Engineering, Molecular Science and Engineering, Biomolecular Science and Engineering",
+      "language": [
+        "ต้องมีผลสอบภาษาอังกฤษทางการ (TOEFL, IELTS หรือ CU-TEP) 'generally required for all applicants' ตามหน้า Admission 2027",
+        "หน้าทางการที่อ่านได้ไม่กำหนดคะแนนขั้นต่ำ ถ้ายังไม่มีผลให้ติดต่อ admission@vistec.ac.th",
+        "หน้า Admission ไม่ระบุข้อยกเว้นภาษา (หนังสือรับรองภาษาที่ใช้สอน ผลค้นหาแจ้งว่ารับได้ แต่ไม่ได้เปิดอ่านหน้า FAQ)"
+      ],
+      "academic": [
+        "School of IST: ปริญญาตรีหรือโท (หรือกำลังจะจบปีสุดท้าย) สาย Physics, Mathematics, Computer, B.Eng./M.Eng. Computer, Mechanical, Electrical หรือสาขา IT/ICT ที่เกี่ยวข้อง",
+        "หน้าทางการไม่ระบุ GPA ขั้นต่ำ หรืออายุสูงสุด",
+        "ผู้ไม่ได้สอนเป็นภาษาอังกฤษต้องยื่นผลสอบเหมือนผู้สมัครทุกคน (ไม่มีกฎแยกไทย/ต่างชาติ)"
+      ],
+      "special": [
+        "หน้า Admission ไม่ได้กล่าวถึงการหาอาจารย์ที่ปรึกษาก่อนสมัคร หรือการจับคู่อาจารย์ (ไม่ระบุว่าบังคับ)",
+        "ผลงานตีพิมพ์/รางวัล/portfolio เป็นเอกสารเสริมไม่บังคับ",
+        "มีสอบข้อเขียนและสัมภาษณ์ในวัน 27 ก.พ. 2027 (ประกาศรายชื่อ 22 ก.พ.)",
+        "ผู้ถือทุน VISTEC ไม่มีพันธะหลังจบตามหน้า Scholarship and Support"
+      ],
+      "docs": [
+        "CV, ทรานสคริปต์",
+        "Statement of purpose และจดหมายแนะนำ (ส่งทีหลังได้ แต่ไม่เกินวันสัมภาษณ์)",
+        "ผลสอบ TOEFL/IELTS/CU-TEP",
+        "ไม่บังคับ: ผลงานตีพิมพ์ รางวัล portfolio",
+        "จำนวนจดหมายแนะนำไม่ได้ระบุในหน้าที่อ่าน"
+      ],
+      "deadlines": [
+        { "label": "Admission 2027 (เปิด 1 ต.ค. 2026)", "date": "2027-02-15", "note": "แจ้งสัมภาษณ์ 22 ก.พ. 2027; สอบ+สัมภาษณ์ 27 ก.พ. 2027; ประกาศผล 31 มี.ค. 2027" }
+      ],
+      "fees": "ผู้ได้ทุน VISTEC ได้ทุนเต็ม (ค่าเล่าเรียน ค่าวิจัย หอพักในสถาบัน) พร้อมเงินเดือน THB 15,000–20,000; อัตราค่าเล่าเรียนและค่าสมัครไม่พบในหน้าที่อ่าน",
+      "how": "สมัครออนไลน์ที่ admission.vistec.ac.th ช่วง 1 ต.ค.–15 ก.พ. โดยเลือก School → ส่งเอกสารและผลภาษา → สอบข้อเขียน/สัมภาษณ์ 27 ก.พ. → ประกาศผล 31 มี.ค. ติดต่อ admission@vistec.ac.th",
+      "src": [
+        { "title": "VISTEC Admission 2027", "url": "https://www.vistec.ac.th/admission" },
+        { "title": "VISTEC Education — Admission", "url": "https://vistec.ac.th/education/admission" },
+        { "title": "VISTEC Academic Programs", "url": "https://vistec.ac.th/education/academic-programs" },
+        { "title": "VISTEC Scholarship and Support", "url": "https://www.vistec.ac.th/education/scholarship-and-support" }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctor of Philosophy Program in Information Science and Technology (International Program) ที่ School of IST; โรงเรียนอื่น ๆ ของ VISTEC มี PhD ด้านพลังงาน วัสดุ และชีววิทยาโมเลกุล — ไม่มีหลักสูตรหุ่นยนต์ระบุชื่อในหน้าทางการ",
+      "language": [
+        "ต้องมีผลสอบ TOEFL, IELTS หรือ CU-TEP 'generally required for all applicants'",
+        "ไม่ระบุคะแนนขั้นต่ำในหน้าทางการที่อ่านได้",
+        "ถ้ายังไม่มีผลให้ติดต่อ admission@vistec.ac.th ก่อนปิดรับ"
+      ],
+      "academic": [
+        "ผู้ที่จบหรือกำลังจะจบปริญญาโท (หรือปริญญาตรีปีสุดท้าย) สาขา IST เช่นเดียวกับระดับ ms",
+        "หน้า Admission ไม่แยกเงื่อนไข PhD กับโท และไม่ระบุ GPA/ ผลงาน/อายุ",
+        "Srimedhi scholarship คัดจากผลการเรียนดีเด่น ทักษะการสื่อสารภาษาอังกฤษ และเป้าหมายการวิจัยต่างประเทศ"
+      ],
+      "special": [
+        "หน้า Admission ไม่ระบุว่าต้องมีอาจารย์รับก่อนสมัคร",
+        "ผลงานตีพิมพ์เป็นเอกสารไม่บังคับ (ระบุเป็น optional)",
+        "ผู้สมัครทุกคนต้องสอบข้อเขียนและสัมภาษณ์วัน 27 ก.พ. 2027",
+        "นักศึกษา PhD ไปฝึกวิจัยที่ห้องปฏิบัติการต่างประเทศได้สูงสุด 1 ปี; VISTEC-RGJ ต้องผ่านการคัดเลือกทั้งของ VISTEC และ RGJ"
+      ],
+      "docs": [
+        "CV, ทรานสคริปต์, ผลสอบ TOEFL/IELTS/CU-TEP",
+        "Statement of purpose และจดหมายแนะนำ (ส่งได้ทีหลังแต่ไม่เกินวันสัมภาษณ์)",
+        "ไม่บังคับ: ผลงานตีพิมพ์ รางวัล portfolio"
+      ],
+      "deadlines": [
+        { "label": "Admission 2027", "date": "2027-02-15", "note": "สัมภาษณ์/สอบ 27 ก.พ. 2027; ผล 31 มี.ค. 2027" }
+      ],
+      "fees": "ทุนเต็มสำหรับนักศึกษา PhD และ Master (เงินเดือน THB 15,000–20,000, ค่าเล่าเรียน ค่าวิจัย หอพักในสถาบัน รถรับส่งกรุงเทพรายสัปดาห์) ตามหน้า Scholarship and Support; ไม่ใช่การจ้างเป็นพนักงาน",
+      "how": "สมัครที่ admission.vistec.ac.th ช่วง 1 ต.ค.–15 ก.พ. (รอบเข้าปีถัดไป) → ส่งเอกสาร + ผลภาษา → สอบ/สัมภาษณ์ → ประกาศผล; รอบเข้า 2029 ยังไม่ประกาศ",
+      "src": [
+        { "title": "VISTEC Admission 2027", "url": "https://www.vistec.ac.th/admission" },
+        { "title": "VISTEC Scholarship and Support", "url": "https://www.vistec.ac.th/education/scholarship-and-support" },
+        { "title": "VISTEC Academic Programs", "url": "https://vistec.ac.th/education/academic-programs" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "VISTEC scholarship by PTT and Sponsors",
+      "levels": ["ms", "phd"],
+      "amount": "เงินเดือน THB 15,000–20,000 ต่อเดือน (ช่วงรวมของทุน VISTEC ตามหน้า Scholarship; ไม่แยกจำนวนต่อทุน)",
+      "covers": "ทุนเต็ม: สนับสนุนค่าเล่าเรียนและค่าวิจัย ค่าเดินทางประชุมวิชาการนานาชาติ หอพักในสถาบันตลอดระยะเรียน และรถรับส่งไปกรุงเทพรายสัปดาห์",
+      "eligibility": "เป็นทุนมาตรฐานสำหรับนักศึกษา PhD และ Master ทุกคนของ VISTEC; รับทั้งไทยและต่างชาติ; เกณฑ์รายละเอียดอื่นไม่ได้ระบุ",
+      "special": "ไม่มีพันธะหรือภาระผูกพันหลังจบตามหน้าทางการ; ไม่ได้ระบุเรื่องผลงานตีพิมพ์",
+      "deadline": "2027-02-15",
+      "deadline_note": "ได้รับพร้อมการรับเข้าเรียนตามรอบ Admission 2027 ไม่ต้องสมัครแยก (หน้าไม่ระบุขั้นตอนแยก)",
+      "url": "https://www.vistec.ac.th/education/scholarship-and-support"
+    },
+    {
+      "name": "Srimedhi scholarship (VISTEC)",
+      "levels": ["phd"],
+      "amount": "ไม่ระบุแยกในหน้า (ช่วงรวม THB 15,000–20,000 ต่อเดือน)",
+      "covers": "ทุนสำหรับนักศึกษา PhD เท่านั้น ไม่ระบุระยะเวลา",
+      "eligibility": "ผลการเรียนดีเด่น ทักษะการสื่อสารภาษาอังกฤษ และวัตถุประสงค์ชัดเจนในการวิจัยต่างประเทศ",
+      "special": "ไม่มีพันธะหลังจบตามหน้าทางการ",
+      "deadline": "",
+      "deadline_note": "ไม่ระบุกำหนดแยก",
+      "url": "https://www.vistec.ac.th/education/scholarship-and-support"
+    },
+    {
+      "name": "VISTEC-RGJ PhD scholarship",
+      "levels": ["phd"],
+      "amount": "ไม่ระบุในหน้า",
+      "covers": "ไม่ระบุในหน้า",
+      "eligibility": "ต้องผ่านการคัดเลือกโดยทั้งกรรมการ VISTEC และ RGJ",
+      "special": "สำหรับผู้สมัคร PhD เท่านั้น; ไม่มีพันธะหลังจบตามหน้าทางการ",
+      "deadline": "",
+      "deadline_note": "ไม่ระบุ",
+      "url": "https://www.vistec.ac.th/education/scholarship-and-support"
+    }
+  ],
+  "unverified": [
+    "คะแนนภาษาอังกฤษขั้นต่ำของ VISTEC: หน้า Admission 2027 ไม่ระบุ; ผลค้นหาอ้าง PDF ปี 2566 (TOEFL iBT 80 / ITP 550 / IELTS 6.0 / CU-TEP 80) แต่เปิดอ่านไม่ได้ (admission.vistec.ac.th ตอบ ECONNREFUSED) จึงไม่ใช้เป็นตัวเลขทางการ",
+    "FAQ ของ VISTEC (หนังสือรับรองภาษาที่ใช้สอนแทนผลสอบ, เกณฑ์ประเมิน) เปิดอ่านไม่ได้; รู้เพียงผลค้นหาเท่านั้น",
+    "อายุผู้สมัคร (มีเว็บรวมทุนอ้าง 22–35 / 25–40) ไม่ยืนยันจากหน้าทางการ",
+    "ค่าเล่าเรียนต่อปี ค่าสมัคร จำนวนจดหมายแนะนำ ภาษาสอนของหลักสูตร IST International Program และเงินเดือนแยกตามทุน: ไม่พบ",
+    "การติดต่ออาจารย์ก่อนสมัคร: หน้า Admission ไม่กล่าวถึง จึงไม่ระบุว่าบังคับหรือไม่",
+    "ระดับ intern/postdoc/job ของ VISTEC: มีเฉพาะ undergraduate internship 2 เดือนสำหรับนักศึกษาปริญญาตรีไทย จึงไม่ใส่ระดับ intern; หน้าสมัครงาน/postdoc ไม่ได้เปิดอ่าน"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "inst": "vistec",
+  "checked": "2026-11-24",
+  "city": "Rayong",
+  "currency": "THB",
+  "monthly": {
+    "rent": {
+      "low": 0,
+      "high": 0,
+      "note": "VISTEC: 'ไม่มีค่าที่พัก' หอพักนักศึกษาในมหาวิทยาลัยตลอดการศึกษา (ไม่ระบุค่าน้ำไฟ)"
+    },
+    "food": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "transport": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "insurance": {
+      "low": null,
+      "high": null,
+      "note": "หน้า VISTEC ไม่กล่าวถึงประกัน"
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "other": {
+      "low": null,
+      "high": null,
+      "note": ""
+    }
+  },
+  "official_total": "VISTEC ไม่ประเมินค่าครองชีพ; ทุนให้เงินเดือน THB 15,000-20,000/เดือน พร้อมหอพัก ไม่เสียค่าที่พัก",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "ไม่พบหน้าทางการเรื่องภาษีของเงินทุนหรือเงินเดือน"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "VISTEC - Accommodation",
+      "url": "https://vistec.ac.th/life@vistec/accommodation"
+    },
+    {
+      "title": "VISTEC - Scholarship and Support",
+      "url": "https://www.vistec.ac.th/education/scholarship-and-support"
+    }
+  ],
+  "unverified": [
+    "ไม่พบค่าอาหาร ค่าน้ำไฟ ค่าเดินทาง ค่าโทรศัพท์ในระยอง",
+    "ผลค้นหาจากเว็บบุคคลที่สามขัดกันเรื่องค่าน้ำไฟในหอ"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "inst": "kaist",
+  "checked": "2026-11-24",
+  "city": "Daejeon",
+  "currency": "KRW",
+  "monthly": {
+    "rent": {
+      "low": 94000,
+      "high": 700000,
+      "note": "low = ค่าหอ KAIST 94,000-280,000 วอน/เดือน ส่วนใหญ่ 94,000 (หน้า EE ของ KAIST ตามมาตรฐานปี 2026 สำหรับนักศึกษาบัณฑิตเกาหลี); high = ช่วงบนของ Study in Korea"
+    },
+    "food": {
+      "low": 200000,
+      "high": 300000,
+      "note": "Study in Korea: ค่าอาหาร 200,000-300,000 วอน/เดือน"
+    },
+    "transport": {
+      "low": 50000,
+      "high": 100000,
+      "note": "Study in Korea: ค่าเดินทาง 50,000-100,000 วอน/เดือน"
+    },
+    "insurance": {
+      "low": null,
+      "high": null,
+      "note": "Study in Korea รวมค่าประกันสุขภาพและค่าโทรศัพท์ไว้ในหมวด 'อื่นๆ' ไม่แยกตัวเลข; ทุน GKS/KAIST ครอบคลุมประกันสุขภาพแห่งชาติ (ดูหมายเหตุภาษี)"
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": "รวมอยู่ในหมวด 'อื่นๆ' ตามที่ Study in Korea แสดง"
+    },
+    "other": {
+      "low": 100000,
+      "high": 200000,
+      "note": "Study in Korea: ค่าใช้จ่ายอื่นๆ 100,000-200,000 วอน รวมค่าโทรศัพท์และประกันสุขภาพ"
+    }
+  },
+  "official_total": "Study in Korea (NIIED) ประเมินค่าครองชีพนักศึกษาต่างชาติ ประมาณ 750,000-1,000,000 วอนต่อเดือน (หมวดย่อยรวมกันได้ราว 850,000-1,300,000 วอน ซึ่งเว็บไม่อธิบายส่วนต่าง)",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "หน้าทุนของ KAIST ระบุ KGPS 1,000,000 วอน/เดือน (4 ภาคเรียน, ป.โท) และ KPS 300,000 วอน/เดือน (ป.เอก) ส่วน KAIST Scholarship จำนวนขึ้นกับงานวิจัย และรวมประกันสุขภาพแห่งชาติ; หน้านั้นไม่ได้พูดถึงภาษีของเงินทุน. เงินเดือน: NHIS ระบุเบี้ยสุขภาพ 2026 = 7.19% จ่ายฝ่ายละครึ่ง ไม่พบตัวอย่างคำนวณสุทธิฉบับทางการ"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "Study in Korea (NIIED) - Living expenses",
+      "url": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do"
+    },
+    {
+      "title": "NHIS - Contribution Rate",
+      "url": "https://www.nhis.or.kr/english/wbheaa02500m01.do"
+    },
+    {
+      "title": "KAIST Admission - KAIST scholarship (international graduate)",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship"
+    }
+  ],
+  "unverified": [
+    "ไม่พบตัวอย่างหักภาษี/ประกันสังคม 4 อย่างฉบับทางการที่ใช้คำนวณเงินเดือนสุทธิ",
+    "ไม่พบค่าธรรมเนียมวีซ่า/ค่ามัดจำ/ค่าตั๋วเครื่องบินที่เป็นทางการ",
+    "ตัวเลขแยกหมวดเป็นค่ากลางทั้งประเทศ ไม่ใช่เฉพาะเมือง",
+    "ค่าหอ 94,000-280,000 มาจากผลค้นหาของหน้า KAIST EE (ee.kaist.ac.kr/en/?p=21286) ซึ่งเปิดอ่านตรงไม่ได้ (404) จึงไม่ได้ใส่เป็น src"
+  ]
+}

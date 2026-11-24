@@ -1,0 +1,17 @@
+{
+  "inst": "bristol",
+  "checked": "2026-11-24",
+  "items": [
+    {"level": "phd", "what": "Number of Bristol Postgraduate Research Scholarships (full Home/Overseas tuition + stipend) for 2026/27 entry", "value": "8 Science scholarships + 8 Engineering scholarships (number of applicants not stated)", "year": "2026", "official": true, "note": "All nationalities; Home and Overseas are considered equally according to the scholarship page", "src": {"title": "PGR scholarships", "url": "https://www.bristol.ac.uk/science-engineering/postgraduate-research/pgr-scholarships/"}},
+    {"level": "phd", "what": "Number of EPSRC Doctoral Landscape Award scholarships at Bristol for 2026/27 and the cap on international applicants", "value": "12 Science + 16 Engineering scholarships; international students no more than 30% per cohort per grant", "year": "2026", "official": true, "note": "The award covers Home-rate tuition", "src": {"title": "PGR scholarships", "url": "https://www.bristol.ac.uk/science-engineering/postgraduate-research/pgr-scholarships/"}},
+    {"level": "phd", "what": "FARSCOPE CDT (robotics, Bristol+UWE) funded places per year and share of international students", "value": "About 10 funded places per year; international students can take up to 30% of fully funded places", "year": "2022", "official": true, "note": "The CDT is now closed to new applications according to Bristol's CDT page", "src": {"title": "FARSCOPE application FAQs", "url": "https://www.farscope.bris.ac.uk/application-faqs"}}
+  ],
+  "signals": [
+    "Lepora (Dexterous Robotics) states on his profile that PhD studentships are highly competitive, especially for international applicants, and that publications may be required if the applicant did not graduate from Bristol; his ARIA funding is open only to UK students",
+    "The Engineering Mathematics PhD requires contacting a supervisor and filling in a Supervisor Suitability Form before applying",
+    "The BRL page has no group specifically on legged locomotion, so there are few direct-fit supervisor options",
+    "There are two routes to full-tuition funding for international students: the Bristol Scholarship (8+8 awards) and the DLA (international students <=30%)"
+  ],
+  "read": "Assessment: a PhD at Bristol in 2029 is possible if there is research output and a supervisor agrees in advance, but few awards cover the overseas fee (about 16 Bristol Scholarships for the whole faculty per year) and no lab directly on legged locomotion was found; there is no official internship programme during the master's for Beam",
+  "unverified": ["Applicant statistics / PhD acceptance rate for Bristol or the Faculty of Science and Engineering", "Number of applicants per Bristol Scholarship/DLA award", "Number of Thai applicants"]
+}

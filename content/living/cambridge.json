@@ -1,0 +1,69 @@
+{
+ "inst": "cambridge",
+ "checked": "2026-11-24",
+ "city": "Cambridge",
+ "currency": "GBP",
+ "monthly": {
+  "rent": {
+   "low": 925,
+   "high": 925,
+   "note": "ที่พัก (หน้า Cambridge ปีการศึกษา 2027/28); ค่าห้องวิทยาลัยแต่ละแห่งต่างกัน"
+  },
+  "food": {
+   "low": 305,
+   "high": 305,
+   "note": ""
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "other": {
+   "low": 495,
+   "high": 495,
+   "note": "รวมเอง: personal items 175 + social 160 + study costs 35 + miscellaneous 125"
+  }
+ },
+ "official_total": "Cambridge Postgraduate (หน้า finance/maintenance ประมาณการ 2027/28): £20,700 ต่อปี หรือ £15,525 สำหรับ 9 เดือน; รวมต่อเดือน £1,725 (ไม่รวมค่าเดินทางมาอังกฤษ วีซ่า IHS ค่าเริ่มต้น). ผลค้นหาบอก 2026/27 เท่ากับ £19,860 ต่อปี (ยังไม่ได้เปิดหน้านั้น)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "ทุนปริญญาเอก UKRI ขั้นต่ำ £21,805 ต่อปี (London weighting £23,805) สำหรับ 1 ต.ค. 2026 ตามหน้า UKRI ซึ่งไม่พูดถึงภาษี; หน้าทุนวิจัยของ University of Bristol ระบุว่า 'Payments are in the form of a stipend, which is not considered taxable income' และ 'Full-time postgraduate research students are not deemed to be employed by the University' (ใช้เป็นหลักฐานว่า stipend ไม่เสียภาษี; เงินที่ได้จากสอนหรือเป็นลูกจ้างแยกต่างหากอาจต้องเสียภาษี — ยังไม่ได้ยืนยันกับหน้า HMRC)"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "UKRI - Get a studentship to fund your doctorate",
+   "url": "https://www.ukri.org/apply-for-funding/studentships-and-doctoral-training/get-a-studentship-to-fund-your-doctorate/"
+  },
+  {
+   "title": "University of Bristol - PhD studentships: terms and conditions",
+   "url": "https://www.bristol.ac.uk/fees-funding/postgraduate/terms-conditions/"
+  },
+  {
+   "title": "GOV.UK - Student visa: money you need (UKVI maintenance)",
+   "url": "https://www.gov.uk/student-visa/money"
+  },
+  {
+   "title": "Cambridge Postgraduate - Maintenance (living costs)",
+   "url": "https://www.postgraduate.study.cam.ac.uk/finance/maintenance"
+  }
+ ],
+ "unverified": [
+  "ตัวเลขที่เปิดอ่านได้เป็นของปี 2027/28 ไม่ใช่ 2026/27",
+  "ไม่แยกค่าเดินทาง ประกัน โทรศัพท์",
+  "หน้า Cambridge ไม่เอ่ยถึง UKVI; ตัวเลข UKVI ที่ใส่คือจาก GOV.UK (ต่างจากงบของมหาวิทยาลัย)"
+ ]
+}

@@ -1,0 +1,239 @@
+{
+  "inst": "kit",
+  "directory": {
+    "title": "KIT Institute for Information Management in Engineering (IMI) — Research > Labs, และเว็บ IAR/H2T",
+    "url": "https://www.imi.kit.edu/english/4418.php"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "mairo",
+      "name": "Machine Intelligence and Robotics Lab (MaiRo)",
+      "pi": "Arne Rönnau",
+      "dept": "Institute for Information Management in Engineering (IMI), KIT",
+      "url": "https://www.imi.kit.edu/english/4418.php",
+      "fields": [
+        "legged",
+        "rl",
+        "control",
+        "manipulation",
+        "perception"
+      ],
+      "fit": "high",
+      "focus": "ยืนยันแล้วว่ามี MaiRo Lab ที่ KIT — เป็นแล็บของ IMI (ไม่ใช่ของ IAR) พัฒนาหุ่นยนต์ที่เคลื่อนที่ในสภาพแวดล้อมไม่คุ้นเคย จัดการวัตถุ และปรับตัวได้ โดยรวมการออกแบบหุ่นยนต์ dynamics และ perception กับ machine learning. หัวข้อวิจัย: Legged Locomotion (RL สำหรับ dynamic skills เช่นทรงตัว กู้สมดุล เดินสองขา, quadruped เงียบ), Dynamic/Mobile Manipulation, Hardware Design, Perception & Navigation; รูปในหน้าเว็บเป็น ANYmal พร้อมแขน DynaArm",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "เว็บเป็นภาษาอังกฤษ; ไม่พบข้อมูลสัดส่วนนักศึกษาต่างชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้า Jobs ของ IMI (อ่าน 2026-11-24) ระบุว่าตอนนี้ไม่มีตำแหน่ง research assistant ว่าง; สมัครด้วยอีเมลถึง info@imi.kit.edu พร้อม cover letter, CV, transcript; มีหมวดนักศึกษาช่วยงานและ internship (ยังไม่ระบุตำแหน่งเฉพาะ)",
+      "levels": [
+        "intern",
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Legged Locomotion research area: RL สำหรับ dynamic locomotion + silent quadruped locomotion (หน้า Legged Locomotion ของแล็บ)",
+        "KIT Vacancy No. 1065/2025 — postdoc Machine Intelligence and Robotics (ผลค้นหาระบุ ANYmal D + Unitree GO2 แต่เปิดหน้าไม่ได้)"
+      ],
+      "src": [
+        {
+          "title": "MaiRo — Machine Intelligence and Robotics Lab",
+          "url": "https://www.imi.kit.edu/english/4418.php"
+        },
+        {
+          "title": "Legged Locomotion",
+          "url": "https://www.imi.kit.edu/english/4840.php"
+        },
+        {
+          "title": "Prof. Arne Rönnau",
+          "url": "https://imi.kit.edu/english/21_4229.php"
+        },
+        {
+          "title": "IMI Jobs",
+          "url": "https://www.imi.kit.edu/english/4184.php"
+        },
+        {
+          "title": "IMI Team",
+          "url": "https://www.imi.kit.edu/english/21.php"
+        }
+      ],
+      "unverified": [
+        "จำนวนสมาชิกเฉพาะแล็บ (หน้า Team ของ IMI ไม่แยกว่าใครอยู่ MaiRo; รวม research associates 17 คนของทั้งสถาบัน)",
+        "alumni",
+        "รายชื่อหุ่นยนต์ที่ใช้จริง (หน้าไม่ระบุชื่อ; ANYmal เห็นจากรูป; ANYmal D/Unitree GO2 มาจากผลค้นหาประกาศ postdoc ซึ่งเปิดหน้าไม่ได้)",
+        "ผลงานตีพิมพ์ล่าสุด"
+      ]
+    },
+    {
+      "id": "alr",
+      "name": "Autonomous Learning Robots Lab (ALR)",
+      "pi": "Gerhard Neumann",
+      "dept": "Institute for Anthropomatics and Robotics (IAR), Department of Informatics",
+      "url": "https://alr.iar.kit.edu/",
+      "fields": [
+        "rl",
+        "manipulation",
+        "control"
+      ],
+      "fit": "medium",
+      "focus": "ตั้งแต่ ม.ค. 2020 พัฒนา machine learning สำหรับหุ่นยนต์: diffusion-based policies, imitation learning, RL บน point cloud, graph network simulators, variational inference; ได้ ERC Consolidator Grant SMARTI³ (AR teleoperation + robot foundation models). เน้น robot learning ทั่วไป ไม่ใช่ legged โดยตรง",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "เว็บภาษาอังกฤษ; ผลงานตีพิมพ์ NeurIPS/ICML/ICLR/CoRL",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าแรกไม่ระบุตำแหน่งว่างหรือวิธีสมัคร (เว็บหลักของแล็บคือ alr-kit.de ตามหน้านี้ ยังไม่ได้เปิด)",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "SMARTI³ — ERC Consolidator Grant",
+        "Diffusion-based policies / imitation learning (NeurIPS, ICML, ICLR, CoRL — ตามหน้าแล็บ)"
+      ],
+      "src": [
+        {
+          "title": "ALR Lab home",
+          "url": "https://alr.iar.kit.edu/"
+        }
+      ],
+      "unverified": [
+        "จำนวนสมาชิก",
+        "alumni",
+        "ตำแหน่งว่าง"
+      ]
+    },
+    {
+      "id": "h2t",
+      "name": "High Performance Humanoid Technologies Lab (H²T)",
+      "pi": "Tamim Asfour",
+      "dept": "Institute for Anthropomatics and Robotics (IAR)",
+      "url": "https://h2t.iar.kit.edu/english/index.php",
+      "fields": [
+        "humanoid",
+        "manipulation",
+        "perception",
+        "hri"
+      ],
+      "fit": "medium",
+      "focus": "หุ่นยนต์ humanoid ตระกูล ARMAR (ARMAR-III, -6, ล่าสุด ARMAR-7 สำหรับบ้าน/สถานดูแล): grasping และ mobile manipulation, เรียนรู้จากการสังเกตมนุษย์, human motion modelling, active vision/haptics, สถาปัตยกรรมซอฟต์แวร์ ArmarX; ทำ exoskeleton และมือเทียมด้วย — ไม่ใช่ locomotion หลัก",
+      "members": "ศาสตราจารย์ 1 · postdoc/senior 2 · PhD 16 · เจ้าหน้าที่ 4 · รวม 23 คน (นับจากหน้า Team; ไม่รวม PhD ภายนอก 2, honorary prof 1)",
+      "members_n": 23,
+      "intl": "เว็บภาษาอังกฤษ",
+      "alumni": "หน้าแรกกล่าวถึงเฉพาะ Dr. Jianfeng Gao (รางวัลวิทยานิพนธ์ดีเด่นภาควิชา Informatics 2024/2025) — ไม่มีรายชื่อ alumni ให้นับ",
+      "join": "มีหน้า Jobs ในเว็บ (ไม่มีรายการในหน้าแรก) — ต้องดูประกาศ; ไม่พบข้อมูลสมัครแบบติดต่ออาจารย์ก่อน",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "ARMAR-7 humanoid",
+        "ArmarX software architecture"
+      ],
+      "src": [
+        {
+          "title": "H²T home",
+          "url": "https://h2t.iar.kit.edu/english/index.php"
+        },
+        {
+          "title": "H²T team",
+          "url": "https://h2t.iar.kit.edu/english/team.php"
+        }
+      ],
+      "unverified": [
+        "alumni destinations",
+        "ตำแหน่งว่างปัจจุบัน"
+      ]
+    },
+    {
+      "id": "hcr",
+      "name": "Optimization and Biomechanics for Human-Centred Robotics (BioRobotics Lab, IAR-HCR)",
+      "pi": "Katja Mombaur",
+      "dept": "Institute for Anthropomatics and Robotics (IAR)",
+      "url": "https://hcr.iar.kit.edu",
+      "fields": [
+        "humanoid",
+        "control",
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "สี่หัวข้อ: Optimization, Humanoid Robots, Biomechanics, Wearable and Mobility Assistance Robots — สร้าง motion generation, control และ learning ที่รวมโมเดลกับ optimization; หน้าเว็บไม่ได้ระบุ legged/MPC โดยตรงและไม่ระบุชื่อหุ่นยนต์",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าแรกมีหัวข้อ Thesis Topics แต่ไม่แสดงตำแหน่งว่าง",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "IAR-HCR home",
+          "url": "https://hcr.iar.kit.edu"
+        }
+      ],
+      "unverified": [
+        "จำนวนสมาชิก",
+        "alumni",
+        "แพลตฟอร์มหุ่นยนต์",
+        "ตำแหน่งว่าง",
+        "ผลงานล่าสุด"
+      ]
+    },
+    {
+      "id": "irl",
+      "name": "Intuitive Robots Lab (IRL)",
+      "pi": "",
+      "dept": "Institute for Anthropomatics and Robotics (IAR)",
+      "url": "https://www.irl.iar.kit.edu/42.php",
+      "fields": [
+        "rl",
+        "manipulation"
+      ],
+      "fit": "low",
+      "focus": "หน้าที่เปิดได้เป็นแค่แผนผังเว็บ (Research, Team, Jobs, Lectures, Thesis, Events รวม RIG Foundation Model Bootcamp) — ไม่มีรายละเอียดงานวิจัยให้อ่าน",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "มีหมวด Jobs และ Thesis ในเว็บ แต่ยังไม่ได้อ่านเนื้อหา",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "IRL sitemap",
+          "url": "https://www.irl.iar.kit.edu/42.php"
+        }
+      ],
+      "unverified": [
+        "หัวหน้าแล็บ (หน้า alumni IAS ของ Darmstadt ระบุ Rudolf Lioutikov เป็น Assistant Professor ที่ KIT แต่ไม่ได้ยืนยันว่าเป็นหัวหน้า IRL)",
+        "งานวิจัย",
+        "จำนวนสมาชิก",
+        "ตำแหน่งว่าง"
+      ]
+    }
+  ],
+  "funding": [
+    "ตำแหน่งนักวิจัยปริญญาเอกที่ KIT มักเป็นพนักงาน (research associate) ผ่านประกาศรับสมัครของแต่ละแล็บ — หน้า KHYS ระบุ 'job positions' เป็นช่องทางหลัก; ไม่พบตัวเลข TV-L/เปอร์เซ็นต์ในหน้าที่อ่านได้",
+    "KHYS (Karlsruhe House of Young Scientists) แสดงทางเลือก: doctoral programs, scholarships, State Graduate Funding (LGF), KIT Graduate Excellence Program (GradExcPro), Aspirant Grant (Doc) และ Research Travel Grant สำหรับผู้สมัครต่างชาติ — ยังไม่ได้อ่านจำนวนเงิน",
+    "ทุนโครงการ IMPULSE (เดิม MINTernship) ให้เฉพาะมหาวิทยาลัยพันธมิตร (Waterloo, Western Ontario, QUT, UNC Charlotte) — Beam ไม่เข้าเกณฑ์"
+  ],
+  "funding_src": [
+    {
+      "title": "KHYS — Karlsruhe House of Young Scientists",
+      "url": "https://www.khys.kit.edu/english/index.php"
+    },
+    {
+      "title": "IMPULSE Summer Research Program",
+      "url": "https://www.intl.kit.edu/staff/22883.php"
+    }
+  ],
+  "notes": "MaiRo Lab มีจริง: Machine Intelligence and Robotics Lab ของ Prof. Arne Rönnau ที่ Institute for Information Management in Engineering (IMI) คณะวิศวกรรมเครื่องกล KIT — เป็นแล็บ legged locomotion ที่ตรงสายที่สุดของ KIT (สายอื่นเด่นด้าน humanoid/manipulation/robot learning). ตอนอ่านหน้า Jobs (2026-11-24) ยังไม่มี research assistant ว่าง จึงต้องติดตามประกาศที่ jobs.pse.kit.edu และอีเมลสอบถามได้ที่ info@imi.kit.edu"
+}

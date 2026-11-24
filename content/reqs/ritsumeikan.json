@@ -1,0 +1,259 @@
+{
+  "inst": "ritsumeikan",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Graduate School of Science and Engineering (GSSE), major 'Advanced Mechanical Engineering and Robotics' (courses: Mechanical Engineering, Robotics, Micro Systems Technology) — English-based Degree Program ที่ Biwako-Kusatsu Campus; major อื่น: Electrical, Electronic and Computer Systems; Mathematics and Physics; Architectural, Environmental and Civil Engineering",
+      "language": [
+        "English-based Regular Admissions (GSSE): TOEIC L&R 785 · TOEFL iBT 4.5 (สเกลคะแนนใหม่ ตามที่พิมพ์ในไกด์ไลน์) · IELTS 5.5 · Duolingo 100; ผลสอบต้องไม่เก่ากว่า 2 ปีก่อนวันเริ่มรับสมัคร",
+        "ไม่รับการสอบอื่น; TOEFL ใช้คะแนนวันสอบวันเดียว (ไม่ใช้ MyBest); ถ้าสอบไม่ได้ ให้ส่งหนังสือรับรองจากมหาวิทยาลัยเดิมว่าเรียนหลักสูตรสอนเป็นอังกฤษ",
+        "เส้นทาง MEXT (University Recommendation): ทุกทักษะและคะแนนรวมต้องเทียบเท่า CEFR B2 ขึ้นไป (TOEIC L&R / TOEFL iBT / IELTS / Duolingo) หรือจบหลักสูตรสอนอังกฤษ"
+      ],
+      "academic": [
+        "จบ ป.ตรี (16 ปีการศึกษา หรือหลักสูตรอย่างน้อย 3 ปีที่ได้ปริญญา) หรือคาดว่าจะจบก่อนเข้าเรียน; ถ้าไม่จบจริงภายใน 25 ก.ย. 2027 จะถูกเพิกถอน",
+        "ไกด์ไลน์ GSSE ไม่ได้ระบุ GPA ขั้นต่ำ อันดับมหาวิทยาลัย หรือ GRE",
+        "ผู้ที่ไม่เข้าข่ายข้างต้นแต่ถือว่าเทียบเท่า ต้องอายุ 22 ปีและขอตรวจคุณสมบัติเบื้องต้นภายใน 4 มี.ค. 2027"
+      ],
+      "special": [
+        "ต้องติดต่ออาจารย์ที่จะเป็นที่ปรึกษาและทำ pre-counseling เรื่องแผนวิจัยก่อนสมัคร; Research Plan ต้องให้อาจารย์ใส่ชื่อ (ไม่มีชื่ออาจารย์ = ถือเป็นโมฆะ)",
+        "ถ้าไม่พบอีเมลอาจารย์สาธารณะ ใช้ฟอร์ม Pre-Matching Application",
+        "คัดเลือกด้วยเอกสาร (Document Screening); ไม่พบข้อสอบข้อเขียน/สัมภาษณ์ในไกด์ไลน์; หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์",
+        "ไม่พบ bond หรือข้อกำหนดภาษาญี่ปุ่นสำหรับหลักสูตรอังกฤษ"
+      ],
+      "docs": [
+        "ผ่านระบบ Ritsu-Mate: รูปถ่าย, Personal Information (Form GSSE 1), Research Plan (Form GSSE 2 ที่อาจารย์ลงชื่อ), certificate of (expected) graduation, transcript",
+        "ผลภาษาอังกฤษ, Declaration of Financial Resources (Form GSSE 4; ถ้ามีทุนให้แนบหลักฐาน), สำเนาหน้าข้อมูลพาสปอร์ต, ใบโอนค่าสมัคร (กรณีโอนต่างประเทศ)",
+        "Research Plan ต้องเขียนเอง — ห้ามใช้ generative AI (อาจถือเป็นการทุจริตทางวิชาการ)"
+      ],
+      "deadlines": [
+        {
+          "label": "รับเข้า ก.ย. 2027 (English-based Regular Admissions) — สมัคร 1–15 เม.ย. 2027 ผ่าน Ritsu-Mate",
+          "date": "2027-04-15",
+          "note": "ประกาศผล 3 มิ.ย. 2027; ขอตรวจคุณสมบัติเบื้องต้นภายใน 4 มี.ค. 2027; ไม่ได้อ่านกำหนดการรอบ ก.ย. 2029"
+        }
+      ],
+      "fees": "ค่าสมัคร ¥5,000 · ค่าแรกเข้า ¥200,000 (ปี 2027) · ค่าเล่าเรียน GSSE (ไม่รวมหลักสูตร Mathematics) ¥675,900 ต่อภาค = ¥1,351,800 ต่อปี (ปีที่ 1 และ 2); ยังมี miscellaneous membership fees เพิ่ม (ไม่ได้อ่านตัวเลขปี 2027); ผู้รับ MEXT ยกเว้นค่าแรกเข้าและค่าเล่าเรียน",
+      "how": "ดู List of Professor's Course Affiliation แล้วคุยกับอาจารย์ → ได้ Research Plan ที่อาจารย์ลงชื่อ → สมัครออนไลน์ใน Ritsu-Mate พร้อมเอกสารและชำระค่าสมัคร → ประกาศผล 3 มิ.ย. 2027 สำหรับเข้า ก.ย. 2027. ถ้าต้องการทุน MEXT ให้สมัครทางเส้นทาง MEXT-based admissions แทน",
+      "src": [
+        {
+          "title": "GSSE Application Guidelines, September 2027 enrollment",
+          "url": "https://www.ritsumei.ac.jp/gr/file/202709se.pdf"
+        },
+        {
+          "title": "GSSE admissions: degree-seeking students",
+          "url": "https://en.ritsumei.ac.jp/gsse/admission/info.html"
+        },
+        {
+          "title": "Ritsumeikan Tuition and Fees AY2027",
+          "url": "https://www.ritsumei.ac.jp/file.jsp?id=505240"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "GSSE ระดับ ป.เอก: ทั้ง 4 major เปิดแบบ English-based Degree Program รวม 'Advanced Mechanical Engineering and Robotics' ที่ Biwako-Kusatsu Campus",
+      "language": [
+        "English-based Regular Admissions (GSSE): TOEIC L&R 785 · TOEFL iBT 4.5 (สเกลคะแนนใหม่ ตามที่พิมพ์ในไกด์ไลน์) · IELTS 5.5 · Duolingo 100; ผลสอบต้องไม่เก่ากว่า 2 ปีก่อนวันเริ่มรับสมัคร",
+        "ไม่รับการสอบอื่น; TOEFL ใช้คะแนนวันสอบวันเดียว (ไม่ใช้ MyBest); ถ้าสอบไม่ได้ ให้ส่งหนังสือรับรองจากมหาวิทยาลัยเดิมว่าเรียนหลักสูตรสอนเป็นอังกฤษ",
+        "เส้นทาง MEXT (University Recommendation): ทุกทักษะและคะแนนรวมต้องเทียบเท่า CEFR B2 ขึ้นไป (TOEIC L&R / TOEFL iBT / IELTS / Duolingo) หรือจบหลักสูตรสอนอังกฤษ"
+      ],
+      "academic": [
+        "จบ ป.โทหรือเทียบเท่า หรือคาดว่าจะจบก่อนเข้าเรียน (ก.ย. 2027 ต้องจบภายใน 25 ก.ย. 2027) — ผู้จะจบ ป.โท ส.ค. 2029 เข้ากับรอบ ก.ย. 2029 ตามกฎ 'expected' (อนุมานจากไกด์ไลน์ปี 2027)",
+        "ผู้ที่ทำวิจัยที่มหาวิทยาลัย/สถาบันวิจัยอย่างน้อย 2 ปีหลังจบ ป.ตรี หรืออายุ 24 ปีขึ้นไปอาจขอตรวจคุณสมบัติเบื้องต้นภายใน 4 มี.ค. 2027",
+        "ไม่พบเกณฑ์ GPA/GRE ในไกด์ไลน์"
+      ],
+      "special": [
+        "ต้องติดต่ออาจารย์ที่จะเป็นที่ปรึกษาและทำ pre-counseling เรื่องแผนวิจัยก่อนสมัคร; Research Plan ต้องให้อาจารย์ใส่ชื่อ (ไม่มีชื่ออาจารย์ = ถือเป็นโมฆะ)",
+        "ถ้าไม่พบอีเมลอาจารย์สาธารณะ ใช้ฟอร์ม Pre-Matching Application",
+        "คัดเลือกด้วยเอกสาร (Document Screening); ไม่พบข้อสอบข้อเขียน/สัมภาษณ์ในไกด์ไลน์; หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์",
+        "ไม่พบ bond หรือข้อกำหนดภาษาญี่ปุ่นสำหรับหลักสูตรอังกฤษ"
+      ],
+      "docs": [
+        "ผ่านระบบ Ritsu-Mate: รูปถ่าย, Personal Information (Form GSSE 1), Research Plan (Form GSSE 2 ที่อาจารย์ลงชื่อ), certificate of (expected) graduation, transcript",
+        "ผลภาษาอังกฤษ, Declaration of Financial Resources (Form GSSE 4; ถ้ามีทุนให้แนบหลักฐาน), สำเนาหน้าข้อมูลพาสปอร์ต, ใบโอนค่าสมัคร (กรณีโอนต่างประเทศ)",
+        "Research Plan ต้องเขียนเอง — ห้ามใช้ generative AI (อาจถือเป็นการทุจริตทางวิชาการ)"
+      ],
+      "deadlines": [
+        {
+          "label": "รับเข้า ก.ย. 2027 (English-based Regular Admissions) — สมัคร 1–15 เม.ย. 2027 ผ่าน Ritsu-Mate",
+          "date": "2027-04-15",
+          "note": "ประกาศผล 3 มิ.ย. 2027; ขอตรวจคุณสมบัติเบื้องต้นภายใน 4 มี.ค. 2027; ไม่ได้อ่านกำหนดการรอบ ก.ย. 2029"
+        }
+      ],
+      "fees": "ค่าสมัคร ¥5,000 · ค่าแรกเข้า ¥200,000 · ค่าเล่าเรียนทุก graduate school ¥250,000 ต่อภาค = ¥500,000 ต่อปี (ปี 2027, 3 ปีมาตรฐาน); miscellaneous membership fees เพิ่ม; ไม่พบเงินเดือนนักศึกษา ป.เอกของมหาวิทยาลัย; ผู้รับ MEXT ยกเว้นค่าแรกเข้าและค่าเล่าเรียน",
+      "how": "ขั้นตอนเหมือน ป.โท: ติดต่ออาจารย์ → Research Plan ที่ลงชื่อ → สมัครใน Ritsu-Mate → ประกาศผล (3 มิ.ย. 2027 สำหรับเข้า ก.ย. 2027). ผู้สมัครที่อยากได้ MEXT ใช้เส้นทาง MEXT-based admissions (ผ่านการคัดเลือกแล้วมหาวิทยาลัยเสนอชื่อ)",
+      "src": [
+        {
+          "title": "GSSE Application Guidelines, September 2027 enrollment",
+          "url": "https://www.ritsumei.ac.jp/gr/file/202709se.pdf"
+        },
+        {
+          "title": "Ritsumeikan Tuition and Fees AY2027",
+          "url": "https://www.ritsumei.ac.jp/file.jsp?id=505240"
+        },
+        {
+          "title": "GSSE admissions: degree-seeking students",
+          "url": "https://en.ritsumei.ac.jp/gsse/admission/info.html"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Research Student (นักศึกษาวิจัย/exchange research student) ของ GSSE: เปิดเฉพาะนักศึกษาบัณฑิตศึกษา (ป.โท/ป.เอก) จากมหาวิทยาลัยคู่ความร่วมมือในหน้า Global Network; ป.ตรีไม่มีสิทธิ์",
+      "language": [
+        "หน้าไม่ระบุคะแนนภาษา"
+      ],
+      "academic": [
+        "เป็นนักศึกษาบัณฑิตศึกษาที่มหาวิทยาลัยคู่ความร่วมมือ (ไม่ได้ตรวจว่า Kookmin อยู่ในรายชื่อหรือไม่)"
+      ],
+      "special": [
+        "ผู้แทนสถาบันต้นสังกัดส่ง CV และแผนวิจัยให้มหาวิทยาลัย; หาอาจารย์ได้จากหน้า Researchers; ไม่ระบุว่าต้องมีความยินยอมของอาจารย์",
+        "MEXT University Recommendation ไม่เปิดให้ non-degree research student"
+      ],
+      "docs": [
+        "8 รายการ: ใบสมัคร, จดหมายแนะนำ, declaration, research proposal (Word), CV, สำเนาพาสปอร์ต, รูปถ่าย, ตารางเที่ยวบิน (ถ้ามี) — ส่งทาง express post และอีเมลถึง Administrative Office"
+      ],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูลบนเว็บ",
+      "how": "ผ่านผู้แทนของมหาวิทยาลัยคู่ความร่วมมือ ส่งเอกสาร แล้ว Ritsumeikan ยื่น COE ให้ (ใช้เวลาเกิน 1 เดือน) → ขอวีซ่า → สมัครหอ BKC International House ได้. ติดต่อ se-admw1@st.ritsumei.ac.jp",
+      "src": [
+        {
+          "title": "GSSE Research Students",
+          "url": "https://en.ritsumei.ac.jp/gsse/admission/research.html"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "MEXT Scholarship, Embassy Recommendation (Research Students) via the Embassy of Japan in Thailand",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "ต่อเดือน: ปริญญาโท ¥144,000 · ปริญญาเอก ¥145,000 · นักศึกษาเตรียมภาษา/non-regular ¥143,000 (ไกด์ไลน์ MEXT FY2027; บวกเพิ่ม ¥2,000–3,000 ในบางภูมิภาค)",
+      "covers": "ค่าสอบเข้า ค่าแรกเข้า ค่าเล่าเรียน (ยกเว้น), ตั๋วเครื่องบินไป-กลับชั้นประหยัดตามระเบียบ MEXT, เงินรายเดือน; 6 เดือนแรกเป็นการเตรียมภาษาญี่ปุ่นสำหรับผู้ที่ต้องเรียน; ระยะเวลาเท่ากับหลักสูตรมาตรฐาน",
+      "eligibility": "เกิดตั้งแต่ 2 เม.ย. 1992 เป็นต้นไป; จบ ป.ตรี (16 ปีการศึกษา) สำหรับ ป.โท หรือ ป.โทสำหรับ ป.เอก; พลเมืองประเทศที่มีความสัมพันธ์ทางการทูตกับญี่ปุ่น; ต้องเต็มใจเรียนภาษาญี่ปุ่น; ผู้เคยรับทุน MEXT ต้องเว้นระยะอย่างน้อย 3 ปีตามเงื่อนไข",
+      "special": "สมัครผ่านสถานทูตญี่ปุ่นในไทย (สอบข้อเขียนญี่ปุ่น+อังกฤษ และสัมภาษณ์) แล้ว MEXT เป็นผู้ตัดสินขั้นสุดท้าย; ผู้ผ่านคัดเลือกสถานทูตขอ acceptance letter จากRitsumeikan โดยส่ง PDF รวมเอกสารทางอีเมลถึง cger-bkc@st.ritsumei.ac.jp ต้องระบุอาจารย์ที่ต้องการในแบบสำรวจ (ไม่ต้องได้รับความยินยอมก่อน และมหาวิทยาลัยอาจจัดอาจารย์คนอื่น); GSSE สอนอังกฤษ ไม่ต้องใช้ภาษาญี่ปุ่น",
+      "deadline": "2026-09-01",
+      "deadline_note": "ขั้น acceptance letter ของ Ritsumeikan: ต้องติดต่อภายใน 1 ก.ย. 2026 สำหรับปีเข้า 2026 (รอบล่าสุดที่หน้าระบุ); ส่วนวันปิดรับของสถานทูตญี่ปุ่นในไทยไม่พบข้อมูล (หน้าสถานทูตเปิดไม่ได้)",
+      "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf"
+    },
+    {
+      "name": "MEXT Scholarship, University Recommendation (Ritsumeikan University, GSSE)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "¥143,000–145,000 ต่อเดือน (ตามเอกสาร outline ของ Ritsumeikan; อาจเปลี่ยนตามงบประมาณ)",
+      "covers": "ยกเว้นค่าแรกเข้าและค่าเล่าเรียนตลอดช่วงรับทุน; ตั๋วเครื่องบินขามาญี่ปุ่นชั้นประหยัดไปสนามบิน KIX (ขากลับตามเงื่อนไข MEXT); ป.โท 2 ปี ป.เอก 3 ปี; เตรียมเงินสำรอง ¥200,000–250,000 สำหรับ 5–6 สัปดาห์แรก",
+      "eligibility": "ถือสัญชาติประเทศที่มีความสัมพันธ์ทางการทูตกับญี่ปุ่น; เกิดตั้งแต่ 2 เม.ย. 1992; CGPA ≥ 2.30/3.00 (ตามสเกล MEXT มหาวิทยาลัยคำนวณให้); อังกฤษระดับ CEFR B2 ขึ้นไปหรือจบหลักสูตรสอนอังกฤษ; ต้องได้รับความยินยอมจากอาจารย์ผู้ดูแลก่อนสมัคร (ตามไกด์ไลน์ ก.ย. 2026)",
+      "special": "รับการเสนอชื่อจากมหาวิทยาลัยเดียวเท่านั้น; ผู้ผ่านคัดเลือกรอบแรกแต่ไม่ได้ MEXT จะไม่ได้รับอนุญาตให้เข้าเรียน; ผู้ถือทุน/ทุนวิจัยอื่นจากรัฐบาลหรือองค์กรใดๆ รวมถึงของประเทศบ้านเกิดไม่มีสิทธิ์ตามเอกสาร outline (ต้องตรวจเรื่อง GKS ที่ถืออยู่ก่อนสมัคร); จำนวนที่ผ่านถูกจำกัดตามโควตา MEXT; ผู้สมัครจากประเทศในรายการ (ไทยอยู่ในรายการ Southeast Asia) ได้รับความสำคัญ; ค่าสมัครฟรี",
+      "deadline": "2025-12-11",
+      "deadline_note": "รอบล่าสุดที่ GSSE ประกาศแล้ว = เข้า ก.ย. 2026: สมัครทางอีเมล 20 พ.ย.–11 ธ.ค. 2025; ผลรอบแรก 5 ก.พ. 2026; ผลสุดท้ายปลาย มิ.ย. 2026. ปีเข้า ก.ย. 2027: ไกด์ไลน์ GSSE ยังไม่ออก (หน้าเขียนว่าจะออกภายหลัง; หน้า GSSE ระบุกำหนดเดือนกลาง ธ.ค. 2026 แบบคร่าวๆ) — กรอบเวลาทั่วไป: ผล MEXT มิ.ย.–ก.ค. มาถึงมหาวิทยาลัย แล้วเดินทางกลางก.ย.",
+      "url": "https://en.ritsumei.ac.jp/admissions/file/RU_SciEngn_MEXTUniRecAppGuidelines.pdf"
+    },
+    {
+      "name": "Ritsumeikan University Tuition Reduction Scheme for International Students (Graduate Students, Category I)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "ลดค่าเล่าเรียน 100% ตลอดช่วงหลักสูตรมาตรฐาน",
+      "covers": "ค่าเล่าเรียน (ไม่ใช่เงินรายเดือน)",
+      "eligibility": "นักศึกษาต่างชาติที่จ่ายเองและมีสถานะ 'Student'; คัดจากคะแนนสอบเข้าที่โดดเด่น",
+      "special": "ผู้ได้รับจะแจ้งพร้อมผลสอบเข้า ไม่ต้องสมัครแยก; ปี 2027 เป็นต้นไปยังไม่ได้ตัดสินและอาจถูกยกเลิกบางส่วนหรือปรับใหม่ทั้งหมด",
+      "deadline": "",
+      "deadline_note": "ไม่มีวันสมัคร",
+      "url": "https://www.ritsumei.ac.jp/gr/202709-E-E-Entrance_Examination_Guidelines_E_for_public_use.pdf"
+    },
+    {
+      "name": "Ritsumeikan University graduate scholarships (SEISEKI-YUSHUSHA, KENKYU-SHOREI) and Research Grant for Doctoral Students",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "ไม่ระบุจำนวนเงินบนหน้าที่อ่าน",
+      "covers": "ลดค่าเล่าเรียน (SEISEKI-YUSHUSHA ปีที่ 1/2, KENKYU-SHOREI ระดับ S/A/B) และทุนวิจัยสำหรับนักศึกษา ป.เอก",
+      "eligibility": "SEISEKI-YUSHUSHA: ผู้ที่ผลสอบเข้าโดดเด่น; KENKYU-SHOREI: ผลงานวิจัยโดดเด่น; Research Grant: นักศึกษา ป.เอก (หรือปี 3 ขึ้นไปของหลักสูตรบูรณาการ); หน้าไม่ระบุว่านักศึกษาต่างชาติมีสิทธิ์หรือไม่",
+      "special": "",
+      "deadline": "",
+      "deadline_note": "ไม่ระบุวันรับสมัคร",
+      "url": "https://en.ritsumei.ac.jp/ru_gr/g-career/financial/"
+    },
+    {
+      "name": "Monbukagakusho Honors Scholarship for Privately-Financed International Students (JASSO) — Ritsumeikan",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "¥48,000 ต่อเดือน (ระดับบัณฑิตศึกษา)",
+      "covers": "เงินรายเดือน 12 เดือน (เข้าเรียนเม.ย.) หรือ 6 เดือน (เข้าเรียนต.ค.); ไม่ครอบคลุมค่าเล่าเรียน",
+      "eligibility": "นักศึกษาต่างชาติที่จ่ายเอง (privately financed) สถานะ 'Student' ผลการเรียนดี มีปัญหาด้านการเงิน; ภาษา JLPT N2 / EJU ญี่ปุ่น 200+ หรือ CEFR B2 ขึ้นไปสำหรับอังกฤษ; ผู้ส่งเงินให้ไม่เกิน ¥90,000/เดือน; ผู้สนับสนุนในญี่ปุ่นรายได้ไม่ถึง ¥5 ล้าน/ปี",
+      "special": "ผู้รับทุน MEXT หรือทุนรัฐบาลต่างประเทศไม่มีสิทธิ์; สมัครเองไม่ได้ มหาวิทยาลัยเสนอชื่อตามโควตา; ต้องร่วมสำรวจเส้นทางอาชีพและเซ็นชื่อรายเดือน; คนที่ได้ทุนรัฐบาลต่างประเทศอยู่ (เช่น GKS) ไม่เข้าเกณฑ์ขณะรับทุนนั้น ฝั่ง Ritsumeikan: สมัครได้หลังเข้าเรียนผ่านการเสนอชื่อของมหาวิทยาลัยในช่วงที่กำหนด; ตามไกด์ไลน์ ทุนที่ต้องมีการเสนอชื่อมักจำกัดผู้ได้รับต่อมูลนิธิเพียง 1–2 คน",
+      "deadline": "",
+      "deadline_note": "Ritsumeikan: ช่วงสมัครกำหนดหลังเข้าเรียน — ไม่ระบุวันที่ที่หน้า",
+      "url": "https://www.ritsumei.ac.jp/gr/202709-E-E-Entrance_Examination_Guidelines_E_for_public_use.pdf"
+    },
+    {
+      "name": "RARA Student Fellowship Program (RARA x SPRING), Ritsumeikan University",
+      "levels": [
+        "phd"
+      ],
+      "amount": "ไม่พบข้อมูลบนเว็บ",
+      "covers": "ไม่พบข้อมูลบนเว็บ",
+      "eligibility": "หน้าประกาศไม่ระบุว่านักศึกษาต่างชาติสมัครได้หรือไม่",
+      "special": "รอบเรียกสมัครสำหรับ AY2026 คาดว่าอยู่ช่วงฤดูหนาว (ธ.ค.–ม.ค.); มีการแก้ไขตามนโยบาย JST/MEXT ว่าด้วยเงินสนับสนุนกิจกรรมวิจัย — สอบถาม rara@st.ritsumei.ac.jp",
+      "deadline": "",
+      "deadline_note": "ไม่มีวันที่แน่นอนบนหน้า",
+      "url": "https://en.ritsumei.ac.jp/ru_gr/g-career/news/detail/?id=17"
+    },
+    {
+      "name": "JSPS Research Fellowships for Young Scientists (DC1 / DC2)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "¥200,000–230,000 ต่อเดือน (ช่วงเดียวกันทั้ง DC1 และ DC2) ; Grant-in-Aid for JSPS Fellows แยกต่างหาก สูงสุด ¥4.5 ล้านในแต่ละปี (ตามหน้า JSPS)",
+      "covers": "เงินยังชีพรายเดือนและทุนวิจัยแยกต่างหาก; หน้าที่เปิดอ่านไม่ระบุค่าเล่าเรียนหรือตั๋วเครื่องบิน",
+      "eligibility": "ต้องกำลังเรียนปริญญาเอกอยู่ในญี่ปุ่นแล้ว: DC1 = ปี 1, DC2 = ปี 2–3 (นับ ณ 1 เม.ย. ของปีแรกของทุน); หน้าทางการระบุว่าไม่มีเงื่อนไขสัญชาติสำหรับ DC (ชาวต่างชาติสมัครได้)",
+      "special": "สมัครผ่านมหาวิทยาลัยต้นสังกัดซึ่งมีกำหนดภายในเร็วกว่า JSPS; ต้องหาอาจารย์เจ้าภาพเอง; คนที่ยังไม่ได้เป็นนักศึกษาปริญญาเอกในญี่ปุ่นสมัครไม่ได้ (จึงใช้ได้หลังเข้าเรียนแล้วเท่านั้น)",
+      "deadline": "2026-06-03",
+      "deadline_note": "รอบ FY2027 (ปิด 3 มิ.ย. 2026 เวลา 17:00 JST ที่ JSPS; มหาวิทยาลัยตั้งวันภายในก่อนหน้านี้) — รอบถัดไปคาดว่าอยู่ช่วงเดียวกันของปี (อนุมานจากรูปแบบ ไม่ใช่ข้อมูลที่หน้าระบุ)",
+      "url": "https://www.jsps.go.jp/english/e-pd/index.html"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Standard)",
+      "levels": [
+        "postdoc"
+      ],
+      "amount": "¥362,000 ต่อเดือน + settling-in allowance ¥200,000 (ตามไกด์ไลน์ FY2026)",
+      "covers": "ตั๋วเครื่องบินไป-กลับชั้นประหยัด, เงินยังชีพรายเดือน, settling-in allowance, ประกันเดินทางต่างประเทศ; ระยะเวลา 12–24 เดือน; ทุนวิจัยแยก (Grant-in-Aid) ผ่านเจ้าภาพ",
+      "eligibility": "พลเมืองประเทศที่มีความสัมพันธ์ทางการทูตกับญี่ปุ่น; ได้ปริญญาเอกภายใน 6 ปีก่อนวันเริ่มทุน; ไม่รับพลเมืองญี่ปุ่นหรือชาวต่างชาติที่มีถิ่นพำนักถาวรในญี่ปุ่น",
+      "special": "นักวิจัยเจ้าภาพในญี่ปุ่นเป็นผู้ยื่นใบสมัครผ่านสถาบัน (ผู้สมัครต้องมีเจ้าภาพก่อน); ข้อมูลจำนวนเงินมาจากไกด์ไลน์ FY2026 อาจเปลี่ยน",
+      "deadline": "2026-08-28",
+      "deadline_note": "รอบ FY2027 รอบที่ 1 (เจ้าภาพส่ง JSPS ภายใน 28 ส.ค. 2026; ประกาศผลปลายธ.ค. 2026; รับ 120 ทุน) — รอบที่ 2 ปิด 23 เม.ย. 2027 (ประกาศผลต้น ส.ค. 2027; 120 ทุน)",
+      "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/appliguidelines.html"
+    },
+    {
+      "name": "Royal Thai Government Science and Technology Scholarship (NSTDA / OCSC)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "ไม่ระบุจำนวนเงินบนหน้าที่เปิดอ่าน",
+      "covers": "ค่าเล่าเรียนเต็มจำนวน เงินยังชีพรายเดือน ประกันสุขภาพ ทุนวิจัย และตั๋วเครื่องบิน (กรณีเรียนต่างประเทศ); สายทุน: PhD 3–4 ปี, M.Sc.–PhD 4–5 ปี, M.Sc. 1–2 ปี; หน้าทางการระบุญี่ปุ่นเป็นปลายทางหลักแห่งหนึ่ง",
+      "eligibility": "หน้านี้ไม่ระบุอายุ/เกรดขั้นต่ำ (ต้องดูประกาศ OCSC ประจำปี); สายสมัครทั่วไปสำหรับผู้จบ ป.ตรี/ป.โท",
+      "special": "ต้องกลับไปทำงานกับหน่วยงานรัฐ มหาวิทยาลัย หรือสถาบันวิจัยของไทยตามระยะเวลาโดยทั่วไปเท่ากับระยะเวลาทุน; ไม่สำเร็จการศึกษาต้องชดใช้ทุนพร้อมดอกเบี้ย; ไม่ได้อ่านเงื่อนไขว่าถือคู่กับทุนอื่นได้หรือไม่",
+      "deadline": "",
+      "deadline_note": "ตามหน้า NSTDA (ระบุเป็นแนวทาง ยืนยันทุกปีโดย OCSC): สมัครก.ย.–พ.ย., สอบเขียนธ.ค.–ม.ค., สัมภาษณ์ก.พ.–มี.ค., ประกาศผลเม.ย.–พ.ค.",
+      "url": "https://stscholar.nstda.or.th/en-scholarships/"
+    }
+  ],
+  "unverified": [
+    "ไกด์ไลน์ MEXT (University Recommendation) ของ GSSE สำหรับเข้า ก.ย. 2027 (ยังไม่เผยแพร่ ณ วันที่ตรวจ; เปิดเฉพาะ Life Sciences)",
+    "วันปิดรับของสถานทูตญี่ปุ่นในไทย (เว็บ th.emb-japan.go.jp ตอบ HTTP 403)",
+    "miscellaneous membership fees ปี 2027 และค่าเช่า/อัตรา NHI ที่ Kusatsu โดยเฉพาะ",
+    "ตัวเลขทุนภายใน (SEISEKI-YUSHUSHA, KENKYU-SHOREI, RARA) และสิทธิ์ของนักศึกษาต่างชาติ",
+    "กำหนดการรอบ ก.ย. 2029 (ยังไม่เผยแพร่)",
+    "ไม่พบเส้นทาง postdoc/job ของมหาวิทยาลัยบนหน้าที่อ่าน; ADB-JSP ที่ Ritsumeikan เปิดเฉพาะ Graduate School of Economics จึงไม่ลงเป็นทุนสำหรับ GSSE; JISPA และ CSC ไม่ได้อ่าน (CSC สำหรับสัญชาติจีน)",
+    "ไม่ได้ตรวจว่า Kookmin University อยู่ในรายชื่อมหาวิทยาลัยคู่ความร่วมมือของ Ritsumeikan"
+  ]
+}

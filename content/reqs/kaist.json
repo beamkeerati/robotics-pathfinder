@@ -1,0 +1,261 @@
+{
+  "inst": "kaist",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "ปริญญาโท (Master's) และ Master's-PhD Integrated ที่ Daejeon: Robotics Program (Robotics, AI, Machine Learning, Unmanned System, Smart Future Mobility), Mechanical Engineering, Electrical Engineering, School of Computing, Aerospace Engineering (รวม Space Exploration Eng. Program) ฯลฯ  สอนเป็นภาษาอังกฤษ (ภาษาสื่อสารและการสอนของนักศึกษานานาชาติคือ English)",
+      "language": [
+        "EPT บังคับ ยกเว้นเข้าเงื่อนไข waiver: TOEFL iBT 83 (สอบก่อน 21 ม.ค. 2026) หรือ 4.5 (สอบตั้งแต่ 21 ม.ค. 2026 สเกลใหม่)",
+        "IELTS Academic overall 6.5 (IELTS Online รับ, One Skill Retake ไม่รับ)",
+        "TOEIC (L&R) 720 · TEPS 326 · ITP ไม่รับ · TOEFL MyBest ไม่รับ · คะแนนต้องออกก่อนปิดรับสมัคร",
+        "Waiver 1: เป็นพลเมือง หรือจบป.ตรีขึ้นไปจากสถาบันใน 19 ประเทศ (Australia, Canada, Ireland, NZ, UK, USA, Malta, Jamaica ฯลฯ) — ไทยไม่อยู่ในรายชื่อ",
+        "Waiver 2: เป็นพลเมืองและจบด้วยหลักสูตรภาษาอังกฤษในประเทศราว 43 ประเทศในรายชื่อ (India, Singapore, Philippines, Pakistan ฯลฯ) + ใบรับรอง medium of instruction — ไทยไม่อยู่ในรายชื่อ",
+        "Waiver 3: คาดว่าจะจบหลักสูตรปกติของ KAIST เอง",
+        "TOPIK: หน้าทางการไม่ได้กำหนดสำหรับการสมัคร (KLPT/TOPIK ใช้เป็นหลักฐานความสามารถเสริมได้)"
+      ],
+      "academic": [
+        "ต้องมีหรือคาดว่าจะได้ปริญญาตรี (เทียบ 4 ปีของเกาหลี) จากสถาบันที่รับรอง ภายในวันเริ่มเรียน",
+        "หน้าทางการไม่ได้กำหนด GPA ขั้นต่ำ อายุ หรือ GRE/GATE (GRE ส่งเป็นหลักฐานเสริมได้ รหัส ETS 4558)",
+        "ต้องไม่ถือสัญชาติเกาหลี (ผู้ถือสองสัญชาติสมัครช่องทางนานาชาติไม่ได้)"
+      ],
+      "special": [
+        "ป.โท: ต้องกรอกชื่ออาจารย์ที่สนใจได้ถึง 3 คน โดยทั่วไป ไม่ต้องติดต่ออาจารย์ก่อน แต่บางโปรแกรมกำหนดให้ติดต่อก่อน (ดูหน้าโปรแกรมนั้น)",
+        "EE และ School of Computing: แนะนำอย่างยิ่งให้หาอาจารย์ที่ปรึกษาล่วงหน้า และใส่ชื่อในใบสมัครถ้ามีแล้ว",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ — อัปโหลดเป็นหลักฐานความเป็นเลิศ (optional) ได้ เฉพาะที่มีเอกสารยืนยัน",
+        "Statement of Purpose (ไม่เกิน 5,000 bytes) + ตอบสั้น ๆ 7 ข้อ (ไม่เกิน 500 bytes ต่อข้อ); สัมภาษณ์เฉพาะเมื่อภาควิชาติดต่อ",
+        "Master's-PhD Integrated: ภาควิชาอาจรับเข้าเป็นป.โทแทนได้ ถ้าประเมินว่ายังไม่พอ"
+      ],
+      "docs": [
+        "เอกสารยืนยันตัวตน + บัตร/พาสปอร์ตของบิดามารดาทั้งสอง + ใบรับรองสถานะครอบครัว (สูติบัตรใช้ได้)",
+        "ใบปริญญา/transcript ฉบับ certified รวมเป็น PDF เดียว (แนะนำ apostille ตั้งแต่ตอนสมัคร; ผู้ได้ offer ต้องส่งฉบับ apostille/สถานทูตรับรอง)",
+        "ผลสอบ EPT (หรือเลือก waiver) · CV (ไม่มีฟอร์มกำหนด)",
+        "จดหมายแนะนำ 2 ฉบับ จากผู้เขียนที่ใช้อีเมลสถาบัน/ที่ทำงาน (ส่งผ่านระบบ KAIST เท่านั้น)",
+        "ไฟล์ PDF เท่านั้น ไม่เกิน 3 MB ต่อไฟล์ · ไม่ต้องส่งเอกสารกระดาษตอนสมัคร"
+      ],
+      "deadlines": [
+        { "label": "รอบ Fall 2027 (เปิด 7 ม.ค. – ปิด 5 ก.พ. 2027)", "date": "2027-02-05", "note": "ตามหน้า Timeline ของ KAIST; เวลาเปิด/ปิดตามเวลาเกาหลี" },
+        { "label": "รอบ Spring 2027 (ปิดไปแล้ว)", "date": "2026-09-01", "note": "สมัครได้ 18 ส.ค. – 1 ก.ย. 2026" }
+      ],
+      "fees": "ค่าสมัคร USD 80 (ไม่คืน; ฟรีค่าสมัครเฉพาะผู้ขอยกเว้นจากประเทศ LDC ซึ่งไทยไม่เข้า). ค่าเล่าเรียน 9,559,000 KRW/ภาคเรียน (ตารางปี 2026 ของไกด์ Fall Regular) แต่ผู้ได้ KAIST Scholarship ได้ยกเว้นเต็ม 4 ภาคเรียน (ป.โท) / 10 ภาคเรียน (Integrated). ค่าครองชีพนอกค่าเล่าเรียนเฉลี่ย 5,350,000 KRW ต่อ 6 เดือน (หอพักประมาณ 700,000/6 เดือน)",
+      "how": "ดูหน้า Eligibility และ Timeline → สมัครออนไลน์ที่ gradapply.kaist.ac.kr (5 ขั้น: โปรแกรม/ข้อมูลส่วนตัว → ประวัติการศึกษาและผู้แนะนำ → SOP → CV → ชำระค่าสมัคร) → ติ๊กเลือก KAIST Scholarship ในช่องแหล่งทุน → ระบบส่งอีเมลหาผู้แนะนำหลังชำระเงิน → รอผล/สัมภาษณ์ → ผู้ได้ offer ส่งเอกสาร apostille",
+      "src": [
+        { "title": "KAIST International Graduate Admissions — Eligibility Requirements", "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility" },
+        { "title": "KAIST International Graduate Admissions — Timeline", "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines" },
+        { "title": "KAIST 2026 Fall Regular International Graduate Application Guide (PDF, ฉบับล่าสุดที่เปิดได้)", "url": "https://admission.kaist.ac.kr/wz/api/board/44/2156/download/1" },
+        { "title": "KAIST Graduate Application Portal", "url": "https://gradapply.kaist.ac.kr/" }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral และ Master's-PhD Integrated (ใช้เวลาประมาณ 4+ ปี / 5 ปี) ในภาควิชาเดียวกับป.โท: Robotics Program, Mechanical Engineering, Electrical Engineering, School of Computing, Aerospace Engineering ฯลฯ  ภาษาอังกฤษ",
+      "language": [
+        "ข้อกำหนดเดียวกับป.โท: TOEFL iBT 83 (เก่า) / 4.5 (สเกลใหม่ตั้งแต่ 21 ม.ค. 2026), IELTS Academic 6.5, TOEIC 720, TEPS 326",
+        "Waiver: พลเมือง/จบจากประเทศเจ้าของภาษา 19 ประเทศ, หรือจบหลักสูตรอังกฤษในประเทศ 41 รายชื่อ (ไทยไม่อยู่ในรายชื่อ)",
+        "ไม่มี waiver ใหม่เพราะจบป.โทที่เกาหลี: หน้าทางการไม่ได้ระบุว่าปริญญาที่เกาหลีเป็นเหตุยกเว้น EPT (ยกเว้นเฉพาะผู้จบหลักสูตรปกติของ KAIST เอง)",
+        "TOPIK: หน้าทางการไม่ได้กำหนดสำหรับการสมัคร"
+      ],
+      "academic": [
+        "ปริญญาโท (หรือสูงกว่า) หรือคาดว่าจะได้ภายในวันเริ่มเรียน; Integrated ใช้ป.ตรี",
+        "หน้าทางการไม่ได้กำหนด GPA ขั้นต่ำหรืออายุ",
+        "ถือสัญชาติเกาหลีไม่ได้"
+      ],
+      "special": [
+        "ต้องระบุอาจารย์ที่ปรึกษา 1 คนจากภาควิชาที่สมัครในใบสมัคร (STEP 1) — ไกด์ระบุว่า 'แนะนำอย่างยิ่งให้ติดต่ออาจารย์ก่อนสมัคร' (ไม่ได้เขียนว่าบังคับ)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์; ใส่เป็นหลักฐานความเป็นเลิศได้ (ต้องมีเอกสารยืนยัน) และมี SOP ไม่เกิน 5,000 bytes",
+        "Integrated: เรียนป.โทก่อน แล้วเลื่อนเป็นเอกโดยไม่ต้องส่งวิทยานิพนธ์ป.โท; ทุนเต็ม 10 ภาคเรียน; KPS จ่ายตอนเริ่มระดับเอก",
+        "ผู้ที่ติดต่ออาจารย์ล่วงหน้าและมีอาจารย์รับ มักมีทุนวิจัย (RA) เพิ่มจากเงินเดือนฐาน — จำนวนขึ้นกับอาจารย์/ภาควิชา"
+      ],
+      "docs": [
+        "เหมือนป.โท: ตัวตนผู้สมัคร+บิดามารดา, ใบรับรองครอบครัว, ปริญญา/transcript (ต้องใส่ทั้งป.ตรีและป.โท), EPT, CV, SOP",
+        "จดหมายแนะนำ 2 ฉบับ (ผู้สอน/ที่ปรึกษา/หัวหน้างาน)",
+        "เอกสารเฉพาะสาขาอัปโหลดในช่อง Supporting Documents by Major ถ้าสาขากำหนด",
+        "ผู้ได้ offer ต้องส่งฉบับ apostille/สถานทูตรับรอง"
+      ],
+      "deadlines": [
+        { "label": "รอบ Fall 2027 (เปิด 7 ม.ค. – ปิด 5 ก.พ. 2027)", "date": "2027-02-05", "note": "สำหรับ Beam รอบเริ่ม ก.ย. 2029 ยังไม่ประกาศ; รูปแบบปกติ: Spring สมัคร ส.ค.–ก.ย., Fall สมัคร ม.ค.–ก.พ." }
+      ],
+      "fees": "ค่าสมัคร USD 80. ค่าเล่าเรียนปกติ 9,559,000 KRW/ภาคเรียน (ปี 2026) แต่ KAIST Scholarship ยกเว้นเต็ม 8 ภาคเรียนสำหรับ PhD พร้อมเบี้ยเลี้ยงรายเดือนที่ขึ้นกับภาควิชา/อาจารย์/การวิจัย และประกันสุขภาพแห่งชาติ. นักศึกษาปริญญาเอกได้เบี้ยเลี้ยง/เงินเดือนผ่านทุน ไม่ใช่ลูกจ้างเงินเดือน",
+      "how": "เลือกอาจารย์จากเว็บภาควิชา/KAIST Research Portal → ส่งอีเมลหาอาจารย์ (แนะนำ) → สมัครที่ gradapply.kaist.ac.kr พร้อมติ๊ก KAIST Scholarship → ชำระ USD 80 → อาจารย์/ภาควิชาประเมินและอาจสัมภาษณ์ → รับ offer และส่งเอกสาร apostille",
+      "src": [
+        { "title": "KAIST International Graduate Admissions — Eligibility Requirements", "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility" },
+        { "title": "KAIST 2026 Fall Regular International Graduate Application Guide (PDF)", "url": "https://admission.kaist.ac.kr/wz/api/board/44/2156/download/1" },
+        { "title": "KAIST International Student Scholarship", "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship" }
+      ]
+    },
+    "intern": {
+      "programmes": "(1) Summer KAI-X Research Internship (7 สัปดาห์ ฤดูร้อน) — แต่รับเฉพาะสาขา Basic Sciences ไม่ใช่วิศวกรรม/หุ่นยนต์; (2) Visiting Student Researcher ของ KAIST International Office — ฝึกวิจัยในแล็บ KAIST ตามที่อาจารย์ตกลง",
+      "language": [
+        "Visiting Student Researcher: TOEFL iBT 80 หรือเทียบเท่า (หน้าทางการไม่ได้ระบุคะแนน IELTS เทียบ)",
+        "KAI-X: หน้าทางการไม่ได้ระบุคะแนนภาษา"
+      ],
+      "academic": [
+        "KAI-X: นักศึกษาป.ตรีปี 3–4 หรือป.โทของมหาวิทยาลัยต่างประเทศ สาขา Basic Sciences",
+        "Visiting Student Researcher: เรียนเต็มเวลาที่มหาวิทยาลัยต้นสังกัดมาแล้วอย่างน้อย 1 ปี และ GPA 3.0/4.3 ขึ้นไปหรือเทียบเท่า"
+      ],
+      "special": [
+        "Visiting Student Researcher: ต้องได้รับอนุญาตจากอาจารย์หัวหน้าแล็บ KAIST ที่ต้องการร่วมงานก่อน (ติดต่อแล็บเป็นขั้นแรก)",
+        "KAI-X: 2026 มีผู้สมัครกว่า 2,000 คน (ตามหน้าเว็บ) จึงแข่งขันสูง; หน้าทางการไม่ได้ระบุเอกสาร",
+        "มีเงื่อนไข 'มหาวิทยาลัยต่างประเทศ' — Beam กำลังเรียนที่ Kookmin ในเกาหลี จึงต้องเช็กกับ KAIST ว่านับสิทธิ์หรือไม่"
+      ],
+      "docs": [
+        "Visiting Student Researcher: แบบฟอร์มของแล็บ แล้วสมัครออนไลน์ตามที่ International Relations Team แจ้ง",
+        "KAI-X: หน้าทางการไม่ได้ระบุรายการเอกสาร (หน้าประกาศเก่าอ้างถึง essay, transcript, จดหมายแนะนำ)"
+      ],
+      "deadlines": [
+        { "label": "KAI-X Summer 2026 (ผ่านไปแล้ว): สมัคร 19 ม.ค. – 15 ก.พ. 2026", "date": "2026-02-15", "note": "โปรแกรมรอบ 1 ก.ค. – 13 ส.ค. 2026; รอบ 2027 ยังไม่ประกาศ (ปกติ ม.ค.–ก.พ.)" },
+        { "label": "Visiting Student Researcher", "date": "", "note": "ไม่มีวันปิดตายตัว: สมัครอย่างน้อย 3 เดือนก่อนเริ่มฝึก" }
+      ],
+      "fees": "KAI-X: ไม่มีค่าโปรแกรม; ได้ค่าเครื่องบินคืนตามภูมิภาคสูงสุด 1,000,000 KRW, หอพักในมหาวิทยาลัย และค่าครองชีพ 600,000 KRW. Visiting Student Researcher: ค่าสมัคร USD 350 และค่าเล่าเรียนไม่เกิน 1,000,000 KRW (ต่อรองกับอาจารย์ จ่ายที่ KAIST) — ไม่มีเงินเดือนในหน้าทางการ",
+      "how": "KAI-X: ตามประกาศเปิดรับต้นปี (ม.ค.–ก.พ.) ที่ kai-x.kaist.ac.kr. Visiting Student Researcher: ติดต่ออาจารย์เจ้าของแล็บให้ตกลงก่อน → กรอกแบบฟอร์มแล็บ → สมัครออนไลน์ตามคำแนะนำของ International Relations Team → ชำระ USD 350",
+      "src": [
+        { "title": "Summer KAI-X Research Internship", "url": "https://kai-x.kaist.ac.kr/experience-internship" },
+        { "title": "KAIST Visiting Student Researcher Program", "url": "https://io.kaist.ac.kr/m/mobi/research_app.do" }
+      ]
+    },
+    "postdoc": {
+      "programmes": "InnoCORE Research Group postdoctoral fellowship (โครงการของ MSIT ร่วมกับ KAIST, GIST, DGIST, UNIST; เป้าหมายรวม 400 postdoc). กลุ่มของ KAIST ที่ประกาศปี 2025: Hyper-scale Language Model Innovation, AI-based Intelligent Design-Manufacturing Integration, AI-Innovation Drug, AI-Transformed Aerospace. ภาษาทำงานอังกฤษ",
+      "language": [
+        "ไม่มีคะแนนภาษาที่กำหนดในประกาศที่อ่านได้ (ต้องมีทักษะสื่อสารที่ดี)"
+      ],
+      "academic": [
+        "ปริญญาเอกที่ได้ภายใน 5 ปี (กรณีเกินอาจพิจารณาเป็นรายกรณี)",
+        "ชาวต่างชาติต้องเข้าเงื่อนไขวีซ่า E-3; ไม่จำกัดอายุหรือเพศ; ประสบการณ์ต่างประเทศเป็นข้อได้เปรียบ ไม่บังคับ",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์เฉพาะ"
+      ],
+      "special": [
+        "สัญญาเต็มเวลา 1 ปี ต่อได้ทุกปีรวมไม่เกิน 5 ปี จ้างโดย KAIST ตรง",
+        "สมัครได้หลายศูนย์/กลุ่มแต่รับเข้าได้กลุ่มเดียว",
+        "ประกาศที่เปิดอ่านได้เป็นรอบปี 2026 และเป็นรอบ rolling (ปิดได้ก่อนกำหนด) — กฎอาจเปลี่ยนก่อนที่ Beam จะจบเอก (ราว 2033+)"
+      ],
+      "docs": [
+        "ขั้นแรก: ส่ง Expression of Interest (ฟอร์มออนไลน์) บังคับ",
+        "ผู้ผ่านคัดเลือกเบื้องต้นส่ง CV, research statement, จดหมายแนะนำ 2 ฉบับ",
+        "สัมภาษณ์ 1–2 รอบ แล้วตรวจสอบเอกสารก่อนจ้าง"
+      ],
+      "deadlines": [
+        { "label": "KAIST InnoCORE Research Centers (รอบ 2026, rolling)", "date": "2026-06-19", "note": "ประกาศระบุปิด 19 มิ.ย. 2026 แต่อาจปิดก่อน; งานวิจัยรอบถัดไปดูที่ innocore-jobfair.com" }
+      ],
+      "fees": "เงินเดือน 90 ล้านวอนต่อปี รวมส่วนที่สถาบันสมทบ (รายงาน KAIST ระบุ 'มากกว่า 90 ล้านวอน' บวกทุนจากการจับคู่บริษัท/โครงการวิจัย); สวัสดิการอื่นหน้าประกาศระบุเพียง '+ benefits' ไม่มีรายละเอียด",
+      "how": "ลงทะเบียน/ดูกลุ่มวิจัยที่ innocore-jobfair.com และงาน job fair → ส่ง Expression of Interest → ส่ง CV/research statement/จดหมายแนะนำเมื่อถูกเรียก → สัมภาษณ์ 1–2 รอบ. ติดต่อ secretariat: innocore@kaist.ac.kr",
+      "src": [
+        { "title": "KAIST InnoCORE Research Centers Postdoctoral Researcher Recruitment 2026 (Nature Careers)", "url": "https://www.nature.com/naturecareers/job/12858423/kaist-innocore-research-centers-postdoctoral-researcher-recruitment-2026-/" },
+        { "title": "Join the 2025 InnoCORE Global Postdoctoral Fellowship (KSI KAIST)", "url": "https://ksi.kaist.ac.kr/m03_01/16" },
+        { "title": "KAIST News: InnoCORE Research Group Launched", "url": "https://news.kaist.ac.kr/newsen/html/news/?mode=V&mng_no=47970&GotoPage=1&skey=keyword&sval=Jobfair" }
+      ]
+    },
+    "ug": {
+      "programmes": "ป.ตรีนานาชาติ (รับเป็นปีหนึ่งแบบยังไม่เลือกสาขา เลือกสาขาปลายภาค 2; ไม่มีโควตาต่อภาควิชา) ภาษาอังกฤษ",
+      "language": [
+        "ต้องส่งผล EPT 1 รายการ: TOEFL iBT 83 (4.5 สเกลใหม่ตั้งแต่ 21 ม.ค. 2026), IELTS Academic 6.5, TOEIC 720, TEPS 326 (ตัวเลขนี้มาจากไกด์ 2027 ที่ผลค้นหาอ้างถึง — ไม่ได้เปิดอ่านไฟล์ไกด์เอง)"
+      ],
+      "academic": [
+        "จบหรือจะจบมัธยมปลายภายใน 28 ก.พ. 2027 (Spring, Early เท่านั้น) หรือ 31 ส.ค. 2027 (Fall, Early/Regular)",
+        "ไม่ถือสัญชาติเกาหลี; ไม่รับโอน (transfer) ต้องสมัครเป็นปีหนึ่ง; ห้ามมีสถานะนักศึกษาปริญญาที่อื่นตอนเข้าเรียน"
+      ],
+      "special": [
+        "หน้าทางการระบุสัมภาษณ์ออนไลน์เฉพาะบางราย ('Interview is NOT required for all applicants')",
+        "ต้องมีจดหมายแนะนำ (ส่งผ่านระบบ)"
+      ],
+      "docs": [
+        "รายละเอียดเอกสารอยู่ใน Application Guidelines/Letter of Recommendation (ไม่ได้อ่านเนื้อหาหน้านั้น)"
+      ],
+      "deadlines": [
+        { "label": "รอบ Regular (เข้า Fall 2027): สมัครถึง 14 ม.ค. 2027 18:00", "date": "2027-01-14", "note": "หน้า Calendar ยังมีหัวข้อปี 2023 และตารางไม่ระบุคอลัมน์ชัด — ควรยืนยันกับ creative.adm@kaist.ac.kr. รอบ Early ปิด 22 ต.ค. 2026 แล้ว; ประกาศผล Regular 25 มี.ค. 2027" }
+      ],
+      "fees": "ค่าเล่าเรียนป.ตรีตามหน้า COA (ปีไม่ระบุ; ลิขสิทธิ์หน้า 2022): 3,433,000 KRW/ภาคเรียน (6,866,000/ปี). ค่าสมัคร: หน้าทางการที่เปิดไม่ระบุ",
+      "how": "สมัครออนไลน์ผ่านระบบ KAIST ภายในรอบ Early หรือ Regular พร้อมติ๊ก 'KAIST scholarship' ในช่องแหล่งเงินทุน; ผู้ที่ถูกรับเข้าได้ทุนอัตโนมัติ (การรับและการให้ทุนพิจารณาแยกกัน)",
+      "src": [
+        { "title": "KAIST International Undergraduate — Eligibility", "url": "https://admission.kaist.ac.kr/intl-undergraduate/before/sub02" },
+        { "title": "KAIST International Undergraduate — Application Timeline", "url": "https://admission.kaist.ac.kr/intl-undergraduate/application" },
+        { "title": "KAIST International Undergraduate — Cost of Attendance", "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/coa" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "KAIST International Student Scholarship (KAIST Scholarship)",
+      "levels": ["ms", "phd"],
+      "amount": "เบี้ยเลี้ยงรายเดือนไม่ระบุตัวเลขฐาน (ขึ้นกับภาควิชา อาจารย์ที่ปรึกษา และการมีส่วนร่วมวิจัย; ถ้ามีงานวิจัยอาจารย์อาจเพิ่มให้)",
+      "covers": "ยกเว้นค่าเล่าเรียนเต็ม 4 ภาคเรียน (ป.โท) / 10 ภาคเรียน (Integrated) / 8 ภาคเรียน (PhD) + ค่าประกันสุขภาพแห่งชาติเต็มจำนวน; ไม่ได้ระบุค่าตั๋วเครื่องบิน",
+      "eligibility": "ผู้สมัครนานาชาติทุกภาควิชา (ยกเว้นแทร็ก GDI-GTIP); ไม่ต้องสมัครแยก ติ๊ก KAIST scholarship ในช่องแหล่งเงินทุน",
+      "special": "ตัดสินพร้อมผลรับเข้า ตามผลงาน/ศักยภาพจากใบสมัคร",
+      "deadline": "2027-02-05",
+      "deadline_note": "ใช้กำหนดเดียวกับใบสมัครรอบ Fall 2027",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship"
+    },
+    {
+      "name": "KAIST Global Presidential Scholarship (KGPS)",
+      "levels": ["ms"],
+      "amount": "1,000,000 KRW ต่อเดือน",
+      "covers": "ค่าเล่าเรียนเต็ม + เบี้ยเลี้ยงรายเดือน ตลอด 4 ภาคเรียนปกติ",
+      "eligibility": "ผู้สมัคร KAIST scholarship ระดับป.โท/Integrated; ภาควิชาเสนอชื่อเฉพาะผู้ที่แข่งขันสูง ไม่ต้องสมัครแยก",
+      "special": "",
+      "deadline": "2027-02-05",
+      "deadline_note": "พิจารณาอัตโนมัติพร้อมรอบ Fall 2027",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship"
+    },
+    {
+      "name": "KAIST Prestige Scholarship for International PhD Students (KPS)",
+      "levels": ["phd"],
+      "amount": "300,000 KRW ต่อเดือน",
+      "covers": "ค่าเล่าเรียนเต็ม + เบี้ยเลี้ยง ตลอด 8 ภาคเรียนปกติ (ผู้รับเข้า Integrated ได้เมื่อเริ่มระดับเอก)",
+      "eligibility": "ผู้สมัคร KAIST scholarship ระดับ PhD/Integrated; หัวหน้าภาควิชาเสนอชื่อ คณบดีวิทยาลัยเลือกขั้นสุดท้าย",
+      "special": "ไม่ต้องสมัครแยก",
+      "deadline": "2027-02-05",
+      "deadline_note": "พิจารณาอัตโนมัติพร้อมรอบ Fall 2027; ส่วนของ PhD รอบ 2029 ยังไม่ประกาศ",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship"
+    },
+    {
+      "name": "Global Korea Scholarship (GKS) — University Track / Embassy Track ที่ KAIST",
+      "levels": ["ms", "phd"],
+      "amount": "ค่าเล่าเรียนเต็ม + เบี้ยเลี้ยงรายเดือน + ตั๋วเครื่องบินไป-กลับชั้นประหยัด 1 ครั้ง (หน้า KAIST ไม่ระบุจำนวนเงิน; ให้ดู studyinkorea.go.kr)",
+      "covers": "ตามที่ระบุข้างต้น; ผู้ไม่มี TOPIK 5 ขึ้นไปต้องเรียนภาษาเกาหลี 1 ปีก่อน (ไม่บังคับสำหรับผู้เข้า Global Network program)",
+      "eligibility": "นักศึกษาต่างชาติที่เข้าเกณฑ์ KAIST และ GKS ของ NIIED; สมัครทาง KAIST (University Track) หรือสถานทูต (Embassy Track)",
+      "special": "Beam เป็น GKS scholar อยู่แล้ว — หน้าทางการไม่ได้ระบุว่าผู้ที่รับ GKS มาก่อนสมัครซ้ำระดับเอกได้หรือไม่ (ต้องเช็กกับ NIIED)",
+      "deadline": "",
+      "deadline_note": "เปิดรับช่วงกุมภาพันธ์ของทุกปี (หน้าไม่ระบุวันที่)",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/GKS"
+    },
+    {
+      "name": "KAIST Collaborative Excellence Scholarship — Global Educational Program for Samsung Semiconductor (Global EPSS)",
+      "levels": ["ms", "phd"],
+      "amount": "เบี้ยเลี้ยงรายเดือน USD 1,000–1,500 (ตามชั้นปี); PhD รับเงินครั้งเดียว 3,000,000 KRW",
+      "covers": "ค่าเล่าเรียนเต็ม + เบี้ยเลี้ยง + ฝึกงาน Samsung + รับประกันการจ้างงานที่ Samsung Electronics",
+      "eligibility": "นักศึกษาจากมหาวิทยาลัยชั้นนำของมาเลเซีย ไทย และเวียดนามเท่านั้น; ภาควิชา Electrical Engineering; รอบ Fall Regular เท่านั้น; วิจัยด้านการออกแบบ/อุปกรณ์/กระบวนการเซมิคอนดักเตอร์",
+      "special": "ภาระผูกพัน: ต้องทำงานที่ Samsung Electronics อย่างน้อย 2 เท่าของปีที่ได้รับทุน; สมัคร KAIST และเลือก 'Global EPSS' ในช่องแหล่งเงินทุน",
+      "deadline": "2027-02-05",
+      "deadline_note": "รอบ Fall Regular เท่านั้น (ดูว่ารอบ 'Fall Regular' ของ 2027 ตรงกับช่วงสมัคร ม.ค.–ก.พ. 2027 หรือไม่)",
+      "url": "https://admission.kaist.ac.kr/wz/api/board/44/2156/download/1"
+    },
+    {
+      "name": "KAIST Scholarship (นานาชาติ ป.ตรี)",
+      "levels": ["ug"],
+      "amount": "350,000 KRW ต่อเดือน (ค่าครองชีพ)",
+      "covers": "ยกเว้นค่าเล่าเรียนเต็ม 8 ภาคเรียน + ประกันสุขภาพ",
+      "eligibility": "ผู้ได้รับเข้าเรียนผ่านช่องทางนานาชาติ ไม่ต้องสมัครแยก; ต้องรักษา GPA 2.7/4.3 ขึ้นไปหลังปีหนึ่ง",
+      "special": "การรับเข้าและการให้ทุนตัดสินแยกกัน (ตามที่ผลค้นหาอ้างจากเอกสาร KAIST)",
+      "deadline": "2027-01-14",
+      "deadline_note": "ตามรอบ Regular ของ Fall 2027",
+      "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist"
+    },
+    {
+      "name": "InnoCORE Global Postdoctoral Fellowship (KAIST)",
+      "levels": ["postdoc"],
+      "amount": "90 ล้านวอนต่อปี (รวมส่วนสถาบัน)",
+      "covers": "จ้างเต็มเวลา 1 ปี ต่อได้ถึง 5 ปี",
+      "eligibility": "PhD ภายใน 5 ปี; ผู้สมัครต่างชาติต้องเข้าเกณฑ์วีซ่า E-3",
+      "special": "สมัครได้หลายกลุ่มแต่รับได้กลุ่มเดียว; ผลงานตีพิมพ์ไม่ได้กำหนดในประกาศที่เปิดได้",
+      "deadline": "2026-06-19",
+      "deadline_note": "รอบ 2026 (rolling) ปิด 19 มิ.ย. 2026; รอบถัดไปยังไม่ประกาศ",
+      "url": "https://www.nature.com/naturecareers/job/12858423/kaist-innocore-research-centers-postdoctoral-researcher-recruitment-2026-/"
+    }
+  ],
+  "unverified": [
+    "KAIST ป.โท/เอก: ไกด์ Fall 2027 ฉบับเต็มยังไม่เปิดอ่านได้ (ได้ไกด์ Fall 2026 Regular ที่ประกาศบนเว็บ KAIST และหน้า Eligibility/Timeline ของรอบ 2027); ค่าเล่าเรียน 9,559,000 KRW/ภาคเรียนมาจากไกด์ปี 2026",
+    "ค่าเล่าเรียนและสิทธิ์ GKS ซ้ำสำหรับ PhD ของผู้ที่เป็น GKS scholar อยู่แล้ว: ไม่พบในหน้าทางการ",
+    "รายละเอียดโปรแกรมที่ต้องติดต่ออาจารย์ก่อนสำหรับป.โท (Robotics Program, ME): ไม่ได้เปิดหน้าโปรแกรมรายภาควิชา; EE และ School of Computing แนะนำให้หาอาจารย์ก่อน",
+    "การรับสมัครงาน research engineer/staff ของ KAIST (level job): ไม่พบหน้าทางการที่ระบุเส้นทางสำหรับชาวต่างชาติ จึงไม่ได้ใส่",
+    "InnoCORE: เว็บ innocore-jobfair.com ตอบ 404/403 ตอนเปิด; ข้อมูลมาจากประกาศบน Nature Careers (ประกาศของ KAIST), หน้า KSI KAIST และข่าว KAIST; บล็อกบุคคลที่สามอ้างศูนย์ 'AI Robotics (5D AI-RI)' แต่ไม่ได้ยืนยันจากหน้าทางการ",
+    "KAIST ป.ตรี: ไม่ได้เปิดไกด์ Admission 2027 ฉบับ PDF และหน้า Application Guidelines — ตัวเลข EPT มาจากผลค้นหา; ค่าสมัครป.ตรีไม่พบ; ตาราง Calendar ยังเป็นหัวข้อปี 2023",
+    "ค่าครองชีพ KAIST ป.โท/เอกในหน้า Cost of Attendance เป็นตารางปี 2023 (ใช้ตัวเลขปี 2026 จากไกด์แทน)"
+  ]
+}

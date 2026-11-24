@@ -1,0 +1,64 @@
+{
+ "inst": "berkeley",
+ "city": "Berkeley, CA",
+ "currency": "USD",
+ "monthly": {
+  "rent": {
+   "low": 1479,
+   "high": 1972,
+   "note": "Academic Track off-campus budget 2026-27 housing/utilities 17,748/year, low ÷12, high ÷9 (on-campus 18,926)"
+  },
+  "food": {
+   "low": 748,
+   "high": 997,
+   "note": "8,972/year"
+  },
+  "transport": {
+   "low": 274,
+   "high": 366,
+   "note": "3,292/year"
+  },
+  "insurance": {
+   "low": 684,
+   "high": 684,
+   "note": "Student Health Insurance Plan 8,206/year ÷ 12 = 684; not checked whether the funding pays it"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "Not separate, included in personal"
+  },
+  "other": {
+   "low": 270,
+   "high": 360,
+   "note": "Books 446 + miscellaneous/personal 2,790 per year"
+  }
+ },
+ "official_total": "UC Berkeley Financial Aid estimate 2026-27 Academic Track, off-campus: 17,748+8,972+446+3,292+2,790 = 33,248 dollars/year (excluding insurance 8,206) ≈ 2,771/month ÷12",
+ "official": true,
+ "tax": {
+  "stipend_taxed": true,
+  "salary_deduction_pct": null,
+  "note": "PhD stipends in the US are taxable. The UCLA Finance page says that for F-1 degree students, the part for living costs/housing/travel has 14% federal tax withheld (unless a tax treaty benefit applies) while required tuition/fees/books are not taxed; if it is pay for being a TA/RA it is wages (W-2) at progressive rates. The IRS states a general rate of 30%, reducible to 14% under F-visa conditions. No official page was found on the conditions of the Thailand-US treaty for scholarships, so it is not stated; no combined deduction figure is given as a % because there is no official worked example (salary_deduction_pct = null). "
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "UC Berkeley Financial Aid: Cost of attendance (graduate budgets 2026-27)",
+   "url": "https://financialaid.berkeley.edu/cost-attendance"
+  },
+  {
+   "title": "UCLA Finance: Scholarships and fellowships paid to nonresident aliens",
+   "url": "https://finance.ucla.edu/tax-records/tax-services/scholarships-fellowships-nonresident-aliens"
+  },
+  {
+   "title": "IRS: Withholding federal income tax on scholarships, fellowships and grants paid to nonresident aliens",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/withholding-federal-income-tax-on-scholarships-fellowships-and-grants-paid-to-nonresident-aliens"
+  }
+ ],
+ "unverified": [
+  "The page does not state the number of months (so a range of ÷12 to ÷9 is given)",
+  "No Berkeley tax page found"
+ ],
+ "checked": "2026-11-24"
+}

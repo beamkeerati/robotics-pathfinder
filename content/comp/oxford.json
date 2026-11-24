@@ -1,0 +1,51 @@
+{
+  "inst": "oxford",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "Oxford ระดับ graduate research ทั้งมหาวิทยาลัย (ทุกภาควิชา) เข้าเรียนปี 2024-25",
+      "value": "สมัคร 13,229 · ข้อเสนอ 3,248 · รับเข้า 1,812",
+      "year": "2024-25",
+      "official": true,
+      "note": "หน้าเว็บเปิดตรงไม่ได้ (HTTP 403) ตัวเลขนี้อ่านจากข้อความสรุปในผลค้นหา ไม่ได้เปิดหน้าเต็มเอง ควรเปิดตรวจซ้ำ ไม่ใช่เฉพาะ Engineering Science",
+      "src": {
+        "title": "Graduate admissions statistics 2024-25 (University of Oxford)",
+        "url": "https://assets-oxweb.admin.ox.ac.uk/2026-06/Graduate admissions statistics 2024-25.pdf"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "Oxford ระดับ graduate ทั้งหมดรวม taught ทั้งมหาวิทยาลัย เข้าเรียนปี 2024-25",
+      "value": "สมัครทั้งหมด 42,065 · รับเข้ารวม 6,428 (taught: สมัคร 28,836)",
+      "year": "2024-25",
+      "official": true,
+      "note": "หน้าเว็บเปิดตรงไม่ได้ (HTTP 403) ตัวเลขนี้อ่านจากข้อความสรุปในผลค้นหา ไม่ได้เปิดหน้าเต็มเอง ควรเปิดตรวจซ้ำ",
+      "src": {
+        "title": "Graduate admissions statistics 2024-25 (University of Oxford)",
+        "url": "https://assets-oxweb.admin.ox.ac.uk/2026-06/Graduate admissions statistics 2024-25.pdf"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "ทุน Clarendon จำนวนทุนใหม่ต่อปี (ไม่มีใบสมัครทุนแยก ทุกคนที่สมัครหลักสูตรถูกพิจารณา)",
+      "value": "มากกว่า 230 ทุนใหม่ในปี 2025/26 (หน้าอื่นระบุ over 200 ต่อปี) ไม่ระบุจำนวนผู้สมัคร",
+      "year": "2025-26",
+      "official": true,
+      "note": "หน้าเว็บเปิดตรงไม่ได้ (HTTP 403) ตัวเลขนี้อ่านจากข้อความสรุปในผลค้นหา ไม่ได้เปิดหน้าเต็มเอง ควรเปิดตรวจซ้ำ",
+      "src": {
+        "title": "Clarendon Scholarships - about (University of Oxford)",
+        "url": "https://www.ox.ac.uk/clarendon/about/purpose"
+      }
+    }
+  ],
+  "signals": [
+    "Oxford ระบุว่าเนื่องจากจำนวนผู้สมัครที่เข้าเกณฑ์มาก ผู้ที่ไม่ได้ทุน Clarendon จะไม่ได้รับการติดต่อ",
+    "Clarendon ไม่มีใบสมัครทุนแยก ใช้การสมัครหลักสูตรเป็นฐาน"
+  ],
+  "read": "ทุน Clarendon 200+ ต่อปีเทียบกับผู้สมัคร graduate หลายหมื่นคน ประเมินว่าแข่งขันสูงมากสำหรับผู้สมัครต่างชาติ ต้องมีผลงาน/จดหมายแนะนำเด่นชัด",
+  "unverified": [
+    "ตัวเลขเฉพาะ DPhil Engineering Science / AIMS CDT (ไฟล์สถิติและหน้า Oxford ตอบ 403 เปิดเองไม่ได้)",
+    "จำนวนผู้สมัครต่อทุน Clarendon"
+  ]
+}

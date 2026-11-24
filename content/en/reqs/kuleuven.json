@@ -1,0 +1,161 @@
+{
+  "inst": "kuleuven",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Master of Mechanical Engineering, Master of Electrical Engineering (Faculty of Engineering Science), Master of Artificial Intelligence (CS department), taught in English; there is no programme named Robotics in the faculty's list",
+      "language": [
+        "Faculty of Engineering Science: IELTS 7 overall and no part below 6.5",
+        "TOEFL iBT taken before 21 Jan 2026: 94 overall and no section below 22; taken from 21 Jan 2026 (new scale): 5 overall and no section below 4.5",
+        "Cambridge English Exam (CAE) 185 and no part below 176",
+        "Exempt if you hold a degree/secondary diploma from AU, Canada (English-speaking part), IE, NZ, UK, US and the transcript confirms study entirely in English",
+        "If the results are not out yet, an exam booking is enough to start processing"
+      ],
+      "academic": [
+        "A bachelor's matching the programme (see the Admission requirements tab of each programme in the programme guide, whose details were not read)",
+        "Mechanical Engineering (MECH department page): GRE mandatory since academic year 2022-23 with 'no exceptions'; no published score threshold",
+        "AI master: the application page does not state GRE/language level/bachelor's background (see the admission criteria)",
+        "Admissions screens first (previous studies, language results and GRE GPA), then the programme director decides"
+      ],
+      "special": [
+        "No professor needs to accept you before you apply for the master's",
+        "Recommendation letters are optional (MECH page)",
+        "Official pages do not require publications; applications are online only (documents sent directly to the department are not checked)",
+        "The tuition waiver (Faculty of Engineering Science fee waiver) is considered automatically for all non-EEA students; no application needed"
+      ],
+      "docs": [
+        "Transcripts, degree, language results and GRE (MECH)",
+        "Applicants without a Flemish diploma use the online application tool for international students",
+        "Application files are deleted after the committee decides (GDPR)"
+      ],
+      "deadlines": [
+        { "label": "Academic year 2027-28: non-EEA applying for English-taught programmes", "date": "2027-03-01", "note": "Strict closing; EEA/non-EEA residing in Belgium 1 Jun 2027; ultimate 22 Sep 2027" }
+      ],
+      "fees": "Non-EEA tuition 2026-27: € 9,493.92 per year (AI master at 60 credits; another page says 9,493.90); reduced rate €5,613.12 if you have never worked and register within 2 years of graduating; the Faculty of Engineering Science reduces tuition to €3,252.72 per year (2026-27) for those with a fee waiver; the application fee was not found on the pages read",
+      "how": "Choose a programme, check the Admission requirements tab, take IELTS/TOEFL and the GRE (if the programme requires it), then apply through the KU Leuven online application before 1 Mar 2027; if you want the Master Mind/ASEAN scholarships, send the Candidacy Form and register for the scholarship before 15 Jan 2027",
+      "src": [
+        { "title": "Prerequisites for degree-seeking students (Engineering Science)", "url": "https://eng.kuleuven.be/en/study/prospective-students/degree-seeking-students/prerequisites-for-degree-seeking-students" },
+        { "title": "Application procedure for international students (MECH)", "url": "https://www.mech.kuleuven.be/en/education-mech/international-students-1/application-procedure-for-international-students" },
+        { "title": "Master of Artificial Intelligence: application", "url": "https://wms.cs.kuleuven.be/cs/studeren/master-artificial-intelligence/application" }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral Programme in Engineering Science (Arenberg Doctoral School), in English",
+      "language": [
+        "You need English good enough to do research; the central page states no mandatory score",
+        "Faculty-level example: the Institute of Philosophy uses TOEFL 100 or IELTS 7.0 (no part below 6.0) (not a requirement of the engineering faculty)"
+      ],
+      "academic": [
+        "A relevant master's (or foreign equivalent) with at least 'distinction', or high-quality publications/design work, or passing a predoctoral exam with distinction",
+        "No numerical GRE/GPA stated on the page"
+      ],
+      "special": [
+        "You can apply only when a KU Leuven supervisor initiates the procedure (the system sends the applicant a personal link)",
+        "Apply to vacancies on the KU Leuven jobsite (funding already secured through the professor) or write to a professor directly with your own proposal",
+        "No general closing date (professors/projects may set their own)",
+        "Official pages do not require publications (publications serve as one route in place of a master's if you have no distinction)"
+      ],
+      "docs": [
+        "Degree, transcripts, motivation letter, CV and a thesis proposal or the job description (according to search results; the requested documents page was not read)"
+      ],
+      "deadlines": [],
+      "fees": "Positions on the jobsite have funding through the supervising professor; for the FWO PhD fellowship search results say at least €2,600 per month net (2026; for the 2027 call search results say €2,700); the FWO page was not opened (certificate error), so this is unconfirmed",
+      "how": "Look for open PhD positions on the KU Leuven jobsite or write to a professor directly so the professor starts the request; the applicant fills in the form through the personal link and attaches the documents specified",
+      "src": [
+        { "title": "Application instructions for doctoral programmes", "url": "https://www.kuleuven.be/english/apply/application-instructions/instructions-doctoral" },
+        { "title": "Doctoral Programme in Engineering Science: admission requirements", "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_50046649/toelatingsvoorwaarden" }
+      ]
+    },
+    "intern": {
+      "programmes": "Research internship / Visiting Scholar with a research group (doing research with a KU Leuven professor)",
+      "language": ["No language score stated on the pages read"],
+      "academic": [
+        "Research Internship (central database): bachelor's/master's/PhD students with good grades, who must belong to a partner university and be supported by their home university",
+        "The pages read do not say whether Thai universities are partners; if not, go independently as a Visiting Scholar",
+        "Visiting Scholar: no degree qualification stated; stay up to 90 days, not extendable"
+      ],
+      "special": [
+        "You must first get agreement from a KU Leuven supervisor: the professor starts the application for you, the applicant cannot fill it in alone",
+        "Official pages do not require publications",
+        "Submit the internship application at least 5 months before starting (according to search results)"
+      ],
+      "docs": ["Documents as listed on the requested documents page, sent to the supervising professor; you receive an invitation letter and travel insurance documents for non-EEA"],
+      "deadlines": [],
+      "fees": "Visiting Scholars pay a registration fee (search results/the internship page say €100); those who come through the internship database get a tuition waiver; this page does not state any allowance",
+      "how": "Contact a professor at KU Leuven and agree on a project, then have the professor start the Visiting Scholar registration; receive the invitation letter, then apply for the visa and arrange accommodation (no general closing date)",
+      "src": [
+        { "title": "Are you eligible for a research internship", "url": "https://www.kuleuven.be/global/going-abroad/incomingstudentmobility/researchinternships/eligibility" },
+        { "title": "Application instructions for visiting scholars", "url": "https://www.kuleuven.be/english/apply/application-instructions/application-instructions-visiting-scholars" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Master Mind Scholarship (2027-28, preliminary information)",
+      "levels": ["ms"],
+      "amount": "€10,750 as a lump sum for the whole programme",
+      "covers": "One year for a 60 ECTS master or two years for 120 ECTS; 3 awards; all nationalities",
+      "eligibility": "High GPA and academic potential; previous degree from an institution outside Flanders; must prove English (except those who studied in English in AU/CA/IE/NZ/UK/US)",
+      "special": "Submit with the programme application + Candidacy Form + register for the scholarship online; Inspiring the Outstanding and ASEAN are considered automatically together; you cannot hold another full scholarship from KU Leuven/the Belgian government/EC; those shortlisted must send a 1-minute video; the page does not mention publications",
+      "deadline": "2027-01-15",
+      "deadline_note": "23:59 CET; nominees notified 10 Mar; video 16 Mar; results late Mar 2027",
+      "url": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship"
+    },
+    {
+      "name": "KU Leuven ASEAN Scholarship",
+      "levels": ["ms"],
+      "amount": "Full tuition waiver (pay only the €140 per year fee) + €4,000 allowance for the whole programme",
+      "covers": "1 award per year; 1 year (60 ECTS) or 2 years (120 ECTS)",
+      "eligibility": "Nationality of Brunei, Cambodia, Timor-Leste, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Vietnam and must 'reside in these countries at the time of application' (an applicant living in Korea should check with KU Leuven); high GPA; English",
+      "special": "Cannot be combined with another full scholarship from KU Leuven/the Belgian government/EC; uses the same application as Master Mind (the nominee must reach the Master Mind round); 1-minute video; the page does not mention publications",
+      "deadline": "2027-01-15",
+      "deadline_note": "23:59 CET for academic year 2027-28; nominees notified 10 Mar 2027",
+      "url": "https://www.kuleuven.be/scholarships/year/2027-2028/ku-leuven-asean-scholarship"
+    },
+    {
+      "name": "Inspiring the Outstanding Scholarship",
+      "levels": ["ms"],
+      "amount": "€13,200 per academic year for up to 2 years + tuition waiver (pay admin ~€140 per year)",
+      "covers": "1 year for a 60 ECTS master or 2 years for 120 ECTS, all nationalities",
+      "eligibility": "High GPA and academic record; previous degree from an institution outside Flanders; English (except by country where studied in English)",
+      "special": "Cannot be applied for separately, uses the Master Mind application; cannot be combined with another full scholarship from KU Leuven/the Belgian government/EC; the page does not mention publications",
+      "deadline": "2027-01-15",
+      "deadline_note": "23:59 CET for 2027-28; results late Mar",
+      "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship"
+    },
+    {
+      "name": "Science@Leuven Scholarship",
+      "levels": ["ms"],
+      "amount": "€12,000 per academic year for up to 2 years + tuition reduced to €3,252.72 (2026-27) for non-EEA",
+      "covers": "The 2nd year continues only if the first year's results are good",
+      "eligibility": "Bachelor's from a university outside Belgium with results equivalent to KU Leuven Distinction; never studied/worked at KU Leuven; no master's/PhD yet",
+      "special": "Covers only Astronomy, Biology, Biophysics/Biochemistry/Biotechnology, Chemistry, Mathematics, Physics, Statistics and Data Science, Sustainable Development (engineering and AI are not included, so it cannot be used for Mechanical/Electrical/AI); you must be an ambassador of the programme; 2 reference letters",
+      "deadline": "2027-02-15",
+      "deadline_note": "Opens 1 Oct 2026; results early May 2027",
+      "url": "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship"
+    },
+    {
+      "name": "Faculty of Engineering Science Fee Waiver",
+      "levels": ["ms"],
+      "amount": "Tuition reduced to €3,252.72 per year (2026-27)",
+      "covers": "Partial reduction of non-EEA tuition",
+      "eligibility": "Considered automatically for all non-EEA students based on grades (limited number)",
+      "special": "No application needed (the MECH page says results are notified by email in late May); not a living-cost scholarship",
+      "deadline": "",
+      "deadline_note": "No application date (considered automatically)",
+      "url": "https://www.mech.kuleuven.be/en/education-mech/international-students-1/application-procedure-for-international-students"
+    }
+  ],
+  "unverified": [
+    "GRE for the current Master of Electrical Engineering and Mechanical Engineering: the MECH page says it has been mandatory since 2022-23 but the 2027-28 round was not confirmed against the programme guide",
+    "Bachelor's background/language/GRE requirements of the Master of AI: the application page does not state them (links to the admission criteria, which were not read)",
+    "KU Leuven master's application fee: not found on the pages read",
+    "ASEAN Scholarship requirement to 'reside in an ASEAN country at the time of application': the applicant is currently in South Korea, so may not qualify and must ask KU Leuven; the list of eligible programmes was not read",
+    "IRO / Global Minds PhD scholarship (KU Leuven Global): the page was read but no list of eligible countries or amount was found; search results say it targets OECD DAC low and lower-middle income countries and requires a co-promoter in the home country, so it may not include Thailand; deadline from search results 4 Feb 2027",
+    "FWO PhD fellowship: the fwo.be page failed to load (certificate error), the €2,600/€2,700 figures come from search results only",
+    "Postdoctoral Mandate (PDM) and MSCA at KU Leuven: the page research.kuleuven.be/gedocumenteerd/en/41522 returned HTTP 500, so the postdoc level is not included; information from search results only",
+    "The eng.kuleuven.be page does not state the non-EEA closing date and documents (the MECH page was used)",
+    "Publications/professor's opinion for a PhD in the Faculty of Engineering Science: the onderwijsaanbod page does not state English, supervisors or scholarships",
+    "Erasmus Mundus at KU Leuven: not searched"
+  ]
+}

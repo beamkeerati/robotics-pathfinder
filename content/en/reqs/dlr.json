@@ -1,0 +1,65 @@
+{
+  "inst": "dlr",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "No programme: the DLR Institute of Robotics and Mechatronics (RMC, Oberpfaffenhofen) employs doctoral candidates as staff and the degree is awarded only by a university (DLR cannot award degrees); director Albu-Schäffer is a professor at TUM (Chair for Sensor Based Robotic Systems and Intelligent Assistance Systems); the website does not say which universities take the institute's students; working language follows the posting, and the examples read are in English",
+      "language": ["No central language requirement — set in each job posting (the DLR page says to check the required/desired qualifications in each posting)"],
+      "academic": ["Master's or diploma in a relevant field (example DLR Oberpfaffenhofen engineer posting); no GPA/age criteria found on the pages read", "Must be admitted as a doctoral student at the degree-granting university (that university's rules, e.g. TUM, have their own criteria — not checked)"],
+      "special": ["No nationality or security-check requirement on the DLR pages read (the doctoral candidates page says postings are open to all applicants, and the International Onboarding Office page helps with visas/residence permits) — this does not mean there is none in some postings (e.g. security-related jobs)", "Applicants apply through postings on jobs.dlr.de or send a speculative application for doctoral positions", "DLR provides mentoring researchers and a PhD student network; the three-year DLR_Graduate_Program (five basic courses)", "The official pages do not set a publication requirement"],
+      "docs": ["No central document list found on the pages read — follow each posting"],
+      "deadlines": [],
+      "fees": "No tuition on the DLR pages; doctoral candidates are employees and receive a salary (see scholarships); fees at the degree-granting university were not checked",
+      "how": "Find a doctoral candidate position on jobs.dlr.de (or send a speculative application to the Institute of Robotics and Mechatronics) → get selected by DLR → enrol/get accepted by the degree-granting university (university-side supervisor). No open RM PhD posting was found as of the check date",
+      "src": [
+        {"title": "Students & doctoral candidates at DLR", "url": "https://www.dlr.de/en/careers/your-entry/your-career-level/students-doctoral-candidates"},
+        {"title": "DLR RM director (TUM chair)", "url": "https://www.dlr.de/en/rm/about-us/institute/director"},
+        {"title": "International Onboarding Office", "url": "https://www.dlr.de/en/careers/dlr-as-an-employer/international-onboarding-office"},
+        {"title": "DLR RM career & education", "url": "https://www.dlr.de/en/rm/jobs"}
+      ]
+    },
+    "intern": {
+      "programmes": "Student positions at the institute: Master's thesis (e.g. 'Developing Methods for Energy-Efficient Gait Patterns in Quadrupedal Robots', 'Optimal Periodic Orbit Stabilization Applied to Elastic Bipedal Locomotion' per search results), working student, student research project; postings on the Student jobs page are in English",
+      "language": ["Per each posting (content not read — the thesis posting page returned 401)"],
+      "academic": ["A university student doing a thesis/project (details per posting)"],
+      "special": ["The Student jobs page states no pay, nationality or visa information"],
+      "docs": ["Per posting (contact via the institute's form or jobs.dlr.de)"],
+      "deadlines": [],
+      "fees": "Not stated",
+      "how": "See the positions on the institute's Student jobs page and apply as stated in the posting; there is a contact form for the institute at Oberpfaffenhofen",
+      "src": [{"title": "DLR RM student jobs", "url": "https://www.dlr.de/en/rm/jobs/students"}]
+    },
+    "job": {
+      "programmes": "Engineer/researcher at DLR Oberpfaffenhofen — example posting: Engineer for AI-based system dynamics and control engineering (Req 6202, the page does not name the institute, unclear whether it is RM)",
+      "language": ["Not stated in the example posting"],
+      "academic": ["Master's or diploma in electrical/computer/robotics/mechanical engineering with a focus on control; knowledge of control, optimization, ML and Modelica/MATLAB/C/Python (example)"],
+      "special": ["The example posting has no nationality or security statement"],
+      "docs": ["Per the posting on jobs.dlr.de"],
+      "deadlines": [],
+      "fees": "Pay per TVöD-Bund; full-time 3-year contract in the example posting",
+      "how": "Apply through the jobs.dlr.de portal per the posting",
+      "src": [{"title": "DLR job ad 6202 (TVöD-Bund)", "url": "https://jobs.dlr.de/job/Engineer-%28fmx%29-for-AI-based-system-dynamics-and-control-engineering/6202-en_GB/"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "DLR doctoral employment (TVöD)",
+      "levels": ["phd"],
+      "amount": "The DLR page gives no grade or amount for doctoral candidates; pay per TVöD (page 'Why join DLR'); doctoral positions are often part-time",
+      "covers": "Employed as a regular DLR employee for three years, extendable; benefits: 30 days leave, flexitime, additional pension, remote work up to 80% depending on the position",
+      "eligibility": "Per each posting; a relevant master's degree",
+      "special": "The degree is awarded by a university; this is an employment contract, not a scholarship",
+      "deadline": "",
+      "deadline_note": "No central deadline, per each posting; speculative applications accepted",
+      "url": "https://www.dlr.de/en/careers/your-entry/your-career-level/students-doctoral-candidates"
+    }
+  ],
+  "unverified": [
+    "The actual TVöD pay grade for a PhD at RM (E13 part-time?) — the official pages read do not say; the PhD posting that could be read (5418) has been taken down",
+    "Universities that take RM's students (TUM and others) cannot be confirmed from the web pages, other than the director's TUM professorship",
+    "Nationality/security clearance restrictions for applicants from outside the EU — no statement found on the pages read",
+    "The DLR RM master's thesis posting page returned 401, so the conditions (language, pay) were not read",
+    "ms/ug/postdoc levels: DLR has no programmes; the doctoral candidates page mentions postdocs only briefly, with no details",
+    "Pay for students (working student/intern) is not stated"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+ "inst": "mit",
+ "city": "Cambridge, MA",
+ "currency": "USD",
+ "monthly": {
+  "rent": {
+   "low": 1900,
+   "high": 1900,
+   "note": "MIT estimates housing at $17,100 per 9 months (= 22,800 per 12 months) = 1,900/month; MIT gives a single figure, so low=high"
+  },
+  "food": {
+   "low": 870,
+   "high": 870,
+   "note": "7,830/9 months = 870 (10,440/12 months is the same)"
+  },
+  "transport": {
+   "low": 316,
+   "high": 316,
+   "note": "2,844/9 months = 316"
+  },
+  "insurance": {
+   "low": 429,
+   "high": 429,
+   "note": "MIT SHIP premium 5,148/year ÷ 12 = 429; if the scholarship/department pays it, it can be removed (no page found confirming that it is paid)"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "MIT does not list phone costs separately; included in personal"
+  },
+  "other": {
+   "low": 995,
+   "high": 995,
+   "note": "personal 7,794/9 = 866 + books/supplies 1,161/9 = 129"
+  }
+ },
+ "official_total": "MIT estimates living costs (excluding tuition) at $36,729 per 9 months ≈ 4,081/month, excluding insurance (housing 17,100 + food 7,830 + books 1,161 + personal 7,794 + transport 2,844); insurance 5,148/year; 2026-27 academic year",
+ "official": true,
+ "tax": {
+  "stipend_taxed": true,
+  "salary_deduction_pct": null,
+  "note": "PhD stipends in the US are taxable. The UCLA Finance page says that for degree-seeking F-1 students, the portion for living costs/housing/travel is subject to 14% federal withholding (unless a tax-treaty exemption applies), while tuition/fees/required books are not taxed; if it is pay for being a TA/RA, it is wages (W-2) at progressive rates. The IRS gives a general rate of 30%, reducible to 14% under F-visa conditions. No official page was found on the Thailand-US tax treaty terms for scholarships, so none is stated; no overall deduction % is given because there is no official worked example (salary_deduction_pct = null). "
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "MIT SFS: Graduate cost of attendance 2026-27",
+   "url": "https://sfs.mit.edu/graduate-students/guide/grad-cost-of-attendance"
+  },
+  {
+   "title": "UCLA Finance: Scholarships and fellowships paid to nonresident aliens",
+   "url": "https://finance.ucla.edu/tax-records/tax-services/scholarships-fellowships-nonresident-aliens"
+  },
+  {
+   "title": "IRS: Withholding federal income tax on scholarships, fellowships and grants paid to nonresident aliens",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/withholding-federal-income-tax-on-scholarships-fellowships-and-grants-paid-to-nonresident-aliens"
+  }
+ ],
+ "unverified": [
+  "No MIT tax/withholding page found (relying on the general UCLA and IRS pages)",
+  "Did not look up F-1 visa fees/housing deposits",
+  "MIT does not list phone costs separately"
+ ],
+ "checked": "2026-11-24"
+}

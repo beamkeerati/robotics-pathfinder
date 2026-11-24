@@ -1,0 +1,93 @@
+{
+  "inst": "hit",
+  "directory": {"title": "State Key Laboratory of Robotics and System, HIT (lab home page/menu)", "url": "http://robot.hit.edu.cn/276/list.htm"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "hit-humanoid-rl",
+      "name": "HIT humanoid locomotion RL work (Fenglei Ni, Jianbin Qiu; School of Mechatronics Engineering / School of Astronautics)",
+      "pi": "",
+      "dept": "School of Mechatronics Engineering and School of Astronautics",
+      "url": "https://hit.globalimpact.cn/en/persons/fenglei-ni/",
+      "fields": ["humanoid", "legged", "rl", "control"],
+      "fit": "medium",
+      "focus": "Only a publication was found: Curriculum-Enhanced Reinforcement Learning for Robust Humanoid Locomotion (IEEE T-ASE 2026) by Yi Zhou, Jianbin Qiu (corresponding), Shixiang Jia, Fenglei Ni, Wei Zhang. No lab page or group website was found, so this is a clue that someone does humanoid RL at HIT, not a confirmed lab",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web; for university-level application conditions see the funding section",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Curriculum-Enhanced Reinforcement Learning for Robust Humanoid Locomotion (IEEE T-ASE vol. 23, 2026)"
+      ],
+      "src": [
+        {"title": "Fenglei Ni profile (HIT research portal)", "url": "https://hit.globalimpact.cn/en/persons/fenglei-ni/"},
+        {"title": "Paper page (HIT research portal)", "url": "https://hit.globalimpact.cn/en/publications/curriculum-enhanced-reinforcement-learning-for-robust-humanoid-lo/"},
+        {"title": "Jianbin Qiu profile", "url": "https://hit.globalimpact.cn/en/persons/jianbin-qiu/"}
+      ],
+      "unverified": ["lab name and group head", "members", "alumni", "channel for taking students", "news that the Fu Yili / Ni Fenglei team unveiled two humanoid robots (biped and wheeled) was seen only in search results, the source page was not opened"]
+    },
+    {
+      "id": "hit-srs",
+      "name": "State Key Laboratory of Robotics and System (机器人技术与系统国家重点实验室)",
+      "pi": "",
+      "dept": "Harbin Institute of Technology (combining the schools of Mechatronics Engineering, Electrical Engineering and Automation, Astronautics, Computing)",
+      "url": "http://robot.hit.edu.cn/2015/0630/c276a1186/page.htm",
+      "fields": ["control", "manipulation", "hri", "other"],
+      "fit": "medium",
+      "focus": "National lab that grew out of the HIT robotics institute (founded 1986) with 4 directions: robot design and enabling technologies, robot cognition and intelligent behaviour control, human-robot interaction, integration of robot systems/mechatronics. The official page does not directly mention legged/humanoid/bionic robots",
+      "members": "166 permanent staff including 11 technical staff and 9 administrative (per the 固定人员情况 page), with no split between faculty/students; annual intake capacity of over 200 master's, 100 PhD, 20 postdoc",
+      "members_n": 166,
+      "intl": "The page is in Chinese and says there is cooperation with institutions in the USA, Germany, Japan, UK, France, Italy, Russia, Australia, Singapore, etc.",
+      "alumni": "Not found on the web",
+      "join": "Contact through the lab's 联系我们 page; actual applications go through the home school and HIT's international student admission system (see funding). Advisable to find individual professors first, since the lab page has no list of sub-groups",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": [],
+      "src": [
+        {"title": "Lab overview", "url": "http://robot.hit.edu.cn/2015/0630/c276a1186/page.htm"},
+        {"title": "Permanent staff", "url": "http://robot.hit.edu.cn/gdryqk/list.htm"},
+        {"title": "Research directions", "url": "http://robot.hit.edu.cn/2013w2017nkyxmqk/list.htm"}
+      ],
+      "unverified": ["list of professors and groups in the lab doing legged/humanoid robots", "the clue seen in news (not opened myself) that HIT has several legged robot groups", "alumni", "the lab's latest work"]
+    },
+    {
+      "id": "nroslab",
+      "name": "Networked RObotics and Systems Lab (NROS-Lab), HIT Shenzhen",
+      "pi": "Haoyao Chen",
+      "dept": "HIT Shenzhen (Control Science and Engineering)",
+      "url": "https://www.nrs-lab.com/",
+      "fields": ["slam", "aerial", "planning", "manipulation", "field", "control"],
+      "fit": "low",
+      "focus": "SLAM/LiDAR odometry and state estimation, UAV planning/control and aerial manipulation (including whole-body MPC for UAVs), terrain-aware planning for wheeled and tracked robots in rescue work, visual servoing, grasping; not legged robot work",
+      "members": "professor 1 · PhD 11 · MS 15 (11 named + 4 more new in 2026) · research assistant 1 · about 28 in total",
+      "members_n": 28,
+      "intl": "The website mixes Chinese and English; the recruitment page does not mention international students",
+      "alumni": "More than 70 alumni per the list on the People page (counted from the list with a tool, may be inexact): the big industry destinations are Huawei about 9, DJI about 8, ArcSoft 4, SenseTime 3 and legged/humanoid companies LimX Dynamics 2, AgiBot 1, Galbot 1; about 6 continued from master's to PhD (HKUST 2, CUHK 2, HKU 1, HIT Shenzhen 1); 6 PhD graduates (robotics companies 2, Meituan 1, postdoc USTC 1, etc.)",
+      "join": "The Positions page has postdoc announcements and recruits master's/PhD, but the PhD-Master page that was read is for the 2023 round through the Control Science and Engineering programme and does not mention international students; email the professor to ask",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": [
+        "Screw-based Feature Constraint Model and Degeneracy Analysis for Robotic State Estimation (IJRR 2026)",
+        "Informative Planning with Attention-based Hybrid Belief RL for Aerial Multi-Target Search and Tracking (RA-L 2026)",
+        "TiFA: Terrain-informed Navigation for Articulated Tracked Robots in Rescue Missions (IJRR 2025)"
+      ],
+      "src": [
+        {"title": "Home", "url": "https://www.nrs-lab.com/"},
+        {"title": "People", "url": "https://www.nrs-lab.com/people-2/"},
+        {"title": "PhD/Master admissions (2023 intake)", "url": "https://www.nrs-lab.com/positions/phd-master/"}
+      ],
+      "unverified": ["admission of international students", "per-company alumni numbers (counted from the list)", "current-year recruitment announcement"]
+    }
+  ],
+  "funding": [
+    "Chinese Government Scholarship (CSC) at HIT (Harbin): full scholarship covering tuition and on-campus dormitory, health insurance CNY 800/year and a living allowance of CNY 3,000/month for master's and CNY 3,500/month for PhD (not paid before arrival); standard duration master's 3 years (some schools 2-2.5 years), PhD normally 4 years; for the 2027 intake applications run 1 Nov 2026 to 20 Feb 2027; steps: register with CSC (Type B, university code 10213) then upload at apply.hit.edu.cn with the application fee, followed by an interview",
+    "HIT International Students Scholarship (university scholarship): tuition waiver at levels of 100% / half / 30% / 20%; the web page does not say which level applies to master's/PhD and does not state a living allowance/accommodation; applications 1 Nov 2026 to 20 Apr 2027; master's age not over 30, PhD not over 35; must have a study plan and 2 recommendation letters; IELTS at least 6 for English-taught programmes, and must show a deposit of CNY 30,000; no acceptance letter from a supervisor is needed",
+    "HIT Shenzhen (HITSZ) is a separate campus with its own scholarships; no official page confirming the amounts has been found"
+  ],
+  "funding_src": [
+    {"title": "HIT CSC scholarship: application period and amounts", "url": "https://studyathit.hit.edu.cn/18366/list.htm"},
+    {"title": "HIT International Students Scholarship introduction", "url": "https://studyathit.hit.edu.cn/18367/list.htm"},
+    {"title": "HIT international scholarship page (en.hit.edu.cn)", "url": "https://en.hit.edu.cn/2025/0530/c11959a238121/page.htm"}
+  ],
+  "notes": "Confirming legged-robot labs at HIT is very hard: the national lab page has no list of sub-groups, and many pages found cannot be entered (CAPTCHA/no permission). Find professors' names from published legged-robot papers from HIT and then open each person's own page yourself; you can choose between the CSC and the HIT scholarship on HIT's application page, so check the conditions together with the desired programme (HIT Harbin and Shenzhen are different campuses)"
+}

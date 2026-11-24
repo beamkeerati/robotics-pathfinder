@@ -1,0 +1,17 @@
+{
+  "inst": "cambridge",
+  "checked": "2026-11-24",
+  "items": [
+    {"level": "phd", "what": "EPSRC Doctoral Landscape Awards (DTP) ของ Department of Engineering: จำนวนนักศึกษาใหม่ต่อปีที่ได้ทุน", "value": "สูงสุด 10 คนต่อปี (ส่วนใหญ่ Home; ต่างชาติจำนวนจำกัด)", "year": "2025/26", "official": true, "note": "เป็นเพดานทุนเฉพาะ DTP ไม่ใช่อัตรารับเข้าเรียน", "src": {"title": "Dept of Engineering – funding opportunities", "url": "https://www.eng.cam.ac.uk/postgraduates/funding-opportunities-applicants"}},
+    {"level": "phd", "what": "จำนวน supervisor ใน Information Engineering Division ที่ระบุว่ารับนักศึกษาวิจัยปี 2027-28", "value": "ประมาณ 32 คน", "year": "2027", "official": true, "note": "วัดความจุด้าน supervisor ของ Division ไม่ใช่จำนวนที่นั่ง", "src": {"title": "Division F graduate studies", "url": "https://divf.eng.cam.ac.uk/graduate-studies/"}}
+  ],
+  "signals": [
+    "ใบสมัคร PhD ที่ไม่ระบุ supervisor ชาว Cambridge จะไม่ถูกพิจารณา; supervisor รับนักศึกษาได้จำกัด ทำให้การตัดสินล่าช้า",
+    "Cambridge Trust ระบุว่า 'Funding is highly competitive'; ถ้าไม่ได้ข่าวภายในสิ้น ก.ค. ถือว่าไม่ได้ทุน",
+    "EPSRC DTP/CDT 'ส่วนใหญ่ Home' และที่นั่งต่างชาติ 'จำกัด/น้อยมาก' อาจไม่ครอบคลุมค่าเล่าเรียนเต็ม",
+    "MPhil แทบไม่รับถ้าไม่มี supervisor ล่วงหน้า เพราะ supervisor หลายคนไม่รับ MPhil",
+    "IELTS ที่ต้องการสูงกว่า Bristol (7.0 L/W/S และ R 6.5)"
+  ],
+  "read": "การประเมิน: PhD ที่ Cambridge สายขาเดิน (BIRL, Iida) ต้องมี supervisor ตอบรับก่อนและต้องชนะทุนแข่งขัน (Gates/Cambridge Trust) เพราะทุน EPSRC แทบไม่ให้ต่างชาติ — ยากมากสำหรับ Beam ปี 2029 แต่ไม่เกินไปถ้ามีผลงานตีพิมพ์ระดับ robotics จากช่วงปริญญาโทที่ Kookmin; การเยี่ยมเยียน BIRL ระหว่างปริญญาโทเป็นทางที่มีช่องทางเปิดไว้ (ต้องติดต่อโดยตรง)",
+  "unverified": ["อัตรารับ/จำนวนผู้สมัคร PhD Engineering", "จำนวนผู้สมัครและอัตราสำเร็จของ Gates Cambridge (หน้า our-impact เปิดไม่ได้ 404)", "จำนวนทุน Cambridge Trust ต่อปี", "จำนวนผู้สมัคร/ผู้ได้ทุนชาวไทย"]
+}

@@ -1,0 +1,26 @@
+{
+  "inst": "hku",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "Hong Kong PhD Fellowship Scheme (HKPFS) awards granted by the RGC across Hong Kong per academic year (all universities combined, all nationalities)",
+      "value": "About 300 fellowships per academic year (number of applicants and each university's share not stated)",
+      "year": "Year not stated (current web page)",
+      "official": true,
+      "note": "Figure from the HKU Graduate School page citing the RGC; no number of applicants or HKU's share",
+      "src": {
+        "title": "Hong Kong PhD Fellowship Scheme (HKU Graduate School)",
+        "url": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme"
+      }
+    }
+  ],
+  "signals": [
+    "The HKU page does not state the number of applicants or the share of HKPFS that HKU receives"
+  ],
+  "read": "Assessed as: HKPFS is highly competitive because there are only about 300 fellowships in the whole of Hong Kong, but with no applicant figures the rate cannot be stated",
+  "unverified": [
+    "Number of HKPFS applicants and share per university (RGC)",
+    "Applicant vs admitted statistics for HKU PhD at department level"
+  ]
+}

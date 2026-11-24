@@ -1,0 +1,53 @@
+{
+  "inst": "ucl",
+  "directory": {"title": "UCL Humanoid Robotics Lab and Robot Perception and Learning Lab (UCL Computer Science)", "url": "https://ucl-humanoid.github.io"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "humanoid",
+      "name": "UCL Humanoid Robotics Lab",
+      "pi": "Chengxu Zhou",
+      "dept": "Department of Computer Science",
+      "url": "https://ucl-humanoid.github.io",
+      "fields": ["humanoid", "legged", "rl", "control"],
+      "fit": "high",
+      "focus": "หุ่นยนต์ humanoid และ legged: whole-body control, teleoperation, embodied AI, locomotion, loco-manipulation และการเคลื่อนไหวแบบ expressive; ใช้ reinforcement learning เป็นวิธีหนึ่ง; ไม่ระบุแพลตฟอร์มบนหน้าแรก",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้าแรกลิงก์ไปหน้า people ที่ไม่ได้เปิดอ่าน)",
+      "members_n": null,
+      "intl": "เว็บเป็นภาษาอังกฤษ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าแรกมีลิงก์ 'join us' แต่ไม่ระบุตำแหน่ง; ต้องสมัคร MPhil/PhD Computer Science และระบุ supervisor ที่รับ (ไม่ได้ยืนยันจากหน้า UCL ที่เปิดไม่ได้)",
+      "levels": ["phd", "postdoc"],
+      "recent": ["Learning to Adapt through Bio-Inspired Gait Strategies for Versatile Quadruped Locomotion, Nature Machine Intelligence 2025 (Humphreys, Zhou)", "Gait-Conditioned Reinforcement Learning with Multi-Phase Curriculum for Humanoid Locomotion, IEEE-RAS Humanoids 2025 (Peng, Bao, Zhou)"],
+      "src": [{"title": "UCL Humanoid Robotics Lab home", "url": "https://ucl-humanoid.github.io"}],
+      "unverified": ["จำนวนสมาชิก", "alumni", "แพลตฟอร์มหุ่นยนต์", "วิธีเข้าตามหน้า join us"]
+    },
+    {
+      "id": "rpl",
+      "name": "Robot Perception and Learning Lab (RPL)",
+      "pi": "Dimitrios Kanoulas",
+      "dept": "Department of Computer Science",
+      "url": "https://rpl-as-ucl.github.io/people",
+      "fields": ["legged", "planning", "perception", "manipulation", "rl"],
+      "fit": "medium",
+      "focus": "perception และ learning สำหรับ mobile robot navigation, articulated manipulation และ legged locomotion; โครงการ legged ได้แก่ path planning (รวม in the wild), cheetah locomotion ด้วย inverse RL, adversarial attacks on legged robots และ quadruped motion planning บนภูมิประเทศยาก",
+      "members": "24 คน: academic 1 · research fellow/assistant 6 · PhD 15 · visiting student 2",
+      "members_n": 24,
+      "intl": "มี visiting PhD students จากต่างประเทศ; เว็บเป็นอังกฤษ",
+      "alumni": "หน้านี้ลิงก์ไปหน้า alumni แยก ไม่ได้เปิดอ่าน จึงไม่พบข้อมูลปลายทาง",
+      "join": "หน้ามีส่วน Openings แต่ไม่ระบุตำแหน่ง; ติดต่อ d.kanoulas@ucl.ac.uk (ตามที่หน้า People ระบุ)",
+      "levels": ["ms", "phd", "intern"],
+      "recent": ["GPU sampling-based controllers for legged locomotion, ICRA 2024 (ผลค้นหา)", "Diffusion-based path planner for legged robots, SII 2024 (ผลค้นหา)"],
+      "src": [{"title": "RPL people", "url": "https://rpl-as-ucl.github.io/people"}],
+      "unverified": ["alumni", "รายชื่อผลงานล่าสุดจากหน้าแล็บเอง (ได้จากผลค้นหา)"]
+    }
+  ],
+  "funding": [
+    "UCL Research Excellence Scholarship (UCL-RES): 40 ทุนเต็มสำหรับผู้สมัครจากทุกประเทศ เฉพาะ MPhil/PhD และ EngD ครอบคลุมค่าเรียน (Home หรือ Overseas) + stipend (2025/26 = GBP 22,780; 2026/27 รอประกาศ); รอบ 2026/27 ปิดแล้ว (ตามผลค้นหาจากหน้า UCL ที่เปิดตรงไม่ได้)",
+    "UCL EPSRC (UELA) studentships: ให้ stipend ระดับ enhanced (คาด GBP 23,466 ใน 2026/27) และ UCL ครอบคลุมส่วนต่างค่าเรียนนานาชาติ (ผลค้นหา)"
+  ],
+  "funding_src": [
+    {"title": "RPL people page", "url": "https://rpl-as-ucl.github.io/people"}
+  ],
+  "notes": "หน้า ucl.ac.uk ตอบ 403 ต่อเครื่องมืออ่านเว็บ ข้อมูลเกี่ยวกับทุนและเงื่อนไขจึงมาจากผลค้นหาและต้องตรวจซ้ำ ต้องหา supervisor ที่รับนักศึกษาก่อน (UCL รับ MPhil/PhD เฉพาะเมื่อมี supervisor ที่เหมาะสม ตามหน้า UCL Interaction Centre ในผลค้นหา)"
+}

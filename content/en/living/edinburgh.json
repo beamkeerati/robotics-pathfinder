@@ -1,0 +1,69 @@
+{
+ "inst": "edinburgh",
+ "checked": "2026-11-24",
+ "city": "Edinburgh",
+ "currency": "GBP",
+ "monthly": {
+  "rent": {
+   "low": 752,
+   "high": 1249,
+   "note": "Accommodation and utilities: £752 (private) to £1,249 (private student accommodation); average £978"
+  },
+  "food": {
+   "low": 248,
+   "high": 248,
+   "note": "Food and household goods (based on Tesco prices)"
+  },
+  "transport": {
+   "low": 58,
+   "high": 58,
+   "note": "Local bus ticket (age 22+)"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "phone": {
+   "low": 12,
+   "high": 12,
+   "note": "SIM-only"
+  },
+  "other": {
+   "low": 246,
+   "high": 246,
+   "note": "Socialising, recreation, wellbeing"
+  }
+ },
+ "official_total": "Edinburgh (postgraduate living costs page 2026-27): £1,542 per month (£18,504 per year) for a single student; the university warns 'not recommended to budget by this figure'",
+ "official": true,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "The UKRI minimum PhD stipend is £21,805 per year (London weighting £23,805) for 1 Oct 2026 according to the UKRI page, which does not mention tax; the University of Bristol research funding page states 'Payments are in the form of a stipend, which is not considered taxable income' and 'Full-time postgraduate research students are not deemed to be employed by the University' (used as evidence that the stipend is untaxed; money from teaching or employment is separate and may be taxed - not yet confirmed with the HMRC page)"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "UKRI - Get a studentship to fund your doctorate",
+   "url": "https://www.ukri.org/apply-for-funding/studentships-and-doctoral-training/get-a-studentship-to-fund-your-doctorate/"
+  },
+  {
+   "title": "University of Bristol - PhD studentships: terms and conditions",
+   "url": "https://www.bristol.ac.uk/fees-funding/postgraduate/terms-conditions/"
+  },
+  {
+   "title": "GOV.UK - Student visa: money you need (UKVI maintenance)",
+   "url": "https://www.gov.uk/student-visa/money"
+  },
+  {
+   "title": "University of Edinburgh - Postgraduate living costs",
+   "url": "https://study.ed.ac.uk/postgraduate/fees-funding/living-costs"
+  }
+ ],
+ "unverified": [
+  "Health insurance: not in the table",
+  "Transport is bus only",
+  "UKVI £1,171 per month (outside London) is a visa threshold, not Edinburgh's budget"
+ ]
+}

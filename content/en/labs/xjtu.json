@@ -1,0 +1,68 @@
+{
+  "inst": "xjtu",
+  "directory": {"title": "Institute of AI and Robotics, Xi'an Jiaotong University (institute home page, no list of labs)", "url": "https://iair.xjtu.edu.cn"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "eirl",
+      "name": "Embodied Intelligence Robotics Lab (具身智能机器人实验室)",
+      "pi": "Xuguang Lan",
+      "dept": "School of Artificial Intelligence / Institute of AI and Robotics",
+      "url": "https://gr.xjtu.edu.cn/zeuslan/zh_CN/zdylm/1119970/list/index.htm",
+      "fields": ["legged", "humanoid", "rl", "manipulation", "perception"],
+      "fit": "medium",
+      "focus": "Real-world perception, decision-making and manipulation, linking planning-control with deep RL / robot learning. Platforms are Unitree G1 with Dex3-1 hands, Unitree Go2 EDU (quadruped), Franka Research 3 and BrainCo hands; has quadruped locomotion work with a Mixture-of-Experts policy accepted at RSS 2026 (on Go2), but the lab's core is manipulation and RL",
+      "members": "42 current students: PhD 22 · MS 20 (counted from the Current Students and Alumni page)",
+      "members_n": 42,
+      "intl": "The page is in Chinese and does not mention international students",
+      "alumni": "76 alumni in total (the numbers below are counted from the list on the web page and may be off by 1-2): Huawei 9 · Baidu 5 · Tencent 4 · BYD 3 · ByteDance 3 · Alibaba 2 · stayed at XJTU 4 · further study abroad/Hong Kong 7 (HKU, UVA, Simon Fraser, UF, Auburn, France, etc.) · the rest are research institutes and other companies; mostly big tech companies, not legged-robot companies",
+      "join": "Prof. Lan's profile page has no application information (it only says he supervises master's/PhD students); email the professor at the address on the profile page before applying",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Toward Reliable Sim-to-Real Predictability for MoE-based Robust Quadrupedal Locomotion (RSS 2026, Unitree Go2)",
+        "Enhancing Value Decomposition with Target Transformation in Cooperative Multi-Agent RL (IEEE TPAMI 2026)",
+        "Overview of deep learning-based LiDAR SLAM (Robotics and Autonomous Systems 2026)"
+      ],
+      "src": [
+        {"title": "Lab overview", "url": "https://gr.xjtu.edu.cn/zeuslan/zh_CN/zdylm/1119970/list/index.htm"},
+        {"title": "Current students and alumni", "url": "https://gr.xjtu.edu.cn/zeuslan/zh_CN/zdylm/1068012/list/index.htm"},
+        {"title": "Xuguang Lan research page", "url": "https://gr.xjtu.edu.cn/web/zeuslan/research"},
+        {"title": "RSS 2026 quadruped paper (arXiv)", "url": "https://arxiv.org/abs/2602.00678"}
+      ],
+      "unverified": ["contact channel / admission of international students", "the PI's exact position and how many people are in the lab's locomotion group", "alumni numbers (summarised by a tool from the list on the web page, may be off)"]
+    },
+    {
+      "id": "xjtu-robotics-institute",
+      "name": "Institute of Robotics and Intelligent Systems / Robotics Institute (Xu Jun team)",
+      "pi": "Xuesong Mei",
+      "dept": "School of Mechanical Engineering (State Key Laboratory of Mechanical Manufacturing Systems Engineering)",
+      "url": "https://gr.xjtu.edu.cn/xujunx/zh_CN/zhym/989964/list/index.htm",
+      "fields": ["humanoid", "driving", "other"],
+      "fit": "low",
+      "focus": "Team of Prof. Jun Xu (deputy director of the Robotics Research Institute) under the Shaanxi Provincial Key Laboratory of Intelligent Robots, working on competition robots (Robocon, RoboMasters) and electric vehicles; XJTU's robotics institute with YouiBot unveiled a wheeled humanoid called Xunxiao in Apr 2025 (official XJTU news), not a legged robot",
+      "members": "postdoc 3 · PhD 18 (3 international students) · MS 14 · 35 in total (as stated on the team page)",
+      "members_n": 35,
+      "intl": "The page says there are 3 international PhD students",
+      "alumni": "The page lists alumni by year but does not give destinations",
+      "join": "The team page has no application information",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": [
+        "Xunxiao wheeled humanoid robot (unveiled 12 Apr 2025, YouiBot-XJTU Embodied Intelligence Robotics Institute)"
+      ],
+      "src": [
+        {"title": "Jun Xu team page", "url": "https://gr.xjtu.edu.cn/xujunx/zh_CN/zhym/989964/list/index.htm"},
+        {"title": "XJTU news: Xunxiao wheeled humanoid", "url": "https://en.xjtu.edu.cn/2025-04/14/c_1088874.htm"}
+      ],
+      "unverified": ["legged robot research", "alumni destinations", "the team's latest publications", "the real academic leader (the page names Mei Xuesong as academic leader)", "admission of international students"]
+    }
+  ],
+  "funding": [
+    "Chinese Government Scholarship (CSC) through XJTU's Chinese University Program: full scholarship covering tuition, accommodation, a living allowance of 3,000 RMB/month for master's and 3,500 RMB/month for PhD, and health insurance; apply online directly at XJTU; the application period is mid-Nov to mid-Mar of the following year; master's age not over 35, PhD not over 40",
+    "Bilateral / Great Wall / EU / AUN programmes: full or partial scholarships, applied for through your own country's agency or the funder, not through XJTU (general application Jan-Apr); the details of each programme were not checked",
+    "University/Xi'an city scholarships (e.g. the 3,500/4,500 RMB seen on scholarship aggregator sites) have not been confirmed by an official XJTU page, so no figures are entered"
+  ],
+  "funding_src": [
+    {"title": "XJTU Chinese Government Scholarships (School of International Education)", "url": "https://sie.xjtu.edu.cn/en/info/1020/1397.htm"}
+  ],
+  "notes": "Few legged-robot-related labs were found at XJTU: Xuguang Lan's lab (Go2, G1) is the only one with published locomotion work; no legged/humanoid lab was found in the School of Mechanical Engineering that could be read. The CSC application period at XJTU is open now (mid-Nov to mid-Mar); check again which year the application page actually states"
+}

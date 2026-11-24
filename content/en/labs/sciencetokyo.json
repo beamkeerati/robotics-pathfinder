@@ -1,0 +1,171 @@
+{
+  "inst": "sciencetokyo",
+  "directory": {
+    "title": "Robotics Society of Japan (robogaku.jp) — list of 34 robotics labs at Institute of Science Tokyo + the Department of Mechanical Engineering robotics labs page",
+    "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "endo",
+      "name": "G. Endo Laboratory (Gen Endo Lab)",
+      "pi": "Gen Endo",
+      "dept": "Department of Mechanical Engineering, School of Engineering",
+      "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/",
+      "fields": ["legged", "field", "other"],
+      "fit": "high",
+      "focus": "A legged-robot lab focused on mechanism and hardware design: the TITAN family (sprawling-type quadrupeds such as TITAN-XII, TITAN-XIII, TITAN-E1), HexaLegs (a six-legged robot for monitoring agricultural fields) and Roller-Walker (a leg-wheel hybrid, 1994–2012). The site states the aim of building practical robot systems that solve social problems and demonstrating them in hardware. No page mentioning RL for locomotion was found.",
+      "members": "Professor 1 · Assistant professor 1 · Researchers 2 · PhD 5 · MS 8 · Bachelor's 3 · 20 people in total, excluding 1 administrative assistant (counted from the Members page, FY2026)",
+      "members_n": 20,
+      "intl": "The website is available in English and Japanese. No information on the share of international students was found on the site.",
+      "alumni": "Not found on the web (the Members page has no alumni section)",
+      "join": "The lab website does not describe how students are accepted. Under Science Tokyo rules, international applicants need a consent letter from a professor before applying to IGP. The Nabae Lab page (which shares a lab room with Endo Lab) announces an online info session on 19 May 2026 for people who want to join the lab.",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "TITAN-E1, the latest quadruped (JSME ROBOMECH 2022, Sapporo)",
+        "TITAN-XIII, a lightweight sprawling-type quadruped for dynamic walking",
+        "HexaLegs, a six-legged robot for monitoring agricultural fields"
+      ],
+      "src": [
+        {"title": "G. Endo Laboratory — Home", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/"},
+        {"title": "G. Endo Laboratory — Walking Robot", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/?p=57"},
+        {"title": "G. Endo Laboratory — Members", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/members"},
+        {"title": "G. Endo Laboratory — About Lab", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/about_lab"},
+        {"title": "G. Endo Laboratory — Links", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/links"}
+      ],
+      "unverified": [
+        "Recent publications (the Publications page did not load; the Research page returned HTTP 500)",
+        "Whether the lab does RL / MPC with legged robots",
+        "Alumni and where graduates work",
+        "Share of international students",
+        "A direct way to contact the professor (the site gives only a webmaster email)"
+      ]
+    },
+    {
+      "id": "nabae",
+      "name": "Nabae Laboratory",
+      "pi": "Hiroyuki Nabae",
+      "dept": "Department of Mechanical Engineering, School of Engineering",
+      "url": "https://sites.google.com/view/nabaelab/home",
+      "fields": ["soft", "other"],
+      "fit": "low",
+      "focus": "A lab centered on new actuators and their use in robotics and mechatronics, such as the Back-stretchable McKibben muscle (an artificial muscle) and a vine-type power soft gripper with high payload and shape adaptability.",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The website announces an online info session for prospective graduate students on 19 May 2026 (register through a form) and joint lab info sessions for 4th-year undergraduates on 18 and 25 March 2026. The Contact page shows no email address in the readable text.",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "Nabae Lab — Home", "url": "https://sites.google.com/view/nabaelab/home"},
+        {"title": "Robotics labs of Dept. of Mechanical Engineering (Endo / Nabae / Suzumori)", "url": "https://www.robotics.mech.e.titech.ac.jp/"}
+      ],
+      "unverified": [
+        "Number of members",
+        "alumni",
+        "Recent work",
+        "Share of international students",
+        "Contact email"
+      ]
+    },
+    {
+      "id": "maeda",
+      "name": "Shingo Maeda Laboratory",
+      "pi": "Shingo Maeda",
+      "dept": "Department of Mechanical Engineering (per the robogaku.jp listing)",
+      "url": "https://sites.google.com/view/maedalab/home",
+      "fields": ["soft", "other"],
+      "fit": "low",
+      "focus": "Soft robotics (soft actuators, pumps, sensors, soft robots and wearable devices, artificial muscles), chemical robotics (gel robots driven by chemical reactions) and mechanics of soft materials.",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "The website is in English and lists links to Tokyo Tech, JSPS and international program scholarships/applications. No information on the share of international students was found.",
+      "alumni": "Not found on the web",
+      "join": "The site says to apply through the Department of Mechanical Engineering admissions page and says it welcomes visits from interested people.",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "Maeda Lab — Home", "url": "https://sites.google.com/view/maedalab/home"},
+        {"title": "robogaku.jp — Science Tokyo robotics labs", "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"}
+      ],
+      "unverified": [
+        "Number of members",
+        "alumni",
+        "Recent work",
+        "The exact department from the lab's own page",
+        "Contact email"
+      ]
+    },
+    {
+      "id": "hatanaka",
+      "name": "Hatanaka Laboratory (Cyber-Physical Systems)",
+      "pi": "Takeshi Hatanaka",
+      "dept": "Department of Systems and Control Engineering, School of Engineering",
+      "url": "https://hatanakalab.wixsite.com/website",
+      "fields": ["control", "field", "hri"],
+      "fit": "low",
+      "focus": "Cyber-physical-social/human systems: distributed decision-making to coordinate networked control systems, networked robotics and human-robot collaboration, applied to smart agriculture, smart sky/ocean, energy management and plant phenotyping in plant factories (not legged robots).",
+      "members": "Not found on the web (the home page does not list members; the news mentions 2 master's and 1 bachelor's graduates in 03/2026, and 1 PhD, 2 master's and 2 bachelor's in 09/2026)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web (the news gives only the number of graduates, not where they went)",
+      "join": "The home page does not describe an application procedure or contact details.",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "Hatanaka Lab — Home", "url": "https://hatanakalab.wixsite.com/website"},
+        {"title": "robogaku.jp — Science Tokyo robotics labs", "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"}
+      ],
+      "unverified": [
+        "Current number of members",
+        "alumni",
+        "Recent work",
+        "Contact channel and admission conditions"
+      ]
+    },
+    {
+      "id": "miura",
+      "name": "Miura Laboratory",
+      "pi": "三浦智 (Miura, associate professor)",
+      "dept": "Department of Mechanical Engineering, School of Engineering",
+      "url": "https://www.miuralab.org/",
+      "fields": ["hri", "medical", "control"],
+      "fit": "low",
+      "focus": "Human-machine interface, physical AI, medical/surgical and welfare/rehabilitation robotics, brain-machine interface, VR/AR, human augmentation, biomechanics, and control/machine learning.",
+      "members": "Not found on the web (the home page only mentions industry doctoral students, JSPS PD/DC fellows and foreign special researchers)",
+      "members_n": null,
+      "intl": "The home page states that international master's/doctoral applicants can apply through IGP, YSEP or AOTULE.",
+      "alumni": "Not found on the web",
+      "join": "Contact through the site's Contact page. The lab holds an info session every spring.",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "Miura Lab — Home", "url": "https://www.miuralab.org/"}
+      ],
+      "unverified": [
+        "The PI's full name in Latin letters (the home page writes it in kanji)",
+        "Number of members",
+        "alumni",
+        "Recent work (the Research page was not read)"
+      ]
+    }
+  ],
+  "funding": [
+    "MEXT (Japanese Government) Embassy Recommendation: living allowance JPY 146,000 (non-degree research student) / 147,000 (master's) / 148,000 (PhD) per month, with application, enrollment and tuition fees waived and a round-trip air ticket",
+    "MEXT University Recommendation (Priority scheme) via IGP(A): living allowance up to JPY 148,000 per month (147,000 master's / 148,000 PhD), tuition waived",
+    "Science Tokyo Support Program for Doctoral Students (FY2026, Science and Engineering): JPY 2,160,000 per year (180,000 per month) + research funds of JPY 300,000 per year for selected doctoral students",
+    "Tsubame Scholarship (for self-funded doctoral students): JPY 480,000 per year (special JPY 635,400 for 2nd–3rd-year students with outstanding results)",
+    "JASSO Honors Scholarship: JPY 48,000 per month for students without other awards (master's/PhD level, academic year 2025–2026)",
+    "JSPS DC1/DC2: JPY 200,000–230,000 per month (no nationality restriction, but you must already be enrolled in a doctoral course in Japan)"
+  ],
+  "funding_src": [
+    {"title": "Science Tokyo — MEXT Embassy Recommendation (graduate)", "url": "https://www.titech.ac.jp/english/graduate_school/international/research_students/mext_scholarship"},
+    {"title": "Science Tokyo — MEXT University Recommendation (General/Priority)", "url": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/scholarships/mext-university-general"},
+    {"title": "Science Tokyo Support Program for Doctoral Students FY2026", "url": "https://www.spring-boost.i.isct.ac.jp/en/topics/135427/"},
+    {"title": "Tsubame Scholarship for Doctoral Students", "url": "https://www.titech.ac.jp/english/student-support/students/tuition/tsubame-scholarship"},
+    {"title": "Science Tokyo — JASSO Scholarship", "url": "https://www.titech.ac.jp/english/student-support/prospective-students/scholarships/jasso"},
+    {"title": "JSPS — Research Fellowships for Young Scientists (DC/PD)", "url": "https://www.jsps.go.jp/english/e-pd/index.html"}
+  ],
+  "notes": "Science Tokyo = Tokyo Tech + TMDU, merged on 1 Oct 2024. Most lab websites still use the titech.ac.jp domain. Some labs (e.g. Okada, Kanezaki, Yamakita) could not be opened because of web certificate errors, so they are not included. International applicants need a consent letter from a professor before applying to IGP; professors can be searched in the institute's researcher database (STRDB/STAR Search). Note: no lab doing RL for locomotion or humanoids directly was found on readable web pages. This round of searching covered only some of the 34 labs listed on robogaku.jp."
+}

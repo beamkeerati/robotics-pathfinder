@@ -1,0 +1,217 @@
+{
+  "inst": "caltech",
+  "directory": {
+    "title": "Caltech CAST – People (director, steering committee, affiliate faculty)",
+    "url": "https://cast.caltech.edu/people"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "amber",
+      "name": "AMBER Lab (Advanced Mechanics and Bipedal Robotics)",
+      "pi": "Aaron D. Ames",
+      "dept": "Mechanical and Civil Engineering / Control and Dynamical Systems (Computing + Mathematical Sciences)",
+      "url": "https://www.bipedalrobotics.com/",
+      "fields": [
+        "legged",
+        "humanoid",
+        "control",
+        "medical"
+      ],
+      "fit": "high",
+      "focus": "Theory and experiments on bipedal robots, nonlinear/hybrid control (hybrid zero dynamics, control Lyapunov / barrier functions), real-time optimization and prostheses; platforms named on the site: AMBER 3M, Cassie (Agility Robotics), AMPRO prosthesis",
+      "members": "1 professor · 8 postdoc · 12 PhD · 21 people in total (counted from the People page; visiting students not counted)",
+      "members_n": 21,
+      "intl": "English-language site; has visiting students from TU Munich, ETH Zürich, TU Delft (the People page gives an incomplete list); the website seems not to be updated often (some platforms/funding are old)",
+      "alumni": "14 PhD alumni 2020–2025, 5 with stated destinations: Figure 2 (Noel Csomay-Shanklin, Jenna Reher) · faculty at Tufts 1 · faculty at Univ. of Minnesota 1 · Motional 1; the page does not state the rest",
+      "join": "No Join page; only a Contact form and the address B121 Gates Thomas; you must apply through a department (ME via MCE, or CDS via CMS) and then be matched with Prof. Ames; has visiting students (MS/PhD) from Europe — how they are invited is not stated",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "AMBER 3M (custom bipedal robot) and Cassie experiments",
+        "AMPRO transfemoral powered prosthesis",
+        "Control barrier function / CLF-QP safety-critical control (the lab's main work; paper years not read)"
+      ],
+      "src": [
+        {
+          "title": "AMBER Lab home",
+          "url": "https://www.bipedalrobotics.com/"
+        },
+        {
+          "title": "People",
+          "url": "https://www.bipedalrobotics.com/people"
+        },
+        {
+          "title": "Research",
+          "url": "https://www.bipedalrobotics.com/research.html"
+        },
+        {
+          "title": "Contact",
+          "url": "https://www.bipedalrobotics.com/contact.html"
+        }
+      ],
+      "unverified": [
+        "Lab-specific application method / whether you must email first",
+        "Latest publications (Publications page not opened)",
+        "When the website was last updated"
+      ]
+    },
+    {
+      "id": "cast",
+      "name": "Center for Autonomous Systems and Technologies (CAST)",
+      "pi": "Aaron Ames (Director)",
+      "dept": "Division of Engineering and Applied Science together with GPS and JPL",
+      "url": "https://cast.caltech.edu/",
+      "fields": [
+        "field",
+        "aerial",
+        "legged",
+        "humanoid",
+        "perception",
+        "planning"
+      ],
+      "fit": "medium",
+      "focus": "A centre bringing together researchers from EAS, GPS and JPL to build the next generation of autonomous systems: drones, autonomous exploration, bio-inspired systems, the LEONARDO bipedal robot, M4 (multi-modal robot), Ames's legged/humanoid work, and Mars cave exploration",
+      "members": "1 director · 1 Associate Director · 7 Steering Committee · ~30 affiliate faculty/JPL · 3 staff (not a single lab)",
+      "members_n": null,
+      "intl": "English-language site; according to news, the centre collaborates with the Technology Innovation Institute (Abu Dhabi)",
+      "alumni": "Not found on the web",
+      "join": "CAST does not admit students itself: you must enter Caltech through the department of a professor who is a member; use the affiliate list to find professors (e.g. Soon-Jo Chung, Joel Burdick, Yisong Yue, Anima Anandkumar, Georgia Gkioxari, Richard Murray)",
+      "levels": [
+        "phd"
+      ],
+      "recent": [
+        "LEONARDO bipedal robot (rides a skateboard / walks on a slackline)",
+        "Mid-air transformation of flying-rolling robot (M4)",
+        "CAST robotics video — Gold Telly Award (May 2026)"
+      ],
+      "src": [
+        {
+          "title": "CAST home",
+          "url": "https://cast.caltech.edu/"
+        },
+        {
+          "title": "CAST People",
+          "url": "https://cast.caltech.edu/people"
+        }
+      ],
+      "unverified": [
+        "Number of students and alumni of the centre",
+        "How to join at the visiting level"
+      ]
+    },
+    {
+      "id": "arcl",
+      "name": "Autonomous Robotics and Control Lab (ARCL)",
+      "pi": "Soon-Jo Chung",
+      "dept": "Control and Dynamical Systems (CMS) / Aerospace; JPL Senior Research Scientist",
+      "url": "https://aerospacerobotics.caltech.edu/",
+      "fields": [
+        "control",
+        "aerial",
+        "legged",
+        "planning",
+        "perception"
+      ],
+      "fit": "medium",
+      "focus": "Mathematically provable control/estimation algorithms for aerospace systems: nonlinear control + machine learning (Neural-Fly), drone/spacecraft swarms, LEONARDO (legged + thrusters), thermal-camera perception, Indy Autonomous Challenge",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The website has no working Join/People page; Chung is the CDS Option Representative in CMS, so apply through the CDS option",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Neural-Fly: Rapid Adaptation of Deep Learning (Science Robotics, 2022)",
+        "LEONARDO (Science Robotics cover, 2022)",
+        "S-FEAST (Science Robotics, Dec 2024)"
+      ],
+      "src": [
+        {
+          "title": "ARCL home",
+          "url": "https://aerospacerobotics.caltech.edu/"
+        },
+        {
+          "title": "ARCL News",
+          "url": "https://aerospacerobotics.caltech.edu/aerospacerobotics"
+        },
+        {
+          "title": "CMS – Control and Dynamical Systems",
+          "url": "https://www.cms.caltech.edu/academics/grad_cds"
+        }
+      ],
+      "unverified": [
+        "Number of members",
+        "Alumni",
+        "How to apply / open positions"
+      ]
+    },
+    {
+      "id": "burdick",
+      "name": "Burdick Research Group (Robotics & BioEngineering)",
+      "pi": "Joel Burdick",
+      "dept": "Mechanical and Civil Engineering / Bioengineering",
+      "url": "https://robotics.caltech.edu/wiki/",
+      "fields": [
+        "field",
+        "planning",
+        "medical",
+        "aerial",
+        "perception"
+      ],
+      "fit": "low",
+      "focus": "Robotics and bioengineering for spinal cord injury; projects: DARPA Subterranean Challenge (Team CoSTAR, led by JPL), SQUID folding drone, preference-based learning for exoskeletons (with Yisong Yue)",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web",
+      "levels": [
+        "phd"
+      ],
+      "recent": [
+        "Team CoSTAR — DARPA Subterranean Challenge",
+        "SQUID: Self-Quick-Unfolding Investigative Drone"
+      ],
+      "src": [
+        {
+          "title": "Burdick Group Wiki",
+          "url": "https://robotics.caltech.edu/wiki/"
+        }
+      ],
+      "unverified": [
+        "Number of members",
+        "Alumni",
+        "How to apply",
+        "Project years (the wiki pages may be old)"
+      ]
+    }
+  ],
+  "funding": [
+    "Every Caltech PhD student is 'fully funded': tuition + mandatory fees + stipend as long as they are enrolled full-time and performance meets the criteria; 12-month stipend $48,244 (from 1 Sep 2025), rising to $50,000 from 1 Sep 2026",
+    "About >98% of admitted students receive a tuition + stipend package according to the GSO page; funding comes from RA/TA, Institute fellowships or external fellowships; no separate financial aid application is needed",
+    "Master's students: the Institute 'generally does not give funding', but departments can appoint TAs/RAs; see the financing a graduate education page",
+    "Key condition: most funding sources require work authorization, so PhD registration 'requires evidence of work authorization' unless the department arranges special compensation"
+  ],
+  "funding_src": [
+    {
+      "title": "Caltech Graduate Studies – Financial Support",
+      "url": "https://gradoffice.caltech.edu/financialsupport"
+    },
+    {
+      "title": "Caltech Graduate Studies – FAQ for applicants",
+      "url": "https://gradoffice.caltech.edu/admissions/faq-applicants"
+    },
+    {
+      "title": "Caltech Graduate Studies – Internal fellowships",
+      "url": "https://gradoffice.caltech.edu/financialsupport/fellowships_internal"
+    }
+  ],
+  "notes": "You may apply to only one 'option' per round (multiple departments at once are not accepted; the committee may forward the application to another option at no extra fee). Caltech admits for Fall only. AMBER has no Join page; professors in CAST sit in several departments, so you must choose the right option (ME/MCE, CDS/CMS, AE)."
+}

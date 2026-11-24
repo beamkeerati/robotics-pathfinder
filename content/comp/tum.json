@@ -1,0 +1,52 @@
+{
+  "inst": "tum",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ms",
+      "what": "จำนวนนักศึกษาที่เริ่มเรียนหลักสูตรหุ่นยนต์ทุกระดับของ TUM ต่อปี (ไม่ใช่เฉพาะ RCI)",
+      "value": "เริ่มเรียนมากกว่า 500 คนต่อปี · กำลังเรียนราว 1,800 คน · จบแล้วราว 3,200 คน",
+      "year": "2025",
+      "official": true,
+      "note": "เป็นขนาดรุ่น ไม่ใช่จำนวนผู้สมัคร จึงหาอัตรารับไม่ได้",
+      "src": {
+        "title": "Robotics Education at TUM: Three Master's Degree Programmes, a Graduate Programme for Doctoral Students (MIRMI)",
+        "url": "https://www.mirmi.tum.de/en/mirmi/news/article/robotics-education-at-tum-three-masters-degree-programmes-a-graduate-programme-for-doctoral-students-and-new-ideas/"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "หลักสูตรปริญญาโทนานาชาติใหม่ด้านหุ่นยนต์ (RoMI) เป้าหมายจำนวนรับต่อปี เริ่ม WS 2026",
+      "value": "ตั้งเป้ารับประมาณ 40 คนต่อปี",
+      "year": "2026",
+      "official": true,
+      "src": {
+        "title": "Robotics Education at TUM: Three Master's Degree Programmes, a Graduate Programme for Doctoral Students (MIRMI)",
+        "url": "https://www.mirmi.tum.de/en/mirmi/news/article/robotics-education-at-tum-three-masters-degree-programmes-a-graduate-programme-for-doctoral-students-and-new-ideas/"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "นักศึกษาปริญญาเอกใน MIRMI Graduate Programme (เปิดตุลาคม 2023)",
+      "value": "ลงทะเบียนแล้วราว 50 คน",
+      "year": "2025",
+      "official": true,
+      "note": "จำนวนคนในโปรแกรม ไม่ใช่อัตราการรับ",
+      "src": {
+        "title": "Robotics Education at TUM: Three Master's Degree Programmes, a Graduate Programme for Doctoral Students (MIRMI)",
+        "url": "https://www.mirmi.tum.de/en/mirmi/news/article/robotics-education-at-tum-three-masters-degree-programmes-a-graduate-programme-for-doctoral-students-and-new-ideas/"
+      }
+    }
+  ],
+  "signals": [
+    "TUM คัดเลือกปริญญาโทด้วยระบบคะแนน (เกรดปริญญาตรี + เอกสารเขียน) ผลคือรับทันที ปฏิเสธ หรือเรียกสัมภาษณ์ 20 นาที โดยไม่เปิดเผยเกณฑ์คะแนน (tum.de หน้า Admission Procedures)",
+    "ช่วงสมัครปริญญาโท WS: 1 ก.พ.–31 พ.ค. · SS: 1 ต.ค.–30 พ.ย. (หน้าหลักสูตร RCI)",
+    "DAAD Research Grants (ปริญญาเอก) ให้เงิน 861–1,200 ยูโรต่อเดือน นานสูงสุด 4 ปี ต้องมีโครงการวิจัยที่วางแผนดีและเริ่มปริญญาเอกมาไม่เกิน 3 ปี (หน้า research-in-germany.org ไม่มีตัวเลขอัตราผ่าน)"
+  ],
+  "read": "ไม่มีตัวเลขผู้สมัคร/รับของปริญญาโท TUM ให้ตัดสิน ประเมินว่าเกณฑ์คะแนนที่ไม่เปิดเผยทำให้ความเสี่ยงไม่ชัด สำหรับ PhD 2029 ทางที่เป็นจริงกว่าคือสมัครตรงกับ chair/โครงการที่มีทุน",
+  "unverified": [
+    "จำนวนผู้สมัคร/ผู้ได้รับการรับของ MSc Robotics, Cognition, Intelligence (TUM ไม่เผยแพร่ในหน้าที่เปิดอ่านได้)",
+    "อัตราผ่าน DAAD Research Grants (ไม่พบตัวเลขทางการ)",
+    "ตัวเลข PhD ของ chair/MIRMI ต่อปี"
+  ]
+}

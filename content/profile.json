@@ -1,0 +1,21 @@
+{
+ "current": {
+  "inst": "kookmin",
+  "label": "ป.โท Kookmin University · ทุน GKS-G",
+  "lab": "RC Lab (Prof. Baek-Kyu Cho)"
+ },
+ "phases": [
+  {
+   "from": "2026-09-01",
+   "to": "2027-08-31",
+   "label": "เรียนภาษาเกาหลี"
+  },
+  {
+   "from": "2027-09-01",
+   "to": "2029-08-31",
+   "label": "ป.โท"
+  }
+ ],
+ "graduate": "2029-08-31",
+ "note": "วันจบประมาณจากกำหนดการทุน GKS: ภาษา 1 ปี + ป.โท 2 ปี"
+}

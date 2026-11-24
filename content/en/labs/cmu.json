@@ -1,0 +1,250 @@
+{
+  "inst": "cmu",
+  "directory": {
+    "title": "CMU Robotics Institute – About / academic programs (labs read one by one from their own sites)",
+    "url": "https://www.ri.cmu.edu/about/"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "lecar",
+      "name": "LeCAR Lab (Learning and Control for Agile Robotics)",
+      "pi": "Guanya Shi",
+      "dept": "Robotics Institute, School of Computer Science (also admits ECE and MechE students)",
+      "url": "https://lecar-lab.github.io/",
+      "fields": [
+        "legged",
+        "humanoid",
+        "rl",
+        "control"
+      ],
+      "fit": "high",
+      "focus": "Combines AI, robotics and control from theory to real systems, with an emphasis on humanoids and agile robots; notable work includes DIAL-MPC (sampling-based MPC), ABS (Agile But Safe, legged), OmniH2O / ASAP (humanoid whole-body, sim-to-real RL)",
+      "members": "Professor 1 · postdoc 1 · PhD 9 · MS 8 · 19 people in total (not counting visiting/undergrad, 2–4 people on the People page)",
+      "members_n": 19,
+      "intl": "The People page has members from many countries (many names and alumni destinations are in Asia/Europe); the website is in English; there was a visiting MS in 2025 and several visiting undergrads",
+      "alumni": "10 MS alumni (2023–2026): continued to PhD 8 (UC Berkeley AI Research 2 · UT Austin 2 · UW CSE 1 · Georgia Tech 1 · Tsinghua IIIS 1 · CMU RI 1) · industry 2 (Applied Intuition, Amazon FAR) | 2 PhD graduates (2026): OpenAI MTS, Amazon FAR MTS | 2 visiting MS: Genesis AI, PhD at the ETH Zürich AI Center",
+      "join": "Apply through the RI / SCS programme (or ECE / MechE) and write Guanya Shi in the faculty-of-interest field; the Join page says 'do not email before the application closes', email only after applying or after admission (subject 'Prospective Ph.D./MS Student'); international visiting undergrads are accepted only if they can stay longer than 6 months; for postdocs and visiting students, email directly with a CV; currently advertising a robot learning postdoc",
+      "levels": [
+        "intern",
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "DIAL-MPC — Best Paper Award Finalist, ICRA 2025",
+        "ABS: Agile But Safe — Outstanding Student Paper Award Finalist, RSS 2024",
+        "ASAP (RSS 2025) / VIRAL, DoorMan (CVPR 2026)"
+      ],
+      "src": [
+        {
+          "title": "LeCAR Lab home",
+          "url": "https://lecar-lab.github.io/"
+        },
+        {
+          "title": "LeCAR People",
+          "url": "https://lecar-lab.github.io/people"
+        },
+        {
+          "title": "LeCAR Join",
+          "url": "https://lecar-lab.github.io/join"
+        }
+      ],
+      "unverified": [
+        "Number of applicants per year and number of PhD students admitted per year (only countable from the entry year on the People page: 1–3 per year)"
+      ]
+    },
+    {
+      "id": "pathak",
+      "name": "Pathak group (Robot learning / embodied AI)",
+      "pi": "Deepak Pathak",
+      "dept": "School of Computer Science (member of the Robotics Institute, affiliated Machine Learning Dept.)",
+      "url": "https://www.cs.cmu.edu/~dpathak/",
+      "fields": [
+        "rl",
+        "legged",
+        "manipulation",
+        "perception"
+      ],
+      "fit": "medium",
+      "focus": "AI at the intersection of computer vision, machine learning and robotics, letting agents learn from raw sensor data; has locomotion RL work such as Extreme Parkour with Legged Robots and LocoFormer (generalist locomotion); Pathak is also co-founder and CEO of Skild AI",
+      "members": "Professor 1 · postdoc 1 · PhD 10 · MS 4 · 16 people in total (counted from the Research Group heading)",
+      "members_n": 16,
+      "intl": "The website is in English; members' names are of diverse origins (nationality is not stated)",
+      "alumni": "From the Former Students list shown on the page (may be incomplete): Skild AI 5 · Tesla Optimus 2 · PhD continued at MIT 3 · Princeton 2 · Stanford 2 · NYU 1 · UCSD 1 · postdocs became Assistant Professors at UC Irvine and NUS",
+      "join": "To be a PhD at CMU, write Pathak's name in the application; otherwise fill in the group's form and send a short email 'without attachments'; read Ruslan's FAQ before emailing",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "LocoFormer: Generalist Locomotion via Long-context Adaptation (publication year does not appear in the text read)",
+        "Extreme Parkour with Legged Robots",
+        "ONR Young Investigator Award 2026 / Sloan Fellowship 2025 (the PI's awards)"
+      ],
+      "src": [
+        {
+          "title": "Deepak Pathak homepage / research group",
+          "url": "https://www.cs.cmu.edu/~dpathak/"
+        }
+      ],
+      "unverified": [
+        "Year and venue of LocoFormer and Extreme Parkour",
+        "Share of legged work in the lab compared with manipulation / vision",
+        "No separate Join page found"
+      ]
+    },
+    {
+      "id": "robomechanics",
+      "name": "Robomechanics Lab",
+      "pi": "Aaron M. Johnson",
+      "dept": "Mechanical Engineering (courtesy: Robotics Institute, ECE)",
+      "url": "https://www.cmu.edu/me/robomechanicslab/",
+      "fields": [
+        "legged",
+        "control",
+        "planning",
+        "manipulation",
+        "field"
+      ],
+      "fit": "high",
+      "focus": "The mechanics of robots making contact with real environments: legged and wheeled mobile robots, contact-rich planning, feedback control; software Quad-SDK (quadruped), the small biped Zippy (ICRA 2025), MiniRHex",
+      "members": "Professor 1 · postdoc 1 · PhD 6 · MS 18 · undergrad 11 · 37 people in total (counted from the People page)",
+      "members_n": 37,
+      "intl": "English website; members' names are diverse (nationality is not stated)",
+      "alumni": "9 PhDs (2022–2025) went to Amazon Robotics 4 · Boston Dynamics 1 · Apptronik 1 · Zoox/Anduril 1 · Nimble/Phoenix Space 1 · LAAS-CNRS 1 · Zebra Technologies 1 (some have 2 places) | many MS: Tesla 2, Amazon Robotics, Boston Dynamics, Waymo, PhD continued at Northwestern / Notre Dame / Georgia Tech / Oregon State / CMU | postdocs became Assistant Professors at ASU and UIUC",
+      "join": "MS/PhD applicants should apply through the College of Engineering or the Robotics Institute and state interest in Prof. Johnson; the lab 'generally does not meet applicants before they apply or are admitted'; it receives many emails and cannot answer every one; there are very few places for undergrads from other universities, who are advised to go through RISS; there is currently no postdoc position",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "Zippy — world's smallest self-contained bipedal robot, ICRA 2025",
+        "Quad-SDK (best workshop paper, ICRA 2022 Workshop on Legged Robots)",
+        "Prof. Johnson named ASME Fellow (Aug 2025)"
+      ],
+      "src": [
+        {
+          "title": "Robomechanics Lab home",
+          "url": "https://www.cmu.edu/me/robomechanicslab/"
+        },
+        {
+          "title": "People",
+          "url": "https://www.cmu.edu/me/robomechanicslab/people.html"
+        },
+        {
+          "title": "Contact / How to Join",
+          "url": "https://www.cmu.edu/me/robomechanicslab/contact.html"
+        },
+        {
+          "title": "Aaron Johnson homepage",
+          "url": "https://www.andrew.cmu.edu/user/amj1/"
+        }
+      ],
+      "unverified": [
+        "Number of PhD students admitted per year"
+      ]
+    },
+    {
+      "id": "biorobotics",
+      "name": "Biorobotics Lab",
+      "pi": "Howie Choset",
+      "dept": "Robotics Institute",
+      "url": "https://biorobotics.ri.cmu.edu/",
+      "fields": [
+        "field",
+        "planning",
+        "medical",
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "Reduces high-dimensional problems in robotics to low dimensions to design, analyse and plan, drawing inspiration from biology; topics on the website: locomoting systems, modular robotics, confined-space, medical robotics, multi-agent planning, SLAM, skill learning",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The home page has a 'Prospective Students & Post-Docs' link but I did not open its content; the PI was read from the home page, which shows the name Howie Choset",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "Biorobotics Lab home",
+          "url": "https://biorobotics.ri.cmu.edu/"
+        }
+      ],
+      "unverified": [
+        "Number of members",
+        "Alumni",
+        "How to apply / open positions",
+        "Recent work",
+        "Confirmation of the PI role (the home page shows the names Howie Choset and Lu Li without titles)"
+      ]
+    },
+    {
+      "id": "airlab",
+      "name": "AirLab",
+      "pi": "",
+      "dept": "Robotics Institute",
+      "url": "https://theairlab.org/",
+      "fields": [
+        "aerial",
+        "slam",
+        "field",
+        "perception",
+        "planning"
+      ],
+      "fit": "low",
+      "focus": "Autonomous robots: aerial, off-road/field, SLAM; highlights: MAC-VO won the ICRA 2025 Best Conference Paper Award, TartanDrive, Team Explorer won the DARPA SubT Tunnel Circuit, AACUS",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "MAC-VO — ICRA 2025 Best Conference Paper Award",
+        "TartanDrive — ICRA 2022 outstanding learning paper finalist"
+      ],
+      "src": [
+        {
+          "title": "AirLab home",
+          "url": "https://theairlab.org/"
+        }
+      ],
+      "unverified": [
+        "PI name (the home page does not state it)",
+        "Number of members",
+        "Alumni",
+        "How to apply (the /team page was not found)"
+      ]
+    }
+  ],
+  "funding": [
+    "PhD in Robotics (RI): receives a Graduate Fellowship every academic year until graduation, covering tuition, activity fees and a stipend (the RI page does not state the amount); no separate financial aid application is needed; renewed as long as academic performance is satisfactory",
+    "RI pays a dependency allowance of 10% of the base stipend per eligible dependant and provides a supplemental stipend to students who secure external funding (e.g. a fellowship or foreign government scholarship)",
+    "MS in Robotics (MSR): RI offers no scholarship/fellowship; students must be self-supporting; research assistantships are occasional and not guaranteed",
+    "Fellowships that LeCAR members list on the website (not necessarily ones a Thai citizen can apply for; conditions not yet checked): RI Presidential Fellowship, NVIDIA Fellowship, Amazon AI PhD Fellowship"
+  ],
+  "funding_src": [
+    {
+      "title": "RI PhD – How to apply (Financial Assistance)",
+      "url": "https://www.ri.cmu.edu/education/academic-programs/doctoral-robotics-program/how-to-apply"
+    },
+    {
+      "title": "RI MSR – Tuition and Funding",
+      "url": "https://www.ri.cmu.edu/education/academic-programs/master-of-science-robotics/tuition-and-funding/"
+    },
+    {
+      "title": "LeCAR Lab home (news)",
+      "url": "https://lecar-lab.github.io/"
+    }
+  ],
+  "notes": "RISS (RI's summer internship) accepts only current undergraduates; master's/PhD and post-bacc students are not eligible, so during the master's Beam has to email labs (as a visiting student) instead. SCS gives no English waiver to those on F-1/J-1 visas, however much English-medium study they have done."
+}

@@ -1,0 +1,65 @@
+{
+  "inst": "skoltech",
+  "checked": "2026-11-24",
+  "city": "Moscow",
+  "currency": "RUB",
+  "monthly": {
+    "rent": {
+      "low": 6500,
+      "high": 23000,
+      "note": "Skoltech Students Quarter ราคาต่อเตียง/เดือน ตั้งแต่ 1 ก.ย. 2025: เตียงสองชั้น 6,500; 3-4 คน 10,000; ห้องคู่ 13,500-15,000; อพาร์ตเมนต์ 2 ห้องนอน 19,000; ห้องเดี่ยว 21,000-23,000"
+    },
+    "food": {
+      "low": 8000,
+      "high": null,
+      "note": "HSE (มหาวิทยาลัยอื่นในมอสโก): ทำอาหารเองราว 2,000 รูเบิล/สัปดาห์ (คำนวณ ≈8,000/เดือน โดยเรา); มื้อเย็นนอกบ้าน 400-600; ไม่มีค่าสูงสุดที่ทางการระบุ"
+    },
+    "transport": {
+      "low": 720,
+      "high": 1700,
+      "note": "Skoltech: Troika 20 เที่ยว 720, 40 เที่ยว 1,440, 60 เที่ยว 1,700 รูเบิล"
+    },
+    "insurance": {
+      "low": null,
+      "high": null,
+      "note": "ไม่พบค่าประกันรายเดือนของ Skoltech (HSE: ประกันขั้นต่ำ ~7,500/ปี)"
+    },
+    "phone": {
+      "low": 300,
+      "high": 500,
+      "note": "Skoltech: แพ็กเกจมือถือ 300-500 รูเบิล/เดือน (Beeline/Megafon/MTS)"
+    },
+    "other": {
+      "low": 300,
+      "high": 300,
+      "note": "Wi-Fi ที่พักมหาวิทยาลัย 300 รูเบิล/เดือน/อุปกรณ์ 1 เครื่อง"
+    }
+  },
+  "official_total": "HSE (ไม่ใช่ Skoltech) ประเมินค่าใช้จ่ายจำเป็นเฉลี่ยในมอสโก 20,000-25,000 รูเบิล/เดือน ห้องเช่าในอพาร์ตเมนต์ ~25,000; Skoltech ไม่ประกาศตัวเลขรวม",
+  "official": false,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "ไม่พบหน้าทางการเรื่องภาษีของ stipend/เงินเดือน; ผลค้นหาแจ้งว่า Skoltech จ่าย stipend ป.โท 40,000 และ ป.เอก 75,000 รูเบิล/เดือน (จากหน้า admissions ที่ไม่ได้เปิดอ่านเอง)"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "Skoltech Students Quarter dormitories",
+      "url": "https://accommodation.skoltech.ru/accommodation-dorms-quarter"
+    },
+    {
+      "title": "Skoltech - Life in Moscow",
+      "url": "https://global.skoltech.ru/life-in-moscow"
+    },
+    {
+      "title": "HSE - Costs of living (Moscow)",
+      "url": "https://hse.ru/en/ma/sna/costs-living"
+    }
+  ],
+  "unverified": [
+    "ไม่พบค่าอาหารรายเดือนที่ทางการระบุ (ใช้การประมาณจาก HSE)",
+    "ตัวเลขรวมมาจาก HSE ไม่ใช่ Skoltech และไม่ระบุปี",
+    "ไม่พบขั้นตอนภาษีของ stipend"
+  ]
+}

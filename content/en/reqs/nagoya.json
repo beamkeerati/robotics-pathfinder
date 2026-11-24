@@ -1,0 +1,253 @@
+{
+  "inst": "nagoya",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Automotive Engineering Graduate Program (G30, English-taught master's) of the Graduate School of Engineering, admitting into the Mechanical Systems Engineering and Electrical Engineering departments; the regular Graduate School of Engineering route also exists, but the pages read state the teaching language only for G30 (some regular courses are in English)",
+      "language": [
+        "IELTS Academic overall 6.0 (one-skill retake accepted) · TOEFL iBT 80 (pre-January 2026 scoring) or 4.0 (new scoring) · Duolingo 110 · CEFR C1 (must be stated in the official transcript)",
+        "TOEIC and TOEFL ITP are not accepted; scores must be sent by the testing institution to Nagoya",
+        "Waived if the degree was taught mainly in English, with an official certificate of the language of instruction"
+      ],
+      "academic": [
+        "Completed (or will complete by 30 Sep 2027) a 16-year curriculum outside the Japanese system (or an equivalent degree of at least 3 years recognized by the Minister of Education)",
+        "No minimum GPA stated in the file; GRE is optional; a Grade Assessment Standards document is submitted"
+      ],
+      "special": [
+        "Contact at least one prospective supervisor before applying, sending a CV and research proposal, and attach the email exchange (document K); list first- and second-choice labs on the form",
+        "Selection is by document screening plus interview/oral examination",
+        "Number of places not given (Limited); only one round (Jan 2027), no rolling admission",
+        "The official page does not require publications (Major Publications is optional)",
+        "No bond or service obligation found"
+      ],
+      "docs": [
+        "Bachelor's diploma and transcript (originals/certified copies by post or a digital service such as Parchment/Digitary by 22 Jan 2027)",
+        "Research proposal · Summary of undergraduate graduation research · application form · Grade Assessment Standards",
+        "Letter of Reference (uploaded by the referee; the file does not state how many) · email exchange with the professor · document confirming nationality/residence status",
+        "English test score · GRE (if any) · publications / other strengths (optional)"
+      ],
+      "deadlines": [
+        {
+          "label": "Round 1 for October 2027 enrollment (AY2027) — the only round",
+          "date": "2027-01-13",
+          "note": "System opens 5 Jan 2027 09:00; closes 13 Jan 2027 12:00 JST; hard copies by 22 Jan; results 12 Mar; registration fee due 24 Mar 2027"
+        }
+      ],
+      "fees": "Application fee 20,000 yen · registration fee 282,000 yen · tuition 267,900 yen per semester (535,800 yen/year) · Gakkensai insurance 2,430 yen/2 years; MEXT (embassy/university) recipients get the application fee refunded and registration/tuition waived; master's students are not salaried",
+      "how": "Choose a professor and send a CV + research proposal → prepare documents → apply in the G30 Online Admissions system and pay the fee before 13 Jan 2027 → mail originals → results → pay the registration fee; the information read is for October 2027 entry",
+      "src": [
+        {
+          "title": "Nagoya G30 — Automotive Engineering Graduate Program, October 2027 admission requirements (PDF)",
+          "url": "https://admissions.g30.nagoya-u.ac.jp/wp-content/uploads/2026/10/01_AY2027_G30_MAutoE_AdmissionRequirement.pdf"
+        },
+        {
+          "title": "Nagoya G30 graduate programs list and schedule",
+          "url": "https://admissions.g30.nagoya-u.ac.jp/?p=1698"
+        },
+        {
+          "title": "Graduate School of Engineering — prospective students",
+          "url": "https://www.engg.nagoya-u.ac.jp/prospective/?lang=en"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "Graduate School of Engineering doctoral programmes by department: Mechanical Systems Engineering (14 places in the April 2025 round), Micro-Nano Mechanical Science and Engineering (8), Aerospace Engineering (8), Electrical Engineering (9), Information and Communication Engineering (8) etc.; the G30 doctoral programmes found are only Civil/Environmental, Engineering Physics and Chemistry, none in robotics",
+      "language": [
+        "Language ability is assessed as part of the written/oral exams by department; TOEFL/TOEIC scores are used only by some departments (not Mechanical Systems Engineering per the list in the file); no minimum score found",
+        "It was not found whether the robotics-related departments can be examined entirely in English (the Engineering page says only that 'programs that can be completed entirely in English' exist)"
+      ],
+      "academic": [
+        "Master's or professional degree (or expected), or individually assessed as equivalent (age 24 or above)"
+      ],
+      "special": [
+        "Decided on specialist knowledge, written test, oral exam on research content and plan, and document screening (admissions policy)",
+        "A Summary of Master's Thesis and a research plan are required, on the designated forms",
+        "The research-student page requires prior permission from a supervisor; the doctoral file does not state a pre-contact rule but directs applicants to the department office",
+        "The official page does not require publications (the file includes a bibliography-of-research-performance form)"
+      ],
+      "docs": [
+        "Online application + documents by post within the application period",
+        "Master's degree certificate (original) · bachelor's and master's transcripts · Summary of Master's Thesis · TOEFL/TOEIC (some departments only) · prescribed envelopes"
+      ],
+      "deadlines": [
+        {
+          "label": "Regular round for April 2025 entry (the latest English guideline found; no 2027 guideline found)",
+          "date": "2024-07-05",
+          "note": "Web registration and exam-fee payment 17 Jun-5 Jul 2024; documents 1-5 Jul 2024; results 6 Sep 2024"
+        }
+      ],
+      "fees": "Examination fee 30,000 yen (+ payment service charge of up to 1,300 yen; waived for some applicants advancing directly to the doctoral course); tuition per Nagoya's cost page: 535,800 yen per year (level not specified); the doctoral entrance fee was not found; students are not salaried",
+      "how": "Contact the department (Mechanical Systems Engineering office) and the relevant professor → web registration and exam-fee payment → mail documents → written/oral exam set by the department; international students with MEXT use the route described on the Engineering page",
+      "src": [
+        {
+          "title": "Guidelines for Admission to Doctoral Program, Graduate School of Engineering, April 2025 entrance (PDF)",
+          "url": "https://www.engg.nagoya-u.ac.jp/prospective/doc/dc/3.pdf"
+        },
+        {
+          "title": "Graduate School of Engineering — prospective students",
+          "url": "https://www.engg.nagoya-u.ac.jp/prospective/?lang=en"
+        },
+        {
+          "title": "Nagoya University — costs",
+          "url": "https://en.nagoya-u.ac.jp/admissions/financial/costs/"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Research student (non-degree, privately financed) at the Graduate School of Engineering — undergraduate or graduate research student; documents in English or Japanese",
+      "language": [
+        "Proof of Japanese (JLPT or a teacher's certificate) or TOEFL/IELTS scores; no minimum score stated"
+      ],
+      "academic": [
+        "Graduate research student: master's degree (or expected, or equivalent)"
+      ],
+      "special": [
+        "Permission from a prospective supervisor is required before the deadline; the supervisor decides on an online interview",
+        "Research proposal of about 800 English words (1,500 Japanese characters); applicants passing STEP 1 must provide a tuberculosis clearance certificate (from 2026)",
+        "Not funded: a self-paying research-student status"
+      ],
+      "docs": [
+        "Research proposal · application form and declaration · official transcripts (graduate applicants submit both levels) · degree certificate · recommendation letter on the form · language proof"
+      ],
+      "deadlines": [
+        {
+          "label": "April 2027 entry (research students)",
+          "date": "2026-09-18",
+          "note": "Apply 1-18 Sep 2026, 17:00 JST; for October entry about mid-February (per the Engineering page)"
+        }
+      ],
+      "fees": "Application fee 9,800 yen · entrance fee 84,600 yen · tuition 178,200 yen per semester (29,700 yen/month); the entrance fee and 6 months' tuition are paid at enrollment; non-refundable",
+      "how": "Find a professor from the department list and get permission → STEP 1 apply via NU-AAS → STEP 2 further documents; questions to eng-admission@int.engg.nagoya-u.ac.jp",
+      "src": [
+        {
+          "title": "Graduate School of Engineering — Research Student Admissions",
+          "url": "https://int-office.engg.nagoya-u.ac.jp/prospectivestudents/rs/"
+        },
+        {
+          "title": "Graduate School of Engineering — prospective students",
+          "url": "https://www.engg.nagoya-u.ac.jp/prospective/?lang=en"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Japanese Government (MEXT) Scholarship — Embassy Recommendation (Research Students)",
+      "levels": [
+        "ms",
+        "phd",
+        "intern"
+      ],
+      "amount": "143,000 yen/month (non-degree) · 144,000 yen/month (master's) · 145,000 yen/month (PhD) per the Kyoto Univ. and Kochi Univ. of Technology pages (2027 round); the Study in Japan page gives no figures",
+      "covers": "Exemption from examination, admission and tuition fees + one round-trip airfare (subject to MEXT conditions)",
+      "eligibility": "Apply through the Japanese embassy/consulate in your country of nationality (for Beam: the Embassy of Japan in Thailand): first screening by documents, written exam and interview, then the embassy recommends to MEXT; recruitment about April-May of the year before entry, first screening about May-July (Study in Japan page); academic record must meet the standard, English/Japanese sufficient for research, and able to communicate with a prospective supervisor (Kochi Univ. of Technology page)",
+      "special": "Nagoya's MAutoE (G30) says embassy- or university-recommended MEXT scholars get the application fee refunded and the registration fee (282,000 yen) and tuition waived; the scholarship certificate must be uploaded at application; recipients must still be admitted by Nagoya",
+      "deadline": "",
+      "deadline_note": "The 2027-round deadline for Thailand was not found on any page that could be read (the Embassy of Japan in Thailand site returned HTTP 403); a search result says the 2027 written exam in Thailand was held on 27 June 2026 but the source page was not read; the round matching an October 2029 entry would be announced around April 2029",
+      "url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html"
+    },
+    {
+      "name": "Japanese Government (MEXT) Scholarship — University Recommendation (Graduate School of Informatics, Data Science Education Program)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Not found on the web (the Nagoya Informatics page gives no amount; MEXT rates elsewhere: master's 144,000 / PhD 145,000 yen/month)",
+      "covers": "Not found on the web",
+      "eligibility": "Two tracks: Initial Two-Year Course (master's level) and Final Three-Year Course (doctoral level) of the Data Science Education for Advanced Information Human Resource programme; the page gives no detailed eligibility, participating departments or language requirement",
+      "special": "Contact the faculty member before applying; it is a Graduate School of Informatics programme, not Engineering; Kyoto Univ. reports the general University Recommendation for graduate/research students is not recruiting for 2027 entry — it is unclear whether that affects this programme",
+      "deadline": "2026-11-24",
+      "deadline_note": "Closes 5 pm JST on 24 Nov 2026 for October 2027 entry (closed as of today); exam dates TBA",
+      "url": "https://www.i.nagoya-u.ac.jp/en/gs/entranceexamination/"
+    },
+    {
+      "name": "MEXT Honors Scholarship for Privately-Financed International Students (JASSO)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "48,000 yen/month (JASSO says the amount may change each academic year)",
+      "covers": "12 months (April entry) or 6 months (September/October entry)",
+      "eligibility": "Privately-financed international students with good academic and personal records and financial difficulty, enrolling full-time through pre-arrival admission; research/non-degree students do not count as full-time",
+      "special": "Nagoya's page says privately-financed undergraduate, graduate and research students can apply (2019 figures on that page: 48,000 yen for 1 year, applications end of April, minimum GPA required); cannot be combined with conflicting awards such as MEXT",
+      "deadline": "",
+      "deadline_note": "The JASSO page gives no deadline — apply through the university and ask the school for its timeline",
+      "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/yoyaku_tonichimae.html"
+    },
+    {
+      "name": "THERS Make New Standards Program for the Next Generation Researchers (Nagoya Univ., JST SPRING)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "Not found on the web in the document read (the AY2027 round depends on JST adopting the SPRING program; other universities' pages state 180,000 yen/month for eligible students)",
+      "covers": "Living support (research incentive) + skills activities; about 70 students in the AY2027 1st recruitment",
+      "eligibility": "AY2027 1st recruitment: PhD entry in April 2027, Japanese nationals only (foreigners only if they meet Category 1 in Appendix 3); MEXT scholars and holders of home-country scholarships are ineligible; JST SPRING overall limits the living stipend to Japanese nationals and certain residents, and students on a student visa are ineligible (Hiroshima Univ. page, for support from April 2026)",
+      "special": "International students on a student visa are not eligible under the rules read — not a realistic route for Beam unless the rules change before 2029",
+      "deadline": "",
+      "deadline_note": "No deadline found in the document (issued February 2026)",
+      "url": "https://dec.nagoya-u.ac.jp/phd-mns/wp/wp-content/uploads/2026/02/e02.ApplicationGuidelines_2027-1-1.pdf"
+    },
+    {
+      "name": "JSPS Research Fellowships for Young Scientists (DC1 / DC2)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "200,000-230,000 yen/month + Grant-in-Aid for JSPS Fellows of up to 4.5 million yen",
+      "covers": "DC1: 3 years; DC2: 2 years",
+      "eligibility": "Must be enrolled in a doctoral course in Japan (DC1 = year 1, DC2 = years 2-3); the JSPS page states 'no nationality requirement for DC applicants'",
+      "special": "Nagoya's pages read do not mention DC; apply through the university after entering the PhD; DC holders are ineligible for THERS (stated in the THERS document)",
+      "deadline": "2026-06-03",
+      "deadline_note": "FY2027 round (early April to 3 June 2026, 17:00 JST, from the university to JSPS; university-internal deadlines are earlier); the round matching a PhD entry in October 2029 must be checked in the 2029-2030 announcement",
+      "url": "https://www.jsps.go.jp/english/e-pd/"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Standard)",
+      "levels": [
+        "postdoc"
+      ],
+      "amount": "362,000 yen/month + settling-in allowance of 200,000 yen",
+      "covers": "Round-trip airfare, overseas travel insurance; 12-24 months",
+      "eligibility": "PhD obtained within 6 years before the start date (or expected before it); citizen of a country with diplomatic relations with Japan; not a Japanese citizen or permanent resident; previous Standard or Pathway fellows are excluded",
+      "special": "Needs a host researcher at Nagoya; the Nagoya pages read do not mention this programme",
+      "deadline": "",
+      "deadline_note": "The page read gives no deadline (it is on a separate Application Schedule page) — there is an Open Call route where the Japanese host applies first, and a route through an overseas nominating authority",
+      "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/"
+    },
+    {
+      "name": "Private-foundation scholarships recommended by Nagoya University",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Not found on the web",
+      "covers": "Not found on the web",
+      "eligibility": "Nagoya's page says local public and private organisations offer scholarships, usually for degree students only, applied for through the university in limited numbers",
+      "special": "Mostly available only once enrolled",
+      "deadline": "",
+      "deadline_note": "Announced on each school's bulletin board; no dates",
+      "url": "https://en.nagoya-u.ac.jp/academics/scholarship/local/index.html"
+    },
+    {
+      "name": "Royal Thai Government Science and Technology Scholarship (NSTDA / OCSC)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Not found on the web (the NSTDA page only says a living allowance is covered)",
+      "covers": "Tuition, living allowance, medical insurance and a return airfare for overseas study; PhD 3-4 years, M.Sc.-PhD 4-5 years, M.Sc. 1-2 years",
+      "eligibility": "Bachelor's or master's holders in announced fields (the site is inconsistent on whether the PhD track takes bachelor's or master's holders)",
+      "special": "Must return to work for a designated Thai government agency, university or research institute, usually for at least the length of the scholarship; breach means repayment with interest; the page does not name specific host universities",
+      "deadline": "",
+      "deadline_note": "Indicative public round: apply Sep-Nov, written exam Dec-Jan, interviews Feb-Mar, results Apr-May (the page says these are approximate and confirmed yearly by OCSC)",
+      "url": "https://stscholar.nstda.or.th/en-scholarships/"
+    }
+  ],
+  "unverified": [
+    "Postdoc, bachelor's and job levels: no official Nagoya route was read, so none was written",
+    "The teaching language and exams of the Mechanical Systems Engineering doctoral programme; the AY2027 Graduate School of Engineering guideline (the English file found is for April 2025; the Engineering page mentions AY2027 files but as Japanese-only PDFs)",
+    "Language rules and exam dates of the regular (non-G30) Mechanical Systems Engineering master's",
+    "Details of Nagoya's tuition exemption (the Engineering page links an outline file that was not read), the Interdisciplinary Frontier Fellowship, the Academic Intensive Award and the roughly 70 foundation scholarships mentioned by search results (source pages not opened)",
+    "The Embassy of Japan in Thailand pages (MEXT) returned HTTP 403 — Thailand's dates and quota are unconfirmed; the Study in Japan page gives no amounts (the figures come from the Kyoto Univ./Kochi Univ. of Technology pages)",
+    "JST SPRING/THERS and the JSPS postdoc dates for the round matching 2029"
+  ]
+}

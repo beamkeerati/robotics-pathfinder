@@ -1,0 +1,112 @@
+{
+  "inst": "bostondynamics",
+  "directory": {
+    "title": "Boston Dynamics careers + Workday job board (teams inferred from job titles; there is no lab list page)",
+    "url": "https://bostondynamics.com/careers/"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "spot-locomotion-rl",
+      "name": "Spot / locomotion, controls and RL roles (Spot, Stretch)",
+      "pi": "",
+      "dept": "Boston Dynamics, Waltham MA",
+      "url": "https://bostondynamics.com/careers/",
+      "fields": [
+        "legged",
+        "rl",
+        "control"
+      ],
+      "fit": "high",
+      "focus": "Among the 86 listed positions, no job title names locomotion or legged controls directly; the closest are Staff Research Roboticist (R3379: ML/RL for Spot last-mile delivery, MS or PhD required, experience deploying ML/RL (perception or control) on real robots, Python/C++, PyTorch/JAX, $180,000-220,000), Senior Staff ML Engineer, Spot (R3359) and Senior Staff Systems Engineer, Embedded Safety (R3286)",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "Not stated",
+      "alumni": "Not found on the web",
+      "join": "Staff level and above requires an MS/PhD and real deployment experience, so this is a target for after the master's in 2029, after building a track record in legged RL sim-to-real; internships open in an early-year round",
+      "levels": [
+        "job",
+        "intern"
+      ],
+      "recent": [
+        "Staff Research Roboticist (R3379)",
+        "Senior Staff ML Engineer, Spot (R3359)"
+      ],
+      "src": [
+        {
+          "title": "Boston Dynamics careers",
+          "url": "https://bostondynamics.com/careers/"
+        },
+        {
+          "title": "Boston Dynamics Workday job board (JSON API of the careers page: 86 open positions as of 2026-11-24)",
+          "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
+        }
+      ],
+      "unverified": [
+        "Details of R3359 and R3286 were not read",
+        "Not confirmed whether Atlas or Spot locomotion/controls hiring goes through other job titles (titles change with each round)"
+      ]
+    },
+    {
+      "id": "atlas-learning",
+      "name": "Atlas behavior learning / VLA / ML research (Atlas humanoid)",
+      "pi": "",
+      "dept": "Boston Dynamics, Waltham MA",
+      "url": "https://bostondynamics.com/careers/",
+      "fields": [
+        "humanoid",
+        "rl",
+        "manipulation",
+        "control"
+      ],
+      "fit": "medium",
+      "focus": "The positions open on 2026-11-24 indicate the Atlas team focuses on behavior learning, Vision-Language-Action (VLA) models, large-scale behavior cloning, ML platform/ops, SLAM & spatial AI, tactile perception and Controls Reliability; positions read in detail: Atlas VLA Research Intern (PhD preferred, or an intensive research-track master's) and Atlas Controls Reliability Senior Data Engineer (bachelor's + 1 year of experience)",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "The careers page has no text about international applicants; postings are in English, work is in Waltham",
+      "alumni": "Not found on the web",
+      "join": "Apply directly on Boston Dynamics' Workday (not through the Hyundai Motor Company website); internships/co-ops open in an early-year round; Hyundai Motor Group Global Tech Talent Recruitment 2026 (closed 5 Jun 2026) had AI tracks: Behavior & Reasoning and ML Platform & Simulation at Waltham",
+      "levels": [
+        "intern",
+        "job"
+      ],
+      "recent": [
+        "Research Scientist, Atlas Behavior Learning (R2550)",
+        "Atlas VLA Research Intern (R3317, $30-70/hr)",
+        "Atlas ML Software Engineer - Large Scale Behavior Cloning (R3020)"
+      ],
+      "src": [
+        {
+          "title": "Boston Dynamics careers",
+          "url": "https://bostondynamics.com/careers/"
+        },
+        {
+          "title": "Boston Dynamics Workday job board (JSON API of the careers page: 86 open positions as of 2026-11-24)",
+          "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
+        },
+        {
+          "title": "Hyundai Motor Group Global Tech Talent Recruitment 2026",
+          "url": "https://hyundaimotorgroup-talent.com/recruitment/"
+        }
+      ],
+      "unverified": [
+        "Details of R2550 and R3020 were not read in full (Workday rate-limits requests)",
+        "The careers page has no list of team members or published papers"
+      ]
+    }
+  ],
+  "funding": [
+    "Boston Dynamics internships are paid internships (10-12 weeks) or 6-month co-ops (careers page); the Atlas VLA Research Intern pays $30-70 per hour (posting R3317); no scholarship found"
+  ],
+  "funding_src": [
+    {
+      "title": "Boston Dynamics careers",
+      "url": "https://bostondynamics.com/careers/"
+    },
+    {
+      "title": "Boston Dynamics Workday job board (JSON API of the careers page: 86 open positions as of 2026-11-24)",
+      "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
+    }
+  ],
+  "notes": "Ownership: Hyundai Motor Group completed its purchase of Boston Dynamics from SoftBank on 2021-06-21, holding 80% (SoftBank 20%), valued at US$1.1 billion (Boston Dynamics news page); SoftBank later held 9.65%, and the Korea Times (2026-07-16) reported that Hyundai will hold 100% after SoftBank exercises a put option (news report, not an official page). Boston Dynamics hires itself through Workday, not through the Hyundai website, and you can apply directly; Hyundai Motor Group runs a Global Tech Talent Recruitment campaign that also includes Boston Dynamics (Waltham) positions. Offices: Waltham MA (HQ; no street number for the HQ found on the official pages; an official news item of 2026-06-24 mentions a new building at 1601 Trapelo Road (Reservoir Place) Waltham, 323,000 sq ft, near the existing HQ, expected to create 1,250 new jobs by 2033); Billerica MA; Savannah; Indiana (remote) per the Workday listings; no office in Korea or Europe found on the careers/news pages that were read"
+}

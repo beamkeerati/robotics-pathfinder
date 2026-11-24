@@ -1,0 +1,61 @@
+{
+ "inst": "dfki",
+ "checked": "2026-11-24",
+ "city": "Bremen",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  }
+ },
+ "official_total": "Universität Bremen (International Office, มิ.ย. 2024) ประเมินค่าครองชีพ/เรียนในเยอรมนีตามข้อมูล BMBF ที่ EUR 11,904 ต่อปี (= 992 ต่อเดือน) รวมค่าใช้จ่ายพื้นฐาน ค่าธรรมเนียมภาคเรียน ประกันสุขภาพ ที่พัก",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "ลูกจ้างปริญญาเอกในเยอรมนีส่วนใหญ่ได้ TV-L E13 ที่ 65–100%. ตัวอย่างจากเครื่องคิดเลขเอกชน (ไม่ใช่เว็บทางการ จึงไม่ใส่เป็น %): E13 ขั้น 1 ที่ 65% (ตาราง TV-L เม.ย. 2026–ก.พ. 2027, Steuerklasse I) gross 3,712.31 EUR/เดือน หักรวม 1,353.21 EUR (เว็บอ้าง 36.5% รวม VBL pension) net 2,359.10 EUR; เว็บเตือนว่าอาจต่างจากฝ่ายเงินเดือนจริง. ไม่พบหน้า DFKI Bremen ที่ระบุเงินเดือน"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "Universität Bremen - Estimated Cost of Studies 2024 (PDF)",
+   "url": "http://www.uni-bremen.de/fileadmin/user_upload/sites/international/Bilder/Internationale_Studierende/Estimated_Cost_of_Studies_2024.pdf"
+  },
+  {
+   "title": "oeffentlicher-dienst.info - TV-L E13 Stufe 1 at 65% calculator (private site)",
+   "url": "https://oeffentlicher-dienst.info/c/t/rechner/tv-l/west?g=E_13&id=tv-l&z=65"
+  }
+ ],
+ "unverified": [
+  "เอกสารไม่แยกหมวด จึงเป็น null (ผลค้นหาเห็นว่าหน้า newcomer ของ Bremen บอก 'อย่างน้อย 800 EUR' แต่ไม่ได้เปิดอ่านจึงไม่ใส่)",
+  "DFKI เป็นสถาบันวิจัย ไม่มีหน้าค่าครองชีพ ใช้ตัวเลขมหาวิทยาลัยในเมืองเดียวกัน",
+  "เงินเดือนผู้ช่วยวิจัย DFKI และอัตราหักภาษี: ไม่พบ"
+ ]
+}

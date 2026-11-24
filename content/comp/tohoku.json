@@ -1,0 +1,114 @@
+{
+ "inst": "tohoku",
+ "checked": "2026-11-24",
+ "items": [
+  {
+   "level": "ms",
+   "what": "IMAC-G (Graduate School of Engineering, หลักสูตรอังกฤษ) จำนวนที่รับต่อปีผ่านการสอบ — ทั้ง 4 department รวมปริญญาโทและเอก",
+   "value": "รับ 16 คนต่อปี (ไม่เผยแพร่จำนวนผู้สมัคร)",
+   "year": "2026",
+   "official": true,
+   "note": "ผู้อยู่นอกญี่ปุ่น ไกด์รอบ ต.ค. 2026; ไม่แยกตาม department Robotics",
+   "src": {
+    "title": "IMAC-G Application Guidelines 2026 (PDF)",
+    "url": "https://www.imac.mech.tohoku.ac.jp/media/files/admission/admission/2026/IMAC-G/2026_IMAC-G_Int_AdmissionGuideline_251021.pdf"
+   }
+  },
+  {
+   "level": "phd",
+   "what": "IMAC-G ระดับ doctoral — จำนวนที่รับต่อปี (ใช้ตัวเลขรวมเดียวกับระดับโท)",
+   "value": "รับ 16 คนต่อปี รวมโทและเอก",
+   "year": "2026",
+   "official": true,
+   "note": "ไม่แยกสัดส่วนปริญญาเอก",
+   "src": {
+    "title": "IMAC-G Application Guidelines 2026 (PDF)",
+    "url": "https://www.imac.mech.tohoku.ac.jp/media/files/admission/admission/2026/IMAC-G/2026_IMAC-G_Int_AdmissionGuideline_251021.pdf"
+   }
+  },
+  {
+   "level": "ms",
+   "what": "MEXT Scholarship โควตาของ IMAC-U / AMC / AMB รวมกัน",
+   "value": "8 ที่นั่งรวม 3 หลักสูตร (119,000 เยน/เดือน 4 ปี)",
+   "year": "2026",
+   "official": true,
+   "note": "ไม่ได้ระบุ IMAC-G; ไม่มีจำนวนผู้สมัคร",
+   "src": {
+    "title": "IMAC Scholarships",
+    "url": "https://www.imac.mech.tohoku.ac.jp/scholarships"
+   }
+  },
+  {
+   "level": "ms",
+   "what": "President Fellowship ของหลักสูตร AMC (Future Global Leadership)",
+   "value": "ประมาณ 10 คนจากผู้ที่รับเข้า AMC",
+   "year": "2026",
+   "official": true,
+   "note": "เป็นตัวเลขของ AMC (ไม่ใช่ IMAC-G); หน้า IMAC ระบุว่าเปิดให้ทุกคนที่ไม่ได้ MEXT",
+   "src": {
+    "title": "Tohoku University Future Global Leadership Program (AMC support)",
+    "url": "https://web.tohoku.ac.jp/amc/support.html"
+   }
+  },
+  {
+   "level": "ms",
+   "what": "Tohoku University International Excellence Scholarship (ตั้งแต่ AY2027)",
+   "value": "ประมาณ 1 ใน 3 ของผู้เข้าเกณฑ์ในแต่ละโปรแกรม",
+   "year": "2027",
+   "official": true,
+   "note": "ใช้กับ ป.โทและ 2 ปีแรกของ doctoral",
+   "src": {
+    "title": "International Excellence Scholarship (PDF)",
+    "url": "https://www.insc.tohoku.ac.jp/english/wp-content/uploads/2026/06/Tohoku_University_International_Excellence_Scholarship_English_ver2.pdf"
+   }
+  },
+  {
+   "level": "phd",
+   "what": "LEAP incentive stipend สำหรับนักศึกษา doctoral ของ Tohoku",
+   "value": "มอบให้นักศึกษา doctoral ที่เข้าเกณฑ์ทุกคน (ไม่จำกัดโควตา) — 1,272,000 หรือ 2,400,000 เยน/ปี",
+   "year": "2026",
+   "official": true,
+   "note": "ไม่รวมผู้ที่ได้ MEXT หรือมีรายได้จากงาน ≥1.8 ล้านเยน/ปี; จำนวนเงินขึ้นกับงบ",
+   "src": {
+    "title": "TU-AGS LEAP Program (PDF)",
+    "url": "https://pgd.tohoku.ac.jp/data/r7/LEAP_E20260306.pdf"
+   }
+  },
+  {
+   "level": "postdoc",
+   "what": "JSPS Postdoctoral Fellowships for Research in Japan (Standard) — จำนวนที่รับทั่วโลกต่อรอบ",
+   "value": "ประมาณ 120 ทุนต่อรอบ (2 รอบต่อปี) — ไม่เผยแพร่จำนวนผู้สมัครในเอกสารนี้",
+   "year": "2026-2027",
+   "official": true,
+   "note": "ตัวเลขประมาณและอาจเปลี่ยนตามงบ; ทุกมหาวิทยาลัยในญี่ปุ่น ไม่เฉพาะ Tohoku",
+   "src": {
+    "title": "JSPS FY2027 application guidelines (PDF)",
+    "url": "https://www.jsps.go.jp/file/storage/j-fellow/j-fellow_14/application_requirements/2027/2027_applicationguideline_e.pdf"
+   }
+  },
+  {
+   "level": "intern",
+   "what": "Tohoku University STEM Research Internship Program (T-SRIP) — จำนวนที่นั่ง",
+   "value": "25-35 คนต่อรอบ จากมหาวิทยาลัยพันธมิตร",
+   "year": "2027",
+   "official": true,
+   "note": "นักศึกษา ป.ตรีปี 3-4 ที่ได้รับการเสนอชื่อ; ไม่เผยแพร่จำนวนผู้สมัคร",
+   "src": {
+    "title": "T-SRIP programme page",
+    "url": "https://www.insc.tohoku.ac.jp/english/?p=68984"
+   }
+  }
+ ],
+ "signals": [
+  "Neuro-Robotics Lab ระบุว่ามีผู้เตรียมเข้าปี 2027 ประมาณ 8 คน (doctoral, master's, exchange, research student) และ 'กำลังหานักศึกษาอย่างกว้างขวางแม้จากมหาวิทยาลัยอื่น'",
+  "Yamazaki lab ขณะนี้รับเฉพาะผู้สมัครระดับ doctoral แบบ degree-seeking และไม่ตอบอีเมลถึงอาจารย์รายบุคคล",
+  "IMAC-G คัดเอกสารเบื้องต้นก่อนสอบ และต้องมี letter of acceptance จากอาจารย์ก่อนสมัคร",
+  "T-SRIP กำหนดต้องผ่านสถาบันพันธมิตร"
+ ],
+ "read": "ประเมินว่าทางที่เป็นไปได้สำหรับ PhD ต.ค. 2029 คือ IMAC-G (จบโท ส.ค. 2029 ตรงตามเกณฑ์) โดยหา lab (Neuro-Robotics หรือ Ishiguro) ให้ตอบรับก่อน; ตัวเลขทางการมีเพียงโควตา 16 คนรวมโท-เอก และ LEAP ที่ให้ทุกคนที่เข้าเกณฑ์ จึงแข่งขันกันที่การได้ที่ปรึกษามากกว่าโควตาทุน; ฝึกงานที่ Tohoku ต้องผ่านการติดต่อ lab โดยตรงเพราะ T-SRIP จำกัดสถาบันพันธมิตร",
+ "unverified": [
+  "จำนวนผู้สมัคร/ผู้ผ่านของ IMAC-G และของ Department of Robotics (หา สถิติทางการไม่พบ; ค้นภาษาญี่ปุ่นไม่พบตัวเลขรายสาขา)",
+  "จำนวนผู้ได้ MEXT Embassy Recommendation ของไทย (หน้าสถานทูตเปิดไม่ได้)",
+  "จำนวนผู้สมัครทุน JSPS Standard และ JSPS DC"
+ ]
+}

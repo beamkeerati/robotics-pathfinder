@@ -1,0 +1,70 @@
+{
+ "inst": "ucl",
+ "checked": "2026-11-24",
+ "city": "London",
+ "currency": "GBP",
+ "monthly": {
+  "rent": {
+   "low": 1000,
+   "high": 1700,
+   "note": "รวมค่าสาธารณูปโภค (Mastersportal ไม่ใช่เว็บ UCL)"
+  },
+  "food": {
+   "low": 200,
+   "high": 350,
+   "note": "ของชำ"
+  },
+  "transport": {
+   "low": 100,
+   "high": 200,
+   "note": "ในลอนดอน"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "other": {
+   "low": 170,
+   "high": 380,
+   "note": "รวมเอง: ความบันเทิง 50–200 + กินข้าวนอกบ้านสัปดาห์ละมื้อ 80–100 + ฟิตเนส 40–80"
+  }
+ },
+ "official_total": "",
+ "official": false,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "ทุนปริญญาเอก UKRI ขั้นต่ำ £21,805 ต่อปี (London weighting £23,805) สำหรับ 1 ต.ค. 2026 ตามหน้า UKRI ซึ่งไม่พูดถึงภาษี; หน้าทุนวิจัยของ University of Bristol ระบุว่า 'Payments are in the form of a stipend, which is not considered taxable income' และ 'Full-time postgraduate research students are not deemed to be employed by the University' (ใช้เป็นหลักฐานว่า stipend ไม่เสียภาษี; เงินที่ได้จากสอนหรือเป็นลูกจ้างแยกต่างหากอาจต้องเสียภาษี — ยังไม่ได้ยืนยันกับหน้า HMRC)"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "UKRI - Get a studentship to fund your doctorate",
+   "url": "https://www.ukri.org/apply-for-funding/studentships-and-doctoral-training/get-a-studentship-to-fund-your-doctorate/"
+  },
+  {
+   "title": "University of Bristol - PhD studentships: terms and conditions",
+   "url": "https://www.bristol.ac.uk/fees-funding/postgraduate/terms-conditions/"
+  },
+  {
+   "title": "GOV.UK - Student visa: money you need (UKVI maintenance)",
+   "url": "https://www.gov.uk/student-visa/money"
+  },
+  {
+   "title": "Mastersportal - Costs of living in London for international students (not UCL)",
+   "url": "https://www.mastersportal.com/articles/3437/london-living-costs-international-students.html"
+  }
+ ],
+ "unverified": [
+  "หน้า UCL ทุกหน้าที่ลองเปิดตอบ 403 ตัวเลขนี้จึงมาจาก Mastersportal (ไม่ใช่ทางการ) 'ขั้นต่ำประมาณ £1,500 ต่อเดือน'",
+  "ผลค้นหาบอก UCL ประเมินค่าครองชีพ ประมาณ £20,000 ต่อหลักสูตรบัณฑิต แต่ไม่ได้เปิดอ่าน",
+  "UKVI ลอนดอน £1,529 ต่อเดือน (GOV.UK) เป็นเกณฑ์วีซ่า ไม่ใช่งบของ UCL",
+  "ประกัน โทรศัพท์: ไม่มี"
+ ]
+}

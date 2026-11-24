@@ -1,0 +1,26 @@
+{
+  "inst": "hku",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "ทุน Hong Kong PhD Fellowship Scheme (HKPFS) ที่ RGC มอบทั่วฮ่องกงต่อปีการศึกษา (ทุกมหาวิทยาลัยรวมกัน ทุกสัญชาติ)",
+      "value": "ประมาณ 300 ทุนต่อปีการศึกษา (ไม่ระบุจำนวนผู้สมัครและส่วนแบ่งของแต่ละมหาวิทยาลัย)",
+      "year": "ไม่ระบุปี (หน้าเว็บปัจจุบัน)",
+      "official": true,
+      "note": "ตัวเลขจากหน้าบัณฑิตวิทยาลัย HKU ที่อ้าง RGC; ไม่มีจำนวนผู้สมัครหรือส่วนแบ่งของ HKU",
+      "src": {
+        "title": "Hong Kong PhD Fellowship Scheme (HKU Graduate School)",
+        "url": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme"
+      }
+    }
+  ],
+  "signals": [
+    "หน้า HKU ไม่ระบุจำนวนผู้สมัครหรือสัดส่วน HKPFS ที่ HKU ได้รับ"
+  ],
+  "read": "ประเมินว่า HKPFS แข่งขันสูงเพราะมีเพียงราว 300 ทุนทั้งฮ่องกง แต่ไม่มีตัวเลขผู้สมัครจึงบอกอัตราไม่ได้",
+  "unverified": [
+    "จำนวนผู้สมัคร HKPFS และส่วนแบ่งต่อมหาวิทยาลัย (RGC)",
+    "สถิติผู้สมัครเทียบผู้ผ่านของ PhD ที่ HKU ระดับภาควิชา"
+  ]
+}

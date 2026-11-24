@@ -1,0 +1,114 @@
+{
+ "inst": "tohoku",
+ "checked": "2026-11-24",
+ "items": [
+  {
+   "level": "ms",
+   "what": "IMAC-G (Graduate School of Engineering, English course): number accepted per year via the entrance exam — all 4 departments, master's and doctoral combined",
+   "value": "16 students accepted per year (number of applicants not published)",
+   "year": "2026",
+   "official": true,
+   "note": "Applicants outside Japan, guideline for the Oct 2026 intake; not broken down by Robotics department",
+   "src": {
+    "title": "IMAC-G Application Guidelines 2026 (PDF)",
+    "url": "https://www.imac.mech.tohoku.ac.jp/media/files/admission/admission/2026/IMAC-G/2026_IMAC-G_Int_AdmissionGuideline_251021.pdf"
+   }
+  },
+  {
+   "level": "phd",
+   "what": "IMAC-G doctoral level — number accepted per year (same combined figure as the master's)",
+   "value": "16 per year, master's and doctoral combined",
+   "year": "2026",
+   "official": true,
+   "note": "Doctoral share not broken out",
+   "src": {
+    "title": "IMAC-G Application Guidelines 2026 (PDF)",
+    "url": "https://www.imac.mech.tohoku.ac.jp/media/files/admission/admission/2026/IMAC-G/2026_IMAC-G_Int_AdmissionGuideline_251021.pdf"
+   }
+  },
+  {
+   "level": "ms",
+   "what": "MEXT Scholarship slots shared by IMAC-U / AMC / AMB",
+   "value": "8 slots across the three courses (JPY 119,000/month for 4 years)",
+   "year": "2026",
+   "official": true,
+   "note": "IMAC-G not named; no applicant numbers",
+   "src": {
+    "title": "IMAC Scholarships",
+    "url": "https://www.imac.mech.tohoku.ac.jp/scholarships"
+   }
+  },
+  {
+   "level": "ms",
+   "what": "President Fellowship of the AMC course (Future Global Leadership)",
+   "value": "About 10 of the students accepted by AMC",
+   "year": "2026",
+   "official": true,
+   "note": "AMC figure (not IMAC-G); the IMAC page says it is open to all non-MEXT students",
+   "src": {
+    "title": "Tohoku University Future Global Leadership Program (AMC support)",
+    "url": "https://web.tohoku.ac.jp/amc/support.html"
+   }
+  },
+  {
+   "level": "ms",
+   "what": "Tohoku University International Excellence Scholarship (from AY2027)",
+   "value": "About the top one-third of eligible students in each programme",
+   "year": "2027",
+   "official": true,
+   "note": "Applies to master's and the first two years of doctoral programmes",
+   "src": {
+    "title": "International Excellence Scholarship (PDF)",
+    "url": "https://www.insc.tohoku.ac.jp/english/wp-content/uploads/2026/06/Tohoku_University_International_Excellence_Scholarship_English_ver2.pdf"
+   }
+  },
+  {
+   "level": "phd",
+   "what": "LEAP incentive stipend for Tohoku doctoral students",
+   "value": "Given to all eligible doctoral students (no quota) — JPY 1,272,000 or 2,400,000 per year",
+   "year": "2026",
+   "official": true,
+   "note": "Excludes MEXT recipients and those with work income of JPY 1.8M or more per year; amounts depend on the budget",
+   "src": {
+    "title": "TU-AGS LEAP Program (PDF)",
+    "url": "https://pgd.tohoku.ac.jp/data/r7/LEAP_E20260306.pdf"
+   }
+  },
+  {
+   "level": "postdoc",
+   "what": "JSPS Postdoctoral Fellowships for Research in Japan (Standard) — approximate awards worldwide per round",
+   "value": "About 120 awards per round (2 rounds per year) — applicant numbers not given in this document",
+   "year": "2026-2027",
+   "official": true,
+   "note": "Approximate, may change with budget; covers all Japanese hosts, not only Tohoku",
+   "src": {
+    "title": "JSPS FY2027 application guidelines (PDF)",
+    "url": "https://www.jsps.go.jp/file/storage/j-fellow/j-fellow_14/application_requirements/2027/2027_applicationguideline_e.pdf"
+   }
+  },
+  {
+   "level": "intern",
+   "what": "Tohoku University STEM Research Internship Program (T-SRIP) — number of places",
+   "value": "25-35 students per cohort from partner universities",
+   "year": "2027",
+   "official": true,
+   "note": "Nominated 3rd-4th year undergraduates; applicant numbers not published",
+   "src": {
+    "title": "T-SRIP programme page",
+    "url": "https://www.insc.tohoku.ac.jp/english/?p=68984"
+   }
+  }
+ ],
+ "signals": [
+  "The Neuro-Robotics Lab lists about 8 incoming students for 2027 (doctoral, master's, exchange, research) and says it is 'looking for students widely, even from other universities'",
+  "The Yamazaki lab currently accepts only doctoral-level degree-seeking applicants and does not answer emails to individual faculty",
+  "IMAC-G screens documents before the exam and requires a supervisor's letter of acceptance before applying",
+  "T-SRIP requires nomination through a partner institution"
+ ],
+ "read": "Assessment: the realistic PhD route for October 2029 is IMAC-G (a master's finishing in Aug 2029 fits the rule), after securing a supervisor (Neuro-Robotics or Ishiguro); the only official numbers are the 16-student intake (master's and doctoral together) and LEAP, which goes to every eligible student, so competition is mainly for a supervisor rather than for funding quotas; an internship at Tohoku has to be arranged by contacting a lab directly because T-SRIP is limited to partner institutions",
+ "unverified": [
+  "Applicant and acceptance numbers for IMAC-G and the Department of Robotics (no official statistics found, including in a Japanese-language search)",
+  "Number of Thai MEXT Embassy Recommendation awardees (embassy pages could not be opened)",
+  "Applicant numbers for JSPS Standard and JSPS DC"
+ ]
+}

@@ -1,0 +1,236 @@
+{
+  "inst": "waseda",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Graduate School of Information, Production and Systems (IPS, Kitakyushu) — Master's; Graduate School of Fundamental / Creative / Advanced Science and Engineering (Tokyo) — English-based Graduate Program (AO Admission), September or April entry; IPS is taught in English or Japanese (per IPS's MEXT-PGP page)",
+      "language": [
+        "IPS: the admission page gives no test scores and refers to a notice on 'changes to language proficiency test requirements' (AY2027 onward), which is a PDF that could not be read",
+        "FSE English-based Program (AO): English scores are in the Application Guidelines PDF, which returned 403 and was not read",
+        "Example of language criteria for the MEXT scholarship (IPS PGP, Sep 2025; not an admission criterion): IELTS 5.5 / TOEFL iBT 72 / TOEIC L&R+S&W 1560 or higher, results valid for 2 years"
+      ],
+      "academic": [
+        "A bachelor's degree or 16 years of education is needed (per the IPS MEXT-PGP criteria); the GPA requirement for admission could not be read",
+        "Applicants unsure of eligibility submit the Individual Review of Eligibility form through the International Admissions Office"
+      ],
+      "special": [
+        "FSE AO Admission: no written exam, selection mainly by documents; register online, then send documents by post (email not accepted)",
+        "Find a supervisor through Waseda's Researcher Database (the official page offers it as a search tool; it does not say consent is required before applying)",
+        "The IPS page does not state the selection method or publications; the official page does not require publications"
+      ],
+      "docs": [
+        "Full document list not read (it is in the Application Guidelines PDF, which returned 403)",
+        "Example documents for the IPS MEXT-PGP: all transcripts (GPA calculated by the GP formula), language certificates"
+      ],
+      "deadlines": [
+        {"label": "IPS May exam (September 2027 entry)", "date": "2027-04-12", "note": "Applications Apr 1–12, 2027; first screening result May 14; online interview May 22; final result May 28, 2027 (the page does not separate master's and doctoral)"},
+        {"label": "IPS February exam (September 2027 entry), overseas partner universities only", "date": "2026-12-18", "note": "Applications Dec 7–18, 2026; final result Feb 19, 2027"}
+      ],
+      "fees": "Not found on the web (the fee page is a PDF that returned 403 or shows no figures)",
+      "how": "Find a supervisor in the Researcher Database, then apply through your school's route: IPS (General Admission / Recommendation Admission for partner universities) or the FSE English-based AO (apply online + send documents by post). Always read the school's Application Guidelines before applying.",
+      "src": [
+        {"title": "IPS admission", "url": "https://www.waseda.jp/fsci/gips/en/applicants/admission/"},
+        {"title": "FSE graduate admissions (English-based)", "url": "https://www.waseda.jp/fsci/en/admissions_gs/"},
+        {"title": "International Admissions Office: English-based graduate programs", "url": "https://www.waseda.jp/inst/admission/en/graduate/english/"},
+        {"title": "IPS MEXT PGP application guide (Sep 2025)", "url": "https://www.waseda.jp/fsci/gips/assets/uploads/2024/08/MEXT_IPS_2024.08_ApplicationGuide_ENG.docx"}
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral programmes of the Graduate School of IPS (Kitakyushu) and the Graduate School of Fundamental / Creative / Advanced Science and Engineering (Tokyo); English-based AO Admission accepts both master's and doctoral applicants",
+      "language": [
+        "Not found on the web: PhD language requirements are in notices/PDFs that could not be read"
+      ],
+      "academic": [
+        "Not found on the web (a master's degree is normally needed, but no page stating it was read)"
+      ],
+      "special": [
+        "IPS General/Working Professionals applicants use the same page as master's (the page does not separate them)",
+        "The official page does not require publications"
+      ],
+      "docs": ["Full document list not read (Application Guidelines PDF returned 403)"],
+      "deadlines": [
+        {"label": "IPS May exam (September 2027 entry)", "date": "2027-04-12", "note": "Applications Apr 1–12, 2027"}
+      ],
+      "fees": "Not found on the web; the Scholarship for Fostering Researchers in Doctoral Programs gives ¥500,000 per year for science/engineering (not a salary)",
+      "how": "Same as the master's: contact a supervisor and apply through IPS or the FSE English-based AO; MEXT embassy-recommendation scholars start as non-degree research students and then take the graduate school entrance exam.",
+      "src": [
+        {"title": "IPS admission", "url": "https://www.waseda.jp/fsci/gips/en/applicants/admission/"},
+        {"title": "FSE graduate admissions (English-based)", "url": "https://www.waseda.jp/fsci/en/admissions_gs/"},
+        {"title": "Scholarship for Fostering Researchers in Doctoral Programs", "url": "https://www.waseda.jp/inst/scholarship/en/doctoral/"}
+      ]
+    },
+    "intern": {
+      "programmes": "Waseda Overseas Researcher Program — Research Interns category, for master's students of universities abroad (language not stated)",
+      "language": ["Not found on the web"],
+      "academic": ["Must be enrolled in a master's programme at a university outside Japan when applying (official page)"],
+      "special": ["Up to 90 days; not accepted by the Institute of Asia-Pacific Studies; the page does not require publications"],
+      "docs": ["Not found on the web (the page lists no documents)"],
+      "deadlines": [],
+      "fees": "Not found on the web (the page gives no fees or financial support)",
+      "how": "Contact Waseda's International Office / International Scholar Services through the host department; the official page gives no deadline.",
+      "src": [
+        {"title": "Waseda Overseas Researcher Program (categories)", "url": "https://www.waseda.jp/top/en/?p=10817"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "JSPS Postdoctoral Fellowships for Research in Japan (Standard / Short-term) with a host at Waseda; the Ogata lab tells postdocs to look at JSPS fellowships",
+      "language": ["Not found on the web"],
+      "academic": ["PhD holders without Japanese nationality or permanent residency can apply for JSPS fellowships for Research in Japan (JSPS page); other details were not read"],
+      "special": ["A host researcher in Japan is required; Short-term (PA) is for ASEAN and Africa and uses the Overseas Nominating Authority route; Standard is for other countries"],
+      "docs": ["Not found on the web"],
+      "deadlines": [],
+      "fees": "Not found on the web (the stipend figures for the Research in Japan fellowship are not in the pages that could be read)",
+      "how": "Contact a Waseda professor to be your host, then apply through JSPS's electronic system in the category that fits your nationality.",
+      "src": [
+        {"title": "JSPS Postdoctoral Fellowships for Research in Japan", "url": "https://www.jsps.go.jp/english/e-fellow/index.html"},
+        {"title": "Ogata lab", "url": "https://ogata-lab.jp/"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "MEXT Scholarship — Embassy Recommendation (Research Students)",
+      "levels": ["ms", "phd"],
+      "amount": "Not stated in the pages that could be read",
+      "covers": "Starts as a non-degree research student for 2 years if entering in April or 1.5 years if entering in September, then you must pass a graduate school entrance exam under MEXT conditions",
+      "eligibility": "Apply through the Japanese embassy/consulate in your own country; first screening by the embassy around May–July; detailed eligibility is in the guidelines (not read)",
+      "special": "A Letter of Acceptance does not guarantee a place; MEXT allocates the institution (results around January–February); per Waseda's page, no need to contact a supervisor first",
+      "deadline": "2026-09-01",
+      "deadline_note": "Waseda's Letter of Acceptance deadline for the September 2026 intake (the latest round, now closed); the Thai embassy round opens and closes per announcements of the Embassy of Japan in Thailand (the embassy page returned 403)",
+      "url": "https://www.waseda.jp/inst/cie/en/to-waseda/mext"
+    },
+    {
+      "name": "MEXT Scholarship — University Recommendation (General Program)",
+      "levels": ["ms", "phd"],
+      "amount": "Not stated in the pages that could be read",
+      "covers": "Not stated in the pages that could be read",
+      "eligibility": "Must pass the school's regular entrance exam; open to Fundamental / Creative / Advanced Science and Engineering, IPS, Asia-Pacific Studies, Waseda Business School; fall entry only",
+      "special": "Waseda's page states that recruitment for the General Program is suspended from academic year 2027",
+      "deadline": "",
+      "deadline_note": "Recruitment suspended from AY2027",
+      "url": "https://www.waseda.jp/inst/cie/en/to-waseda/mext"
+    },
+    {
+      "name": "MEXT International Priority Graduate Program (PGP) — IPS 'Developing Innovative Leaders in the Digital Ecosystem Era'",
+      "levels": ["ms"],
+      "amount": "Not stated in the pages that could be read",
+      "covers": "6 places for Japanese-government-funded students at master's level (September 2025 round)",
+      "eligibility": "Nationalities designated by the Japanese government (including Thailand); born on or after April 2, 1990; bachelor's degree or 16 years of education; GPA 2.30 or higher; language: JLPT N2 or IELTS 5.5 / TOEFL iBT 72 / TOEIC 1560 or higher",
+      "special": "The PGP scheme period is 2023–2025, so it may have ended (master's only); previous MEXT recipients need 3 years of research/teaching experience",
+      "deadline": "",
+      "deadline_note": "Deadline not read; this is the September 2025 round",
+      "url": "https://www.waseda.jp/fsci/gips/assets/uploads/2024/08/MEXT_IPS_2024.08_ApplicationGuide_ENG.docx"
+    },
+    {
+      "name": "JASSO Honors Scholarship for Privately-Financed International Students",
+      "levels": ["ms", "phd"],
+      "amount": "¥48,000 per month (graduate school)",
+      "covers": "Normally 1 year (April–March) or 6 months (October–March)",
+      "eligibility": "Privately financed international students with strong academic results and financial difficulty; Student visa; previous-year GPA of 2.30 or higher; language JLPT N2 / EJU 200+ / English CEFR B2 (some international courses exempt); average remittance from home under ¥90,000 per month",
+      "special": "Cannot be applied for before coming to Japan (except the EJU reservation route for undergraduates); apply through your school after enrolling, quotas differ by school; cannot be combined with some awards",
+      "deadline": "",
+      "deadline_note": "Apply after enrolment per your school's announcement",
+      "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/"
+    },
+    {
+      "name": "Waseda Partial Tuition-Waiver Scholarship for Privately Financed International Students",
+      "levels": ["ms", "phd"],
+      "amount": "50% of annual tuition waived (1 year)",
+      "covers": "Part of tuition",
+      "eligibility": "Privately financed international students with outstanding results; excludes those whose fees are paid by a government or scholarship organisation",
+      "special": "IPS states the Graduate School selects recipients and no application is needed; limited quota",
+      "deadline": "",
+      "deadline_note": "No separate application (IPS)",
+      "url": "https://www.waseda.jp/fsci/gips/en/applicants/tuition/"
+    },
+    {
+      "name": "IPS Reserved Scholarship for Successful International Examinees",
+      "levels": ["ms", "phd"],
+      "amount": "¥500,000 per year for up to 2 years",
+      "covers": "Grant-type award",
+      "eligibility": "International students admitted to IPS by pre-arrival admission",
+      "special": "Selected by the Graduate School",
+      "deadline": "",
+      "deadline_note": "Not stated",
+      "url": "https://www.waseda.jp/fsci/gips/en/applicants/tuition/"
+    },
+    {
+      "name": "KSRP Scholarship by FAIS (Kitakyushu Science and Research Park)",
+      "levels": ["ms", "phd"],
+      "amount": "¥50,000 per month for 1 year",
+      "covers": "Grant-type award for 1 year",
+      "eligibility": "International students in graduate schools in the Kitakyushu Science and Research Park (IPS)",
+      "special": "",
+      "deadline": "",
+      "deadline_note": "Not stated",
+      "url": "https://www.waseda.jp/fsci/gips/en/applicants/tuition/"
+    },
+    {
+      "name": "Azusa Ono Memorial Scholarship for International Students",
+      "levels": ["ms", "phd"],
+      "amount": "¥360,000 (1 year)",
+      "covers": "Grant-type award for 1 year",
+      "eligibility": "Privately financed international students who need financial support",
+      "special": "This page lists it in the undergraduate table, so it may not apply to master's/doctoral students",
+      "deadline": "",
+      "deadline_note": "Not stated",
+      "url": "https://www.waseda.jp/fsci/en/about/tuition/"
+    },
+    {
+      "name": "Waseda Scholarship for Fostering Researchers in Doctoral Programs",
+      "levels": ["phd"],
+      "amount": "¥500,000 per year (science, engineering, information systems group)",
+      "covers": "1 year, renewed annually, up to 3 times",
+      "eligibility": "Regular doctoral students; tuition-exempt students (e.g. government scholars) are not eligible; master's degree within 8 years; previous-year income no more than ¥4.42 million",
+      "special": "September entrants apply in October–November; April entrants apply in July",
+      "deadline": "2026-11-19",
+      "deadline_note": "AY2026 fall round (the scholarship overview page says 'Thursday, November 19')",
+      "url": "https://www.waseda.jp/inst/scholarship/en/doctoral/"
+    },
+    {
+      "name": "W-SPRING (JST SPRING) — Category 2 (international students)",
+      "levels": ["phd"],
+      "amount": "Research funds ¥500,000 per year (Category 2 has no living expenses)",
+      "covers": "Up to 3 years of the doctoral programme; from AY2027 living-expense support is limited to Japanese students and those who meet the eligibility requirements",
+      "eligibility": "Details are in the Category 2 guidelines (PDF not read); no interview",
+      "special": "Pre-registration is required before applying",
+      "deadline": "2026-08-03",
+      "deadline_note": "Fall 2026 round, now closed (applications Jul 10–Aug 3, 2026)",
+      "url": "https://dpt-wspring.w.waseda.jp/en"
+    },
+    {
+      "name": "JSPS Research Fellowships for Young Scientists (DC1 / DC2)",
+      "levels": ["phd"],
+      "amount": "¥200,000–230,000 per month + research grant of up to ¥4.5 million per year",
+      "covers": "DC1 3 years, DC2 2 years (as stated by JSPS in search results; the page that could be read gives no duration)",
+      "eligibility": "No nationality requirement for DC (JSPS page); must be enrolled in a doctoral course in Japan",
+      "special": "You must already be a doctoral student in Japan, so this is applied for after enrolment",
+      "deadline": "2026-06-03",
+      "deadline_note": "FY2027 round closed Jun 3, 2026, 17:00 JST (now closed); the FY2028 round is expected around the same time next year",
+      "url": "https://www.jsps.go.jp/english/e-pd/index.html"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Standard / Short-term PA)",
+      "levels": ["postdoc"],
+      "amount": "Not stated in the pages that could be read",
+      "covers": "Not stated in the pages that could be read",
+      "eligibility": "PhD holders without Japanese nationality or permanent residency; Short-term (PA) is for ASEAN and Africa, submitted through the Overseas Nominating Authority; Standard is for other countries through an open call",
+      "special": "A host researcher is required; uses JSPS's electronic application system (Japanese)",
+      "deadline": "",
+      "deadline_note": "Not found on the web",
+      "url": "https://www.jsps.go.jp/english/e-fellow/index.html"
+    }
+  ],
+  "unverified": [
+    "Admission IELTS/TOEFL scores (both the FSE English-based AO and IPS): the Application Guidelines and language notices are PDFs that returned 403 and were not read; search results gave conflicting figures (TOEFL 79/80, IELTS 6.0/6.5), so none is included",
+    "Application dates and document list of the FSE English-based AO for September 2027 entry",
+    "Tuition and application fee for master's/doctoral AY2027 (PDFs returned 403)",
+    "Minimum GPA for admission",
+    "Amount and conditions of the MEXT embassy recommendation for master's/PhD, and the 2027 Thai round schedule (Embassy of Japan in Thailand pages returned 403)",
+    "ADB-Japan Scholarship Program: Waseda is not confirmed as a participating institution (not found on the official pages that could be read)",
+    "Thai-side funders (OCSC etc.) usable at Waseda: not found on the web",
+    "JST SPRING with living expenses for international students: per the W-SPRING page, limited to Japanese students from AY2027",
+    "Application round and funding for the Overseas Researcher Program (Research Intern)",
+    "Amount of the JSPS Postdoctoral Fellowships for Research in Japan"
+  ]
+}

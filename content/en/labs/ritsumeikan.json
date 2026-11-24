@@ -1,0 +1,221 @@
+{
+  "inst": "ritsumeikan",
+  "directory": {
+    "title": "JARA (Japan Robot Association) list of Ritsumeikan University robotics laboratories, plus each lab's own site that I read",
+    "url": "https://jara.jp/e/various/laboratory/alphabetically/r.html"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "humanoid",
+      "name": "Humanoid Systems Laboratory",
+      "pi": "Sang-Ho Hyon",
+      "dept": "Ritsumeikan University (Biwako-Kusatsu Campus); the Graduate School of Science and Engineering course is unconfirmed",
+      "url": "https://humanoidsystems.org/",
+      "fields": [
+        "legged",
+        "humanoid",
+        "control",
+        "rl",
+        "field"
+      ],
+      "fit": "high",
+      "focus": "Practical hydraulic robot hardware: life-size humanoids (H1/H1T/H2; whole-body control with MPC and RL per the Home page), the four-legged leg-wheel robot CRAWHEL, wheel-legged robots, modular hydraulic robots, water-hydraulic robots and the XoR2 exoskeleton; running and balance control, and optimal control of hydraulic circuits",
+      "members": "Professor 1 · assistant professor 1 · secretary 1 · MS 18 · bachelor's 10 · 31 people in total (counted from the Current members page; no PhD students listed)",
+      "members_n": 31,
+      "intl": "The Home page has an English version and some research pages are in English. The 2025 list has four names written in Roman letters (possibly international students; not confirmed). Nationalities are not stated",
+      "alumni": "Not found on the web",
+      "join": "The lab site has a lab-visit/placement consultation page (Japanese). Entry is through GSSE English-based Regular Admissions, and you must discuss the Research Plan with the professor before applying (see reqs)",
+      "levels": [
+        "ms"
+      ],
+      "recent": [
+        "Design of lightweight hydraulic leg with integrated four-cylinder actuation unit (IEEE-RAS Humanoids 2025, Seoul)",
+        "Optimal control of a new hydraulic circuit (IEEE/ASME Transactions on Mechatronics, accepted Jul 2025)",
+        "Fishing-rod-type high-load transport robot (RoboSoft 2026)"
+      ],
+      "src": [
+        {
+          "title": "Humanoid Systems Lab home",
+          "url": "https://humanoidsystems.org/"
+        },
+        {
+          "title": "Humanoid research page",
+          "url": "https://humanoidsystems.org/humanoid/"
+        },
+        {
+          "title": "Current members",
+          "url": "https://humanoidsystems.org/new-member/"
+        },
+        {
+          "title": "Members 2025",
+          "url": "https://humanoidsystems.org/member2025/"
+        },
+        {
+          "title": "JARA laboratory list (Ritsumeikan)",
+          "url": "https://jara.jp/e/various/laboratory/alphabetically/r.html"
+        }
+      ],
+      "unverified": [
+        "Alumni destinations",
+        "The GSSE course/major the professor belongs to",
+        "Whether the lab takes PhD students (none in the 2025-2026 member lists)",
+        "The /humanoid/ page does not mention MPC/RL; the MPC+RL wording comes from the Home page",
+        "Members' nationalities"
+      ]
+    },
+    {
+      "id": "uemura",
+      "name": "Uemura-Hakamata Lab (Smart Robotics)",
+      "pi": "Mitsunori Uemura",
+      "dept": "Ritsumeikan University (Biwako-Kusatsu Campus)",
+      "url": "https://www.ritsumei.ac.jp/~uemura-m/research-en.html",
+      "fields": [
+        "legged",
+        "control",
+        "manipulation",
+        "slam"
+      ],
+      "fit": "medium",
+      "focus": "Lightweight robots: arms where a single actuator compensates gravity and grip force (about 90% joint-torque reduction in static tests), wire-driven robots, balance control of legged robots (angular momentum about the ankle, switching among ankle, posture and stepping strategies), energy-saving control with variable stiffness, and SLAM-based object recognition by touch",
+      "members": "Faculty 1 · assistant professor 1 · MS 13 (M2 6, M1 7) · bachelor's 13 (B4) · 28 people in total (counted from the 2026 Members page; no PhD students)",
+      "members_n": 28,
+      "intl": "English pages exist; members' nationalities are not stated",
+      "alumni": "Not found on the web",
+      "join": "The Research page has no recruitment information. Entry is through GSSE Regular Admissions (pre-counseling with the professor is required before applying)",
+      "levels": [
+        "ms"
+      ],
+      "recent": [
+        "Robotica 2019 (doi 10.1017/S0263574718001479), linked from the Research page",
+        "IEEE Transactions on Robotics 2014 (doi 10.1109/TRO.2013.2283927), linked from the Research page",
+        "ICRA 2009 (doi 10.1109/ROBOT.2009.5152717), linked from the Research page"
+      ],
+      "src": [
+        {
+          "title": "Lab research page",
+          "url": "https://www.ritsumei.ac.jp/~uemura-m/research-en.html"
+        },
+        {
+          "title": "Lab members",
+          "url": "https://www.ritsumei.ac.jp/~uemura-m/member-en.html"
+        }
+      ],
+      "unverified": [
+        "Alumni destinations",
+        "Latest projects and papers (the linked papers date from 2009-2019)",
+        "Whether the lab takes PhD students"
+      ]
+    },
+    {
+      "id": "actuation",
+      "name": "Actuation Lab (Kakogawa-Kominami Lab)",
+      "pi": "",
+      "dept": "Ritsumeikan University (Biwako-Kusatsu Campus)",
+      "url": "https://actuation-lab.com/en/",
+      "fields": [
+        "field",
+        "soft",
+        "other"
+      ],
+      "fit": "low",
+      "focus": "Mechanisms and actuators for field work: in-pipe inspection robots (AIRo, AIRo-3, XBot), the snake robot PEA-snake (parallel elastic actuators) and underwater snake S-GEM, and the arm ALFHA; research topics Dynamics, Recognition, Submersible Motor and Elastic Actuation",
+      "members": "Associate professor 1 · assistant professor 1 · secretary 1 · PhD 3 · MS 14 · bachelor's 12 · 32 people in total (excluding 8 collaborators; counted from the People page)",
+      "members_n": 32,
+      "intl": "English pages exist; the People page shows flags of Japan, China and India but not linked to individuals",
+      "alumni": "Not found on the web",
+      "join": "The Home page invites visitors to 'Join us' and links an Inquiry page, with no further steps. The head is not named directly (a news item mentions Professor Kakogawa)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "Presentations at RSJ2026 (Kanazawa) and the 70th Space Sciences and Technology Conference (lab news)"
+      ],
+      "src": [
+        {
+          "title": "Actuation Lab home",
+          "url": "https://actuation-lab.com/en/"
+        },
+        {
+          "title": "Actuation Lab people",
+          "url": "https://actuation-lab.com/en/people"
+        }
+      ],
+      "unverified": [
+        "Official name of the lab head",
+        "Alumni destinations",
+        "Recent papers (Publication page not read)"
+      ]
+    },
+    {
+      "id": "agrifood",
+      "name": "Agrifood Robotics Laboratory (formerly Wang Lab / Cloud Robotics Laboratory)",
+      "pi": "Zhongkui Wang",
+      "dept": "Ritsumeikan University (Biwako-Kusatsu Campus)",
+      "url": "https://rits-wang-lab.com/",
+      "fields": [
+        "manipulation",
+        "perception",
+        "field"
+      ],
+      "fit": "low",
+      "focus": "Robots for the food and agriculture industries: cloud/IoT robot systems with ROS/ROS2, vision-based food picking, soft shell grippers (packing nine cucumbers at once) and a tempura plating robot. Renamed from Wang Lab to Agrifood Robotics Laboratory on 17 June 2026",
+      "members": "Professor 1 · assistants/secretarial 2 · postdoc 3 · PhD 4 · MS 20 · bachelor's 12 · 42 people in total (excluding 16 external collaborators; counted from the Members page)",
+      "members_n": 42,
+      "intl": "The site has three languages (Japanese, Simplified Chinese, English); members' nationalities are not stated",
+      "alumni": "The alumni list has 31 people, 24 with a destination: companies such as Panasonic 3 · Toyota 2 · Epson · astemo · Nissan · Hitachi · FANUC · NTT · Amazon Japan · Lenovo Japan; universities such as Ritsumeikan (postdoc 1 and continuing study 1) · Tokyo Institute of Science 2 · Tohoku · Hokkaido. News reports five PhD completions in 2026",
+      "join": "Contact through the Contact page; no openings information on the pages I read",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Parallel shell gripper made by a demolding-free method for packing cucumbers",
+        "Vision-based tempura pick-and-plate system with a 3D camera (five varieties in about one minute)",
+        "Cloud/IoT system for food-handling robots (ROS/ROS2)"
+      ],
+      "src": [
+        {
+          "title": "Lab home",
+          "url": "https://rits-wang-lab.com/"
+        },
+        {
+          "title": "Lab members and alumni",
+          "url": "https://rits-wang-lab.com/member/"
+        },
+        {
+          "title": "Lab research",
+          "url": "https://rits-wang-lab.com/research/"
+        }
+      ],
+      "unverified": [
+        "No legged locomotion; this is food-oriented manipulation",
+        "Admission steps for foreign students"
+      ]
+    }
+  ],
+  "funding": [
+    "MEXT (University Recommendation): ¥143,000-145,000 per month, admission fee and tuition waived, a one-way ticket to KIX; 2 years master's, 3 years doctoral; Thailand is on the preferred-country list",
+    "MEXT Embassy Recommendation: apply through the Embassy of Japan in Thailand first, then request a Letter of Provisional Acceptance from Ritsumeikan (a PDF emailed to the International Center)",
+    "Tuition Reduction Scheme (Graduate Students Category I): 100% tuition reduction for the standard programme length for self-financed students with outstanding entrance-exam scores. The scheme for AY2027 and beyond is undecided and may change",
+    "Post-enrolment scholarships requiring a university nomination (e.g. MEXT Honors/JASSO and foundations), plus internal SEISEKI-YUSHUSHA, KENKYU-SHOREI and Research Grant for Doctoral Students awards; amounts are not stated",
+    "RARA Student Fellowship (RARA x SPRING): amount and eligibility for international students not found on the pages I read"
+  ],
+  "funding_src": [
+    {
+      "title": "MEXT University Recommendation, Ritsumeikan (September 2027 enrollment)",
+      "url": "https://en.ritsumei.ac.jp/admissions/monbukagakusho-university-recommendation/"
+    },
+    {
+      "title": "Graduate Student Career Path Support Center: Financial Support",
+      "url": "https://en.ritsumei.ac.jp/ru_gr/g-career/financial/"
+    },
+    {
+      "title": "Entrance Examination Guidelines for all Graduate Schools, September 2027",
+      "url": "https://www.ritsumei.ac.jp/gr/202709-E-E-Entrance_Examination_Guidelines_E_for_public_use.pdf"
+    }
+  ],
+  "notes": "GSSE (Graduate School of Science and Engineering) offers an English-based Degree Program in the major 'Advanced Mechanical Engineering and Robotics' (courses: Mechanical Engineering, Robotics, Micro Systems Technology) at the Biwako-Kusatsu Campus. Applicants must contact a professor and have the Research Plan signed by them before applying. The Soft Robotics Lab (Hirai), Integrated Sensors and Intelligence Lab and other JARA-listed labs are not included because their pages could not be read in detail or are off-topic"
+}

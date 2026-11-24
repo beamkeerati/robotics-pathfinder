@@ -1,0 +1,89 @@
+{
+  "inst": "laas",
+  "directory": {"title": "LAAS-CNRS Robotics department (teams Gepetto, RAP, RIS)", "url": "https://www.laas.fr/en/departments/rob"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "gepetto",
+      "name": "Gepetto team",
+      "pi": "Nicolas Mansard",
+      "dept": "Robotics department, LAAS-CNRS",
+      "url": "https://www.laas.fr/en/teams/gepetto/",
+      "fields": ["legged", "humanoid", "control", "planning"],
+      "fit": "high",
+      "focus": "ทีมวิเคราะห์และสร้างการเคลื่อนที่ของระบบ anthropomorphic: การวางแผนและควบคุมการเคลื่อนที่ ออกแบบ mechatronics ของหุ่นยนต์ humanoid ขนาดคนจริงและ quadruped ขนาดเล็ก และวิเคราะห์การเคลื่อนไหวของมนุษย์ แพลตฟอร์มคือ TALOS (humanoid), Solo / Sassa (quadruped) ซอฟต์แวร์โอเพนซอร์สของทีมคือ Pinocchio (kinematics/dynamics), Crocoddyl (predictive control / multi-contact optimal control) และ Humanoid Path Planner",
+      "members": "หัวหน้าและ scientific executive 10 · ITA 3 · postdoc 3 · PhD 15 · intern 1 · guest 6 · รวม 38 คน (นับจากหน้าทีม)",
+      "members_n": 38,
+      "intl": "เว็บไซต์เป็นภาษาอังกฤษ; ซอฟต์แวร์และเอกสารของทีมเป็นอังกฤษ; ภาษาทำงานในแล็บไม่ระบุบนหน้า",
+      "alumni": "หน้าทีมไม่มีรายชื่อ alumni แต่ลิสต์วิทยานิพนธ์ปี 2016-2025 เช่น Maximilien Naveau (2016), Wilson Jallet (2024), Sébastien Kleff (2024); ไม่พบข้อมูลปลายทางหลังจบ",
+      "join": "มีหมวด Rejoindre/Job offers ของเว็บ LAAS; ตอนอ่าน (2026-11-24) ประกาศของ Gepetto มีเพียง internship 'Zero-order trajectory optimization' (ลงปี 2023) ต้องส่งอีเมลหาสมาชิกทีมโดยตรงเพื่อถามโครงการ PhD / stage; ติดต่อทางหน้า job offers ของ LAAS",
+      "levels": ["intern", "phd", "postdoc"],
+      "recent": [
+        "Crocoddyl: An Efficient and Versatile Framework for Multi-Contact Optimal Control (Mastalli et al.; ปี/ที่ตีพิมพ์ไม่ได้ระบุบนหน้า)",
+        "Thesis: Wilson Jallet (2024) และ Sébastien Kleff (2024) ในลิสต์วิทยานิพนธ์ของทีม",
+        "Prehensile Manipulation Planning (Lamiraux & Mirabel; ปี/ที่ตีพิมพ์ไม่ได้ระบุบนหน้า)"
+      ],
+      "src": [
+        {"title": "Gepetto team page", "url": "https://www.laas.fr/en/teams/gepetto/"},
+        {"title": "Gepetto: Motion planning and control in robotics", "url": "https://www.laas.fr/en/teams/gepetto/motion-planning-and-control-in-robotics/"},
+        {"title": "LAAS job offers", "url": "https://www.laas.fr/en/offres/"}
+      ],
+      "unverified": ["ไม่พบหน้า alumni / ปลายทางงานหลังจบ", "หน้าทีมไม่ระบุว่ามี RL สำหรับ locomotion เป็นแกนหลัก (เน้น optimal control / MPC)", "ภาษาทำงานในแล็บ (ฝรั่งเศส/อังกฤษ)"]
+    },
+    {
+      "id": "ris",
+      "name": "Robotics and InteractionS (RIS)",
+      "pi": "François Félix Ingrand",
+      "dept": "Robotics department, LAAS-CNRS",
+      "url": "https://www.laas.fr/en/teams/ris/",
+      "fields": ["planning", "hri", "aerial", "other"],
+      "fit": "medium",
+      "focus": "หุ่นยนต์เคลื่อนที่อัตโนมัติที่รวม perception, reasoning, learning และ action; ธีมคือ decisional architecture, planning และ learning, motion planning, human-robot interaction/cooperation, aerial robotics และ structural bioinformatics; Rachid Alami เป็น scientific executive",
+      "members": "ทั้งหมด 40 คนตามไดเรกทอรี: หัวหน้า 1 · scientific executive 12 · PhD 14 · postdoc 3 · PhD guest 3 · ITA 2 · intern 2 · partnership guest 2 · affiliate 1",
+      "members_n": 40,
+      "intl": "เว็บเป็นภาษาอังกฤษ; ไม่พบข้อมูลสัดส่วนนักศึกษาต่างชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ดูประกาศที่หน้า job offers ของ LAAS (มี internship 'Robust Motion Planning and Control for Aerial Robots' ลงปี 2025 และ postdoc 'Control-Aware Motion Planning' เริ่ม 01.11.24 ซึ่งผ่านแล้ว); หน้าทีมไม่ระบุตำแหน่งเปิดเอง",
+      "levels": ["intern", "phd", "postdoc"],
+      "recent": ["Postdoc 'Control-Aware Motion Planning' for Robotics (ประกาศของทีม RIS)", "Internship 'Robust Motion Planning and Control for Aerial Robots' (2025)"],
+      "src": [
+        {"title": "RIS team page", "url": "https://www.laas.fr/en/teams/ris/"},
+        {"title": "LAAS job offers", "url": "https://www.laas.fr/en/offres/"}
+      ],
+      "unverified": ["alumni", "ผลงานตีพิมพ์ล่าสุด (หน้าทีมที่อ่านไม่ได้ระบุ)"]
+    },
+    {
+      "id": "rap",
+      "name": "Robotics, Action and Perception (RAP)",
+      "pi": "Patrick Danès",
+      "dept": "Robotics department, LAAS-CNRS",
+      "url": "https://www.laas.fr/en/teams/rap/",
+      "fields": ["perception", "slam", "manipulation", "field", "rl"],
+      "fit": "low",
+      "focus": "อัลกอริทึมด้าน visual perception, sensor-based control และ navigation, interactive mobile manipulation และ multi-sensor data fusion; หุ่นยนต์เคลื่อนที่ mobile manipulator และหุ่นยนต์เกษตร/สวนผลไม้ (เช่นหุ่นยนต์ตัดแต่งเถาองุ่น)",
+      "members": "หัวหน้า 1 · scientific executive ประมาณ 7 · ITA 6 · postdoc 5 · PhD 6 · รวมประมาณ 25 คน (นับจากหน้าทีม)",
+      "members_n": 25,
+      "intl": "เว็บเป็นภาษาอังกฤษ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าทีมแสดงประกาศ 7 รายการ ได้แก่ PhD 'Perception uncertainty quantification for Integrity-Aware SLAM' (เริ่ม 01.10.26), PhD 'Dynamical Variational Autoencoders for Resilient Aerial-Ground Robot Fleets' (เริ่ม 04.01.27) และ internship เช่น 'Reinforcement Learning for Automated Vine Pruning', 'LiDAR Markers Detector'; สมัครตามหน้า job offers ของ LAAS",
+      "levels": ["intern", "phd", "postdoc"],
+      "recent": ["Internship: Reinforcement Learning for Automated Vine Pruning (ลง 11.09.26)", "PhD: Dynamical Variational Autoencoders for Resilient Aerial-Ground Robot Fleets (ลง 09.10.26)"],
+      "src": [
+        {"title": "RAP team page", "url": "https://www.laas.fr/en/teams/rap/"},
+        {"title": "LAAS job offers", "url": "https://www.laas.fr/en/offres/"}
+      ],
+      "unverified": ["alumni", "จำนวน scientific executive (หน้าแบ่งหัวข้อไม่ชัด)"]
+    }
+  ],
+  "funding": [
+    "สัญญาจ้างปริญญาเอก (contrat doctoral) ตามโครงการวิจัยแต่ละเรื่อง: LAAS ประกาศ PhD เป็นรายหัวข้อบนพอร์ทัลงานของ CNRS/LAAS; ขั้นต่ำแห่งชาติของ contrat doctoral ปี 2026 คือ 2,300 EUR ต่อเดือน (gross) ตามหน้า etudiant.gouv.fr; สัญญา 3 ปี ไม่มีเงื่อนไขสัญชาติระบุบนหน้านั้น",
+    "CIFRE (PhD ร่วมกับบริษัท): หน้า etudiant.gouv.fr ระบุว่าเปิด 'ไม่มีเงื่อนไขสัญชาติ'",
+    "ANITI (Toulouse AI institute) มีส่วน Scholarships และ research internship; หน้าหลักไม่ระบุจำนวนเงินหรือเงื่อนไข"
+  ],
+  "funding_src": [
+    {"title": "etudiant.gouv.fr: Le contrat doctoral", "url": "https://www.etudiant.gouv.fr/fr/contrats-doctoraux-financement-doctoral-523"},
+    {"title": "ANITI", "url": "https://aniti.univ-toulouse.fr/"},
+    {"title": "LAAS job offers", "url": "https://www.laas.fr/en/offres/"}
+  ],
+  "notes": "LAAS-CNRS เป็นห้องวิจัยของ CNRS ในตูลูส ไม่ได้ออกปริญญาเอกเอง ปริญญามาจากมหาวิทยาลัยในตูลูสผ่านโรงเรียนปริญญาเอก EDSYS (ED 309; ร่วมรับรองโดย UT-UT2, UT-INP, UT-INSA, UT-ISAE, UT-ENAC) LAAS บอกว่าเป็นที่รวมนักศึกษาจาก 5 doctoral schools ทีม Gepetto เน้น optimal control / MPC (Pinocchio, Crocoddyl) มากกว่า RL"
+}

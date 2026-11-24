@@ -1,0 +1,61 @@
+{
+ "inst": "bonn",
+ "checked": "2026-11-24",
+ "city": "Bonn",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": 410,
+   "high": 410,
+   "note": "Monthly average (DSW/DZHW Social Survey)"
+  },
+  "food": {
+   "low": 198,
+   "high": 198,
+   "note": ""
+  },
+  "transport": {
+   "low": 89,
+   "high": 89,
+   "note": "The figure is the survey's car travel cost, not a public transport ticket"
+  },
+  "insurance": {
+   "low": 100,
+   "high": 100,
+   "note": "health care costs"
+  },
+  "phone": {
+   "low": 31,
+   "high": 31,
+   "note": "communication"
+  },
+  "other": {
+   "low": 142,
+   "high": 142,
+   "note": "Summed by us: clothing 46 + leisure 65 + study materials 31"
+  }
+ },
+ "official_total": "Uni Bonn gives no total; the sum of all the average figures on the page = EUR 970 per month (our own calculation)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "Search results show a 2026 Uni Bonn PhD job posting using TV-L E13 at 65% (the posting was not opened). PhD employees in Germany mostly get TV-L E13 at 65–100%. Example from a private calculator (not an official site, so not entered as a %): E13 step 1 at 65% (TV-L table Apr 2026–Feb 2027, Steuerklasse I) gross 3,712.31 EUR/month, total deductions 1,353.21 EUR (the site claims 36.5% including VBL pension), net 2,359.10 EUR; the site warns it may differ from the actual payroll office"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "Universität Bonn - Costs (average monthly expenses)",
+   "url": "https://uni-bonn.de/en/studying/application-admission-and-enrollment/costs"
+  },
+  {
+   "title": "oeffentlicher-dienst.info - TV-L E13 Stufe 1 at 65% calculator (private site)",
+   "url": "https://oeffentlicher-dienst.info/c/t/rechner/tv-l/west?g=E_13&id=tv-l&z=65"
+  }
+ ],
+ "unverified": [
+  "The figures come from a national survey (the reference year on the page is unclear), not current market rents in Bonn",
+  "Bonn's job posting page (which states the salary) could not be opened (403)",
+  "Tax deduction rate from an official calculator: not found"
+ ]
+}

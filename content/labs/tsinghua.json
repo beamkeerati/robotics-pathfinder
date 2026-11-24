@@ -1,0 +1,93 @@
+{
+  "inst": "tsinghua",
+  "directory": {"title": "IIIS Research Groups (Tsinghua Embodied AI Lab, Vision and Robotics Lab) + Department of Automation faculty pages", "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Tsinghua_Embodied_AI_Lab.htm"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "isrlab",
+      "name": "Intelligent Systems and Robotics Laboratory (ISR Lab)",
+      "pi": "Jianyu Chen",
+      "dept": "Institute for Interdisciplinary Information Sciences (IIIS)",
+      "url": "https://iiis.tsinghua.edu.cn/en/info/1018/1037.htm",
+      "fields": ["humanoid", "legged", "rl", "control"],
+      "fit": "high",
+      "focus": "กลุ่มของ Jianyu Chen ทำ reinforcement learning, control และ foundation model เพื่อสร้างหุ่นยนต์ general-purpose งานเด่นคือ Humanoid-Gym และ Denoising World Model Learning (DWL) สำหรับ humanoid locomotion บนหุ่น XBot-S / XBot-L ของบริษัท Robot Era (ที่ Chen ก่อตั้ง)",
+      "members": "หน้าทางการไม่แสดงรายชื่อสมาชิกทั้งหมด (เว็บแล็บ group.iiis.tsinghua.edu.cn/~isrlab เปิดไม่ติดตอนตรวจ) เห็นเฉพาะผู้ร่วมเขียนงาน DWL: นักศึกษา ป.โท 2 · PhD 2-3 คน (ไม่ใช่จำนวนทั้งแล็บ)",
+      "members_n": null,
+      "intl": "หน้า IIIS เป็นภาษาอังกฤษ; ไม่พบข้อมูลสัดส่วนนักศึกษาต่างชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบหน้ารับสมัครของแล็บ หน้า IIIS มีเพียงอีเมลกลาง iiis@mail.tsinghua.edu.cn และลิงก์ Join Us สำหรับ faculty/postdoc/staff ควรอีเมลอาจารย์ตรงและสมัครผ่านระบบรับนักศึกษาต่างชาติของ Tsinghua",
+      "levels": ["ms", "phd"],
+      "recent": ["Humanoid-Gym (RL-based humanoid locomotion platform)", "Denoising World Model Learning (DWL) for humanoid locomotion, RSS"],
+      "src": [{"title": "Jianyu Chen profile, IIIS", "url": "https://iiis.tsinghua.edu.cn/en/info/1018/1037.htm"}],
+      "unverified": ["จำนวนสมาชิก", "ศิษย์เก่า", "ช่องทาง/ประกาศรับนักศึกษา", "ปีที่ตีพิมพ์ที่แน่ชัดของ Humanoid-Gym", "เว็บแล็บของเอง (ติดต่อไม่ได้)"]
+    },
+    {
+      "id": "huoshen",
+      "name": "Robot Control Laboratory / Huoshen RoboCup humanoid team",
+      "pi": "Mingguo Zhao",
+      "dept": "Department of Automation",
+      "url": "https://www.au.tsinghua.edu.cn/en/info/1062/3520.htm",
+      "fields": ["humanoid", "rl", "control", "legged"],
+      "fit": "medium",
+      "focus": "ทีม Huoshen (ก่อตั้ง 2004) แข่ง RoboCup AdultSize humanoid soccer ทำ humanoid hardware/software, fast fall recovery ด้วย curriculum RL และ end-to-end learning จากภาพ",
+      "members": "มีนักศึกษาปริญญาตรีและบัณฑิตศึกษา แต่หน้าไม่ระบุจำนวน",
+      "members_n": null,
+      "intl": "หน้าภาควิชามีฉบับภาษาอังกฤษ; ไม่พบข้อมูลนักศึกษาต่างชาติ",
+      "alumni": "หน้าระบุว่าอดีตสมาชิกบางคนตั้งสตาร์ทอัป (รวมบริษัทที่ขายหุ่นให้ทีม) และเป็นผู้นำบริษัทหุ่นยนต์ แต่ไม่ระบุชื่อหรือจำนวน",
+      "join": "ไม่พบประกาศรับสมัคร หน้าให้เฉพาะเบอร์ภาควิชา (010) 62789010 ควรอีเมลอาจารย์ตรง",
+      "levels": ["ms", "phd"],
+      "recent": ["Fast fall recovery for humanoids with curriculum RL", "RoboCup AdultSize humanoid soccer (3 vs 3 / 5 vs 5 tests)"],
+      "src": [{"title": "Zhao Mingguo / Huoshen team, Dept. of Automation", "url": "https://www.au.tsinghua.edu.cn/en/info/1062/3520.htm"}],
+      "unverified": ["จำนวนสมาชิก", "ชื่อศิษย์เก่า", "ช่องทางสมัคร", "เว็บแล็บของเอง"]
+    },
+    {
+      "id": "embodied-ai",
+      "name": "Tsinghua Embodied AI Lab",
+      "pi": "Huazhe Xu",
+      "dept": "Institute for Interdisciplinary Information Sciences (IIIS)",
+      "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Tsinghua_Embodied_AI_Lab.htm",
+      "fields": ["rl", "manipulation", "perception", "other"],
+      "fit": "medium",
+      "focus": "deep RL, robotics, computer vision และ tactile sensing ผลงานที่หน้าแล็บระบุ: Arraybot, เซนเซอร์สัมผัส 9DTact, DP3 (imitation learning), MENTOR (RL บนหุ่นจริง), DenseMatcher",
+      "members": "หน้าทางการไม่ระบุรายชื่อสมาชิก",
+      "members_n": null,
+      "intl": "หน้าเป็นภาษาอังกฤษ; ไม่พบข้อมูลนักศึกษาต่างชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าแล็บระบุรับ long-term intern (นานกว่า 6 เดือน เน้นนักศึกษาปีต้น ๆ) และรับ researcher/engineer/postdoc เต็มเวลา (รายละเอียดอยู่ในบทความ Zhihu ที่ลิงก์ไว้) อีเมลกลาง iiis@mail.tsinghua.edu.cn",
+      "levels": ["intern", "postdoc", "phd"],
+      "recent": ["DP3 (3D diffusion policy / imitation learning)", "MENTOR, real-robot RL", "9DTact tactile sensor"],
+      "src": [{"title": "Tsinghua Embodied AI Lab page", "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Tsinghua_Embodied_AI_Lab.htm"}],
+      "unverified": ["จำนวนสมาชิก", "ศิษย์เก่า", "งาน legged/locomotion ของแล็บนี้", "ปีของแต่ละผลงาน", "ช่องทางรับ ป.โท/ป.เอก"]
+    },
+    {
+      "id": "vision-robotics",
+      "name": "Vision and Robotics Lab",
+      "pi": "Yang Gao",
+      "dept": "Institute for Interdisciplinary Information Sciences (IIIS)",
+      "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Vision_and_Robotics_Lab.htm",
+      "fields": ["humanoid", "manipulation", "rl", "perception"],
+      "fit": "medium",
+      "focus": "เป้าหมายคือ universal embodied intelligent agents หัวข้อ: humanoid robot control, dexterous manipulation, VLA models, tactile sensing; ข่าวล่าสุดบนหน้าคือ Any-point Trajectory Modeling (ATM) สำหรับ policy learning (2024)",
+      "members": "หน้านี้แสดงเฉพาะ PI (มีหน้า People แยกซึ่งไม่ได้เปิดอ่าน)",
+      "members_n": null,
+      "intl": "หน้าเป็นภาษาอังกฤษ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่มีประกาศตำแหน่งบนหน้านี้ มีลิงก์ Join Us ทั่วไปของ IIIS (faculty/postdoc/staff)",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["Any-point Trajectory Modeling (ATM) for policy learning, 2024"],
+      "src": [{"title": "Vision and Robotics Lab page", "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Vision_and_Robotics_Lab.htm"}],
+      "unverified": ["จำนวนสมาชิก", "ศิษย์เก่า", "ช่องทางรับนักศึกษา", "งาน legged โดยตรง"]
+    }
+  ],
+  "funding": [
+    "Chinese Government Scholarship (CSC) เต็มจำนวน ป.โท: CNY 3,000/เดือน; ป.เอก: CNY 3,500/เดือน (หน้า Financial Aids ของ Tsinghua)",
+    "Beijing Government Scholarship (BGS) และ Tsinghua University Tuition Scholarship: ครอบคลุมค่าเล่าเรียนเต็มหรือบางส่วนหนึ่งปีการศึกษา หน้าไม่ระบุจำนวนเงินรายเดือน",
+    "หมายเหตุ: ตัวเลข CNY 600 (ป.โท) / 2,750 (ป.เอก) ต่อเดือนเป็นของวิทยาเขต Shenzhen (SIGS) ไม่ใช่ปักกิ่ง"
+  ],
+  "funding_src": [
+    {"title": "Tsinghua Financial Aids (international students)", "url": "https://www.tsinghua.edu.cn/enven/EAA/Financial_Aids.htm"},
+    {"title": "Tsinghua SIGS Financial Support (Shenzhen campus)", "url": "https://www.sigs.tsinghua.edu.cn/en/7413/list.htm"}
+  ],
+  "notes": "ไม่พบแล็บ legged locomotion โดยเฉพาะที่ Tsinghua ปักกิ่งจากเพจที่เปิดได้ — งานที่ใกล้ที่สุดคือ humanoid locomotion RL ของ Jianyu Chen (ISR Lab) และ Mingguo Zhao (Huoshen) จึงยังไม่ได้ตรวจแล็บใน Mechanical Engineering/CS เพิ่มเติม. ต้องตรวจเว็บ ISR Lab ด้วยตนเองเพราะเปิดไม่ติด"
+}

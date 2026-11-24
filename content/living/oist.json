@@ -1,0 +1,71 @@
+{
+  "inst": "oist",
+  "checked": "2026-11-24",
+  "city": "Onna-son, Okinawa",
+  "currency": "JPY",
+  "monthly": {
+    "rent": {
+      "low": 18000,
+      "high": 21600,
+      "note": "ต่ำ = ห้องคู่ในหอพัก OIST (18,000 เยน/คน/เดือน) · สูง = ห้องเดี่ยวพร้อมเฟอร์นิเจอร์ (21,600 เยน/เดือน); ไม่รวมค่าไฟ แก๊ส น้ำ อินเทอร์เน็ต (ผู้พักจ่ายเอง)"
+    },
+    "food": {
+      "low": 50000,
+      "high": null,
+      "note": "ตัวเลข 50,000 เยน/เดือนเป็น 'อาหารและค่าใช้จ่ายเบ็ดเตล็ด' รวมกัน (เอกสาร Research Intern ของ OIST) จึงใส่ที่ช่องนี้และไม่ใส่ซ้ำช่อง other"
+    },
+    "transport": {
+      "low": null,
+      "high": null,
+      "note": "รถรับส่ง OIST มีให้ในวิทยาเขต; ไม่พบค่าเดินทางหรือค่ารถส่วนตัว (Onna มีขนส่งสาธารณะจำกัด)"
+    },
+    "insurance": {
+      "low": 1000,
+      "high": 1500,
+      "note": "เบี้ย National Health Insurance ของ Research Intern ที่อยู่เกิน 3 เดือน ~1,000-1,500 เยน/เดือน; สำหรับ PhD หน้าที่อ่านระบุเพียงว่า OIST ให้ Gakkensai (อุบัติเหตุ/ความรับผิด) ไม่ได้ระบุเบี้ยสุขภาพ"
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": "ไม่พบข้อมูลบนเว็บ"
+    },
+    "other": {
+      "low": null,
+      "high": null,
+      "note": "รวมอยู่ในช่องอาหารแล้ว (เบ็ดเตล็ด)"
+    }
+  },
+  "official_total": "OIST ระบุเฉพาะ 'อาหารและค่าใช้จ่ายเบ็ดเตล็ดเฉลี่ยประมาณ 50,000 เยน/เดือน' (เอกสาร Research Intern มิ.ย. 2026) + ค่าห้องหอพัก 18,000-21,600 เยน/เดือน; ไม่มียอดรวมของมหาวิทยาลัย",
+  "official": true,
+  "tax": {
+    "stipend_taxed": true,
+    "salary_deduction_pct": null,
+    "note": "หน้า Student Support ระบุว่าเงินสนับสนุน PhD (2.6-3.6 ล้านเยน/ปี) 'taxable'; ไม่พบอัตราหักภาษี/ประกันสังคมที่เป็นทางการ จึงไม่ใส่เปอร์เซ็นต์; เบี้ยเลี้ยง Research Intern 2,400 เยน/วันปกติต้องเสียภาษี 10.21% (ผู้มีถิ่นที่อยู่) หรือ 20.42% (ไม่มีถิ่นที่อยู่) แต่ขณะนี้ยังไม่หัก"
+  },
+  "one_off": [
+    {
+      "label": "ค่าเริ่มต้นเช่าห้องนอกวิทยาเขต 1LDK (ค่าเช่าเฉลี่ย 60,000 × 4 เดือน ตามตาราง Initial cost ของ OIST; ไม่จำเป็นถ้าอยู่หอพัก)",
+      "amount": 240000,
+      "currency": "JPY"
+    }
+  ],
+  "src": [
+    {
+      "title": "OIST Student Support",
+      "url": "https://www.oist.jp/education/student-support"
+    },
+    {
+      "title": "OIST Research Intern Program (June 2026)",
+      "url": "https://www.oist.jp/sites/default/files/2026-06/Research%20Intern%20Program.202606.pdf"
+    },
+    {
+      "title": "OIST — Initial cost for settling in Okinawa (PDF)",
+      "url": "https://www.oist.jp/sites/default/files/2025-03/Initial%20cost%20for%20settling%20in%20Okinawa_20240701.pdf"
+    }
+  ],
+  "unverified": [
+    "ค่าเดินทาง ค่าโทรศัพท์ และเบี้ยประกันสุขภาพของนักศึกษา PhD (หน้าที่อ่านไม่ระบุ)",
+    "ตัวเลข 50,000 เยนเป็นของ Research Intern ปี 2026 ไม่ใช่งบของ PhD; ค่าเช่าหอแต่ละเอกสารไม่ตรงกัน จึงใช้ตัวเลขจากหน้า Student Support",
+    "อัตราหักภาษีและประกันสังคมจากเงินเดือน postdoc/พนักงาน OIST"
+  ]
+}

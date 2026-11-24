@@ -1,0 +1,179 @@
+{
+  "inst": "hokkaido",
+  "directory": {
+    "title": "Hokkaido University Graduate School of Information Science and Technology - Teaching staff page / Division of Systems Science and Informatics, and the e3 division pages (Graduate School of Engineering)",
+    "url": "https://www.ist.hokudai.ac.jp/eng/staff/"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "irs",
+      "name": "Intelligent Robots and Systems Laboratory (IRS Lab)",
+      "pi": "Atsushi Konno",
+      "dept": "Graduate School of Information Science and Technology, Division of Systems Science and Informatics",
+      "url": "https://scc.ist.hokudai.ac.jp/index-e.html",
+      "fields": [
+        "humanoid",
+        "manipulation",
+        "perception",
+        "medical"
+      ],
+      "fit": "medium",
+      "focus": "The Research page lists four topics: humanoid robots (an image file is named hrp2 but the page does not describe the model), simulation for brain surgery, high-speed robotics (high-speed robot hand) and image processing. 2026 publications focus on machine learning for inspection and medicine, not legged locomotion or RL",
+      "members": "Professor 1 · associate professor 1 · specially appointed professor 1 · project assistant professor 3 · secretary 1 · PhD 3 · MS 10 · bachelor's 9 · research student 1 · 30 people in total (counted from the Members page)",
+      "members_n": 30,
+      "intl": "The site has English pages; one research student is listed but the page does not state members' nationalities",
+      "alumni": "Not found on the web",
+      "join": "The lab page has no application steps for foreign students. The lab belongs to the Graduate School of IST, a different school from the e3 programme (Graduate School of Engineering), so IST's own admission rules apply (I did not read them)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "Screw loosening inspection system using a high-speed robot hand based on Support Vector Machine (SICE Festival 2026)",
+        "Skill Assessment in Endoscopic Sinus Surgery Based on Mini-FESS Motion Data Using Machine Learning (IEEE EMBC 2026)",
+        "Multi-class Classification of Auscultatory Sounds Based on Spectrograms Using Edge Devices (Transactions of SICE, Vol. 62 No. 7, 2026)"
+      ],
+      "src": [
+        {
+          "title": "IRS Lab home",
+          "url": "https://scc.ist.hokudai.ac.jp/index-e.html"
+        },
+        {
+          "title": "IRS Lab research",
+          "url": "https://scc.ist.hokudai.ac.jp/research/research-e.html"
+        },
+        {
+          "title": "IRS Lab members",
+          "url": "https://scc.ist.hokudai.ac.jp/members/members-e.html"
+        },
+        {
+          "title": "IRS Lab publications",
+          "url": "https://scc.ist.hokudai.ac.jp/publications/publications-e.html"
+        },
+        {
+          "title": "IST Division of Systems Science and Informatics",
+          "url": "https://www.ist.hokudai.ac.jp/eng/divisions/sysinfo/"
+        }
+      ],
+      "unverified": [
+        "Alumni destinations",
+        "How foreign students apply and any openings",
+        "Which humanoid model the lab uses",
+        "Members' nationalities"
+      ]
+    },
+    {
+      "id": "vebots",
+      "name": "Laboratory of Vehicle Robotics (VeBots)",
+      "pi": "Noboru Noguchi",
+      "dept": "Faculty / Graduate School of Agriculture (Bio-production Engineering)",
+      "url": "https://vebots.bpe.agr.hokudai.ac.jp/en",
+      "fields": [
+        "field",
+        "aerial",
+        "planning"
+      ],
+      "fit": "low",
+      "focus": "Field robotics for smart agriculture: ground vehicles (e.g. unmanned tractors), aerial vehicles and satellites, plus turning veteran farmers' skills into data",
+      "members": "Professor 1 · associate professor 2 · assistant professor 1 · project assistant professor 1 · postdoc 3 · PhD 2 · MS 15 · bachelor's 11 · research student 1 · 37 people excluding 2 staff (counted from the Members page)",
+      "members_n": 37,
+      "intl": "The site has English pages; the Members page names the nationality of some members: China 5, Colombia 1, Ghana 1",
+      "alumni": "Not found on the web",
+      "join": "The Home page has no admission information (only Access/Link pages). Contact the lab and apply through the Graduate School of Agriculture, which is not part of the e3 programme (I did not read that school's rules)",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Robot tractor / unmanned vehicle work in three groups: Ground, Aerial, Satellite Vehicle (Research page)"
+      ],
+      "src": [
+        {
+          "title": "VeBots home",
+          "url": "https://vebots.bpe.agr.hokudai.ac.jp/en"
+        },
+        {
+          "title": "VeBots members",
+          "url": "https://vebots.bpe.agr.hokudai.ac.jp/en/member-en/"
+        }
+      ],
+      "unverified": [
+        "Alumni destinations",
+        "Admission steps for foreign students",
+        "Recent publications (the News page is Japanese-only and was not read)",
+        "No legged locomotion found: the robots are wheeled vehicles"
+      ]
+    },
+    {
+      "id": "lrd",
+      "name": "Laboratory of Precision Metrology and Robotics",
+      "pi": "Yuki Shimizu",
+      "dept": "Graduate School of Engineering, Division of Human Mechanical Systems and Design (e3 division)",
+      "url": "https://lrd.eng.hokudai.ac.jp/",
+      "fields": [
+        "other"
+      ],
+      "fit": "low",
+      "focus": "Despite 'Robotics' in the name, the Research page describes high-precision optical metrology (optical angle sensors, laser interference lithography, optical frequency comb). No robots or locomotion found; listed so it is not mistaken for a robotics lab",
+      "members": "Staff 2 (professor 1 · assistant professor 1) · PhD 3 · MS 6 · bachelor's 3 · 14 people in total (counted from the Members page)",
+      "members_n": 14,
+      "intl": "Menu is in English but most of the content is Japanese; there is no separate English version",
+      "alumni": "Not found on the web",
+      "join": "Belongs to an e3 division (Human Mechanical Systems and Design), so entry is through the e3 Matching Check with the professor; the lab page has no admission information",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "JST Sōhatsu phase 2 project (FY2024-2027): next-generation ultra-precision optical metrology",
+        "KAKENHI Basic Research (A) FY2025-2028: fully six-degree-of-freedom absolute scale using an optical frequency comb"
+      ],
+      "src": [
+        {
+          "title": "Lab home",
+          "url": "https://lrd.eng.hokudai.ac.jp/"
+        },
+        {
+          "title": "Lab research",
+          "url": "https://lrd.eng.hokudai.ac.jp/research.html"
+        },
+        {
+          "title": "Lab members",
+          "url": "https://lrd.eng.hokudai.ac.jp/member.html"
+        },
+        {
+          "title": "e3 Human Mechanical Systems and Design division",
+          "url": "https://eprogram.eng.hokudai.ac.jp/e3/e3study/divisions/27-human-mechanical-systems"
+        }
+      ],
+      "unverified": [
+        "Alumni destinations",
+        "Admission steps"
+      ]
+    }
+  ],
+  "funding": [
+    "MEXT (University Recommendation) through the e3 programme: ¥144,000/month (master's) and ¥145,000/month (doctoral), with exam, entrance and tuition fees waived plus airfare; October 2027 intake has 3 master's and 4 doctoral positions",
+    "MEXT Embassy Recommendation: apply through the Embassy of Japan in Thailand, then request an e3 acceptance letter (naming two professors or labs)",
+    "e3 Grant for self-supported doctoral students: ¥100,000 once on enrolment (can be combined with the MEXT Honors Scholarship)",
+    "Self-supported students can apply each semester for an entrance-fee waiver (0, 1/2 or full) and a tuition waiver (0, 1/4, 1/3, 1/2, 2/3 or full), not guaranteed",
+    "Hokkaido University Frontier Fund Clark Scholarship: ¥50,000/month for up to one year for self-supported international doctoral students (financial need considered)"
+  ],
+  "funding_src": [
+    {
+      "title": "e3 Scholarships and Support",
+      "url": "https://eprogram.eng.hokudai.ac.jp/e3/component/content/category/30-scholarships-and-support"
+    },
+    {
+      "title": "MEXT University Recommendation guidelines, October 2027 intake (e3)",
+      "url": "https://eprogram.eng.hokudai.ac.jp/e3/images/documents/Guidline_SS_DDP_MEXT/MEXT_Uni_guidelines2027.pdf"
+    },
+    {
+      "title": "Hokkaido University own scholarships",
+      "url": "https://www.oia.hokudai.ac.jp/cier/own-scholarship/?wovn=en"
+    }
+  ],
+  "notes": "Note: on the pages I could read, no lab in the Graduate School of Engineering or IST focuses on legged locomotion or RL for legs. The e3 Mechanical and Space Engineering division is space/fluid/materials, and Human Mechanical Systems and Design is biomechanics, metrology and smart structures. The closest lab is the IRS Lab (humanoid). The IST pages also list Dynamical Systems and Control (Koichi Kobayashi) and Autonomous Systems Engineering (Masahito Yamamoto; sports/game/medical AI, with swarm robots as one associate professor's specialty), but the stlab site gave no readable content so it is not listed. e3 programme: you must pass a Matching Check with a professor before applying, and the e3 site publishes a list of faculty who cannot accept new students (AY2027). I did not read the Emaru lab (Robotics and Dynamics; host mech-hm.eng.hokudai.ac.jp did not respond)"
+}

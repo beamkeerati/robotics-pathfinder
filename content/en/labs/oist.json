@@ -1,0 +1,161 @@
+{
+  "inst": "oist",
+  "directory": {
+    "title": "OIST Research > Robotics specialty page (lists the research units tagged robotics)",
+    "url": "https://www.oist.jp/research/specialty/robotics"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "ncu",
+      "name": "Neural Computation Unit (NCU)",
+      "pi": "Kenji Doya",
+      "dept": "Okinawa Institute of Science and Technology Graduate University (research unit)",
+      "url": "https://www.oist.jp/ncu",
+      "fields": [
+        "rl",
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "Prof. Kenji Doya's unit develops robust, flexible learning algorithms and studies the brain mechanisms behind them, focusing on reinforcement learning and Bayesian inference, both theory and experiment; the robotics side is the Smartphone Robot Project (embodied evolution of reward functions and meta-learning), not legged-robot work",
+      "members": "Professor 1 · postdoc 1 · students 13 (the page does not say whether they are PhD) · staff 9 · research administrators 2 · visiting researchers 10 · 36 people in total (counted from the Members page on 2026-11-24)",
+      "members_n": 36,
+      "intl": "The site is in English; across OIST the 305 PhD students come from 52 countries and territories (Facts and Figures page); the working language of the unit is not stated",
+      "alumni": "The alumni list has 71 people (2006-2024) but the page does not say where they went next",
+      "join": "Students/interns apply through the OIST Graduate School (do not contact faculty before applying); the unit page says 'no current opening, but applicants with their own funding are accepted' for embodied evolution of reward functions and meta-learning; postdoc/research positions apply with CV, publication list, research statement and up to three referees; unit email ncus@oist.jp",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Smartphone Robot Project — embodied evolution of reward functions and meta-learning (project listed on the unit page)",
+        "Unified Theory of Prediction and Action (2023-2028, project listed on the unit page)",
+        "Yokoyama et al. 2025, arXiv:2506.16147 (cited in the unit's job listing; title not read)"
+      ],
+      "src": [
+        {
+          "title": "Neural Computation Unit — home / open positions",
+          "url": "https://www.oist.jp/ncu"
+        },
+        {
+          "title": "NCU Members",
+          "url": "https://www.oist.jp/research/research-units/ncu/members"
+        },
+        {
+          "title": "OIST Robotics specialty page",
+          "url": "https://www.oist.jp/research/specialty/robotics"
+        },
+        {
+          "title": "OIST Facts and Figures",
+          "url": "https://www.oist.jp/education/facts-figures"
+        }
+      ],
+      "unverified": [
+        "How many of the 13 students are PhD",
+        "Alumni destinations",
+        "A recent publication list read from the Publications page"
+      ]
+    },
+    {
+      "id": "cnru",
+      "name": "Cognitive Neurorobotics Research Unit (CNRU)",
+      "pi": "Jun Tani",
+      "dept": "Okinawa Institute of Science and Technology Graduate University (research unit)",
+      "url": "https://www.oist.jp/research/research-units/cnru",
+      "fields": [
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "Prof. Jun Tani studies embodied cognition through synthetic neurorobotics: cognitive development from limited behavioural experience, how intersubjectivity forms, and robot models of disorders such as schizophrenia and autism; unit news mentions robots learning block stacking and language; the page does not name the robot models",
+      "members": "Professor 1 · postdoc 2 · PhD 4 · staff 4 · visiting researchers 3 · 14 people in total (counted from the Members page on 2026-11-24)",
+      "members_n": 14,
+      "intl": "The site is in English; the working language of the unit is not stated",
+      "alumni": "The alumni list has 34 people but the page does not say where they went next",
+      "join": "The Open Positions page says PhD students are admitted through OIST's competitive university-wide process, not by individual professors, and admitted students who want to join the unit should contact Prof. Tani; the unit's postdoc and intern entries were 'NA' (no openings) when read; no email on the page (there is a Contact page)",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Unit news: Curious robots mimic how children can learn to understand language (July 2026)",
+        "Unit news: AI learns better when it talks to itself (January 2026)",
+        "Unit news: New, embodied AI reveals how robots and toddlers learn to understand (January 2025)"
+      ],
+      "src": [
+        {
+          "title": "CNRU home",
+          "url": "https://www.oist.jp/research/research-units/cnru"
+        },
+        {
+          "title": "CNRU Members",
+          "url": "https://www.oist.jp/research/research-units/cnru/members"
+        },
+        {
+          "title": "CNRU Open Positions",
+          "url": "https://www.oist.jp/research/research-units/cnru/open-positions"
+        }
+      ],
+      "unverified": [
+        "Which robot platforms are used",
+        "Alumni destinations",
+        "Recent publications (the items above are news items, not papers)"
+      ]
+    },
+    {
+      "id": "ecsu",
+      "name": "Embodied Cognitive Science Unit (ECSU)",
+      "pi": "Tom Froese",
+      "dept": "Okinawa Institute of Science and Technology Graduate University (research unit)",
+      "url": "https://www.oist.jp/research/research-units/ecsu",
+      "fields": [
+        "hri",
+        "other"
+      ],
+      "fit": "low",
+      "focus": "Assoc. Prof. Tom Froese studies how mind and intelligent behaviour arise, using irruption theory and psychology/philosophy of mind; robots appear as lab equipment (Torobo Arm, Legobots) next to the Enactive Torch, an eye tracker and EEG hyperscanning — it is not a legged-robot or control lab",
+      "members": "PI 1 · postdocs 4 · PhD 1 · technicians 2 · administrator 1 · 9 people in total (counted from the Members page on 2026-11-24)",
+      "members_n": 9,
+      "intl": "The site is in English; one member is a JSPS Postdoctoral Fellow",
+      "alumni": "6 graduated PhD students (2025-2026), but the page does not say where they went next",
+      "join": "The unit page lists no openings; PhD students apply through OIST's central admissions",
+      "levels": [
+        "phd"
+      ],
+      "recent": [
+        "Not found on the web"
+      ],
+      "src": [
+        {
+          "title": "ECSU home",
+          "url": "https://www.oist.jp/research/research-units/ecsu"
+        },
+        {
+          "title": "ECSU Members",
+          "url": "https://www.oist.jp/research/research-units/ecsu/members"
+        }
+      ],
+      "unverified": [
+        "Recent publications",
+        "The unit's own intern/postdoc process"
+      ]
+    }
+  ],
+  "funding": [
+    "OIST PhD: support starts at about 2.6 million yen per year (taxable) in the first year and rises with progress to about 3.6 million yen; tuition is included in the package; campus housing 21,600 yen/month (single) or 18,000 yen/month per person (two-room shared), furnished",
+    "OIST Research Internship: 2,400 yen per working day + one direct round-trip air ticket + furnished accommodation (Program Description page)",
+    "OIST students are encouraged to apply for external fellowships (such as JSPS) and OIST can top up with research-assistantship pay (Student Support page)"
+  ],
+  "funding_src": [
+    {
+      "title": "OIST Student Support",
+      "url": "https://www.oist.jp/education/student-support"
+    },
+    {
+      "title": "OIST Research Internship — Program Description",
+      "url": "https://www.oist.jp/admissions/research-internship/program-description"
+    }
+  ],
+  "notes": "OIST has no separate master's degree: it admits into a 5-year PhD (bachelor's or master's holders may apply) and runs a 4-6 month Research Internship; no unit working directly on legged robots/humanoids was found on OIST's Robotics page (it lists two units: NCU and CNRU); the OIST FAQ says not to contact faculty seeking support before applying"
+}

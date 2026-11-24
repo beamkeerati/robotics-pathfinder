@@ -1,0 +1,67 @@
+{
+  "inst": "hokkaido",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ms",
+      "what": "ทุน MEXT (University Recommendation) ผ่าน e3 Program ระดับ ป.โท: จำนวนตำแหน่งที่เปิด ปีเข้า ต.ค. 2027",
+      "value": "3 ตำแหน่ง (ไม่เผยแพร่จำนวนผู้สมัคร)",
+      "year": "2026",
+      "official": true,
+      "note": "ไกด์ไลน์ระบุว่าผู้ได้ทุน MEXT แบบอื่น (เช่น General) ถูกเลือกจากกลุ่มผู้สมัครเดียวกัน จำนวนตำแหน่งอาจเปลี่ยนรายปี",
+      "src": {
+        "title": "MEXT University Recommendation guidelines, October 2027 (e3)",
+        "url": "https://eprogram.eng.hokudai.ac.jp/e3/images/documents/Guidline_SS_DDP_MEXT/MEXT_Uni_guidelines2027.pdf"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "ทุน MEXT (University Recommendation) ผ่าน e3 Program ระดับ ป.เอก: จำนวนตำแหน่งที่เปิด ปีเข้า ต.ค. 2027",
+      "value": "4 ตำแหน่ง (ไม่เผยแพร่จำนวนผู้สมัคร)",
+      "year": "2026",
+      "official": true,
+      "note": "ไม่พบจำนวนผู้สมัคร จึงคำนวณอัตราไม่ได้",
+      "src": {
+        "title": "MEXT University Recommendation guidelines, October 2027 (e3)",
+        "url": "https://eprogram.eng.hokudai.ac.jp/e3/images/documents/Guidline_SS_DDP_MEXT/MEXT_Uni_guidelines2027.pdf"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "e3 Special Selection: จำนวนที่รับต่อ division",
+      "value": "'several' นักศึกษา ป.โทและ ป.เอกต่อ division (13 divisions) — ไม่ระบุตัวเลขและไม่ระบุจำนวนผู้สมัคร",
+      "year": "2026",
+      "official": true,
+      "note": "ใช้เป็นตัวชี้ว่าที่นั่งน้อยและกระจายตามอาจารย์",
+      "src": {
+        "title": "e3 Special Selection guidelines, April 2027 enrollment",
+        "url": "https://eprogram.eng.hokudai.ac.jp/e3/images/documents/Guidline_SS_DDP_MEXT/Guideline_SS_APR2027.pdf"
+      }
+    },
+    {
+      "level": "postdoc",
+      "what": "JSPS Postdoctoral Fellowships for Research in Japan (Standard): จำนวนทุนต่อรอบ ปีงบ FY2027 (ใช้ได้ที่ Hokkaido เมื่อมีเจ้าภาพ)",
+      "value": "120 ทุนต่อรอบ × 2 รอบ (รอบที่ 1 ปิด 28 ส.ค. 2026 · รอบที่ 2 ปิด 23 เม.ย. 2027); ไม่เผยแพร่จำนวนผู้สมัครในหน้านี้",
+      "year": "2026",
+      "official": true,
+      "note": "นับทุกประเทศและทุกสถาบันเจ้าภาพในญี่ปุ่น ไม่ใช่เฉพาะ Hokkaido",
+      "src": {
+        "title": "JSPS Standard Program application schedule (FY2027)",
+        "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/appliguidelines.html"
+      }
+    }
+  ],
+  "signals": [
+    "e3 ต้องผ่าน Matching Check ก่อนสมัคร และไกด์ไลน์ระบุว่า matching อาจไม่สำเร็จเพราะหัวข้อไม่ตรง แล็บเต็ม หรือระดับวิชาการไม่พอ",
+    "เว็บ e3 เผยแพร่รายชื่ออาจารย์ที่ไม่รับนักศึกษาใหม่ประจำปี (AY2027)",
+    "ไกด์ไลน์ e3 คาดหวังเกรดสูง (เช่น 80% หรือ 3.0/4.0) และมีสัมภาษณ์ออนไลน์เป็นขั้นบังคับ",
+    "ทุน MEXT (University Recommendation): ภูมิภาคที่ส่งเสริมเป็นพิเศษปีนี้คือ Southwest Asia — ไทยไม่อยู่ในภูมิภาคนั้น",
+    "ไม่พบ lab ด้าน legged locomotion/RL ที่ Hokkaido จึงต้องหา supervisor ในสาขาข้างเคียงหรือเปลี่ยนหัวข้อ"
+  ],
+  "read": "ประเมิน: สำหรับสาย legged/RL เส้นทางที่ Hokkaido ค่อนข้างแคบเพราะไม่พบ lab ตรงสาย; ด้านทุน ที่นั่ง MEXT ผ่านมหาวิทยาลัยมีน้อย (3+4) แต่คนที่จบ ป.โทเดือน ส.ค. 2029 ยังตามหลังรอบ ต.ค. ได้ — ตัวเลขจริงของจำนวนผู้สมัครไม่เปิดเผย จึงประเมินความยากเชิงตัวเลขไม่ได้",
+  "unverified": [
+    "จำนวนผู้สมัคร/ผู้รับของ e3 Special Selection แยกตามระดับ",
+    "จำนวนผู้สมัคร MEXT (University Recommendation) และอัตราผ่าน",
+    "ตัวเลขของ lab ตามสาย legged/RL (ไม่มี lab ที่พบ)"
+  ]
+}

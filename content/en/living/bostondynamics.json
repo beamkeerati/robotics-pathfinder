@@ -1,0 +1,66 @@
+{
+ "inst": "bostondynamics",
+ "city": "Waltham, MA (Boston area)",
+ "currency": "USD",
+ "monthly": {
+  "rent": {
+   "low": 1900,
+   "high": 1900,
+   "note": "MIT estimates accommodation at 17,100 dollars/9 months (=22,800/12 months) = 1,900/month; MIT gives a single figure, so low=high"
+  },
+  "food": {
+   "low": 870,
+   "high": 870,
+   "note": "7,830/9 months = 870 (10,440/12 months, the same)"
+  },
+  "transport": {
+   "low": 316,
+   "high": 316,
+   "note": "2,844/9 months = 316"
+  },
+  "insurance": {
+   "low": 429,
+   "high": 429,
+   "note": "MIT SHIP premium 5,148/year ÷ 12 = 429; can be removed if the funding/department pays it (no page found confirming it is paid)"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "MIT does not separate phone costs, included in personal"
+  },
+  "other": {
+   "low": 995,
+   "high": 995,
+   "note": "personal 7,794/9 = 866 + books/supplies 1,161/9 = 129"
+  }
+ },
+ "official_total": "[No Boston Dynamics figure of its own; MIT used as reference] MIT estimates living costs (excluding tuition) at 36,729 dollars/9 months ≈ 4,081/month excluding insurance (accommodation 17,100+food 7,830+books 1,161+personal 7,794+transport 2,844); insurance 5,148/year; academic year 2026-27",
+ "official": false,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "This is an employer paying a salary: salary tax is not estimated, so salary_deduction_pct is set to null (no official page gives a worked example)"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "MIT SFS: Graduate cost of attendance 2026-27",
+   "url": "https://sfs.mit.edu/graduate-students/guide/grad-cost-of-attendance"
+  },
+  {
+   "title": "UCLA Finance: Scholarships and fellowships paid to nonresident aliens",
+   "url": "https://finance.ucla.edu/tax-records/tax-services/scholarships-fellowships-nonresident-aliens"
+  },
+  {
+   "title": "IRS: Withholding federal income tax on scholarships, fellowships and grants paid to nonresident aliens",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/withholding-federal-income-tax-on-scholarships-fellowships-and-grants-paid-to-nonresident-aliens"
+  }
+ ],
+ "unverified": [
+  "MIT's own tax/withholding page not found (the UCLA and IRS pages are used as the general rule)",
+  "F-1 visa fees/housing deposits were not searched",
+  "Boston Dynamics has no cost-of-living page, so MIT (Cambridge) figures are used as a proxy for the Boston area; rent in Waltham may differ slightly; this is a student budget, not for a full-time employee",
+  "Salary tax is not estimated (salary_deduction_pct = null)"
+ ],
+ "checked": "2026-11-24"
+}

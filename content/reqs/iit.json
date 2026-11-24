@@ -1,0 +1,131 @@
+{
+  "inst": "iit",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "IIT ไม่มอบปริญญาเอกเอง นักศึกษาลงทะเบียนที่มหาวิทยาลัยพันธมิตรแล้วทำวิจัยในกลุ่มของ IIT ที่ Genoa. เส้นทางที่เกี่ยวกับ robotics ในประกาศของ University of Genoa (รอบ 42nd cycle, ประกาศ DR 5015 ลงวันที่ 12.11.2026): (1) Bioengineering and Robotics (ร่วมกับ IIT, หลักสูตรสามปี, สอนเป็นภาษาอังกฤษ); (2) Robotics and Intelligent Machines (DRIM) — ปริญญาเอก 'interesse nazionale' ร่วมหลายมหาวิทยาลัยและ IIT, AI4I Foundation, มีหลักสูตร Healthcare and wellness of persons และ Hostile and unstructured environments; มีธีม 'Intelligent and safe robotic systems for humanoid and legged robots' (AI4I Foundation, รอบ Dec 2026). The Open University ผ่าน ARC@IIT ระบุว่าตอนนี้ไม่มีตำแหน่ง",
+      "language": [
+        "ประกาศ UniGe: สำหรับการคัดเลือกด้วยคุณวุฒิ/ผลงาน ผู้สมัครต้องมี 'adequate knowledge of English'; ไม่ระบุคะแนน IELTS/TOEFL ขั้นต่ำ",
+        "การสัมภาษณ์: ผู้สมัครต้องแจ้งภาษาต่างประเทศที่จะสอบ (ภาคผนวกของ BIOROB และ DRIM ระบุ English); แต่ข้อ 3.2(g) ของประกาศระบุว่าผู้สมัครต่างชาติในการคัดเลือกแบบมีสัมภาษณ์ต้องมี 'adequate knowledge of Italian' — ไม่ชัดว่าบังคับเกณฑ์ใด ให้ยืนยันกับ phd_drim@unige.it"
+      ],
+      "academic": [
+        "ปริญญาโท (specialist/II level หรือเทียบเท่าต่างประเทศ) ไม่จำกัดอายุหรือสัญชาติ; ผู้ที่จบหลังหมดเขตสมัครรับเข้าแบบมีเงื่อนไข ถ้าได้ปริญญาก่อนวันลงทะเบียน (รอบ Dec 2026)",
+        "ต้องส่งรายการวิชาทั้งหมดของปริญญาตรีและโทพร้อมเกรดเฉลี่ย; ไม่มี GPA ขั้นต่ำในหน้าที่อ่าน",
+        "ปริญญานอก EU: ต้องมีคำแปลรับรองโดยสถานทูต/กงสุลอิตาลีและ Declaration of Value (ส่งภายในกำหนดลงทะเบียนได้หากสถานทูตยังไม่ออกเอกสารทันเวลา)"
+      ],
+      "special": [
+        "ต้องส่ง research project/motivation letter ตาม template (สูงสุด 10 หน้า ตามประกาศทั่วไป) ที่เกี่ยวกับธีมที่เลือก; DRIM ให้เลือกได้ไม่เกิน 3 ธีม",
+        "การคัดเลือก DRIM: ขั้นที่ 1 ประเมินคุณวุฒิ (เต็ม 60 ต้อง >=40) ขั้นที่ 2 สัมภาษณ์ปากเปล่า (เต็ม 60 ต้อง >=40) จัดอันดับแยกตามธีม; สัมภาษณ์ 19-22 ม.ค. 2027 ผ่านวิดีโอ",
+        "ไม่ต้องได้รับการตอบรับจากอาจารย์ก่อนสมัครตามประกาศ แต่ผู้สมัครแนะนำให้ติดต่อผู้ดูแลธีม; หน้า DLS ให้ส่ง CV ไปหา PI สำหรับ internship/thesis",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ (ผลงานเป็นส่วนหนึ่งของ qualifications ที่ให้คะแนน)",
+        "ผู้ได้ทุนต้องไม่รับทุนวิจัยอื่นพร้อมกัน ยกเว้นทุนที่เสริมการไปต่างประเทศ"
+      ],
+      "docs": [
+        "เอกสารยืนยันตัวตน (หนังสือเดินทางสำหรับผู้ไม่ใช่ EU); CV (curriculum vitae et studiorum)",
+        "Research project / motivation letter (ใช้ template ของหลักสูตร); รายการวิชา เกรด และคำอธิบายวิทยานิพนธ์ปริญญาโท",
+        "จดหมายรับรอง 1-3 ฉบับจากอาจารย์หรือผู้เชี่ยวชาญ ส่งตรงโดยผู้รับรองก่อนเส้นตาย",
+        "ปริญญานอก EU: แปลรับรอง + Declaration of Value; ลงทะเบียน UniGePass ก่อนสมัคร; ผู้ต้องการวีซ่านักศึกษาต้อง pre-enrol ผ่าน Universitaly",
+        "ไฟล์ทั้งหมดเป็น PDF ภาษาอิตาลีหรืออังกฤษ"
+      ],
+      "deadlines": [
+        {
+          "label": "University of Genoa PhD 42nd cycle (ประกาศ DR 5015, ปี 2026/2027)",
+          "date": "2026-12-17",
+          "note": "12:00 น. CET; สัมภาษณ์ DRIM 19-22 ม.ค. 2027; ประกาศผลสุดท้ายก่อน 15 ก.พ. 2027; ลงทะเบียน 16-25 ก.พ. 2027"
+        },
+        {
+          "label": "University of Genoa PhD รอบแรก 42nd cycle (DR 2458)",
+          "date": "2026-07-09",
+          "note": "ปิดแล้ว (12:00 CEST)"
+        }
+      ],
+      "fees": "ผู้เรียนทุกคนต้องจ่ายอากรแสตมป์ 16 ยูโร และ regional right-to-education tax (ไม่ระบุจำนวนบนประกาศที่อ่าน); ไม่พบค่าสมัครบนหน้าที่อ่าน; ผู้ได้ทุนมีรายได้ตามสัญญาทุน (ดู scholarships)",
+      "how": "ลงทะเบียน UniGePass → เลือกหลักสูตร (Bioengineering and Robotics หรือ Robotics and Intelligent Machines) และธีมวิจัย (IIT/AI4I) → ส่งใบสมัครออนไลน์พร้อมไฟล์ PDF และให้ผู้รับรองส่งจดหมาย → สัมภาษณ์ → ถ้าได้ทุนจึงลงทะเบียนและยื่นเอกสารปริญญาที่แปลแล้ว. ผู้ประสานงานของ DRIM: phd_drim@unige.it; ผู้ประสานทั่วไป: dottorato@segreterie.unige.it",
+      "src": [
+        {
+          "title": "UniGe PhD programmes (2026/27)",
+          "url": "https://unige.it/en/students/phd-programmes"
+        },
+        {
+          "title": "UniGe call 42nd cycle (DR 5015)",
+          "url": "https://unige.it/sites/unige.it/files/2026-11/Notice%20of%20competition.pdf"
+        },
+        {
+          "title": "UniGe Annex A (Dec 2026)",
+          "url": "https://unige.it/sites/unige.it/files/2026-11/Annex%20A_0.pdf"
+        },
+        {
+          "title": "DRIM admission",
+          "url": "https://drim.i-rim.it/en/admission/"
+        },
+        {
+          "title": "IIT PhD page",
+          "url": "https://www.iit.it/phd"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Internship / master's thesis ที่ DLS lab (Dynamic Legged Systems) ของ IIT; IIT มีลิงก์ Erasmus+ บนหน้า PhD แต่ไม่ได้อ่านรายละเอียด",
+      "language": [
+        "ไม่ระบุคะแนนภาษา; สื่อสารเป็นภาษาอังกฤษ (เว็บเป็นอังกฤษ)"
+      ],
+      "academic": [
+        "นักศึกษาปริญญาโท หรือผู้จบ MSc ใหม่ (ตามหน้า DLS Openings)"
+      ],
+      "special": [
+        "ปัจจุบันไม่มีโปรเจกต์กำหนดไว้; สมัครแบบ spontaneous ด้วย CV ไปที่ claudio.semini@iit.it",
+        "หน้าเว็บไม่ระบุค่าตอบแทน ระยะเวลา หรือเงื่อนไขวีซ่า"
+      ],
+      "docs": [
+        "CV (ตามหน้า DLS ไม่ระบุเอกสารอื่น)"
+      ],
+      "deadlines": [],
+      "fees": "ไม่ระบุ",
+      "how": "ส่งอีเมลพร้อม CV หา PI ของ DLS โดยตรงเพื่อถามโปรเจกต์ internship/thesis; แล็บแจ้งว่ารับนักศึกษาตลอดปี",
+      "src": [
+        {
+          "title": "DLS openings",
+          "url": "https://dls.iit.it/openings"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "University of Genoa PhD grant funded by IIT (Bioengineering and Robotics — Bionanotechnology)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "19,500 ยูโร/ปี gross (รวมประกันสังคมส่วนที่ผู้รับต้องจ่าย)",
+      "covers": "ทุนจ่ายรายเดือนแบบหลังสิ้นเดือน ต่ออายุทุกปีตามผลประเมิน (3 ปี); เพิ่มได้สูงสุด 50% สูงสุด 12 เดือนหากไปวิจัยต่างประเทศ; งบวิจัย 10% ของทุน",
+      "eligibility": "ปริญญาโทหรือเทียบเท่า ไม่จำกัดอายุ/สัญชาติ; คัดเลือกด้วยคุณวุฒิ/ผลงาน (ไม่ใช่ธีม legged — เป็นหัวข้อ Bionanotechnology แสดงเป็นตัวอย่างอัตราทุน IIT)",
+      "special": "ห้ามรับทุนวิจัยอื่นพร้อมกัน; ได้ทุนครั้งเดียว",
+      "deadline": "2026-12-17",
+      "deadline_note": "รอบ 42nd cycle (Dec 2026)",
+      "url": "https://unige.it/sites/unige.it/files/2026-11/Annex%20A_0.pdf"
+    },
+    {
+      "name": "Robotics and Intelligent Machines (DRIM) PhD grants — IIT / AI4I Foundation topics",
+      "levels": [
+        "phd"
+      ],
+      "amount": "19,500 ยูโร/ปี gross สำหรับธีมที่ IIT/AI4I ให้ทุน (Healthcare and wellness: 5 ทุน; Hostile and unstructured environments: 7 ทุน บางธีม 18,500); งบส่วนตัว 3,300 ยูโร/ปี สำหรับเดินทาง/วิจัย",
+      "covers": "ทุนสามปี ต่ออายุรายปี; ธีม 'Intelligent and safe robotic systems for humanoid and legged robots' (AI4I Foundation) อยู่ในหลักสูตร Healthcare and wellness of persons",
+      "eligibility": "ปริญญาโทหรือเทียบเท่า; จัดอันดับแยกตามธีม ผ่านคะแนนขั้นต่ำ 40/60 ทั้งสองขั้น",
+      "special": "ห้ามรับทุนวิจัยอื่นพร้อมกัน; ต้องปริญญานอก EU แปลรับรอง + Declaration of Value; ที่นั่งสงวนสำหรับผู้ไม่ใช่ EU ที่อยู่ต่างประเทศมีในบางหลักสูตรตามหน้า UniGe (จำนวนต่อหลักสูตรอยู่ใน Annex A ซึ่งไม่ได้นับ)",
+      "deadline": "2026-12-17",
+      "deadline_note": "รอบ 42nd cycle (Dec 2026); สัมภาษณ์ 19-22 ม.ค. 2027",
+      "url": "https://drim.i-rim.it/en/admission/"
+    }
+  ],
+  "unverified": [
+    "หน้า 'A PhD at IIT' ของ IIT เอง (ค่าตอบแทนและเงื่อนไขของ fellowship ที่ IIT จ่ายเองผ่านมหาวิทยาลัยหุ้นส่วนอื่น) — ไม่พบ; หน้า iit.it/phd ให้เฉพาะภาพรวม",
+    "รอบเข้า 2029 ยังไม่ประกาศ; เทียบรอบก่อนหน้า: รอบแรกปิด 9 ก.ค. 2026 และรอบสอง 17 ธ.ค. 2026 ในปีการศึกษา 2026/27; DLS บอกว่ามักประกาศตำแหน่งราวพฤษภาคม-มิถุนายน",
+    "ที่นั่งสงวนสำหรับผู้ไม่ใช่ EU ใน Bioengineering and Robotics / DRIM — ไม่ได้ตรวจนับจาก Annex A",
+    "ค่าสมัครและ regional tax: ไม่พบจำนวนเงิน",
+    "ระดับ postdoc/research fellow/job ของ IIT: หน้า careers เปิดไม่ได้ (404) จึงไม่ได้ยืนยันกระบวนการและเงินเดือน",
+    "ระดับ ms และ ug: IIT ไม่มอบปริญญา; ไม่พบเส้นทางทางการ",
+    "เว็บ AMI (ami.iit.it) เปิดไม่ได้ จึงไม่ทราบเงื่อนไขการรับสมัครของกลุ่ม iCub/ergoCub",
+    "ประกาศ DR 5015 ข้อ 11 ระบุวันเริ่มหลักสูตร 'formally begin on 1st march 2026' ซึ่งน่าจะพิมพ์ผิด (ตารางเวลาลงทะเบียนคือ ก.พ. 2027) — ไม่ได้ใช้"
+  ]
+}

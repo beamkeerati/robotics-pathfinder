@@ -1,0 +1,47 @@
+{
+  "inst": "berkeley",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ms",
+      "what": "ME graduate admissions (หน้า application tips ของภาค ME, ไม่แยกว่าเป็นระดับ MS หรือ PhD): ผู้สมัครเทียบกับตำแหน่งรับ ฤดู Fall 2025",
+      "value": "ผู้สมัครประมาณ 1,000 คน ต่อตำแหน่งรับประมาณ 150 (ต่อปีมีใบสมัครราว 1,000 ใบ)",
+      "year": "2025",
+      "official": true,
+      "note": "หน้าไม่ระบุว่าครอบคลุมระดับใดและสัญชาติใด จึงอย่าใช้เป็นอัตรา PhD; ผู้ที่ได้รับเข้าส่วนใหญ่ GPA เกิน 3.7 และ GRE quant เกิน 90%",
+      "src": {"title": "ME — Application tips", "url": "https://me.berkeley.edu/graduate/admissions/application-tips/"}
+    },
+    {
+      "level": "phd",
+      "what": "Hybrid Robotics Lab: เป้าหมายการรับ PhD ใหม่ต่อปี",
+      "value": "อย่างน้อย 1 คนต่อปี (ขึ้นกับทุน/grant)",
+      "year": "2026",
+      "official": true,
+      "note": "เป็นเป้าหมายที่แล็บระบุ ไม่ใช่สถิติ; แล็บมี PhD 8 คนในปัจจุบัน",
+      "src": {"title": "Hybrid Robotics — Join Us", "url": "https://hybrid-robotics.berkeley.edu/join-us/"}
+    },
+    {
+      "level": "ms",
+      "what": "EECS MS-only: ขนาดกลุ่มที่รับต่อรอบ",
+      "value": "ปกติน้อยกว่า 10 คน",
+      "year": "2026",
+      "official": true,
+      "note": "ส่วนใหญ่เป็นนักศึกษา PhD ของ Berkeley ที่เพิ่มปริญญา",
+      "src": {"title": "EECS — Graduate admissions", "url": "https://eecs.berkeley.edu/academics/graduate/admissions/"}
+    }
+  ],
+  "signals": [
+    "Hybrid Robotics: 'ไม่ต้องอีเมลถามเรื่องตำแหน่ง ทุน หรือนัดพบ' และการรับขึ้นกับทุน/grant — แสดงว่ามีผู้สนใจมากและรับน้อย",
+    "ME ระบุว่าได้รับอีเมลถามจำนวนมากใกล้เส้นตายและตอบช้า",
+    "EECS ไม่รับ GRE และไม่ต้องติดต่ออาจารย์ก่อน — ตัดสินจากผลงาน จดหมาย และ SOP",
+    "BAIR REU ใช้ได้เฉพาะพลเมือง/ผู้อยู่ถาวรสหรัฐ; ทุนใหญ่ของ EECS เกือบทั้งหมด (NSF, NDSEG, Hertz) จำกัดพลเมือง/PR",
+    "VSR ที่ EECS ต้องได้รับเชิญจากอาจารย์"
+  ],
+  "read": "ข้อเสนอแนะของผู้ประเมิน (ไม่ใช่ข้อเท็จจริง): Hybrid Robotics ตรงสาขาของ Beam ที่สุดในสามแห่ง แต่แล็บเล็ก (PhD 8 คน) และรับปีละอย่างน้อย 1 คน ตามทุน จึงแข่งขันสูง; ต้องมีผลงานตีพิมพ์ legged RL/MPC แข็งก่อนสมัครปลายปี 2028 และควรยื่นหลายภาค/แล็บ. alumni ของแล็บไปอุตสาหกรรมและเป็นอาจารย์ได้ดี (Tesla, Agility, UCLA, CUHK) ซึ่งเป็นสัญญาณดี",
+  "unverified": [
+    "อัตรารับ PhD ของ ME และ EECS รายสาขา (EECS ไม่ประกาศ)",
+    "จำนวนผู้สมัครนานาชาติและสัดส่วนที่ได้ทุน",
+    "จำนวนผู้สมัคร/รับ VSR และ postdoc",
+    "ตัวเลข ug และ job"
+  ]
+}

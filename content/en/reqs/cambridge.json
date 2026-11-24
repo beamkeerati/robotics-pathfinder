@@ -1,0 +1,116 @@
+{
+  "inst": "cambridge",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "PhD in Engineering (Department of Engineering; Information Engineering Division: Control Group, Machine Intelligence Lab, BIRL) and PhD in Computer Science and Technology (Prorok Lab), taught in English, 3–4 years full-time; thesis of 60,000 words, first-year report of 15,000 words",
+      "language": ["IELTS Academic 7.0 overall; Listening 7.0, Writing 7.0, Speaking 7.0, Reading 6.5 (PhD Engineering course page)", "TOEFL iBT, C1 Advanced and C2 Proficiency are also accepted (equivalent scores are on the course page, not pulled here)", "Results must be no more than 2 years old before the course starts; scores from different tests cannot be combined", "The certificate may be sent after receiving an offer (according to the English language page)"],
+      "academic": ["A 2:1 (UK) or equivalent is required; a master's is not mandatory (the course page says 'a Master's isn't required') and those who took a taught master's at Cambridge need ≥70%", "Most applicants have a background in engineering, natural sciences, CS or mathematics"],
+      "special": ["You must name at least 1 Cambridge supervisor — 'applications which do not list a Cambridge supervisor will not be considered'; emailing first is advised (you can still apply if they do not reply)", "You should prepare a project proposal; uploading a research proposal with the application is optional", "ATAS: needed only when you have an offer and you must not apply before getting an offer; the offer letter carries a CAH3 code (PhD Engineering course page)", "Official pages do not require publications", "Funding must be fully in place before starting (self-funded students must sign a declaration)"],
+      "docs": ["2 academic referees (the application is incomplete until the references are sent)", "Transcripts for every degree", "CV", "Reasons for applying, up to 2,500 characters", "Language results (if required and already held)", "Gates Cambridge: an additional personal reference and statement"],
+      "deadlines": [
+        {"label": "Michaelmas entry Oct 2027 (PhD Engineering)", "date": "2027-05-13", "note": "Applications open 9 Sep 2026"},
+        {"label": "Lent entry Jan 2028 (PhD Engineering)", "date": "2027-07-29", "note": "The course may close early"},
+        {"label": "Gates Cambridge round 2 (non-US) and Cambridge Trust – 2027/28", "date": "2026-12-08", "note": "According to Division F; Gates says it closes by course on 8 Dec 2026 or 6 Jan 2027; the PhD Engineering course page labels the dates 8 Dec and 14 Oct in a swapped way, check with the department"},
+        {"label": "Gates Cambridge US round only (reference)", "date": "2026-10-14", "note": "Not relevant to Thai applicants"}
+      ],
+      "fees": "No Overseas tuition figure found from official pages (the Fees field on the course page shows 'Loading'); Thai applicants have Overseas status; the University Composition Fee must be paid for at least 9 terms (3 years) through the College + living costs. No application fee found",
+      "how": "Find a supervisor in the department (a list of ~32 taking students for 2027-28 in Division F) and email first → apply through the Applicant Portal (course code EGEGPDPEG), stating that you are seeking funding (Gates/Cambridge Trust) before the funding deadline → considered on a rolling basis, delayed during Dec–Feb → apply for ATAS only after you get an offer.",
+      "src": [
+        {"title": "PhD in Engineering – Requirements (Course directory)", "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegpdpeg/requirements"},
+        {"title": "PhD in Engineering – deadlines/overview", "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegpdpeg"},
+        {"title": "Dept of Engineering – applying for research courses", "url": "https://www.eng.cam.ac.uk/postgraduates/applying-postgraduate-study/applying-research-courses"},
+        {"title": "Division F graduate studies", "url": "https://divf.eng.cam.ac.uk/graduate-studies/"},
+        {"title": "Tuition fees", "url": "https://www.postgraduate.study.cam.ac.uk/finance/fees"}
+      ]
+    },
+    "ms": {
+      "programmes": "MPhil in Engineering (research MPhil, 1 year, supervisor required) and MPhil in Machine Learning and Machine Intelligence (MLMI, Division F) and MPhil Advanced Computer Science (Prorok teaches 'Computing for Collective Intelligence') — in English; the MLMI/ACS pages were not read in detail",
+      "language": ["Same level as the PhD Engineering, IELTS 7.0 (L/W/S 7.0, R 6.5) for the PhD; for the MPhil not confirmed"],
+      "academic": ["The MPhil Engineering criteria were not read"],
+      "special": ["The official page says 'unlikely to be accepted unless provisionally found a supervisor' because many supervisors do not take MPhil students"],
+      "docs": ["Same set as the PhD: 2 referees, transcripts, CV, reasons for applying ≤2,500 characters"],
+      "deadlines": [{"label": "MPhil Engineering entry Oct 2027", "date": "2027-05-13", "note": "Same date as the PhD; for the 2027/28 scholarship deadlines see the PhD row"}],
+      "fees": "No figure found from official pages",
+      "how": "Contact a supervisor first → apply through the Applicant Portal (EGEGMPMEG)",
+      "src": [{"title": "Dept of Engineering – applying for research courses", "url": "https://www.eng.cam.ac.uk/postgraduates/applying-postgraduate-study/applying-research-courses"}, {"title": "MPhil Engineering – course directory", "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpmeg"}]
+    },
+    "intern": {
+      "programmes": "BIRL (Iida) takes 'research projects' for undergraduate/postgraduate students and academic visitors according to the contact page; no summer research internship programme for international students from the Department of Engineering was found",
+      "language": ["Not stated"],
+      "academic": ["Not stated"],
+      "special": ["There is no official procedure: email fi224@cam.ac.uk / birl-admin@eng.cam.ac.uk stating your interests, home institution and dates"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "No information found",
+      "how": "Email the lab directly; visitors must report to the Baker Building before entering the Inglis building",
+      "src": [{"title": "BIRL contact", "url": "https://birlab.org/contact"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Gates Cambridge Scholarship",
+      "levels": ["phd"],
+      "amount": "Amount not read",
+      "covers": "Details not read on the pages that could be loaded",
+      "eligibility": "Non-UK nationals; applying for a full-time PhD (or part-time in a pilot), MLitt, or certain one-year courses; current Cambridge students can apply for a new course",
+      "special": "You must apply for the course and fill in the scholarship section in the same application; an additional personal reference/statement must be sent; results announced 8 Mar 2027, panel 22–23 Mar 2027 (round 2)",
+      "deadline": "2026-12-08",
+      "deadline_note": "Round 2 (non-US) for 2027/28 entry: usually 8 Dec 2026 or 6 Jan 2027 depending on the course (PhD Engineering = 8 Dec according to Division F)",
+      "url": "http://www.gatescambridge.org/apply/timeline/"
+    },
+    {
+      "name": "Cambridge Trust scholarships (including partner scholarships)",
+      "levels": ["ms", "phd"],
+      "amount": "List not read (the find-a-scholarship page uses JavaScript and could not be loaded)",
+      "covers": "full-cost and part-cost scholarships",
+      "eligibility": "Open to both Home and Overseas fee-paying students; a conditional offer is required; based on excellence and financial need (some are merit-only); you cannot get a scholarship for a degree at the same or a lower level than one you already hold; the system has a Thailand filter",
+      "special": "'Funding is highly competitive'; results announced Feb–Jul; no news by the end of July = unsuccessful",
+      "deadline": "2026-12-08",
+      "deadline_note": "According to the course's funding deadline (Division F gives Gates International and Cambridge Trusts as 8 Dec 2026); check on the course page",
+      "url": "https://www.cambridgetrust.org/postgraduate-applicants/"
+    },
+    {
+      "name": "EPSRC Doctoral Landscape Awards / DTP (Engineering)",
+      "levels": ["phd"],
+      "amount": "UKRI minimum stipend (figure not stated) + home fees + training contribution",
+      "covers": "3.5 years",
+      "eligibility": "Mostly Home; a limited number for international students, and in some rounds they do not cover full tuition, but the scholarship page says a bursary covers the Home–Overseas difference for those entitled; takes up to ~10 per year",
+      "special": "Announced award by award throughout the year (mostly Oct–Mar); applicants before early Apr 2027 may be considered",
+      "deadline": "",
+      "deadline_note": "Deadline per award",
+      "url": "https://www.eng.cam.ac.uk/postgraduates/funding-opportunities-applicants"
+    },
+    {
+      "name": "EPSRC CDTs (at Cambridge)",
+      "levels": ["phd"],
+      "amount": "According to EPSRC rules",
+      "covers": "4 years (MRes + PhD)",
+      "eligibility": "Very few places for international students, which may not cover full tuition; there is no robotics CDT in the Department of Engineering's list",
+      "special": "Applicants are considered automatically",
+      "deadline": "",
+      "deadline_note": "Not stated",
+      "url": "https://www.eng.cam.ac.uk/postgraduates/postgraduate-courses/centres-doctoral-training-cdts"
+    },
+    {
+      "name": "WD Armstrong Studentship",
+      "levels": ["phd"],
+      "amount": "Not stated",
+      "covers": "3 years",
+      "eligibility": "Usually open to home, EU and overseas",
+      "special": "Contact a supervisor first, then apply for the PhD through the Applicant Portal",
+      "deadline": "",
+      "deadline_note": "Not stated",
+      "url": "https://www.eng.cam.ac.uk/postgraduates/funding-opportunities-applicants"
+    }
+  ],
+  "unverified": [
+    "Overseas tuition for the PhD Engineering and College fee (the Fees field would not load)",
+    "Amount/coverage of Gates Cambridge and the list of Cambridge Trust awards open to Thai applicants",
+    "Application fee",
+    "Criteria for MPhil Engineering/MLMI/ACS, postdoc, job",
+    "Summer research internship programme for international students: not found",
+    "The PhD Engineering course page labels funding dates inconsistently with Gates/Division F (14 Oct vs 8 Dec), so confirm with the department",
+    "2027 ATAS: only a statement from the PhD Engineering course page"
+  ]
+}

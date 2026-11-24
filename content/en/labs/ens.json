@@ -1,0 +1,39 @@
+{
+  "inst": "ens",
+  "directory": {"title": "Département d'informatique de l'ENS – Laboratory (list of teams)", "url": "https://www.di.ens.fr/laboratory"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "willow",
+      "name": "WILLOW (Inria / ENS-PSL / CNRS)",
+      "pi": "Justin Carpentier",
+      "dept": "Département d'informatique de l'ENS (joint Inria Paris team)",
+      "url": "https://www.di.ens.fr/willow/",
+      "fields": ["rl", "control", "perception", "manipulation", "other"],
+      "fit": "medium",
+      "focus": "Joint Inria Paris–ENS–CNRS team working on computer vision, machine learning, robotics, optimization and control; three main axes: visual recognition/reconstruction, image restoration and 'learning embodied representations for robotics' (robotics work began in 2019; Jean Ponce founded the team in 2007). The website gives no details on legged locomotion or any specific robot",
+      "members": "faculty/researcher 4 · postdoc 8 · engineer 8 · PhD 15 · intern 3 · visitor 3 · staff 2 · total 43 (counted from the Team page)",
+      "members_n": 43,
+      "intl": "Website is in English; 3 visitors whose affiliation is not stated on the page",
+      "alumni": "The Team page lists 112 alumni (former members 97 · visitors 15); organisations that appear include Meta, Google/DeepMind, NYU, CNRS, Carnegie Mellon, Apple, École des Ponts ParisTech (not counted per organisation); robotics alumni include Stéphane Caron (CNRS) and Elliot Chane-Sane (LAAS-CNRS)",
+      "join": "The team page says it is looking for postdocs and engineers for robotics problems, via the team's form; no information on MS/PhD/internship on the pages that could be read — a PhD must go through the PSL doctoral school and contact an advisor",
+      "levels": ["phd", "postdoc"],
+      "recent": ["Not found on the web (the Publications page is pulled automatically from HAL and the list could not be opened)"],
+      "src": [
+        {"title": "WILLOW home", "url": "https://www.di.ens.fr/willow/"},
+        {"title": "WILLOW team page", "url": "https://www.di.ens.fr/willow/team/"},
+        {"title": "DI ENS laboratory (teams list)", "url": "https://www.di.ens.fr/laboratory"},
+        {"title": "DI ENS directory", "url": "https://www.di.ens.fr/directory"}
+      ],
+      "unverified": ["Specific legged/humanoid/MPC research (the website does not state it)", "Latest papers", "Channels for taking interns/MS/PhD", "Number of alumni per company"]
+    }
+  ],
+  "funding": [
+    "ENS-PSL International Selection (DENS + Master scholarship, Sciences including Computing science): €1,000 per month for 36 months, paid only into a French bank account, not paid during a gap year/semester (official ENS-PSL FAQ); it is a scholarship, not a salary; no official English/French test result is required for Sciences",
+    "PhD: no figure found for the ENS-PSL contrat doctoral in informatique on official pages that could be opened (only the national minimum rate from search results, unconfirmed)"
+  ],
+  "funding_src": [
+    {"title": "ENS-PSL FAQ about International Selection", "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection/faq-about-international-selection"}
+  ],
+  "notes": "ENS has no pure robotics lab — robotics work is at WILLOW (a joint Inria team); the other DI teams (Sierra, Argo, Data, Parkas) do learning/optimization/programming languages and do not state a robotics focus, so they are not included; International Selection is a route into ENS at M1 level via the OnePSL30 platform (visa through Campus France), not a direct route into a lab; this year's schedule was not checked"
+}

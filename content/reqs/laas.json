@@ -1,0 +1,86 @@
+{
+  "inst": "laas",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "ปริญญาเอกสาย systems / robotics ที่ LAAS-CNRS ตูลูส ลงทะเบียนผ่านโรงเรียนปริญญาเอก EDSYS (ED 309: automatics, computer science, robotics, embedded systems) ปริญญาออกโดยมหาวิทยาลัยในตูลูสที่ร่วมรับรอง (UT-UT2, UT-INP, UT-INSA, UT-ISAE, UT-ENAC) งานวิจัยและภาษาทำงานเป็นอังกฤษหรือฝรั่งเศสขึ้นกับโครงการ",
+      "language": ["หน้าที่อ่านได้ไม่ระบุคะแนนภาษาอังกฤษ/ฝรั่งเศสสำหรับ EDSYS (ดู unverified)"],
+      "academic": ["ต้องมีปริญญาโทหรือเทียบเท่าตามมาตรฐานของ doctoral school (รายละเอียดอยู่ที่ ADUM/EDSYS ไม่ได้อ่านได้)", "contrat doctoral: ต้องลงทะเบียนปีแรกของปริญญาเอก ไม่มีขีดจำกัดอายุ (ตามหน้า etudiant.gouv.fr)"],
+      "special": ["LAAS ประกาศ PhD เป็นรายหัวข้อ (project-funded) พร้อมวันเริ่มงาน; ผู้สมัครสมัครกับหัวข้อนั้นโดยตรง", "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์", "นักศึกษาต่างชาติ: หน้า contrat doctoral ไม่กำหนดสัญชาติ แต่ให้ตรวจกับสถาบัน/doctoral school", "CIFRE (PhD ในบริษัท + แล็บ) เปิดโดยไม่มีเงื่อนไขสัญชาติ", "ทีม Gepetto เน้น optimal control/MPC (Pinocchio, Crocoddyl) ตรงกับ legged locomotion"],
+      "docs": ["ไม่พบรายการเอกสารกลางบนหน้าที่อ่านได้; แต่ละประกาศระบุเอง (ประกาศที่เปิดอ่านได้หมดอายุแล้ว)"],
+      "deadlines": [],
+      "fees": "ผู้ได้ contrat doctoral เป็นลูกจ้างรับเงินเดือน: ขั้นต่ำแห่งชาติ 2,300 EUR ต่อเดือน (gross) ในปี 2026 (2,200 ในปี 2025) สัญญา 3 ปี ขยายได้ 1 ปีในกรณีพิเศษ; ค่าลงทะเบียน/ค่าเรียนที่ EDSYS ไม่พบบนหน้าที่อ่านได้",
+      "how": "หาประกาศ PhD บนหน้า job offers ของ LAAS (หรือพอร์ทัลงาน CNRS) แล้วติดต่อหัวหน้าทีม เช่น Nicolas Mansard ของ Gepetto เพื่อถามโครงการ จากนั้นสมัครตามประกาศ สถานะ PhD ลงทะเบียนผ่าน EDSYS; ประกาศเป็นรายปีและมักเริ่มกันยายน-พฤศจิกายน",
+      "src": [
+        {"title": "etudiant.gouv.fr: Le contrat doctoral", "url": "https://www.etudiant.gouv.fr/fr/contrats-doctoraux-financement-doctoral-523"},
+        {"title": "Université de Toulouse: EDSYS", "url": "https://www.utoulouse.fr/formation-doctorale/systemes"},
+        {"title": "LAAS job offers", "url": "https://www.laas.fr/en/offres/"}
+      ]
+    },
+    "intern": {
+      "programmes": "stage (research internship) ของนักศึกษาปริญญาโทที่ LAAS ประกาศเป็นรายหัวข้อบนหน้า job offers เช่น Gepetto 'Zero-order trajectory optimization', RIS 'Robust Motion Planning and Control for Aerial Robots', RAP 'Reinforcement Learning for Automated Vine Pruning'",
+      "language": ["ไม่ระบุในหน้าสรุปประกาศ"],
+      "academic": ["ไม่ระบุในหน้าสรุปประกาศ; โดยทั่วไป stage ต้องมีข้อตกลงกับมหาวิทยาลัยต้นสังกัด (convention) -- ยังไม่ได้ยืนยันจากหน้าทางการ"],
+      "special": ["หน้า LAAS ไม่อธิบายขั้นตอน internship สำหรับนักศึกษาต่างชาติ", "ประกาศที่เปิดอยู่ ณ 2026-11-24: RAP 2 รายการเริ่ม 01.03.27 และ 1 รายการเริ่ม 02.11.26"],
+      "docs": ["ไม่พบรายการเอกสารบนหน้าที่อ่านได้"],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูลค่าตอบแทน internship บนหน้าที่อ่านได้",
+      "how": "ดูหน้า job offers ของ LAAS เลือกประกาศ internship ที่ตรงทีม แล้วส่งใบสมัครตามประกาศ หรืออีเมลหัวหน้าทีม",
+      "src": [{"title": "LAAS job offers", "url": "https://www.laas.fr/en/offres/"}]
+    },
+    "postdoc": {
+      "programmes": "ตำแหน่ง postdoc ประกาศเป็นรายโครงการบนหน้า job offers ของ LAAS (เช่น 'Control-Aware Motion Planning' ของทีม RIS เริ่ม 01.11.24 ซึ่งผ่านแล้ว)",
+      "language": [],
+      "academic": ["ไม่ระบุบนหน้าสรุป"],
+      "special": ["ตำแหน่ง postdoc ด้านหุ่นยนต์ ณ 2026-11-24: ไม่พบรายการที่เปิดอยู่"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูลเงินเดือนบนหน้าที่อ่านได้",
+      "how": "ติดตามหน้า job offers ของ LAAS และติดต่อหัวหน้าทีมโดยตรง",
+      "src": [{"title": "LAAS job offers", "url": "https://www.laas.fr/en/offres/"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Contrat doctoral (French doctoral contract)",
+      "levels": ["phd"],
+      "amount": "ขั้นต่ำ 2,300 EUR ต่อเดือน (gross) ปี 2026; 2,200 ในปี 2025",
+      "covers": "เงินเดือนลูกจ้างภาครัฐ 3 ปี (ขยายได้ 1 ปีกรณีพิเศษ); นายจ้างคือสถาบันอุดมศึกษา/องค์กรวิจัย เช่น CNRS; มีส่วนเพิ่มหากทำงานนอกเหนือจากวิจัย",
+      "eligibility": "นักศึกษาปริญญาเอกปีแรก ไม่จำกัดอายุ หน้าทางการไม่ระบุเงื่อนไขสัญชาติ",
+      "special": "ตรวจเงื่อนไขกับสถาบัน/doctoral school; อนุมัติระดับสถาบัน; LAAS ประกาศเป็นรายหัวข้อ",
+      "deadline": "",
+      "deadline_note": "ไม่มีวันปิดกลาง ขึ้นกับประกาศแต่ละหัวข้อ",
+      "url": "https://www.etudiant.gouv.fr/fr/contrats-doctoraux-financement-doctoral-523"
+    },
+    {
+      "name": "CIFRE (Conventions industrielles de formation par la recherche)",
+      "levels": ["phd"],
+      "amount": "ไม่ระบุบนหน้าที่อ่านได้ในรอบนี้",
+      "covers": "PhD ที่ทำร่วมระหว่างบริษัทและห้องวิจัย (เช่น LAAS) ตามหน้า etudiant.gouv.fr",
+      "eligibility": "หน้าทางการระบุ 'ไม่มีเงื่อนไขสัญชาติ' ต้องมีบริษัทที่ทำสัญญา",
+      "special": "ต้องหาบริษัทและแล็บเอง สมัครผ่าน ANRT",
+      "deadline": "",
+      "deadline_note": "ยื่นตลอดปีผ่านบริษัท (ไม่ได้ยืนยันบนหน้าที่อ่านได้)",
+      "url": "https://www.etudiant.gouv.fr/fr/contrats-doctoraux-financement-doctoral-523"
+    },
+    {
+      "name": "ANITI scholarships / research internships",
+      "levels": ["intern", "phd"],
+      "amount": "ไม่ระบุ",
+      "covers": "หน้า ANITI มีส่วน Scholarships, Internships/Apprenticeships และข่าวทุน research internship M2 (โครงการ IA pour la santé)",
+      "eligibility": "ไม่ระบุบนหน้าแรก",
+      "special": "ไม่ยืนยันว่าเกี่ยวกับ LAAS หุ่นยนต์โดยตรง",
+      "deadline": "",
+      "deadline_note": "ดูหน้า ANITI",
+      "url": "https://aniti.univ-toulouse.fr/"
+    }
+  ],
+  "unverified": [
+    "คะแนนภาษา (IELTS/TOEFL/DELF) และเอกสารสมัครของ EDSYS - ไม่พบบนหน้าที่อ่านได้ (adum.fr/as/ed/edsys ไม่ได้เปิด)",
+    "เงินเดือน contrat doctoral ที่ CNRS ตามประกาศ LAAS ปี 2026 (ผลค้นหาชี้ 2,300 EUR gross แต่หน้าประกาศที่เปิดได้หมดอายุแล้ว) -- ใช้ตัวเลขขั้นต่ำแห่งชาติแทน",
+    "ขั้นตอน stage de master สำหรับนักศึกษาต่างชาติ (convention, วีซ่า, ค่าตอบแทน)",
+    "ระดับ ms ของตูลูส (Toulouse INP / UT3 / INSA) ไม่ได้อ่านหน้าทางการ จึงไม่ใส่",
+    "ข้อกำหนด CIFRE รายละเอียด (เงินเดือนขั้นต่ำ) - หน้า ANRT/กระทรวงเปิดไม่ได้ (404/403)",
+    "ทุน Eiffel และทุนอื่นของรัฐบาลฝรั่งเศสสำหรับชาวไทย ไม่ได้ตรวจ"
+  ]
+}

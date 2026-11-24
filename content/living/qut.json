@@ -1,0 +1,82 @@
+{
+ "inst": "qut",
+ "city": "Brisbane",
+ "currency": "AUD",
+ "monthly": {
+  "rent": {
+   "low": 650,
+   "high": 1300,
+   "note": "ห้องเช่าผ่านนายหน้า/จัดเอง 150–300/สัปดาห์ต่อคน (QUT) ×13/3; หอพักนักศึกษา 265–500/สัปดาห์"
+  },
+  "food": {
+   "low": 560,
+   "high": 1500,
+   "note": "QUT ประมาณ 560–1,500/เดือน นอกที่พักแบบมีอาหาร"
+  },
+  "transport": {
+   "low": 40,
+   "high": 150,
+   "note": "QUT สองหน้าให้ไม่ตรงกัน: 40–100/เดือน และ 100–150/เดือน"
+  },
+  "insurance": {
+   "low": 70,
+   "high": 70,
+   "note": "OSHC นักเรียนเดี่ยว 12 เดือน 838 ดอลลาร์ ÷ 12 = 70 (ราคา Allianz ที่ ANU แสดง ตั้งแต่ 1 ก.ค. 2026; ใช้เป็นตัวแทนประเทศ ราคาจริงแต่ละผู้ให้บริการต่างกัน) นับเฉพาะถ้าทุนไม่จ่ายให้"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "QUT ไม่แยกค่าโทรศัพท์ในผลที่อ่านได้"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "QUT ไม่แยก (หัวข้อ 500/สัปดาห์ รวมสาธารณูปโภค ค่าเรียน/ตำรา บันเทิง)"
+  }
+ },
+ "official_total": "QUT ประเมินว่าหลังตั้งหลักแล้วควรมีงบราว 500 ดอลลาร์ออสเตรเลีย/สัปดาห์ (≈2,167/เดือน) สำหรับค่าเช่า อาหาร เดินทาง ค่าสาธารณูปโภค ค่าเรียน บันเทิง และต้องมีประมาณ 2,500 เพื่อตั้งหลักช่วงสัปดาห์แรก; Home Affairs ขั้นต่ำเพื่อวีซ่า 29,710/ปี",
+ "official": true,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "ทุน RTP ที่ UTS: หน้าทางการของ UTS ระบุ living allowance 40,500 ดอลลาร์/ปี และเป็น tax-free; ไม่ใช่ว่าทุกมหาวิทยาลัยใช้ตัวเลขเดียวกัน และไม่ได้โหลดหน้าภาครัฐที่ยืนยันกฎภาษีโดยตรง. ไม่ประมาณภาษีเงินเดือน (salary_deduction_pct = null)"
+ },
+ "one_off": [
+  {
+   "label": "ค่าตั้งหลักช่วงสัปดาห์แรกในบริสเบน (QUT ประมาณ)",
+   "amount": 2500,
+   "currency": "AUD"
+  }
+ ],
+ "src": [
+  {
+   "title": "QUT: Living in Brisbane (AUD ~500/week budget) (อ่านผ่านสรุปผลค้นหา; โหลดตรงไม่ได้ HTTP 403)",
+   "url": "https://www.qut.edu.au/study/student-life/living-in-brisbane"
+  },
+  {
+   "title": "QUT International: Living in Brisbane (อ่านผ่านสรุปผลค้นหา)",
+   "url": "https://www.qut.edu.au/study/international/living-in-brisbane"
+  },
+  {
+   "title": "ANU: Overseas Student Health Cover - cost (Allianz, from 1 July 2026)",
+   "url": "https://www.anu.edu.au/students/program-administration/fees-payments/overseas-student-health-cover-duration-costs"
+  },
+  {
+   "title": "UTS: Australian Government Research Training Program Stipend (AUD 40,500 tax-free)",
+   "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/australian-government-research-training-program-stipend"
+  },
+  {
+   "title": "Home Affairs: Student visa (subclass 500) - 12-month living cost AUD 29,710 (อ่านผ่านสรุปผลค้นหา; โหลดหน้าตรงไม่ได้ HTTP 403)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+  }
+ ],
+ "unverified": [
+  "ค่าธรรมเนียมวีซ่านักเรียนเพิ่มจาก 2,000 เป็น 2,500 ดอลลาร์ ตั้งแต่ 1 ก.ค. 2026 ตามสรุปผลค้นหาจาก Study Australia (หน้าตรงโหลดไม่ได้ 404) จึงไม่ใส่ใน one_off",
+  "AUD 29,710 ของ Home Affairs คือ 'จำนวนเงินขั้นต่ำที่ต้องแสดงเพื่อขอวีซ่า' ไม่ใช่งบใช้จริง และอ่านผ่านสรุปผลค้นหา",
+  "OSHC: ไม่ทราบว่าทุนของมหาวิทยาลัยนี้จ่ายให้หรือไม่",
+  "ค่าเช่าและอื่น ๆ เป็นช่วงประมาณการของมหาวิทยาลัย (ไม่การันตี)",
+  "QUT ทุกหน้าโหลดตรงไม่ได้ ใช้สรุปผลค้นหา; ช่วงต่ำ-สูงจากหลายหน้าไม่ตรงกัน",
+  "ไม่ทราบวันที่ปรับปรุงหน้า"
+ ],
+ "checked": "2026-11-24"
+}

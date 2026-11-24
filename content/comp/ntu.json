@@ -1,0 +1,27 @@
+{
+  "inst": "ntu",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "Nanyang President's Graduate Scholarship (NPGS) เงื่อนไขการเข้าถึง (หน้าของ NIE)",
+      "value": "เฉพาะผู้ได้รับการเสนอชื่อ (nomination only) · ต้องจบ Honours (Highest Distinction) หรือเทียบเท่า · ทุน 1 ปี ต่อได้สูงสุด 4 ปี · ไม่ระบุจำนวนทุนและจำนวนผู้สมัคร",
+      "year": "AY2027-28",
+      "official": true,
+      "note": "ไม่ใช่สถิติผู้สมัคร แต่บอกว่าต้องมีผู้เสนอชื่อ",
+      "src": {
+        "title": "Nanyang President's Graduate Scholarship — NTU",
+        "url": "https://www.ntu.edu.sg/admissions/graduate/scholarships/npgs"
+      }
+    }
+  ],
+  "signals": [
+    "NPGS เรียกตัวเองว่า competitive and prestigious และสัมภาษณ์ผู้ที่ติดรอบสุดท้าย"
+  ],
+  "read": "ประเมินว่า NPGS แข่งขันสูงและต้องมีผู้เสนอชื่อ จึงควรมองเป็นทางเลือกเสริม ไม่ใช่ทางหลัก",
+  "unverified": [
+    "จำนวน NPGS ต่อปี (เว็บรวมทุนบอก 'ไม่เกิน 30' แต่ไม่ได้เปิดอ่านหน้านั้น)",
+    "จำนวนผู้สมัครและอัตรารับ PhD ของ NTU",
+    "สถิติ SINGA/AISG ที่ NTU"
+  ]
+}

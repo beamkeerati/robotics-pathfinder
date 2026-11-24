@@ -1,0 +1,87 @@
+{
+  "inst": "seoultech",
+  "directory": {"title": "SeoulTech Mechanical Engineering Program: laboratories list", "url": "https://mech.seoultech.ac.kr/en/research/labor"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "kim-jy",
+      "name": "Legged/humanoid robotics group of Prof. Jung-Yup Kim (ชื่อแล็บไม่พบบนเว็บ)",
+      "pi": "Jung-Yup Kim",
+      "dept": "School of Mechanical Systems Engineering / Intelligent Robotics Engineering (ภาควิชา Mechanical Design and Robot Engineering)",
+      "url": "https://pure.seoultech.ac.kr/en/persons/jung-yup-kim/",
+      "fields": ["legged", "humanoid", "rl", "control"],
+      "fit": "high",
+      "focus": "ผลงานล่าสุดเป็น bipedal robot STOB-v3 และ SUBO-2 ด้วย RL-based locomotion, quadruped ที่ใช้เท้า 3D-print TPMS ร่วมกับ deep RL (ประหยัดแบตเตอรี่ 1.4-6.2%), quadruped ใต้น้ำแบบเรเดียล และ hybrid locomotion; ประวัติเดิมคือ hydraulic biped humanoid และ Little Crabster (ตามรายการ publication)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบเว็บแล็บ; ภาควิชา Mechanical Design and Robot Engineering เปิดรับนักศึกษาต่างชาติ (ดูหมายเหตุ) ควรอีเมลอาจารย์ก่อนสมัคร — ที่อยู่อีเมลไม่ได้ตรวจจากหน้าเว็บ",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Development of Bipedal Robot STOB-v3 and Reinforcement Learning-Based Locomotion Control Considering a Single Rigid Body Model (IJPEM, 2026)",
+        "Reinforcement Learning Framework for Improving Real-World Performance of the Bipedal Robot SUBO-2 with Low-Backdrivability (IJPEM, 2026)",
+        "Energy-efficient Quadruped Robot Locomotion Via TPMS-Based Foot Design and Deep Reinforcement Learning (IJPEM-Green Technology, 2026, ร่วมกับ Keun Park)"
+      ],
+      "src": [
+        {"title": "SeoulTech Pure profile: Jung-Yup Kim", "url": "https://pure.seoultech.ac.kr/en/persons/jung-yup-kim/"},
+        {"title": "EurekAlert: TPMS feet for quadruped robots", "url": "https://www.eurekalert.org/news-releases/1138242"}
+      ],
+      "unverified": ["ชื่อแล็บและเว็บแล็บ", "จำนวนสมาชิก", "ศิษย์เก่า", "ช่องทางติดต่อ/ตำแหน่งว่าง", "ทุน RA"]
+    },
+    {
+      "id": "mrl",
+      "name": "Mobile Robotics Laboratory (MRL)",
+      "pi": "Seung Jae Lee",
+      "dept": "SeoulTech (department not stated on page)",
+      "url": "https://mrl.seoultech.ac.kr/subList/20000005429",
+      "fields": ["control", "planning", "slam", "aerial", "manipulation"],
+      "fit": "low",
+      "focus": "หุ่นยนต์เคลื่อนที่อัตโนมัติ: optimal / robust / adaptive control, กลไกหุ่นยนต์ใหม่, path planning, sensor fusion และ machine learning กับข้อมูลหุ่นยนต์; แพลตฟอร์มคือ flying robots และ wheeled robots",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ผู้สมัครบัณฑิตศึกษาอีเมลถึง Prof. Lee (seungjae_lee@seoultech.ac.kr) พร้อมประวัติการศึกษา เป้าหมายวิจัย และเหตุผลที่อยากเรียนต่อ; รับ undergraduate intern และ capstone ด้วย (หน้า To Prospective Students)",
+      "levels": ["intern", "ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "MRL prospective students", "url": "https://mrl.seoultech.ac.kr/subList/20000005429"},
+        {"title": "MRL About Us", "url": "https://mrl.seoultech.ac.kr/subList/20000005373"}
+      ],
+      "unverified": ["ภาควิชาของ PI", "จำนวนสมาชิก", "ศิษย์เก่า", "ผลงานล่าสุด"]
+    },
+    {
+      "id": "neuro-robotics",
+      "name": "Neuro Robotics Lab",
+      "pi": "Jinhyun Kim",
+      "dept": "Mechanical Engineering Program",
+      "url": "https://mech.seoultech.ac.kr/en/research/labor",
+      "fields": ["field", "control", "other"],
+      "fit": "low",
+      "focus": "หุ่นยนต์ใต้น้ำ (AUV, หุ่นยนต์ทำความสะอาดตัวเรือ) การระบุตำแหน่งใต้น้ำ และ robust position/velocity tracking control (ตามรายการแล็บของภาควิชา)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [{"title": "SeoulTech Mechanical Engineering: labs", "url": "https://mech.seoultech.ac.kr/en/research/labor"}],
+      "unverified": ["เว็บแล็บ", "สมาชิก", "ศิษย์เก่า", "วิธีสมัคร"]
+    }
+  ],
+  "funding": [
+    "GKS University Track: ตาม NIIED 2026 guideline SeoulTech อยู่ใน Type A และมีโควตา R&D program ภาควิชา Mechanical Design and Robot Engineering 3 ที่ (ภาควิชา Electrical and Information Engineering 16 ที่); สิทธิ์ GKS: ค่าเรียน (ค่าแรกเข้าให้มหาวิทยาลัยยกเว้น) ค่าเครื่องบิน ค่าฝึกภาษาเกาหลี เบี้ยเลี้ยงรายเดือน — หน้าทุนของ SeoulTech เองไม่ได้กล่าวถึงชื่อ GKS",
+    "International Graduate Student Scholarship (ผู้เข้าใหม่ทุกคน ภาคแรก): ลดค่าเรียน 50-100% เฉลี่ยประมาณ 75% ต่อภาควิชา; ภาคถัดไปลด 50-100% หาก GPA 3.5 ขึ้นไป ลงทะเบียน 6 หน่วยกิตขึ้นไป และไม่มีวิชาต่ำกว่า C0; ไม่ครอบคลุมค่าโปรแกรม (program fee); ใช้ได้ทีละทุนระหว่าง SIS / GKS / Alliance",
+    "SeoulTech Alliance Scholarship: ค่าเรียนเต็ม + หอพักปีแรก เฉพาะผู้จบจากมหาวิทยาลัยพันธมิตร (หน้า global.seoultech ระบุพันธมิตรจากมาเลเซีย ไทย อินโดนีเซีย รัสเซีย คาซัคสถาน เมียนมา เวียดนาม — ไม่ตรวจว่ามีมหาวิทยาลัยไทยแห่งใดบ้าง)",
+    "Key Partner Country (ODA) Scholarship: ค่าเรียนเต็ม + 500,000 KRW/เดือน 4 ภาคเรียน เงื่อนไข GPA 4.0/4.5 ขึ้นไปหรืออันดับ 10% แรก; TOPIK 5 หรือ IELTS 6.5 — ไม่ยืนยันว่าประเทศไทยอยู่ในรายชื่อประเทศ ODA",
+    "เงินช่วยเหลือจากแล็บ (RA stipend): ไม่พบข้อมูลบนเว็บ"
+  ],
+  "funding_src": [
+    {"title": "SeoulTech Graduate: scholarships for international students", "url": "https://en.seoultech.ac.kr/adm/graduate/scholar"},
+    {"title": "SeoulTech Global: scholarship page", "url": "https://global.seoultech.ac.kr/apply/scholar"},
+    {"title": "NIIED 2026 GKS-G Application Guidelines (copy hosted on esteri.it)", "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"}
+  ],
+  "notes": "SeoulTech เป็นมหาวิทยาลัยที่มีงานขา/ฮิวแมนนอยด์ชัดที่สุดคือกลุ่มของ Prof. Jung-Yup Kim แต่ไม่พบเว็บแล็บหรือรายชื่อสมาชิก — ต้องอีเมลถามโดยตรง. ไดเรกทอรีแล็บของ Mechanical Engineering Program ที่ตรวจไม่มีแล็บขา/ฮิวแมนนอยด์ในชื่อ. ไม่ได้ตรวจหน้าแล็บอื่นใน Intelligent Robotics (BK21 Human-Centered Robot System) เพราะหาเว็บไม่เจอ."
+}

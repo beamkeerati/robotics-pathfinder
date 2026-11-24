@@ -1,0 +1,14 @@
+{
+ "inst": "kuleuven",
+ "checked": "2026-11-24",
+ "items": [],
+ "signals": [
+  "Search found only third-party sites giving admission rates from 34% to 78%, which contradict each other and have no official source, so they were not used"
+ ],
+ "read": "Not enough data to assess how hard KU Leuven is",
+ "unverified": [
+  "Admission rate for the KU Leuven AI/Robotics master's",
+  "Number of PhD applicants (Arenberg Doctoral School, FWO)",
+  "Number of scholarships and applicants"
+ ]
+}

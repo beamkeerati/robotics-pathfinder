@@ -1,0 +1,82 @@
+{
+  "inst": "oxford",
+  "directory": {"title": "Oxford Robotics Institute (ORI) home: research groups and labs", "url": "https://ori.ox.ac.uk/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "arg",
+      "name": "Articulated Robotics Group (ARG)",
+      "pi": "Ioannis Havoutis",
+      "dept": "Oxford Robotics Institute, Department of Engineering Science",
+      "url": "https://ori.ox.ac.uk/groups/drs-control",
+      "fields": ["legged", "control", "planning", "rl"],
+      "fit": "high",
+      "focus": "Prof Ioannis Havoutis's group: machine learning, motion planning, control and trajectory optimization for dynamic robots, with emphasis on quadruped locomotion and field demonstrations; has EU/UK funded projects; has ANYmal D robots and a test facility within ORI (search results mention RL for terrain-aware locomotion on real robots)",
+      "members": "Not found on the web (the group page links to People @ ARG, which was not opened)",
+      "members_n": null,
+      "intl": "Website is in English",
+      "alumni": "Not found on the web",
+      "join": "The group page has a Contact link but does not explain how to join; generally you must apply for a DPhil in Engineering Science or the AIMS CDT and name a supervisor (not confirmed from Oxford's official pages because they could not be opened)",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["GaitMesh: controller-aware navigation meshes for long-range legged locomotion planning (search results)", "Next Steps: Learning a Disentangled Gait Representation for Versatile Quadruped Locomotion (search results)", "Quadrupedal jumping RL: Atanassov, Ding, Kober, Havoutis, Della Santina, IEEE RAM 2025 (search results)"],
+      "src": [
+        {"title": "ORI home", "url": "https://ori.ox.ac.uk/"},
+        {"title": "ARG group page", "url": "https://ori.ox.ac.uk/groups/drs-control"},
+        {"title": "ORI people", "url": "https://ori.ox.ac.uk/people"}
+      ],
+      "unverified": ["Number of members", "alumni", "List of recent work on the group page (obtained from search results)", "Group name: search results call it Dynamic Robot Systems / DRS-C but the group page calls it Articulated Robotics Group"]
+    },
+    {
+      "id": "drs",
+      "name": "Dynamic Robot Systems Group (DRS)",
+      "pi": "Maurice Fallon",
+      "dept": "Oxford Robotics Institute, Department of Engineering Science",
+      "url": "https://dynamic.robots.ox.ac.uk/",
+      "fields": ["legged", "slam", "perception", "field"],
+      "fit": "medium",
+      "focus": "3D mapping, perception and navigation for dynamically moving robots, including legged robots (ANYmal), vehicles, aerial platforms and handheld scanning devices. Recent work includes leg odometry (SG-ODOM, 2026) and time-of-flight sensors on ANYmal (IEEE RAL, 2026) and Digiforest forest mapping (T-FR)",
+      "members": "13 current people: faculty 1 · postdoc 2 · PhD 8 · visitor/undergraduate 2; 19 alumni (postdoc/PhD/DPhil)",
+      "members_n": 13,
+      "intl": "Website is in English; collaborates with Pisa, SNU, Georgia Tech, Wandercraft",
+      "alumni": "The main page lists 19 alumni (postdoc/PhD/DPhil); where each went was not opened",
+      "join": "The main page has 'Join Us' but the details were not read; you must apply for a DPhil/AIMS through Oxford",
+      "levels": ["phd", "postdoc", "intern"],
+      "recent": ["SG-ODOM: leg odometry framework (Nov 2026)", "Time-of-flight sensors on ANYmal, IEEE RAL (Sep 2026)", "ScaRF-SLAM (Jun 2026); Exosense, IEEE RAL honourable mention (Jun 2026)"],
+      "src": [
+        {"title": "DRS home", "url": "https://dynamic.robots.ox.ac.uk/"},
+        {"title": "DRS members", "url": "https://dynamic.robots.ox.ac.uk/members/"}
+      ],
+      "unverified": ["Where alumni went", "Details of the Join Us page"]
+    },
+    {
+      "id": "a2i",
+      "name": "Applied Artificial Intelligence Lab (A2I)",
+      "pi": "Ingmar Posner",
+      "dept": "Oxford Robotics Institute, Department of Engineering Science",
+      "url": "https://ori.ox.ac.uk/",
+      "fields": ["rl", "perception", "manipulation", "other"],
+      "fit": "low",
+      "focus": "Not found on the web (the ORI page lists A2I as one of the groups and the people page only lists Ingmar Posner as Professor of Applied AI)",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [{"title": "ORI home", "url": "https://ori.ox.ac.uk/"}, {"title": "ORI people", "url": "https://ori.ox.ac.uk/people"}],
+      "unverified": ["focus", "Members", "alumni", "How to join"]
+    }
+  ],
+  "funding": [
+    "Clarendon Scholarships: cover full course fees for both Home and Overseas students; a living grant at least equal to the UKRI minimum doctoral stipend; considered automatically if you apply by the course's funding deadline; open to all nationalities (information from search results for Oxford pages that could not be opened directly)",
+    "AIMS CDT (EPSRC) provides a full studentship; UKRI generally limits international students to about 30% (general information from search results, not the AIMS page)",
+    "Global Rhodes Scholarship: the Rhodes House page states that it is suspended ('suspend the awarding of Global Rhodes Scholarships with immediate effect'); Thailand has no constituency of its own, so only Global is open",
+    "College/department scholarships paired with Clarendon: see Oxford's A-Z scholarships page"
+  ],
+  "funding_src": [
+    {"title": "Rhodes House: Global eligibility", "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/global/eligibilitycriteria/"},
+    {"title": "AIMS CDT: Study", "url": "https://aims.robots.ox.ac.uk/study"}
+  ],
+  "notes": "Most ox.ac.uk pages return 403 to web-reading tools, so the DPhil conditions could not be confirmed directly. Information is from search results and the ORI/AIMS pages that could be opened. You must pick a supervisor in an ORI group and apply for the DPhil in Engineering Science or a CDT."
+}

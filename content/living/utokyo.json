@@ -1,0 +1,41 @@
+{
+  "inst": "utokyo",
+  "checked": "2026-11-24",
+  "city": "Tokyo",
+  "currency": "JPY",
+  "monthly": {
+    "rent": {"low": 65200, "high": 100000, "note": "ต่ำ = หอพัก UTokyo Komaba Annex ห้องเดี่ยวนักศึกษาต่างชาติ ค่าห้อง 63,200 + ค่าส่วนกลาง 2,000 (ยังไม่รวมค่าน้ำไฟอินเทอร์เน็ต 14,300); สูง = ห้องเช่าเอกชนเล็ก 1 คนใน Tokyo ราว 80,000-100,000 (หน้า UTokyo ยกตัวอย่าง 80,000 + ค่าส่วนกลาง 5,000)"},
+    "food": {"low": 50000, "high": 60000, "note": "UTokyo ระบุว่านักศึกษาต่างชาติจำนวนมากใช้ราว 50,000-60,000 เยน/เดือน"},
+    "transport": {"low": null, "high": null, "note": "ไม่พบตัวเลขบนหน้าทางการที่เปิดอ่านได้"},
+    "insurance": {"low": 1400, "high": 2000, "note": "National Health Insurance อัตราต่ำสุดเมื่อยื่นแจ้งไม่มีรายได้ปีก่อนหน้า (ราว 1,400-2,000 เยน/เดือน) ครอบคลุม 70%; ถ้ามีรายได้ปีก่อนหน้าเบี้ยจะสูงขึ้น"},
+    "phone": {"low": 5000, "high": null, "note": "ค่าอินเทอร์เน็ตและโทรศัพท์ 'มากกว่า 5,000 เยน/เดือน' สำหรับคนเดียว (หน้าที่พักของ UTokyo) ไม่มีเพดาน"},
+    "other": {"low": 14300, "high": null, "note": "เฉพาะค่าน้ำไฟและอินเทอร์เน็ตของหอพัก Komaba Annex 14,300 เยน/เดือน (ห้องเช่าทั่วไป 'มากกว่า 10,000' ค่าสาธารณูปโภคตามหน้า UTokyo); ไม่พบตัวเลขค่าหนังสือ/สันทนาการ"}
+  },
+  "official_total": "UTokyo ระบุเฉพาะรายการ: ห้องเช่าขนาดเล็ก 1 คนใน Tokyo ราว 80,000-100,000 เยน/เดือน และค่าอาหารราว 50,000-60,000 เยน/เดือน (ไม่มียอดรวมของมหาวิทยาลัย); ครอบครัวมักใช้ 1.5-2 เท่าของคนเดียว",
+  "official": true,
+  "tax": {
+    "stipend_taxed": true,
+    "salary_deduction_pct": null,
+    "note": "SPRING GX ระบุว่าเบี้ยเลี้ยงค่าครองชีพเป็นรายได้เบ็ดเตล็ด (miscellaneous income) ต้องเสียภาษีเงินได้และภาษีท้องถิ่น และผู้รับต้องยื่นแบบภาษีเอง; ไม่พบหน้าทางการที่ให้ตัวอย่างเงินเดือนสุทธิของ postdoc/พนักงาน และไม่พบสถานะภาษีของทุน MEXT"
+  },
+  "one_off": [
+    {"label": "ค่าแรกเข้าหอพัก Komaba Annex (นักศึกษาต่างชาติ, ไม่คืน; 23,000 จนถึง 31 มี.ค. 2027 และ 28,000 ตั้งแต่ 1 เม.ย. 2027)", "amount": 28000, "currency": "JPY"},
+    {"label": "ค่าเริ่มต้นเช่าห้องเอกชน (ตัวอย่างของ UTokyo: มัดจำ 2 เดือน + key money 2 เดือน + ค่านายหน้า + ประกัน + ค่าเปลี่ยนกุญแจ + ค่าเช่าส่วนแรก; ไม่รวมเฟอร์นิเจอร์)", "amount": 488580, "currency": "JPY"},
+    {"label": "ค่าขนย้าย (คนเดียว ประมาณการ 30,000-60,000; ใส่ค่าต่ำ)", "amount": 30000, "currency": "JPY"}
+  ],
+  "src": [
+    {"title": "UTokyo — Living expenses / financial procedures", "url": "https://www.u-tokyo.ac.jp/adm/inbound/en/finance-living.html"},
+    {"title": "UTokyo Komaba Annex — dormitory fees", "url": "https://www.u-tokyo.ac.jp/en/administration/housing-office/housing/shukusha/komaba_annex.html"},
+    {"title": "UTokyo Housing Office — useful tips (initial costs)", "url": "https://www.u-tokyo.ac.jp/adm/housing-office/en/useful_tips/1-04.html"},
+    {"title": "UTokyo GSFS ILO — social security (NHI)", "url": "https://www.ilo.k.u-tokyo.ac.jp/current_en/social_security_c_en"},
+    {"title": "SPRING GX application guideline (Oct 2026)", "url": "https://spring-gx.adm.s.u-tokyo.ac.jp/en/pdf/overview_202610.pdf"}
+  ],
+  "unverified": [
+    "ค่าเดินทาง (transport)",
+    "ค่าสันทนาการ/หนังสือ/เสื้อผ้า",
+    "เพดานค่าโทรศัพท์และอินเทอร์เน็ต",
+    "อัตราหักภาษี+ประกันสังคมจากเงินเดือน (postdoc/พนักงาน) และสถานะภาษีของทุน MEXT",
+    "ค่าเบี้ยประกัน NHI เมื่อมีรายได้ (เช่น ได้ SPRING GX หรือเงินเดือน) — หน้าทางการให้เฉพาะอัตราต่ำสุด",
+    "ค่าหอพักอื่นของ UTokyo (เช่น Mitaka International Hall) ไม่ได้เปิดอ่านโดยตรง"
+  ]
+}

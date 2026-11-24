@@ -1,0 +1,61 @@
+{
+ "inst": "kit",
+ "checked": "2026-11-24",
+ "city": "Karlsruhe",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be read"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be read"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be read"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be read"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be read"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be read"
+  }
+ },
+ "official_total": "No KIT page could be read; the TU Darmstadt page cites the federal BAföG figure of about EUR 992 per month (used as a national reference benchmark)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "Most doctoral employees in Germany get TV-L E13 at 65–100%. Example from a private calculator (not an official site, so no % is entered): E13 step 1 at 65% (TV-L table Apr 2026–Feb 2027, Steuerklasse I) gross 3,712.31 EUR/month, total deductions 1,353.21 EUR (the site claims 36.5% including VBL pension), net 2,359.10 EUR; the site warns it may differ from actual payroll"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "TU Darmstadt - Costs and Budgeting",
+   "url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/internationale_studieninteressierte/austauschprogramme_inbound/artikel_details_de_en_56836.en.jsp"
+  },
+  {
+   "title": "oeffentlicher-dienst.info - TV-L E13 Stufe 1 at 65% calculator (private site)",
+   "url": "https://oeffentlicher-dienst.info/c/t/rechner/tv-l/west?g=E_13&id=tv-l&z=65"
+  }
+ ],
+ "unverified": [
+  "The KIT cost-of-living page could not be opened (the server refused the connection); search results give a range of EUR 650–1,100 from a KIT faculty page but it was not opened, so it is not entered",
+  "No per-category figures for Karlsruhe",
+  "Tax deduction rate from an official calculator: not found"
+ ]
+}

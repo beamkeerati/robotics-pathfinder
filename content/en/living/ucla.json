@@ -1,0 +1,65 @@
+{
+ "inst": "ucla",
+ "city": "Los Angeles, CA",
+ "currency": "USD",
+ "monthly": {
+  "rent": {
+   "low": 1518,
+   "high": 2025,
+   "note": "'All Housing' budget 2026-27, housing 18,221/year (the page does not state the number of months) low ÷12, high ÷9"
+  },
+  "food": {
+   "low": 879,
+   "high": 1172,
+   "note": "10,546/year low ÷12, high ÷9"
+  },
+  "transport": {
+   "low": 318,
+   "high": 424,
+   "note": "3,819/year"
+  },
+  "insurance": {
+   "low": 626,
+   "high": 626,
+   "note": "Health insurance 7,515/year ÷ 12 = 626 (the page says it can be waived if you have your own insurance; not checked whether the scholarship pays for it)"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "Not separated, included in personal"
+  },
+  "other": {
+   "low": 435,
+   "high": 580,
+   "note": "personal 3,219 + books/supplies 2,004 per year"
+  }
+ },
+ "official_total": "UCLA Financial Aid estimates 2026-27 (California residents) at USD 60,932/year, including university fees of 15,608 and insurance of 7,515; living costs + insurance (excluding fees) ≈ 45,324/year; non-California residents add 15,102 in extra tuition",
+ "official": true,
+ "tax": {
+  "stipend_taxed": true,
+  "salary_deduction_pct": null,
+  "note": "PhD stipends in the US are taxable. The UCLA Finance page says that for F-1 degree students, the part for living/housing/travel is subject to 14% federal withholding (unless eligible under a tax treaty), while required tuition/fees/books are not taxed; money paid for working as a TA/RA is wages (W-2) at progressive rates. The IRS states a general rate of 30%, reducible to 14% under F-visa conditions. No official page found on the Thailand-US tax treaty terms for scholarships, so none is stated; no total deduction percentage is given because there is no official calculation example (salary_deduction_pct = null). This tax note cites the UCLA Finance page directly."
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "UCLA Financial Aid: Graduate cost of attendance 2026-27",
+   "url": "https://financialaid.ucla.edu/Graduate/Cost-of-Attendance"
+  },
+  {
+   "title": "UCLA Finance: Scholarships and fellowships paid to nonresident aliens",
+   "url": "https://finance.ucla.edu/tax-records/tax-services/scholarships-fellowships-nonresident-aliens"
+  },
+  {
+   "title": "IRS: Withholding federal income tax on scholarships, fellowships and grants paid to nonresident aliens",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/withholding-federal-income-tax-on-scholarships-fellowships-and-grants-paid-to-nonresident-aliens"
+  }
+ ],
+ "unverified": [
+  "The page does not state the number of months in the budget",
+  "The tax treaty page does not mention Thailand",
+  "Not checked whether the scholarship/department pays for insurance"
+ ],
+ "checked": "2026-11-24"
+}

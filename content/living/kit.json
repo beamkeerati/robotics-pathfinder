@@ -1,0 +1,61 @@
+{
+ "inst": "kit",
+ "checked": "2026-11-24",
+ "city": "Karlsruhe",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  }
+ },
+ "official_total": "ไม่มีหน้า KIT ที่เปิดอ่านได้; หน้า TU Darmstadt อ้างตัวเลข BAföG ของรัฐบาลกลาง ประมาณ EUR 992 ต่อเดือน (ใช้เป็นเกณฑ์อ้างอิงระดับประเทศ)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "ลูกจ้างปริญญาเอกในเยอรมนีส่วนใหญ่ได้ TV-L E13 ที่ 65–100%. ตัวอย่างจากเครื่องคิดเลขเอกชน (ไม่ใช่เว็บทางการ จึงไม่ใส่เป็น %): E13 ขั้น 1 ที่ 65% (ตาราง TV-L เม.ย. 2026–ก.พ. 2027, Steuerklasse I) gross 3,712.31 EUR/เดือน หักรวม 1,353.21 EUR (เว็บอ้าง 36.5% รวม VBL pension) net 2,359.10 EUR; เว็บเตือนว่าอาจต่างจากฝ่ายเงินเดือนจริง"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "TU Darmstadt - Costs and Budgeting",
+   "url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/internationale_studieninteressierte/austauschprogramme_inbound/artikel_details_de_en_56836.en.jsp"
+  },
+  {
+   "title": "oeffentlicher-dienst.info - TV-L E13 Stufe 1 at 65% calculator (private site)",
+   "url": "https://oeffentlicher-dienst.info/c/t/rechner/tv-l/west?g=E_13&id=tv-l&z=65"
+  }
+ ],
+ "unverified": [
+  "หน้าค่าครองชีพของ KIT เปิดไม่ได้ (เซิร์ฟเวอร์ปฏิเสธการเชื่อมต่อ) ผลค้นหาบอกช่วง EUR 650–1,100 จากหน้าคณะของ KIT แต่ไม่ได้เปิดอ่านจึงไม่ใส่",
+  "ไม่มีตัวเลขแยกหมวดของ Karlsruhe",
+  "อัตราหักภาษีจากเครื่องคิดเลขทางการ: ไม่พบ"
+ ]
+}

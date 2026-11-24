@@ -1,0 +1,138 @@
+{
+  "inst": "berkeley",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "PhD ที่เกี่ยวกับหุ่นยนต์: Mechanical Engineering (ME) PhD; EECS PhD (CS Division — area Robotics / Deep and Reinforcement Learning; EE Division — Control, Intelligent Systems, Robotics); BAIR สังกัดหลายภาควิชา — ภาษาอังกฤษ; สมัครได้ 1 โปรแกรมต่อรอบ",
+      "language": [
+        "TOEFL iBT (รวม Home Edition) สอบ 1 มิ.ย. 2025–20 ม.ค. 2026: 90 รวม; สอบตั้งแต่ 21 ม.ค. 2026: 5 รวม และ Speaking กับ Writing อย่างน้อย 4.5 (EECS เตือนว่าตัวเลข 5 ดูผิดปกติ ให้ยืนยันกับ Graduate Division); ETS code 4833",
+        "IELTS Academic/Online: 7.0 overall; สอบตั้งแต่ 21 ม.ค. 2026 ต้อง Speaking และ Writing อย่างน้อย 6.5; ส่งอิเล็กทรอนิกส์จากศูนย์สอบ",
+        "ไม่รับ Duolingo, TOEFL ITP, MyBest, IELTS Indicator, IELTS One Skill Retake; ไม่รับคะแนนที่สอบก่อน 1 มิ.ย. 2025 (สำหรับ Fall 2027); ภาควิชาอาจกำหนดสูงกว่า",
+        "ยกเว้น: ปริญญาตรีจากประเทศที่ภาษาอังกฤษเป็นภาษาหลักของชีวิตและการสอน / ปริญญาจากสถาบันสหรัฐ / เรียนเต็มเวลาที่สถาบันสหรัฐที่ accredit 1 ปีด้วยเกรด B ขึ้นไป — การอยู่หรือทำงานในประเทศอังกฤษไม่ยกเว้น (หน้า EECS) ปริญญาจากไทยจึงต้องส่งคะแนน"
+      ],
+      "academic": [
+        "ปริญญาตรีเทียบเท่า U.S. bachelor's (ต้องมีวิศวกรรมที่ accredit สำหรับ ME ตามหน้า ME PhD); GPA ขั้นต่ำปกติ 3.0 จาก 4.0 (EECS ระบุเด็ดขาด 3.0)",
+        "ไม่ต้องมี master's ก่อนสมัคร PhD EECS; ผู้ถือ MS ใน EE/CS สมัคร PhD-only; MS ปีเดียวของ EECS ส่วนใหญ่สำหรับนักศึกษา Berkeley เดิม (รับน้อยกว่า 10 คนต่อรอบ)",
+        "GRE: EECS ไม่รับและไม่ต้องการ; ME ไม่ต้องสำหรับ Fall 2027 (หน้ากลางของ Graduate Division เขียนว่า 'optional')",
+        "ME ระบุว่าผู้ที่ได้รับเข้ามี GPA เกิน 3.7 ส่วนใหญ่ และ GRE quant เกิน 90 เปอร์เซ็นไทล์ (ตามหน้า application tips ของ ME เมื่อ Fall 2025)"
+      ],
+      "special": [
+        "ไม่ต้องติดต่ออาจารย์ก่อนสมัคร: EECS 'ไม่ต้องติดต่อหรือหา advisor ก่อน' ให้ระบุอาจารย์ที่อยากทำงานด้วยในใบสมัคร; ME ให้ระบุอาจารย์ที่ชอบอย่างน้อย 3 คน (ได้สูงสุด 9 เรียงลำดับ) และ Major Field/Research Focus Area",
+        "Hybrid Robotics ระบุชัด: อย่าอีเมลถามเรื่องตำแหน่ง ทุน หรือนัดพบ ให้สมัคร ME PhD และระบุชื่ออาจารย์; ME แจ้งว่ามีอีเมลจำนวนมากใกล้เส้นตายและตอบช้า",
+        "ผลงานตีพิมพ์: หน้า ME/EECS ที่อ่านไม่ได้กำหนด; หน้า ME ไม่ระบุว่าต้องมีประสบการณ์วิจัย",
+        "ต้องเขียน Personal History Statement (1–2 หน้า) เรื่องอุปสรรคและงานด้านการเข้าถึง/ความเท่าเทียม นอกเหนือจาก Statement of Purpose (1–2 หน้า)",
+        "หน้าไม่ได้ระบุพันธะหลังจบ"
+      ],
+      "docs": [
+        "Statement of Purpose + Personal History Statement (ME: 1–2 หน้า double-spaced ต่อฉบับ)",
+        "จดหมายแนะนำ 3 ฉบับ (ME ไม่แนะนำให้เกิน 3; EECS แนะนำผู้เขียนเป็นอาจารย์, ให้เวลาอย่างน้อย 2 เดือน)",
+        "Transcript และใบรับรองปริญญาสแกนจากทุกสถาบัน; ถ้าไม่ใช่ภาษาอังกฤษต้องมีคำแปลโดยนักแปลรับรอง (ATA หรือกระทรวงศึกษา) หรือประเมิน WES ICAP",
+        "คะแนน TOEFL/IELTS; CV; ส่วน financial support (international fellowship) ที่บังคับกรอก"
+      ],
+      "deadlines": [
+        {"label": "Fall 2027 — ME PhD", "date": "2026-12-01", "note": "ผ่านแล้ว; 8:59 PM PST; จดหมายและคะแนนภาษาครบกำหนดวันเดียวกัน"},
+        {"label": "Fall 2027 — EECS PhD (CS และ EECS-EE)", "date": "2026-12-01", "note": "ผ่านแล้ว; ผลทางอีเมลปลาย ก.พ.–ต้น มี.ค.; ตอบรับภายใน 15 เม.ย."}
+      ],
+      "fees": "ค่าสมัครไม่ระบุจำนวนในหน้าที่อ่าน (มีการยกเว้นให้เฉพาะพลเมือง/ผู้อยู่ถาวรสหรัฐ). ค่าเล่าเรียนปี 2026-27 ต่อภาค (Registrar): new doctoral non-resident USD 20,618.75 ต่อภาค รวม Nonresident Supplemental Tuition USD 7,551.00 และ Doctoral Document Management Fee USD 150. นักศึกษาต่างชาติเป็นผู้อยู่ California ไม่ได้จึงจ่ายอัตรา nonresident; ME ระบุว่าผู้สมัครปริญญาเอกได้ NRT waiver สูงสุด 3 ปีหลัง Advancement to Candidacy. PhD ได้รับการเสนอเงินสนับสนุน (EECS) ผ่าน fellowship/GSI/GSR; ไม่ระบุยอดเงินเดือน",
+      "how": "เลือกภาค (ME สำหรับ Hybrid Robotics; EECS สำหรับ BAIR/RAIL) → สร้างบัญชีที่ gradapp.berkeley.edu (เปิดปลาย ก.ย.) → ระบุอาจารย์ที่ต้องการในใบสมัคร ไม่ต้องอีเมลก่อน → ส่งจดหมาย 3 ฉบับและคะแนนภาษาก่อน 1 ธ.ค. → ผลช่วง ก.พ.–มี.ค. กำหนดการรอบปี 2029 ยังไม่ประกาศ",
+      "src": [
+        {"title": "Berkeley Grad — Admissions requirements (Fall 2027)", "url": "https://grad.berkeley.edu/admissions/steps-to-apply/requirements/"},
+        {"title": "Berkeley Grad — Application process", "url": "https://grad.berkeley.edu/admissions/application-process/"},
+        {"title": "Berkeley Grad — Our programs (deadlines)", "url": "https://grad.berkeley.edu/admissions/our-programs/"},
+        {"title": "ME — Application requirements", "url": "https://me.berkeley.edu/graduate/application-requirements/"},
+        {"title": "ME — Application tips", "url": "https://me.berkeley.edu/graduate/admissions/application-tips/"},
+        {"title": "ME — Fees and financial support", "url": "https://me.berkeley.edu/graduate/admissions/financial/"},
+        {"title": "EECS — Graduate admissions", "url": "https://eecs.berkeley.edu/academics/graduate/admissions/"},
+        {"title": "EECS — Grad admissions FAQ", "url": "https://eecs.berkeley.edu/academics/graduate/faq-3/"},
+        {"title": "Registrar — Fee schedule", "url": "https://registrar.berkeley.edu/tuition-fees-residency/tuition-fees/fee-schedule/"},
+        {"title": "Hybrid Robotics — Join Us", "url": "https://hybrid-robotics.berkeley.edu/join-us/"}
+      ]
+    },
+    "ms": {
+      "programmes": "ME: Master of Science (MS), 5th Year MS (self-supported), MEng (Fung Institute); EECS: MS ปีเดียวส่วนใหญ่สำหรับนักศึกษา PhD ของ Berkeley เดิม — ภาษาอังกฤษ",
+      "language": ["เกณฑ์ภาษาเดียวกับ PhD: TOEFL iBT 90 / 5 (สเกลใหม่, Speaking/Writing 4.5) หรือ IELTS 7.0 (Speaking/Writing 6.5 สำหรับสอบหลัง 21 ม.ค. 2026)"],
+      "academic": ["GPA 3.0 ขั้นต่ำปกติ", "EECS: ผู้ที่ถือ MS ใน EE/CS แล้วไม่มีสิทธิ์สมัคร MS หรือ MS/PhD; EECS 'บางครั้ง' รับ MS-only ที่ยอดเยี่ยมและมีประสบการณ์วิจัย ไม่เกิน 10 คนต่อรอบ"],
+      "special": ["ME: 5th Year MS 'self-supported'; ผู้ไม่ได้เข้า PhD อาจถูกพิจารณา MS (หน้า ME ไม่ยืนยัน)", "MEng: คำถามเรื่องเงินถาม Fung Institute"],
+      "docs": ["เอกสารเดียวกับ PhD"],
+      "deadlines": [],
+      "fees": "ค่าเล่าเรียน MS ไม่ได้อ่านเป็นตัวเลข (Registrar มีตารางตามระดับ); 5th Year MS จ่ายเอง",
+      "how": "สมัครผ่าน gradapp.berkeley.edu ตามโปรแกรม; EECS แนะนำ MS/PhD ให้ผู้ต้องการหลักสูตรวิจัย",
+      "src": [
+        {"title": "ME — Fees and financial support", "url": "https://me.berkeley.edu/graduate/admissions/financial/"},
+        {"title": "EECS — Graduate admissions", "url": "https://eecs.berkeley.edu/academics/graduate/admissions/"}
+      ]
+    },
+    "intern": {
+      "programmes": "Visiting Student Researcher ภายใต้โปรแกรม Visiting Scholar and Postdoctoral Affairs (VSPA) ของ Berkeley (หน้า EECS Visiting Scholars)",
+      "language": [],
+      "academic": [],
+      "special": ["EECS: 'You must be invited to participate by a member of the EECS faculty' — ต้องมีอาจารย์เชิญก่อน", "ระยะเวลา ค่าธรรมเนียม และเงินสนับสนุน: หน้าที่อ่านไม่ระบุ (ไม่พบข้อมูลบนเว็บ)", "BAIR REU: นักศึกษาต่างชาติไม่มีสิทธิ์ (ต้องเป็นพลเมือง/ผู้อยู่ถาวรสหรัฐ และเรียนที่ HBCU หรือ PBI); หน้าระบุว่าโปรแกรมรัน 2021–2024 ให้ตรวจสถานะปัจจุบัน", "Hybrid Robotics: ฟอร์มสำหรับ visiting undergraduate เท่านั้น; ไม่รับอีเมลขอ remote/summer internship"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูลบนเว็บ",
+      "how": "ให้อาจารย์ Berkeley เชิญ → ปฏิบัติตาม New Visiting Scholars Guide ของ VSPA (ไม่ได้เปิดอ่าน)",
+      "src": [
+        {"title": "EECS — Visiting Scholars", "url": "https://eecs.berkeley.edu/resources/visiting-scholars/"},
+        {"title": "BAIR REU", "url": "https://bair.berkeley.edu/initiatives/bair-reu"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "postdoc ที่ BAIR และ Hybrid Robotics",
+      "language": [],
+      "academic": [],
+      "special": ["BAIR: postdoc ถูกสรรหาโดยอาจารย์แต่ละคนด้วยกระบวนการของตนเอง เริ่มจากเว็บอาจารย์", "Hybrid Robotics: หน้า postdoc 'Coming soon'"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูลบนเว็บ",
+      "how": "ติดต่ออาจารย์ตามเว็บส่วนตัว/แล็บ",
+      "src": [
+        {"title": "BAIR — Admissions", "url": "https://bair.berkeley.edu/resources/admissions"},
+        {"title": "Hybrid Robotics — Join Us", "url": "https://hybrid-robotics.berkeley.edu/join-us/"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Symantec Graduate Fellowship",
+      "levels": ["phd"],
+      "amount": "ไม่ระบุ",
+      "covers": "ไม่ระบุ; เกี่ยวกับ information security, availability, integrity",
+      "eligibility": "เป็นทุนเดียวในรายการ EECS Fellowships ที่ระบุว่าเปิดให้นักศึกษาต่างชาติ",
+      "special": "เน้นด้านความมั่นคงสารสนเทศ ไม่ใช่หุ่นยนต์",
+      "deadline": "",
+      "deadline_note": "ไม่ระบุ",
+      "url": "https://eecs.berkeley.edu/academics/graduate/fellowships/"
+    },
+    {
+      "name": "Departmental GSI / GSR / fellowship offers (ME, EECS)",
+      "levels": ["phd"],
+      "amount": "ไม่ระบุ",
+      "covers": "EECS ระบุ PhD ที่รับเข้าได้รับการเสนอเงินสนับสนุน; ME ระบุ fellowship, GSI, GSR, reader",
+      "eligibility": "นักศึกษาต่างชาติได้รับการพิจารณาทางการเงินเท่านักศึกษาสหรัฐ (EECS)",
+      "special": "ไม่มีการใช้คำว่าการันตี; Hybrid Robotics ระบุว่าการรับขึ้นกับทุนและ grant",
+      "deadline": "",
+      "deadline_note": "พิจารณาพร้อมใบสมัคร",
+      "url": "https://eecs.berkeley.edu/academics/graduate/faq-3/"
+    },
+    {
+      "name": "NSF GRF / NDSEG / SRC / DOE CSGF / Hertz (ทุนที่จำกัดพลเมืองสหรัฐ)",
+      "levels": ["phd", "ms"],
+      "amount": "ไม่ระบุ",
+      "covers": "ไม่ระบุ",
+      "eligibility": "หน้า EECS ระบุว่าสำหรับพลเมืองหรือผู้อยู่ถาวรสหรัฐ ยกเว้นที่ระบุเป็นอื่น — คนไทยถือไม่ได้ตามหน้านี้",
+      "special": "ไม่เหมาะ; ใส่ไว้เพื่อให้ทราบว่าไม่ควรนับ",
+      "deadline": "",
+      "deadline_note": "-",
+      "url": "https://eecs.berkeley.edu/academics/graduate/fellowships/"
+    }
+  ],
+  "unverified": [
+    "ค่าสมัคร ME/EECS เป็นตัวเลข (หน้าไม่ระบุจำนวน)",
+    "ค่าเล่าเรียน MS/MEng เป็นตัวเลข และ stipend PhD ของ GSR/GSI",
+    "กฎ/ค่าธรรมเนียม/ระยะเวลาของ Visiting Student Researcher (VSPA) — ไม่ได้เปิดคู่มือ; ไม่พบโปรแกรมฤดูร้อนที่เปิดให้นักศึกษาที่ศึกษาต่างประเทศ (BAIR REU จำกัดพลเมือง/PR)",
+    "ทุนสำหรับผู้ถือสัญชาติไทยโดยเฉพาะ",
+    "รอบสมัครปี 2029 (ใช้ Fall 2027 เป็นตัวอย่าง); เส้นตายหน้า our-programs อ่านได้เพียงส่วนต้นของหน้า",
+    "คุณสมบัติ ug และ job ไม่ได้ตรวจ",
+    "การมี NRT waiver 3 ปีหลัง candidacy — ยืนยันจากหน้า ME เท่านั้น ไม่พบในหน้า Registrar"
+  ]
+}

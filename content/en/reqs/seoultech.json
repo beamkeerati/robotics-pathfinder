@@ -1,0 +1,138 @@
+{
+  "inst": "seoultech",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "General Graduate School (Master's / Doctoral / Combined): Dept. of Mechanical Design and Robot Engineering, Mechanical Engineering, Automotive Engineering, Electrical and Information Engineering, Electronic Engineering, Computer Science and Engineering, Smart ICT Convergence Engineering, Applied Artificial Intelligence (TOPIK 3), Data Science (TOPIK 3), MSDE (English track). Regular programmes are taught mainly in Korean; MSDE is an English programme",
+      "language": [
+        "General Korean requirement: TOPIK 3 or above, or completion of Korean level 4 at SeoulTech / a university that passed IEQAS, Sejong Institute intermediate level, KIIP, etc.",
+        "The official page says most master's programmes are 'generally exempt' from a language score, but some departments need TOPIK 3: Data Science, Industrial Design, Visual Design, Ceramic Arts, Business Admin, TESOL, Optometry, AI Business, Applied AI, AI and Public Policy, etc.; Creative Writing / Digital Culture Policy need TOPIK 6",
+        "The Dept. of Mechanical Design and Robot Engineering is not on the list requiring TOPIK in the Fall 2026 guide",
+        "MSDE (English track): TOEFL iBT 80 or IELTS 6.0 or above; exempt for applicants from countries where English is official (the undergraduate guide says this score applies to MSDE)",
+        "TOPIK results for the Fall 2026 round are accepted up to the 104th (PBT) and 12th (IBT) sittings"
+      ],
+      "academic": [
+        "Must hold a bachelor's degree or be expected to graduate; graduates from abroad need an Apostille or consular certification",
+        "The applicant and both parents must be foreign nationals (not holding Korean citizenship)",
+        "The guide states no minimum GPA; if the GPA is not on a 4.0/4.3/4.5/5.0/10.0/100 scale, a GPA conversion report is needed (e.g. WES, Scholaro)",
+        "Students currently enrolled or on leave at SeoulTech are not accepted"
+      ],
+      "special": [
+        "A Personal Statement and Study Plan must be submitted; those who pass the document screening are interviewed (online by Zoom or at the university); missing the interview = disqualification, no re-interview",
+        "The guide does not require contacting a professor before applying, but if a SeoulTech advisor acts as financial guarantor, the international office contacts the professor itself; the official page sets no publication requirement",
+        "A Bank Balance Certificate ≥ KRW 20,000,000 is required on acceptance (or a scholarship letter covering both tuition and living costs)",
+        "The SeoulTech–Seoul RISE scholarship has obligations: take part in industry joint research, reach TOPIK 4 or above, and intend to work/stay long-term in Korea"
+      ],
+      "docs": [
+        "Online application at global.seoultech.ac.kr + original application form, Checklist (Form 1), Academic Records Consent (Form 2)",
+        "Personal Statement and Study Plan, original bachelor's diploma and transcript with Apostille or consular confirmation (issued no more than 6 months before the closing date)",
+        "Language results (TOPIK/TOEFL/IELTS depending on the department), copies of the passports of the applicant and parents, nationality and family relationship documents (certified translation)",
+        "Original documents are sent by post or in person to the Office of International Affairs"
+      ],
+      "deadlines": [
+        {"label": "Fall 2026 round (master's/PhD) — online application", "date": "2026-05-15", "note": "20 Apr – 15 May 2026 17:00; results 26 Jun 2026; registration early Jul"},
+        {"label": "Spring 2027 round", "date": "", "note": "The website says round 1 is around October and round 2 in December; no exact dates found yet"}
+      ],
+      "fees": "Application fee KRW 120,000 (an additional second-programme application costs KRW 50,000 — this rule is in the undergraduate section). Tuition per semester for Master's/Combined in Engineering/Natural Science KRW 3,674,000; Doctoral KRW 4,138,000 (per the Fall 2026 guide)",
+      "how": "Apply online at global.seoultech.ac.kr and pay the application fee, send the original documents by post, pass document screening and then the interview, wait for the result by email, then pay tuition, submit a bank statement, and request the Certificate of Admission and visa",
+      "src": [
+        {"title": "SeoulTech Graduate Admission (global.seoultech.ac.kr)", "url": "https://global.seoultech.ac.kr/apply/graduate"},
+        {"title": "SeoulTech Fall Semester 2026 Admission Guidelines for International Students (PDF)", "url": "https://global.seoultech.ac.kr/storage/irt2/ckfinder/files/EBB35718E5664CCCA435391B09F75F16.pdf"}
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral / Combined in the same departments as the master's (Mechanical Design and Robot Engineering, Mechanical Engineering, Electrical and Information Engineering, Computer Science and Engineering, Smart ICT, Applied AI, etc.)",
+      "language": [
+        "Same rules as the master's: most programmes do not require a language score; named departments need TOPIK 3 (e.g. Applied AI, Data Science); MSDE needs TOEFL iBT 80 / IELTS 6.0",
+        "The language of study/research depends on the lab (the guide does not state)"
+      ],
+      "academic": [
+        "Must hold a master's degree or be expected to graduate (submit the master's diploma + master's and bachelor's transcripts)",
+        "The parents and the applicant do not hold Korean citizenship",
+        "The guide states no minimum GPA"
+      ],
+      "special": [
+        "A Personal Statement and Study Plan and an interview are required; the official page sets no publication requirement",
+        "The guide does not require a professor's acceptance before applying, but the financial guarantor may be the advisor (limited to 1 student per professor under Korean rules)",
+        "Department-specific RISE scholarships have work/residence obligations in Korea (see the scholarship list)",
+        "Bank balance ≥ KRW 20,000,000 or a scholarship letter on acceptance"
+      ],
+      "docs": [
+        "Online application + Personal Statement and Study Plan",
+        "Master's diploma (or expected) and master's and bachelor's transcripts with Apostille/consular confirmation",
+        "Language results depending on the department, passports of the applicant and parents, nationality documents",
+        "Bank balance certificate or Form 5 on acceptance"
+      ],
+      "deadlines": [
+        {"label": "Fall 2026 round — online application (latest published round)", "date": "2026-05-15", "note": "No Fall 2029 or Spring 2029 round found"}
+      ],
+      "fees": "Application fee KRW 120,000. Tuition per semester for Doctoral Engineering/Natural Science KRW 4,138,000. The guide does not state a PhD student stipend",
+      "how": "Apply the same way as the master's (global.seoultech.ac.kr) with a study plan; for Beam, the Fall round is around April–May 2029 following the current pattern",
+      "src": [
+        {"title": "SeoulTech Graduate Admission (global.seoultech.ac.kr)", "url": "https://global.seoultech.ac.kr/apply/graduate"},
+        {"title": "SeoulTech Fall Semester 2026 Admission Guidelines for International Students (PDF)", "url": "https://global.seoultech.ac.kr/storage/irt2/ckfinder/files/EBB35718E5664CCCA435391B09F75F16.pdf"}
+      ]
+    },
+    "ug": {
+      "programmes": "College of Engineering — School of Mechanical System Engineering (Intelligent Robotics Engineering), Mechanical Engineering, Electrical and Information Engineering, Computer Science and Engineering, etc.; taught mainly in Korean. The Global School of Liberal Studies (new in 2026) admits through the Engineering Track; from 2027 most international undergraduate admissions go through the Global School",
+      "language": [
+        "TOPIK 3 or above, or completion of Korean level 4 at SeoulTech / an IEQAS university or equivalent as listed in the guide",
+        "English-taught programmes (MSDE needs TOEFL iBT 80 / IELTS 6.0; Business Admin English Track / Global IT Convergence use TOEFL iBT 71 / IELTS 5.5)"
+      ],
+      "academic": ["Completed or expected to complete high school", "The applicant and parents are foreign nationals", "GED / home schooling / online not accepted"],
+      "special": ["Assessed on documents and an interview", "Art departments must submit a portfolio"],
+      "docs": ["Application, high school diploma and transcript with Apostille, language results, nationality/family documents, bank balance KRW 20,000,000 (on acceptance)"],
+      "deadlines": [
+        {"label": "Round 1 Fall 2026 (bachelor's)", "date": "2026-04-17", "note": "23 Mar – 17 Apr 2026; round 2 on 8–16 Jun 2026"}
+      ],
+      "fees": "Application fee KRW 120,000. Tuition per semester College of Engineering KRW 3,047,230",
+      "how": "Apply at global.seoultech.ac.kr, send the original documents, pass document screening/interview",
+      "src": [
+        {"title": "SeoulTech Fall Semester 2026 Admission Guidelines for International Students (PDF)", "url": "https://global.seoultech.ac.kr/storage/irt2/ckfinder/files/EBB35718E5664CCCA435391B09F75F16.pdf"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "SeoulTech International Student Scholarship (A) — international student scholarship for master's/PhD",
+      "levels": ["ms", "phd"],
+      "amount": "First semester 50–100% of tuition depending on academic record and language (the rate changes by semester); later semesters, a 75% reduction according to the department average",
+      "covers": "Part of tuition; duration for master's 4 semesters + 1 extra semester; PhD 4 semesters + 2 extra; Combined 7 + 2",
+      "eligibility": "All newly entering international students (first semester); for later semesters you need ≥6 credits in the previous semester, GPA ≥3.5, and no grade below C0",
+      "special": "Only one scholarship can be held (priority order RISE → Alliance → International Student); no scholarship for semesters beyond the limit",
+      "deadline": "2026-05-15",
+      "deadline_note": "Considered automatically when applying in the Fall 2026 round",
+      "url": "https://global.seoultech.ac.kr/storage/irt2/ckfinder/files/EBB35718E5664CCCA435391B09F75F16.pdf"
+    },
+    {
+      "name": "SeoulTech Alliance Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "Full tuition + first-year on-campus dormitory fee (first semester); later semesters full tuition",
+      "covers": "Duration for master's 4 semesters + 1; PhD 5 semesters + 1; Combined 7 + 2",
+      "eligibility": "Bachelor's degree or higher from a SeoulTech partner university: in Thailand these are Mahidol, Chulalongkorn, Chiang Mai, Thammasat (KMUTT is not on the list); later semesters need ≥6 credits, GPA ≥3.5, and nothing below C0",
+      "special": "The partner list may change; only one scholarship can be held; Beam graduated from KMUTT, so he does not meet the criteria according to the list read",
+      "deadline": "2026-05-15",
+      "deadline_note": "Considered when applying in the Fall 2026 round",
+      "url": "https://global.seoultech.ac.kr/storage/irt2/ckfinder/files/EBB35718E5664CCCA435391B09F75F16.pdf"
+    },
+    {
+      "name": "SEOULTECH–Seoul RISE Program Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "Full tuition for the standard period + an additional RISE programme participation grant (amount not stated)",
+      "covers": "Full tuition; the number of recipients depends on the annual budget",
+      "eligibility": "Master's/PhD students in science-engineering who can join RISE and intend to work and stay long-term in Korea; the department interviews and nominates, then the RISE Program Office makes the final selection",
+      "special": "Obligations: take part in industry-academic research from the first semester, reach TOPIK 4 or above, work and stay in Korea",
+      "deadline": "",
+      "deadline_note": "No date stated; selected after the department interview",
+      "url": "https://global.seoultech.ac.kr/storage/irt2/ckfinder/files/EBB35718E5664CCCA435391B09F75F16.pdf"
+    }
+  ],
+  "unverified": [
+    "Guides for the Spring 2027 (first semester) and Fall 2027 rounds with exact dates — the website gives only months (October/December and April/June); no 2027 PDF found",
+    "The PDF text does not make clear whether the Graduate School application round column (20 Apr–15 May 2026) applies to all master's/PhD programmes, nor the deadline for sending original master's/PhD documents",
+    "The master's/PhD application fee of KRW 120,000 was read from the application fee table (Graduate Single Application)",
+    "No requirement of the Dept. of Mechanical Design and Robot Engineering on contacting a professor first / publications / language was found; no lab salary or SeoulTech BK21 found; the /apply/scholar page has not been loaded",
+    "Whether SeoulTech is a designated GKS-G university was not checked",
+    "No SeoulTech intern / postdoc / job route found on the pages read"
+  ]
+}

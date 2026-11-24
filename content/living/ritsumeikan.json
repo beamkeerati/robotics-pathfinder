@@ -1,0 +1,100 @@
+{
+  "inst": "ritsumeikan",
+  "checked": "2026-11-24",
+  "city": "Kusatsu, Shiga (Biwako-Kusatsu Campus)",
+  "currency": "JPY",
+  "monthly": {
+    "rent": {
+      "low": 30000,
+      "high": 60000,
+      "note": "ช่วงจากหน้า Cost of Living ของ Ritsumeikan (ไม่ระบุปีและวิทยาเขต): ¥30,000–60,000; หอ BKC International House ¥44,000 (Type A) หรือ ¥51,000 (Type B) บวกค่าเครื่องนอน ¥2,000 และไฟฟ้า ¥2,900 (รวมน้ำและอินเทอร์เน็ต; อัตราสำหรับผู้เข้าอยู่ตั้งแต่ มี.ค. 2026)"
+    },
+    "food": {
+      "low": 30000,
+      "high": 50000,
+      "note": "อาหารพื้นฐาน ¥30,000–50,000 (หน้า Cost of Living ของ Ritsumeikan)"
+    },
+    "transport": {
+      "low": 12000,
+      "high": 12000,
+      "note": "ค่าเดินทางในพื้นที่ ¥12,000 (ค่าเดียวที่หน้าระบุ)"
+    },
+    "insurance": {
+      "low": 2000,
+      "high": 2000,
+      "note": "National Health Insurance ¥2,000 ตามหน้า (หมายเหตุในหน้าอ้างถึงนครเกียวโต; ตัวเลขนี้ต่ำมาก ควรตรวจกับ Kusatsu อีกครั้ง)"
+    },
+    "phone": {
+      "low": 4000,
+      "high": 4000,
+      "note": "โทรศัพท์มือถือ ¥4,000"
+    },
+    "other": {
+      "low": 39000,
+      "high": 39000,
+      "note": "รวมค่ากิจกรรม/สันทนาการ ¥25,000 + สาธารณูปโภค ¥10,000 + อินเทอร์เน็ต ¥4,000 (หากอยู่หอ BKC น้ำและเน็ตรวมอยู่ในค่าหอแล้ว จึงอาจซ้ำ)"
+    }
+  },
+  "official_total": "Ritsumeikan ประเมินรวม ¥117,000–167,000 ต่อเดือน (หน้า Cost of Living; ไม่ระบุปี/วิทยาเขต)",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "ไม่พบข้อมูลภาษี/ประกันสังคมของทุนหรือเงินเดือนบนหน้าที่อ่าน"
+  },
+  "one_off": [
+    {
+      "label": "ค่าสมัคร GSSE",
+      "amount": 5000,
+      "currency": "JPY"
+    },
+    {
+      "label": "ค่าแรกเข้า (ปี 2027; ผู้รับ MEXT ยกเว้น)",
+      "amount": 200000,
+      "currency": "JPY"
+    },
+    {
+      "label": "หอ BKC International House: ค่าแรกเข้าเท่าค่าเช่า 1 เดือน (Type A)",
+      "amount": 44000,
+      "currency": "JPY"
+    },
+    {
+      "label": "หอ BKC: ค่าทำความสะอาด",
+      "amount": 10000,
+      "currency": "JPY"
+    },
+    {
+      "label": "หอ BKC: ค่าดำเนินการ",
+      "amount": 10000,
+      "currency": "JPY"
+    }
+  ],
+  "src": [
+    {
+      "title": "Ritsumeikan Cost of Living",
+      "url": "https://en.ritsumei.ac.jp/lifecareer/cost-of-living/"
+    },
+    {
+      "title": "BKC International House (dormitory)",
+      "url": "https://en.ritsumei.ac.jp/lifecareer/dorm/bkc/"
+    },
+    {
+      "title": "Ritsumeikan Tuition and Fees AY2027",
+      "url": "https://www.ritsumei.ac.jp/file.jsp?id=505240"
+    },
+    {
+      "title": "GSSE Application Guidelines, September 2027 enrollment",
+      "url": "https://www.ritsumei.ac.jp/gr/file/202709se.pdf"
+    },
+    {
+      "title": "Ritsumeikan MEXT scholarship outline (September 2027 enrollment)",
+      "url": "https://en.ritsumei.ac.jp/admissions/file/MEXTScholarshipOutline.pdf"
+    }
+  ],
+  "unverified": [
+    "ตัวเลขเฉพาะวิทยาเขต BKC/Kusatsu (หน้า Cost of Living ไม่ระบุวิทยาเขตและปี)",
+    "ช่วงรับสมัครหอสำหรับนักศึกษาบัณฑิต (หน้าไม่ระบุ)",
+    "การเสียภาษีของทุน/เงินเดือน และอัตราหักสำหรับ RA",
+    "miscellaneous membership fees ปี 2027 (หน้าค่าเล่าเรียนโพสต์เฉพาะปี 2026)"
+  ]
+}

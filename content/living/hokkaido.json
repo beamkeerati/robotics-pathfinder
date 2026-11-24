@@ -1,0 +1,86 @@
+{
+  "inst": "hokkaido",
+  "checked": "2026-11-24",
+  "city": "Sapporo",
+  "currency": "JPY",
+  "monthly": {
+    "rent": {
+      "low": null,
+      "high": 38000,
+      "note": "ปลายสูง ¥38,000 = ห้อง 1 ห้อง–1LDK ใกล้มหาวิทยาลัย (ย่าน Kita-12/Kita-18); หน้ามหาวิทยาลัยระบุว่าหอพักนักศึกษาต่างชาติ/แชร์เฮาส์ถูกกว่าแต่ไม่ระบุตัวเลข (ไม่ระบุปีของข้อมูล)"
+    },
+    "food": {
+      "low": null,
+      "high": null,
+      "note": "ไม่พบตัวเลขรายเดือนบนหน้าทางการ (มีเพียงราคาสินค้ารายการ)"
+    },
+    "transport": {
+      "low": null,
+      "high": null,
+      "note": "ไม่พบ; นักศึกษาส่วนใหญ่เดินหรือปั่นจักรยาน ใช้รถเมล์/รถไฟใต้ดินราว 7% (ค่าโดยสารเริ่มต้น ¥200–210)"
+    },
+    "insurance": {
+      "low": null,
+      "high": null,
+      "note": "ไม่พบเบี้ย National Health Insurance บนหน้าที่อ่าน"
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": "ไม่พบ"
+    },
+    "other": {
+      "low": null,
+      "high": null,
+      "note": "ไม่พบ; ค่าสาธารณูปโภค ¥12,000 ต่อเดือนตามหน้า Living (ไม่นับรวมในช่องใดเพื่อไม่ซ้ำกับยอดรวมทางการ)"
+    }
+  },
+  "official_total": "Hokkaido University ประเมินค่าครองชีพนักศึกษาโสด ≈ ¥100,000 ต่อเดือน (หน้า e3 Living costs; ไม่รวมค่าเล่าเรียน)",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "ไม่พบข้อมูลภาษี/ประกันสังคมของทุนหรือเงินเดือน ป.เอกบนหน้าที่อ่าน; MEXT จ่ายเงินรายเดือน ¥144,000–145,000 (ยังไม่ได้ยืนยันว่าเสียภาษีหรือไม่)"
+  },
+  "one_off": [
+    {
+      "label": "ค่าสอบ e3 Special Selection (ยกเว้นสำหรับผู้รับ/ผู้จะได้ MEXT)",
+      "amount": 30500,
+      "currency": "JPY"
+    },
+    {
+      "label": "ค่าแรกเข้า (ยกเว้นสำหรับผู้รับ MEXT/CSC; ผู้จ่ายเองขอลดได้)",
+      "amount": 282000,
+      "currency": "JPY"
+    },
+    {
+      "label": "ค่าเล่าเรียนภาคแรก (¥267,900 ต่อภาค; ยกเว้นสำหรับผู้รับ MEXT/CSC)",
+      "amount": 267900,
+      "currency": "JPY"
+    }
+  ],
+  "src": [
+    {
+      "title": "e3 Living costs and tuition fee support",
+      "url": "https://eprogram.eng.hokudai.ac.jp/e3/scholarships/fees"
+    },
+    {
+      "title": "Hokkaido University: Living in Hokkaido",
+      "url": "https://futuregrad.oia.hokudai.ac.jp/living-environment?lang=en"
+    },
+    {
+      "title": "e3 Special Selection guidelines, April 2027 enrollment",
+      "url": "https://eprogram.eng.hokudai.ac.jp/e3/images/documents/Guidline_SS_DDP_MEXT/Guideline_SS_APR2027.pdf"
+    },
+    {
+      "title": "Hokkaido University International Houses",
+      "url": "https://www.oia.hokudai.ac.jp/cier/housing/?wovn=en"
+    }
+  ],
+  "unverified": [
+    "ค่าเช่าหอพักมหาวิทยาลัย (ตารางค่าธรรมเนียมเป็นสเปรดชีตที่เปิดอ่านไม่ได้)",
+    "อาหาร ค่าเดินทางรายเดือน ค่าโทรศัพท์ เบี้ยประกัน NHI",
+    "การเสียภาษีของทุน MEXT/JSPS และอัตราหักของเงินเดือน RA",
+    "หน้า Living ไม่ระบุปีของตัวเลขค่าเช่า/สาธารณูปโภค"
+  ]
+}

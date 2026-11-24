@@ -1,0 +1,102 @@
+{
+  "inst": "csiro",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "CSIRO does not award doctorates itself; students must enrol in a PhD at an Australian university and have a CSIRO co-supervisor through 2 kinds of supplementary awards: (1) the CSIRO Postgraduate Top-Up Scholarship (a supplement on top of RTP or an equivalent main scholarship) and (2) the 4-year CSIRO Industry PhD (iPhD) with an industry partner. Robotics: the Robotics and Autonomous Systems Group (Data61, Pullenvale/Brisbane), which has previously had a joint PhD with the QUT Centre for Robotics (multi-legged robots topic)",
+      "language": ["Depends on the university of enrolment (QUT: IELTS 6.5 / 6.0 in every skill; for ANU, UTS, Sydney see each one's file) — no separate CSIRO language requirement was found on the pages that could be read"],
+      "academic": [
+        "Top-Up: PhD applicants who have (or are expected to obtain) Class 1 or upper Class 2 honours or equivalent, and who are expected to receive an RTP or equivalent main scholarship starting in the same year (per the UOW page)",
+        "iPhD: must meet the PhD admission criteria of the partner university"
+      ],
+      "special": [
+        "Nationality restriction — Top-Up: the UOW page says 'available only to domestic candidates' and UOW lists 'Student type: Domestic students'",
+        "Nationality restriction — iPhD: the ANU page says the programme is open only to 'eligible Australian and New Zealand citizens and Australian permanent residents'",
+        "Summary for a Thai student: both awards are closed to people without Australian/New Zealand citizenship/residency, per the pages that could be read — you must apply for a university/RTP scholarship and find CSIRO as a co-supervisor directly",
+        "Requires a project co-supervised by CSIRO and the university; applicants must contact a supervisor at the university first"
+      ],
+      "docs": ["As set by the partner university; the Top-Up application goes through the CSIRO Careers page (Studentships and Scholarships) per the UOW page"],
+      "deadlines": [],
+      "fees": "No separate fee — the Top-Up is a supplement on top of a main scholarship; the amount was not found on the pages that could be loaded (csiro.au pages return HTTP 503)",
+      "how": "International students should pick a university that collaborates with CSIRO (e.g. QUT) and email a supervisor first about whether there is a project with RASG. Treat the Top-Up/iPhD as not open to Thai nationals unless CSIRO says otherwise",
+      "src": [
+        {"title": "CSIRO Top Up Scholarships (University of Wollongong)", "url": "https://www.uow.edu.au/research/graduate-research/scholarships/items/csiro-top-up-scholarships.php"},
+        {"title": "CSIRO Industry PhD Program (ANU)", "url": "https://science.anu.edu.au/study/research/iPhD"},
+        {"title": "Anthony Vanderkop — joint QCR/CSIRO RASG PhD", "url": "https://research.qut.edu.au/qcr/?p=4810"}
+      ]
+    },
+    "intern": {
+      "programmes": "CSIRO Undergraduate Vacation Studentships (many fields, including the 'Technology' group) and postgraduate studentship/internship programmes by business unit; at RASG, contact through the 'Careers and Placements' page of CSIRO Robotics",
+      "language": [],
+      "academic": ["From information found (the main CSIRO pages were not opened): must be currently studying a bachelor's degree at an Australian higher-education institution — students at universities outside Australia therefore do not qualify, except for some group-specific announcements open to international students with full work rights"],
+      "special": ["The 'Undergraduate Vacation Studentships – Technology' posting on jobs.csiro.au says it is closed (page dated 14 Jul 2026) but states no eligibility or salary", "The 2026/27 round is closed; the 2027/28 round is normally announced around July (from previous rounds, not an official announcement)"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "Not found on the web (the posting does not state a salary)",
+      "how": "Watch announcements at jobs.csiro.au in mid-year; for international students, it is better to try the visiting student route through a supervisor at a partner university (e.g. QUT QCR)",
+      "src": [
+        {"title": "Undergraduate Vacation Studentships – Technology (CSIRO jobs)", "url": "https://jobs.csiro.au/job/Various-Undergraduate-Vacation-Studentships-Technology/1364274166/"},
+        {"title": "Contact us — Careers and Placements (CSIRO Robotics)", "url": "https://research.csiro.au/robotics/contact-us/"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "CSIRO Early Research Career (CERC) Postdoctoral Fellowships and CERC Engineering Fellowships (advertised as separate positions by topic, e.g. those currently listed are in biomass, PFAS, chemical profiling, aquaculture — not robotics); for RASG, follow announcements via the Careers page",
+      "language": [],
+      "academic": ["CERC Postdoctoral Fellow: PhD completed", "CERC Engineering Fellow: bachelor's in engineering + MSc or MEng with equivalent research and development output", "Details on time limits (e.g. ≤ 3 years after graduation) and salary are in each posting — the pages read do not state them"],
+      "special": ["The main CERC page that could be read states no nationality or visa restriction (each posting may — you must open each position)"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "Salary not found on the main CERC page",
+      "how": "See the postings on jobs.csiro.au (CERC Postdoctoral and Engineering Fellowships page) and apply per position; check work rights and visa in the job details",
+      "src": [
+        {"title": "CERC Postdoctoral and Engineering Fellowships (CSIRO jobs)", "url": "https://jobs.csiro.au/go/CERC-Postdoctoral-and-Engineering-Fellowships/7829300"},
+        {"title": "Work with us — Careers (CSIRO Robotics)", "url": "https://research.csiro.au/robotics/work-with-us/"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "CSIRO Postgraduate Top-Up Scholarship",
+      "levels": ["phd"],
+      "amount": "Not found on the web (the pages that could be loaded do not state the amount)",
+      "covers": "A supplement on top of a university main scholarship (e.g. RTP) for projects co-supervised by CSIRO and the university on CSIRO's priority research topics",
+      "eligibility": "PhD students who have or are expected to obtain Class 1 / upper Class 2 honours or equivalent and are expected to receive an RTP or equivalent starting in the same year; the UOW page says 'only to domestic candidates' on the open research topics",
+      "special": "Not open to international applicants per the UOW page; apply through the CSIRO Careers page — Studentships and Scholarships",
+      "deadline": "",
+      "deadline_note": "No closing date found on the pages that could be read",
+      "url": "https://www.uow.edu.au/research/graduate-research/scholarships/items/csiro-top-up-scholarships.php"
+    },
+    {
+      "name": "CSIRO Industry PhD (iPhD) Program",
+      "levels": ["phd"],
+      "amount": "Not found on the web",
+      "covers": "A 4-year joint CSIRO–university–industry partner funding package, with time working in industry",
+      "eligibility": "Only Australian citizens/permanent residents and New Zealand citizens who meet the PhD admission criteria of the partner university (per the ANU page)",
+      "special": "Not open to Thai applicants; conditions may change by programme",
+      "deadline": "",
+      "deadline_note": "No closing date found on the pages that could be read (CSIRO page unreadable)",
+      "url": "https://science.anu.edu.au/study/research/iPhD"
+    },
+    {
+      "name": "CSIRO Early Research Career (CERC) Postdoctoral / Engineering Fellowships",
+      "levels": ["postdoc"],
+      "amount": "Not found on the web (stated in each posting)",
+      "covers": "CSIRO research positions",
+      "eligibility": "PhD (Postdoctoral) or bachelor's in engineering + MSc/MEng with equivalent output (Engineering)",
+      "special": "No nationality requirement found on the main page; check each posting",
+      "deadline": "",
+      "deadline_note": "Depends on each posting",
+      "url": "https://jobs.csiro.au/go/CERC-Postdoctoral-and-Engineering-Fellowships/7829300"
+    }
+  ],
+  "unverified": [
+    "The main CSIRO pages (csiro.au: postgraduate scholarships, undergraduate vacation studentships, CERC, iPhD rules) returned HTTP 503 every time, so nationality criteria, amounts and closing dates could not be read from the source — the information above comes from UOW/ANU pages and jobs.csiro.au",
+    "Top-Up and iPhD amounts and the EOI/application open and close dates",
+    "Eligibility and salary of the vacation studentship and postgraduate studentship (the 2027/28 round not yet announced)",
+    "Whether the CSIRO vacation studentship is open to students at universities outside Australia (search results say some postings, e.g. Space and Astronomy, are open to international students with 'full work rights', but that page was not opened)",
+    "CERC: no nationality/visa provisions or salary found",
+    "No robotics positions among the CERC postings listed as of the check date",
+    "Student visa: CSIRO is not an institution that issues a CoE for student visas — no official page found",
+    "QS ranking: CSIRO is not a university, so it has no ranking"
+  ]
+}

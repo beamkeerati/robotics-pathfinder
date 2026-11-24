@@ -1,0 +1,61 @@
+{
+ "inst": "eth",
+ "checked": "2026-11-24",
+ "city": "Zurich",
+ "currency": "CHF",
+ "monthly": {
+  "rent": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  }
+ },
+ "official_total": "ETH advises budgeting CHF 20,000–26,000 per year for average living and study costs (about CHF 1,667–2,167 per month; the monthly figures are divided by us from the annual total)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "The ETH pages that could be opened do not give the doctoral student salary rate, gross or net, and do not give tax/social insurance deduction rates; the ETH scholarship page (via search results, full page not opened) says only that the scholarship is topped up with part-time work to reach 'the minimum salary of a doctoral student at ETH', without giving a figure"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "ETH Zurich - Financial (living and study costs)",
+   "url": "https://www.ethz.ch/en/studies/financial.html"
+  },
+  {
+   "title": "EPFL - Manage your budget (Swiss figure for reference)",
+   "url": "https://www.epfl.ch/education/studies/en/preparation-epfl/manage-budget"
+  }
+ ],
+ "unverified": [
+  "ETH does not split rent/food/transport/insurance into categories (only an annual total), so the categories are left null",
+  "ETH doctoral salary and Swiss tax/social insurance deduction rates: not found on official pages (the page ethz.ch/en/doctorate/employment.html has no figures and the linked salary page returned 404)",
+  "The year of the 20,000–26,000 estimate is not stated"
+ ]
+}

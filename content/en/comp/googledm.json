@@ -1,0 +1,21 @@
+{
+  "inst": "googledm",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "Google PhD Fellowship, East Asia zone: maximum nominees per university",
+      "value": "A university may nominate at most 3 students; 1-year award, USD 10K",
+      "year": "2026",
+      "official": true,
+      "note": "Not an acceptance rate; the official page does not state the total number of awardees or applicants",
+      "src": {"title": "Google PhD Fellowship", "url": "https://research.google/programs-and-events/phd-fellowship/"}
+    }
+  ],
+  "signals": [
+    "The Google PhD Fellowship requires nomination by the university (the first gate is your department choosing you)",
+    "The Student Researcher Program says candidates are considered across Google's AI teams by degree level and location, with no guarantee of a robotics team"
+  ],
+  "read": "Assessed that the Google PhD Fellowship for Korea is possible if you enter a PhD in 2029 and a professor nominates you, but USD 10K is supplementary money, not a full scholarship; Student Researcher at MS/PhD level is the clearest internship route, but no competition figures are published",
+  "unverified": ["No official number of applicants/recipients for the PhD Fellowship or acceptance rate for Student Researcher was found", "The blog posts announcing recipients were not checked (web search quota ran out)"]
+}

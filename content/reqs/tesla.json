@@ -1,0 +1,47 @@
+{
+  "inst": "tesla",
+  "checked": "2026-11-24",
+  "levels": {
+    "job": {
+      "programmes": "Reinforcement Learning Engineer, Locomotion, Optimus (Palo Alto, CA, full-time, on-site) และตำแหน่ง controls/software ของ Optimus; ภาษาอังกฤษ",
+      "language": ["ประกาศไม่ระบุคะแนนภาษา"],
+      "academic": ["ประกาศ RL Locomotion ไม่ระบุวุฒิการศึกษา"],
+      "special": [
+        "Python ระดับ production พร้อม NumPy และ PyTorch",
+        "พื้นฐานหุ่นยนต์: geometry, linear algebra, kinematics, dynamics, probability, statistics",
+        "ความรู้ ML/RL หรือพื้นฐาน optimization-based planning and control แข็งแรง",
+        "ประสบการณ์กับหุ่นยนต์จริง โดยเฉพาะ legged robot ที่มี DoF มาก; sim-to-real หรือความเข้าใจฟิสิกส์ลึก",
+        "Preferred: impedance / adaptive / force control หรือ MPC บนฮาร์ดแวร์",
+        "ไม่ได้ขอผลงานตีพิมพ์ในประกาศ; ไม่มีข้อความเรื่องวีซ่า/sponsorship/export control ในหน้าที่อ่านได้",
+        "เงินเดือนที่ประกาศ USD 140,000-420,000 ต่อปี + stock"
+      ],
+      "docs": ["ไม่ระบุในประกาศที่อ่านได้"],
+      "deadlines": [{"label": "RL Engineer, Locomotion, Optimus (ปิดรับแล้ว)", "date": "2026-05-15", "note": "โพสต์ 2026-04-16; ประกาศ Tesla เปิดใหม่เป็นรอบ ๆ"}],
+      "fees": "",
+      "how": "สมัครออนไลน์ผ่าน tesla.com/careers (ต้องตรวจสอบประกาศปัจจุบันเอง เพราะเปิดหน้าทางการโดยอัตโนมัติไม่ได้)",
+      "src": [{"title": "RL Engineer, Locomotion, Optimus (mirror ของประกาศ Tesla)", "url": "https://www.career.com/job/tesla-motors-inc/reinforcement-learning-engineer-locomotion-optimus/j202506260348407025714"}]
+    },
+    "intern": {
+      "programmes": "Tesla Internship: Reinforcement Learning Engineer, Optimus (Palo Alto, CA); ยังมี internship ด้าน Robotics Modeling & Simulation, Physics Engine, Software Controls ของ Optimus ตามผลค้นหา",
+      "language": ["ไม่ระบุ"],
+      "academic": ["กำลังเรียนปริญญาขั้นสูงด้าน CS, robotics, ML หรือสาขาใกล้เคียง วันจบอยู่ระหว่างปี 2025-2026 (ตามข้อความของประกาศ Summer 2026 ฉบับ mirror)", "internship สำหรับนักศึกษาที่ยังลงทะเบียนเรียน; ผู้จบแล้วไม่กลับไปเรียนให้สมัครงานประจำ"],
+      "special": [
+        "ประสบการณ์ end-to-end robot learning ผ่าน imitation learning หรือ RL; tactile/vision sensing เป็นข้อได้เปรียบ",
+        "ขั้นต่ำ 12 สัปดาห์ full-time on-site; นักศึกษา CPT ต้องเช็คกับโรงเรียนว่าทำงาน 40 ชม./สัปดาห์ได้ไหม",
+        "ไม่ได้ขอผลงานตีพิมพ์; ไม่มีข้อความ sponsorship สำหรับนักศึกษาต่างชาตินอกสหรัฐ"
+      ],
+      "docs": ["ไม่ระบุ"],
+      "deadlines": [{"label": "Internship RL Engineer, Optimus (Summer 2026 ตามชื่อ ปิดรับแล้ว)", "date": "2026-07-08", "note": "โพสต์ 2026-06-09 ตามหน้า mirror; ข้อความ mirror มีวันที่เริ่มงานขัดกับชื่อรอบ"}],
+      "fees": "ค่าตอบแทน intern ไม่ระบุในหน้าที่อ่านได้",
+      "how": "สมัครผ่าน tesla.com/careers เมื่อมีรอบ internship เปิด (Summer/Fall)",
+      "src": [{"title": "Internship, RL Engineer, Optimus Summer 2026 (mirror)", "url": "https://www.career.com/job/tesla-motors-inc/internship-reinforcement-learning-engineer-optimus-summer-2026/j202602170648286115435"}]
+    }
+  },
+  "scholarships": [],
+  "unverified": [
+    "tesla.com/careers และ tesla.com/AI ตอบ 403 ทุกครั้ง จึงไม่ได้อ่านหน้าทางการ ข้อมูลมาจาก mirror ของ career.com",
+    "ไม่พบข้อความ visa sponsorship / export control / citizenship ในประกาศ Optimus ที่อ่านได้ (ไม่ได้แปลว่าไม่มี)",
+    "ประกาศ Controls ของ Optimus (MPC, SLIP) ไม่ได้เปิดอ่านเต็ม (หน้า mirror ตอบ 403/404)",
+    "ไม่พบทุน/fellowship ของ Tesla"
+  ]
+}

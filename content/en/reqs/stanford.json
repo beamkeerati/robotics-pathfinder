@@ -1,0 +1,121 @@
+{
+  "inst": "stanford",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "Robotics-related PhDs: Mechanical Engineering, Computer Science, Electrical Engineering, Aeronautics and Astronautics (Dynamics, Guidance, Control, and Autonomy group) — taught in English; you may apply to 1 programme per year, Autumn intake only (CS) ",
+      "language": [
+        "Minimum to be considered for admission (Graduate Admissions): TOEFL iBT 90 (taken before 21 Jan 2026) or 4.5 (taken from 21 Jan 2026 on the new scale) or IELTS Academic 7; each programme may set a higher bar",
+        "Below TOEFL 109 (old) / 5.5 (new) / IELTS 8 you must take the English Placement Test after enrolling, with no exceptions",
+        "Scores are valid for 2 years; ETS institution code 4704; IELTS is sent by e-delivery to 'Stanford University Graduate'",
+        "Submitting scores is waived if: your first language is English / you earned a degree from a university taught entirely in English / you have 2 or more years of continuous full-time work or study in English within the last 10 years"
+      ],
+      "academic": [
+        "ME: requires a BS in engineering, physics or an equivalent science (or about to graduate); holders of or students in an MS should apply directly to the PhD",
+        "AA: requires a bachelor's equivalent to a U.S. bachelor's; an MS is not required",
+        "CS: you need not have a CS degree but must have a quantitative background; the MS and PhD are separate programmes and the MS does not automatically lead to the PhD, so apply directly to the PhD",
+        "GRE: ME does not accept or consider it (through the Jan 2027 round); CS 'does not require and does not consider'; EE 'not required'; the AA page does not mention the GRE",
+        "EE: no minimum GPA is set"
+      ],
+      "special": [
+        "No need to contact an advisor before applying: the ME department does not advise individual applicants (ask Mechanical@stanford.edu), and in the supplementary form you may choose up to 3 ME professors whose work matches your interests; CS says students spend the 'first few months' getting to know professors before choosing an advisor",
+        "AA: the committee may interview some applicants; Statement of Purpose of at most 2 pages, stating the proposed research and suitable professors",
+        "Publications: CS has you list publications and a website in the form; the ME/AA pages set no publication requirement",
+        "The ME page does not explain any post-graduation obligation"
+      ],
+      "docs": [
+        "Statement of Purpose (at most 2 pages single-spaced), CV/resume, PhD Supplementary Information form (ME: 5 prompts)",
+        "3 letters of recommendation (at least 1 academic; ME/AA/CS recommend at least 2 academic), sent online, Interfolio not accepted",
+        "Transcripts (unofficial) from every institution attended for more than 1 year",
+        "TOEFL/IELTS scores unless waived"
+      ],
+      "deadlines": [
+        {"label": "Autumn 2027 — ME", "date": "2026-12-01", "note": "Already passed; ME announces results from mid to late March"},
+        {"label": "Autumn 2027 — AA", "date": "2026-12-01", "note": "Results announced from February"},
+        {"label": "Autumn 2027 — CS", "date": "2026-12-08", "note": "Opens 15 Sep 2026; the page does not clearly state the year, presumed to be Autumn 2027; results expected Feb 2027"}
+      ],
+      "fees": "Application fee USD 125 (CS and AA); AA has a fee waiver programme. ME says there is an application fee but the page does not give the amount. Tuition is not stated on the pages read because PhD students are funded: the ME department says 'All PhD students are fully funded'; in the School of Engineering, at least the equivalent of a 20 hr/week RA + the required tuition (amount not stated)",
+      "how": "For a 2029 application, choose the department matching your target lab (ME/CS/EE/AA) → submit the Stanford Graduate Admissions online application before the December deadline → send 3 letters of recommendation → the department reviews and announces results in Feb–Mar. The 2029 schedule has not been announced; the Autumn 2027 round is used as an example",
+      "src": [
+        {"title": "ME — PhD Admissions", "url": "https://me.stanford.edu/academics-admissions/graduate-programs/doctoral-program/phd-admissions"},
+        {"title": "ME — Admissions FAQ", "url": "https://me.stanford.edu/admissions/admissions-frequently-asked-questions"},
+        {"title": "AA — PhD Admissions", "url": "https://aa.stanford.edu/academics-admissions/graduate-admissions/phd-admissions"},
+        {"title": "CS — PhD FAQ", "url": "https://www.cs.stanford.edu/admissions/phd-admissions-frequently-asked-questions"},
+        {"title": "CS — Application checklists", "url": "https://www.cs.stanford.edu/admissions/graduate-application-checklists"},
+        {"title": "CS — Application deadlines", "url": "https://www.cs.stanford.edu/admissions-graduate-application-deadlines"},
+        {"title": "EE — Application instructions", "url": "https://ee.stanford.edu/admissions/eligibility"},
+        {"title": "Graduate Admissions — Test scores", "url": "https://gradadmissions.stanford.edu/apply/test-scores"}
+      ]
+    },
+    "ms": {
+      "programmes": "MS in Mechanical Engineering (and MS in other departments) — English; people who already hold an MS in ME or a nearby field are not eligible to apply for the MS ME",
+      "language": ["The same Graduate Admissions English criteria apply: minimum TOEFL iBT 90/4.5 or IELTS 7"],
+      "academic": ["You may apply to only 1 programme per year; GRE not accepted (ME through Jan 2027)", "PhD applicants who are not admitted are automatically considered for the MS, but ME says this happens 'very rare'"],
+      "special": ["Most MS students are self-funded; first-year assistantships for MS students are rare and there is no central database, so you must contact professors yourself", "The MS cannot be done entirely online"],
+      "docs": ["Online application + application fee, 3 letters of recommendation, transcripts (unofficial), language scores"],
+      "deadlines": [{"label": "Autumn 2027 — ME MS", "date": "2026-12-01", "note": "Already passed"}],
+      "fees": "MS tuition not found on the pages read (not found on the web); the USD 125 application fee is confirmed only from the CS/AA pages",
+      "how": "Apply online through Stanford Graduate Admissions under the ME department; a GKS student who will finish the MS in 2029 does not need this level",
+      "src": [{"title": "ME — Admissions FAQ", "url": "https://me.stanford.edu/admissions/admissions-frequently-asked-questions"}]
+    },
+    "intern": {
+      "programmes": "Visiting Student Researcher (VSR): a graduate student enrolled at another university who does research with a Stanford professor without enrolling in courses",
+      "language": ["International VSRs must show enough English score for the visa (from a search result of one department; the CEAS page that was read sets none)"],
+      "academic": ["Must be currently studying for a graduate degree at another university (central policy)", "Any Stanford professor can act as sponsor, with the department chair's signature"],
+      "special": ["A Stanford professor must sponsor you first: the CEAS page says you must have a clear relationship with a professor and must be able to work very independently (this is a CEAS rule, not a School of Engineering rule)", "A VSR cannot hold an RA/TA or a university scholarship/stipend; the department may pay from unrestricted funds or hire on an hourly basis", "Duration 1–12 months, extendable by 1–3 months with approval; stays under 31 days do not need VSR status"],
+      "docs": ["DS-2019 from the Bechtel International Center for the J-1 visa", "Proof of funds held by the department"],
+      "deadlines": [],
+      "fees": "VSRs pay a monthly fee (set year by year; no figure found on the pages read) + Campus Health Service fee + Cardinal Care insurance (or equivalent); minimum proof of finances USD 2,500/month (CEAS recommends USD 4,000); Stanford does not pay VSRs",
+      "how": "Contact the professor who will sponsor you → the department and chair approve → request a DS-2019 → pay the fee on arrival; start at least several months ahead (CEAS says the visa can take up to 6 months)",
+      "src": [
+        {"title": "DoResearch — Visiting Student Researchers", "url": "https://doresearch.stanford.edu/policies/research-policy-handbook/non-faculty-research-appointments/visiting-student-researchers"},
+        {"title": "CEAS — Becoming a Visiting Student Researcher", "url": "https://ceas.stanford.edu/opportunities/becoming-visiting-student-researcher"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "Postdoc positions at Stanford",
+      "language": [],
+      "academic": ["A PhD is required (no detailed requirements found on the pages read)"],
+      "special": ["'Appointments are initiated by faculty sponsors via departmental administrators' — a professor must initiate the hire; there is no central application round", "Postdocs can apply for funding themselves from government agencies/foundations/institutions/Stanford"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "No minimum stipend found on the pages read",
+      "how": "Contact a professor directly or look at the open positions list at the Office of Postdoctoral Affairs",
+      "src": [{"title": "Stanford Postdoctoral Affairs", "url": "https://postdocs.stanford.edu/"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Knight-Hennessy Scholars (KHS)",
+      "levels": ["phd", "ms"],
+      "amount": "Living-cost and study stipend plus tuition (amount not stated on the FAQ page)",
+      "covers": "Tuition for up to 3 years depending on programme length + living and education stipend + one round trip to Stanford per year + the King Global Leadership programme",
+      "eligibility": "Citizens of any country; first bachelor's degree must have been earned within 7 years (Autumn 2027 = 2020 or later; master's degree holders may still apply if they meet this condition); must be admitted to both a Stanford programme and KHS; must apply separately from the department; Stanford is not yet accepting applications from people in Iran",
+      "special": "No obligation stated; up to ~100 are accepted per year from 7 schools (in 2025, 82 were accepted, 46% holding non-US passports)",
+      "deadline": "2026-10-06",
+      "deadline_note": "The Autumn 2027 round closed 6 Oct 2026 13:00 PT (per the AA page); opened 1 Jun 2026. For a 2029 PhD you must apply in the Oct 2028 round; caution: the 7 years are counted from the first bachelor's degree (2026), so you still qualify",
+      "url": "https://knight-hennessy.stanford.edu/admission/faqs-frequently-asked-questions"
+    },
+    {
+      "name": "School of Engineering PhD funding (RA/TA/fellowship)",
+      "levels": ["phd"],
+      "amount": "Amount not stated; at least the equivalent of a 20 hr/week RA + the required tuition",
+      "covers": "Tuition + salary at department standards, through a fellowship, research/teaching assistantship or training grant for as long as you remain in good standing",
+      "eligibility": "All PhD students in the School of Engineering (AA page); ME says 'All PhD students are fully funded'",
+      "special": "The ME department says to seek external funding such as the NSF Graduate Fellowship Program (which, from general knowledge, is limited to US citizens/residents — the ME page does not say so, re-check)",
+      "deadline": "",
+      "deadline_note": "No separate application: considered together with the department application",
+      "url": "https://aa.stanford.edu/academics-admissions/graduate-admissions/phd-admissions"
+    }
+  ],
+  "unverified": [
+    "The yearly MS tuition and the PhD stipend as numbers (the pages read give no amounts)",
+    "ME/EE application fee (the pages do not give the amount — USD 125 is confirmed only for CS and AA)",
+    "Summer research programmes for students studying abroad — no official page found that lists them",
+    "Postdoc conditions/salary and undergraduate admission — not checked",
+    "2029 application information (the Autumn 2027 round is used instead)",
+    "Minimum TOEFL 90 vs 4.5 comes from the new scale after 21 Jan 2026 (the ME page warns to check); the GSB page gives different figures from the central page (not an engineering page)",
+    "Scholarships specifically for Thai citizens (e.g. Thai government scholarships) — not searched this round",
+    "The PhD Financial Assistance and Funding pages of the EE/CS departments have not been opened"
+  ]
+}

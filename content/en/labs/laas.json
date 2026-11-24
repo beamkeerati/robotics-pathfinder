@@ -1,0 +1,89 @@
+{
+  "inst": "laas",
+  "directory": {"title": "LAAS-CNRS Robotics department (teams Gepetto, RAP, RIS)", "url": "https://www.laas.fr/en/departments/rob"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "gepetto",
+      "name": "Gepetto team",
+      "pi": "Nicolas Mansard",
+      "dept": "Robotics department, LAAS-CNRS",
+      "url": "https://www.laas.fr/en/teams/gepetto/",
+      "fields": ["legged", "humanoid", "control", "planning"],
+      "fit": "high",
+      "focus": "A team that analyses and builds the movement of anthropomorphic systems: motion planning and control, mechatronic design of full-size humanoid robots and small quadrupeds, and analysis of human movement. Platforms are TALOS (humanoid) and Solo / Sassa (quadruped). The team's open-source software is Pinocchio (kinematics/dynamics), Crocoddyl (predictive control / multi-contact optimal control) and Humanoid Path Planner",
+      "members": "heads and scientific executives 10 · ITA 3 · postdoc 3 · PhD 15 · intern 1 · guest 6 · total 38 (counted from the team page)",
+      "members_n": 38,
+      "intl": "Website is in English; the team's software and documentation are in English; the working language in the lab is not stated on the page",
+      "alumni": "The team page has no alumni list, but lists theses from 2016-2025, such as Maximilien Naveau (2016), Wilson Jallet (2024), Sébastien Kleff (2024); no information found on where they went after graduating",
+      "join": "The LAAS website has a Rejoindre/Job offers section; at the time of reading (2026-11-24) Gepetto's only posting was the internship 'Zero-order trajectory optimization' (posted in 2023). You must email team members directly to ask about PhD / stage projects; contact through the LAAS job offers page",
+      "levels": ["intern", "phd", "postdoc"],
+      "recent": [
+        "Crocoddyl: An Efficient and Versatile Framework for Multi-Contact Optimal Control (Mastalli et al.; year/venue not stated on the page)",
+        "Thesis: Wilson Jallet (2024) and Sébastien Kleff (2024) in the team's thesis list",
+        "Prehensile Manipulation Planning (Lamiraux & Mirabel; year/venue not stated on the page)"
+      ],
+      "src": [
+        {"title": "Gepetto team page", "url": "https://www.laas.fr/en/teams/gepetto/"},
+        {"title": "Gepetto: Motion planning and control in robotics", "url": "https://www.laas.fr/en/teams/gepetto/motion-planning-and-control-in-robotics/"},
+        {"title": "LAAS job offers", "url": "https://www.laas.fr/en/offres/"}
+      ],
+      "unverified": ["No alumni page / post-graduation destinations found", "The team page does not state that RL for locomotion is a core strand (the emphasis is optimal control / MPC)", "Working language in the lab (French/English)"]
+    },
+    {
+      "id": "ris",
+      "name": "Robotics and InteractionS (RIS)",
+      "pi": "François Félix Ingrand",
+      "dept": "Robotics department, LAAS-CNRS",
+      "url": "https://www.laas.fr/en/teams/ris/",
+      "fields": ["planning", "hri", "aerial", "other"],
+      "fit": "medium",
+      "focus": "Autonomous mobile robots that combine perception, reasoning, learning and action; themes are decisional architecture, planning and learning, motion planning, human-robot interaction/cooperation, aerial robotics and structural bioinformatics; Rachid Alami is a scientific executive",
+      "members": "40 in total according to the directory: head 1 · scientific executive 12 · PhD 14 · postdoc 3 · PhD guest 3 · ITA 2 · intern 2 · partnership guest 2 · affiliate 1",
+      "members_n": 40,
+      "intl": "Website is in English; no information found on the share of international students",
+      "alumni": "Not found on the web",
+      "join": "See the postings on the LAAS job offers page (there is an internship 'Robust Motion Planning and Control for Aerial Robots' posted in 2025 and a postdoc 'Control-Aware Motion Planning' starting 01.11.24, which has already passed); the team page does not itself state open positions",
+      "levels": ["intern", "phd", "postdoc"],
+      "recent": ["Postdoc 'Control-Aware Motion Planning' for Robotics (RIS team posting)", "Internship 'Robust Motion Planning and Control for Aerial Robots' (2025)"],
+      "src": [
+        {"title": "RIS team page", "url": "https://www.laas.fr/en/teams/ris/"},
+        {"title": "LAAS job offers", "url": "https://www.laas.fr/en/offres/"}
+      ],
+      "unverified": ["alumni", "Latest publications (the team page that could be read does not state them)"]
+    },
+    {
+      "id": "rap",
+      "name": "Robotics, Action and Perception (RAP)",
+      "pi": "Patrick Danès",
+      "dept": "Robotics department, LAAS-CNRS",
+      "url": "https://www.laas.fr/en/teams/rap/",
+      "fields": ["perception", "slam", "manipulation", "field", "rl"],
+      "fit": "low",
+      "focus": "Algorithms for visual perception, sensor-based control and navigation, interactive mobile manipulation and multi-sensor data fusion; mobile robots, mobile manipulators and agricultural/orchard robots (for example a vine-pruning robot)",
+      "members": "head 1 · scientific executive about 7 · ITA 6 · postdoc 5 · PhD 6 · about 25 in total (counted from the team page)",
+      "members_n": 25,
+      "intl": "Website is in English",
+      "alumni": "Not found on the web",
+      "join": "The team page shows 7 postings, including PhD 'Perception uncertainty quantification for Integrity-Aware SLAM' (starting 01.10.26), PhD 'Dynamical Variational Autoencoders for Resilient Aerial-Ground Robot Fleets' (starting 04.01.27) and internships such as 'Reinforcement Learning for Automated Vine Pruning' and 'LiDAR Markers Detector'; apply through the LAAS job offers page",
+      "levels": ["intern", "phd", "postdoc"],
+      "recent": ["Internship: Reinforcement Learning for Automated Vine Pruning (posted 11.09.26)", "PhD: Dynamical Variational Autoencoders for Resilient Aerial-Ground Robot Fleets (posted 09.10.26)"],
+      "src": [
+        {"title": "RAP team page", "url": "https://www.laas.fr/en/teams/rap/"},
+        {"title": "LAAS job offers", "url": "https://www.laas.fr/en/offres/"}
+      ],
+      "unverified": ["alumni", "Number of scientific executives (the page's sections are not clearly divided)"]
+    }
+  ],
+  "funding": [
+    "Doctoral employment contract (contrat doctoral) tied to each research project: LAAS announces PhDs topic by topic on the CNRS/LAAS jobs portal; the 2026 national minimum for a contrat doctoral is 2,300 EUR per month (gross) according to the etudiant.gouv.fr page; 3-year contract, no nationality condition stated on that page",
+    "CIFRE (PhD with a company): the etudiant.gouv.fr page states it is open with 'no nationality condition'",
+    "ANITI (Toulouse AI institute) has a Scholarships section and research internships; the main page does not state amounts or conditions"
+  ],
+  "funding_src": [
+    {"title": "etudiant.gouv.fr: Le contrat doctoral", "url": "https://www.etudiant.gouv.fr/fr/contrats-doctoraux-financement-doctoral-523"},
+    {"title": "ANITI", "url": "https://aniti.univ-toulouse.fr/"},
+    {"title": "LAAS job offers", "url": "https://www.laas.fr/en/offres/"}
+  ],
+  "notes": "LAAS-CNRS is a CNRS research laboratory in Toulouse and does not award doctorates itself; the degree comes from a Toulouse university through the EDSYS doctoral school (ED 309; jointly accredited by UT-UT2, UT-INP, UT-INSA, UT-ISAE, UT-ENAC). LAAS says it brings together students from 5 doctoral schools. The Gepetto team emphasises optimal control / MPC (Pinocchio, Crocoddyl) more than RL"
+}

@@ -1,0 +1,108 @@
+{
+  "inst": "epfl",
+  "directory": {"title": "EPFL lab pages (epfl.ch/labs/...) actually opened — no overall directory page that could be opened was found", "url": "https://www.epfl.ch/labs/biorob/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "biorob",
+      "name": "Biorobotics Laboratory (BioRob)",
+      "pi": "Auke Ijspeert",
+      "dept": "EPFL School of Engineering (STI)",
+      "url": "https://www.epfl.ch/labs/biorob/",
+      "fields": ["legged", "humanoid", "control", "rl", "soft"],
+      "fit": "high",
+      "focus": "Studies locomotion control, sensorimotor coordination and learning in both animals and robots, using neuromechanical simulation, coupled nonlinear oscillators (CPG) with amphibious / legged / reconfigurable robots, humanoid control and exoskeletons; example robots are Cheetah-cub (a compliant quadruped) and Salamandra robotica",
+      "members": "Professor 1 · postdoc 7 (including 1 visiting) · collab. scientifique 2 · PhD 11 · secretary 1 · technician 1 · 23 people in total (counted from the People page)",
+      "members_n": 23,
+      "intl": "Website and working language are English; no information found on the share of international members",
+      "alumni": "Not found on the web (there is no alumni page)",
+      "join": "PhD: you must first be admitted to an EPFL doctoral programme (e.g. robotics) (deadlines are generally 15 Apr and 15 Dec according to the lab's openings page), then email Prof. Ijspeert with a motivation letter and a copy of the application; the currently advertised position is a postdoc/PhD on the neuromechanics of human walking using a humanoid robot (start Sep 2026; the postdoc is closed, the PhD is open until filled); no internship/master project listing found on the openings page (there is a separate teaching/student projects page)",
+      "levels": ["phd", "postdoc"],
+      "recent": ["Cheetah-cub quadruped (featured robot on the home page)", "Salamandra robotica (amphibious robot)"],
+      "src": [
+        {"title": "BioRob home", "url": "https://www.epfl.ch/labs/biorob/"},
+        {"title": "BioRob people", "url": "https://www.epfl.ch/labs/biorob/people/"},
+        {"title": "BioRob openings", "url": "https://www.epfl.ch/labs/biorob/openings/"}
+      ],
+      "unverified": ["Where alumni go", "List of recent work (the publications page was not read)", "Internship / master project channel"]
+    },
+    {
+      "id": "lasa",
+      "name": "Learning Algorithms and Systems Laboratory (LASA)",
+      "pi": "Aude Billard",
+      "dept": "EPFL School of Engineering (STI)",
+      "url": "https://www.epfl.ch/labs/lasa/",
+      "fields": ["manipulation", "humanoid", "control", "hri"],
+      "fit": "medium",
+      "focus": "Develops methods for humans to teach dexterous skills to robots, so that they move smoothly and adapt immediately to obstacles/disturbances: catching flying objects, robust manipulation, deformable objects, dual-arm, humanoid control, shared control and safety; the lab's textbook: Learning for Adaptive and Reactive Robot Control (MIT Press)",
+      "members": "Professor 1 · doctoral assistants 5 · scientific assistants 5 · scientists 3 · others 5 · 19 people in total (counted from the People page)",
+      "members_n": 19,
+      "intl": "Website is in English; no information found on the share of international members",
+      "alumni": "Not found on the web",
+      "join": "The Jobs page states that positions are full and applications are not currently being accepted; there are separate Prospective Students and Student Projects pages (not yet read)",
+      "levels": ["phd", "postdoc"],
+      "recent": ["Learning for Adaptive and Reactive Robot Control (MIT Press, textbook)"],
+      "src": [
+        {"title": "LASA home", "url": "https://www.epfl.ch/labs/lasa/"},
+        {"title": "LASA people", "url": "https://www.epfl.ch/labs/lasa/people/"},
+        {"title": "LASA jobs", "url": "https://www.epfl.ch/labs/lasa/jobs/"}
+      ],
+      "unverified": ["The lab head is only implied (the home page mentions Prof. Aude Billard but does not say she is head of LASA)", "alumni", "Individual recent publications"]
+    },
+    {
+      "id": "lis",
+      "name": "Laboratory of Intelligent Systems (LIS)",
+      "pi": "Dario Floreano",
+      "dept": "EPFL School of Engineering (STI)",
+      "url": "https://www.epfl.ch/labs/lis/",
+      "fields": ["aerial", "soft", "other"],
+      "fit": "low",
+      "focus": "AI and robotics that combine biology and engineering: aerial robotics (nature-inspired drones flying in confined spaces and in swarms), soft wearable robotics and soft robotics",
+      "members": "Professor 1 · doctoral assistants 10 · postdocs 2 · sciencepreneurs 4 · others 6 · 23 people in total (counted from the People page)",
+      "members_n": 23,
+      "intl": "Website is in English",
+      "alumni": "Not found on the web",
+      "join": "There is an open positions page at https://www.epfl.ch/labs/lis/open-positions/ (details not yet read)",
+      "levels": ["phd", "postdoc"],
+      "recent": ["No publication list found on the home page that was read"],
+      "src": [
+        {"title": "LIS home", "url": "https://www.epfl.ch/labs/lis/"},
+        {"title": "LIS people", "url": "https://www.epfl.ch/labs/lis/people/"}
+      ],
+      "unverified": ["alumni", "Content of the open positions page", "Recent work"]
+    },
+    {
+      "id": "create",
+      "name": "CREATE Lab",
+      "pi": "",
+      "dept": "EPFL School of Engineering (STI)",
+      "url": "https://www.epfl.ch/labs/create/",
+      "fields": ["manipulation", "soft", "other"],
+      "fit": "low",
+      "focus": "Develops fabrication and computational design tools to build robots with new capabilities, and uses robots to run large-scale physical experiments / data-driven design; examples are a tomato-harvesting gripper designed with ChatGPT-3 and a silicone raspberry for training fruit-picking robots",
+      "members": "Not found on the web (the team page only shows 49 former members: master thesis 21, intern 13, E3 fellow 8, PhD 2 etc.)",
+      "members_n": null,
+      "intl": "Website is in English; many past interns / master thesis students / E3 fellows (nationality unknown)",
+      "alumni": "The Team Members page shows 49 former members by role but does not state where they went",
+      "join": "There is an openings page at https://www.epfl.ch/labs/create/create-lab/openings/ (not yet read); many former members were master thesis students and interns, so the lab probably takes ms/intern but this needs further checking",
+      "levels": ["intern", "ms", "phd"],
+      "recent": ["Tomato-harvesting gripper designed with ChatGPT-3 (2023 news)", "Silicone raspberry for training harvesting robots (2022 news)"],
+      "src": [
+        {"title": "CREATE Lab home", "url": "https://www.epfl.ch/labs/create/"},
+        {"title": "CREATE Lab team", "url": "https://www.epfl.ch/labs/create/create-lab/team-members/"}
+      ],
+      "unverified": ["Name of the lab head", "Current members", "Where alumni go", "Content of the openings page"]
+    }
+  ],
+  "funding": [
+    "EPFL Master Excellence Fellowship: CHF 10,000 per semester, open to students starting a Master's (including those with a bachelor's from elsewhere); for the 2nd year you need ≥50 ECTS and an average grade ≥5.0/6; you must tick the fellowship box in the Master application and submit in the first round: 15 Dec (via IS-Academia) — applying after that can still be considered for admission but is not eligible for the fellowship",
+    "Master tuition from the autumn 2025 semester: international students who move to Switzerland to study pay CHF 2,190 per semester (previously CHF 730; Swiss students still pay CHF 730)",
+    "PhD students at EPFL are doctoral assistants who receive a salary: starting at CHF 55,225 per year (gross, effective 1 Jan 2026); you must be admitted to the doctoral programme before you can be hired; those with external funding get a top-up to the standard rate per EPFL's target"
+  ],
+  "funding_src": [
+    {"title": "EPFL Master excellence fellowships", "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/"},
+    {"title": "EPFL tuition fee and other fees", "url": "https://www.epfl.ch/education/studies/en/rules-and-procedures/study-taxes/tuition-fee-other-fees/"},
+    {"title": "EPFL doctoral students' salary", "url": "https://www.epfl.ch/education/phd/doctoral-studies-structure/doctoral-students-salary/"}
+  ],
+  "notes": "The first-round deadline for the Master + fellowship application is 15 Dec (via IS-Academia) — very close. For a PhD you must go through the doctoral programme first, then contact the PI (the BioRob page states the general deadlines as 15 Apr / 15 Dec). The clearest legged/humanoid lab found is BioRob (Ijspeert); not all other EPFL labs were checked."
+}

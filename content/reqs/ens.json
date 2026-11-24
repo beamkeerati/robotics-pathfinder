@@ -1,0 +1,127 @@
+{
+  "inst": "ens",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "ENS-PSL International Selection (สายวิทยาศาสตร์และอักษรศาสตร์) เข้าปี 3 ปริญญาตรี (L3) หรือ M1 แล้วเรียน Master (M1+M2) + 72 ECTS เพื่อรับ ENS graduate degree (DENS) รวม 3 ปี; ไม่มีหลักสูตร Robotics โดยตรง ผู้เลือกสาย Sciences เลือกสาขา (ตอบสอบได้ภาษาอังกฤษหรือฝรั่งเศส)",
+      "language": [
+        "Sciences: ไม่กำหนดระดับภาษา; ตอบข้อสอบปากเปล่าได้เป็นฝรั่งเศสหรืออังกฤษ; มีคอร์สภาษาฝรั่งเศสให้ผู้ผ่านการคัดเลือก; จดหมายสมัครเขียนเป็นฝรั่งเศสหรืออังกฤษ",
+        "Arts & Humanities: ต้องการฝรั่งเศสประมาณ B1 (ไม่มีใบรับรองบังคับ)",
+        "หลักสูตรแต่ละวิชาสอนเป็นฝรั่งเศสหรืออังกฤษแล้วแต่ภาควิชา"
+      ],
+      "academic": [
+        "อายุต่ำกว่า 26 ปีในวันเปิดรับสมัคร",
+        "Sciences: เรียนปริญญาตรีในมหาวิทยาลัยต่างประเทศอย่างน้อย 1 ปี และครบ 2 ปีตอนลงทะเบียน; ไม่เคยสมัคร International Selection มาก่อน; ไม่เคยเรียนในสถาบันฝรั่งเศสเกิน 6 เดือนในปีแข่งขันและปีก่อนหน้า",
+        "ต้องมีวุฒิมัธยมและทรานสคริปต์มหาวิทยาลัย; ไม่มี GPA ขั้นต่ำที่ระบุ"
+      ],
+      "special": [
+        "ไม่ต้องมีอาจารย์ตอบรับก่อน แต่ต้องผ่านสอบ: ข้อสอบปากเปล่าทางวิทยาศาสตร์ (น้ำหนัก 6) และสัมภาษณ์วัฒนธรรมวิทยาศาสตร์/แรงจูงใจ (น้ำหนัก 3) ผ่าน videoconference",
+        "ต้องเรียน DENS ควบคู่ปริญญาโท และต้องได้ 72 ECTS ภายใน 3 ปี; เรียน Master ที่ ENS หรือมหาวิทยาลัยพันธมิตร",
+        "ผู้ได้รับคัดเลือกไม่ผูกพันข้าราชการ 10 ปี ตามที่ FAQ ระบุ; หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์",
+        "ภาษาฝรั่งเศสไม่บังคับสำหรับสาย Sciences (หน้าไม่ระบุข้อกำหนดภาษาฝรั่งเศส) และมีคอร์สฝรั่งเศสให้ผู้ได้รับคัดเลือก"
+      ],
+      "docs": [
+        "Sciences: วุฒิมัธยม, ทรานสคริปต์มหาวิทยาลัย, CV, จดหมายแรงจูงใจ 1–3 หน้า (ฝรั่งเศสหรืออังกฤษ), จดหมายแนะนำ 2–4 ฉบับผ่าน OnePSL30",
+        "รวมทุกไฟล์เป็น PDF เดียวผ่านลิงก์ที่ส่งมาหลังกรอกฟอร์มเบื้องต้น; ห้ามใช้อีเมล @icloud.com"
+      ],
+      "deadlines": [
+        { "label": "International Selection 2027 สาย Sciences (เปิด 16 ต.ค.–15 ธ.ค. 2026)", "date": "2026-12-15", "note": "สอบ 3–19 มี.ค. 2027 ผล 26 มี.ค. (14:00 เวลาปารีสตามผลค้นหา); ตามหน้ายังมีบรรทัดที่ขัดกันเรื่องปี" }
+      ],
+      "fees": "รัฐจ่ายค่าเล่าเรียนในมหาวิทยาลัยรัฐ แต่ต้องจ่ายค่าลงทะเบียน (หน้าเขียนว่า 'update incoming' ยังไม่ระบุจำนวน); ผู้ผ่านคัดเลือกได้ทุน €1,000 ต่อเดือน 36 เดือน (จ่ายเข้าบัญชีฝรั่งเศส) และที่พัก; ไม่ใช่เงินเดือน",
+      "how": "สมัครผ่านแพลตฟอร์ม OnePSL30 ก่อน 15 ธ.ค. 2026 (ไม่รับอีเมล/ไปรษณีย์) หากผ่านรอบแรกจะได้สอบปากเปล่าและสัมภาษณ์ในเดือน มี.ค. ผลประกาศ 26 มี.ค. 2027 (Beam ต้องตรวจเงื่อนไขอายุและการเรียนที่ต่างประเทศ)",
+      "src": [
+        { "title": "International selection (ENS-PSL)", "url": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection" },
+        { "title": "FAQ about International selection", "url": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection/faq-about-international" },
+        { "title": "Master's degrees admissions procedures (PSL)", "url": "https://psl.eu/en/education/admissions/graduate-admissions/masters-degrees-admissions-procedures" }
+      ]
+    },
+    "phd": {
+      "programmes": "PSL PhD Tracks (5 ปี Master+PhD; Computer Science, Chemistry, Life Sciences, Astrophysics เปิดรับ 2027), PSL Graduate Program in Computer Science doctoral contracts (ENS-PSL), Inria PhD positions (ประกาศเป็นตำแหน่ง)",
+      "language": [
+        "PSL PhD Tracks: ภาษาอังกฤษ C1 แนะนำ (ต้องมีหลักฐาน); สัมภาษณ์ทางไกลเป็นภาษาอังกฤษ",
+        "Inria: ตำแหน่ง PhD ที่ผลค้นหาพบใช้ภาษาอังกฤษ ไม่ต้องใช้ฝรั่งเศส (ไม่ได้เปิดอ่านประกาศ)"
+      ],
+      "academic": [
+        "PSL PhD Tracks: ปริญญาตรี 180 ECTS (หรือปีสุดท้าย) หรือปริญญาโท ต้องผ่านเกณฑ์ของ Master นั้น; เข้าได้เฉพาะ M1 เท่านั้น ไม่รับเข้า M2 หรือ PhD ปี 1 โดยตรง",
+        "PSL CS doctoral contract: Master 2 ด้าน CS/คณิตศาสตร์ หรือเทียบเท่า (วิศวกรรมหรือปริญญาโทต่างประเทศ) ทุกสัญชาติ"
+      ],
+      "special": [
+        "PSL CS doctoral contract: ต้องมี thesis supervisor ในหน่วย PSL เขียน commitment letter และสมัครคู่กัน (ผู้สมัครต้องติดต่ออาจารย์ก่อน); co-supervision ระหว่างสถาบัน PSL/ต่างประเทศได้ลำดับความสำคัญ",
+        "PSL PhD Tracks: ต้องมีโครงการวิจัย 1–2 หน้า, SoP 1 หน้า, ผู้รับรอง 2 คน; ประสบการณ์แล็บมีน้ำหนัก; หน้า PhD Tracks ไม่ระบุหุ่นยนต์ (สาย Engineering ไม่เปิดรับรอบ Sept 2027)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ (Inria/PSL ส่วนกลาง ไม่ระบุ)",
+        "วีซ่า: ใช้ researcher-talent passport (ไม่ใช้ Études en France สำหรับ PhD)"
+      ],
+      "docs": [
+        "PSL PhD Tracks: CV วิชาการ, ทรานสคริปต์และวุฒิ (PDF เดียว), SoP 1 หน้า, โครงการวิจัย 1–2 หน้า, ผลภาษาอังกฤษ C1, ผู้รับรอง 2 คน",
+        "PSL CS contract: PDF เดียว ประกอบด้วย thesis project, commitment letter, motivation letter, CV, ทรานสคริปต์ L1–M2"
+      ],
+      "deadlines": [
+        { "label": "PSL PhD Tracks เริ่มเรียน ก.ย. 2027", "date": "2026-12-14", "note": "11:59 pm CET; สัมภาษณ์ ม.ค.–มี.ค. 2027; ผล ก.พ.–เม.ย." },
+        { "label": "PSL CS doctoral contracts 2026 (ปิดแล้ว)", "date": "2026-05-06", "note": "รอบถัดไปต้องเช็คเมื่อประกาศ" }
+      ],
+      "fees": "PSL PhD Tracks: ช่วง Master €1,000 ต่อเดือน ปีละ 10 เดือน (2 ปี) แล้วสัญญาจ้างปริญญาเอก gross อย่างน้อย €2,300 ต่อเดือน 3 ปี; ค่าเล่าเรียน ที่พัก และเดินทางไม่รวม (มีที่พักการันตีปีแรก). PSL CS doctoral contract: ประมาณ €2,300 gross ต่อเดือนปีแรก 2026-27 (~€1,700 net) 3 ปี; จ่ายค่าเล่าเรียน €397/ปี + CVEC €105/ปีเอง",
+      "how": "สองทางหลัก: (1) PSL PhD Tracks สมัครผ่านพอร์ทัล PSL ก่อน 14 ธ.ค. 2026 แล้วสัมภาษณ์เป็นอังกฤษ (ไม่รับสาย robotics/engineering) (2) ติดต่ออาจารย์ PSL/ENS หรือทีม Inria ก่อน แล้วสมัครตามประกาศ (PSL CS contract ให้ supervisor เขียน commitment letter ส่วน Inria สมัครผ่าน jobs.inria.fr ตามตำแหน่ง)",
+      "src": [
+        { "title": "PSL PhD Tracks", "url": "https://psl.eu/en/education/find-your-curriculum/psl-phd-tracks" },
+        { "title": "PSL Graduate Program in Computer Science: Doctoral contracts", "url": "https://pginfo.ens.psl.eu/last/call_phd_en.html" },
+        { "title": "International admissions procedures at PSL", "url": "https://psl.eu/en/international-admissions-procedures-psl" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "ENS-PSL International Selection grant",
+      "levels": ["ms"],
+      "amount": "€1,000 ต่อเดือน 36 เดือน (สาย Sciences) + ที่พัก (จ่ายเฉพาะเข้าบัญชีฝรั่งเศส)",
+      "covers": "3 ปี DENS + Master; ไม่ใช่เงินเดือน; ปีพักการเรียนไม่จ่าย (สูงสุด 2 ปี)",
+      "eligibility": "อายุต่ำกว่า 26 ปี; เรียนมหาวิทยาลัยต่างประเทศ ≥1 ปี (≥2 ปีตอนลงทะเบียน); ผ่านสอบคัดเลือก",
+      "special": "ต้องลงทะเบียน DENS และต้องได้ 72 ECTS ใน 3 ปี; ไม่ผูกพันข้าราชการ 10 ปี; หน้าไม่ระบุผลงานตีพิมพ์",
+      "deadline": "2026-12-15",
+      "deadline_note": "รอบ 2027 สาย Sciences",
+      "url": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection/faq-about-international"
+    },
+    {
+      "name": "PSL PhD Tracks grants",
+      "levels": ["phd"],
+      "amount": "€1,000 ต่อเดือน (10 เดือน) 2 ปีช่วง Master แล้วสัญญาจ้าง gross ≥ €2,300 ต่อเดือน 3 ปี",
+      "covers": "โปรแกรม 5 ปีเต็ม (ไม่รวมค่าเล่าเรียน/ที่พัก/เดินทาง)",
+      "eligibility": "ปริญญาตรี 180 ECTS ขึ้นไป; อังกฤษ C1; เข้าเฉพาะ M1; ทุกสัญชาติ",
+      "special": "สาขา Engineering ไม่เปิดรับรอบ ก.ย. 2027 (เปิดเฉพาะ Chemistry, Life Sciences, Astrophysics, CS); ประสบการณ์แล็บมีน้ำหนัก",
+      "deadline": "2026-12-14",
+      "deadline_note": "11:59 pm CET; เริ่มเรียน ก.ย. 2027",
+      "url": "https://psl.eu/en/education/find-your-curriculum/psl-phd-tracks"
+    },
+    {
+      "name": "France Excellence Eiffel Scholarship (doctoral level via ENS)",
+      "levels": ["phd"],
+      "amount": "€2,000 ต่อเดือน (ตามหน้า ENS) + ค่าเดินทาง ประกัน ที่พักช่วยเหลือ",
+      "covers": "ตามที่หน้า ENS ระบุ: ค่ากินอยู่ ค่าเดินทาง ประกัน และสวัสดิการอื่น",
+      "eligibility": "ไม่ใช่พลเมืองฝรั่งเศส อายุไม่เกิน 35 (แคมเปญ 2026); ต้องได้รับการเสนอชื่อโดยสถาบันฝรั่งเศส; ENS ไม่ส่งชื่อระดับ ป.โท",
+      "special": "สถาบันฝรั่งเศสเป็นผู้เสนอชื่อ (ไม่สมัครเอง)",
+      "deadline": "2026-11-22",
+      "deadline_note": "รอบปี 2027 ปิดแล้ว",
+      "url": "https://www.ens.psl.eu/en/une-formation-d-exception/formations/echanges-internationaux/other-exchange-programs-and"
+    },
+    {
+      "name": "PSL Graduate Programs Excellence Grants / PRAIRIE Merit Scholarship",
+      "levels": ["ms"],
+      "amount": "ไม่ระบุจำนวนในหน้า",
+      "covers": "ทุนระหว่าง M1/M2 ของโปรแกรม PSL (Computer Science, Mathematics and Applications, IASD ฯลฯ)",
+      "eligibility": "ทุกสัญชาติ (Computer Science และ PRAIRIE AI-related masters) ตามผลการเรียนและแรงจูงใจ",
+      "special": "ไม่มีโปรแกรม Robotics โดยตรง; รายละเอียดแต่ละทุนอยู่ในหน้าของโปรแกรม",
+      "deadline": "",
+      "deadline_note": "ไม่ระบุวันปิดรับในหน้ารวม",
+      "url": "https://psl.eu/en/education/scholarships-and-grants-graduate-students"
+    }
+  ],
+  "unverified": [
+    "ENS-PSL หลักสูตรหุ่นยนต์ระดับ ป.โท: ไม่พบ; ค่าลงทะเบียนและคะแนนภาษาของโปรแกรม PSL Master แต่ละตัวไม่ได้อ่าน (หน้ากลางไม่ระบุ)",
+    "กำหนดปิดรับ International Selection: หน้ามีบรรทัดที่ขัดกันเรื่องปี (2026 vs 2027) ตัวเลข 2026-12-15 อ่านจากหน้า key dates",
+    "Inria PhD: ไม่ได้เปิดประกาศจริง (jobs.inria.fr/…/2026-10078 ตอบหน้า error); ข้อมูลเงินเดือน €2,300 และภาษาอังกฤษมาจากผลค้นหาเท่านั้น; ไม่พบกำหนดรับสมัครกลางของ Inria Paris",
+    "Inria postdoc / ENS postdoc / ตำแหน่ง research engineer: ไม่ได้ตรวจหน้าทางการ จึงไม่ใส่ระดับ postdoc/job",
+    "ENS การฝึกวิจัย/visiting student สำหรับ ป.โท จากมหาวิทยาลัยอื่น: หน้า 'other exchange programs' ไม่กล่าวถึง internship",
+    "PSL PhD Tracks สาย Engineering/robotics: ไม่เปิดรับรอบ 2027 ตามหน้า; หน้าแนะนำใช้เส้นทาง Master (M1) ทั่วไป",
+    "ผลงานตีพิมพ์ที่คาดหวังสำหรับ PhD ที่ ENS/PSL/Inria: หน้าที่อ่านไม่ระบุ",
+    "ENS Group–CSC PhD เฉพาะพลเมืองจีน จึงไม่ใส่"
+  ]
+}

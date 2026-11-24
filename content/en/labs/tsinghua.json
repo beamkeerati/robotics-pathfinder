@@ -1,0 +1,93 @@
+{
+  "inst": "tsinghua",
+  "directory": {"title": "IIIS Research Groups (Tsinghua Embodied AI Lab, Vision and Robotics Lab) + Department of Automation faculty pages", "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Tsinghua_Embodied_AI_Lab.htm"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "isrlab",
+      "name": "Intelligent Systems and Robotics Laboratory (ISR Lab)",
+      "pi": "Jianyu Chen",
+      "dept": "Institute for Interdisciplinary Information Sciences (IIIS)",
+      "url": "https://iiis.tsinghua.edu.cn/en/info/1018/1037.htm",
+      "fields": ["humanoid", "legged", "rl", "control"],
+      "fit": "high",
+      "focus": "Jianyu Chen's group works on reinforcement learning, control and foundation models to build general-purpose robots. Notable work is Humanoid-Gym and Denoising World Model Learning (DWL) for humanoid locomotion on the XBot-S / XBot-L robots of Robot Era (a company Chen founded)",
+      "members": "The official pages do not list all members (the lab website group.iiis.tsinghua.edu.cn/~isrlab would not open when checked); only the co-authors of the DWL work are visible: 2 master's · 2-3 PhD students (not the size of the whole lab)",
+      "members_n": null,
+      "intl": "The IIIS pages are in English; no information on the share of international students found",
+      "alumni": "Not found on the web",
+      "join": "No admissions page for the lab found; the IIIS page has only the general email iiis@mail.tsinghua.edu.cn and a Join Us link for faculty/postdoc/staff. Email the professor directly and apply through Tsinghua's international student admissions system",
+      "levels": ["ms", "phd"],
+      "recent": ["Humanoid-Gym (RL-based humanoid locomotion platform)", "Denoising World Model Learning (DWL) for humanoid locomotion, RSS"],
+      "src": [{"title": "Jianyu Chen profile, IIIS", "url": "https://iiis.tsinghua.edu.cn/en/info/1018/1037.htm"}],
+      "unverified": ["Number of members", "Alumni", "Channel / announcements for student admissions", "Exact publication year of Humanoid-Gym", "The lab's own website (could not be reached)"]
+    },
+    {
+      "id": "huoshen",
+      "name": "Robot Control Laboratory / Huoshen RoboCup humanoid team",
+      "pi": "Mingguo Zhao",
+      "dept": "Department of Automation",
+      "url": "https://www.au.tsinghua.edu.cn/en/info/1062/3520.htm",
+      "fields": ["humanoid", "rl", "control", "legged"],
+      "fit": "medium",
+      "focus": "The Huoshen team (founded 2004) competes in RoboCup AdultSize humanoid soccer and works on humanoid hardware/software, fast fall recovery with curriculum RL, and end-to-end learning from images",
+      "members": "Has undergraduate and graduate students, but the page does not state a number",
+      "members_n": null,
+      "intl": "The department pages have an English version; no information on international students found",
+      "alumni": "The page says some former members founded startups (including a company that sells robots to the team) and lead robotics companies, but does not give names or numbers",
+      "join": "No admissions announcement found; the page gives only the department phone number (010) 62789010. Email the professor directly",
+      "levels": ["ms", "phd"],
+      "recent": ["Fast fall recovery for humanoids with curriculum RL", "RoboCup AdultSize humanoid soccer (3 vs 3 / 5 vs 5 tests)"],
+      "src": [{"title": "Zhao Mingguo / Huoshen team, Dept. of Automation", "url": "https://www.au.tsinghua.edu.cn/en/info/1062/3520.htm"}],
+      "unverified": ["Number of members", "Names of alumni", "Application channel", "The lab's own website"]
+    },
+    {
+      "id": "embodied-ai",
+      "name": "Tsinghua Embodied AI Lab",
+      "pi": "Huazhe Xu",
+      "dept": "Institute for Interdisciplinary Information Sciences (IIIS)",
+      "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Tsinghua_Embodied_AI_Lab.htm",
+      "fields": ["rl", "manipulation", "perception", "other"],
+      "fit": "medium",
+      "focus": "Deep RL, robotics, computer vision and tactile sensing. Work listed on the lab page: Arraybot, the 9DTact tactile sensor, DP3 (imitation learning), MENTOR (RL on real robots), DenseMatcher",
+      "members": "The official page does not list members",
+      "members_n": null,
+      "intl": "The page is in English; no information on international students found",
+      "alumni": "Not found on the web",
+      "join": "The lab page says it accepts long-term interns (more than 6 months, mainly early-year students) and full-time researchers/engineers/postdocs (details are in a linked Zhihu article). General email iiis@mail.tsinghua.edu.cn",
+      "levels": ["intern", "postdoc", "phd"],
+      "recent": ["DP3 (3D diffusion policy / imitation learning)", "MENTOR, real-robot RL", "9DTact tactile sensor"],
+      "src": [{"title": "Tsinghua Embodied AI Lab page", "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Tsinghua_Embodied_AI_Lab.htm"}],
+      "unverified": ["Number of members", "Alumni", "This lab's legged/locomotion work", "Year of each piece of work", "Channel for master's/PhD admissions"]
+    },
+    {
+      "id": "vision-robotics",
+      "name": "Vision and Robotics Lab",
+      "pi": "Yang Gao",
+      "dept": "Institute for Interdisciplinary Information Sciences (IIIS)",
+      "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Vision_and_Robotics_Lab.htm",
+      "fields": ["humanoid", "manipulation", "rl", "perception"],
+      "fit": "medium",
+      "focus": "The goal is universal embodied intelligent agents. Topics: humanoid robot control, dexterous manipulation, VLA models, tactile sensing; the latest news on the page is Any-point Trajectory Modeling (ATM) for policy learning (2024)",
+      "members": "This page shows only the PI (there is a separate People page that was not opened)",
+      "members_n": null,
+      "intl": "The page is in English",
+      "alumni": "Not found on the web",
+      "join": "No position announcements on this page; it has the general IIIS Join Us link (faculty/postdoc/staff)",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["Any-point Trajectory Modeling (ATM) for policy learning, 2024"],
+      "src": [{"title": "Vision and Robotics Lab page", "url": "https://iiis.tsinghua.edu.cn/en/Research/Research_Groups/Vision_and_Robotics_Lab.htm"}],
+      "unverified": ["Number of members", "Alumni", "Channel for student admissions", "Direct legged work"]
+    }
+  ],
+  "funding": [
+    "Chinese Government Scholarship (CSC) full award, master's: CNY 3,000/month; PhD: CNY 3,500/month (Tsinghua Financial Aids page)",
+    "Beijing Government Scholarship (BGS) and Tsinghua University Tuition Scholarship: cover full or partial tuition for one academic year; the page does not state a monthly amount",
+    "Note: the figures of CNY 600 (master's) / 2,750 (PhD) per month belong to the Shenzhen campus (SIGS), not Beijing"
+  ],
+  "funding_src": [
+    {"title": "Tsinghua Financial Aids (international students)", "url": "https://www.tsinghua.edu.cn/enven/EAA/Financial_Aids.htm"},
+    {"title": "Tsinghua SIGS Financial Support (Shenzhen campus)", "url": "https://www.sigs.tsinghua.edu.cn/en/7413/list.htm"}
+  ],
+  "notes": "No dedicated legged locomotion lab was found at Tsinghua Beijing from the pages that could be opened — the closest work is the humanoid locomotion RL of Jianyu Chen (ISR Lab) and Mingguo Zhao (Huoshen), so labs in Mechanical Engineering/CS were not checked further. The ISR Lab website must be checked manually because it would not open."
+}

@@ -1,0 +1,86 @@
+{
+  "inst": "koreauniv",
+  "directory": {"title": "Korea University School of Mechanical Engineering: research fields / labs", "url": "https://me.korea.ac.kr/eng/research/field.html?tkind=1"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "physical-robotics",
+      "name": "Physical Robotics Laboratory",
+      "pi": "Seungwoo Hong",
+      "dept": "School of Mechanical Engineering (dual affiliation: School of Smart Mobility)",
+      "url": "https://seungwoo-hong.github.io/",
+      "fields": ["legged", "humanoid", "rl", "control", "planning"],
+      "fit": "high",
+      "focus": "Asst. Prof. Seungwoo Hong (started at KU in Mar 2025; postdoc at MIT Biomimetic Robotics Lab with Sangbae Kim; PhD at KAIST DRCD Lab) works on dynamic legged robots (humanoid, quadruped), combining model-based optimal control / whole-body MPC with learning and GPU parallelization; platforms worked on previously: MIT Humanoid, KAIST HOUND, MARVEL, LIGHTDOG (hydraulic), Gazelle",
+      "members": "PhD 1 · MS 1 · bachelor's 14 · Postdoc 0 · 16 in total (counted from the People page)",
+      "members_n": 16,
+      "intl": "The website is in English; international students and the lab's working language are not stated",
+      "alumni": "Not found on the web (the lab opened in 2025 and has no alumni yet)",
+      "join": "Email seungwoohong@korea.ac.kr with a single PDF: 1-2 page cover letter, CV, transcript (students) / research statement (postdoc); the website says 'always looking' with no specific positions, and takes graduates, postdocs and student assistants in hardware design + planning/control (model-based or learning-based)",
+      "levels": ["intern", "ms", "phd", "postdoc"],
+      "recent": [
+        "Agile Perceptive Multiskill Locomotion for Quadrupedal Robots in the Wild (Science Robotics, 2026, cover article)",
+        "Residual MPC: Blending Reinforcement Learning with GPU-Parallelized Model Predictive Control (IEEE T-RO, 2026, accepted)",
+        "Design of LIGHTDOG: A High Payload-to-Weight, Hose-less Hydraulic Quadrupedal Robot (IJRR, 2025, accepted)"
+      ],
+      "src": [
+        {"title": "Seungwoo Hong homepage", "url": "https://seungwoo-hong.github.io/"},
+        {"title": "People", "url": "https://seungwoo-hong.github.io/people"},
+        {"title": "Contact / how to apply", "url": "https://seungwoo-hong.github.io/contact"},
+        {"title": "KU Mechanical Engineering research fields", "url": "https://me.korea.ac.kr/eng/research/field.html?tkind=1"}
+      ],
+      "unverified": ["Alumni", "RA funding / student stipend in the lab", "Working language of the lab", "Robots actually used in the KU lab (the robot list is earlier work from MIT/KAIST)"]
+    },
+    {
+      "id": "isr",
+      "name": "Intelligent Systems & Robotics Lab (ISR-LAB)",
+      "pi": "Woo Jin Chung",
+      "dept": "School of Mechanical Engineering",
+      "url": "https://isr.korea.ac.kr/",
+      "fields": ["planning", "slam", "field", "perception"],
+      "fit": "low",
+      "focus": "Field mobile robots: position estimation, traversability analysis, path planning; projects on a human-following robot and navigation at Incheon Airport, delivery robots (with Woowa Brothers), COEX, and a produce-hauling robot for greenhouses",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web; contact TEL 02-3290-3375 (Room 431 Innovation Hall)",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "ISR-LAB", "url": "https://isr.korea.ac.kr/"},
+        {"title": "KU Mechanical Engineering research fields (PI name)", "url": "https://me.korea.ac.kr/eng/research/field.html?tkind=1"}
+      ],
+      "unverified": ["PI name on the lab website (taken from the department page)", "Number of members", "Alumni"]
+    },
+    {
+      "id": "ku-irl",
+      "name": "Intelligent Robotics Lab (KU)",
+      "pi": "Jae Bok Song",
+      "dept": "School of Mechanical Engineering",
+      "url": "https://me.korea.ac.kr/eng/research/field.html?tkind=1",
+      "fields": ["manipulation", "planning", "slam", "hri"],
+      "fit": "low",
+      "focus": "Navigation, manipulation, robotic systems and haptics (according to the department's research fields page); the lab's own website could not be opened (robotics.korea.ac.kr failed to load)",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [{"title": "KU Mechanical Engineering research fields", "url": "https://me.korea.ac.kr/eng/research/field.html?tkind=1"}],
+      "unverified": ["Lab website", "Members", "Alumni", "How to apply"]
+    }
+  ],
+  "funding": [
+    "GKS University Track: the NIIED 2026 guideline lists Korea University as Type A (general track); contact the Graduate School Administration Office graduate1@korea.ac.kr / 2-3290-1358; KU's own quota and schedule were not checked; benefits per the guideline: tuition, airfare, language training, monthly allowance",
+    "KU Graduate School Scholarship for International Students (new entrants, first semester only): Type A Global Leader — 100% of tuition and entrance fee + allowance of 500,000 KRW/month for 4 months (GPA 3.57/4.0 or above and TOEFL iBT 90 / IELTS 7.0 / TOPIK 6); Type C Natural Science & Engineering — 65% of tuition (GPA 3.14/4.0 or above and TOEFL iBT 82 / IELTS 6.0 / TOPIK 4); later semesters are reselected by GPA; cannot be combined with GKS",
+    "Lab support (RA stipend): not found on the web"
+  ],
+  "funding_src": [
+    {"title": "KU Graduate School: scholarship for international students", "url": "https://graduate2.korea.ac.kr/scholarship/scholarships.html"},
+    {"title": "NIIED 2026 GKS-G Application Guidelines (copy hosted on esteri.it)", "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"}
+  ],
+  "notes": "Seungwoo Hong is the only professor at KU who fits the user's legged/RL/MPC field (all information is from his personal website; the lab is still small and mostly undergraduates). Per the Contact page, email the professor before applying. Only the School of Mechanical Engineering's KU lab list was checked; other departments (Electrical/AI/Smart Mobility) have not been checked. The Mechatronics & Robotics Lab (Dae Hie Hong) and Human-Machine Systems Lab (Shin Suk Park) appear in the department list but their websites were not checked, so they are not included."
+}

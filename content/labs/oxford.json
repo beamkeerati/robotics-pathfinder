@@ -1,0 +1,82 @@
+{
+  "inst": "oxford",
+  "directory": {"title": "Oxford Robotics Institute (ORI) home: research groups and labs", "url": "https://ori.ox.ac.uk/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "arg",
+      "name": "Articulated Robotics Group (ARG)",
+      "pi": "Ioannis Havoutis",
+      "dept": "Oxford Robotics Institute, Department of Engineering Science",
+      "url": "https://ori.ox.ac.uk/groups/drs-control",
+      "fields": ["legged", "control", "planning", "rl"],
+      "fit": "high",
+      "focus": "กลุ่มของ Prof Ioannis Havoutis: machine learning, motion planning, control และ trajectory optimization สำหรับหุ่นยนต์ไดนามิก เน้น quadruped locomotion และการสาธิตภาคสนาม มีโครงการทุน EU/UK; มีหุ่นยนต์ ANYmal D และ test facility ภายใน ORI (ผลค้นหาระบุงาน RL สำหรับ terrain-aware locomotion บนหุ่นจริง)",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้ากลุ่มลิงก์ไปหน้า People @ ARG ซึ่งไม่ได้เปิดอ่าน)",
+      "members_n": null,
+      "intl": "เว็บเป็นภาษาอังกฤษ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้ากลุ่มมีลิงก์ Contact แต่ไม่อธิบายวิธีเข้า; โดยทั่วไปต้องสมัคร DPhil in Engineering Science หรือ AIMS CDT และระบุ supervisor (ยังไม่ยืนยันจากหน้าทางการของ Oxford เพราะเปิดไม่ได้)",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["GaitMesh: controller-aware navigation meshes for long-range legged locomotion planning (ผลค้นหา)", "Next Steps: Learning a Disentangled Gait Representation for Versatile Quadruped Locomotion (ผลค้นหา)", "Quadrupedal jumping RL: Atanassov, Ding, Kober, Havoutis, Della Santina, IEEE RAM 2025 (ผลค้นหา)"],
+      "src": [
+        {"title": "ORI home", "url": "https://ori.ox.ac.uk/"},
+        {"title": "ARG group page", "url": "https://ori.ox.ac.uk/groups/drs-control"},
+        {"title": "ORI people", "url": "https://ori.ox.ac.uk/people"}
+      ],
+      "unverified": ["จำนวนสมาชิก", "alumni", "รายชื่อผลงานล่าสุดบนหน้ากลุ่ม (ได้มาจากผลค้นหา)", "ชื่อกลุ่ม: ผลค้นหาเรียกว่า Dynamic Robot Systems / DRS-C แต่หน้ากลุ่มเรียก Articulated Robotics Group"]
+    },
+    {
+      "id": "drs",
+      "name": "Dynamic Robot Systems Group (DRS)",
+      "pi": "Maurice Fallon",
+      "dept": "Oxford Robotics Institute, Department of Engineering Science",
+      "url": "https://dynamic.robots.ox.ac.uk/",
+      "fields": ["legged", "slam", "perception", "field"],
+      "fit": "medium",
+      "focus": "การทำแผนที่ 3D perception และ navigation สำหรับหุ่นยนต์ที่เคลื่อนไหวไดนามิก รวมถึง legged robot (ANYmal), ยานยนต์, aerial และอุปกรณ์สแกนมือถือ งานล่าสุดเช่น leg odometry (SG-ODOM, 2026) และ time-of-flight sensor บน ANYmal (IEEE RAL, 2026) และ Digiforest forest mapping (T-FR)",
+      "members": "13 คนปัจจุบัน: faculty 1 · postdoc 2 · PhD 8 · visitor/undergraduate 2; มี alumni 19 คน (postdoc/PhD/DPhil)",
+      "members_n": 13,
+      "intl": "เว็บเป็นภาษาอังกฤษ; ร่วมงานกับ Pisa, SNU, Georgia Tech, Wandercraft",
+      "alumni": "หน้าหลักลิสต์ alumni 19 คน (postdoc/PhD/DPhil) ไม่ได้เปิดดูปลายทางรายบุคคล",
+      "join": "หน้าหลักมี 'Join Us' แต่ไม่ได้เปิดอ่านรายละเอียด; ต้องสมัคร DPhil/AIMS ผ่าน Oxford",
+      "levels": ["phd", "postdoc", "intern"],
+      "recent": ["SG-ODOM: leg odometry framework (พ.ย. 2026)", "Time-of-flight sensors on ANYmal, IEEE RAL (ก.ย. 2026)", "ScaRF-SLAM (มิ.ย. 2026); Exosense, IEEE RAL honourable mention (มิ.ย. 2026)"],
+      "src": [
+        {"title": "DRS home", "url": "https://dynamic.robots.ox.ac.uk/"},
+        {"title": "DRS members", "url": "https://dynamic.robots.ox.ac.uk/members/"}
+      ],
+      "unverified": ["ที่ไปของ alumni", "รายละเอียดหน้า Join Us"]
+    },
+    {
+      "id": "a2i",
+      "name": "Applied Artificial Intelligence Lab (A2I)",
+      "pi": "Ingmar Posner",
+      "dept": "Oxford Robotics Institute, Department of Engineering Science",
+      "url": "https://ori.ox.ac.uk/",
+      "fields": ["rl", "perception", "manipulation", "other"],
+      "fit": "low",
+      "focus": "ไม่พบข้อมูลบนเว็บ (หน้า ORI ลิสต์ A2I เป็นหนึ่งในกลุ่มและหน้า people ระบุ Ingmar Posner เป็น Professor ด้าน Applied AI เท่านั้น)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [{"title": "ORI home", "url": "https://ori.ox.ac.uk/"}, {"title": "ORI people", "url": "https://ori.ox.ac.uk/people"}],
+      "unverified": ["focus", "สมาชิก", "alumni", "วิธีเข้า"]
+    }
+  ],
+  "funding": [
+    "Clarendon Scholarships: ครอบคลุมค่าเล่าเรียน (course fees) เต็มจำนวนทั้ง Home และ Overseas; living grant อย่างน้อยเท่า UKRI minimum doctoral stipend; พิจารณาอัตโนมัติเมื่อสมัครทันกำหนดจัดสรรทุนของหลักสูตร ไม่จำกัดสัญชาติ (ข้อมูลจากผลค้นหาของหน้า Oxford ที่เปิดตรงไม่ได้)",
+    "AIMS CDT (EPSRC) ให้ studentship เต็มจำนวน; สัดส่วนนักศึกษานานาชาติของ UKRI โดยทั่วไปจำกัดราว 30% (ข้อมูลทั่วไปจากผลค้นหา ไม่ใช่หน้า AIMS)",
+    "Global Rhodes Scholarship: หน้า Rhodes House ระบุว่าถูกระงับ ('suspend the awarding of Global Rhodes Scholarships with immediate effect'); ไทยไม่มี constituency ของตัวเอง จึงเข้าได้เฉพาะ Global",
+    "ทุนของ college/department ที่ร่วมกับ Clarendon: ดูหน้า A-Z scholarships ของ Oxford"
+  ],
+  "funding_src": [
+    {"title": "Rhodes House: Global eligibility", "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/global/eligibilitycriteria/"},
+    {"title": "AIMS CDT: Study", "url": "https://aims.robots.ox.ac.uk/study"}
+  ],
+  "notes": "หน้า ox.ac.uk ส่วนใหญ่ตอบ 403 ต่อเครื่องมืออ่านเว็บ จึงยืนยันเงื่อนไข DPhil ไม่ได้ตรงๆ ใช้ข้อมูลจากผลค้นหาและหน้า ORI/AIMS ที่เปิดได้ ต้องเลือก supervisor ในกลุ่มของ ORI และสมัคร DPhil in Engineering Science หรือ CDT"
+}

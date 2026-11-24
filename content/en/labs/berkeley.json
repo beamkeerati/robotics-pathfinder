@@ -1,0 +1,73 @@
+{
+  "inst": "berkeley",
+  "directory": {"title": "Berkeley AI Research (BAIR) and the Hybrid Robotics lab website (no central robotics lab list that could be read)", "url": "https://bair.berkeley.edu/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "hybrid-robotics",
+      "name": "Hybrid Robotics Lab",
+      "pi": "Koushil Sreenath",
+      "dept": "Mechanical Engineering",
+      "url": "https://hybrid-robotics.berkeley.edu/",
+      "fields": ["legged", "humanoid", "rl", "control", "aerial"],
+      "fit": "high",
+      "focus": "Nonlinear control applied to hybrid dynamic/underactuated systems, mainly legged robots and aerial vehicles: bipedal walking/running/jumping, humanoid locomotion, RL for bipeds and quadrupeds, real-world humanoid locomotion with RL, quadruped goalkeeping, robotic guide dog and aerial manipulation; the robots named on the Robots page are Cassie, Mini Cheetah and the Dega drone (the PI's name comes from the authors on the Publications page and from the Join Us page, which says to apply to the Berkeley ME PhD)",
+      "members": "People page: 1 professor · 1 postdoc · 8 PhD · 0 MS · 0 undergrad · 0 visitors · 10 people in total",
+      "members_n": 10,
+      "intl": "Not found on the web (the website is in English; many members and alumni appear to come from abroad, but the website does not state nationality)",
+      "alumni": "13 PhD alumni: industry 6 (Tesla, Agility Robotics, Waymo, Cruise, Auris Health, Zero Zero Robotics) · faculty 4 (UCLA, CUHK, University of Delaware, USC) · postdoc at Berkeley 1 · NREC (CMU) 1 · not stated 1. Examples of Masters/Bachelors alumni: Ph.D. at CMU, Michigan, Oregon State, Stanford, Berkeley; industry AutoX, 3M, MathWorks, NASA JPL",
+      "join": "Join Us page: apply directly to the Berkeley Mechanical Engineering PhD and name the professor as a potential advisor in the SOP; 'do not email' to ask about positions, funding or meetings because admission depends on funding and grants; the lab aims to take at least 1 PhD per year; there are forms for Berkeley undergraduates and visiting undergraduates; postdoc: 'Coming soon'; MS: no guidance",
+      "levels": ["phd", "postdoc", "intern"],
+      "recent": [
+        "Trajectory-Regularized Stochastic Optimal Control via KL Divergence, CDC 2026 (to appear)",
+        "Coordinated Humanoid Manipulation with Choice Policies, IEEE Humanoids 2026 (to appear)",
+        "mjlab: A Lightweight Framework for GPU-Accelerated Robot Learning, arXiv 2026"
+      ],
+      "src": [
+        {"title": "Hybrid Robotics home", "url": "https://hybrid-robotics.berkeley.edu/"},
+        {"title": "Hybrid Robotics — People", "url": "https://hybrid-robotics.berkeley.edu/people/"},
+        {"title": "Hybrid Robotics — Join Us", "url": "https://hybrid-robotics.berkeley.edu/join-us/"},
+        {"title": "Hybrid Robotics — Robots", "url": "https://hybrid-robotics.berkeley.edu/robots/"},
+        {"title": "Hybrid Robotics — Publications", "url": "https://hybrid-robotics.berkeley.edu/publications/"}
+      ],
+      "unverified": ["Origins of international members", "MS alumni do not all have a level label, so they are not counted", "Details of the Publications page beyond the first 100,000 characters were not read"]
+    },
+    {
+      "id": "rail",
+      "name": "Robotic AI & Learning Lab (RAIL), BAIR",
+      "pi": "",
+      "dept": "Berkeley AI Research (BAIR) — department not stated in the page read",
+      "url": "https://rail.eecs.berkeley.edu/",
+      "fields": ["rl", "manipulation", "perception"],
+      "fit": "medium",
+      "focus": "Making machines with flexible, adaptive behavior that learn by themselves; topics on the page: learning algorithms, robotics, computer vision (the page read does not mention reinforcement learning or legged robots directly)",
+      "members": "Not found on the web (the People page was not opened)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web; BAIR says PhDs are admitted through departments (mostly EECS in CS or EE-Control/Robotics, ME, etc.) and postdocs/undergrads are recruited by individual professors",
+      "levels": ["phd", "postdoc"],
+      "recent": [],
+      "src": [
+        {"title": "RAIL lab home", "url": "https://rail.eecs.berkeley.edu/"},
+        {"title": "BAIR — Admissions", "url": "https://bair.berkeley.edu/resources/admissions"}
+      ],
+      "unverified": ["PI", "Number of members", "alumni", "Recent work", "How to join the lab"]
+    }
+  ],
+  "funding": [
+    "EECS: admitted doctoral students (PhD and MS/PhD) receive a 'funding offer' and international students are considered for funding on the same basis as US students (the page does not use the word guarantee and gives no amount)",
+    "ME: says there are fellowships, GSI (graduate student instructor), GSR (research assistantship) and reader positions; recommends applying for external funding such as NSF and NDSEG (which the EECS page lists for US citizens/permanent residents)",
+    "Scholarships the EECS Fellowships page says international students can apply for: Symantec Graduate Fellowship (PhD only, information security) — almost all the others (NSF GRF, NDSEG, SRC, DOE CSGF, Hertz) are limited to US citizens/permanent residents",
+    "2026-27 tuition per semester (Registrar): new non-resident doctoral total USD 20,618.75, which includes Nonresident Supplemental Tuition USD 7,551.00; ME says PhD students get an NRT waiver for up to 3 years after Advancement to Candidacy; international students cannot establish California residency, so they pay nonresident rates every semester",
+    "Hybrid Robotics: PhD admission depends on the lab's funding and grants"
+  ],
+  "funding_src": [
+    {"title": "EECS — Grad Admissions FAQ", "url": "https://eecs.berkeley.edu/academics/graduate/faq-3/"},
+    {"title": "EECS — Graduate Fellowships", "url": "https://eecs.berkeley.edu/academics/graduate/fellowships/"},
+    {"title": "ME — Fees and financial support", "url": "https://me.berkeley.edu/graduate/admissions/financial/"},
+    {"title": "Registrar — Fee schedule", "url": "https://registrar.berkeley.edu/tuition-fees-residency/tuition-fees/fee-schedule/"},
+    {"title": "Hybrid Robotics — Join Us", "url": "https://hybrid-robotics.berkeley.edu/join-us/"}
+  ],
+  "notes": "No central Berkeley robotics lab list that could be read was found, so only 2 labs were obtained (other labs such as AUTOLab and Embodied Dexterity were not opened). Hybrid Robotics is the legged/humanoid RL+control lab that fits the student best, and it states clearly that you should not email to ask about positions but apply to the ME PhD and name the professor. BAIR says HIC (Humanoid Intelligence) is an initiative linked from the BAIR page, but its details were not read"
+}

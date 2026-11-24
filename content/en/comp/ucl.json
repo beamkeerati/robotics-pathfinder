@@ -1,0 +1,27 @@
+{
+  "inst": "ucl",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "UCL Research Excellence Scholarship (UCL-RES) round 2026/27: awards given compared with the names nominated by departments through faculties",
+      "value": "40 awards from 120 nominated names (all faculties)",
+      "year": "2026/27",
+      "official": true,
+      "note": "The page could not be opened directly (HTTP 403). This figure was read from the summary text in a search result, not from the full page, and should be re-checked. 120 is the number nominated, not all applicants, so it is not the real success rate",
+      "src": {
+        "title": "Doctoral School competition scholar winners announced (UCL)",
+        "url": "https://www.ucl.ac.uk/scholarships/news/2026/jul/doctoral-school-competition-scholar-winners-announced"
+      }
+    }
+  ],
+  "signals": [
+    "UCL uses a lottery to select when there are too many nominees in the same topic (UCL-RES scholarship page, from search results)",
+    "UCL-RES requires the department to nominate you first; you cannot apply yourself"
+  ],
+  "read": "UCL's central scholarship has only 40 awards per year for the whole university; the more realistic route is assessed to be a professor's project funding or external funding",
+  "unverified": [
+    "Number of applicants / success rate for MSc Robotics and AI (the programme page returned 403)",
+    "Total number of UCL-RES applicants"
+  ]
+}

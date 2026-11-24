@@ -1,0 +1,62 @@
+{
+  "inst": "pnu",
+  "checked": "2026-11-24",
+  "city": "Busan",
+  "currency": "KRW",
+  "monthly": {
+    "rent": {
+      "low": 500000,
+      "high": 700000,
+      "note": "Study in Korea: accommodation 500,000-700,000 KRW/month (dormitory or rented room, depending on number of people and meals); used as a nationwide range, no dormitory fee table for this institute found yet"
+    },
+    "food": {
+      "low": 200000,
+      "high": 300000,
+      "note": "Study in Korea: food 200,000-300,000 KRW/month"
+    },
+    "transport": {
+      "low": 50000,
+      "high": 100000,
+      "note": "Study in Korea: transport 50,000-100,000 KRW/month"
+    },
+    "insurance": {
+      "low": null,
+      "high": null,
+      "note": "Study in Korea includes health insurance and phone in the 'other' category without separate figures; GKS/KAIST scholarships cover national health insurance (see the tax note)"
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": "Included in the 'other' category as shown by Study in Korea"
+    },
+    "other": {
+      "low": 100000,
+      "high": 200000,
+      "note": "Study in Korea: other expenses 100,000-200,000 KRW, including phone and health insurance"
+    }
+  },
+  "official_total": "Study in Korea (NIIED) estimates living costs for international students at about 750,000-1,000,000 KRW per month (the sub-categories add up to about 850,000-1,300,000 KRW, and the site does not explain the difference)",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "No official page found stating whether scholarship money (GKS/university scholarships) is taxed. For salaried work: NHIS states the 2026 health insurance rate = 7.19% of wages, split equally between the two sides (employee about 3.595%), and long-term care premium of 0.9448% of the same base (calculated as a proportion of the health premium); no official worked example of net pay found, and no total percentage (pension/employment/income tax) stated"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "Study in Korea (NIIED) - Living expenses",
+      "url": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do"
+    },
+    {
+      "title": "NHIS - Contribution Rate",
+      "url": "https://www.nhis.or.kr/english/wbheaa02500m01.do"
+    }
+  ],
+  "unverified": [
+    "No official worked example of tax/4 social insurance deductions found for calculating net salary",
+    "No official visa fee/deposit/airfare figures found",
+    "The per-category figures are national averages, not specific to the city",
+    "Search results found a PNU dormitory fee including meals per semester (2020/2026 documents were not opened directly), so it is not used as rent"
+  ]
+}

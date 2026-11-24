@@ -1,0 +1,73 @@
+{
+  "inst": "berkeley",
+  "directory": {"title": "Berkeley AI Research (BAIR) และเว็บแล็บ Hybrid Robotics (ไม่มีรายชื่อแล็บหุ่นยนต์กลางที่อ่านได้)", "url": "https://bair.berkeley.edu/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "hybrid-robotics",
+      "name": "Hybrid Robotics Lab",
+      "pi": "Koushil Sreenath",
+      "dept": "Mechanical Engineering",
+      "url": "https://hybrid-robotics.berkeley.edu/",
+      "fields": ["legged", "humanoid", "rl", "control", "aerial"],
+      "fit": "high",
+      "focus": "nonlinear control ประยุกต์กับระบบ hybrid dynamic/underactuated โดยหลักคือหุ่นยนต์ขาและอากาศยาน: เดิน/วิ่ง/กระโดดสองขา, humanoid locomotion, RL สำหรับสองขาและสี่ขา, real-world humanoid locomotion ด้วย RL, quadruped goalkeeping, robotic guide dog และ aerial manipulation; หุ่นยนต์ที่หน้า Robots ระบุคือ Cassie, Mini Cheetah และโดรน Dega (ชื่อ PI ได้จากผู้เขียนหน้า Publications และหน้า Join Us ที่ระบุให้สมัคร Berkeley ME PhD)",
+      "members": "หน้า People: อาจารย์ 1 · postdoc 1 · PhD 8 · MS 0 · undergrad 0 · visitors 0 · รวม 10 คน",
+      "members_n": 10,
+      "intl": "ไม่พบข้อมูลบนเว็บ (เว็บเป็นภาษาอังกฤษ; ชื่อสมาชิกและ alumni หลายคนมีที่มาจากต่างประเทศ แต่เว็บไม่ได้ระบุสัญชาติ)",
+      "alumni": "PhD alumni 13 คน: เข้าอุตสาหกรรม 6 (Tesla, Agility Robotics, Waymo, Cruise, Auris Health, Zero Zero Robotics) · อาจารย์ 4 (UCLA, CUHK, University of Delaware, USC) · postdoc ที่ Berkeley 1 · NREC (CMU) 1 · ไม่ระบุ 1. Masters/Bachelors alumni ตัวอย่าง: Ph.D. ที่ CMU, Michigan, Oregon State, Stanford, Berkeley; อุตสาหกรรม AutoX, 3M, MathWorks, NASA JPL",
+      "join": "หน้า Join Us: ให้สมัคร Berkeley Mechanical Engineering PhD โดยตรงและระบุชื่อ professor เป็น potential advisor ใน SOP; 'ไม่ต้องอีเมลถาม' เรื่องตำแหน่ง ทุน หรือนัดพบ เพราะการรับขึ้นกับทุนและ grant; แล็บตั้งเป้ารับ PhD อย่างน้อยปีละ 1 คน; มีแบบฟอร์มสำหรับ undergraduate ของ Berkeley และ visiting undergraduate; postdoc: 'Coming soon'; MS: ไม่มีคำแนะนำ",
+      "levels": ["phd", "postdoc", "intern"],
+      "recent": [
+        "Trajectory-Regularized Stochastic Optimal Control via KL Divergence, CDC 2026 (to appear)",
+        "Coordinated Humanoid Manipulation with Choice Policies, IEEE Humanoids 2026 (to appear)",
+        "mjlab: A Lightweight Framework for GPU-Accelerated Robot Learning, arXiv 2026"
+      ],
+      "src": [
+        {"title": "Hybrid Robotics home", "url": "https://hybrid-robotics.berkeley.edu/"},
+        {"title": "Hybrid Robotics — People", "url": "https://hybrid-robotics.berkeley.edu/people/"},
+        {"title": "Hybrid Robotics — Join Us", "url": "https://hybrid-robotics.berkeley.edu/join-us/"},
+        {"title": "Hybrid Robotics — Robots", "url": "https://hybrid-robotics.berkeley.edu/robots/"},
+        {"title": "Hybrid Robotics — Publications", "url": "https://hybrid-robotics.berkeley.edu/publications/"}
+      ],
+      "unverified": ["ที่มาของสมาชิกต่างชาติ", "alumni MS ไม่มีป้ายระดับครบทุกคน จึงไม่นับจำนวน", "รายละเอียดหน้า Publications ส่วนหลัง 100,000 ตัวอักษรไม่ได้อ่าน"]
+    },
+    {
+      "id": "rail",
+      "name": "Robotic AI & Learning Lab (RAIL), BAIR",
+      "pi": "",
+      "dept": "Berkeley AI Research (BAIR) — ภาควิชาไม่ระบุในหน้าที่อ่าน",
+      "url": "https://rail.eecs.berkeley.edu/",
+      "fields": ["rl", "manipulation", "perception"],
+      "fit": "medium",
+      "focus": "ทำให้เครื่องจักรมีพฤติกรรมยืดหยุ่นและปรับตัวได้ ซึ่งเรียนรู้ด้วยตนเอง; หัวข้อบนหน้า: learning algorithms, robotics, computer vision (หน้าที่อ่านไม่ได้เอ่ยถึง reinforcement learning หรือ legged ตรง ๆ)",
+      "members": "ไม่พบข้อมูลบนเว็บ (ไม่ได้เปิดหน้า People)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ; BAIR ระบุว่ารับ PhD ผ่านภาควิชา (ส่วนใหญ่ EECS สาย CS หรือ EE-Control/Robotics, ME ฯลฯ) และ postdoc/undergrad ถูกสรรหาโดยอาจารย์แต่ละคน",
+      "levels": ["phd", "postdoc"],
+      "recent": [],
+      "src": [
+        {"title": "RAIL lab home", "url": "https://rail.eecs.berkeley.edu/"},
+        {"title": "BAIR — Admissions", "url": "https://bair.berkeley.edu/resources/admissions"}
+      ],
+      "unverified": ["PI", "จำนวนสมาชิก", "alumni", "ผลงานล่าสุด", "วิธีเข้าแล็บ"]
+    }
+  ],
+  "funding": [
+    "EECS: นักศึกษาปริญญาเอกที่รับเข้า (PhD และ MS/PhD) ได้รับ 'การเสนอเงินสนับสนุน' และนักศึกษาต่างชาติได้รับการพิจารณาเรื่องการเงินเท่ากับนักศึกษาสหรัฐ (หน้าไม่ใช้คำว่า guarantee ไม่ระบุจำนวนเงิน)",
+    "ME: ระบุว่ามีทุน fellowship, GSI (graduate student instructor), GSR (research assistantship), reader; แนะนำให้สมัครทุนภายนอก เช่น NSF และ NDSEG (ซึ่งหน้า EECS ระบุสำหรับพลเมือง/ผู้อยู่ถาวรสหรัฐ)",
+    "ทุนที่หน้า EECS Fellowships ระบุว่านักศึกษาต่างชาติสมัครได้: Symantec Graduate Fellowship (PhD เท่านั้น, ด้าน information security) — รายการอื่นเกือบทั้งหมด (NSF GRF, NDSEG, SRC, DOE CSGF, Hertz) จำกัดพลเมือง/ผู้อยู่ถาวรสหรัฐ",
+    "ค่าเล่าเรียนปี 2026-27 ต่อภาคการศึกษา (Registrar): doctoral ใหม่ non-resident รวม USD 20,618.75 ซึ่งรวม Nonresident Supplemental Tuition USD 7,551.00; ผู้ได้ ME ระบุว่านักศึกษา PhD ได้ NRT waiver สูงสุด 3 ปีหลัง Advancement to Candidacy; นักศึกษาต่างชาติตั้งถิ่นฐานเป็นผู้อยู่ California ไม่ได้ จึงจ่าย nonresident ทุกภาค",
+    "Hybrid Robotics: การรับ PhD ขึ้นกับทุนและ grant ของแล็บ"
+  ],
+  "funding_src": [
+    {"title": "EECS — Grad Admissions FAQ", "url": "https://eecs.berkeley.edu/academics/graduate/faq-3/"},
+    {"title": "EECS — Graduate Fellowships", "url": "https://eecs.berkeley.edu/academics/graduate/fellowships/"},
+    {"title": "ME — Fees and financial support", "url": "https://me.berkeley.edu/graduate/admissions/financial/"},
+    {"title": "Registrar — Fee schedule", "url": "https://registrar.berkeley.edu/tuition-fees-residency/tuition-fees/fee-schedule/"},
+    {"title": "Hybrid Robotics — Join Us", "url": "https://hybrid-robotics.berkeley.edu/join-us/"}
+  ],
+  "notes": "ไม่พบรายชื่อแล็บหุ่นยนต์กลางของ Berkeley ที่อ่านได้ จึงได้เพียง 2 แล็บ (ไม่ได้เปิดแล็บอื่นเช่น AUTOLab, Embodied Dexterity). Hybrid Robotics เป็นแล็บ legged/humanoid RL+control ที่ตรงกับนักศึกษามากที่สุด และระบุชัดว่าไม่ให้อีเมลถามตำแหน่ง ให้สมัคร ME PhD และระบุชื่ออาจารย์. BAIR แจ้งว่า HIC (Humanoid Intelligence) เป็น initiative ที่เชื่อมจากหน้า BAIR แต่ไม่ได้อ่านรายละเอียด"
+}

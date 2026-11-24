@@ -1,0 +1,90 @@
+{
+  "inst": "ritsumeikan",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ms",
+      "what": "GSSE ป.โท major Advanced Mechanical Engineering and Robotics รับเข้า ก.ย. 2026 — Regular Admissions (English-based)",
+      "value": "ผู้สมัคร 16 คน · ผ่าน 15 คน · เข้าเรียนจริง 12 คน",
+      "year": "2026",
+      "official": true,
+      "note": "อ่านจากตาราง PDF ซึ่งแต่ละ major มีคอลัมน์ In-University Advancement / Regular / Adult Learners / International Student (International = ผู้สมัครที่มีทุนสนับสนุน เช่น MEXT ตามเชิงอรรถ); การจัดหน้าตารางอาจคลาดเคลื่อน",
+      "src": {
+        "title": "Ritsumeikan admission results: Master's, September 2026",
+        "url": "https://www.ritsumei.ac.jp/file.jsp?id=633334"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "GSSE ป.โท major Advanced Mechanical Engineering and Robotics รับเข้า ก.ย. 2026 — International Student Admissions (ผู้สมัครที่มีทุน เช่น MEXT)",
+      "value": "ผู้สมัคร 3 คน · ผ่าน 3 คน · เข้าเรียนจริง 2 คน",
+      "year": "2026",
+      "official": true,
+      "note": "อ่านจากตาราง PDF ซึ่งแต่ละ major มีคอลัมน์ In-University Advancement / Regular / Adult Learners / International Student (International = ผู้สมัครที่มีทุนสนับสนุน เช่น MEXT ตามเชิงอรรถ); การจัดหน้าตารางอาจคลาดเคลื่อน",
+      "src": {
+        "title": "Ritsumeikan admission results: Master's, September 2026",
+        "url": "https://www.ritsumei.ac.jp/file.jsp?id=633334"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "GSSE ป.เอก major Advanced Mechanical Engineering and Robotics รับเข้า ก.ย. 2026 — Regular Admissions (English-based)",
+      "value": "ผู้สมัคร 3 คน · ผ่าน 3 คน · เข้าเรียนจริง 2 คน",
+      "year": "2026",
+      "official": true,
+      "note": "อ่านจากตาราง PDF ซึ่งแต่ละ major มีคอลัมน์ In-University Advancement / Regular / Adult Learners / International Student (International = ผู้สมัครที่มีทุนสนับสนุน เช่น MEXT ตามเชิงอรรถ); การจัดหน้าตารางอาจคลาดเคลื่อน",
+      "src": {
+        "title": "Ritsumeikan admission results: Doctoral, September 2026",
+        "url": "https://www.ritsumei.ac.jp/file.jsp?id=633324"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "GSSE ป.เอก major Advanced Mechanical Engineering and Robotics รับเข้า ก.ย. 2026 — International Student Admissions (ผู้สมัครที่มีทุน)",
+      "value": "ผู้สมัคร 2 คน · ผ่าน 2 คน · เข้าเรียนจริง 2 คน",
+      "year": "2026",
+      "official": true,
+      "note": "อ่านจากตาราง PDF ซึ่งแต่ละ major มีคอลัมน์ In-University Advancement / Regular / Adult Learners / International Student (International = ผู้สมัครที่มีทุนสนับสนุน เช่น MEXT ตามเชิงอรรถ); การจัดหน้าตารางอาจคลาดเคลื่อน",
+      "src": {
+        "title": "Ritsumeikan admission results: Doctoral, September 2026",
+        "url": "https://www.ritsumei.ac.jp/file.jsp?id=633324"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "ทุน MEXT (University Recommendation) ที่ GSSE รอบเข้า ก.ย. 2026: จำนวนที่รับต่อ major และโควตารวม",
+      "value": "'A few' ต่อ major ทั้ง ป.โทและ ป.เอก (enrollment limit รวมทุกวิธีสมัคร: ป.โท 525 · ป.เอก 40 — ไม่ใช่โควตา MEXT)",
+      "year": "2025",
+      "official": true,
+      "note": "ไม่เผยแพร่จำนวนผู้สมัคร MEXT; ผู้ผ่านถูกจำกัดตามโควตาที่ MEXT จัดสรร",
+      "src": {
+        "title": "Ritsumeikan MEXT University Recommendation guidelines, September 2026 enrollment (GSSE)",
+        "url": "https://en.ritsumei.ac.jp/admissions/file/RU_SciEngn_MEXTUniRecAppGuidelines.pdf"
+      }
+    },
+    {
+      "level": "postdoc",
+      "what": "JSPS Postdoctoral Fellowships for Research in Japan (Standard): จำนวนทุนต่อรอบ FY2027 (ใช้ได้ที่ Ritsumeikan เมื่อมีเจ้าภาพ)",
+      "value": "120 ทุนต่อรอบ × 2 รอบ; ไม่เผยแพร่จำนวนผู้สมัครในหน้านี้",
+      "year": "2026",
+      "official": true,
+      "note": "นับทุกประเทศและทุกสถาบันในญี่ปุ่น",
+      "src": {
+        "title": "JSPS Standard Program application schedule (FY2027)",
+        "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/appliguidelines.html"
+      }
+    }
+  ],
+  "signals": [
+    "ต้องได้รับความยินยอมของอาจารย์ (ลงชื่อใน Research Plan) ก่อนสมัครทุกเส้นทาง — ไม่มีอาจารย์รับ = สมัครไม่ได้",
+    "ไกด์ไลน์ MEXT ของ Ritsumeikan ระบุว่าผู้ผ่านรอบแรกที่ไม่ได้ MEXT จะไม่ได้รับอนุญาตให้เข้าเรียน และจำนวนผู้ผ่านถูกจำกัดตามโควตา MEXT ซึ่ง 'เล็ก'",
+    "ไทยอยู่ในรายชื่อประเทศที่ MEXT ให้ความสำคัญในไกด์ไลน์ของ Ritsumeikan (Southeast Asia)",
+    "เกณฑ์ภาษาอังกฤษของ GSSE ต่ำ (IELTS 5.5) และไม่มีเกณฑ์ GPA ที่เผยแพร่ ขณะที่ตัวเลขปี 2026 แสดงอัตราผ่านสูงในกลุ่ม Regular ของ major หุ่นยนต์"
+  ],
+  "read": "ประเมิน: ที่ Ritsumeikan อุปสรรคหลักไม่ใช่คะแนน/อัตราผ่าน (ตัวเลขปี 2026 ผู้สมัคร Regular ป.เอก 3 คน ผ่านทั้ง 3) แต่คือการหาอาจารย์ที่รับและมีทุนรองรับ — จำนวนผู้สมัครน้อยจึงสรุปอัตราเป็นเปอร์เซ็นต์ไม่ได้; ทุน MEXT เป็นด่านที่แข่งขันกว่ามาก (โควตา 'a few')",
+  "unverified": [
+    "จำนวนผู้สมัครของเส้นทาง MEXT โดยเฉพาะ",
+    "สถิติระดับ lab (Humanoid Systems Lab ฯลฯ) — ไม่เผยแพร่",
+    "สถิติปีอื่นนอกจาก ก.ย. 2026"
+  ]
+}

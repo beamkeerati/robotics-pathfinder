@@ -1,0 +1,193 @@
+{
+  "inst": "tum",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "M.Sc. Robotics, Cognition, Intelligence (RCI) — สอนเยอรมันและอังกฤษ ต้องเรียนโมดูลทั้งสองภาษา; ยังมี M.Sc. Mechatronics, Robotics and Biomechanical Engineering (School of Engineering and Design; ไม่ได้อ่านเงื่อนไข)",
+      "language": [
+        "RCI: ต้องมีภาษาเยอรมันและอังกฤษระดับเพียงพอ — หน้าทางการไม่ระบุคะแนน อ้างหน้าใบรับรองภาษาแยก",
+        "ผลค้นหาแหล่งรอง (ยังไม่ยืนยัน): IELTS 6.5 / TOEFL iBT 88 สำหรับอังกฤษ"
+      ],
+      "academic": [
+        "ปริญญาตรีที่ได้รับการรับรอง + ผ่าน aptitude assessment (ให้คะแนนจากเกรดและเอกสาร แล้วรับ/ปฏิเสธ/เชิญสัมภาษณ์)",
+        "สายที่เหมาะ: informatics, mathematics, physics, EE, ME หรือเทียบเท่า (ผลค้นหา)"
+      ],
+      "special": [
+        "เอกสารต้องมี curricular analysis, essay, statement of purpose",
+        "คนที่จบนอกเยอรมนีต้องมี Preliminary Documentation (VPD) ผ่าน uni-assist",
+        "ภาษาเยอรมันจำเป็นสำหรับ RCI — ต้องวางแผนเรียน"
+      ],
+      "docs": [
+        "ใบปริญญา/transcript",
+        "หลักฐานภาษาเยอรมันและอังกฤษ",
+        "curricular analysis",
+        "essay",
+        "statement of purpose",
+        "CV",
+        "passport",
+        "VPD จาก uni-assist"
+      ],
+      "deadlines": [
+        {
+          "label": "ภาคฤดูหนาว (WS) — ช่วงสมัครของ RCI (ปีไม่ระบุในหน้า)",
+          "date": "",
+          "note": "WS: 1 ก.พ.–31 พ.ค.; ภาคฤดูร้อน (SS): 1 ต.ค.–30 พ.ย."
+        }
+      ],
+      "fees": "ผู้เรียนจากประเทศที่สาม: หน้าหลักสูตร RCI ระบุ EUR 6,000 ต่อภาคเรียน + ค่า student union EUR 97.00; หน้าค่าธรรมเนียมของ TUM ระบุตั้งแต่ WS 2027/28 โท EUR 4,600 หรือ EUR 6,800 (ไม่บอกว่าต่อภาคหรือต่อปี และเงื่อนไขว่าแบบไหน) — สองหน้าไม่ตรงกัน ต้องยืนยันก่อนสมัคร; ผู้ที่เข้าเรียนก่อนขึ้นราคาคงอัตราเดิม; ค่าสมัครไม่ระบุ",
+      "how": "สมัครออนไลน์ภายในช่วงเปิดรับ (อัปโหลดเอกสารครบ) พร้อม VPD ของ uni-assist สำหรับคุณวุฒิต่างประเทศ → aptitude assessment → ผล/สัมภาษณ์.",
+      "src": [
+        {
+          "title": "M.Sc. Robotics, Cognition, Intelligence (TUM)",
+          "url": "https://tum.de/en/studies/degree-programs/detail/robotics-cognition-intelligence-master-of-science-msc"
+        },
+        {
+          "title": "TUM tuition fees",
+          "url": "https://www.tum.de/en/studies/fees"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctorate ที่ TUM School of Computation, Information and Technology หรือ School of Engineering and Design; ลงทะเบียนผ่าน TUM Graduate School (TUM-GS)",
+      "language": [
+        "ไม่มีการทดสอบภาษาทางการ แต่ต้องมีอังกฤษพูด/เขียนดีมาก",
+        "ไม่ต้องใช้เยอรมัน (แต่มีประโยชน์ในชีวิตประจำวัน)"
+      ],
+      "academic": [
+        "ปริญญาโท/Diplom ผลเกินค่าเฉลี่ย: เกรดรวมอย่างน้อย 2.5 หรือ 'good pass'",
+        "ปริญญาต่างประเทศต้องให้สิทธิ์ทำเอกในประเทศนั้นและเทียบเท่าปริญญาเยอรมัน — คณะ (TUM School) ตัดสินหลังหา supervisor แล้ว",
+        "ไม่รับผู้มีแค่ปริญญาตรี"
+      ],
+      "special": [
+        "ต้องมี TUM professor ยอมเป็น supervisor ก่อน — ไม่มีอาจารย์ = ทำเอกที่ TUM ไม่ได้",
+        "ส่งหาอาจารย์: CV, ใบปริญญาโท, motivation letter, สรุปผลงานตีพิมพ์ (ถ้ามี), research proposal",
+        "สมัครได้ตลอดปี (โดยมากทางอีเมลถึงอาจารย์)",
+        "ผลงานตีพิมพ์ไม่ได้บังคับในหน้านี้ ('ถ้ามี')"
+      ],
+      "docs": [
+        "CV",
+        "ใบปริญญาโท",
+        "motivation letter",
+        "สรุปผลงานตีพิมพ์",
+        "research proposal"
+      ],
+      "deadlines": [],
+      "fees": "ไม่พบค่าเล่าเรียนระดับเอกและไม่พบ TV-L/เปอร์เซ็นต์ในหน้าที่อ่าน; ตำแหน่งตามประกาศของ chair เป็นงานจ้าง",
+      "how": "ติดตามประกาศ (jobs.tum.de) หรืออีเมลอาจารย์แนบเอกสารด้านบน (ระบุทุนถ้ามี) → ได้ supervisor → คณะพิจารณารับเข้าและเทียบปริญญา → ลงทะเบียนที่ TUM-GS.",
+      "src": [
+        {
+          "title": "TUM Graduate School — requirements",
+          "url": "https://www.gs.tum.de/en/gs/path-to-a-doctorate/application/requirements/"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Practical Project Student (PPS) ที่ chair ของ TUM; TUM PREP (summer research program เฉพาะมหาวิทยาลัยพันธมิตรอเมริกาเหนือ + Imperial College London)",
+      "language": [
+        "ไม่พบข้อมูลบนเว็บ"
+      ],
+      "academic": [
+        "นักศึกษาต่างชาติที่เข้าร่วมโครงการวิจัยของ TUM หรือเขียนวิทยานิพนธ์บางส่วนที่ School ของ TUM"
+      ],
+      "special": [
+        "PPS อยู่ได้สูงสุด 2 ภาคเรียน",
+        "ทุนผ่านโครงการเช่น Erasmus+ และ Fulbright ต้องผ่านมหาวิทยาลัยต้นสังกัด",
+        "TUM PREP เปิดเฉพาะมหาวิทยาลัยพันธมิตรอเมริกาเหนือและ Imperial — ไม่ใช่ไทย"
+      ],
+      "docs": [
+        "ไม่พบข้อมูลบนเว็บ"
+      ],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูลบนเว็บ",
+      "how": "หา chair ที่ตกลงรับ แล้วติดต่อ TUM Global & Alumni Office (sandra.lessing@tum.de) เรื่อง PPS.",
+      "src": [
+        {
+          "title": "Research stays for international students at TUM",
+          "url": "https://www.global.tum.de/en/comingtotum/research-stays-for-students/"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "DAAD Research Grants in Germany (ทุนวิจัยระยะสั้นสำหรับนักศึกษาเอก/postdoc ที่ลงทะเบียนนอกเยอรมนี)",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "amount": "EUR 1,400 ต่อเดือน + เบี้ยประกันสุขภาพ/อุบัติเหตุ/ความรับผิดส่วนบุคคล; ถ้าทุนเกิน 6 เดือนมี research allowance EUR 460 และขอ travel allowance ได้",
+      "covers": "นักศึกษาเอก 2–12 เดือน, postdoc 2–6 เดือน; การรับทุนต้องเริ่มในปี 2027 และต่ออายุไม่ได้",
+      "eligibility": "ต้องทำปริญญาเอกอยู่ที่มหาวิทยาลัย/สถาบันนอกเยอรมนี (ทำเอกทั้งหมดในเยอรมนีไม่ได้) และเริ่มเอกมาไม่เกิน 3 ปี ณ วันปิดรับ; ต้องมีหลักฐานการรับเข้า/ลงทะเบียนเอก; ต้องอยู่ในเยอรมนีไม่เกิน 15 เดือน ณ วันปิดรับ; หน้าทางการไม่ระบุสัญชาติที่ถูกจำกัด; ภาษาเป็นเกณฑ์คัดเลือกไม่มีคะแนนขั้นต่ำ",
+      "special": "ใช้ได้เมื่อ Beam เป็นนักศึกษาเอกที่อื่น (เช่น เอกที่เกาหลีหลังปี 2029) แล้วมาวิจัยระยะสั้นที่เยอรมนี — ไม่ใช่ทุนเอกเต็มหลักสูตร และใช้ไม่ได้ระหว่างโท",
+      "deadline": "",
+      "deadline_note": "หน้าทางการไม่ระบุวันที่ — ประกาศอัปเดตทุกปีช่วงไตรมาส 2 และมักตรงช่วงเดียวกับปีก่อน; พอร์ทัลเปิดอย่างน้อย 6 สัปดาห์ก่อนปิดรับ",
+      "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=57742121"
+    },
+    {
+      "name": "DAAD Development-Related Postgraduate Courses (EPOS)",
+      "levels": [
+        "ms"
+      ],
+      "amount": "ไม่ระบุในหน้าที่อ่าน",
+      "covers": "ทุนรายบุคคลสำหรับหลักสูตรโทที่เกี่ยวกับการพัฒนาในมหาวิทยาลัยเยอรมันที่คัดเลือก (งบจาก BMZ); รายละเอียดสิ่งที่ครอบคลุมไม่ระบุในหน้าที่อ่าน",
+      "eligibility": "ผู้เชี่ยวชาญ/ผู้บริหารจากประเทศกำลังพัฒนาหรือเศรษฐกิจเกิดใหม่ตามรายชื่อประเทศ (PDF) — ยังไม่ได้เปิดอ่านรายชื่อว่ามีไทยหรือไม่; แต่ละหลักสูตรมีเงื่อนไขเพิ่ม",
+      "special": "หน้าทางการไม่ได้ระบุหลักสูตรหุ่นยนต์ — ต้องเช็ก PDF รายชื่อหลักสูตร 2027/28; Beam จะเรียนโทที่เกาหลีอยู่แล้ว จึงไม่น่าเกี่ยวข้อง",
+      "deadline": "",
+      "deadline_note": "ประกาศรอบปัจจุบันอยู่ในฐานข้อมูลทุน DAAD ไม่ระบุวันที่ในหน้านี้",
+      "url": "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/"
+    },
+    {
+      "name": "Deutschlandstipendium",
+      "levels": [
+        "ug",
+        "ms"
+      ],
+      "amount": "ไม่ระบุในหน้าที่อ่าน",
+      "covers": "ทุนสำหรับนักศึกษาที่มีผลการเรียนดีในมหาวิทยาลัยรัฐ/ที่รัฐรับรองในเยอรมนี",
+      "eligibility": "นักศึกษาปีแรกขึ้นไปทุกสัญชาติสมัครผ่านมหาวิทยาลัยของตนได้ตามหน้าทางการ — ต้องเป็นนักศึกษาที่นั่นอยู่แล้ว (ไม่ใช่ทุนที่ใช้สมัครเข้าเรียน)",
+      "special": "สมัครโดยตรงกับมหาวิทยาลัยหลังลงทะเบียนเรียน; ไม่ใช่ทุนสำหรับเข้ามาจากต่างประเทศ",
+      "deadline": "",
+      "deadline_note": "แต่ละมหาวิทยาลัยกำหนดเอง",
+      "url": "https://www.deutschlandstipendium.de/deutschlandstipendium/en/"
+    },
+    {
+      "name": "DAAD RISE Worldwide / RISE Germany",
+      "levels": [
+        "intern"
+      ],
+      "amount": "ไม่ระบุในหน้าที่อ่าน",
+      "covers": "ฝึกวิจัยฤดูร้อนไม่เกิน 3 เดือน",
+      "eligibility": "RISE Worldwide = นักศึกษาปริญญาตรีสัญชาติเยอรมันที่ไปฝึกต่างประเทศ; RISE Germany (ตามข่าว KIT) = นักศึกษาปริญญาตรีจากอเมริกาเหนือ ไอร์แลนด์ สหราชอาณาจักร — นักศึกษาไทยไม่เข้าเกณฑ์",
+      "special": "ไม่ใช่ทางเลือกของ Beam; ไม่พบหน้า DAAD WISE ที่ยืนยันได้",
+      "deadline": "",
+      "deadline_note": "ไม่เกี่ยวข้อง",
+      "url": "https://www.daad.de/rise/?p=1112"
+    },
+    {
+      "name": "TUM PREP (Practical Research Experience Program)",
+      "levels": [
+        "intern"
+      ],
+      "amount": "ไม่ระบุในหน้าที่อ่าน",
+      "covers": "ฝึกวิจัยฤดูร้อน",
+      "eligibility": "นักศึกษาจากมหาวิทยาลัยอเมริกาเหนือพันธมิตรที่คัดเลือก และ Imperial College London",
+      "special": "ไม่เปิดให้ Beam",
+      "deadline": "",
+      "deadline_note": "—",
+      "url": "https://www.global.tum.de/en/comingtotum/research-stays-for-students/"
+    }
+  ],
+  "unverified": [
+    "ทุน DAAD Research Grants สำหรับปริญญาเอกเต็มหลักสูตรในเยอรมนี (ไม่ใช่แบบระยะสั้น) — ไม่ได้เปิดหน้าทางการ มีแต่ผลค้นหา (รายงาน EUR 1,300–1,400/เดือน) จึงไม่ใส่เป็นข้อมูลยืนยัน",
+    "DAAD WISE (Working Internships in Science and Engineering) — ค้นแล้วไม่พบหน้าที่ยืนยันได้",
+    "รายชื่อประเทศ EPOS (PDF) — ไม่ได้อ่านว่าไทยอยู่ในรายชื่อหรือไม่",
+    "จำนวนเงินของ Deutschlandstipendium — หน้าที่อ่านไม่ระบุ",
+    "คะแนนภาษาอังกฤษ/เยอรมันที่แน่นอนของ RCI (หน้าทางการไม่แสดงตัวเลข)",
+    "ค่าเล่าเรียนผู้เรียนนอก EU ขัดกัน (6,000 ต่อภาค vs 4,600/6,800 จาก WS 2027/28) และค่าเล่าเรียนระดับเอก",
+    "ตัวเลข TV-L E13 และเปอร์เซ็นต์ของตำแหน่งเอก (ประกาศบน portal.mytum.de เปิดไม่ได้)",
+    "anabin/uni-assist สำหรับเอก (หน้า TUM GS พูดถึงการเทียบปริญญาแต่ไม่ระบุ anabin)",
+    "ปีของช่วงสมัคร RCI",
+    "เงื่อนไขของ M.Sc. Mechatronics, Robotics and Biomechanical Engineering"
+  ]
+}

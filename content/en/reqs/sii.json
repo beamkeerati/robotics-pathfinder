@@ -1,0 +1,45 @@
+{
+  "inst": "sii", "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "SII does not award PhDs itself: it is joint training with 31 Chinese universities (PKU, Tsinghua, Fudan, SJTU, Zhejiang, USTC, Tongji, HUST etc.). Students enrol at their home university and receive an SII certificate + a degree from that university; the field is AI, covering embodied intelligence; the language of instruction is not stated",
+      "language": ["The Spring Camp 2026 notice sets no language score (it uses coding exams in C/C++/Java/Python)", "No Chinese/English requirement found on the official pages"],
+      "academic": ["Applicants are those who have been, or are about to be, admitted to the 2026/2027 PhD intake of the 31 partner universities (direct/master's-to-PhD/regular), or bachelor's/master's students who intend to apply to those universities", "No minimum GPA stated; the notice says selection is not mainly based on exam scores/GPA", "No mention of nationality / international students / Hong Kong-Macau-Taiwan"],
+      "special": ["No statement found on whether international students are accepted or not (ask admissions@sii.edu.cn) ", "Project-style selection: document review (grades, research output, projects, research plan) → prompt engineering assessment → logic-maths exam + 48-hour project + coding exam + interview", "The official page sets no publication requirement (output is part of the assessment, with no minimum)", "No advance choice of supervisor stated; no minimum study duration set"],
+      "docs": ["The notice does not list specific documents (it states the criteria: grades, research output, project experience, research plan)"],
+      "deadlines": [{"label": "Spring Camp 2026 (AI INFRA, 2026/27 intake)", "date": "2026-02-28", "note": "Applications 11-28 Feb 2026; SII admits in rounds throughout the year (spring/summer/autumn/winter); the Golden Autumn Camp 2026 was announced 23 Sep 2026 but the content is an image and could not be read"}],
+      "fees": "No tuition; there are grants/allowances (助学金/奖学金) of unstated amount; a single room of ~30 m² at Xuhui Binjiang; no application fee found",
+      "how": "Apply through SII's selection system (admissions.sii.edu.cn per the 2025 notice) in a camp round, then pass the exams/interview, then enrol at a partner university. Contact admissions@sii.edu.cn first to confirm whether international applicants are accepted",
+      "src": [{"title": "SII 2026 Spring Camp PhD notice (sh-italent.com)", "url": "https://www.sh-italent.com/Article/202602/202602240002.shtml"}, {"title": "SII 招生工作", "url": "https://www.sii.edu.cn/zsgz/list.htm"}, {"title": "Sina Finance: how SII admits", "url": "https://finance.sina.com.cn/jjxw/2025-09-13/doc-infqirkm1904061.shtml"}]
+    },
+    "intern": {
+      "programmes": "SII Seed Program (种子计划) has 143 intern positions, e.g. embodied AI decision-making/world model, brain-cerebellum research, dexterous manipulation; mostly open to bachelor's/master's students working in Shanghai",
+      "language": ["No language requirement found"],
+      "academic": ["Mostly for bachelor's/master's students; no nationality requirement found"],
+      "special": ["A school consent form (school consent form template) is required; nothing found on visas/international students", "No intern salary/allowance found"],
+      "docs": ["Click 一键投递 (one-click apply) on the position + the institution's consent form"],
+      "deadlines": [],
+      "fees": "Not found on the web",
+      "how": "Choose a position on the Seed Program page and click 'apply', or email admissions@sii.edu.cn",
+      "src": [{"title": "SII Seed Program 2026", "url": "https://sii26.surge.sh/"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "SII 助学金/奖学金 (stipends and scholarships for SII doctoral students)",
+      "levels": ["phd"],
+      "amount": "Amount not stated in the notice ('优厚', generous)",
+      "covers": "No tuition; a single room of ~30 m²; a talent innovation fund for cross-border study/tech transfer/entrepreneurship",
+      "eligibility": "PhD students selected by SII; it does not say whether international students are eligible",
+      "special": "",
+      "deadline": "", "deadline_note": "According to each camp round",
+      "url": "https://www.sh-italent.com/Article/202602/202602240002.shtml"
+    }
+  ],
+  "unverified": [
+    "No rule found on the official pages saying whether international students (even 港澳台, Hong Kong/Macau/Taiwan) are accepted",
+    "The 2026 AI+X Golden Autumn Camp notice (sii.edu.cn/2026/0923/c24a1238/page.htm) is an image and its content could not be read",
+    "No master's / bachelor's / postdoc programme run by SII itself found; no scholarship amount, application fee, documents or language scores found",
+    "The 学院导师 (faculty mentor) page loads via JavaScript and the names could not be read; the postdoc/人才引进 (talent recruitment) notice was not read"
+  ]
+}

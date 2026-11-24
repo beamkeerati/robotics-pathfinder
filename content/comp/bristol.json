@@ -1,0 +1,17 @@
+{
+  "inst": "bristol",
+  "checked": "2026-11-24",
+  "items": [
+    {"level": "phd", "what": "จำนวนทุน Bristol Postgraduate Research Scholarship (ค่าเล่าเรียนเต็ม Home/Overseas + stipend) รอบเข้าเรียน 2026/27", "value": "8 ทุนสาย Science + 8 ทุนสาย Engineering (ไม่ระบุจำนวนผู้สมัคร)", "year": "2026", "official": true, "note": "รวมทุกสัญชาติ; พิจารณา Home และ Overseas เท่าเทียมตามหน้าทุน", "src": {"title": "PGR scholarships", "url": "https://www.bristol.ac.uk/science-engineering/postgraduate-research/pgr-scholarships/"}},
+    {"level": "phd", "what": "จำนวนทุน EPSRC Doctoral Landscape Award ที่ Bristol รอบ 2026/27 และเพดานผู้สมัครต่างชาติ", "value": "12 ทุน Science + 16 ทุน Engineering; ต่างชาติไม่เกิน 30% ต่อ cohort ต่อ grant", "year": "2026", "official": true, "note": "ทุนครอบคลุมค่าเล่าเรียนระดับ Home", "src": {"title": "PGR scholarships", "url": "https://www.bristol.ac.uk/science-engineering/postgraduate-research/pgr-scholarships/"}},
+    {"level": "phd", "what": "FARSCOPE CDT (robotics, Bristol+UWE) จำนวนที่ทุนต่อปีและสัดส่วนต่างชาติ", "value": "ประมาณ 10 ที่ทุนต่อปี; ต่างชาติได้ถึง 30% ของที่ทุนเต็ม", "year": "2022", "official": true, "note": "ปัจจุบัน CDT ปิดรับสมัครใหม่แล้วตามหน้า CDT ของ Bristol", "src": {"title": "FARSCOPE application FAQs", "url": "https://www.farscope.bris.ac.uk/application-faqs"}}
+  ],
+  "signals": [
+    "Lepora (Dexterous Robotics) ระบุในโปรไฟล์ว่า PhD studentship แข่งขันสูงโดยเฉพาะผู้สมัครต่างชาติ และอาจต้องมีผลงานตีพิมพ์ถ้าไม่ได้จบจาก Bristol; ทุน ARIA ของเขาเปิดเฉพาะนักศึกษา UK",
+    "หลักสูตร Engineering Mathematics PhD บังคับให้ติดต่ออาจารย์และกรอก Supervisor Suitability Form ก่อนสมัคร",
+    "หน้า BRL ไม่มีกลุ่ม legged locomotion โดยเฉพาะ จึงมีทางเลือก supervisor ตรงสายน้อย",
+    "ทุนต่างชาติที่เป็นแบบเต็มค่าเล่าเรียนมีสองทาง: Bristol Scholarship (8+8 ทุน) และ DLA (ต่างชาติ ≤30%)"
+  ],
+  "read": "การประเมิน: PhD ที่ Bristol ปี 2029 เป็นไปได้ถ้ามีผลงานวิจัยและ supervisor ตกลงล่วงหน้า แต่ทุนที่ครอบคลุม overseas fee มีน้อย (ประมาณ 16 ทุน Bristol Scholarship ทั้งคณะต่อปี) และไม่พบแล็บ legged locomotion ตรง ๆ; ฝึกงานช่วงปริญญาโทไม่มีโปรแกรมทางการสำหรับ Beam",
+  "unverified": ["สถิติผู้สมัคร/อัตรารับ PhD ของ Bristol หรือ Faculty of Science and Engineering", "จำนวนผู้สมัครต่อทุน Bristol Scholarship/DLA", "จำนวนผู้สมัครไทย"]
+}

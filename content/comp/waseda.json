@@ -1,0 +1,29 @@
+{
+ "inst": "waseda",
+ "checked": "2026-11-24",
+ "items": [
+  {
+   "level": "ms",
+   "what": "ทุน MEXT International Priority Graduate Program (PGP) ของ Graduate School of IPS รอบเข้า ก.ย. 2025: จำนวนที่นั่งที่เปิด",
+   "value": "เปิดรับ 6 ที่ (ระดับปริญญาโท) · ไม่เผยแพร่จำนวนผู้สมัคร",
+   "year": "2025",
+   "official": true,
+   "note": "ไม่มีจำนวนผู้สมัคร จึงคำนวณอัตราไม่ได้; โครงการ PGP ระบุช่วง 2023–2025",
+   "src": {"title": "IPS MEXT PGP Application Guide (Sep 2025)", "url": "https://www.waseda.jp/fsci/gips/assets/uploads/2024/08/MEXT_IPS_2024.08_ApplicationGuide_ENG.docx"}
+  }
+ ],
+ "signals": [
+  "หน้า CIE ของ Waseda แนะนำไม่ให้พึ่งทุนเพราะการได้ทุนทันทีหลังเข้าเรียนยากมาก และทุนมีจำกัดและเปลี่ยนทุกปี",
+  "MEXT embassy recommendation: สถานทูตเป็นผู้แนะนำเท่านั้น MEXT เป็นผู้เลือกขั้นสุดท้าย และ Letter of Acceptance ไม่รับประกันที่นั่ง",
+  "การรับสมัคร MEXT University Recommendation (General Program) ของ Waseda ถูกระงับตั้งแต่ AY2027",
+  "JST SPRING แบบมีค่าครองชีพถูกจำกัดเฉพาะนักศึกษาญี่ปุ่นตั้งแต่ AY2027 (W-SPRING Category 2 ได้เฉพาะค่าวิจัย ¥500,000 ต่อปี)",
+  "แล็บ Hashimoto มีสมาชิกปัจจุบันราว 31 คน (PhD 11) และไม่มีหน้ารับสมัครที่อธิบายวิธีเข้า ต้องอีเมลศาสตราจารย์"
+ ],
+ "read": "ประเมินว่าไม่มีสถิติผู้สมัคร/ผู้ได้รับระดับ graduate school ของ Waseda ให้วัดความยากโดยตรง; ทางเข้า PhD ปี 2029 ที่เป็นไปได้คือสมัครผ่าน IPS หรือ FSE English-based AO พร้อมติดต่อ supervisor ก่อน และต้องหาทุนนอก Waseda (MEXT, JSPS DC หลังเข้าเรียน) เพราะทุนของ Waseda เองมีวงเงินเล็ก",
+ "unverified": [
+  "อัตรารับ/จำนวนผู้สมัครของ graduate school ด้านวิทยาศาสตร์วิศวกรรมและ IPS (ผลค้นหาพบเฉพาะสถิติ undergraduate English-based programs ซึ่งไม่ใช่ระดับนี้และไม่ได้เปิดอ่าน)",
+  "อัตราสำเร็จของ MEXT embassy recommendation ฝั่งไทย",
+  "อัตราสำเร็จของ JSPS DC1/DC2 และจำนวนที่ Waseda ได้",
+  "จำนวนผู้สมัคร/ผู้ได้รับ Overseas Researcher Program (Research Intern)"
+ ]
+}

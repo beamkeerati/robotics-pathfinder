@@ -1,0 +1,157 @@
+{
+  "inst": "dlr",
+  "directory": {
+    "title": "DLR Institute of Robotics and Mechatronics — departments and robotic systems pages",
+    "url": "https://www.dlr.de/en/rm/about-us/departments"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "legged",
+      "name": "Legged robots and humanoid locomotion (Bert quadrupeds, TORO, C-Runner, Crawler)",
+      "pi": "",
+      "dept": "DLR Institute of Robotics and Mechatronics, Oberpfaffenhofen (director: Alin Albu-Schäffer)",
+      "url": "https://www.dlr.de/en/rm/research/robotic-systems/legged",
+      "fields": [
+        "legged",
+        "humanoid",
+        "rl",
+        "control"
+      ],
+      "fit": "high",
+      "focus": "The Bert family are elastic quadrupeds (Whitebert 8 DoF, Greybert, Norbert, Herbert, Ebert 12 DoF) for energy-efficient locomotion in space exploration, using series elastic actuators, resonance gaits and running reinforcement learning on real hardware (Norbert is the first quadruped commanded from space, from the ISS); TORO is a torque-controlled humanoid (1.74 m, 76 kg, 39 DoF) for walking, stair climbing, multi-contact and whole-body control (impedance-based, DCM/capture point); there are also C-Runner (biped) and Crawler",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "The website is in English; theses/student positions are announced in English (Student jobs page)",
+      "alumni": "Not found on the web",
+      "join": "PhD: DLR employs you but the degree is awarded by a university (example: director Albu-Schäffer is a professor at TUM, Chair for Sensor Based Robotic Systems); see postings on jobs.dlr.de or send a speculative application; master's students: there are Master's thesis postings such as 'Developing Methods for Energy-Efficient Gait Patterns in Quadrupedal Robots' on the Student jobs page",
+      "levels": [
+        "intern",
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "Bert family: reinforcement learning on hardware, ISS-to-Earth teleoperation (Norbert, Surface Avatar)",
+        "TORO: torque-controlled humanoid, first presented 2013",
+        "Motion Planning for Humanoid Locomotion (IEEE RA Magazine 2025, per search results)"
+      ],
+      "src": [
+        {
+          "title": "Legged robots overview",
+          "url": "https://www.dlr.de/en/rm/research/robotic-systems/legged"
+        },
+        {
+          "title": "Bert",
+          "url": "https://www.dlr.de/en/rm/research/robotic-systems/legged/bert"
+        },
+        {
+          "title": "TORO",
+          "url": "https://www.dlr.de/en/rm/research/robotic-systems/humanoids/toro"
+        },
+        {
+          "title": "Leg-based locomotion expertise",
+          "url": "https://www.dlr.de/en/rm/research/expertise/control/leg-based-locomotion"
+        }
+      ],
+      "unverified": [
+        "Team lead/department in charge of Bert and TORO (the website does not say)",
+        "Number of members",
+        "Alumni",
+        "Currently open PhD positions (no posting found)"
+      ]
+    },
+    {
+      "id": "acars",
+      "name": "Analysis and Control of Advanced Robotic Systems (department)",
+      "pi": "",
+      "dept": "DLR Institute of Robotics and Mechatronics",
+      "url": "https://www.dlr.de/en/rm/about-us/departments",
+      "fields": [
+        "control",
+        "humanoid",
+        "legged"
+      ],
+      "fit": "medium",
+      "focus": "The department develops methods to achieve desired closed-loop behavior in advanced robots (feedback control); the TORO image links from this department, and the DLR document archive files TORO whole-body control/walking work under this category according to search results",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Same as the institute: see postings on jobs.dlr.de or send a speculative application; a PhD needs a degree-granting university",
+      "levels": [
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "DLR RM departments",
+          "url": "https://www.dlr.de/en/rm/about-us/departments"
+        }
+      ],
+      "unverified": [
+        "Name of the department head",
+        "Number of members",
+        "Recent work",
+        "Alumni"
+      ]
+    },
+    {
+      "id": "cogrob",
+      "name": "Cognitive Robotics (department) — Agile Justin / learning-based manipulation",
+      "pi": "",
+      "dept": "DLR Institute of Robotics and Mechatronics",
+      "url": "https://www.dlr.de/en/rm/research/robotic-systems/humanoids",
+      "fields": [
+        "rl",
+        "manipulation",
+        "humanoid"
+      ],
+      "fit": "low",
+      "focus": "Studies the representation of robot skills and semantic knowledge, and learning; the Agile Justin platform is used to research learning-based AI for dexterous manipulation, together with Rollin' Justin and David/neoDavid",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Search results show a working student position on RL for collaborative robots (content not opened); use jobs.dlr.de",
+      "levels": [
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "DLR RM departments",
+          "url": "https://www.dlr.de/en/rm/about-us/departments"
+        },
+        {
+          "title": "Humanoid robots at DLR RM",
+          "url": "https://www.dlr.de/en/rm/research/robotic-systems/humanoids"
+        }
+      ],
+      "unverified": [
+        "Name of the department head",
+        "Number of members",
+        "Recent work",
+        "Alumni"
+      ]
+    }
+  ],
+  "funding": [
+    "PhD candidates at DLR are DLR employees (often part-time); contracts are usually no longer than three years, extendable; the pay scale per the DLR page 'Why join DLR' is TVöD, but the doctoral candidates page gives no figure or grade — see each posting (an example DLR Oberpfaffenhofen engineer posting states TVöD-Bund, 3-year contract)",
+    "DLR_Graduate_Program: a three-year skills programme for PhDs (not funding)"
+  ],
+  "funding_src": [
+    {
+      "title": "Students & doctoral candidates at DLR",
+      "url": "https://www.dlr.de/en/careers/your-entry/your-career-level/students-doctoral-candidates"
+    },
+    {
+      "title": "Why join DLR (TVöD)",
+      "url": "https://www.dlr.de/en/careers/dlr-as-an-employer/why-join-dlr"
+    },
+    {
+      "title": "DLR job ad: Engineer AI-based system dynamics (TVöD-Bund)",
+      "url": "https://jobs.dlr.de/job/Engineer-%28fmx%29-for-AI-based-system-dynamics-and-control-engineering/6202-en_GB/"
+    }
+  ],
+  "notes": "DLR cannot award doctorates; you need a degree-granting university and a supervisor on the university side. The DLR pages that could be read state no nationality/security-check restriction for applicants from outside the EU (the job postings read do not either) and say postings are open to everyone; DLR has an International Onboarding Office that helps with visas (ioo@dlr.de). Several example theses are open in English. Check the conditions in each posting."
+}

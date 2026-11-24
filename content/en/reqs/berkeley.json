@@ -1,0 +1,138 @@
+{
+  "inst": "berkeley",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "Robotics-related PhDs: Mechanical Engineering (ME) PhD; EECS PhD (CS Division — area Robotics / Deep and Reinforcement Learning; EE Division — Control, Intelligent Systems, Robotics); BAIR spans several departments — English; you may apply to 1 programme per cycle",
+      "language": [
+        "TOEFL iBT (including Home Edition) taken 1 Jun 2025–20 Jan 2026: 90 total; taken from 21 Jan 2026: 5 total and Speaking and Writing at least 4.5 (EECS warns that the figure 5 looks unusual and to confirm with the Graduate Division); ETS code 4833",
+        "IELTS Academic/Online: 7.0 overall; taken from 21 Jan 2026 requires Speaking and Writing at least 6.5; sent electronically from the test centre",
+        "Duolingo, TOEFL ITP, MyBest, IELTS Indicator and IELTS One Skill Retake are not accepted; scores from tests taken before 1 Jun 2025 are not accepted (for Fall 2027); departments may set higher",
+        "Exemptions: bachelor's degree from a country where English is the main language of life and instruction / a degree from a US institution / one year of full-time study at an accredited US institution with grade B or above — living or working in the United Kingdom does not exempt (EECS page), so a degree from Thailand must submit a score"
+      ],
+      "academic": [
+        "Bachelor's degree equivalent to a U.S. bachelor's (for ME an accredited engineering degree is required per the ME PhD page); minimum GPA normally 3.0 out of 4.0 (EECS states 3.0 firmly)",
+        "A master's is not required before applying to the EECS PhD; holders of an MS in EE/CS apply to the PhD only; the EECS one-year MS is mostly for existing Berkeley students (fewer than 10 admitted per cycle)",
+        "GRE: EECS does not accept or want it; ME does not require it for Fall 2027 (the Graduate Division's central page says 'optional')",
+        "ME says admitted applicants mostly have a GPA above 3.7 and GRE quant above the 90th percentile (per the ME application tips page for Fall 2025)"
+      ],
+      "special": [
+        "No need to contact professors before applying: EECS says 'no need to contact or find an advisor first', name the professors you want to work with in the application; ME asks for at least 3 preferred professors (up to 9, ranked) and a Major Field/Research Focus Area",
+        "Hybrid Robotics states clearly: do not email to ask about positions, funding or meetings, apply to the ME PhD and name the professor; ME says it receives a lot of email near the deadline and replies slowly",
+        "Publications: the ME/EECS pages that could be read set no requirement; the ME page does not say research experience is required",
+        "You must write a Personal History Statement (1–2 pages) about obstacles and access/equity work, in addition to the Statement of Purpose (1–2 pages)",
+        "The page does not state any obligation after graduation"
+      ],
+      "docs": [
+        "Statement of Purpose + Personal History Statement (ME: 1–2 pages double-spaced each)",
+        "3 recommendation letters (ME recommends no more than 3; EECS recommends that writers be professors and to allow at least 2 months)",
+        "Scanned transcripts and degree certificates from every institution; if not in English, a translation by a certified translator (ATA or ministry of education) or a WES ICAP evaluation",
+        "TOEFL/IELTS scores; CV; the mandatory financial support (international fellowship) section"
+      ],
+      "deadlines": [
+        {"label": "Fall 2027 — ME PhD", "date": "2026-12-01", "note": "Passed; 8:59 PM PST; letters and language scores due the same day"},
+        {"label": "Fall 2027 — EECS PhD (CS and EECS-EE)", "date": "2026-12-01", "note": "Passed; results by email late Feb–early Mar; accept by 15 Apr"}
+      ],
+      "fees": "The application fee amount is not stated on the pages read (waivers are given only to US citizens/permanent residents). 2026-27 tuition per semester (Registrar): new doctoral non-resident USD 20,618.75 per semester, including Nonresident Supplemental Tuition USD 7,551.00 and a Doctoral Document Management Fee USD 150. International students cannot be California residents so they pay the nonresident rate; ME says doctoral applicants get an NRT waiver for up to 3 years after Advancement to Candidacy. PhDs receive a funding offer (EECS) via fellowship/GSI/GSR; salary amount not stated",
+      "how": "Choose the department (ME for Hybrid Robotics; EECS for BAIR/RAIL) → create an account at gradapp.berkeley.edu (opens late Sep) → name the professors you want in the application, no need to email first → send 3 letters and the language scores before 1 Dec → results Feb–Mar. The 2029 round schedule has not been announced",
+      "src": [
+        {"title": "Berkeley Grad — Admissions requirements (Fall 2027)", "url": "https://grad.berkeley.edu/admissions/steps-to-apply/requirements/"},
+        {"title": "Berkeley Grad — Application process", "url": "https://grad.berkeley.edu/admissions/application-process/"},
+        {"title": "Berkeley Grad — Our programs (deadlines)", "url": "https://grad.berkeley.edu/admissions/our-programs/"},
+        {"title": "ME — Application requirements", "url": "https://me.berkeley.edu/graduate/application-requirements/"},
+        {"title": "ME — Application tips", "url": "https://me.berkeley.edu/graduate/admissions/application-tips/"},
+        {"title": "ME — Fees and financial support", "url": "https://me.berkeley.edu/graduate/admissions/financial/"},
+        {"title": "EECS — Graduate admissions", "url": "https://eecs.berkeley.edu/academics/graduate/admissions/"},
+        {"title": "EECS — Grad admissions FAQ", "url": "https://eecs.berkeley.edu/academics/graduate/faq-3/"},
+        {"title": "Registrar — Fee schedule", "url": "https://registrar.berkeley.edu/tuition-fees-residency/tuition-fees/fee-schedule/"},
+        {"title": "Hybrid Robotics — Join Us", "url": "https://hybrid-robotics.berkeley.edu/join-us/"}
+      ]
+    },
+    "ms": {
+      "programmes": "ME: Master of Science (MS), 5th Year MS (self-supported), MEng (Fung Institute); EECS: one-year MS mostly for existing Berkeley PhD students — English",
+      "language": ["Same language requirement as the PhD: TOEFL iBT 90 / 5 (new scale, Speaking/Writing 4.5) or IELTS 7.0 (Speaking/Writing 6.5 for tests after 21 Jan 2026)"],
+      "academic": ["GPA 3.0 normal minimum", "EECS: people who already hold an MS in EE/CS are not eligible to apply for the MS or MS/PhD; EECS 'sometimes' admits outstanding MS-only applicants with research experience, no more than 10 per cycle"],
+      "special": ["ME: 5th Year MS is 'self-supported'; those not admitted to the PhD may be considered for the MS (the ME page does not confirm)", "MEng: ask the Fung Institute about funding questions"],
+      "docs": ["Same documents as the PhD"],
+      "deadlines": [],
+      "fees": "MS tuition was not read as a figure (the Registrar has a table by level); 5th Year MS is self-paid",
+      "how": "Apply via gradapp.berkeley.edu by programme; EECS recommends MS/PhD for those who want a research programme",
+      "src": [
+        {"title": "ME — Fees and financial support", "url": "https://me.berkeley.edu/graduate/admissions/financial/"},
+        {"title": "EECS — Graduate admissions", "url": "https://eecs.berkeley.edu/academics/graduate/admissions/"}
+      ]
+    },
+    "intern": {
+      "programmes": "Visiting Student Researcher under Berkeley's Visiting Scholar and Postdoctoral Affairs (VSPA) programme (EECS Visiting Scholars page)",
+      "language": [],
+      "academic": [],
+      "special": ["EECS: 'You must be invited to participate by a member of the EECS faculty' — a professor must invite you first", "Duration, fees and funding: the page read does not state them (not found on the web)", "BAIR REU: international students are not eligible (must be a US citizen/permanent resident and study at an HBCU or PBI); the page says the programme ran 2021–2024, check the current status", "Hybrid Robotics: form for visiting undergraduates only; does not accept emails asking for remote/summer internships"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "Not found on the web",
+      "how": "Get a Berkeley professor to invite you → follow VSPA's New Visiting Scholars Guide (not opened)",
+      "src": [
+        {"title": "EECS — Visiting Scholars", "url": "https://eecs.berkeley.edu/resources/visiting-scholars/"},
+        {"title": "BAIR REU", "url": "https://bair.berkeley.edu/initiatives/bair-reu"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "Postdocs at BAIR and Hybrid Robotics",
+      "language": [],
+      "academic": [],
+      "special": ["BAIR: postdocs are recruited by individual professors through their own process, starting from the professor's website", "Hybrid Robotics: the postdoc page says 'Coming soon'"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "Not found on the web",
+      "how": "Contact the professor via their personal/lab website",
+      "src": [
+        {"title": "BAIR — Admissions", "url": "https://bair.berkeley.edu/resources/admissions"},
+        {"title": "Hybrid Robotics — Join Us", "url": "https://hybrid-robotics.berkeley.edu/join-us/"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Symantec Graduate Fellowship",
+      "levels": ["phd"],
+      "amount": "Not stated",
+      "covers": "Not stated; relates to information security, availability, integrity",
+      "eligibility": "The only fellowship on the EECS Fellowships list that says it is open to international students",
+      "special": "Focused on information security, not robotics",
+      "deadline": "",
+      "deadline_note": "Not stated",
+      "url": "https://eecs.berkeley.edu/academics/graduate/fellowships/"
+    },
+    {
+      "name": "Departmental GSI / GSR / fellowship offers (ME, EECS)",
+      "levels": ["phd"],
+      "amount": "Not stated",
+      "covers": "EECS says admitted PhDs receive a funding offer; ME lists fellowship, GSI, GSR, reader",
+      "eligibility": "International students are considered for funding on the same basis as US students (EECS)",
+      "special": "The word guarantee is not used; Hybrid Robotics says admission depends on funding and grants",
+      "deadline": "",
+      "deadline_note": "Considered together with the application",
+      "url": "https://eecs.berkeley.edu/academics/graduate/faq-3/"
+    },
+    {
+      "name": "NSF GRF / NDSEG / SRC / DOE CSGF / Hertz (scholarships restricted to US citizens)",
+      "levels": ["phd", "ms"],
+      "amount": "Not stated",
+      "covers": "Not stated",
+      "eligibility": "The EECS page says they are for US citizens or permanent residents unless stated otherwise — Thai nationals cannot hold them according to this page",
+      "special": "Not suitable; included so you know not to count them",
+      "deadline": "",
+      "deadline_note": "-",
+      "url": "https://eecs.berkeley.edu/academics/graduate/fellowships/"
+    }
+  ],
+  "unverified": [
+    "ME/EECS application fee as a figure (the page does not state the amount)",
+    "MS/MEng tuition as a figure, and PhD GSR/GSI stipend",
+    "Rules/fees/duration of Visiting Student Researcher (VSPA) — the guide was not opened; no summer programme open to students studying abroad found (BAIR REU is limited to citizens/PR)",
+    "Scholarships specifically for Thai nationals",
+    "2029 application round (Fall 2027 used as an example); the deadlines on the our-programs page could only be read for the first part of the page",
+    "ug and job eligibility were not checked",
+    "The 3-year NRT waiver after candidacy — confirmed only from the ME page, not found on the Registrar page"
+  ]
+}

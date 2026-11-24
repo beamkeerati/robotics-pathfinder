@@ -1,0 +1,316 @@
+{
+ "inst": "kaist",
+ "directory": {
+  "title": "KAIST Robotics Program — faculty/lab directory (robots.kaist.ac.kr, 51 professors, 6 pages)",
+  "url": "https://robots.kaist.ac.kr/english/sub04"
+ },
+ "checked": "2026-11-24",
+ "labs": [
+  {
+   "id": "rai",
+   "name": "Robotics & Artificial Intelligence Lab (RaiLab)",
+   "pi": "Jemin Hwangbo",
+   "dept": "Department of Mechanical Engineering",
+   "url": "https://railab.kaist.ac.kr/",
+   "fields": [
+    "legged",
+    "rl",
+    "control",
+    "planning",
+    "manipulation"
+   ],
+   "fit": "high",
+   "focus": "แล็บ RL สำหรับ locomotion ของหุ่นยนต์สี่ขา: เดินบนพื้นลื่น/พื้นยุบตัว/ภูมิประเทศขรุขระ, constrained RL, loco-manipulation, ผสม imitation learning กับ MPC และเทรน policy พร้อม state estimator ออกแบบฮาร์ดแวร์เองทั้งหมด (actuator, ขา, มอเตอร์ไดรเวอร์) แพลตฟอร์มหลักคือ Raibo (quadruped) และ Raicart",
+   "members": "ศาสตราจารย์ 1 · PhD 13 · MS 10 · รวม 24 คน (นับจากหน้า Members) · มี alumni ที่ระบุชื่อ 5 คน",
+   "members_n": 24,
+   "intl": "เว็บเป็นภาษาอังกฤษ ไม่พบข้อมูลสัดส่วนนักศึกษาต่างชาติบนหน้าเว็บ",
+   "alumni": "ไม่พบข้อมูลบนเว็บ (หน้า Members ลิสต์ alumni 5 คนแค่ประวัติปริญญา ไม่ระบุที่ทำงานต่อ)",
+   "join": "เมนูเว็บมี 'Open position' แต่เปิดอ่านไม่ได้ (404) ควรสมัครผ่านภาควิชา Mechanical Engineering ของ KAIST แล้วอีเมลหาอาจารย์ก่อน",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "A Quadruped Robot Designed to Complete a Marathon on a Single Battery Charge (Nature, 2026)",
+    "Learning Dynamic Pick-and-Place for a Legged Manipulator (RA-L, 2026)",
+    "PAKE: Learning Whole-Body Loco-Manipulation with Partial Kinematic Embeddings (RA-L, accepted 2026)"
+   ],
+   "src": [
+    {
+     "title": "Home",
+     "url": "https://railab.kaist.ac.kr/"
+    },
+    {
+     "title": "Research",
+     "url": "https://railab.kaist.ac.kr/sections/research.html"
+    },
+    {
+     "title": "Members",
+     "url": "https://railab.kaist.ac.kr/sections/members.html"
+    },
+    {
+     "title": "Publications",
+     "url": "https://railab.kaist.ac.kr/sections/publication.html"
+    },
+    {
+     "title": "KAIST Robotics directory (PI name)",
+     "url": "https://robots.kaist.ac.kr/english/sub0401/index/page/6"
+    }
+   ],
+   "unverified": [
+    "ที่ทำงานของ alumni",
+    "เงื่อนไขการรับสมัคร/ตำแหน่งว่าง (หน้า Open position เปิดไม่ได้)",
+    "สัดส่วนนักศึกษาต่างชาติ"
+   ]
+  },
+  {
+   "id": "drcd",
+   "name": "Dynamic Robot Control & Design Lab (DRCD) / Humanoid Robot Research Center",
+   "pi": "Hae-Won Park",
+   "dept": "Department of Mechanical Engineering",
+   "url": "https://www.dynamicrobot.kaist.ac.kr/",
+   "fields": [
+    "legged",
+    "humanoid",
+    "rl",
+    "control"
+   ],
+   "fit": "high",
+   "focus": "ออกแบบฮาร์ดแวร์ ควบคุมแบบ agile และ locomotion แบบ learning-based: quadruped ความเร็วสูงบนภูมิประเทศธรรมชาติ (KAIST HOUND), หุ่นยนต์ปีนผนังด้วยแรงยึดเกาะ (ปก Science Robotics), และแพลตฟอร์ม humanoid ในฐานะ Director ของ Humanoid Robot Research Center",
+   "members": "ศาสตราจารย์ 1 · PhD 16 · MS 9 · รวม 26 คน (นับจากหน้า People เท่าที่เห็น อาจไม่ครบเพราะข้อความถูกตัด)",
+   "members_n": 26,
+   "intl": "เว็บเป็นภาษาอังกฤษ; มีนักศึกษา MS ชื่อ Hamza Dahioui ซึ่งอาจเป็นนักศึกษาต่างชาติ (ไม่ได้ยืนยัน)",
+   "alumni": "จากหน้า People (เห็น 6 คน): Diden Robotics 3 · Samsung Research 1 · Samsung Electronics 1 · PhD ต่อที่ RaiLab KAIST 1",
+   "join": "ไม่พบหน้ารับสมัคร/ตำแหน่งว่างบนเว็บ ข้อมูลติดต่ออาจารย์เป็นรูปภาพ ควรสมัครผ่านภาควิชา ME แล้วติดต่ออาจารย์โดยตรง",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "Wall-climbing robot with high-adhesion dynamic control (Science Robotics cover, ระบุบนหน้าแรก)",
+    "KAIST HOUND quadruped, APT-RL gait switching (ตามข่าวที่ค้นพบ)",
+    "Humanoid lower-body platform (KAIST news 2025)"
+   ],
+   "src": [
+    {
+     "title": "Home",
+     "url": "https://www.dynamicrobot.kaist.ac.kr/"
+    },
+    {
+     "title": "People",
+     "url": "https://www.dynamicrobot.kaist.ac.kr/contact"
+    },
+    {
+     "title": "KAIST Robotics directory",
+     "url": "https://robots.kaist.ac.kr/english/sub0401/index/page/3"
+    }
+   ],
+   "unverified": [
+    "จำนวนสมาชิกทั้งหมด (รายชื่อถูกตัด)",
+    "ช่องทาง/เงื่อนไขการสมัคร",
+    "สถานะการรับนักศึกษาปัจจุบันของแล็บ — ควรเช็กกับแล็บก่อนสมัคร",
+    "รายชื่อ alumni ที่เหลือ"
+   ]
+  },
+  {
+   "id": "msc",
+   "name": "Mechatronics, Systems and Control Lab (MSC Lab)",
+   "pi": "Kyung-Soo Kim",
+   "dept": "Department of Mechanical Engineering",
+   "url": "https://msc.kaist.ac.kr/",
+   "fields": [
+    "legged",
+    "humanoid",
+    "control",
+    "driving"
+   ],
+   "fit": "medium",
+   "focus": "แล็บ mechatronics/ควบคุม: มอเตอร์ไดรฟ์ PMSM, ระบบจัดการแบตเตอรี่ (BMS), การขับขี่อัตโนมัติ และหุ่นยนต์ขา (quadruped/humanoid) แบบ dynamics-based + learning-based control มีโปรเจกต์ humanoid walking และ loco-manipulation ร่วมกับ KIMM",
+   "members": "ไม่พบข้อมูลบนเว็บ (หน้า Current members เห็นเพียง postdoc 1 คน รายชื่อนักศึกษาอยู่หน้าแยก)",
+   "members_n": null,
+   "intl": "ไม่พบข้อมูลบนเว็บ",
+   "alumni": "มี alumni ทั้งหมด 209 รายการ; หน้าแรก 16 คนที่เห็น: R.O.K.A. 4 · Samsung Electronics 2 · Hyundai Motors 2 · Samsung Research 1 · LS Electric 1 · DIDEN Robotics 1 · LG Energy Solution 1 · Clobot 1 · KAIST researcher 1 · อาจารย์มหาวิทยาลัย (Hanyang ERICA, Kyonggi) 2 (นับเฉพาะ 16 คนแรก ไม่ใช่ทั้งหมด)",
+   "join": "เมนูเว็บไม่มีหน้า Contact/Join; มีเบอร์ติดต่อแล็บ +82-42-350-3268 ควรสมัครผ่านภาควิชา ME แล้วอีเมลอาจารย์",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "โปรเจกต์ humanoid autonomous walking and loco-manipulation (ร่วมกับ KIMM)",
+    "ไม่พบรายชื่อ paper บนหน้าแรก (มีหน้า Papers แยก)"
+   ],
+   "src": [
+    {
+     "title": "Home",
+     "url": "http://msc.kaist.ac.kr/"
+    },
+    {
+     "title": "Current members",
+     "url": "https://msc.kaist.ac.kr/bbs/board.php?bo_table=sub1_2_a"
+    },
+    {
+     "title": "Alumni",
+     "url": "https://msc.kaist.ac.kr/bbs/board.php?bo_table=sub1_3"
+    }
+   ],
+   "unverified": [
+    "จำนวนนักศึกษาปัจจุบัน",
+    "ชื่อหุ่นยนต์ที่ใช้",
+    "รายชื่อ paper ล่าสุด",
+    "alumni ส่วนที่เหลือนอกหน้าแรก",
+    "ช่องทางสมัคร"
+   ]
+  },
+  {
+   "id": "urobot",
+   "name": "Urban Robotics Lab",
+   "pi": "Hyun Myung",
+   "dept": "School of Electrical Engineering (และ adjunct ที่ KAIST Robotics Program)",
+   "url": "https://urobot.kaist.ac.kr/",
+   "fields": [
+    "legged",
+    "rl",
+    "slam",
+    "planning",
+    "humanoid",
+    "perception"
+   ],
+   "fit": "medium",
+   "focus": "SLAM และ autonomous navigation สำหรับหุ่นยนต์ในเมือง (smart city) บวก Physical AI; มีงาน RL locomotion ของ quadruped (DreamWaQ, DreamWaQ++, DreamWalker/DreamSTEP) และงานล่าสุดเรื่อง humanoid motion tracking",
+   "members": "postdoc 1 · PhD 29 · MS 16 · researcher 1 · รวม 47 คน (นับจากหน้า Current)",
+   "members_n": 47,
+   "intl": "เว็บเป็นภาษาอังกฤษ ไม่พบข้อมูลสัดส่วนนักศึกษาต่างชาติ",
+   "alumni": "alumni ประมาณ 85 คน แต่หน้าเว็บไม่ระบุที่ทำงาน; จากโดเมนอีเมล (ใช้เป็นตัวชี้วัดคร่าว ๆ) 18 คนอยู่ภายนอก: Seadronix 3 · Urobotics (spin-off ของแล็บ) 3 · KETI 2 · Naver Labs 1 · KRISO 1 · มหาวิทยาลัยเกาหลี 6 · FHNW 1 · MIT 1",
+   "join": "หน้าแรกประกาศรับ undergraduate intern ฤดูหนาว 2026 (1 ตำแหน่ง ม.ค.-ส.ค. 2027 เปิดให้นักศึกษาป.ตรีทุกมหาวิทยาลัย ปิดรับ 2026-11-25 ผ่าน Google Form) ติดต่อ intern@urobot.kaist.ac.kr; แล็บแนะนำ intern สำหรับคนที่สนใจ MS/PhD",
+   "levels": [
+    "intern",
+    "ms",
+    "phd",
+    "postdoc"
+   ],
+   "recent": [
+    "MAPO: mixture-of-experts for humanoid motion tracking (CoRL 2026, accepted)",
+    "NeuDonatello: uncertainty-aware neural SDF learning (BMVC 2026, accepted)",
+    "DreamWaQ++ (blind -> vision-aware locomotion, ข่าว KAIST EE)"
+   ],
+   "src": [
+    {
+     "title": "Home",
+     "url": "https://urobot.kaist.ac.kr/"
+    },
+    {
+     "title": "Current members",
+     "url": "https://urobot.kaist.ac.kr/current/"
+    },
+    {
+     "title": "Alumni",
+     "url": "https://urobot.kaist.ac.kr/alumni/"
+    },
+    {
+     "title": "KAIST Robotics directory",
+     "url": "https://robots.kaist.ac.kr/english/sub0401/index/page/2"
+    }
+   ],
+   "unverified": [
+    "ที่ทำงานจริงของ alumni (ใช้โดเมนอีเมลเป็นตัวแทน)",
+    "สัดส่วนต่างชาติ",
+    "สัดส่วนงาน legged ต่อเนื่องในปัจจุบัน"
+   ]
+  },
+  {
+   "id": "imsl",
+   "name": "Intelligent Mobile Manipulation Lab / HuGe Lab (Humanoid Generalization Lab)",
+   "pi": "Beomjoon Kim",
+   "dept": "Graduate School of Kim Jaechul Artificial Intelligence",
+   "url": "https://imsquared.github.io/",
+   "fields": [
+    "humanoid",
+    "manipulation",
+    "planning",
+    "rl"
+   ],
+   "fit": "medium",
+   "focus": "ทำ humanoid อเนกประสงค์สำหรับ manipulation ในสภาพแวดล้อมไม่เป็นระเบียบ ผสม task-and-motion planning, computer vision และ machine learning",
+   "members": "ไม่พบข้อมูลบนเว็บ",
+   "members_n": null,
+   "intl": "ไม่พบข้อมูลบนเว็บ",
+   "alumni": "ไม่พบข้อมูลบนเว็บ",
+   "join": "มีหัวข้อ Opportunities บนเว็บแต่เนื้อหาไม่ถูกดึงมา ควรอีเมลอาจารย์และสมัครผ่าน Graduate School of AI",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "Open X-Embodiment: Robotic Learning Datasets and RT-X Models (ICRA 2024, ร่วมเป็นผู้เขียน)"
+   ],
+   "src": [
+    {
+     "title": "Lab site",
+     "url": "https://imsquared.github.io/"
+    },
+    {
+     "title": "KAIST Robotics directory",
+     "url": "https://robots.kaist.ac.kr/english/sub04"
+    }
+   ],
+   "unverified": [
+    "สมาชิก",
+    "alumni",
+    "เงื่อนไขการรับสมัคร",
+    "ชื่อหุ่นยนต์"
+   ]
+  },
+  {
+   "id": "ctrl",
+   "name": "Control Lab (Ctrl Lab)",
+   "pi": "Dong Eui Chang",
+   "dept": "School of Electrical Engineering",
+   "url": "https://control.kaist.ac.kr/home",
+   "fields": [
+    "control",
+    "aerial",
+    "rl"
+   ],
+   "fit": "low",
+   "focus": "ทฤษฎีควบคุมเชิงเรขาคณิตและ AI สำหรับโดรน/หุ่นยนต์: dynamics ของโดรนบน Lie group, imitation learning สำหรับ racing drone, adaptive dynamic programming, observer บน matrix Lie groups",
+   "members": "ไม่พบข้อมูลบนเว็บ (เว็บระบุชื่อนักศึกษาเพียงไม่กี่คน)",
+   "members_n": null,
+   "intl": "เว็บเป็นภาษาอังกฤษ มีนักศึกษาชื่อสากลอย่างน้อย 2 คน (ไม่ได้ยืนยันสัญชาติ)",
+   "alumni": "ไม่พบข้อมูลบนเว็บ",
+   "join": "เว็บระบุว่ารับนักศึกษาจาก EE, ME, CE และคณิตศาสตร์ ไม่มีประกาศตำแหน่งว่างเฉพาะ",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "A new bundle picture for the drone (IEEE TAC, 2023)",
+    "Robust Navigation for Racing Drones based on Imitation Learning and Modularization (ICRA 2021)"
+   ],
+   "src": [
+    {
+     "title": "Lab site",
+     "url": "https://control.kaist.ac.kr/home"
+    }
+   ],
+   "unverified": [
+    "จำนวนสมาชิก",
+    "alumni",
+    "งานที่เกี่ยวกับหุ่นยนต์ขา (ไม่พบ)"
+   ]
+  }
+ ],
+ "funding": [
+  "KAIST Scholarship (นักศึกษาต่างชาติ ป.โท/ป.เอก ทุกภาควิชา ยกเว้น GDI-GTIP): ค่าเทอมเต็มจำนวน + ประกันสุขภาพแห่งชาติ + เงินเดือน (stipend) ที่ขึ้นกับการทำวิจัยและต่างกันตาม college; สมัครโดยเลือกตัวเลือก KAIST scholarship ในใบสมัคร ไม่มีใบสมัครแยก",
+  "KAIST Global Presidential Scholarship (KGPS): ป.โท และ ป.โท-เอกต่อเนื่อง ค่าเทอมเต็ม + 1,000,000 วอน/เดือน 4 ภาคเรียนปกติ; ภาควิชาเสนอชื่อเฉพาะผู้สมัครที่แข่งขันสูง",
+  "KAIST Prestige Scholarship (KPS): ป.เอก และ ป.โท-เอกต่อเนื่อง ค่าเทอมเต็ม + 300,000 วอน/เดือน 8 ภาคเรียนปกติ (ผู้สมัครป.โท-เอกเริ่มรับตอนเข้าช่วงป.เอก)",
+  "GKS (Global Korea Scholarship): หน้าทุน KAIST ที่อ่านไม่ได้กล่าวถึง GKS จึงไม่ยืนยันเงื่อนไขของ KAIST; ดูหมายเหตุ",
+  "เงินเดือนจากแล็บ (RA stipend): ไม่พบตัวเลขบนหน้าของแล็บที่อ่าน; หน้า KAIST ระบุว่า stipend ขึ้นกับการมีส่วนร่วมในงานวิจัย"
+ ],
+ "funding_src": [
+  {
+   "title": "KAIST Scholarship (international graduate)",
+   "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship"
+  }
+ ],
+ "notes": "ผู้สมัครต่างชาติเลือก KAIST Scholarship ในใบสมัคร แล้วภาควิชาเป็นผู้เสนอชื่อ KGPS/KPS จึงควรติดต่ออาจารย์ล่วงหน้า; สำคัญ: หน้าเว็บ hubolab.kaist.ac.kr (Hubo Lab ของ Prof. Jun-Ho Oh ซึ่งเป็น Professor Emeritus) เปิดไม่ได้ จึงไม่ได้ใส่ไว้ใน labs; แล็บอื่นที่มี legged/RL อาจมีใน School of Computing และ Graduate School of AI แต่ไม่ได้ตรวจครบ"
+}

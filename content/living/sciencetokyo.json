@@ -1,0 +1,43 @@
+{
+  "inst": "sciencetokyo",
+  "checked": "2026-11-24",
+  "city": "Tokyo (Ookayama campus, Meguro-ku)",
+  "currency": "JPY",
+  "monthly": {
+    "rent": {
+      "low": 27500,
+      "high": 62500,
+      "note": "low = หอพักนักศึกษาต่างชาติ Shofu / Umegaoka Dormitory ห้องเดี่ยว JPY 27,500 รวมค่าสาธารณูปโภค (รับเฉพาะผู้เข้าใหม่ต่างชาติ, ที่จำกัด); high = Minamishinagawa House JPY 62,500 รวมสาธารณูปโภค (ทั้งสองแห่งแนะนำสำหรับ Ookayama) ค่าเช่าเฉลี่ยในโตเกียวตาม JASSO = JPY 57,000 (ปีสำรวจ 2023)"
+    },
+    "food": {"low": null, "high": null, "note": "ไม่พบตัวเลขรายหมวดบนหน้าทางการที่เปิดอ่านได้"},
+    "transport": {"low": null, "high": null, "note": "ไม่พบตัวเลขรายหมวดบนหน้าทางการที่เปิดอ่านได้"},
+    "insurance": {"low": null, "high": null, "note": "นักศึกษาต้องสมัคร National Health Insurance เองที่สำนักงานเขต; เบี้ยขึ้นกับเขตและรายได้ ไม่พบตัวเลขของ Science Tokyo/เขต Meguro บนหน้าที่เปิดอ่านได้"},
+    "phone": {"low": null, "high": null, "note": "ไม่พบตัวเลข"},
+    "other": {"low": null, "high": null, "note": "ไม่พบตัวเลข"}
+  },
+  "official_total": "JASSO (Study in Japan) ระบุค่าใช้จ่ายเฉลี่ยของนักศึกษาต่างชาติที่ออกค่าใช้จ่ายเองทั้งประเทศ JPY 105,000 ต่อเดือน (ไม่รวมค่าเรียน/วิจัย) โดยค่าที่พักเฉลี่ยทั้งประเทศ JPY 41,000 และในโตเกียว JPY 57,000 (แบบสำรวจ JASSO ปี 2023)",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "ไม่พบหน้าทางการที่ระบุว่าทุนรายเดือน (MEXT/JASSO/Support Program) ถูกหักภาษีหรือไม่ และไม่พบอัตราหักจากเงินเดือน; ตัวอย่างเงินเดือน Assistant Professor ของ Science Tokyo ที่ประกาศเป็นยอดรวมต่อปี JPY 5,920,000 ปีแรก (ก่อนหักประกัน/ภาษี) ไม่มีตัวเลขสุทธิ"
+  },
+  "one_off": [
+    {"label": "ค่าแรกเข้า (ผู้ที่ออกค่าใช้จ่ายเอง; ผู้ได้ MEXT ได้รับยกเว้น)", "amount": 282000, "currency": "JPY"},
+    {"label": "ค่าสมัครปริญญาโท/เอก (หน้าเก่าของ Tokyo Tech)", "amount": 30000, "currency": "JPY"}
+  ],
+  "src": [
+    {"title": "Science Tokyo Dormitories for Students", "url": "https://students.isct.ac.jp/en/012/student-life-and-support/dormitories-and-accommodation/dormitories"},
+    {"title": "Life in Japan — Cost of living (Study in Japan / JASSO)", "url": "https://studyinjapan.go.jp/en/life/cost-of-living/"},
+    {"title": "Tuition and fees (Prospective students)", "url": "https://www.titech.ac.jp/english/student-support/prospective-students/tutiton"},
+    {"title": "Preparations for IGP students (privately funded)", "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/preparations-igp-privately"},
+    {"title": "Job posting: Assistant Professor (Apr 2026) — salary example", "url": "https://www.jinjika.jim.titech.ac.jp/jobposting/koubo20260413-eng_en.pdf"}
+  ],
+  "unverified": [
+    "ค่าอาหาร ค่าเดินทาง ค่าโทรศัพท์ และค่าอื่น ๆ รายหมวดของนักศึกษา (JASSO มีตารางแต่เปิด PDF ไม่ได้)",
+    "ค่าเบี้ย National Health Insurance ของนักศึกษา",
+    "ค่าเช่าห้องเอกชนใกล้ Ookayama ในปี 2026 (พบเฉพาะหน้าเก่าปี 2018 ซึ่งไม่ได้เปิดอ่าน)",
+    "อัตราภาษีและเงินสมทบที่หักจากเงินเดือนของ postdoc/พนักงาน",
+    "หอ Ookayama House และ Midorigaoka House แต่ละแห่งมีเพศจำกัด (ชาย/หญิง) และปัจจุบันไม่รับสมัคร รอบถัดไปหลังกลางม.ค. 2027"
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "inst": "skku",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "General Graduate School (Suwon Natural Sciences Campus): Mechanical Engineering, Electrical and Computer Engineering, Computer Science and Engineering (General Track), Applied Artificial Intelligence, Semiconductor Convergence Engineering, Smart Fab-Technology, BioMechatronic Engineering, Interaction Science. Engineering departments mainly use the 'English Track' (submit English test results)",
+      "language": [
+        "Relevant engineering departments (Mechanical, ECE, CSE, Applied AI etc.): submit a Certificate of English Proficiency — TOEFL iBT 71 / IELTS 5.5 / TOEIC 700 or above (result no more than 2 years old), or Form 6 signed by the department head, or a document showing the whole programme was taught in English",
+        "If the department sets a higher score, follow the department; many humanities-social-arts departments require TOPIK 4–6",
+        "Those admitted on English results must submit evidence of Korean (TOPIK 1 or above, or more than 120 hours of Korean study) by the 3rd semester in order to graduate — GKS scholarship holders are exempt",
+        "Interview/test results depend on the department (the interview language of the engineering departments is not stated)"
+      ],
+      "academic": [
+        "Bachelor's degree or equivalent by Aug 2026 (Fall 2026 round) — fully online degrees are not accepted",
+        "Foreign universities should be in the IAU WHED; if not, a certificate from the embassy is needed",
+        "Nationality: you and your parents must be foreign nationals, or have completed all levels of education outside Korea; the guide sets no minimum GPA"
+      ],
+      "special": [
+        "Mechanical Engineering: every applicant must get permission from an advising professor of the SKKU department before applying and name the professor in the application (you must contact a professor first)",
+        "ECE / CSE / Semiconductor: must submit a recommendation letter from an SKKU advising professor and name them in the application (Form 7/8)",
+        "The official page sets no publication requirement; a Self-Introduction and Study Plan must be submitted (Form 2, 3)",
+        "Interview/written exam depending on the department (Fall 2026 round expected 18 Apr 2026)"
+      ],
+      "docs": [
+        "Online application (Form 1), Self-Introduction + Study Plan, Academic inquiry forms (Form 4, 5)",
+        "Nationality documents of the applicant and parents, bachelor's certificate (or expected to graduate) and transcript with Apostille/Consular legalization",
+        "Certificate of English Proficiency (or Form 6), recommendation letter from an SKKU advisor (for designated departments)",
+        "Successful applicants send the originals by post/in person"
+      ],
+      "deadlines": [
+        {"label": "Round 1 Fall 2026 — applications", "date": "2026-04-03", "note": "4 Mar – 3 Apr 2026 17:00; results announced 6 May 2026; originals/deposit 7–22 May 2026"},
+        {"label": "Spring 2027 Round 2", "date": "", "note": "The website has a notice [Graduate] Application Guide for Spring 2027 (2nd Rnd.) but no dates were found in the text that could be read"}
+      ],
+      "fees": "Tuition per semester (Fall 2026) Engineering/Biotechnology/Arts KRW 9,790,000 + entrance fee KRW 1,198,000 = KRW 10,988,000 (Sciences/Sports KRW 8,559,000; Interaction Science 8,520,000). The graduate application fee was not found in the guide that was read",
+      "how": "Contact an SKKU professor (mandatory for most engineering departments) to get their acceptance/recommendation letter, then apply online at admission-global.skku.edu > Graduate, upload documents, interview, results announced, send originals and deposit, pay the full tuition in July, request the CoA",
+      "src": [
+        {"title": "SKKU Global Admissions (Graduate notices)", "url": "https://admission-global.skku.edu/eng/"},
+        {"title": "SKKU 2026 Fall 1st Round General Graduate School Application Guide (text from the downloaded guide)", "url": "https://admission-global.skku.edu/eng/"}
+      ]
+    },
+    "phd": {
+      "programmes": "Ph.D. / Combined MS-PhD in the same departments: Mechanical Engineering, Electrical and Computer Engineering, CSE, Applied AI etc. (the department table shows Master/PhD/Combined columns)",
+      "language": [
+        "Submit a Certificate of English Proficiency as for the master's: TOEFL iBT 71 / IELTS 5.5 / TOEIC 700 or Form 6 / a document showing study in English",
+        "Korean evidence in the 3rd semester (TOPIK 1 or 120 hours) — GKS holders are exempt, but if Beam enters the PhD with other funding after finishing the GKS master's, this condition needs to be re-checked"
+      ],
+      "academic": [
+        "Master's degree or expected to graduate by Aug of the admission year; applicants must submit bachelor's and master's transcripts with Apostille",
+        "The guide sets no minimum GPA"
+      ],
+      "special": [
+        "Must get permission from an SKKU advising professor before applying (department read: Mechanical Engineering) or submit a recommendation letter (ECE/CSE)",
+        "The official page sets no publication requirement, but some departments ask you to attach a review paper/research results (e.g. a department that specifies sending research results, papers, awards)",
+        "PhD students may receive a scholarship in the 'research enrollment semester' (amount set by the department)"
+      ],
+      "docs": [
+        "Same as the master's + master's certificate (or expected to graduate) + bachelor's and master's transcripts + academic reference documents for both levels (Form 4/5)"
+      ],
+      "deadlines": [
+        {"label": "Round 1 Fall 2026 (latest round that could be read)", "date": "2026-04-03", "note": "No 2029 round found yet"}
+      ],
+      "fees": "Tuition is the same as the master's: Engineering KRW 9,790,000 + entrance fee 1,198,000 (first semester). The STEM scholarship may cover up to 100% of tuition",
+      "how": "Same steps as the master's: get the professor's consent → apply online → interview/document check → results announced",
+      "src": [
+        {"title": "SKKU Global Admissions (Graduate notices)", "url": "https://admission-global.skku.edu/eng/"}
+      ]
+    },
+    "ug": {
+      "programmes": "Bachelor's degrees for international students: English-Track admission units in Mechanical Engineering, Chemical Engineering, Advanced Materials, Nano Engineering etc., and the Korean Track (CSE, Electronic and Electrical Engineering)",
+      "language": [
+        "Korean Track: TOPIK/Korean (you can apply without a language result and become a preliminary admit); TOPIK 4 before choosing a major in year 2; TOPIK 5 to graduate",
+        "English Track: IELTS / TOEFL / TEPS / TOEIC (needed when choosing a major: IELTS 6.5 or TOEFL 80); the English Track does not need TOPIK to graduate",
+        "Language scholarship: TOPIK 6 = 100% reduction; IELTS 8.0 / TOEFL 110 = 100%, IELTS 7.0 / TOEFL 95 = 50% (first semester)"
+      ],
+      "academic": ["Finished high school before Aug 2026", "The applicant and parents do not hold Korean nationality"],
+      "special": ["100% document-based evaluation (grades, language, activities)"],
+      "docs": ["Application, high school certificate and transcript with Apostille, language results, nationality documents, Personal Statement"],
+      "deadlines": [
+        {"label": "Round 1 Fall 2026 (bachelor's)", "date": "2026-03-13", "note": "3–13 Mar 2026; Round 2 is 18 May – 1 Jun 2026"}
+      ],
+      "fees": "Bachelor's application fee KRW 150,000 (re-applying to the same major KRW 30,000)",
+      "how": "Apply online at admission-global.skku.edu and send documents by post/in person",
+      "src": [
+        {"title": "SKKU Global Admissions", "url": "https://admission-global.skku.edu/eng/"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "SKKU Scholarship for International Students of Natural Sciences, Engineering and Medical Departments (STEM)",
+      "levels": ["ms", "phd"],
+      "amount": "Tuition reduction of up to 100% + a settlement allowance of KRW 600,000 on arrival in Korea (only for those who graduated from a foreign university, first semester only)",
+      "covers": "Tuition (up to 100%) — PhD students may receive a scholarship during the research enrollment semester",
+      "eligibility": "Those admitted to a science/engineering/medical department and recommended by an SKKU advising professor; you must contact a professor before applying",
+      "special": "From semester 2 on, an advisor must nominate you every semester; STEM holders do not receive the Merit-based scholarship",
+      "deadline": "2026-04-03",
+      "deadline_note": "Considered together with the Fall 2026 round application",
+      "url": "https://admission-global.skku.edu/eng/"
+    },
+    {
+      "name": "SKKU Merit-based Scholarship (current students, from semester 2)",
+      "levels": ["ms", "phd"],
+      "amount": "GPA 4.5 = 50% reduction; GPA 4.2–4.5 = 30%; GPA 3.8–4.2 = 20% of tuition",
+      "covers": "Part of tuition",
+      "eligibility": "International students admitted through the international-student track, judged on the previous semester's GPA",
+      "special": "Not combined with the STEM scholarship; consistent with the rule: only one, the larger scholarship, is received",
+      "deadline": "",
+      "deadline_note": "Considered semester by semester",
+      "url": "https://admission-global.skku.edu/eng/"
+    },
+    {
+      "name": "SKKU Alumni Scholarship (Graduate School)",
+      "levels": ["ms", "phd"],
+      "amount": "20% reduction (tuition + entrance fee), first semester only",
+      "covers": "First semester",
+      "eligibility": "Those with a bachelor's or master's from SKKU, or former SKKU exchange/visiting students",
+      "special": "Only one, the larger scholarship, is received; former exchange students must give their student ID and semester in the application",
+      "deadline": "",
+      "deadline_note": "Submitted with the application",
+      "url": "https://admission-global.skku.edu/eng/"
+    },
+    {
+      "name": "SKKU Graduate School-affiliated Scholarships",
+      "levels": ["ms", "phd"],
+      "amount": "Partial tuition reduction (including entrance fee), amount not stated",
+      "covers": "Part of tuition",
+      "eligibility": "SKKU graduates entering the General Graduate Program with outstanding grades/research",
+      "special": "The Office of Graduate School Affairs announces details later",
+      "deadline": "",
+      "deadline_note": "No date in the guide",
+      "url": "https://admission-global.skku.edu/eng/"
+    },
+    {
+      "name": "Global Korea Scholarship (GKS) at SKKU",
+      "levels": ["ms", "phd"],
+      "amount": "As set by NIIED (see the GKS entry in kookmin.json)",
+      "covers": "As in the GKS-G guidebook",
+      "eligibility": "Selected by NIIED",
+      "special": "SKKU waives the 3rd-semester Korean evidence requirement for GKS holders",
+      "deadline": "",
+      "deadline_note": "The university sets its own round; not checked whether SKKU is accepting GKS for the 2027 round",
+      "url": "https://admission-global.skku.edu/eng/"
+    }
+  ],
+  "unverified": [
+    "Graduate School Spring 2027 Round 2 guide: a notice is on the website but the text could not be read; new dates/conditions unknown",
+    "Master's/PhD application fee not found in the guide that was read",
+    "No source found for BK21, lab stipend salary or Mechanical Engineering department scholarships in the guide (ask the professor/department)",
+    "No official source found for intern / postdoc / job at SKKU on the pages read",
+    "The 2026 guide PDF was read from a downloaded file and its direct URL was not confirmed, so the home page of admission-global.skku.edu is cited",
+    "No Fall 2027 PhD guide yet for a 2029 application (too early)"
+  ]
+}

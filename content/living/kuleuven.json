@@ -1,0 +1,56 @@
+{
+ "inst": "kuleuven",
+ "checked": "2026-11-24",
+ "city": "Leuven",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": 400,
+   "high": 1000,
+   "note": "ช่วงเฉลี่ยรวมค่าสาธารณูปโภค ปีการศึกษา 2025-26: ห้องเอกชน EUR 490–800 และหอ KU Leuven EUR 400–1,000; low/high ตามช่วงรวมที่ KU Leuven ระบุ (400–1,000)"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  }
+ },
+ "official_total": "KU Leuven ไม่มียอดรวมต่อเดือนบนหน้าที่เปิดอ่านได้ (มีเฉพาะค่าที่พัก 400–1,000 EUR/เดือน รวมสาธารณูปโภค ปี 2025-26)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "ไม่พบหน้า KU Leuven ที่ระบุจำนวนทุนปริญญาเอกต่อเดือนเป็นตัวเลขสุทธิ (net) หรือ gross; มีเพียงเว็บรวบรวมทุนภายนอกที่อ้างว่า Global Minds Doctoral Scholarship อย่างน้อย EUR 2,400/เดือน เทียบเท่าเงินเดือนสุทธิของ research assistant ซึ่งยังไม่ได้ยืนยันกับหน้า KU Leuven"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "KU Leuven - Housing for students in Leuven",
+   "url": "https://www.kuleuven.be/english/life-at-ku-leuven/housing/students"
+  }
+ ],
+ "unverified": [
+  "อาหาร/เดินทาง/ประกัน/โทรศัพท์/อื่นๆ: KU Leuven ไม่มีหน้าตัวเลข (หน้า cost-of-living ที่เดาไว้ตอบ 404) จึงเป็น null",
+  "จำนวนทุนปริญญาเอก (net/gross) ของ KU Leuven และตัวเลข EUR 2,400 ที่เว็บภายนอกอ้าง: ยังไม่ยืนยัน"
+ ]
+}

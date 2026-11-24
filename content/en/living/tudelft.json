@@ -1,0 +1,57 @@
+{
+ "inst": "tudelft",
+ "checked": "2026-11-24",
+ "city": "Delft",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  }
+ },
+ "official_total": "TU Delft (page in search results): 'students usually spend about 800–1,100 EUR per month, including housing and insurance' — read from search results; the page itself cannot be opened (404)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "TU Delft's official example for a postdoc (not a PhD), scale 10.0, Sep 2023: gross 3,226 EUR/month (38,712/year); deductions of pension contribution 176.88 + disability 2.08 + income tax 521.58; total net 2,588.46 EUR/month (after adding small allowances) — there is no PhD figure yet, and the page advises asking HR to calculate the real one. Search results show TU Delft's 2026 PhD postings at 3,059–3,881 EUR gross/month (years 1–4) with 8% holiday allowance, but the postings were not opened"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "TU Delft - Cost of living (international employees; postdoc example)",
+   "url": "https://tudelft.nl/over-tu-delft/werken-bij-tu-delft/nederland-tu-delft/support-for-international-employees/on-arrival/finances/cost-of-living"
+  }
+ ],
+ "unverified": [
+  "TU Delft's monthly-living-costs page returns 404, so there are no per-category figures (the 800–1,100 figure comes from text in search results)",
+  "TU Delft PhD net salary: no official example (the example is for a postdoc in 2023 with a family)",
+  "The 30% tax reduction for skilled foreign workers: TU Delft's PDF could not be read, not confirmed"
+ ]
+}

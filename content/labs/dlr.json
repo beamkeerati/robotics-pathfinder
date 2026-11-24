@@ -1,0 +1,157 @@
+{
+  "inst": "dlr",
+  "directory": {
+    "title": "DLR Institute of Robotics and Mechatronics — departments and robotic systems pages",
+    "url": "https://www.dlr.de/en/rm/about-us/departments"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "legged",
+      "name": "Legged robots and humanoid locomotion (Bert quadrupeds, TORO, C-Runner, Crawler)",
+      "pi": "",
+      "dept": "DLR Institute of Robotics and Mechatronics, Oberpfaffenhofen (director: Alin Albu-Schäffer)",
+      "url": "https://www.dlr.de/en/rm/research/robotic-systems/legged",
+      "fields": [
+        "legged",
+        "humanoid",
+        "rl",
+        "control"
+      ],
+      "fit": "high",
+      "focus": "ตระกูล Bert เป็น elastic quadruped (Whitebert 8 DoF, Greybert, Norbert, Herbert, Ebert 12 DoF) สำหรับ locomotion ประหยัดพลังงานในงานสำรวจอวกาศ ใช้ series elastic actuators, gait แบบ resonance และรัน reinforcement learning บนฮาร์ดแวร์จริง (Norbert เป็นสี่ขาตัวแรกที่สั่งการจากอวกาศ ISS); TORO เป็น torque-controlled humanoid (1.74 m, 76 kg, 39 DoF) สำหรับ walking, stair climbing, multi-contact และ whole-body control (impedance-based, DCM/capture point); ยังมี C-Runner (biped) และ Crawler",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "เว็บเป็นภาษาอังกฤษ; วิทยานิพนธ์/ตำแหน่งนักศึกษาประกาศเป็นภาษาอังกฤษ (หน้า Student jobs)",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ปริญญาเอก: DLR จ้างงานแต่ปริญญาออกโดยมหาวิทยาลัย (ตัวอย่าง: ผู้อำนวยการ Albu-Schäffer เป็นศาสตราจารย์ที่ TUM Chair for Sensor Based Robotic Systems) ดูประกาศใน jobs.dlr.de หรือส่งใบสมัครเชิงรุก; นักศึกษาปริญญาโท: มีประกาศ Master's thesis เช่น 'Developing Methods for Energy-Efficient Gait Patterns in Quadrupedal Robots' ที่หน้า Student jobs",
+      "levels": [
+        "intern",
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "Bert family: reinforcement learning on hardware, ISS-to-Earth teleoperation (Norbert, Surface Avatar)",
+        "TORO: torque-controlled humanoid, first presented 2013",
+        "Motion Planning for Humanoid Locomotion (IEEE RA Magazine 2025, ตามผลค้นหา)"
+      ],
+      "src": [
+        {
+          "title": "Legged robots overview",
+          "url": "https://www.dlr.de/en/rm/research/robotic-systems/legged"
+        },
+        {
+          "title": "Bert",
+          "url": "https://www.dlr.de/en/rm/research/robotic-systems/legged/bert"
+        },
+        {
+          "title": "TORO",
+          "url": "https://www.dlr.de/en/rm/research/robotic-systems/humanoids/toro"
+        },
+        {
+          "title": "Leg-based locomotion expertise",
+          "url": "https://www.dlr.de/en/rm/research/expertise/control/leg-based-locomotion"
+        }
+      ],
+      "unverified": [
+        "หัวหน้าทีม/แผนกที่ดูแล Bert และ TORO (หน้าเว็บไม่ระบุ)",
+        "จำนวนสมาชิก",
+        "ศิษย์เก่า",
+        "ตำแหน่ง PhD ที่เปิดอยู่ตอนนี้ (ไม่พบประกาศ)"
+      ]
+    },
+    {
+      "id": "acars",
+      "name": "Analysis and Control of Advanced Robotic Systems (department)",
+      "pi": "",
+      "dept": "DLR Institute of Robotics and Mechatronics",
+      "url": "https://www.dlr.de/en/rm/about-us/departments",
+      "fields": [
+        "control",
+        "humanoid",
+        "legged"
+      ],
+      "fit": "medium",
+      "focus": "แผนกที่พัฒนาวิธีให้ได้ closed-loop behavior ตามต้องการในหุ่นยนต์ขั้นสูง (feedback control); ภาพ TORO ลิงก์มาจากแผนกนี้ และคลังเอกสาร DLR จัดงาน whole-body control/walking ของ TORO ไว้ในหมวดนี้ตามผลค้นหา",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "เช่นเดียวกับสถาบัน: ดูประกาศบน jobs.dlr.de หรือส่งใบสมัครเชิงรุก; PhD ต้องมีมหาวิทยาลัยผู้ให้ปริญญา",
+      "levels": [
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "DLR RM departments",
+          "url": "https://www.dlr.de/en/rm/about-us/departments"
+        }
+      ],
+      "unverified": [
+        "ชื่อหัวหน้าแผนก",
+        "จำนวนสมาชิก",
+        "ผลงานล่าสุด",
+        "ศิษย์เก่า"
+      ]
+    },
+    {
+      "id": "cogrob",
+      "name": "Cognitive Robotics (department) — Agile Justin / learning-based manipulation",
+      "pi": "",
+      "dept": "DLR Institute of Robotics and Mechatronics",
+      "url": "https://www.dlr.de/en/rm/research/robotic-systems/humanoids",
+      "fields": [
+        "rl",
+        "manipulation",
+        "humanoid"
+      ],
+      "fit": "low",
+      "focus": "ศึกษาการแทนทักษะและความรู้เชิงความหมายของหุ่นยนต์และการเรียนรู้; แพลตฟอร์ม Agile Justin ใช้วิจัย learning-based AI สำหรับ dexterous manipulation, ร่วมกับ Rollin' Justin และ David/neoDavid",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "มีตำแหน่ง working student เกี่ยวกับ RL สำหรับ collaborative robots ในผลค้นหา (ไม่ได้เปิดอ่านเนื้อหา); ใช้ jobs.dlr.de",
+      "levels": [
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "DLR RM departments",
+          "url": "https://www.dlr.de/en/rm/about-us/departments"
+        },
+        {
+          "title": "Humanoid robots at DLR RM",
+          "url": "https://www.dlr.de/en/rm/research/robotic-systems/humanoids"
+        }
+      ],
+      "unverified": [
+        "ชื่อหัวหน้าแผนก",
+        "จำนวนสมาชิก",
+        "ผลงานล่าสุด",
+        "ศิษย์เก่า"
+      ]
+    }
+  ],
+  "funding": [
+    "ผู้ทำปริญญาเอกที่ DLR เป็นพนักงาน DLR (มักครึ่งเวลา) สัญญามักไม่เกินสามปี ต่อได้; อัตราจ้างตามหน้า DLR 'Why join DLR' คือ TVöD แต่หน้า doctoral candidates ไม่ระบุตัวเลขหรือเกรด — ดูในประกาศแต่ละตำแหน่ง (ตัวอย่างประกาศวิศวกรของ DLR Oberpfaffenhofen ระบุ TVöD-Bund สัญญา 3 ปี)",
+    "DLR_Graduate_Program: โปรแกรมทักษะสำหรับ PhD สามปี (ไม่ใช่ทุน)"
+  ],
+  "funding_src": [
+    {
+      "title": "Students & doctoral candidates at DLR",
+      "url": "https://www.dlr.de/en/careers/your-entry/your-career-level/students-doctoral-candidates"
+    },
+    {
+      "title": "Why join DLR (TVöD)",
+      "url": "https://www.dlr.de/en/careers/dlr-as-an-employer/why-join-dlr"
+    },
+    {
+      "title": "DLR job ad: Engineer AI-based system dynamics (TVöD-Bund)",
+      "url": "https://jobs.dlr.de/job/Engineer-%28fmx%29-for-AI-based-system-dynamics-and-control-engineering/6202-en_GB/"
+    }
+  ],
+  "notes": "DLR ไม่มีสิทธิ์มอบปริญญาเอก; ต้องมีมหาวิทยาลัยผู้ให้ปริญญาและ supervisor ฝั่งมหาวิทยาลัย. หน้า DLR ที่อ่านไม่ได้ระบุข้อจำกัดด้านสัญชาติ/security check สำหรับผู้สมัครนอก EU (ประกาศงานที่อ่านก็ไม่ระบุ) และระบุว่าประกาศเปิดรับทุกคน; DLR มี International Onboarding Office ช่วยเรื่องวีซ่า (ioo@dlr.de). ตัวอย่างวิทยานิพนธ์หลายฉบับเปิดเป็นภาษาอังกฤษ. ตรวจเงื่อนไขในแต่ละประกาศ."
+}

@@ -1,0 +1,171 @@
+{
+  "inst": "kyoto",
+  "directory": {"title": "Graduate School of Informatics, Dept. of Systems Science: Laboratories (รายชื่อกลุ่มวิจัย) และรายชื่อ lab ของ Dept. of Mechanical Engineering and Science", "url": "https://www.sys.i.kyoto-u.ac.jp/en/lab"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "lm",
+      "name": "Learning Machines (Morimoto Lab)",
+      "pi": "Jun Morimoto",
+      "dept": "Graduate School of Informatics, Dept. of Systems Science (Systems Science Course, กลุ่ม SS-6) และ Data Science Course (Physical Intelligence)",
+      "url": "https://lm.sys.i.kyoto-u.ac.jp/en/",
+      "fields": ["rl", "legged", "humanoid", "control", "manipulation"],
+      "fit": "high",
+      "focus": "หุ่นยนต์หลายองศาอิสระที่ต้องทำงานในสภาพที่มีการสัมผัสซับซ้อนและสภาพแวดล้อมเปลี่ยน ใช้ reinforcement learning เพื่อให้ได้ control policy ที่ใช้ได้จริง ร่วมกับ GPU parallel simulation; แพลตฟอร์มที่หน้า Research ระบุคือ quadruped สำหรับ agile locomotion, quadruped ขนาดเล็กราคาถูกเป็น benchmark, semi-humanoid แขกคู่ที่คุมด้วย torque และแขนอุตสาหกรรม; งานล่าสุดมี terrain curriculum สำหรับ rover หลายองศาอิสระ",
+      "members": "ศาสตราจารย์ 1 · ผู้ช่วยศาสตราจารย์ (特定助教) 1 · PhD 4 · MS 6 · ป.ตรี (B4) 3 · เจ้าหน้าที่ 2 · รวม 17 คน (นับจากหน้า People)",
+      "members_n": 17,
+      "intl": "มีเว็บเวอร์ชันภาษาอังกฤษ (เว็บหลักเป็นภาษาญี่ปุ่น); หน้า Admissions ไม่ระบุข้อกำหนดภาษาหรือขั้นตอนสำหรับนักศึกษาต่างชาติ; ไม่พบข้อมูลสัดส่วนนักศึกษาต่างชาติ",
+      "alumni": "หน้า People ลิสต์ศิษย์เก่า 21 คน แต่ระบุที่ไปต่อเพียง 1 คน (Satoshi Yagi ย้ายไป Osaka University ปี 2025); ที่เหลือมีแค่ปีและระดับที่จบ",
+      "join": "รับนักศึกษาผ่าน 2 หลักสูตรของ Graduate School of Informatics คือ System Science Course (รหัสสมัคร シー6) และ Data Science Course (Physical Intelligence, รหัส デー8) ซึ่งได้รับการสอนวิจัยเท่ากัน ต้องสอบเข้าตามหลักสูตร; แล็บเปิดให้เข้าเยี่ยมชมได้ทุกเมื่อ และรับ OA/RA กับผู้ช่วยด้านเทคนิคเป็นครั้งคราวผ่านแบบฟอร์มบนหน้า Admissions; ติดต่อผ่านอีเมลที่ระบุบนหน้าเว็บ",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Automatic Terrain Curriculum Generation via Optimal Transport for Multi-DoF Rover Robot Locomotion (IROS 2026, accepted)",
+        "LMA: Latent Motion Adjuster for Physics-based Multi-agent Interaction (TMLR 2026)",
+        "Scalable multi-agent contrastive reinforcement learning (NeurIPS 2026)"
+      ],
+      "src": [
+        {"title": "Learning Machines: Research", "url": "https://lm.sys.i.kyoto-u.ac.jp/en/about/"},
+        {"title": "Learning Machines: People (ภาษาญี่ปุ่น)", "url": "https://lm.sys.i.kyoto-u.ac.jp/people/"},
+        {"title": "Learning Machines: Admissions (ภาษาญี่ปุ่น)", "url": "https://lm.sys.i.kyoto-u.ac.jp/lab-assign/"},
+        {"title": "Learning Machines: Publications", "url": "https://lm.sys.i.kyoto-u.ac.jp/en/publication/"},
+        {"title": "Systems Science Course: Laboratories", "url": "https://www.sys.i.kyoto-u.ac.jp/en/lab"}
+      ],
+      "unverified": ["ที่ไปต่อของศิษย์เก่าเกือบทั้งหมด", "ข้อกำหนดภาษาและขั้นตอนสมัครของนักศึกษาต่างชาติบนหน้าแล็บ (ดูใน guideline ของคณะ)", "ผลงานตีพิมพ์ที่แล็บคาดหวังก่อนรับ"]
+    },
+    {
+      "id": "aerodyn",
+      "name": "Aerospace Dynamics Laboratory (Senda / Aoi)",
+      "pi": "Kei Senda",
+      "dept": "Dept. of Aeronautics and Astronautics, Graduate School of Engineering",
+      "url": "https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/dynamics",
+      "fields": ["legged", "control", "field", "planning"],
+      "fit": "high",
+      "focus": "หน้าภาควิชาระบุงาน intelligent control ของ space robot และ rover รวมถึงการเรียนรู้ทักษะแบบอัตโนมัติ; โปรไฟล์นักวิจัยของ Senda ระบุงานหุ่นยนต์ขาจำนวนมากร่วมกับ Shinya Aoi เช่น many-legged robot ที่มีลำตัวยืดหยุ่น (myriapod) และ quadruped บน split-belt treadmill ที่ใช้ reflex กับ learning",
+      "members": "หน้าภาควิชาลิสต์คณาจารย์ 3 คน (ศาสตราจารย์ 1 · รองศาสตราจารย์ 1 · ผู้ช่วยศาสตราจารย์ 1); เว็บของแล็บเปิดไม่ได้ จึงไม่พบรายชื่อนักศึกษา",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ (สมัครผ่านการสอบเข้า Graduate School of Engineering ภาควิชา Aeronautics and Astronautics ซึ่งรับพร้อมกลุ่มวิศวกรรมเครื่องกล; รายละเอียดแต่ละสาขาเป็นเอกสารภาษาญี่ปุ่น)",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Advanced Turning Maneuver of a Many-Legged Robot Using Pitchfork Bifurcation (IEEE Transactions on Robotics 2022)",
+        "Maneuverable and Efficient Locomotion of a Myriapod Robot with Variable Body-Axis Flexibility via Instability and Bifurcation (Soft Robotics 2023)",
+        "Fast and Slow Adaptations of Interlimb Coordination via Reflex and Learning During Split-Belt Treadmill Walking of a Quadruped Robot (Frontiers in Robotics and AI 2021)"
+      ],
+      "src": [
+        {"title": "Dept. of Aeronautics and Astronautics: Dynamics in Aeronautics and Astronautics", "url": "https://www.aa.t.kyoto-u.ac.jp/en/research/introduction/dynamics"},
+        {"title": "Researchers Information System: Kei Senda", "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/en.e3115f085900b177.html"}
+      ],
+      "unverified": ["จำนวนสมาชิก (เว็บแล็บ space.kuaero.kyoto-u.ac.jp ต่อไม่ได้)", "ที่ไปต่อของศิษย์เก่า", "ช่องทางและเงื่อนไขการรับนักศึกษาต่างชาติ", "ภาษาที่ใช้ในแล็บ", "ชื่อทางการของแล็บ (ใช้ชื่อตามหน้าภาควิชา/ค้นหา)"]
+    },
+    {
+      "id": "hosoda",
+      "name": "Robotics Lab (Hosoda Lab)",
+      "pi": "Koh Hosoda",
+      "dept": "Dept. of Mechanical Engineering and Science, Graduate School of Engineering (Frontier Mechanical Engineering and Science)",
+      "url": "https://www.me.t.kyoto-u.ac.jp/en/information/laboratory",
+      "fields": ["legged", "soft", "control", "other"],
+      "fit": "medium",
+      "focus": "หุ่นยนต์กล้ามเนื้อและโครงกระดูก (musculoskeletal) ขับด้วย pneumatic artificial muscle รวมถึงหุ่น biped ตามแบบจำลอง SLIP และกลไกกระดูกสันหลัง/ลำตัวของ quadruped; มองงานเป็นหุ่นยนต์ซอฟต์และฟิสิกส์ของปัญญา ไม่ใช่ RL locomotion เป็นหลัก",
+      "members": "หน้ารายชื่อภาควิชาลิสต์ศาสตราจารย์ 1 (Koh Hosoda) และรองศาสตราจารย์ 1 (Takumi Kawasetsu); ไม่พบรายชื่อนักศึกษาบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ (เว็บแล็บเดิมของ Hosoda ยังไม่ได้ย้ายมา Kyoto; สมัครผ่านการสอบเข้า Graduate School of Engineering ภาควิชา Mechanical Engineering and Science)",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Simulating the integration and regulation of human Ia and Ib reflexes on a musculoskeletal robot driven by pneumatic artificial muscles (Frontiers in Robotics and AI, ก.พ. 2026)",
+        "Latissimus-dorsi-inspired trunk torsion mechanism for quadruped robot spine design (Advanced Robotics, ส.ค. 2025)",
+        "Position Control of McKibben-Type Pneumatic Artificial Muscle via Port-Hamiltonian Approach (IEEE RA-L, พ.ค. 2025)"
+      ],
+      "src": [
+        {"title": "Dept. of Mechanical Engineering and Science: Laboratories and Academic Staff", "url": "https://www.me.t.kyoto-u.ac.jp/en/information/laboratory"},
+        {"title": "Koh Hosoda: Published papers", "url": "https://kohhosoda.github.io/papers.html"}
+      ],
+      "unverified": ["เว็บและรายชื่อสมาชิกของแล็บที่ Kyoto", "ศิษย์เก่า", "เงื่อนไขการรับนักศึกษาต่างชาติ", "ภาษาที่ใช้ในแล็บ"]
+    },
+    {
+      "id": "ids",
+      "name": "Integrated Dynamical Systems (Ohtsuka Lab)",
+      "pi": "Toshiyuki Ohtsuka",
+      "dept": "Graduate School of Informatics, Dept. of Systems Science (กลุ่ม SS-3)",
+      "url": "http://www.ids.sys.i.kyoto-u.ac.jp/index_e.html",
+      "fields": ["control", "planning"],
+      "fit": "medium",
+      "focus": "ทฤษฎีและการประยุกต์ของ modeling, analysis และ control ของระบบพลวัตหลายแบบ (รถยนต์ หุ่นยนต์ ดาวเทียม ระบบบำบัดน้ำ) โดยมีหัวข้อ fast algorithm สำหรับ control/estimation แบบ real-time optimization (เว็บข่าวระบุ MPC และจัด IFAC NMPC 2024); หน้า Research ไม่ได้ระบุหุ่นยนต์ขาโดยตรง",
+      "members": "ศาสตราจารย์ 1 · ผู้ช่วย (Assistant Technical Staff) 1 · PhD 6 · MS 7 · ป.ตรี 3 · รวม 18 คน (ยังมีนักวิจัย 1 · guest scholar 1 · เลขา 2 ไม่นับ)",
+      "members_n": 18,
+      "intl": "มีเว็บเวอร์ชันภาษาอังกฤษ; ไม่พบข้อมูลสัดส่วนนักศึกษาต่างชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (มีเฉพาะรายชื่ออาจารย์ที่ย้ายออก)",
+      "join": "นักศึกษาสังกัด Systems Science Course หรือ Mechanical and Systems Engineering Course; หน้า Recruitment มีอยู่แต่ไม่ได้อ่านรายละเอียด",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "Ohtsuka Lab: Home", "url": "http://www.ids.sys.i.kyoto-u.ac.jp/index_e.html"},
+        {"title": "Ohtsuka Lab: Members", "url": "http://www.ids.sys.i.kyoto-u.ac.jp/members_e.html"},
+        {"title": "Ohtsuka Lab: Research", "url": "http://www.ids.sys.i.kyoto-u.ac.jp/research_e.html"}
+      ],
+      "unverified": ["งานตีพิมพ์ล่าสุด", "ศิษย์เก่า", "ว่าแล็บทำหุ่นยนต์ขา/humanoid หรือไม่", "ขั้นตอนรับนักศึกษาต่างชาติ"]
+    },
+    {
+      "id": "hri",
+      "name": "HRI Laboratory (Kanda Lab)",
+      "pi": "Takayuki Kanda",
+      "dept": "Dept. of Social Informatics, Graduate School of Informatics",
+      "url": "https://www.robot.soc.i.kyoto-u.ac.jp/en/",
+      "fields": ["hri", "perception"],
+      "fit": "low",
+      "focus": "Human-robot interaction และ social robotics (หน้าแล็บไม่ได้อธิบายหัวข้อวิจัยละเอียดในหน้าที่อ่าน; รายชื่อมีนักวิจัยด้านหุ่นยนต์สังคม); ไม่ใช่งาน locomotion",
+      "members": "ศาสตราจารย์ 1 · รองศาสตราจารย์/ผู้ช่วยศาสตราจารย์ 4 · นักวิจัย 4 · PhD 5 · MS 18 · ป.ตรี 6 · รวม 38 คน (ไม่นับเลขา 2, guest scholar 2, นักศึกษาวิจัยทุนรัฐบาล 2)",
+      "members_n": 38,
+      "intl": "มีเว็บภาษาอังกฤษ; มีรายชื่อ guest scholar และนักวิจัยชื่อต่างชาติ แต่ไม่พบตัวเลขนักศึกษาต่างชาติ",
+      "alumni": "มีหน้า Alumni & Past Members แต่ไม่ได้อ่านรายละเอียด",
+      "join": "ป.โท/ป.เอกสมัครสอบเข้า Social Informatics Course (รหัส SI-2); ผู้มีปริญญาโทที่จะสมัคร PhD ให้ติดต่อแล็บก่อน; รับเฉพาะ MEXT แบบ embassy recommendation (ไม่ตอบคำขอ MEXT แบบ university recommendation); ไม่รับ research student ที่มาเพื่อเตรียมสอบเข้าอย่างเดียว (รับเฉพาะกรณีจำเป็นต่อทุน MEXT); postdoc เปิดเป็นครั้งคราวตามงบ",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": [],
+      "src": [
+        {"title": "HRI Lab: Faculty and Staff", "url": "https://www.robot.soc.i.kyoto-u.ac.jp/en/?p=58"},
+        {"title": "HRI Lab: People", "url": "https://www.robot.soc.i.kyoto-u.ac.jp/en/people/"},
+        {"title": "HRI Lab: Join Us", "url": "https://www.robot.soc.i.kyoto-u.ac.jp/en/join-us/"}
+      ],
+      "unverified": ["หัวข้อวิจัยและงานตีพิมพ์ล่าสุด", "ศิษย์เก่าและที่ไปต่อ", "ข้อกำหนดภาษาของผู้สมัคร"]
+    },
+    {
+      "id": "ses",
+      "name": "Symbol Emergence Systems Group (Taniguchi Lab)",
+      "pi": "Tadahiro Taniguchi",
+      "dept": "Graduate School of Informatics (Intelligence Science and Technology / ดูหน้าแล็บ)",
+      "url": "https://ses.ist.i.kyoto-u.ac.jp/",
+      "fields": ["manipulation", "hri", "other"],
+      "fit": "low",
+      "focus": "Symbol emergence in robotics, emergent communication, หุ่นยนต์ที่อิง world model และ free energy principle, และ multimodal language understanding กับหุ่นยนต์/LLM; ใช้ระบบหุ่นยนต์จริง (มีงานแขนกล) ร่วมกับผู้ร่วมการทดลอง",
+      "members": "ศาสตราจารย์ 1 · ผู้ช่วยศาสตราจารย์ 2 · นักวิจัย 2 · PhD 5 · MS 10 · นักศึกษาวิจัย 1 · ป.ตรี 4 · อื่น ๆ (เจ้าหน้าที่ 2) · รวม 27 คน (นับจากหน้า Members ณ 2026-04-15)",
+      "members_n": 27,
+      "intl": "ไม่พบข้อมูลบนเว็บ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าแรกมีหัวข้อ Admission, Recruitment และ Seminar และข่าวประกาศรับนักวิจัยโครงการ Moonshot (28 ธ.ค. 2025); ไม่ได้อ่านรายละเอียดหน้า Admission",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": [],
+      "src": [
+        {"title": "Symbol Emergence Systems Group: Home", "url": "https://ses.ist.i.kyoto-u.ac.jp/"},
+        {"title": "Symbol Emergence Systems Group: Members", "url": "https://ses.ist.i.kyoto-u.ac.jp/members/"}
+      ],
+      "unverified": ["ขั้นตอนรับนักศึกษา", "ศิษย์เก่า", "งานตีพิมพ์ล่าสุด"]
+    }
+  ],
+  "funding": [
+    "MEXT Scholarship (embassy recommendation): research student ป.โท 144,000 เยน/เดือน, ป.เอก 145,000 เยน/เดือน (+3,000 เยนถ้าวิจัยในเมืองเกียวโต) ยกเว้นค่าสอบ ค่าแรกเข้า ค่าเล่าเรียน พร้อมตั๋วเครื่องบินไป-กลับ 1 เที่ยว (หน้า MEXT ของ Kyoto)",
+    "JASSO Honors Scholarship สำหรับนักศึกษาต่างชาติทุนส่วนตัว 48,000 เยน/เดือน (ข้อมูล เม.ย. 2026) สมัครผ่านมหาวิทยาลัย",
+    "ทุนมูลนิธิเอกชนที่มหาวิทยาลัยคัดเสนอ ประมาณ 90 ทุน ทุนละ 1-2 คน 30,000-180,000 เยน/เดือน",
+    "DoGS SPRING (JST) สำหรับนักศึกษา PhD ของ Kyoto: ประกาศ ม.ค. 2026 ระบุว่ารายละเอียดปี AY2027 เป็นต้นไปยังไม่กำหนด และยังคงสนับสนุนนักศึกษาต่างชาติ",
+    "JSPS DC1/DC2 (ไม่จำกัดสัญชาติ ผู้ที่เรียน PhD ในญี่ปุ่น) 200,000-230,000 เยน/เดือน; Kyoto ระบุในหน้า research student ว่าไม่มีทุนภายในของมหาวิทยาลัยเอง"
+  ],
+  "funding_src": [
+    {"title": "Kyoto University: MEXT Scholarship", "url": "https://www.kyoto-u.ac.jp/en/education-campus/procedures/scholarships/mext"},
+    {"title": "Kyoto University: Scholarships for international students", "url": "https://www.kyoto-u.ac.jp/en/current/how-to/financial-aid/scholarships-for-international-students"},
+    {"title": "Kyoto University DoGS: SPRING Program from AY 2026", "url": "https://www.kugd.k.kyoto-u.ac.jp/wp-content/uploads/2026/01/announce20260126en.pdf"},
+    {"title": "JSPS: Research Fellowships for Young Scientists", "url": "https://www.jsps.go.jp/english/e-pd/index.html"},
+    {"title": "Kyoto University Engineering: Research students", "url": "https://www.t.kyoto-u.ac.jp/en/admissions/international/exam4"}
+  ],
+  "notes": "Kyoto ไม่ได้มีแล็บ legged locomotion ที่เป็นหลักชัดเจนเหมือน ETH/KAIST: แล็บที่ตรงที่สุดคือ Morimoto Lab (RL + quadruped/humanoid, Informatics) และกลุ่ม Senda/Aoi (หุ่นยนต์หลายขา, Aeronautics and Astronautics). ผู้สมัครต่างชาติที่จบปริญญาจากนอกญี่ปุ่นควรผ่านการตรวจประวัติการศึกษาที่ Admissions Assistance Office (AAO) ก่อน และควรติดต่อกลุ่มวิจัยที่สนใจก่อนสมัคร (guideline ของ Informatics แนะนำให้ติดต่ออาจารย์เพื่อเช็กความสอดคล้องของหัวข้อ). ข้อสอบ Systems Science (ป.เอก) ตอบเป็นภาษาญี่ปุ่นหรืออังกฤษได้; การใช้ชีวิตและเอกสารหลายอย่างยังเป็นภาษาญี่ปุ่น"
+}

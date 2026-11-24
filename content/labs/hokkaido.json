@@ -1,0 +1,179 @@
+{
+  "inst": "hokkaido",
+  "directory": {
+    "title": "Hokkaido University Graduate School of Information Science and Technology — หน้า Teaching staff / Division of Systems Science and Informatics และหน้า division ของ e3 (Graduate School of Engineering)",
+    "url": "https://www.ist.hokudai.ac.jp/eng/staff/"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "irs",
+      "name": "Intelligent Robots and Systems Laboratory (IRS Lab)",
+      "pi": "Atsushi Konno",
+      "dept": "Graduate School of Information Science and Technology, Division of Systems Science and Informatics",
+      "url": "https://scc.ist.hokudai.ac.jp/index-e.html",
+      "fields": [
+        "humanoid",
+        "manipulation",
+        "perception",
+        "medical"
+      ],
+      "fit": "medium",
+      "focus": "หน้า Research ระบุ 4 หัวข้อ: หุ่นยนต์ humanoid (มีรูปไฟล์ชื่อ hrp2 แต่หน้าไม่อธิบายรุ่น), simulation สำหรับการผ่าตัดสมอง, หุ่นยนต์ความเร็วสูง (high-speed robot hand) และ image processing; งานตีพิมพ์ปี 2026 เน้น machine learning กับการตรวจสอบ/การแพทย์ ไม่ใช่ locomotion หรือ RL ของขา",
+      "members": "ศาสตราจารย์ 1 · รองศาสตราจารย์ 1 · ศาสตราจารย์พิเศษ 1 · project assistant professor 3 · เลขา 1 · PhD 3 · MS 10 · ป.ตรี 9 · research student 1 · รวม 30 คน (นับจากหน้า Members)",
+      "members_n": 30,
+      "intl": "มีหน้าเว็บภาษาอังกฤษ; มี research student 1 คน แต่หน้าไม่ระบุสัญชาติของสมาชิก",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้า lab ไม่มีขั้นตอนสมัครสำหรับนักศึกษาต่างชาติ; lab สังกัด Graduate School of IST ซึ่งเป็นคนละ school กับโปรแกรม e3 (Graduate School of Engineering) จึงต้องดูเงื่อนไขรับสมัครของ IST แยกต่างหาก (ไม่ได้อ่านหน้านั้น)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "Screw loosening inspection system using a high-speed robot hand based on Support Vector Machine (SICE Festival 2026)",
+        "Skill Assessment in Endoscopic Sinus Surgery Based on Mini-FESS Motion Data Using Machine Learning (IEEE EMBC 2026)",
+        "Multi-class Classification of Auscultatory Sounds Based on Spectrograms Using Edge Devices (Transactions of SICE, Vol. 62 No. 7, 2026)"
+      ],
+      "src": [
+        {
+          "title": "IRS Lab home",
+          "url": "https://scc.ist.hokudai.ac.jp/index-e.html"
+        },
+        {
+          "title": "IRS Lab research",
+          "url": "https://scc.ist.hokudai.ac.jp/research/research-e.html"
+        },
+        {
+          "title": "IRS Lab members",
+          "url": "https://scc.ist.hokudai.ac.jp/members/members-e.html"
+        },
+        {
+          "title": "IRS Lab publications",
+          "url": "https://scc.ist.hokudai.ac.jp/publications/publications-e.html"
+        },
+        {
+          "title": "IST Division of Systems Science and Informatics",
+          "url": "https://www.ist.hokudai.ac.jp/eng/divisions/sysinfo/"
+        }
+      ],
+      "unverified": [
+        "alumni ปลายทาง",
+        "วิธีสมัครสำหรับนักศึกษาต่างชาติและตำแหน่งว่าง",
+        "รุ่นของหุ่นยนต์ humanoid ที่ใช้",
+        "สัญชาติของสมาชิก"
+      ]
+    },
+    {
+      "id": "vebots",
+      "name": "Laboratory of Vehicle Robotics (VeBots)",
+      "pi": "Noboru Noguchi",
+      "dept": "Faculty / Graduate School of Agriculture (Bio-production Engineering)",
+      "url": "https://vebots.bpe.agr.hokudai.ac.jp/en",
+      "fields": [
+        "field",
+        "aerial",
+        "planning"
+      ],
+      "fit": "low",
+      "focus": "หุ่นยนต์ภาคสนามเพื่อเกษตรอัจฉริยะ: ยานพาหนะไร้คนขับภาคพื้นดิน (เช่น robot tractor), ยานพาหนะทางอากาศ และดาวเทียม รวมถึงการเปลี่ยนทักษะเกษตรกรเป็นข้อมูล",
+      "members": "ศาสตราจารย์ 1 · รองศาสตราจารย์ 2 · assistant professor 1 · project assistant professor 1 · postdoc 3 · PhD 2 · MS 15 · ป.ตรี 11 · research student 1 · รวม 37 คน ไม่รวมเจ้าหน้าที่ 2 (นับจากหน้า Members)",
+      "members_n": 37,
+      "intl": "เว็บมีหน้าภาษาอังกฤษ; หน้า Members ระบุสัญชาติสมาชิกบางคน: จีน 5 คน, โคลอมเบีย 1 คน, กานา 1 คน",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้า Home ไม่มีข้อมูลการสมัคร (มีหน้า Access/Link); ต้องติดต่อ lab และสมัครผ่าน Graduate School of Agriculture ซึ่งไม่ใช่โปรแกรม e3 (ไม่ได้อ่านเงื่อนไขของ school นั้น)",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "ระบบ robot tractor / ยานยนต์ไร้คนขับ 3 กลุ่ม: Ground · Aerial · Satellite Vehicle (หน้า Research)"
+      ],
+      "src": [
+        {
+          "title": "VeBots home",
+          "url": "https://vebots.bpe.agr.hokudai.ac.jp/en"
+        },
+        {
+          "title": "VeBots members",
+          "url": "https://vebots.bpe.agr.hokudai.ac.jp/en/member-en/"
+        }
+      ],
+      "unverified": [
+        "alumni ปลายทาง",
+        "ขั้นตอนสมัครของนักศึกษาต่างชาติ",
+        "ผลงานตีพิมพ์ล่าสุด (หน้า News เป็นภาษาญี่ปุ่น ไม่ได้อ่าน)",
+        "ไม่พบ locomotion ของขา — เป็นหุ่นยนต์ล้อ/ยานพาหนะ"
+      ]
+    },
+    {
+      "id": "lrd",
+      "name": "Laboratory of Precision Metrology and Robotics",
+      "pi": "Yuki Shimizu",
+      "dept": "Graduate School of Engineering, Division of Human Mechanical Systems and Design (e3 division)",
+      "url": "https://lrd.eng.hokudai.ac.jp/",
+      "fields": [
+        "other"
+      ],
+      "fit": "low",
+      "focus": "แม้ชื่อมี 'Robotics' แต่หน้า Research ระบุงานเป็นการวัดเชิงแสงความแม่นยำสูง (optical angle sensor, laser interference lithography, optical frequency comb) ไม่พบหุ่นยนต์หรือ locomotion; รวมไว้เพื่อไม่ให้สับสนกับ lab หุ่นยนต์",
+      "members": "staff 2 (ศาสตราจารย์ 1 · assistant professor 1) · PhD 3 · MS 6 · ป.ตรี 3 · รวม 14 คน (นับจากหน้า Members)",
+      "members_n": 14,
+      "intl": "เมนูเป็นอังกฤษ แต่เนื้อหาส่วนใหญ่ภาษาญี่ปุ่น ไม่มีเวอร์ชันอังกฤษแยก",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "สังกัด division ที่เปิดรับผ่านโปรแกรม e3 ได้ (Human Mechanical Systems and Design) ต้องผ่าน Matching Check กับอาจารย์; หน้า lab ไม่มีข้อมูลการสมัคร",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "โครงการ JST Sōhatsu ระยะ 2 (FY2024–2027): ระบบวัดเชิงแสงรุ่นใหม่ความแม่นยำสูงพิเศษ",
+        "KAKENHI Basic Research (A) FY2025–2028: absolute scale 6 องศาอิสระด้วย optical frequency comb"
+      ],
+      "src": [
+        {
+          "title": "Lab home",
+          "url": "https://lrd.eng.hokudai.ac.jp/"
+        },
+        {
+          "title": "Lab research",
+          "url": "https://lrd.eng.hokudai.ac.jp/research.html"
+        },
+        {
+          "title": "Lab members",
+          "url": "https://lrd.eng.hokudai.ac.jp/member.html"
+        },
+        {
+          "title": "e3 Human Mechanical Systems and Design division",
+          "url": "https://eprogram.eng.hokudai.ac.jp/e3/e3study/divisions/27-human-mechanical-systems"
+        }
+      ],
+      "unverified": [
+        "alumni ปลายทาง",
+        "ขั้นตอนสมัคร"
+      ]
+    }
+  ],
+  "funding": [
+    "MEXT (University Recommendation) ผ่านโปรแกรม e3: ¥144,000/เดือน (ป.โท) และ ¥145,000/เดือน (ป.เอก) ยกเว้นค่าสอบ ค่าแรกเข้า ค่าเล่าเรียน พร้อมตั๋วเครื่องบิน; ปีเข้า ต.ค. 2027 รับ ป.โท 3 · ป.เอก 4 ตำแหน่ง",
+    "MEXT Embassy Recommendation: สมัครผ่านสถานทูตญี่ปุ่นในไทย แล้วขอ acceptance letter จาก e3 (ระบุอาจารย์/แล็บ 2 แห่ง)",
+    "e3 Grant สำหรับนักศึกษา ป.เอกที่จ่ายเอง: ¥100,000 ครั้งเดียวตอนเข้าเรียน (รวมกับ MEXT Honors Scholarship ได้)",
+    "ผู้เรียนที่จ่ายเองยื่นขอลดค่าแรกเข้า (0, 1/2 หรือเต็ม) และค่าเล่าเรียน (0, 1/4, 1/3, 1/2, 2/3 หรือเต็ม) ได้ทุกภาคเรียน แต่ไม่รับประกัน",
+    "Hokkaido University Frontier Fund Clark Scholarship: ¥50,000/เดือน สูงสุด 1 ปี สำหรับนักศึกษา ป.เอกต่างชาติที่จ่ายเอง (พิจารณาความจำเป็นทางการเงิน)"
+  ],
+  "funding_src": [
+    {
+      "title": "e3 Scholarships and Support",
+      "url": "https://eprogram.eng.hokudai.ac.jp/e3/component/content/category/30-scholarships-and-support"
+    },
+    {
+      "title": "MEXT University Recommendation guidelines, October 2027 intake (e3)",
+      "url": "https://eprogram.eng.hokudai.ac.jp/e3/images/documents/Guidline_SS_DDP_MEXT/MEXT_Uni_guidelines2027.pdf"
+    },
+    {
+      "title": "Hokkaido University own scholarships",
+      "url": "https://www.oia.hokudai.ac.jp/cier/own-scholarship/?wovn=en"
+    }
+  ],
+  "notes": "ข้อสังเกต: จากหน้าที่เปิดอ่านได้ ไม่พบ lab ใน Graduate School of Engineering หรือ IST ที่เน้น legged locomotion / RL สำหรับขา (หน้า division ของ e3 ส่วน Mechanical and Space Engineering เป็นกลุ่ม space/fluid/materials; Human Mechanical Systems and Design เป็น biomechanics/metrology/smart structures) — lab ที่ใกล้ที่สุดคือ IRS Lab (humanoid). หน้า IST ยังมี Dynamical Systems and Control (Koichi Kobayashi) และ Autonomous Systems Engineering (Masahito Yamamoto; เน้น AI กีฬา/เกม/การแพทย์ หุ่นยนต์ฝูงเป็นความถนัดของ associate professor 1 คน) แต่เว็บ stlab เปิดไม่ได้เนื้อหา จึงไม่ได้ลง. โปรแกรม e3: ต้องผ่าน Matching Check กับอาจารย์ก่อนสมัคร และมีไฟล์รายชื่ออาจารย์ที่ไม่รับนักศึกษาใหม่ (AY2027) บนเว็บ e3. ยังไม่ได้อ่านหน้าของ Dynamical Systems and Control, Emaru lab (Robotics and Dynamics; โดเมน mech-hm.eng.hokudai.ac.jp ไม่ตอบ)"
+}

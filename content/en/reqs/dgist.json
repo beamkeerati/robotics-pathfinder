@@ -1,0 +1,203 @@
+{
+  "inst": "dgist",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Robotics and Mechatronics Engineering (RME: mechanism/manipulation, AI-based motion control, physical AI, dual-arm/quadruped/biped/humanoid, SLAM, soft/micro robots), Electrical Engineering and Computer Science (EECS), Artificial Intelligence (Interdisciplinary Studies), Interdisciplinary Engineering etc.; all courses taught in English; Master's, Doctoral and Integrated MS & PhD available",
+      "language": [
+        "English test results are not required and there is no minimum score (required only for New Biology and the TIM AIMS track, with minimum TOEFL iBT 60 / IELTS 5.5 / TOEIC 700)",
+        "If submitted: only official results are accepted (TOEIC, TOEFL, IELTS, TEPS etc.)",
+        "Exemption: graduated from a programme taught mainly in English in 18 countries (US, UK, Canada, Australia etc.), or in a country where English is an official language, or was previously admitted to the DGIST Graduate School",
+        "TOPIK is not needed to apply; but international students must take at least 1 Korean language course to graduate (exempt if TOPIK level 3 or above)",
+        "Interview: questions/answers in both English and Korean (per the 2026 RME guide)"
+      ],
+      "academic": [
+        "Bachelor's degree, or expected by Feb 2027 (Spring) / Aug 2027 (Fall)",
+        "The guide states there is no minimum GPA and applicants from other fields can apply",
+        "Applicants who are working must apply for the General Scholarship (resign before admission so they can use the government/DGIST scholarship)"
+      ],
+      "special": [
+        "RME master's: contacting a professor beforehand is 'not required but recommended' (FAQ); required only for Interdisciplinary Engineering",
+        "RME interview: about 3-minute presentation in English (master's) on research experience/achievements/research plan + questions on robotics fundamentals and research enthusiasm; can be held online for applicants outside Korea if requested in advance",
+        "The official page does not specify publications; 'other certificates' can be submitted as supporting material",
+        "Integrated MS&PhD: the department may admit the applicant to the master's instead, based on evaluation"
+      ],
+      "docs": [
+        "Application form + Statement of Purpose through the UwayApply online system (English or Korean)",
+        "Degree certificate (or certificate of expected graduation) + transcript in English (or certified translation) combined in one PDF; must be apostilled or certified by a Korean embassy",
+        "Recommendation letters: no limit on number; the writer sends them directly from an institutional email to admission@dgist.ac.kr using the form, within the application period",
+        "Send the original apostilled documents by post after results are announced; graduates from China must have a CHSI report"
+      ],
+      "deadlines": [
+        { "label": "Fall 2027 round (starts Sep 2027): apply 8-22 Apr 2027", "date": "2027-04-22", "note": "Document screening results 18 May; interviews 24-31 May; final results 15 Jun 2027 (timeline table in the 2027 guide)" },
+        { "label": "Spring 2027 round 3 (closed)", "date": "2026-11-19", "note": "Apply 5-19 Nov 2026; final results 12 Jan 2027" }
+      ],
+      "fees": "Government Scholarship recipients get a full tuition waiver (3,840,000 KRW/semester) + minimum allowance 9,600,000 KRW/year (master's) + performance incentive. Application fee: not stated in the guide. Biseul Village dormitory single room 220,000 KRW/month (double room 170,000)",
+      "how": "See the list of labs on the DGIST International Graduate Admissions website → (recommended) contact a professor → apply through UwayApply and have referees send letters within the application period → document screening results → interview (can be online) → send apostilled documents → CoA and D-2 visa",
+      "src": [
+        { "title": "DGIST 2027 Graduate School Admission Guide (PDF)", "url": "https://kecla.org/uploads/board/attach1/20260714134907.pdf" },
+        { "title": "DGIST International Graduate Admissions — Timeline", "url": "https://dgist.ac.kr/iadm/sub02_01_01.do" },
+        { "title": "DGIST International Graduate Admissions — Scholarships", "url": "https://dgist.ac.kr:443/iadm/sub02_01_02.do" }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral and Integrated MS&PhD in Robotics and Mechatronics Engineering (RME), EECS, AI, Interdisciplinary Engineering etc. — all taught in English",
+      "language": [
+        "Same requirements as master's: not required / no minimum score (except New Biology and TIM AIMS)",
+        "If test results are submitted they must be official certificates; exempt if graduated from a native-English country / a country where English is an official language",
+        "Must pass 1 Korean language course (exempt if TOPIK 3+) to graduate",
+        "Interview partly in English/Korean"
+      ],
+      "academic": [
+        "Master's degree, or expected by Feb/Aug 2027 depending on the round; transcripts for both bachelor's and master's must be attached",
+        "No minimum GPA according to the guide"
+      ],
+      "special": [
+        "RME doctoral level: must contact a professor in the field of interest before submitting the application (required) and must name the lab you want to join in the Statement of Purpose",
+        "EECS/Energy: must state 1-3 research areas of interest in the SoP; Brain Sciences must contact a professor first",
+        "RME interview: about 5-minute presentation in English (PhD) on research experience, achievements and research plan",
+        "The official page does not specify publications"
+      ],
+      "docs": [
+        "Same as master's: application form, SoP, degree + transcripts for both bachelor's and master's (English, apostille/Korean consular), recommendation letters (no limit), other certificates",
+        "English test results optional"
+      ],
+      "deadlines": [
+        { "label": "Fall 2027 round: apply 8-22 Apr 2027", "date": "2027-04-22", "note": "Not yet announced for the Sep 2029 intake; DGIST has 4 rounds per academic year (Spring 1/2/3 + Fall)" }
+      ],
+      "fees": "Government Scholarship: full tuition 3,840,000 KRW/semester + minimum allowance 14,040,000 KRW/year (PhD) + incentive. If admitted to a field that uses the DGIST Scholarship (Interdisciplinary Eng., AI, BSE, QIS, TIM), minimum 22,000,000 KRW/year (PhD) but you must pay tuition yourself first (the official page describes it as a stipend equal to tuition + the minimum). Application fee not stated in the guide",
+      "how": "Choose a lab from the DGIST website → contact a professor (required for RME PhD) → apply through UwayApply during the open period → document screening results → interview → send apostilled documents → receive Certificate of Admission",
+      "src": [
+        { "title": "DGIST 2027 Graduate School Admission Guide (PDF)", "url": "https://kecla.org/uploads/board/attach1/20260714134907.pdf" },
+        { "title": "DGIST International Graduate Admissions — Timeline", "url": "https://dgist.ac.kr/iadm/sub02_01_01.do" }
+      ]
+    },
+    "intern": {
+      "programmes": "(1) DGIST Research Internship for International Students (6 weeks in summer) in 7 departments including RME and EECS; (2) Undergraduate Summer Research Exchange Program (USREP) through partner institutions",
+      "language": [
+        "Must have a high level of English (the announcement states 'high levels of English proficiency'; no score given)"
+      ],
+      "academic": [
+        "Bachelor's year 3-4 (at least 4 semesters completed at time of application), cumulative GPA of 75% or above of the university scale",
+        "Must still be enrolled and continue studying for at least 1 semester after the internship — the announcement is written for 'Undergraduate' only and does not say whether master's students can apply"
+      ],
+      "special": [
+        "USREP: must submit a research proposal through the home university, then the DGIST lab professor decides whether to accept",
+        "Students choose the lab they are interested in (the 2026 application asked for 2 lab preferences in the form — per search results, not a page that was opened)"
+      ],
+      "docs": [
+        "Application form (online), Certificate of enrollment, Academic transcript, Recommendation letter (sent directly by the academic adviser/professor)"
+      ],
+      "deadlines": [
+        { "label": "Summer 2026 Research Internship (already passed): apply 10 Feb – 4 Mar 2026 16:00 KST", "date": "2026-03-04", "note": "Internship 29 Jun – 7 Aug 2026; recommendation letter by 11 Mar 2026; 2027 round not yet announced" }
+      ],
+      "fees": "No programme fee; receive support of up to 1,560,000 KRW in total for accommodation and food (scholarship 552,000 + dorm fee 378,000 + daily allowance 630,000); on-campus dormitory; USREP: programme fee waived, but participants pay their own travel, accommodation, food and insurance",
+      "how": "Apply online through the DGIST Research Internship page (QR code in the announcement) in Feb–Mar → the academic adviser sends a recommendation letter → the lab/department selects (IPA does not decide on their behalf). Contact: intl_internship@dgist.ac.kr",
+      "src": [
+        { "title": "2026 Summer DGIST Research Internship for International Students (leaflet posted by ITS)", "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2026/02/Leaflet-2026-Summer-Graduate-School-Research-Internship.pdf" },
+        { "title": "DGIST — Undergraduate Summer Research Exchange Program (USREP)", "url": "https://www.dgist.ac.kr/eng/sub06_03_03_01.do" }
+      ]
+    },
+    "postdoc": {
+      "programmes": "InnoCORE Research Group (MSIT + KAIST, GIST, DGIST, UNIST): groups in which DGIST/GIST/UNIST take part according to the 2025 KAIST news — Bio-Integrated Physical AI, Early Diagnosis of Brain Diseases (AI+Nano Convergence), Intelligent Hydrogen Technology Innovation, AI-Space Solar Power",
+      "language": [
+        "No language score criteria found on the pages that could be opened"
+      ],
+      "academic": [
+        "The news states a postdoc target in AI+S&T; the criterion of a PhD within 5 years comes from other groups' announcements of the programme (see KAIST/GIST), not a DGIST announcement"
+      ],
+      "special": [
+        "The DGIST pages that could be opened have no direct application announcement — use the central site innocore-jobfair.com and the email innocore@kaist.ac.kr"
+      ],
+      "docs": [
+        "No DGIST-specific document list found"
+      ],
+      "deadlines": [],
+      "fees": "Programme base salary: the KAIST report states more than 90 million won per year + funding from company/research-project matching (this figure does not come directly from a DGIST announcement)",
+      "how": "Follow InnoCORE announcements at innocore-jobfair.com and the research group pages at DGIST; apply through the programme's process (job fair/Expression of Interest as used by KAIST)",
+      "src": [
+        { "title": "KAIST News: InnoCORE Research Group Launched (lists the DGIST/GIST/UNIST groups)", "url": "https://news.kaist.ac.kr/newsen/html/news/?mode=V&mng_no=47970&GotoPage=1&skey=keyword&sval=Jobfair" },
+        { "title": "Korea Herald: InnoCORE aims to foster next generation", "url": "https://www.koreaherald.com/article/10510559" }
+      ]
+    },
+    "ug": {
+      "programmes": "International bachelor's, College of Transdisciplinary Studies (joint intake before choosing a major); all taught in English",
+      "language": [
+        "The official page that could be opened does not state a minimum score (search results from a secondary page say the 2026 round used English)"
+      ],
+      "academic": [
+        "No 2027 Eligibility page could be opened (the iuadm site has an Eligibility heading but the content did not load)"
+      ],
+      "special": [
+        "All admitted students receive a full tuition scholarship and a monthly living allowance (2026 round)"
+      ],
+      "docs": [
+        "Document list not opened (the Required Documents page did not load)"
+      ],
+      "deadlines": [
+        { "label": "2026 round (already passed): apply 3 Dec 2025 – 3 Feb 2026 18:00 KST", "date": "2026-02-03", "note": "Results announced 6 May 2026; 2027 round unconfirmed (a third-party source claims 28 Jan 2027)" }
+      ],
+      "fees": "Application fee not stated; the scholarship covers full tuition and living support according to the announcement (no figures)",
+      "how": "Apply through the studyinkorea.go.kr system following the DGIST International Undergraduate Admissions page; contact iug@dgist.ac.kr / +82-53-785-5145",
+      "src": [
+        { "title": "DGIST International Undergraduate Admissions (main page)", "url": "https://www.dgist.ac.kr/iuadm/" },
+        { "title": "Korean Education Center in Canada: 2026 DGIST Undergraduate/Graduate Admissions for International Students", "url": "https://www.cakec.com/single-post/2026-dgist-undergraduate-graduate-admissions-for-international-students?lang=en" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "DGIST Government Scholarship (Korean government scholarship via DGIST)",
+      "levels": ["ms", "phd"],
+      "amount": "Minimum allowance 9,600,000 KRW/year (master's), 14,040,000 KRW/year (PhD) + incentive based on research output",
+      "covers": "Full tuition (3,840,000 KRW/semester); Biseul Village dormitory paid by yourself (single room 220,000 KRW/month)",
+      "eligibility": "Applies to all departments except Interdisciplinary Engineering and the Graduate School of Engineering Practice; no separate application, but you must choose the correct scholarship type in the application; working applicants must resign before admission",
+      "special": "'Most international students apply for the government scholarship unless they have agreed otherwise with a professor in advance'; applicants who choose the wrong scholarship type bear the consequences",
+      "deadline": "2027-04-22",
+      "deadline_note": "Follows the Fall 2027 application round",
+      "url": "https://dgist.ac.kr:443/iadm/sub02_01_02.do"
+    },
+    {
+      "name": "DGIST Scholarship (DGIST / external research funding)",
+      "levels": ["ms", "phd"],
+      "amount": "Minimum allowance 15,000,000 KRW/year (master's), 22,000,000 KRW/year (PhD) + incentive",
+      "covers": "According to the official page, recipients must pay tuition first and receive a supplementary stipend equal to tuition",
+      "eligibility": "Only Interdisciplinary Engineering, AI, Biomedical Science & Engineering, Quantum Information Science and TIM (RME falls under the government scholarship type); contact the department/professor about eligibility",
+      "special": "",
+      "deadline": "2027-04-22",
+      "deadline_note": "Follows the Fall 2027 application round",
+      "url": "https://dgist.ac.kr:443/iadm/sub02_01_02.do"
+    },
+    {
+      "name": "DGIST Research Internship for International Students (support)",
+      "levels": ["intern"],
+      "amount": "Up to 1,560,000 KRW for accommodation and food (scholarship 552,000 + dorm fee 378,000 + allowance 630,000) over 6 weeks",
+      "covers": "No programme fee; on-campus dormitory; Korean culture activities and industrial field trips; airfare not stated",
+      "eligibility": "Bachelor's year 3-4 (4 semesters or more), GPA 75%+; high level of English",
+      "special": "",
+      "deadline": "2026-03-04",
+      "deadline_note": "The 2026 round has closed; the 2027 round is expected in Feb–Mar but not yet announced",
+      "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2026/02/Leaflet-2026-Summer-Graduate-School-Research-Internship.pdf"
+    },
+    {
+      "name": "InnoCORE Global Postdoctoral Fellowship (DGIST/GIST/UNIST/KAIST)",
+      "levels": ["postdoc"],
+      "amount": "Reported base salary of more than 90 million won per year (figure from KAIST News)",
+      "covers": "Employment as a postdoc in an InnoCORE research group + funding from company/research-project matching",
+      "eligibility": "News states AI+S&T fields; the 5-year PhD criterion comes from KAIST/GIST announcements",
+      "special": "Apply through the programme's process (job fair / expression of interest)",
+      "deadline": "",
+      "deadline_note": "No DGIST announcement that could be opened yet",
+      "url": "https://news.kaist.ac.kr/newsen/html/news/?mode=V&mng_no=47970&GotoPage=1&skey=keyword&sval=Jobfair"
+    }
+  ],
+  "unverified": [
+    "The 2027 guide was read as a PDF hosted on kecla.org (Korean education association), not the dgist.ac.kr domain; the date table matches the official page dgist.ac.kr/iadm/sub02_01_01.do",
+    "DGIST graduate application fee: not found in the guide (not stated)",
+    "RME master's adviser criteria and 2027 interview format: the RME-specific text was read from the 2026 guide (the 2027 guide has the same requirement that PhD applicants contact a professor)",
+    "DGIST international bachelor's 2027: official dates, eligibility, language scores and documents not found (the iuadm page only loaded the menu; the 2026 round comes from a post by the Korean Education Center in Canada that copied the DGIST announcement)",
+    "InnoCORE at DGIST: no postdoc recruitment announcement found directly at DGIST; other DGIST internships/policies (research engineer jobs) not found",
+    "The 2026 summer internship announcement was read from a leaflet image hosted on its.ac.id (third-party domain), not the DGIST website directly; unknown whether a separate internship programme for master's students exists",
+    "GKS at DGIST: no official page found that states it"
+  ]
+}

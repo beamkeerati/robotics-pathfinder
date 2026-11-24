@@ -1,0 +1,141 @@
+{
+  "inst": "kth",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "MSc Systems, Control and Robotics (SCR) 120 ECTS 2 ปี สอนภาษาอังกฤษ มี 2 track: Robotics and Autonomous Systems / Learning, Decision and Control Systems; เรียนที่ Stockholm (School of EECS)",
+      "language": [
+        "ระดับเทียบเท่า Swedish upper secondary English 6; ตัวอย่างที่หน้าระบุ: IELTS รวม 6.5 หรือ TOEFL 4.5 (หน้าไม่ระบุ band ย่อย; ตัวเลข TOEFL ดูต่ำผิดปกติ ให้ยืนยันกับ University Admissions)",
+        "อาจใช้ผลเรียนมัธยมหรือมหาวิทยาลัยแทนได้ ขึ้นกับประเทศ"
+      ],
+      "academic": [
+        "ปริญญาตรี 180 ECTS สาขา CS, EE, คณิตศาสตร์, ฟิสิกส์, vehicle engineering, mechanical engineering หรือใกล้เคียง (นักศึกษาปีสุดท้ายสมัครได้)",
+        "ต้องมีพื้นฐาน linear algebra, analysis, probability, programming, differential equations และ control technology",
+        "ไม่ระบุ GPA ขั้นต่ำ/ GRE; คะแนนประเมิน merit 1–75 จากเกรด แรงจูงใจ และคุณภาพ/ความเกี่ยวข้องของหลักสูตรเดิม รวมอันดับมหาวิทยาลัยสำหรับปริญญาต่างประเทศ",
+        "ปี 2026 รับ 53 คนจาก 713 ผู้สมัครที่มีคุณสมบัติ (7%)"
+      ],
+      "special": [
+        "ไม่ต้องมีอาจารย์ตอบรับก่อน",
+        "จดหมายแรงจูงใจ (อังกฤษ) ไม่เกิน 500 คำ และจดหมายแนะนำ 2 ฉบับ (ควรเป็นวิชาการ 1 + มืออาชีพ 1) ต้องส่งทางไปรษณีย์ถึง University Admissions เท่านั้น",
+        "ต้องกรอก summary sheet ของโปรแกรม (ลิงก์ survey เมื่อเปิดรับ)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์; เอกสารไม่ครบทำให้คะแนน merit ต่ำลง",
+        "ไม่พบข้อผูกมัดหลังเรียน"
+      ],
+      "docs": [
+        "ใบปริญญาและทรานสคริปต์, ผลภาษาอังกฤษ, สำเนาหนังสือเดินทาง",
+        "CV อังกฤษ, จดหมายแรงจูงใจ <500 คำ",
+        "จดหมายแนะนำ 2 ฉบับ (ส่งไปรษณีย์ ระบุชื่อและ application number)",
+        "แนะนำให้ใส่สูงสุด 4 โปรแกรมเรียงลำดับความชอบ"
+      ],
+      "deadlines": [
+        { "label": "เปิดรับสมัคร เริ่มเรียนส.ค. 2027 (ปิดรับสมัคร)", "date": "2027-01-15", "note": "เปิด 16 ต.ค. 2026" },
+        { "label": "ส่งเอกสารและชำระค่าสมัคร", "date": "2027-02-01", "note": "หน้าค่าธรรมเนียมเขียนว่า 'before the end of January' ให้ยืนยันวันที่" },
+        { "label": "ประกาศผลรับเข้า", "date": "2027-04-01", "note": "" }
+      ],
+      "fees": "ผู้ไม่ใช่ EU/EEA/สวิส: ค่าเล่าเรียนทั้งหลักสูตร SEK 385,000; ค่าสมัคร SEK 900 (ไม่มีการยกเว้น); พลเมือง EU/EEA/สวิสไม่เสียค่าเล่าเรียนและค่าสมัคร",
+      "how": "สมัครผ่าน universityadmissions.se ก่อน 15 ม.ค. 2027 ชำระค่าสมัครและส่งเอกสาร (รวมจดหมายแนะนำทางไปรษณีย์) ภายใน 1 ก.พ. แล้วกรอก summary sheet ของโปรแกรม ถ้าต้องการทุน KTH Scholarship ต้องใส่ SCR เป็นอันดับ 1 และส่งฟอร์มทุนเมื่อเปิดรับ",
+      "src": [
+        { "title": "MSc Systems, Control and Robotics", "url": "https://www.kth.se/en/studies/master/systems-control-robotics/msc-systems-control-and-robotics-1.8733" },
+        { "title": "Entry requirements for Systems, Control and Robotics", "url": "https://www.kth.se/en/studies/master/systems-control-robotics/entry-requirements-for-systems-control-and-robotics-1.8734" },
+        { "title": "Fees and scholarships for Systems, Control and Robotics", "url": "https://www.kth.se/en/studies/master/systems-control-robotics/fees-and-scholarships-for-systems-control-and-robotics-1.910011" }
+      ]
+    },
+    "phd": {
+      "programmes": "ปริญญาเอก (third-cycle) ที่ School of EECS และอื่น ๆ ของ KTH ภาษาอังกฤษ",
+      "language": [
+        "ภาษาอังกฤษเทียบ Swedish upper secondary English 6 (เหมือนปริญญาโท): ใช้ผลสอบที่ University Admissions ยอมรับ หรือหลักฐานการศึกษาตามประเทศ",
+        "แต่ละประกาศอาจเพิ่มข้อกำหนด เช่น ภาษาอื่นหรือประสบการณ์ทำงาน"
+      ],
+      "academic": [
+        "ต้องผ่านรายวิชา 240 หน่วยกิตรวมอย่างน้อย 60 หน่วยกิตระดับ master และมีปริญญาโทหรือความรู้เทียบเท่า",
+        "ใช้ Qualifications Assessment Tool ของสวีเดนเทียบวุฒิต่างประเทศ"
+      ],
+      "special": [
+        "ต้องสมัคร 'ตำแหน่งว่าง' ที่ KTH ประกาศ (ไม่ใช่สมัครโปรแกรมทั่วไป) แล้วผ่านการคัดเลือก; มักมีสัมภาษณ์; หัวหน้าภาควิชาตัดสินร่วมกับ supervisor",
+        "หลังเลือกตัวผู้สมัคร ผู้ควบคุมหลักเป็นผู้เริ่มกระบวนการรับเข้า",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ทั่วไป (บางประกาศขอผลงานตัวแทนหรือรายงานเทคนิค)",
+        "การศึกษาปริญญาเอกในสวีเดนเป็นการจ้างงาน ต้องมีเงินทุนการันตีอย่างน้อย 4 ปี (ตามผลค้นหา)"
+      ],
+      "docs": [
+        "ตามประกาศตำแหน่ง: จดหมายสมัคร (เช่น ≤2 หน้า), ผลงานตัวแทน และผู้อ้างอิง 3 คน (ตัวอย่างจากผลค้นหา)",
+        "ใบปริญญาโท/ทรานสคริปต์เมื่อรับเข้า"
+      ],
+      "deadlines": [],
+      "fees": "เป็นการจ้างงาน (doctoral student employed) แต่หน้าที่อ่านไม่ระบุตัวเลขเงินเดือน จึงไม่ระบุจำนวนเงิน",
+      "how": "ติดตามประกาศตำแหน่ง PhD บนหน้า KTH jobs สมัครตามประกาศ (CV, จดหมาย, ผลงาน, ผู้อ้างอิง) หากถูกเลือกจะมีสัมภาษณ์และ supervisor ทำเรื่องรับเข้าเป็นนักศึกษาปริญญาเอก",
+      "src": [
+        { "title": "Entry requirements for doctoral studies", "url": "https://www.kth.se/en/studies/phd/become-a-phd-student/entry-requirements-for-doctoral-studies-1.520175" }
+      ]
+    },
+    "intern": {
+      "programmes": "Digital Futures Summer Research Internship Programme (SRI) ฤดูร้อน ~8 สัปดาห์ (KTH / Stockholm University / RISE)",
+      "language": ["ไม่ระบุ"],
+      "academic": [
+        "หน้าระบุว่าเปิดให้นักศึกษาปริญญาตรี/โทของ KTH และ Stockholm University; ไม่ระบุว่ารับนักศึกษามหาวิทยาลัยอื่น (ปีที่ผ่านมามีนักศึกษาแลกเปลี่ยนจาก MIT, Purdue, UC Berkeley, HKUST และปีต่อปีแตกต่างกัน)"
+      ],
+      "special": [
+        "นักศึกษาไม่สมัครเอง: ต้องหาอาจารย์ Digital Futures ที่สนใจ ตกลงขอบเขตโครงการ แล้วอาจารย์ส่งใบสมัคร",
+        "หน้าไม่ได้ระบุผลงานตีพิมพ์"
+      ],
+      "docs": ["ไม่ระบุในหน้า (ดูประกาศรายปีที่ส่งให้อาจารย์)"],
+      "deadlines": [],
+      "fees": "หน้าไม่ระบุเงินสนับสนุน (เงื่อนไขกำหนดในประกาศรายปี)",
+      "how": "ติดต่อ faculty ที่สังกัด Digital Futures ให้เสนอชื่อและส่งใบสมัครให้ (เหมาะสำหรับนักศึกษาจากมหาวิทยาลัยแลกเปลี่ยน ถ้ามีความร่วมมือ); ไม่พบเส้นทางสมัครสำหรับนักศึกษาจากมหาวิทยาลัยไทยโดยตรง",
+      "src": [
+        { "title": "Summer Research Internship Programme (Digital Futures)", "url": "https://www.digitalfutures.kth.se/mobility/summer-research-internship-programme/" }
+      ]
+    },
+    "postdoc": {
+      "programmes": "Digital Futures Postdoctoral Fellowships (ผู้ได้รับการเสนอชื่อ) และ KTH Global Academia Postdoc Program",
+      "language": ["ไม่ระบุ"],
+      "academic": [
+        "Digital Futures: ผู้สมัครที่จบ PhD ภายในประมาณ 3 ปี (หน้าเขียนว่า 'three years after completing their doctoral degree')"
+      ],
+      "special": [
+        "ผู้สมัครต้องมีนักวิจัยที่สังกัด KTH/SU/RISE เสนอชื่อ (ผลค้นหาระบุ 2 คน)",
+        "หน้าที่อ่านไม่ระบุผลงานตีพิมพ์หรือขั้นตอนเสนอชื่อ"
+      ],
+      "docs": ["ไม่ระบุในหน้าที่อ่าน"],
+      "deadlines": [],
+      "fees": "หน้าที่อ่านไม่ระบุจำนวนเงิน (ผลค้นหา: SEK 2.4 ล้านสำหรับเงินเดือน 2 ปี ในประกาศรอบที่ปิดแล้ว ไม่ได้ยืนยันจากหน้าตรง)",
+      "how": "ดูประกาศ Digital Futures mobility/postdoc และติดต่อ info@digitalfutures.kth.se; หรือใช้ MSCA/ทุนอื่นร่วมกับ host KTH (ไม่พบหน้า KTH ที่อธิบาย)",
+      "src": [
+        { "title": "Digital Futures postdoctoral fellowships", "url": "https://www.digitalfutures.kth.se/postdoctoral-fellowships-mobility-program-for-talented-early-career-researchers/" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "KTH Scholarship (master's)",
+      "levels": ["ms"],
+      "amount": "ยกเว้นค่าเล่าเรียนทั้งหมด (ไม่รวมค่าครองชีพ)",
+      "covers": "ค่าเล่าเรียนปีที่ 1 และปีที่ 2 (ถ้าผลปีแรกน่าพอใจ); ปี 2026 เสนอชื่อ 65 จาก 718 ผู้สมัคร (9%)",
+      "eligibility": "ต้องเป็นผู้เสียค่าเล่าเรียน, ใส่โปรแกรม KTH เป็นอันดับ 1 และชำระค่าสมัคร; พิจารณาเฉพาะผู้ผ่านเกณฑ์รับเข้า; ดูเกรด อันดับมหาวิทยาลัย งานวิจัย/ผลงานตีพิมพ์/ประสบการณ์ และเรียงความเรื่องการมีส่วนร่วมต่อ sustainable development",
+      "special": "ไม่ใช้เอกสารเพิ่ม (ใช้เอกสารที่ส่ง universityadmissions.se); ไม่รวม joint Erasmus+/EIT; ผลงานตีพิมพ์เป็นหนึ่งในเกณฑ์ที่พิจารณา แต่ไม่บังคับ",
+      "deadline": "2027-01-15",
+      "deadline_note": "รอบเริ่มเรียน 2027: เปิด 1 ธ.ค. 2026; ประกาศผล 1 เม.ย. 2027",
+      "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827"
+    },
+    {
+      "name": "Swedish Institute (SI) scholarships",
+      "levels": ["ms"],
+      "amount": "ไม่ได้อ่านจำนวน (หน้า KTH ระบุว่าครอบคลุมค่าเล่าเรียนและค่าครองชีพ)",
+      "covers": "ค่าเล่าเรียนและค่าครองชีพ ตามหน้า Fees and scholarships ของโปรแกรม SCR",
+      "eligibility": "สำหรับนักศึกษาจากประเทศเป้าหมาย; ผลค้นหาจาก si.se ระบุว่าไทยอยู่ในรายชื่อ SI Scholarship for Global Professionals และต้องมีประสบการณ์ทำงานอย่างน้อย 3,000 ชั่วโมงก่อน ก.พ. 2027 ซึ่งยังไม่ยืนยันจากหน้า SI เพราะโหลดไม่ได้ (HTTP 403)",
+      "special": "เงื่อนไขประสบการณ์ทำงานและภาวะผู้นำอาจทำให้นักศึกษาจบใหม่ไม่ผ่าน ต้องตรวจจาก si.se",
+      "deadline": "",
+      "deadline_note": "ไม่ได้ยืนยันวันปิดรับ (ผลค้นหาระบุ ก.พ. 2027)",
+      "url": "https://www.kth.se/en/studies/master/systems-control-robotics/fees-and-scholarships-for-systems-control-and-robotics-1.910011"
+    }
+  ],
+  "unverified": [
+    "SI Scholarship for Global Professionals (จำนวนเงิน, เงื่อนไขชั่วโมงทำงาน, วันปิดรับ): หน้า si.se ตอบ HTTP 403 ทุกครั้ง จึงยืนยันได้เฉพาะจากหน้า KTH ว่ามีทุน SI",
+    "KTH ค่าเงินเดือน PhD: ไม่พบตัวเลขในหน้าที่อ่าน",
+    "คะแนน IELTS band ย่อยและ TOEFL ที่ KTH: หน้าให้ IELTS 6.5 และ TOEFL 4.5 แต่ไม่ระบุ band ย่อย",
+    "ทุน KTH Joint Programme Scholarship / Erasmus Mundus ที่ KTH: ผลค้นหาไม่พบโปรแกรม Erasmus Mundus ด้านหุ่นยนต์ที่ KTH เป็นเจ้าภาพในปัจจุบัน และไม่ได้อ่านหน้าเหล่านี้",
+    "การฝึกวิจัย/วิชิตติ้งสำหรับนักศึกษา ป.โท จากมหาวิทยาลัยอื่น: ไม่พบหน้า KTH ที่เปิดให้โดยตรงนอกจาก Digital Futures SRI",
+    "MSCA Postdoctoral ที่ KTH: ไม่พบหน้าทางการของ KTH ที่อธิบายกระบวนการหรือวันปิดรับ",
+    "วันปิดรับค่าสมัคร: หน้าโปรแกรมว่า 1 ก.พ. หน้า fees ว่าปลาย ม.ค. (ไม่ตรงกัน)",
+    "ตำแหน่ง PhD ทางหุ่นยนต์ที่เปิดอยู่ตอนนี้และประกาศ KTH jobs: ไม่ได้ตรวจ"
+  ]
+}

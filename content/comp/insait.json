@@ -1,0 +1,60 @@
+{
+ "inst": "insait",
+ "checked": "2026-11-24",
+ "items": [
+  {
+   "level": "intern",
+   "what": "INSAIT SURF 2026 (Summer Research Program for Bachelor's Students)",
+   "value": "รับ 15 คน จากผู้สมัครมากกว่า 2,800 คนทั่วโลก (ต่ำกว่า 1%)",
+   "year": "2026",
+   "official": true,
+   "note": "ผู้ได้รับรวมผู้ที่มาจากไทย 1 คน; เปิดสำหรับนักศึกษาปริญญาตรีเท่านั้น",
+   "src": {
+    "title": "INSAIT: over 2,800 applicants, only 15 selected",
+    "url": "https://insait.ai/with-over-2800-applicants-for-summer-internship-at-insait-only-15-top-students-get-the-opportunity-to-study-and-work-in-sofia/"
+   }
+  },
+  {
+   "level": "intern",
+   "what": "INSAIT SURF 2025",
+   "value": "รับ 10 คน จากผู้สมัครมากกว่า 4,000 คน จากกว่า 150 ประเทศ",
+   "year": "2025",
+   "official": true,
+   "src": {
+    "title": "INSAIT welcomes the 2025 Summer Research Fellows",
+    "url": "https://insait.ai/insait-welcomes-the-2025-summer-research-fellows-10-selected-from-over-4000-applicants-worldwide/"
+   }
+  },
+  {
+   "level": "phd",
+   "what": "INSAIT PhD รุ่นแรก (รับสมัครปี 2022)",
+   "value": "รับ 8 คน จากผู้สมัครมากกว่า 250 คน",
+   "year": "2022",
+   "official": true,
+   "note": "ตัวเลขเก่า ไม่มีตัวเลขรอบใหม่",
+   "src": {
+    "title": "INSAIT's first PhD students",
+    "url": "https://foundation.insait.ai/insaits-first-phd-students-include-all-time-ranked-international-olympiad-winners-and-top-talent-from-some-of-worlds-best-universities/"
+   }
+  },
+  {
+   "level": "phd",
+   "what": "INSAIT PhD: ทุนและความคาดหวังด้านผลงาน",
+   "value": "ทุน EUR 39,684 ต่อปีก่อนหักภาษี สูงสุด 5 ปี · ควรมีผลงานตีพิมพ์ระดับท็อปอย่างน้อย 3 ชิ้น (rule of thumb) · รับสมัครตลอดปี แจ้งผลภายใน 2 เดือน",
+   "year": "2026",
+   "official": true,
+   "note": "ไม่ใช่สถิติการรับ แต่เป็นหลักฐานระดับความคาดหวัง",
+   "src": {
+    "title": "PhD at INSAIT",
+    "url": "https://insait.ai/phd/"
+   }
+  }
+ ],
+ "signals": [
+  "เกณฑ์ PhD ของ INSAIT ระบุว่าโดยทั่วไปควรมีผลงานตีพิมพ์ระดับท็อปอย่างน้อย 3 ชิ้น"
+ ],
+ "read": "ประเมินว่า SURF แคบมากและเปิดเฉพาะปริญญาตรี (เขาเป็นนักศึกษาโทแล้ว อาจไม่เข้าเกณฑ์); PhD ต้องมีผลงานตีพิมพ์เด่นชัดซึ่งเป็นเป้าที่วางแผนได้ระหว่างเรียนที่ Kookmin",
+ "unverified": [
+  "จำนวนผู้สมัครและผู้ได้รับ PhD ปีล่าสุด"
+ ]
+}

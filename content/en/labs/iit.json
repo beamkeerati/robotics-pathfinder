@@ -1,0 +1,185 @@
+{
+  "inst": "iit",
+  "directory": {
+    "title": "IIT research-line sites (DLS, HHCM, AMI) + IIT PhD page",
+    "url": "https://www.iit.it/phd"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "dls",
+      "name": "Dynamic Legged Systems (DLS)",
+      "pi": "Claudio Semini",
+      "dept": "Istituto Italiano di Tecnologia, Genoa (Via Morego 30)",
+      "url": "https://dls.iit.it/",
+      "fields": [
+        "legged",
+        "control",
+        "planning",
+        "perception"
+      ],
+      "fit": "high",
+      "focus": "Designs and controls legged robots for unstructured environments, emphasizing speed and precision: the hydraulic quadruped HyQ family (HyQ 2010, HyQ2Max, MiniHyQ 2015, HyQReal 2019 built with MOOG, and HyQCentaur); layered locomotion (reflex, crawl/trot/bound, optimization-based planning), hydraulic force control, state estimation/SLAM and real-time ROS software. The Research page does not mention RL or MPC directly",
+      "members": "PI 1 · research technologist 1 · postdoc 4 (+1 labelled postdoc in the PhD group) · PhD 8 · technician 5 · visiting scientist 2 · guest PhD 1 · admin 4 · total 26 people (counted from the People page)",
+      "members_n": 26,
+      "intl": "Website is in English; members have a variety of nationalities (actual nationalities cannot be counted)",
+      "alumni": "Not found on the web",
+      "join": "PhD: the lab announces applications around May-June (no position open at present), through a University of Genoa degree; master's students and new MSc graduates can apply for an internship/thesis at any time by sending a CV to claudio.semini@iit.it (no project fixed in advance)",
+      "levels": [
+        "intern",
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "HyQReal: next-generation hydraulic quadruped, Moog@iit joint lab (launched 2016, HyQReal 2019)",
+        "HyQ (2010) developed at the Advanced Robotics Department of IIT",
+        "Hand-Arm platform on HyQReal (with HHCM)"
+      ],
+      "src": [
+        {
+          "title": "DLS home",
+          "url": "https://dls.iit.it/"
+        },
+        {
+          "title": "DLS People",
+          "url": "https://dls.iit.it/people"
+        },
+        {
+          "title": "DLS Robots",
+          "url": "https://dls.iit.it/robots"
+        },
+        {
+          "title": "DLS Research",
+          "url": "https://dls.iit.it/research"
+        },
+        {
+          "title": "DLS Openings",
+          "url": "https://dls.iit.it/openings"
+        }
+      ],
+      "unverified": [
+        "Alumni (no alumni page found)",
+        "List of recent papers (the Research page does not give one)",
+        "Share of international students",
+        "How far the lab uses RL/MPC (not stated on the pages read)"
+      ]
+    },
+    {
+      "id": "hhcm",
+      "name": "Humanoids & Human Centered Mechatronics (HHCM)",
+      "pi": "Nikos Tsagarakis",
+      "dept": "Center for Robotics and Intelligent Systems, IIT",
+      "url": "https://hhcm.iit.it/",
+      "fields": [
+        "humanoid",
+        "legged",
+        "control",
+        "manipulation",
+        "hri"
+      ],
+      "fit": "medium",
+      "focus": "Design of robots, actuators (variable impedance) and sensors, including loco-manipulation planning and interaction control; platforms COMAN, COMAN+, WALK-MAN (DARPA Robotics Challenge) and CENTAURO (a wheeled-legged quadruped with arms), plus wearable devices/teleoperation",
+      "members": "Not found on the web (the people page that could be opened does not give a figure for the whole lab)",
+      "members_n": null,
+      "intl": "Website is in English; Tsagarakis coordinates several EU projects",
+      "alumni": "Not found on the web",
+      "join": "The News & Openings page lists no specific positions; PhD through a University of Genoa degree (Bioengineering and Robotics / Robotics and Intelligent Machines programme), contact the PI first",
+      "levels": [
+        "phd"
+      ],
+      "recent": [
+        "CENTAURO hybrid wheeled-legged quadruped (RA-L 2019)",
+        "MIRROR in-orbit three-limbed robot (ICRA 2023)",
+        "HARIA 2022-2026, euROBIN 2022-2026, MAGICIAN 2023-2027 (EU projects)"
+      ],
+      "src": [
+        {
+          "title": "HHCM home",
+          "url": "https://hhcm.iit.it/"
+        },
+        {
+          "title": "HHCM robots",
+          "url": "https://hhcm.iit.it/robots"
+        },
+        {
+          "title": "HHCM projects and tech transfer",
+          "url": "https://hhcm.iit.it/projects-and-tech-transfer"
+        },
+        {
+          "title": "Nikos Tsagarakis IIT profile",
+          "url": "https://www.iit.it/en-US/staff/-/people/nikos-tsagarakis"
+        }
+      ],
+      "unverified": [
+        "Number of members",
+        "Alumni",
+        "Currently open positions",
+        "RL/learning-based locomotion work"
+      ]
+    },
+    {
+      "id": "ami",
+      "name": "Artificial and Mechanical Intelligence (AMI) — iCub / ergoCub",
+      "pi": "Daniele Pucci",
+      "dept": "Istituto Italiano di Tecnologia, Genoa",
+      "url": "https://opentalk.iit.it/en/moving-humanoid-robots-outside-research-labs-the-evolution-of-the-icub3-avatar-system/",
+      "fields": [
+        "humanoid",
+        "control",
+        "hri"
+      ],
+      "fit": "medium",
+      "focus": "Combines AI with mechanics to develop the next generation of iCub: the iCub3 avatar system (tested at Venice 2021, Rimini 2022, and the ANA Avatar XPRIZE 2022 — first place in the bipedal robot category) and ergoCub (with INAIL, to reduce workers' musculoskeletal disease risk); according to search results there is also the jet-powered flying humanoid iRonCub",
+      "members": "About 50 researchers (per the text on the IIT Open Talk page, not counted individually)",
+      "members_n": 50,
+      "intl": "Website is in English",
+      "alumni": "Not found on the web",
+      "join": "The lab website ami.iit.it could not be opened from this machine, so the application channel is unknown; PhD through a University of Genoa degree, like other IIT labs",
+      "levels": [
+        "phd"
+      ],
+      "recent": [
+        "iCub3 avatar system (Science Robotics, per the Open Talk page)",
+        "ergoCub (INAIL-IIT project)"
+      ],
+      "src": [
+        {
+          "title": "IIT Open Talk: iCub3 avatar system (AMI)",
+          "url": "https://opentalk.iit.it/en/moving-humanoid-robots-outside-research-labs-the-evolution-of-the-icub3-avatar-system/"
+        }
+      ],
+      "unverified": [
+        "The lab website ami.iit.it could not be opened (DNS failure)",
+        "Pucci's current status: the IIT people page labels him 'Former colleague' and search results say he is CEO of Generative Bionics (a startup spun out of IIT) — need to confirm who heads the group now",
+        "Individual member count",
+        "Alumni",
+        "Open positions"
+      ]
+    }
+  ],
+  "funding": [
+    "University of Genoa PhD scholarships funded by IIT: 19,500 euro/year (gross, including social security paid by the recipient) for the Bionanotechnology position; IIT themes in the Robotics and Intelligent Machines programme (Dec 2026 round) 19,500 euro/year; other scholarships in the same notice 18,500 euro/year",
+    "Robotics and Intelligent Machines (DRIM) states a personal budget of 3,300 euro/year for travel and research; the UniGe notice states a research budget of 10% of the scholarship (20% for inter-university programmes) and increases the scholarship by up to 50% for up to 12 months when studying abroad",
+    "Internship/thesis at DLS: no pay stated on the web page"
+  ],
+  "funding_src": [
+    {
+      "title": "UniGe PhD notice (42nd cycle, Dec 2026 call)",
+      "url": "https://unige.it/sites/unige.it/files/2026-11/Notice%20of%20competition.pdf"
+    },
+    {
+      "title": "UniGe Annex A (Dec 2026 call)",
+      "url": "https://unige.it/sites/unige.it/files/2026-11/Annex%20A_0.pdf"
+    },
+    {
+      "title": "DRIM admission",
+      "url": "https://drim.i-rim.it/en/admission/"
+    },
+    {
+      "title": "DLS openings",
+      "url": "https://dls.iit.it/openings"
+    }
+  ],
+  "notes": "IIT does not award doctorates itself: PhD students enroll at an Italian/foreign university (those seen are University of Genoa and The Open University via ARC@IIT, which currently has no open positions) and then do research in an IIT group. The current UniGe notice (DR 5015 dated 12.11.2026) closes 17 December 2026 at noon CET; it includes the theme 'Intelligent and safe robotic systems for humanoid and legged robots' (AI4I Foundation) in the Robotics and Intelligent Machines programme. Applicants with a degree from outside the EU need a translation + Declaration of Value from the Italian embassy (can be submitted within the enrollment deadline). The claim that DLS 'developed HyQ' is correct: the DLS page states HyQ was developed at IIT's Advanced Robotics Department."
+}

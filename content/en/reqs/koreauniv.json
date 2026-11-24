@@ -1,0 +1,122 @@
+{
+  "inst": "koreauniv",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Graduate School (Seoul / Sejong campus) — Master's, Doctoral and Integrated Master's-Doctoral in engineering/computer science (department and major names are not given in the guide; see graduate2.korea.ac.kr > Academics > Department & Majors). Sejong campus: the Department of Electronics and Information Engineering requires a recommendation letter. Taught in Korean or English depending on the department",
+      "language": [
+        "Korean: TOPIK / TOPIK IBT level 3 or above",
+        "English (either one): TOEFL iBT 71 (3.5 on the new scale, from 21 Jan 2026; My Best Scores not accepted) / Academic IELTS 5.5 (IELTS Indicator not accepted) / New TEPS 326 / CEFR B2",
+        "English exemption: native speakers (countries on the list — Thailand is not on it), bachelor's/master's/PhD completed in an English-speaking country or in Korea or in a 100% English programme, or the department certifies the language ability",
+        "Economics must submit both TOPIK and English; some Business Admin majors require English; not relevant to engineering"
+      ],
+      "academic": [
+        "Bachelor's degree completed before 28 Feb 2027 (Spring 2027 round); nationality: the applicant and parents do not hold Korean nationality",
+        "The guide states no minimum GPA, but scholarships require a GPA of 4.0/4.5 (scholarship A) or 3.5/4.5 (scholarships B, C)",
+        "General international applicants must have completed schooling for years 1-12 + a degree, equivalent to the Korean system abroad"
+      ],
+      "special": [
+        "Assessed 100% on documents; the department may schedule an interview/skills test (interviews in November)",
+        "Contacting a professor beforehand is not required in the engineering departments read; only departments in the medical/biomedical faculties require the advisor's permission (not engineering)",
+        "One recommendation letter from the advisor at the previous university via university email: required only for designated departments (including Sejong Electronics and Information Engineering), otherwise optional",
+        "The official page sets no publication requirement; a Study plan and CV must be submitted (a self-introduction is not accepted instead)"
+      ],
+      "docs": [
+        "Online application + Information release form + recommendation letter (if the department requires it)",
+        "Bachelor's degree and transcript with Apostille/Consular authentication (originals, issued within 3 months)",
+        "Study plan, CV, language result (TOPIK/TOEFL/IELTS/TEPS/CEFR)",
+        "Nationality/family documents, passport copy, bank deposit proof of at least KRW 20,000,000 (Seoul) / 16,000,000 (Sejong) or a financial guarantee letter from a KU professor"
+      ],
+      "deadlines": [
+        {"label": "Spring 2027 round — online application closes", "date": "2026-09-10", "note": "1–10 Sep 2026 17:00; documents to be sent by 16 Sep 2026 17:00; results announced 10 Dec 2026; registration Jan 2027"},
+        {"label": "Fall round", "date": "", "note": "No Fall 2027 guide found on the pages that loaded; KU's Fall pattern is not stated in the guide read"}
+      ],
+      "fees": "Application fee KRW 120,000 + fee 7,000 = KRW 127,000. Academic year 2026 Engineering and Art per semester: entrance fee 1,142,000 + tuition 7,392,000 + student fee (optional) 37,500 = KRW 8,571,500 (master's and PhD the same)",
+      "how": "Apply online at graduate2.korea.ac.kr, pay the application fee, then mail the documents to the Graduate School Admission Team (Room 126B, Graduate School Library). Results are announced on the website. Successful applicants send originals with Apostille by 24 Dec 2026, pay January tuition and receive the CoA",
+      "src": [
+        {"title": "Korea University Graduate School Admission for International Students", "url": "https://graduate2.korea.ac.kr"},
+        {"title": "Korea University Graduate School — GKS page", "url": "https://graduate2.korea.ac.kr/scholarship/gkscholarships.html"}
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral and Integrated Master's-Doctoral (Seoul/Sejong) in engineering/computer departments; see the department list on graduate2.korea.ac.kr",
+      "language": [
+        "Same as master's: TOPIK 3 or TOEFL iBT 71 / IELTS 5.5 / TEPS 326 / CEFR B2; or the exemption conditions certified by the department",
+        "If applying for a KU scholarship, the original English test result must always be submitted, even for native speakers"
+      ],
+      "academic": [
+        "Must have completed or be expected to complete a master's before 28 Feb of the entry year (the Spring 2027 round states before 28 Feb 2027); Beam will finish in Aug 2029, so the Fall 2029 round fits",
+        "Submit the transcript and degree certificates for bachelor's and master's, with Apostille"
+      ],
+      "special": [
+        "Assessed on documents (Study plan, CV) and may include an interview/test; the official page sets no publication requirement",
+        "The guide does not require contacting a professor before applying for engineering, but a recommendation letter is required in designated departments",
+        "The guide read does not state a PhD student salary or lab funding"
+      ],
+      "docs": [
+        "Same as master's + master's degree certificate (expected) and master's transcript; graduates of non-Korean institutions need Apostille certification"
+      ],
+      "deadlines": [
+        {"label": "Latest guide (Spring 2027) — online application closes", "date": "2026-09-10", "note": "The Fall 2029 round has not been announced"}
+      ],
+      "fees": "Application fee KRW 127,000 (including the fee). Doctoral Engineering tuition per semester KRW 8,571,500 (including entrance fee) at 2026 rates",
+      "how": "Apply online at graduate2.korea.ac.kr with documents by post, wait for the result, then pay tuition and receive the CoA; arrange funding from the lab in advance",
+      "src": [
+        {"title": "Korea University Graduate School Admission for International Students", "url": "https://graduate2.korea.ac.kr"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "KU Global Leader Scholarship (Scholarship A)",
+      "levels": ["ms", "phd"],
+      "amount": "100% reduction of entrance fee and tuition + living allowance of KRW 2,000,000 transferred to the KU portal account",
+      "covers": "First semester only; must apply and be selected again every semester",
+      "eligibility": "GPA >=4.0/4.5 (or 3.83/4.3, 3.57/4.0, 90/100); and TOEFL iBT 90 (5.0 on the new scale) or IELTS Academic 7.0 or TEPS 386 or TOPIK 6; and must be nominated by the department and approved by the Dean of the Graduate School",
+      "special": "All three criteria must be met; another scholarship may be awarded instead depending on the nomination; not open to Business Analytics",
+      "deadline": "2026-09-10",
+      "deadline_note": "Submitted with the Spring 2027 application (the original English test result must be submitted)",
+      "url": "https://graduate2.korea.ac.kr"
+    },
+    {
+      "name": "KU Natural Sciences and Engineering Scholarship (Scholarship C)",
+      "levels": ["ms", "phd"],
+      "amount": "65% reduction of tuition (excluding entrance fee); the KRW 2,000,000 living allowance in the guide is tied to scholarship A (it does not say scholarship C gets it too)",
+      "covers": "First semester only",
+      "eligibility": "GPA >=3.5/4.5 (3.36/4.3, 3.14/4.0, 85/100); and TOEFL iBT 82 (4.5) or IELTS 6.0 or TEPS 337 or TOPIK 4; and department nomination + Dean's approval",
+      "special": "The original English test result must be submitted; after document screening and evaluation, you may receive a different scholarship from the one applied for, or none at all",
+      "deadline": "2026-09-10",
+      "deadline_note": "Submitted with the Spring 2027 application",
+      "url": "https://graduate2.korea.ac.kr"
+    },
+    {
+      "name": "KU Humanities and Social Sciences Scholarship (Scholarship B)",
+      "levels": ["ms", "phd"],
+      "amount": "60% reduction of tuition (excluding entrance fee)",
+      "covers": "First semester",
+      "eligibility": "Same criteria as scholarship C (GPA >=3.5/4.5 and language) — humanities and social sciences only",
+      "special": "Not relevant to robotics",
+      "deadline": "2026-09-10",
+      "deadline_note": "Spring 2027 round",
+      "url": "https://graduate2.korea.ac.kr"
+    },
+    {
+      "name": "Global Korea Scholarship (GKS) at Korea University",
+      "levels": ["ms", "phd"],
+      "amount": "Per the NIIED GKS-G guide; the KU page states a bonus of KRW 100,000/month for TOPIK 5 or 6 holders",
+      "covers": "Per the GKS-G guide (1 year of language + 2 years of degree for master's / 3 years for PhD)",
+      "eligibility": "Under 40 years old, GPA >=80%; former GKS holders who resigned or were cancelled and reapply must score higher (the KU page states >=90%)",
+      "special": "Cannot change universities; the KU page has 2026 round information",
+      "deadline": "",
+      "deadline_note": "See the NIIED GKS round in kookmin.json",
+      "url": "https://graduate2.korea.ac.kr/scholarship/gkscholarships.html"
+    }
+  ],
+  "unverified": [
+    "Names of engineering and robotics departments/majors at KU and each department's language of instruction — the guide does not state them; see graduate2.korea.ac.kr/Department & Majors",
+    "Fall 2027 guide and the Fall application schedule (closing dates) — not found on the pages that loaded",
+    "No KU lab salary/BK21/GRA funding found in the guide, and no intern / postdoc / job / ug route found",
+    "The KU GKS page states the criterion 'former GKS scholars reapplying must have >=90%', which conflicts with the NIIED 2026 guide that bars people who earned a degree under GKS from reapplying — ask NIIED",
+    "It is unclear whether the KRW 2,000,000 living allowance applies only to scholarship A or to all types (the PDF text appears as a note under the benefits table)"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "inst": "kaist",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ms",
+      "what": "โควตาทุน GKS-G (ป.โท/ป.เอก ทุกสาขา) ปี 2025 ทั้งโครงการทุกประเทศ",
+      "value": "รวม 1,820 ทุน: Embassy Track 720 ทุน + University Track 1,100 ทุน (ในช่อง University Track มี General 150 · R-GKS 465 · และช่องอื่น)",
+      "year": "2025",
+      "official": true,
+      "note": "เป็นโควตาไม่ใช่จำนวนผู้สมัคร จึงคำนวณอัตราการรับไม่ได้ ตารางในไกด์ถูกดึงจาก PDF คอลัมน์ปะปนกัน ควรตรวจกับไฟล์ต้นฉบับ",
+      "src": {
+        "title": "2025 GKS-G Application Guidelines (English) - NIIED, program quota tables",
+        "url": "https://oia.ugm.ac.id/wp-content/uploads/sites/326/2025/03/2025-GKS-G-Application-Guidelines-English.pdf"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "โควตา GKS-G ของประเทศไทย ปี 2025 (ใช้กับ ป.โทและ ป.เอก) แยกตามช่องทาง",
+      "value": "Embassy Track: ไทย 15 ทุน · University Track: ไทย General 6 + R-GKS 11 = 17 ทุน",
+      "year": "2025",
+      "official": true,
+      "note": "โควตาต่อปีของทั้งประเทศไทย ไม่ใช่ของมหาวิทยาลัยนี้โดยเฉพาะ KAIST รับ GKS ผ่าน University Track ของตนเอง",
+      "src": {
+        "title": "2025 GKS-G Application Guidelines (English) - NIIED, program quota tables",
+        "url": "https://oia.ugm.ac.id/wp-content/uploads/sites/326/2025/03/2025-GKS-G-Application-Guidelines-English.pdf"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "ผู้สมัคร ป.โท/ป.เอกของ KAIST ผ่านช่องทางต่างชาติ (ทุกสาขา ทุกสัญชาติ)",
+      "value": "902 คน (ปี 2021) -> 1,370 คน (ปี 2024); ผู้สมัครรวมทุกช่องทาง 5,992 -> 6,783 คน",
+      "year": "2024",
+      "official": false,
+      "note": "จากข่าว Asiae ที่อ้างข้อมูล KAIST ไม่มีจำนวนที่รับเข้า บทความระบุเปอร์เซ็นต์ไม่ตรงกัน (64.5% กับ 52%) ใช้ตัวเลขดิบ",
+      "src": {
+        "title": "KAIST Sees Increase in Both Undergraduate and Graduate Applicants (Asiae)",
+        "url": "https://www.asiae.co.kr/en/article/2025021910395714491"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "ตัวเลขผู้สมัครต่างชาติ ป.โท/ป.เอก KAIST ปี 2021 เทียบ 2024 จากสื่ออีกแห่ง",
+      "value": "902 -> 1,370 คน (ราว +52%)",
+      "year": "2024",
+      "official": false,
+      "note": "Kukinews ยืนยันตัวเลขเดียวกัน",
+      "src": {
+        "title": "Kukinews: KAIST foreign master's/PhD applicants",
+        "url": "https://www.kukinews.com/article/view/kuk202409120060"
+      }
+    },
+    {
+      "level": "postdoc",
+      "what": "โครงการ InnoCORE (KAIST, GIST, DGIST, UNIST) เป้าหมายรับ postdoc ปี 2025",
+      "value": "เป้า 400 ตำแหน่ง ใน 8 กลุ่มวิจัย งบราว 222 ล้านดอลลาร์สหรัฐใน 5 ปี",
+      "year": "2025",
+      "official": false,
+      "note": "จากข่าว Korea Herald/PR Newswire 16 มิ.ย. 2025 ไม่ระบุจำนวนผู้สมัคร",
+      "src": {
+        "title": "Program InnoCORE Aims to Foster Korea's Next Generation of Science & Technology Leaders (Korea Herald)",
+        "url": "https://www.koreaherald.com/article/10510559"
+      }
+    },
+    {
+      "level": "postdoc",
+      "what": "ผลการจ้าง InnoCORE ปี 2025 (ประกาศ 29 ก.ย. 2025) ทั้ง 4 สถาบัน",
+      "value": "จ้างครบ 400 คน: ปริญญาเอกใหม่ในประเทศ 116 · ชาวเกาหลีกลับจากต่างประเทศ 56 · ต่างชาติ 103 (รวม 275 อีก 125 คนบทความไม่ได้แจกแจง)",
+      "year": "2025",
+      "official": false,
+      "note": "จากข่าว FNNews อ้างกระทรวงวิทย์ ไม่มีจำนวนผู้สมัคร คำนวณอัตราไม่ได้",
+      "src": {
+        "title": "fnnews: InnoCORE postdoc hiring complete",
+        "url": "https://www.fnnews.com/news/202509291252264610"
+      }
+    }
+  ],
+  "signals": [
+    "ผู้สมัครต่างชาติเพิ่มขึ้นต่อเนื่อง (+52% ใน 3 ปี) แสดงว่าการแข่งขันเพิ่มขึ้น",
+    "InnoCORE รับ postdoc ต่างชาติ (103 จาก 400 คนในปี 2025)"
+  ],
+  "read": "ผู้เขียนประเมินว่า KAIST แข่งขันสูงและสูงขึ้นทุกปี (ผู้สมัครต่างชาติกว่า 1,300 คนต่อปี ไม่ทราบจำนวนรับ) จึงต้องมีจดหมายรับรอง/ผลงานตีพิมพ์เพื่อเข้า PhD",
+  "unverified": [
+    "จำนวนผู้สมัครและผู้ได้รับทุน GKS-G จริงรายปี/รายมหาวิทยาลัย/รายสาขา (ไม่พบในหน้าของ NIIED ที่ค้น)",
+    "สถิติผู้สมัคร/ผู้ได้รับการตอบรับระดับ ป.โท-ป.เอก เฉพาะนักศึกษาต่างชาติหรือสาขาหุ่นยนต์/เครื่องกล",
+    "จำนวนนักศึกษาที่ศาสตราจารย์แต่ละแล็บรับต่อปี (ไม่พบในหน้าแล็บที่ค้น)",
+    "จำนวนรับจริงของผู้สมัครต่างชาติ KAIST"
+  ]
+}

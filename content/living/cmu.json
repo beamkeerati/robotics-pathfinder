@@ -1,0 +1,65 @@
+{
+ "inst": "cmu",
+ "city": "Pittsburgh, PA",
+ "currency": "USD",
+ "monthly": {
+  "rent": {
+   "low": 2716,
+   "high": 3621,
+   "note": "CMU ให้ที่พัก+อาหารรวม 32,590/ปี 2026-27 (หน้าไม่ระบุเดือน) low ÷12, high ÷9; รวมอาหารแล้ว"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "รวมอยู่ในช่อง rent"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "หน้า CMU ไม่ให้ค่าเดินทาง"
+  },
+  "insurance": {
+   "low": 258,
+   "high": 258,
+   "note": "ประกันนักศึกษา 3,093/ปี ÷ 12 = 258 (ใช้เบี้ยปี 2025-26 ตามที่หน้าระบุ)"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่ให้"
+  },
+  "other": {
+   "low": 200,
+   "high": 267,
+   "note": "หนังสือและอุปกรณ์ 2,400/ปี; หน้าไม่ให้ค่า personal"
+  }
+ },
+ "official_total": "CMU ประเมินปี 2026-27 (ไม่รวมค่าเล่าเรียน): 39,089 ดอลลาร์/ปี = ค่าธรรมเนียม 1,006 + ที่พัก/อาหาร 32,590 + ประกัน 3,093 + หนังสือ 2,400 (≈3,257/เดือน ÷12)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": true,
+  "salary_deduction_pct": null,
+  "note": "เงิน stipend ปริญญาเอกในสหรัฐฯ ต้องเสียภาษี. หน้า UCLA Finance ระบุว่านักศึกษา F-1 ระดับปริญญา ส่วนที่เป็นค่าครองชีพ/ที่พัก/เดินทาง ถูกหักภาษีรัฐบาลกลาง 14% (เว้นแต่มีสิทธิ์ตามสนธิสัญญาภาษี) ส่วนค่าเล่าเรียน/ค่าธรรมเนียม/หนังสือที่จำเป็นไม่ถูกเก็บภาษี; ถ้าเป็นเงินตอบแทนการเป็น TA/RA จะเป็นเงินเดือน (W-2) ตามอัตราก้าวหน้า. IRS ระบุอัตราทั่วไป 30% ลดเหลือ 14% ได้ตามเงื่อนไขวีซ่า F. ไม่พบหน้าทางการที่ระบุเงื่อนไขสนธิสัญญาไทย-สหรัฐเรื่องทุน จึงไม่ระบุ; ไม่ให้ตัวเลขหักรวมเป็น % เพราะไม่มีตัวอย่างคำนวณทางการ (salary_deduction_pct = null). "
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "CMU Office of International Education: Estimated expenses 2026-27",
+   "url": "https://www.cmu.edu/oie/pre-arrival-and-settling-in/students/instructions/estimated-expenses.html"
+  },
+  {
+   "title": "UCLA Finance: Scholarships and fellowships paid to nonresident aliens",
+   "url": "https://finance.ucla.edu/tax-records/tax-services/scholarships-fellowships-nonresident-aliens"
+  },
+  {
+   "title": "IRS: Withholding federal income tax on scholarships, fellowships and grants paid to nonresident aliens",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/withholding-federal-income-tax-on-scholarships-fellowships-and-grants-paid-to-nonresident-aliens"
+  }
+ ],
+ "unverified": [
+  "หน้าไม่แยกที่พักกับอาหาร และไม่มีค่าเดินทาง/personal/โทรศัพท์ (ใส่ null)",
+  "หน้าไม่ระบุจำนวนเดือน",
+  "ไม่พบหน้าภาษีของ CMU เอง (หน้า Tax Information ที่ลิงก์ไว้ไม่ได้โหลด)"
+ ],
+ "checked": "2026-11-24"
+}

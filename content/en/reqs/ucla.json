@@ -1,0 +1,116 @@
+{
+  "inst": "ucla",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "Robotics-related PhDs: Mechanical and Aerospace Engineering (MAE — RoMeLa's department), Electrical and Computer Engineering, Computer Science — in English; you can apply to 1 programme per cycle",
+      "language": [
+        "TOEFL iBT minimum 87 (taken before 21 Jan 2026) or 4.5 (taken from 21 Jan 2026 on the new scale); IELTS Academic overall 7.0; some programmes set higher; send scores to the department (TOEFL code 4837) and to the Division of Graduate Education (IELTS)",
+        "Scores are waived if you have a bachelor's or higher from an accredited US university or from a country where English is the sole language of instruction (per WHED); nationality, US residence or work experience cannot substitute",
+        "Scores are valid for 2 years; TOEFL MyBest cannot be used; Home Edition/IELTS Online are accepted",
+        "After admission: TOEFL below 100 (old)/5 (new) or IELTS below 7.5 must take the ESLPE on arrival; TA eligibility uses a speaking criterion: TOEFL Speaking 28+ (old)/6 (new) or IELTS Speaking 8.5+ if you did not graduate from an institution taught entirely in English in a country where English is the main language"
+      ],
+      "academic": [
+        "A bachelor's degree equivalent to 4 or more years from a university with above-average or very good grades; UCLA's general minimum GPA is 3.0 out of 4.0 (a department may request an exception through Dean's Special Action)",
+        "The UCLA page does not explain direct PhD admission from a bachelor's — check with the programme; the department-level MAE/ECE pages could not be opened this time",
+        "GRE: depends on the programme (contact the programme); score-reporting code R4837; MAE/ECE/CS policy not confirmed",
+        "Qualifications stated by RoMeLa: GPA of about 3.75 or higher + published papers"
+      ],
+      "special": [
+        "Contacting professors: the central UCLA page does not recommend this but says research interests and professor availability affect admission; RoMeLa says to name Dennis Hong as preferred advisor in the application and recommends emailing him a CV with a short message",
+        "Published papers: the UCLA page sets no requirement; RoMeLa lists a 'publication record' as a desired qualification",
+        "RoMeLa's RA positions are limited and depend on projects; stating whether you have your own funding can help",
+        "A PhD takes 5 years on average; there is a written qualifying exam (sometimes an oral one) and advancement to candidacy in years 2–4"
+      ],
+      "docs": [
+        "Transcripts (unofficial at application, official on admission) from every institution; non-English documents need certified translations",
+        "Recommendation letters (the number depends on the programme and is not stated on the central page), statement of purpose/CV as the programme requires",
+        "TOEFL/IELTS scores if not exempt"
+      ],
+      "deadlines": [
+        {"label": "UCLA overall", "date": "", "note": "The Admissions Calendar page says 'Most graduate admissions applications are due on Dec. 1' but many programmes differ; the deadlines for MAE/ECE/CS are not confirmed; Fall-round decisions start in Feb"
+        }
+      ],
+      "fees": "Application fee USD 155 for applicants who are not US citizens/permanent residents (USD 135 for citizens/PR); waivers are available by financial criteria. Tuition and fees stated by the Graduate Division: USD 23,131/year (resident) and USD 38,233/year (non-resident) — nonresident supplemental tuition is not itemised; for those with a GSR/TA position the department pays part of the fee remission (share not stated). No page found saying every PhD student gets a full salary: scholarships/positions are given by merit with no separate application",
+      "how": "Choose a department (MAE for RoMeLa) → read the programme's requirements on the department website → apply online at the Graduate Division, naming the professor you want → the department reviews and notifies from Feb; under the CGS resolution, offers with funding can be accepted until 15 Apr",
+      "src": [
+        {"title": "UCLA Grad — English requirements", "url": "https://grad.ucla.edu/admissions/english-requirements/"},
+        {"title": "UCLA Grad — Admissions FAQs", "url": "https://grad.ucla.edu/admissions/faqs/"},
+        {"title": "UCLA Grad — Admission requirements", "url": "https://grad.ucla.edu/admissions/research-requirements/"},
+        {"title": "UCLA Grad — Admissions calendar", "url": "https://grad.ucla.edu/admissions/calendar/"},
+        {"title": "UCLA Grad — Tuition", "url": "https://grad.ucla.edu/funding/tuition/"},
+        {"title": "UCLA Grad — Funding FAQs", "url": "https://grad.ucla.edu/funding/faqs/"},
+        {"title": "UCLA Grad — Doctoral studies", "url": "https://grad.ucla.edu/academics/doctoral-studies/"},
+        {"title": "RoMeLa — How to Join", "url": "https://www.romela.org/how-to-join/"}
+      ]
+    },
+    "ms": {
+      "programmes": "MS in MAE / ECE / CS and Master of Engineering (MEng) and MS ENGR Online (MSOL) per the UCLA Samueli page — in English",
+      "language": ["Same criteria as the PhD: TOEFL iBT 87 / 4.5 (new scale), IELTS 7.0 minimum"],
+      "academic": ["Same central criteria as the PhD (4-year bachelor's, general GPA 3.0)"],
+      "special": ["The department-level pages on the MS were not opened"],
+      "docs": ["Per the Graduate Division's Steps to Apply page"],
+      "deadlines": [],
+      "fees": "Application fee USD 155 (international); tuition and fees stated on the Graduate Division page for 'most doctoral and master's programs' are USD 38,233/year for non-residents (some programmes differ, e.g. MEng, MSOL — the figures were not read)",
+      "how": "Apply online at the Graduate Division and choose the MAE/ECE/CS or MEng programme",
+      "src": [
+        {"title": "UCLA Samueli — Graduate", "url": "https://samueli.ucla.edu/graduate/"},
+        {"title": "UCLA Grad — Tuition", "url": "https://grad.ucla.edu/funding/tuition/"}
+      ]
+    },
+    "intern": {
+      "programmes": "Visiting researcher at RoMeLa (visiting scholar) — no central UCLA programme page for visiting graduate researchers that could be read was found",
+      "language": [],
+      "academic": [],
+      "special": ["RoMeLa takes 1–2 visiting scholars per year, mostly from abroad, with a shared desk and use of most of the lab's equipment", "A joint journal paper with the lab is expected", "Usually no funding", "RoMeLa also has undergraduate student positions (MAE199, summer REU) but for UCLA undergraduates, not people studying abroad (the page does not say)"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "Not found on the web (no funding according to the RoMeLa page)",
+      "how": "Email a short message with a CV to Dennis Hong per the How to Join page (the page gives no email); you need your own funding or source of money, e.g. GKS",
+      "src": [{"title": "RoMeLa — How to Join", "url": "https://www.romela.org/how-to-join/"}]
+    },
+    "postdoc": {
+      "programmes": "Postdoc positions at RoMeLa",
+      "language": [],
+      "academic": [],
+      "special": ["RoMeLa: funding and positions are very limited and not publicly advertised; contact Dennis Hong directly and say so if you are self-funded"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "Not found on the web",
+      "how": "Contact the professor directly",
+      "src": [{"title": "RoMeLa — How to Join", "url": "https://www.romela.org/how-to-join/"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "TA / GSR appointments (department funding)",
+      "levels": ["ms", "phd"],
+      "amount": "At the rate approved by the Regents year by year (the amount is not stated on the page that was read)",
+      "covers": "Salary + fee remission paid by the employing department (share not stated); GSR at most 50% time",
+      "eligibility": "International students can apply on merit (merit-based); enrolled in 12 units, cumulative GPA 3.0 or higher; TAs must meet the spoken-language criterion (TOEFL Speaking 28+/6 or IELTS Speaking 8.5+ or exempt by institution type)",
+      "special": "No direct application; the department includes it in the admission offer; it is not stated that every admitted PhD student receives funding",
+      "deadline": "",
+      "deadline_note": "Considered together with the department application",
+      "url": "https://grad.ucla.edu/funding/working-at-ucla/"
+    },
+    {
+      "name": "Division of Graduate Education fellowships",
+      "levels": ["phd"],
+      "amount": "Not stated",
+      "covers": "Not stated",
+      "eligibility": "Those nominated by the programme/department (no self-application); international students can receive merit-based awards",
+      "special": "The number/amounts and nonresident supplemental tuition support for international students — not stated on the page that was read",
+      "deadline": "",
+      "deadline_note": "Nominated by the department",
+      "url": "https://grad.ucla.edu/funding/financial-aid/"
+    }
+  ],
+  "unverified": [
+    "MAE/ECE/CS department pages (GRE, 2027 deadlines, number of recommendation letters, direct PhD from a bachelor's) — the website uses a certificate that the system could not load",
+    "The separate amount of nonresident supplemental tuition and the waiver after advancement to candidacy",
+    "UCLA's central visiting graduate student researcher programme and summer programmes for students studying abroad",
+    "Scholarships that holders of Thai nationality can hold (specific types only) and scholarships limited to US citizens (the UCLA page says only that need-based aid is limited to citizens/PR)",
+    "Per-programme MS tuition (MEng/MSOL) and undergraduate/job information",
+    "The new TOEFL 4.5 is a scale from 21 Jan 2026 as stated on the UCLA page, not yet compared with the ETS table"
+  ]
+}

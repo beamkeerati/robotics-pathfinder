@@ -1,0 +1,93 @@
+{
+  "inst": "hit",
+  "directory": {"title": "State Key Laboratory of Robotics and System, HIT (หน้าแรก/เมนูของห้องแล็บ)", "url": "http://robot.hit.edu.cn/276/list.htm"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "hit-humanoid-rl",
+      "name": "HIT humanoid locomotion RL work (Fenglei Ni, Jianbin Qiu; School of Mechatronics Engineering / School of Astronautics)",
+      "pi": "",
+      "dept": "School of Mechatronics Engineering และ School of Astronautics",
+      "url": "https://hit.globalimpact.cn/en/persons/fenglei-ni/",
+      "fields": ["humanoid", "legged", "rl", "control"],
+      "fit": "medium",
+      "focus": "พบเพียงงานตีพิมพ์ Curriculum-Enhanced Reinforcement Learning for Robust Humanoid Locomotion (IEEE T-ASE 2026) ของ Yi Zhou, Jianbin Qiu (corresponding), Shixiang Jia, Fenglei Ni, Wei Zhang ไม่พบหน้าแล็บหรือเว็บกลุ่ม จึงถือเป็นเบาะแสว่ามีคนทำ humanoid RL ที่ HIT ไม่ใช่แล็บที่ยืนยันแล้ว",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ; เงื่อนไขสมัครระดับมหาวิทยาลัยดูหัวข้อ funding",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Curriculum-Enhanced Reinforcement Learning for Robust Humanoid Locomotion (IEEE T-ASE vol. 23, 2026)"
+      ],
+      "src": [
+        {"title": "Fenglei Ni profile (HIT research portal)", "url": "https://hit.globalimpact.cn/en/persons/fenglei-ni/"},
+        {"title": "Paper page (HIT research portal)", "url": "https://hit.globalimpact.cn/en/publications/curriculum-enhanced-reinforcement-learning-for-robust-humanoid-lo/"},
+        {"title": "Jianbin Qiu profile", "url": "https://hit.globalimpact.cn/en/persons/jianbin-qiu/"}
+      ],
+      "unverified": ["ชื่อแล็บและหัวหน้ากลุ่ม", "สมาชิก", "alumni", "ช่องทางรับนักศึกษา", "ข่าวว่าทีม Fu Yili / Ni Fenglei เปิดตัวหุ่น humanoid สองรูปแบบ (biped และ wheeled) เห็นจากผลค้นหาเท่านั้น ไม่ได้เปิดอ่านหน้าต้นทาง"]
+    },
+    {
+      "id": "hit-srs",
+      "name": "State Key Laboratory of Robotics and System (机器人技术与系统国家重点实验室)",
+      "pi": "",
+      "dept": "Harbin Institute of Technology (ผสานคณะ Mechatronics Engineering, Electrical Engineering and Automation, Astronautics, Computing)",
+      "url": "http://robot.hit.edu.cn/2015/0630/c276a1186/page.htm",
+      "fields": ["control", "manipulation", "hri", "other"],
+      "fit": "medium",
+      "focus": "แล็บแห่งชาติที่พัฒนาจากสถาบันหุ่นยนต์ HIT (ตั้ง 1986) 4 ทิศทาง: การออกแบบหุ่นยนต์และเทคโนโลยีร่วม, robot cognition และ intelligent behavior control, human-robot interaction, การบูรณาการระบบหุ่นยนต์/เมคคาทรอนิกส์ หน้าทางการไม่กล่าวถึงหุ่นขา/humanoid/bionic โดยตรง",
+      "members": "บุคลากรประจำ 166 คน รวมเจ้าหน้าที่เทคนิค 11 และธุรการ 9 (ตามหน้า 固定人员情况) ไม่แยกอาจารย์/นักศึกษา; ความจุรับต่อปีเกิน 200 ป.โท, 100 ป.เอก, 20 postdoc",
+      "members_n": 166,
+      "intl": "หน้าเป็นภาษาจีน ระบุว่ามีความร่วมมือกับสถาบันในสหรัฐฯ เยอรมนี ญี่ปุ่น อังกฤษ ฝรั่งเศส อิตาลี รัสเซีย ออสเตรเลีย สิงคโปร์ ฯลฯ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ติดต่อผ่านหน้า 联系我们 ของแล็บ การสมัครจริงทำผ่านคณะที่สังกัดและระบบรับนักศึกษานานาชาติของ HIT (ดู funding) แนะนำให้หาอาจารย์รายบุคคลก่อน เพราะหน้าแล็บไม่มีรายชื่อกลุ่มย่อย",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": [],
+      "src": [
+        {"title": "Lab overview", "url": "http://robot.hit.edu.cn/2015/0630/c276a1186/page.htm"},
+        {"title": "Permanent staff", "url": "http://robot.hit.edu.cn/gdryqk/list.htm"},
+        {"title": "Research directions", "url": "http://robot.hit.edu.cn/2013w2017nkyxmqk/list.htm"}
+      ],
+      "unverified": ["รายชื่ออาจารย์และกลุ่มที่ทำหุ่นขา/humanoid ในแล็บ", "เบาะแสที่เห็นจากข่าว (ไม่ได้เปิดอ่านเอง) ว่า HIT มีงานหุ่นขาหลายกลุ่ม", "alumni", "งานล่าสุดของแล็บ"]
+    },
+    {
+      "id": "nroslab",
+      "name": "Networked RObotics and Systems Lab (NROS-Lab), HIT Shenzhen",
+      "pi": "Haoyao Chen",
+      "dept": "HIT Shenzhen (Control Science and Engineering)",
+      "url": "https://www.nrs-lab.com/",
+      "fields": ["slam", "aerial", "planning", "manipulation", "field", "control"],
+      "fit": "low",
+      "focus": "SLAM/LiDAR odometry และ state estimation, UAV planning/control และ aerial manipulation (มี whole-body MPC สำหรับ UAV), terrain-aware planning สำหรับหุ่นล้อและสายพานในงานกู้ภัย, visual servoing, grasp ไม่ใช่งานหุ่นขา",
+      "members": "อาจารย์ 1 · PhD 11 · MS 15 (ระบุชื่อ 11 + รับใหม่ 2026 อีก 4) · ผู้ช่วยวิจัย 1 · รวมประมาณ 28 คน",
+      "members_n": 28,
+      "intl": "เว็บเป็นภาษาจีนและอังกฤษปนกัน หน้ารับสมัครไม่กล่าวถึงนักศึกษาต่างชาติ",
+      "alumni": "ศิษย์เก่ากว่า 70 คนตามรายการบนหน้า People (ตัวเลขนับจากรายการด้วยเครื่องมือ อาจคลาดเคลื่อน): สาย industry ใหญ่คือ Huawei ราว 9, DJI ราว 8, ArcSoft 4, SenseTime 3 และบริษัทหุ่นขา/humanoid LimX Dynamics 2, AgiBot 1, Galbot 1; PhD ต่อ ป.โท ราว 6 คน (HKUST 2, CUHK 2, HKU 1, HIT Shenzhen 1); PhD ที่จบแล้ว 6 คน (บริษัทหุ่นยนต์ 2, Meituan 1, postdoc USTC 1 ฯลฯ)",
+      "join": "หน้า Positions มีประกาศ postdoc และรับ ป.โท/เอก แต่หน้า PhD-Master ที่อ่านเป็นของรอบ 2023 ผ่านหลักสูตร Control Science and Engineering ไม่พูดถึงนักศึกษาต่างชาติ ต้องอีเมลถามอาจารย์",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": [
+        "Screw-based Feature Constraint Model and Degeneracy Analysis for Robotic State Estimation (IJRR 2026)",
+        "Informative Planning with Attention-based Hybrid Belief RL for Aerial Multi-Target Search and Tracking (RA-L 2026)",
+        "TiFA: Terrain-informed Navigation for Articulated Tracked Robots in Rescue Missions (IJRR 2025)"
+      ],
+      "src": [
+        {"title": "Home", "url": "https://www.nrs-lab.com/"},
+        {"title": "People", "url": "https://www.nrs-lab.com/people-2/"},
+        {"title": "PhD/Master admissions (2023 intake)", "url": "https://www.nrs-lab.com/positions/phd-master/"}
+      ],
+      "unverified": ["การรับนักศึกษาต่างชาติ", "ตัวเลขศิษย์เก่ารายบริษัท (นับจากรายการ)", "ประกาศรับสมัครปีปัจจุบัน"]
+    }
+  ],
+  "funding": [
+    "Chinese Government Scholarship (CSC) ที่ HIT (Harbin): ทุนเต็ม ครอบคลุมค่าเทอมและหอพักในมหาวิทยาลัย ประกันสุขภาพ CNY 800/ปี และเงินเลี้ยงชีพ ป.โท CNY 3,000/เดือน ป.เอก CNY 3,500/เดือน (ไม่จ่ายก่อนเดินทางถึง) ระยะเรียน ป.โท 3 ปีมาตรฐาน (บางคณะ 2-2.5 ปี) ป.เอก ปกติ 4 ปี รอบเข้าปี 2027 รับสมัคร 1 พ.ย. 2026 ถึง 20 ก.พ. 2027 ขั้นตอน: ลงทะเบียน CSC (Type B, รหัสมหาวิทยาลัย 10213) แล้วอัปโหลดที่ apply.hit.edu.cn พร้อมจ่ายค่าสมัคร จากนั้นสัมภาษณ์",
+    "HIT International Students Scholarship (ทุนมหาวิทยาลัย): ยกเว้นค่าเทอมเป็นระดับ 100% / ครึ่ง / 30% / 20% หน้าเว็บไม่ระบุว่าระดับไหนใช้กับ ป.โท/เอก และไม่ระบุเงินเลี้ยงชีพ/ที่พัก รับสมัคร 1 พ.ย. 2026 ถึง 20 เม.ย. 2027 ป.โทอายุไม่เกิน 30 ป.เอกไม่เกิน 35 ต้องมีแผนการเรียน (study plan) และจดหมายแนะนำ 2 ฉบับ IELTS อย่างน้อย 6 สำหรับหลักสูตรอังกฤษ และต้องแสดงเงินฝาก CNY 30,000 ไม่ต้องมีหนังสือตอบรับจากอาจารย์ผู้ควบคุม",
+    "HIT Shenzhen (HITSZ) เป็นวิทยาเขตแยกที่มีทุนของตัวเอง ยังไม่พบหน้าทางการที่ยืนยันจำนวนเงิน"
+  ],
+  "funding_src": [
+    {"title": "HIT CSC scholarship: application period and amounts", "url": "https://studyathit.hit.edu.cn/18366/list.htm"},
+    {"title": "HIT International Students Scholarship introduction", "url": "https://studyathit.hit.edu.cn/18367/list.htm"},
+    {"title": "HIT international scholarship page (en.hit.edu.cn)", "url": "https://en.hit.edu.cn/2025/0530/c11959a238121/page.htm"}
+  ],
+  "notes": "HIT ค้นหาแล็บหุ่นขาที่ยืนยันได้ยากมาก หน้าแล็บแห่งชาติไม่มีรายชื่อกลุ่มย่อย และหน้าหลายแห่งที่ค้นเจอเข้าไม่ได้ (CAPTCHA/ไม่มีสิทธิ์) ควรหาชื่ออาจารย์จากบทความตีพิมพ์ด้านหุ่นขาจาก HIT แล้วเปิดหน้าส่วนตัวของแต่ละคนเอง; ทุน CSC กับทุน HIT เลือกได้ตามหน้าสมัครของ HIT ตรวจเงื่อนไขร่วมกับหลักสูตรที่ต้องการ (HIT Harbin กับ Shenzhen คนละวิทยาเขต)"
+}

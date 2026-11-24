@@ -1,0 +1,58 @@
+{
+  "inst": "edinburgh",
+  "directory": {"title": "Edinburgh Centre for Robotics (Heriot-Watt + University of Edinburgh)", "url": "https://edinburgh-robotics.org/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "slmc",
+      "name": "Statistical Machine Learning and Motor Control (SLMC) Group",
+      "pi": "Sethu Vijayakumar",
+      "dept": "School of Informatics (Institute of Perception, Action and Behaviour)",
+      "url": "https://informatics.ed.ac.uk/slmc",
+      "fields": ["humanoid", "legged", "planning", "control", "rl", "manipulation"],
+      "fit": "high",
+      "focus": "Synthesis of robot motion from planning through control and actuators, with emphasis on data-driven learning and adaptation for anthropomorphic robots with many DoF; platforms: ANYmal Bedi (quadruped locomotion), ANYmal Bull + Kinova arm (legged loco-manipulation), Talos and Valkyrie (humanoid), EVA, PR2, Baxter, KUKA iiwa",
+      "members": "10 currently: PI 1 · postdoc/senior researcher 1 · PhD 6 · MRes 2 (+ visitor/intern 3); alumni PhD 30 and postdoc 22",
+      "members_n": 10,
+      "intl": "The website is in English; there are international visiting researchers (e.g. University of Waterloo)",
+      "alumni": "About 47 alumni; listed destinations: universities/institutes (Oxford, King's College London, Birmingham, Max Planck, IIT, Heriot-Watt, BIGAI Beijing) and industry (Ocado, Bosch, Huawei, Microsoft Research Asia, Dyson, OTTO Motors, Honda Research Institute); some entries blank/TBC",
+      "join": "The group page has Contact / Vacancies links but does not explain the procedure; apply for the PhD in Informatics (IPAB) and name a supervisor or an advertised project before applying",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["Kawada Robotics project: next-generation humanoids for industrial packaging", "News on the group page: papers accepted at IROS 2026, CoRL 2026 and RA-L / Autonomous Robots / Journal of Field Robotics", "Talos humanoid arrives in Edinburgh (multi-contact loco-manipulation)"],
+      "src": [
+        {"title": "SLMC home", "url": "https://informatics.ed.ac.uk/slmc"},
+        {"title": "SLMC people", "url": "https://informatics.ed.ac.uk/slmc/people"},
+        {"title": "SLMC hardware", "url": "https://informatics.ed.ac.uk/slmc/lab-resources/hardware"}
+      ],
+      "unverified": ["RL topics directly for locomotion (the group page emphasises learning for optimal planning/control)", "Currently open positions"]
+    },
+    {
+      "id": "ecr",
+      "name": "Edinburgh Centre for Robotics (ECR)",
+      "pi": "",
+      "dept": "Heriot-Watt University and University of Edinburgh partnership",
+      "url": "https://edinburgh-robotics.org/",
+      "fields": ["other"],
+      "fit": "medium",
+      "focus": "A Heriot-Watt and Edinburgh partnership with 80+ investigators, focused on dependability, deployability and safe interaction between robots, people and the environment; hosts CDTs in AI/robotics (most recently the UKRI AI CDT D2AIR)",
+      "members": "80+ investigators (according to the home page)",
+      "members_n": null,
+      "intl": "The website is in English",
+      "alumni": "Not found on the web",
+      "join": "The CDT-D2AIR page could not be opened (404 / TLS error); search results say the CDT in Robotics and Autonomous Systems (RAS) takes applications through Heriot-Watt (rascdt@hw.ac.uk) and do not confirm that it admits for 2027 entry",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [{"title": "ECR home", "url": "https://edinburgh-robotics.org/"}],
+      "unverified": ["Application status of the CDT RAS/D2AIR for 2027", "List of sub-groups"]
+    }
+  ],
+  "funding": [
+    "School of Informatics: most PhD students receive full funding covering tuition and living costs (IPAB PhD page); the options are School of Informatics research scholarships, research scholarships for international students and Edinburgh Doctoral College Scholarships (no amounts stated on the page)",
+    "Informatics funding round for International and Home: 30 November 2026 23:59; a second round for Home only around early 2027",
+    "The university's estimated living cost is GBP 18,504 per year (2026-27)"
+  ],
+  "funding_src": [
+    {"title": "PhD Informatics (IPAB): Robotics, Computer Vision, Graphics", "url": "https://study.ed.ac.uk/programmes/postgraduate-research/495-informatics-ipab-robotics-computer-vision-computer-graphics"}
+  ],
+  "notes": "A supervisor or advertised project must be named in the application; applications with neither are unlikely to be considered. No legged RL group other than SLMC was confirmed on official pages in this round (search results found legged RL work by Zhibin Li, who was formerly at Edinburgh, but his current affiliation was not confirmed)"
+}

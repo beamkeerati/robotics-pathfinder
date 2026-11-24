@@ -1,0 +1,316 @@
+{
+ "inst": "kaist",
+ "directory": {
+  "title": "KAIST Robotics Program — faculty/lab directory (robots.kaist.ac.kr, 51 professors, 6 pages)",
+  "url": "https://robots.kaist.ac.kr/english/sub04"
+ },
+ "checked": "2026-11-24",
+ "labs": [
+  {
+   "id": "rai",
+   "name": "Robotics & Artificial Intelligence Lab (RaiLab)",
+   "pi": "Jemin Hwangbo",
+   "dept": "Department of Mechanical Engineering",
+   "url": "https://railab.kaist.ac.kr/",
+   "fields": [
+    "legged",
+    "rl",
+    "control",
+    "planning",
+    "manipulation"
+   ],
+   "fit": "high",
+   "focus": "An RL lab for quadruped locomotion: walking on slippery surfaces, deformable ground and rough terrain, constrained RL, loco-manipulation, mixing imitation learning with MPC, and training policies together with a state estimator. It designs all its hardware itself (actuators, legs, motor drivers). Main platforms are Raibo (quadruped) and Raicart.",
+   "members": "1 professor · 13 PhD · 10 MS · 24 people in total (counted from the Members page) · 5 named alumni",
+   "members_n": 24,
+   "intl": "The site is in English. No information on the share of international students found on the site.",
+   "alumni": "Not found on the web (the Members page lists 5 alumni with their degree history only, not where they went next)",
+   "join": "The site menu has 'Open position' but it cannot be opened (404). Apply through KAIST's Mechanical Engineering department and email the professor first.",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "A Quadruped Robot Designed to Complete a Marathon on a Single Battery Charge (Nature, 2026)",
+    "Learning Dynamic Pick-and-Place for a Legged Manipulator (RA-L, 2026)",
+    "PAKE: Learning Whole-Body Loco-Manipulation with Partial Kinematic Embeddings (RA-L, accepted 2026)"
+   ],
+   "src": [
+    {
+     "title": "Home",
+     "url": "https://railab.kaist.ac.kr/"
+    },
+    {
+     "title": "Research",
+     "url": "https://railab.kaist.ac.kr/sections/research.html"
+    },
+    {
+     "title": "Members",
+     "url": "https://railab.kaist.ac.kr/sections/members.html"
+    },
+    {
+     "title": "Publications",
+     "url": "https://railab.kaist.ac.kr/sections/publication.html"
+    },
+    {
+     "title": "KAIST Robotics directory (PI name)",
+     "url": "https://robots.kaist.ac.kr/english/sub0401/index/page/6"
+    }
+   ],
+   "unverified": [
+    "Where alumni work",
+    "Admission conditions / open positions (the Open position page cannot be opened)",
+    "Share of international students"
+   ]
+  },
+  {
+   "id": "drcd",
+   "name": "Dynamic Robot Control & Design Lab (DRCD) / Humanoid Robot Research Center",
+   "pi": "Hae-Won Park",
+   "dept": "Department of Mechanical Engineering",
+   "url": "https://www.dynamicrobot.kaist.ac.kr/",
+   "fields": [
+    "legged",
+    "humanoid",
+    "rl",
+    "control"
+   ],
+   "fit": "high",
+   "focus": "Hardware design, agile control and learning-based locomotion: a high-speed quadruped for natural terrain (KAIST HOUND), a wall-climbing robot using adhesion force (Science Robotics cover), and humanoid platforms as Director of the Humanoid Robot Research Center.",
+   "members": "1 professor · 16 PhD · 9 MS · 26 people in total (counted from the People page as visible; may be incomplete because the text is truncated)",
+   "members_n": 26,
+   "intl": "The site is in English; there is an MS student named Hamza Dahioui who may be an international student (not confirmed)",
+   "alumni": "From the People page (6 people seen): Diden Robotics 3 · Samsung Research 1 · Samsung Electronics 1 · continued PhD at RaiLab KAIST 1",
+   "join": "No application / open-position page found on the site. The professor's contact details are an image. Apply through the ME department, then contact the professor directly.",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "Wall-climbing robot with high-adhesion dynamic control (Science Robotics cover, stated on the home page)",
+    "KAIST HOUND quadruped, APT-RL gait switching (from news found)",
+    "Humanoid lower-body platform (KAIST news 2025)"
+   ],
+   "src": [
+    {
+     "title": "Home",
+     "url": "https://www.dynamicrobot.kaist.ac.kr/"
+    },
+    {
+     "title": "People",
+     "url": "https://www.dynamicrobot.kaist.ac.kr/contact"
+    },
+    {
+     "title": "KAIST Robotics directory",
+     "url": "https://robots.kaist.ac.kr/english/sub0401/index/page/3"
+    }
+   ],
+   "unverified": [
+    "Total number of members (list is truncated)",
+    "Application channel / conditions",
+    "Whether the lab is currently accepting students — check with the lab before applying",
+    "The remaining alumni"
+   ]
+  },
+  {
+   "id": "msc",
+   "name": "Mechatronics, Systems and Control Lab (MSC Lab)",
+   "pi": "Kyung-Soo Kim",
+   "dept": "Department of Mechanical Engineering",
+   "url": "https://msc.kaist.ac.kr/",
+   "fields": [
+    "legged",
+    "humanoid",
+    "control",
+    "driving"
+   ],
+   "fit": "medium",
+   "focus": "A mechatronics / control lab: PMSM motor drives, battery management systems (BMS), autonomous driving, and legged robots (quadruped/humanoid) with dynamics-based + learning-based control. Has a humanoid walking and loco-manipulation project with KIMM.",
+   "members": "Not found on the web (the Current members page shows only 1 postdoc; the student list is on a separate page)",
+   "members_n": null,
+   "intl": "Not found on the web",
+   "alumni": "209 alumni entries in total; of the 16 people seen on the first page: R.O.K.A. 4 · Samsung Electronics 2 · Hyundai Motors 2 · Samsung Research 1 · LS Electric 1 · DIDEN Robotics 1 · LG Energy Solution 1 · Clobot 1 · KAIST researcher 1 · university faculty (Hanyang ERICA, Kyonggi) 2 (counts only the first 16 people, not all)",
+   "join": "The site menu has no Contact/Join page; the lab phone number is +82-42-350-3268. Apply through the ME department, then email the professor.",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "Humanoid autonomous walking and loco-manipulation project (with KIMM)",
+    "No paper list found on the home page (there is a separate Papers page)"
+   ],
+   "src": [
+    {
+     "title": "Home",
+     "url": "http://msc.kaist.ac.kr/"
+    },
+    {
+     "title": "Current members",
+     "url": "https://msc.kaist.ac.kr/bbs/board.php?bo_table=sub1_2_a"
+    },
+    {
+     "title": "Alumni",
+     "url": "https://msc.kaist.ac.kr/bbs/board.php?bo_table=sub1_3"
+    }
+   ],
+   "unverified": [
+    "Number of current students",
+    "Names of the robots used",
+    "List of recent papers",
+    "Alumni beyond the first page",
+    "Application channel"
+   ]
+  },
+  {
+   "id": "urobot",
+   "name": "Urban Robotics Lab",
+   "pi": "Hyun Myung",
+   "dept": "School of Electrical Engineering (and adjunct at the KAIST Robotics Program)",
+   "url": "https://urobot.kaist.ac.kr/",
+   "fields": [
+    "legged",
+    "rl",
+    "slam",
+    "planning",
+    "humanoid",
+    "perception"
+   ],
+   "fit": "medium",
+   "focus": "SLAM and autonomous navigation for robots in cities (smart city) plus Physical AI; has RL locomotion work on quadrupeds (DreamWaQ, DreamWaQ++, DreamWalker/DreamSTEP) and recent work on humanoid motion tracking.",
+   "members": "1 postdoc · 29 PhD · 16 MS · 1 researcher · 47 people in total (counted from the Current page)",
+   "members_n": 47,
+   "intl": "The site is in English. No information on the share of international students found.",
+   "alumni": "About 85 alumni, but the site does not state where they work; from email domains (used as a rough indicator), 18 are outside: Seadronix 3 · Urobotics (the lab's spin-off) 3 · KETI 2 · Naver Labs 1 · KRISO 1 · Korean universities 6 · FHNW 1 · MIT 1",
+   "join": "The home page announces an undergraduate intern position for winter 2026 (1 position, Jan-Aug 2027, open to bachelor's students from any university, closes 2026-11-25 via Google Form); contact intern@urobot.kaist.ac.kr. The lab recommends interning for those interested in MS/PhD.",
+   "levels": [
+    "intern",
+    "ms",
+    "phd",
+    "postdoc"
+   ],
+   "recent": [
+    "MAPO: mixture-of-experts for humanoid motion tracking (CoRL 2026, accepted)",
+    "NeuDonatello: uncertainty-aware neural SDF learning (BMVC 2026, accepted)",
+    "DreamWaQ++ (blind -> vision-aware locomotion, KAIST EE news)"
+   ],
+   "src": [
+    {
+     "title": "Home",
+     "url": "https://urobot.kaist.ac.kr/"
+    },
+    {
+     "title": "Current members",
+     "url": "https://urobot.kaist.ac.kr/current/"
+    },
+    {
+     "title": "Alumni",
+     "url": "https://urobot.kaist.ac.kr/alumni/"
+    },
+    {
+     "title": "KAIST Robotics directory",
+     "url": "https://robots.kaist.ac.kr/english/sub0401/index/page/2"
+    }
+   ],
+   "unverified": [
+    "Where alumni actually work (email domain used as a proxy)",
+    "Share of international students",
+    "How much of the current work is still legged"
+   ]
+  },
+  {
+   "id": "imsl",
+   "name": "Intelligent Mobile Manipulation Lab / HuGe Lab (Humanoid Generalization Lab)",
+   "pi": "Beomjoon Kim",
+   "dept": "Graduate School of Kim Jaechul Artificial Intelligence",
+   "url": "https://imsquared.github.io/",
+   "fields": [
+    "humanoid",
+    "manipulation",
+    "planning",
+    "rl"
+   ],
+   "fit": "medium",
+   "focus": "Works on general-purpose humanoids for manipulation in unstructured environments, mixing task-and-motion planning, computer vision and machine learning.",
+   "members": "Not found on the web",
+   "members_n": null,
+   "intl": "Not found on the web",
+   "alumni": "Not found on the web",
+   "join": "The site has an Opportunities section but its content could not be retrieved. Email the professor and apply through the Graduate School of AI.",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "Open X-Embodiment: Robotic Learning Datasets and RT-X Models (ICRA 2024, co-author)"
+   ],
+   "src": [
+    {
+     "title": "Lab site",
+     "url": "https://imsquared.github.io/"
+    },
+    {
+     "title": "KAIST Robotics directory",
+     "url": "https://robots.kaist.ac.kr/english/sub04"
+    }
+   ],
+   "unverified": [
+    "Members",
+    "alumni",
+    "Admission conditions",
+    "Names of the robots"
+   ]
+  },
+  {
+   "id": "ctrl",
+   "name": "Control Lab (Ctrl Lab)",
+   "pi": "Dong Eui Chang",
+   "dept": "School of Electrical Engineering",
+   "url": "https://control.kaist.ac.kr/home",
+   "fields": [
+    "control",
+    "aerial",
+    "rl"
+   ],
+   "fit": "low",
+   "focus": "Geometric control theory and AI for drones/robots: drone dynamics on Lie groups, imitation learning for racing drones, adaptive dynamic programming, observers on matrix Lie groups.",
+   "members": "Not found on the web (the site names only a few students)",
+   "members_n": null,
+   "intl": "The site is in English. At least 2 students have international names (nationality not confirmed).",
+   "alumni": "Not found on the web",
+   "join": "The site says it accepts students from EE, ME, CE and mathematics; no specific open-position announcement.",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "A new bundle picture for the drone (IEEE TAC, 2023)",
+    "Robust Navigation for Racing Drones based on Imitation Learning and Modularization (ICRA 2021)"
+   ],
+   "src": [
+    {
+     "title": "Lab site",
+     "url": "https://control.kaist.ac.kr/home"
+    }
+   ],
+   "unverified": [
+    "Number of members",
+    "alumni",
+    "Work related to legged robots (none found)"
+   ]
+  }
+ ],
+ "funding": [
+  "KAIST Scholarship (international master's/PhD students in all departments except GDI-GTIP): full tuition + national health insurance + a stipend that depends on research involvement and differs by college; apply by choosing the KAIST scholarship option in the application, there is no separate application",
+  "KAIST Global Presidential Scholarship (KGPS): master's and integrated master's-PhD, full tuition + KRW 1,000,000/month for 4 regular semesters; the department nominates only highly competitive applicants",
+  "KAIST Prestige Scholarship (KPS): PhD and integrated master's-PhD, full tuition + KRW 300,000/month for 8 regular semesters (integrated master's-PhD applicants start receiving it when they enter the PhD phase)",
+  "GKS (Global Korea Scholarship): the KAIST scholarship page that could be read does not mention GKS, so KAIST's conditions are not confirmed; see the notes",
+  "Lab salary (RA stipend): no figure found on the lab pages read; the KAIST page says the stipend depends on involvement in research"
+ ],
+ "funding_src": [
+  {
+   "title": "KAIST Scholarship (international graduate)",
+   "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship"
+  }
+ ],
+ "notes": "International applicants choose the KAIST Scholarship in the application, then the department nominates for KGPS/KPS, so contact the professor in advance. Important: hubolab.kaist.ac.kr (Hubo Lab of Prof. Jun-Ho Oh, who is Professor Emeritus) cannot be opened, so it is not included in labs; other labs with legged/RL work may exist in the School of Computing and the Graduate School of AI but were not fully checked."
+}

@@ -1,0 +1,116 @@
+{
+  "inst": "cambridge",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "PhD in Engineering (Department of Engineering; Information Engineering Division: Control Group, Machine Intelligence Lab, BIRL) และ PhD ใน Computer Science and Technology (Prorok Lab) สอนภาษาอังกฤษ 3–4 ปี full-time; วิทยานิพนธ์ 60,000 คำ, รายงานปีแรก 15,000 คำ",
+      "language": ["IELTS Academic 7.0 overall; Listening 7.0, Writing 7.0, Speaking 7.0, Reading 6.5 (หน้าคอร์ส PhD Engineering)", "ยังรับ TOEFL iBT, C1 Advanced, C2 Proficiency (ค่าเทียบอยู่ในหน้าคอร์ส ไม่ได้ดึงมา)", "ผลสอบต้องไม่เก่ากว่า 2 ปีก่อนเริ่มคอร์ส; รวมคะแนนต่างใบไม่ได้", "ส่งใบรับรองหลังได้ offer ก็ได้ (ตามหน้า English language)"],
+      "academic": ["ต้องการ 2:1 (UK) หรือเทียบเท่า; ไม่บังคับ master's (หน้าคอร์สระบุ 'a Master's isn't required') และคนที่เรียน taught master's ที่ Cambridge ต้องได้ ≥70%", "ผู้สมัครส่วนใหญ่มีพื้นฐานวิศวกรรม วิทย์ธรรมชาติ CS หรือคณิต"],
+      "special": ["ต้องระบุ supervisor ชาว Cambridge อย่างน้อย 1 คน — 'applications which do not list a Cambridge supervisor will not be considered'; แนะนำอีเมลก่อน (ไม่ตอบก็ยังสมัครได้)", "ควรเตรียม project proposal; ใบสมัครให้อัปโหลด research proposal เป็นทางเลือก", "ATAS: ต้องมีเฉพาะเมื่อได้ offer และห้ามสมัครก่อนได้ offer; offer letter จะมีรหัส CAH3 (หน้าคอร์ส PhD Engineering)", "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์", "ต้องมีเงินทุนครบก่อนเริ่มเรียน (self-funded ต้องเซ็น declaration)"],
+      "docs": ["ผู้รับรองทางวิชาการ 2 คน (ใบสมัครไม่สมบูรณ์จนกว่า references จะส่ง)", "transcript ทุกระดับปริญญา", "CV", "เหตุผลการสมัคร ไม่เกิน 2,500 ตัวอักษร", "ผลภาษา (ถ้าต้องใช้และมีแล้ว)", "Gates Cambridge: personal reference และ statement เพิ่ม"],
+      "deadlines": [
+        {"label": "เข้าเรียน Michaelmas ต.ค. 2027 (PhD Engineering)", "date": "2027-05-13", "note": "สมัครเปิด 9 ก.ย. 2026"},
+        {"label": "เข้าเรียน Lent ม.ค. 2028 (PhD Engineering)", "date": "2027-07-29", "note": "คอร์สอาจปิดก่อนกำหนด"},
+        {"label": "Gates Cambridge รอบ 2 (ไม่ใช่ US) และ Cambridge Trust – 2027/28", "date": "2026-12-08", "note": "ตาม Division F; Gates ระบุว่าปิดตามคอร์ส 8 ธ.ค. 2026 หรือ 6 ม.ค. 2027; หน้าคอร์ส PhD Engineering ติดป้ายวันที่ 8 ธ.ค. กับ 14 ต.ค. สลับกัน ตรวจกับ department"},
+        {"label": "Gates Cambridge รอบ US เท่านั้น (อ้างอิง)", "date": "2026-10-14", "note": "ไม่เกี่ยวกับผู้สมัครไทย"}
+      ],
+      "fees": "ไม่พบตัวเลขค่าเล่าเรียน Overseas จากหน้าทางการ (ช่อง Fees ในหน้าคอร์สขึ้น 'Loading'); ผู้สมัครไทยเป็นสถานะ Overseas; ต้องจ่าย University Composition Fee อย่างน้อย 9 เทอม (3 ปี) ผ่าน College + ค่าครองชีพ. ไม่พบค่าสมัคร",
+      "how": "หา supervisor ในภาควิชา (รายชื่อ ~32 คนที่รับนักศึกษาปี 2027-28 ใน Division F) และอีเมลก่อน → สมัครผ่าน Applicant Portal (รหัสคอร์ส EGEGPDPEG) พร้อมระบุว่าขอทุน (Gates/Cambridge Trust) ก่อนกำหนดทุน → พิจารณาแบบ rolling ล่าช้าช่วง ธ.ค.–ก.พ. → ได้ offer แล้วค่อยขอ ATAS.",
+      "src": [
+        {"title": "PhD in Engineering – Requirements (Course directory)", "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegpdpeg/requirements"},
+        {"title": "PhD in Engineering – deadlines/overview", "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegpdpeg"},
+        {"title": "Dept of Engineering – applying for research courses", "url": "https://www.eng.cam.ac.uk/postgraduates/applying-postgraduate-study/applying-research-courses"},
+        {"title": "Division F graduate studies", "url": "https://divf.eng.cam.ac.uk/graduate-studies/"},
+        {"title": "Tuition fees", "url": "https://www.postgraduate.study.cam.ac.uk/finance/fees"}
+      ]
+    },
+    "ms": {
+      "programmes": "MPhil in Engineering (research MPhil, 1 ปี, ต้องมี supervisor) และ MPhil in Machine Learning and Machine Intelligence (MLMI, Division F) กับ MPhil Advanced Computer Science (Prorok สอน 'Computing for Collective Intelligence') — ภาษาอังกฤษ; ไม่ได้อ่านหน้า MLMI/ACS ละเอียด",
+      "language": ["ระดับเดียวกับ PhD Engineering คือ IELTS 7.0 (L/W/S 7.0, R 6.5) สำหรับ PhD; ของ MPhil ไม่ได้ยืนยัน"],
+      "academic": ["ไม่ได้อ่านเกณฑ์ MPhil Engineering"],
+      "special": ["หน้าทางการระบุว่า 'unlikely to be accepted unless provisionally found a supervisor' เพราะ supervisor หลายคนไม่รับ MPhil"],
+      "docs": ["ชุดเดียวกับ PhD: referee 2 คน, transcript, CV, เหตุผลสมัคร ≤2,500 ตัวอักษร"],
+      "deadlines": [{"label": "MPhil Engineering เข้า ต.ค. 2027", "date": "2027-05-13", "note": "วันเดียวกับ PhD; deadline ทุน 2027/28 ดูแถว PhD"}],
+      "fees": "ไม่พบตัวเลขจากหน้าทางการ",
+      "how": "ติดต่อ supervisor ก่อน → สมัครผ่าน Applicant Portal (EGEGMPMEG)",
+      "src": [{"title": "Dept of Engineering – applying for research courses", "url": "https://www.eng.cam.ac.uk/postgraduates/applying-postgraduate-study/applying-research-courses"}, {"title": "MPhil Engineering – course directory", "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpmeg"}]
+    },
+    "intern": {
+      "programmes": "BIRL (Iida) รับ 'research projects' สำหรับ undergraduate/postgraduate และ academic visitors ตามหน้า contact; ไม่พบโปรแกรมฝึกงานวิจัยฤดูร้อนของภาควิศวกรรมสำหรับต่างชาติ",
+      "language": ["ไม่ระบุ"],
+      "academic": ["ไม่ระบุ"],
+      "special": ["ไม่มีขั้นตอนทางการ ให้อีเมล fi224@cam.ac.uk / birl-admin@eng.cam.ac.uk พร้อมระบุความสนใจ สถาบันต้นสังกัด และช่วงเวลา"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูล",
+      "how": "อีเมลแล็บโดยตรง; ผู้มาเยี่ยมต้องรายงานตัวที่ Baker Building ก่อนเข้า Inglis building",
+      "src": [{"title": "BIRL contact", "url": "https://birlab.org/contact"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Gates Cambridge Scholarship",
+      "levels": ["phd"],
+      "amount": "ไม่ได้อ่านจำนวนเงิน",
+      "covers": "ไม่ได้อ่านรายละเอียดในหน้าที่โหลดได้",
+      "eligibility": "ผู้ถือสัญชาตินอก UK; สมัคร PhD เต็มเวลา (หรือ part-time ใน pilot), MLitt, หรือคอร์สหนึ่งปีบางอย่าง; นักศึกษา Cambridge ปัจจุบันสมัครคอร์สใหม่ได้",
+      "special": "ต้องสมัครคอร์สและกรอกส่วนทุนในใบสมัครเดียวกัน; ต้องส่ง personal reference/statement เพิ่ม; ผลประกาศ 8 มี.ค. 2027, panel 22–23 มี.ค. 2027 (รอบ 2)",
+      "deadline": "2026-12-08",
+      "deadline_note": "รอบ 2 (ไม่ใช่ US) สำหรับเข้าเรียน 2027/28: มักเป็น 8 ธ.ค. 2026 หรือ 6 ม.ค. 2027 ตามคอร์ส (PhD Engineering = 8 ธ.ค. ตาม Division F)",
+      "url": "http://www.gatescambridge.org/apply/timeline/"
+    },
+    {
+      "name": "Cambridge Trust scholarships (รวมทุนพาร์ทเนอร์)",
+      "levels": ["ms", "phd"],
+      "amount": "ไม่ได้อ่านรายการ (หน้า find-a-scholarship ใช้ JavaScript โหลดไม่ได้)",
+      "covers": "full-cost และ part-cost scholarships",
+      "eligibility": "เปิดทั้ง Home และ Overseas fee-paying; ต้องมี conditional offer; พิจารณาความเป็นเลิศและความจำเป็นทางการเงิน (บางทุนเป็น merit-only); ห้ามได้ทุนสำหรับปริญญาระดับเดียวกันหรือต่ำกว่าที่มีแล้ว; มีตัวกรอง Thailand ในระบบ",
+      "special": "'Funding is highly competitive'; ผลประกาศ ก.พ.–ก.ค.; ไม่ได้ข่าวภายในสิ้น ก.ค. = ไม่สำเร็จ",
+      "deadline": "2026-12-08",
+      "deadline_note": "ตามกำหนด funding ของคอร์ส (Division F ระบุ Gates International and Cambridge Trusts 8 ธ.ค. 2026); ตรวจที่หน้าคอร์ส",
+      "url": "https://www.cambridgetrust.org/postgraduate-applicants/"
+    },
+    {
+      "name": "EPSRC Doctoral Landscape Awards / DTP (Engineering)",
+      "levels": ["phd"],
+      "amount": "UKRI minimum stipend (ไม่ระบุตัวเลข) + home fees + training contribution",
+      "covers": "3.5 ปี",
+      "eligibility": "ส่วนใหญ่ Home; ต่างชาติจำนวนจำกัดและบางรอบไม่ครอบคลุมค่าเล่าเรียนเต็ม แต่หน้าทุนระบุว่ามี bursary ชดเชยส่วนต่าง Home–Overseas ให้ผู้ได้รับสิทธิ; รับสูงสุด ~10 คนต่อปี",
+      "special": "ประกาศเป็นรายทุนตลอดปี (ส่วนมาก ต.ค.–มี.ค.); ผู้สมัครก่อนต้น เม.ย. 2027 อาจถูกพิจารณา",
+      "deadline": "",
+      "deadline_note": "กำหนดรายทุน",
+      "url": "https://www.eng.cam.ac.uk/postgraduates/funding-opportunities-applicants"
+    },
+    {
+      "name": "EPSRC CDTs (ที่ Cambridge)",
+      "levels": ["phd"],
+      "amount": "ตามกฎ EPSRC",
+      "covers": "4 ปี (MRes + PhD)",
+      "eligibility": "ที่นั่งสำหรับต่างชาติน้อยมากและอาจไม่ครอบคลุมค่าเล่าเรียนเต็ม; ไม่มี CDT หุ่นยนต์ในรายการของภาควิศวกรรม",
+      "special": "ผู้สมัครถูกพิจารณาอัตโนมัติ",
+      "deadline": "",
+      "deadline_note": "ไม่ระบุ",
+      "url": "https://www.eng.cam.ac.uk/postgraduates/postgraduate-courses/centres-doctoral-training-cdts"
+    },
+    {
+      "name": "WD Armstrong Studentship",
+      "levels": ["phd"],
+      "amount": "ไม่ระบุ",
+      "covers": "3 ปี",
+      "eligibility": "มักเปิด home, EU และ overseas",
+      "special": "ติดต่อ supervisor ก่อน แล้วสมัคร PhD ผ่าน Applicant Portal",
+      "deadline": "",
+      "deadline_note": "ไม่ระบุ",
+      "url": "https://www.eng.cam.ac.uk/postgraduates/funding-opportunities-applicants"
+    }
+  ],
+  "unverified": [
+    "ค่าเล่าเรียน Overseas ของ PhD Engineering และค่า College (ช่อง Fees โหลดไม่ขึ้น)",
+    "จำนวนเงิน/ความครอบคลุมของ Gates Cambridge และรายการทุน Cambridge Trust ที่เปิดสำหรับไทย",
+    "ค่าสมัคร",
+    "เกณฑ์ MPhil Engineering/MLMI/ACS, postdoc, job",
+    "โปรแกรมฝึกงานวิจัยฤดูร้อนสำหรับต่างชาติ: ไม่พบ",
+    "หน้าคอร์ส PhD Engineering ติดป้ายวันที่ funding ไม่สอดคล้องกับ Gates/Division F (14 ต.ค. vs 8 ธ.ค.) จึงควรยืนยันกับ department",
+    "ปี 2027 สำหรับ ATAS: เป็นข้อความจากหน้าคอร์ส PhD Engineering เท่านั้น"
+  ]
+}

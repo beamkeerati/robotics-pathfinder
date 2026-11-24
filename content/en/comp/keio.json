@@ -1,0 +1,42 @@
+{
+  "inst": "keio",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ms",
+      "what": "Keio 'Design the Future' Award (master's/doctoral, all schools): number of recipients",
+      "value": "'A small number of students will be selected' — no number given; the graduate scholarship page says 'a few recipients'",
+      "year": "2027",
+      "official": true,
+      "note": "The number of applicants was not found",
+      "src": {
+        "title": "Keio — Design the Future Award application guidelines (2027 academic year)",
+        "url": "https://www.ic.keio.ac.jp/en/life/scholarship/dfaward.html"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "Keio's post-enrollment scholarships that state recipient numbers: Graduate School Scholarship / Yamaoka Kenichi / Goldman Sachs / Degree Completion",
+      "value": "Graduate School Scholarship ~60 · Yamaoka Kenichi ~40 (incl. undergraduates) · Goldman Sachs ~10 (incl. undergraduates) · Degree Completion ~100 (incl. Japanese and undergraduate students)",
+      "year": "2026",
+      "official": true,
+      "note": "Annual recipients across the whole university, not only Science and Technology, and not an acceptance rate",
+      "src": {
+        "title": "Keio — scholarships for graduate students",
+        "url": "https://www.keio.ac.jp/en/admissions/scholarship/grad/"
+      }
+    }
+  ],
+  "signals": [
+    "The IGP guide says applicants who do not contact an advisor and obtain permission first are less likely to be accepted and may be rejected — the advisor is the first filter",
+    "The IGP master's requires the GRE General Test; the doctoral route does not (per the document list)",
+    "The Design the Future Award needs nomination by the graduate school and a final interview by a committee",
+    "Keio's MEXT University Recommendation has closed from AY2027, leaving the Embassy route and Keio's own awards"
+  ],
+  "read": "(An assessment, not a fact.) No applicant/admission statistics were found for Keio, so the difficulty cannot be rated numerically; the deciding factors look like getting an advisor and funding (Design the Future or MEXT), and a direct legged-robot lab has not appeared (the Murata Lab is robot learning)",
+  "unverified": [
+    "Applicant/admitted counts for the Graduate School of Science and Technology IGP master's/doctoral",
+    "Applicant and recipient counts for the Design the Future Award and ADB-JSP",
+    "A figure of 235 Design the Future recipients appeared in search results but the source page was not opened, so it is not used"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "inst": "edinburgh",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "ทุน UKRI ต่อ CDT ของ School of Informatics ต่อปี (ต่อ 1 CDT)",
+      "value": "สูงสุด 10 ทุนต่อปีต่อ CDT; ทุน UKRI สำหรับนักศึกษา overseas 'strictly limited'",
+      "year": "2026",
+      "official": true,
+      "note": "เป็นจำนวนทุนสูงสุด ไม่มีจำนวนผู้สมัคร",
+      "src": {
+        "title": "Informatics UKRI and School funding (Edinburgh Student Funding)",
+        "url": "https://registryservices.ed.ac.uk/student-funding/postgraduate/uk-eu/science-engineering/informatics/ukridoc"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "CDT Robotics & Autonomous Systems (Edinburgh–Heriot-Watt) ทุนสำหรับผู้สมัครนอก EU ตามเอกสารถามตอบเก่า",
+      "value": "ทุนที่ครอบคลุมค่าเล่าเรียน overseas: James Watt Scholarship ของ HWU 1 ทุนต่อปี มิฉะนั้นต้องหาทุนเอง ('Funding is significantly more competitive')",
+      "year": "2015",
+      "official": true,
+      "note": "เอกสารสร้างปี 2015 อาจล้าสมัย และ CDT-RAS ปิดรับแล้ว ใช้เป็นภาพรวมเท่านั้น",
+      "src": {
+        "title": "CDT-RAS Admission FAQs (Edinburgh Centre for Robotics)",
+        "url": "https://www.edinburgh-robotics.org/sites/default/files/Admission%20FAQs.pdf"
+      }
+    }
+  ],
+  "signals": [
+    "CDT-RAS รับรุ่น 2019–2023 และปิดรับแล้ว (edinburgh-robotics.org/node/1); ตัวต่อคือ CDT-D2AIR",
+    "การสมัคร RAS CDT ดูแลโดย Heriot-Watt (หน้า funding ของ Edinburgh)"
+  ],
+  "read": "ทุน PhD สำหรับนักศึกษาต่างชาติสายหุ่นยนต์ที่ Edinburgh มีน้อยมาก ประเมินว่าต้องพึ่งทุนจากภายนอกหรือทุนโครงการของอาจารย์",
+  "unverified": [
+    "จำนวนผู้สมัครต่อปีของ Informatics PhD / CDT-D2AIR",
+    "จำนวนผู้ได้ทุน Edinburgh Global Research Scholarship ต่อผู้สมัคร"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "inst": "ritsumeikan",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ms",
+      "what": "GSSE master's, major Advanced Mechanical Engineering and Robotics, September 2026 entry: Regular Admissions (English-based)",
+      "value": "16 applicants · 15 passed · 12 enrolled",
+      "year": "2026",
+      "official": true,
+      "note": "Read from a PDF table with columns In-University Advancement / Regular / Adult Learners / International Student per major (International = scholarship-supported applicants such as MEXT, per the footnote). The table layout may be misread",
+      "src": {
+        "title": "Ritsumeikan admission results: Master's, September 2026",
+        "url": "https://www.ritsumei.ac.jp/file.jsp?id=633334"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "GSSE master's, major Advanced Mechanical Engineering and Robotics, September 2026 entry: International Student Admissions (scholarship-supported applicants such as MEXT)",
+      "value": "3 applicants · 3 passed · 2 enrolled",
+      "year": "2026",
+      "official": true,
+      "note": "Read from a PDF table with columns In-University Advancement / Regular / Adult Learners / International Student per major (International = scholarship-supported applicants such as MEXT, per the footnote). The table layout may be misread",
+      "src": {
+        "title": "Ritsumeikan admission results: Master's, September 2026",
+        "url": "https://www.ritsumei.ac.jp/file.jsp?id=633334"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "GSSE doctoral, major Advanced Mechanical Engineering and Robotics, September 2026 entry: Regular Admissions (English-based)",
+      "value": "3 applicants · 3 passed · 2 enrolled",
+      "year": "2026",
+      "official": true,
+      "note": "Read from a PDF table with columns In-University Advancement / Regular / Adult Learners / International Student per major (International = scholarship-supported applicants such as MEXT, per the footnote). The table layout may be misread",
+      "src": {
+        "title": "Ritsumeikan admission results: Doctoral, September 2026",
+        "url": "https://www.ritsumei.ac.jp/file.jsp?id=633324"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "GSSE doctoral, major Advanced Mechanical Engineering and Robotics, September 2026 entry: International Student Admissions (scholarship-supported applicants)",
+      "value": "2 applicants · 2 passed · 2 enrolled",
+      "year": "2026",
+      "official": true,
+      "note": "Read from a PDF table with columns In-University Advancement / Regular / Adult Learners / International Student per major (International = scholarship-supported applicants such as MEXT, per the footnote). The table layout may be misread",
+      "src": {
+        "title": "Ritsumeikan admission results: Doctoral, September 2026",
+        "url": "https://www.ritsumei.ac.jp/file.jsp?id=633324"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "MEXT (University Recommendation) at GSSE, September 2026 round: intake per major and overall limit",
+      "value": "'A few' per major at both master's and doctoral level (enrollment limit across all application methods: master's 525, doctoral 40; this is not the MEXT quota)",
+      "year": "2025",
+      "official": true,
+      "note": "Number of MEXT applicants is not published; passers are capped by MEXT's allocation",
+      "src": {
+        "title": "Ritsumeikan MEXT University Recommendation guidelines, September 2026 enrollment (GSSE)",
+        "url": "https://en.ritsumei.ac.jp/admissions/file/RU_SciEngn_MEXTUniRecAppGuidelines.pdf"
+      }
+    },
+    {
+      "level": "postdoc",
+      "what": "JSPS Postdoctoral Fellowships for Research in Japan (Standard): fellowships per round, FY2027 (usable at Ritsumeikan with a host)",
+      "value": "120 fellowships per round × 2 rounds; applicant numbers not given on this page",
+      "year": "2026",
+      "official": true,
+      "note": "Counts all countries and all institutions in Japan",
+      "src": {
+        "title": "JSPS Standard Program application schedule (FY2027)",
+        "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/appliguidelines.html"
+      }
+    }
+  ],
+  "signals": [
+    "A professor's agreement (signature on the Research Plan) is required before applying by any route; no professor, no application",
+    "Ritsumeikan's MEXT guidelines say first-round passers who do not get MEXT are not allowed to enrol, and passers are capped by MEXT's small allocation",
+    "Thailand is on the MEXT priority-country list in Ritsumeikan's guidelines (Southeast Asia)",
+    "GSSE's English thresholds are low (IELTS 5.5) with no published GPA rule, and the 2026 figures show a high pass rate in the Regular group of the robotics major"
+  ],
+  "read": "Assessment: at Ritsumeikan the main hurdle is not scores or pass rates (in 2026, three Regular doctoral applicants all passed) but finding a professor who accepts you and funding to go with it. The samples are too small for percentages, and MEXT is the much more competitive gate ('a few' seats)",
+  "unverified": [
+    "Number of applicants for the MEXT route specifically",
+    "Lab-level statistics (Humanoid Systems Lab etc.); not published",
+    "Statistics for years other than September 2026"
+  ]
+}

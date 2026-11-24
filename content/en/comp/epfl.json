@@ -1,0 +1,65 @@
+{
+ "inst": "epfl",
+ "checked": "2026-11-24",
+ "items": [
+  {
+   "level": "phd",
+   "what": "EDIC (Computer and Communication Sciences): PhD starters per year and IC school fellowships",
+   "value": "55 IC fellowships for the 2027 intake · about 50 starters per year in total (fellowship and direct hire) · number of applicants not published",
+   "year": "2027",
+   "official": true,
+   "note": "First round closes 1 Dec; the EDIC page says selection is very competitive",
+   "src": {
+    "title": "EDIC Application (EPFL)",
+    "url": "https://epfl.ch/education/phd/edic-computer-and-communication-sciences/?p=10"
+   }
+  },
+  {
+   "level": "phd",
+   "what": "ELLIS PhD Program (EPFL is a member), whole programme",
+   "value": "2,111 complete applications · 121 accepted, about 5.7%",
+   "year": "2025/26",
+   "official": true,
+   "note": "Percentage calculated from figures published by ELLIS",
+   "src": {
+    "title": "ELLIS: Welcoming the 2025/2026 ELLIS PhD Program Cohort",
+    "url": "https://ellis.eu/news/welcoming-the-20252026-ellis-phd-program-cohort-following-record-application-growth"
+   }
+  },
+  {
+   "level": "intern",
+   "what": "EPFL E3 (Excellence in Engineering Program): number admitted",
+   "value": "27 students from 16 countries admitted in the 2026 cohort (number of applicants not published)",
+   "year": "2026",
+   "official": true,
+   "note": "Applications for the 2027 intake closed 1 Nov 2026; it is a programme for bachelor's students",
+   "src": {
+    "title": "Apply to the E3 EPFL Excellence in Engineering Program",
+    "url": "https://actu.epfl.ch/news/apply-to-the-e3-epfl-excellence-in-engineering-p-6"
+   }
+  },
+  {
+   "level": "ms",
+   "what": "EPFL Master Excellence Fellowships: value and number",
+   "value": "CHF 10,000 per semester per fellowship; the official page only says limited number and gives no number of fellowships or applicants",
+   "year": "2026",
+   "official": true,
+   "note": "A search result from a LinkedIn post by an EPFL staff member claims 33 Master's fellowships were awarded in 2026; not opened and unconfirmed",
+   "src": {
+    "title": "EPFL Master excellence fellowships",
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships"
+   }
+  }
+ ],
+ "signals": [
+  "Search results (full page not opened) state that EPFL treats master's admission as selective, considering the relevance of the bachelor's degree and motivation",
+  "EDIC: admission must go through a committee, and requires an IC fellowship or a lab's confirmation of direct hire (per the EDIC page)"
+ ],
+ "read": "Assessed as: EDIC takes about 50 students per year from around the world, which is a narrow door; apply alongside ELLIS and contact robotics labs in advance; there is no official rate to compare for master's and internships",
+ "unverified": [
+  "EPFL master's acceptance rate (overall/international/Robotics): no official figure found",
+  "Number of applicants and acceptance rate for EDIC / EDRS",
+  "Acceptance rate for Summer@EPFL and ERIP (the ERIP page gives no figures)",
+  "Confirmed number of applicants and number of Excellence Fellowships"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "inst": "ens",
+ "checked": "2026-11-24",
+ "city": "Paris",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  }
+ },
+ "official_total": "Campus France: average student budget about EUR 1,000 per month in Paris and 800 elsewhere (year not stated); another Campus France page says EUR 600–800 for food, transport and accommodation",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "contrat doctoral (doctoral employment contract) minimum 2,300 EUR brut (gross) per month from 2026-01-01 = 27,600 EUR gross per year; teaching work adds a monthly amount. The etudiant.gouv.fr page gives no net figure or contribution deductions"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "Campus France - How much does it cost to live in France",
+   "url": "https://inde.campusfrance.org/faq/how-much-does-it-cost-to-live-in-france"
+  },
+  {
+   "title": "Campus France - What is the cost of life in France",
+   "url": "https://www.campusfrance.org/en/faq/what-is-the-cost-of-life-in-france"
+  },
+  {
+   "title": "etudiant.gouv.fr - Le contrat doctoral",
+   "url": "https://www.etudiant.gouv.fr/fr/contrats-doctoraux-financement-doctoral-523"
+  }
+ ],
+ "unverified": [
+  "No breakdown by category (rent/food/transport) for Paris found on official pages, so these are null",
+  "ENS-PSL has no cost-of-living page that could be opened",
+  "Net salary of the doctoral contract: no official page found (search results only found old figures)"
+ ]
+}

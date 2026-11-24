@@ -1,0 +1,62 @@
+{
+  "inst": "sii",
+  "checked": "2026-11-24",
+  "city": "Shanghai",
+  "currency": "CNY",
+  "monthly": {
+    "rent": {
+      "low": 1320,
+      "high": 2520,
+      "note": "low = Tao Li Yuan dorm (Xuhui) double room CNY 6,600/semester ÷5 months (assumes 5 months/semester; 2020 approved fee table); high = Minhang single room with private bathroom 12,600/semester ÷5; electricity is charged separately"
+    },
+    "food": {
+      "low": 800,
+      "high": 900,
+      "note": "SJTU SEIEE page from 2014 (old): total food 600-700 (Minhang), 800-900 CNY/month (Xuhui); canteen 5-8 CNY/meal; should be adjusted up for inflation"
+    },
+    "transport": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "insurance": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "other": {
+      "low": null,
+      "high": null,
+      "note": ""
+    }
+  },
+  "official_total": "SJTU SEIEE (2014 page) estimates living costs excluding accommodation at CNY 1,000-1,200/month (Minhang) and 1,200-1,400 (Xuhui) (SJTU figures are used because it is the same city; no SII-specific information found)",
+  "official": false,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "No official page found on tax for the relevant scholarship/salary"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "SJTU - On-campus Accommodation and Booking Instructions",
+      "url": "https://en.sjtu.edu.cn/study-sjtu/current/services/72"
+    },
+    {
+      "title": "SJTU SEIEE - Living Expense (2014-07-14)",
+      "url": "https://kyb.seiee.sjtu.edu.cn/english/info/8374.htm"
+    }
+  ],
+  "unverified": [
+    "No SJTU cost-of-living page newer than 2014 found (dorm fees are from a 2020 table)",
+    "No official monthly transport/phone/insurance figures found",
+    "Off-campus rent in 2014: CNY 2,000-4,000 (Minhang), 3,500-4,500 (Xuhui), very outdated",
+    "No accommodation/living-cost page found for Shanghai Innovation Institute"
+  ]
+}

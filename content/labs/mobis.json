@@ -1,0 +1,71 @@
+{
+  "inst": "mobis",
+  "directory": {
+    "title": "Hyundai Mobis recruiting site (careers.mobis.com) - jobs list, 사업부소개 and people pages",
+    "url": "https://careers.mobis.com/jobs"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "robotics-dev",
+      "name": "로보틱스개발팀 (Robotics Development Team) / 로보틱스사업실 (Robotics Business Division)",
+      "pi": "",
+      "dept": "Hyundai Mobis R&D",
+      "url": "https://careers.mobis.com/people",
+      "fields": [
+        "humanoid",
+        "control",
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "เว็บ careers.mobis.com มีโปรไฟล์วิศวกร 로보틱스개발팀 (หัวข้อ '휴머노이드 액추에이터를 설계하는 방식' โดย 김두영 책임연구원) และมีหน่วย 로보틱스사업실 ที่หน้า /jobs อธิบายว่าวางแผนและกำกับกลยุทธ์ธุรกิจหุ่นยนต์ และรับผิดชอบชิ้นส่วนหลักของหุ่นยนต์ เช่น actuator ตั้งแต่พัฒนาถึงขาย; Mobis ประกาศที่ CES 2026 (7 ม.ค. 2026) ว่าจะผลิต actuator ให้ Atlas รุ่นใหม่ของ Boston Dynamics เมื่อเข้าสู่การผลิตจำนวนมาก (ลูกค้าหุ่นยนต์รายแรกของ Mobis) ส่วน ณ 2026-11-24 ไม่มีประกาศเปิดรับตำแหน่งของหน่วยหุ่นยนต์ในรายการ",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "หน้า Guide ไม่ระบุเรื่องผู้สมัครต่างชาติ; ระบุเพียงว่าผู้จบจากมหาวิทยาลัยในประเทศที่ใช้ภาษาอังกฤษในต่างประเทศ และผู้ถือ PhD ได้รับยกเว้นผลสอบภาษา และรอบสัมภาษณ์ที่ 2 มีสัมภาษณ์ภาษาอังกฤษ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "สมัครผ่าน careers.mobis.com (ระบบ mobis.recruiter.co.kr) ประเภท 신입-관리직/연구직, 경력-관리직/연구직, 현장직, 인턴, 장학생, 계약직; ผู้ถือ PhD ต้องสมัครสาย 경력 (ประกาศระบุ); ป.โท สายวิศวกรรมนับเป็นประสบการณ์ 2 ปีในสาย 신입; ณ 2026-11-24 มีประกาศเปิดเพียง 3 ตำแหน่ง ไม่มีตำแหน่งหุ่นยนต์/actuator/humanoid/motion planning",
+      "levels": [
+        "job"
+      ],
+      "recent": [
+        "Profile: 휴머노이드 액추에이터를 설계하는 방식 (김두영 책임연구원, 로보틱스개발팀)",
+        "Profile: 끝까지 물고 늘어지는 설계 (오호균 연구원, 로보틱스개발팀)",
+        "Profile: 가능성의 경계를 현실로 확장하는 일 (김단우 책임연구원, 로보틱스개발팀)"
+      ],
+      "src": [
+        {
+          "title": "Hyundai Mobis careers - Jobs (รายการประกาศ 3 ตำแหน่ง + คำอธิบาย 로보틱스사업실)",
+          "url": "https://careers.mobis.com/jobs"
+        },
+        {
+          "title": "Hyundai Mobis careers - People (직무소개)",
+          "url": "https://careers.mobis.com/people"
+        },
+        {
+          "title": "Hyundai Mobis careers - Guide",
+          "url": "https://careers.mobis.com/guide"
+        },
+        {
+          "title": "Hyundai Mobis press release via PR Newswire (Mobis x Boston Dynamics, 2026-01-08, ภาษาเยอรมัน)",
+          "url": "https://www.prnewswire.com/de/news-releases/hyundai-mobis-bildet-strategisches-kooperationsrahmenwerk-mit-boston-dynamics-302656063.html"
+        }
+      ],
+      "unverified": [
+        "เนื้อหาโปรไฟล์ 3 คนของ 로보틱스개발팀 ไม่ได้เปิดอ่าน (ลิงก์เป็น JavaScript)",
+        "ไม่พบสถานที่ตั้งของ 로보틱스개발팀/로보틱스사업실 (หน้า /jobs มีสถานที่ทำงาน 의왕연구소, 마북연구소, 강남연구소, 역삼본사 ฯลฯ แต่ไม่ผูกกับหน่วยนี้); ที่อยู่ถนนไม่ได้ระบุในหน้าที่อ่าน",
+        "ไม่ได้เปิดสวิตช์ '종료된 공고 포함' (ประกาศที่ปิดแล้ว) ของหน้า /jobs",
+        "Instagram @hyundaimobis_recruit: เปิดอ่านได้เฉพาะโปรไฟล์"
+      ]
+    }
+  ],
+  "funding": [
+    "ไม่พบทุนการศึกษาของ Hyundai Mobis สำหรับนักศึกษาต่างชาติในหน้าที่อ่านได้ (หน้า careers กล่าวถึงประเภท 연구장학생 โดยไม่มีรายละเอียด)"
+  ],
+  "funding_src": [
+    {
+      "title": "Hyundai Mobis careers - Guide",
+      "url": "https://careers.mobis.com/guide"
+    }
+  ],
+  "notes": "คำตอบ: ณ 2026-11-24 หน้า careers.mobis.com/jobs แสดง 3 ประกาศที่เปิดอยู่ (ตัวเลขบนหน้า) ไม่มีประกาศหุ่นยนต์/actuator/humanoid/motion planning ที่ตรงสาย; ที่ใกล้เคียงที่สุดคือ (1) [품질담당] AV 품질분석 신입 (วิเคราะห์ความเสียหายของชิ้นส่วนไฟฟ้า autonomous driving/ADAS ภายหลังขาย ปิด 2026-12-01 https://careers.mobis.com/jobs-view?seq=4216), (2) [생산개발담당] 생산기술_제어 경력 (PLC/ระบบควบคุมสายการผลิตอัตโนมัติ ไม่ใช่หุ่นยนต์ ต้องมีประสบการณ์ 6 ปี หรือ 4 ปีถ้า ป.โท ปิด 2026-12-07 https://careers.mobis.com/jobs-view?seq=4218) และ (3) [품질담당] 조향현가 신차품질 신입 (MDPS/steering ปิด 2026-12-01 seq=4215) ทั้งสามที่ 의왕연구소 (Uiwang) ประกาศเป็นภาษาเกาหลี; ทุกตำแหน่งบังคับ 'ไม่มีเหตุขัดข้องในการเดินทางต่างประเทศ/ขอวีซ่า (ชายต้องผ่านเกณฑ์ทหารหรือได้รับยกเว้น)'. วิธีอ่านข้อมูล: หน้า /jobs เป็น HTML ที่เซิร์ฟเวอร์เรนเดอร์มาแล้ว (ไม่ต้องใช้ JSON API); endpoint /integratedList ใช้เฉพาะหน้า 'รวมตำแหน่ง' ของประกาศชุดเดียวกัน. มี seq เก่าที่ปิดแล้ว 3 รายการ (1814, 1831, 1832 โครงการ 서강대 SW 학부생 ปี 2024) ไม่เกี่ยวข้อง. Mobis เป็นผู้ผลิต actuator ให้ Atlas ไม่ใช่ช่องทางสมัครงานที่ Boston Dynamics: ดูไฟล์ bostondynamics และ hmgrobotics (Hyundai affiliate สมัครแยกกัน ตามหน้า Guide)"
+}

@@ -1,0 +1,203 @@
+{
+  "inst": "gist",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Mechanical and Robotics Engineering, Electrical Engineering and Computer Science (EECS), Artificial Intelligence, etc.; offers M.S., Ph.D. and integrated M.S./Ph.D.; more than 90% of courses are taught in English (FAQ page)",
+      "language": [
+        "An official score must be submitted: TOEFL iBT 80 or PBT 550, IELTS Academic 6.5, TOEIC 750, New TEPS 285 (taken within 2 years before the closing date)",
+        "IELTS 5.5 does not meet the requirement",
+        "Exempt: holders of Australian/Canadian/Irish/NZ/UK/US citizenship, or those with a bachelor's degree or higher from an institution in these countries (needs prior GIST approval)",
+        "Conditional admission: if you have no score yet, submit a certificate from the president/dean stating that instruction was in English, then submit a score within 6 months of admission or the registration is withdrawn",
+        "TOPIK: not required by the official page (no text about Korean language found)"
+      ],
+      "academic": [
+        "A bachelor's degree, or expected to obtain it before registration (Spring: within the first week of Jan 2027)",
+        "The official page sets no minimum GPA, age or GRE",
+        "Korean citizens (including dual nationals) cannot apply through the international channel"
+      ],
+      "special": [
+        "The official page does not say whether you must contact a professor first — check the Degree Programs page and ask the department",
+        "The official page does not mention publications/research plan; selected applicants may be contacted for an interview by email",
+        "Current GIST students applying for a PhD with the same professor can use a Confirmation Certificate instead of recommendation letters",
+        "Integrated M.S./Ph.D.: the programme exists, but the page that was opened does not state the rules (see unverified)"
+      ],
+      "docs": [
+        "Online application + application fee paid (use Windows as advised)",
+        "Degree certificate + transcript for every level (apostille or Korean embassy certification recommended; an expected-graduation certificate is accepted)",
+        "2 recommendation letters via a Google Forms link sent to the referees after the fee is paid (referee is a professor or supervisor)",
+        "Official English test result + passport copy; other documents (school profile, awards) are optional",
+        "Within 10 days after registration, mail the original apostilled documents"
+      ],
+      "deadlines": [
+        { "label": "Fall 2027 round (starts Sep): apply 9 Mar – 8 Apr 2027 17:00", "date": "2027-04-08", "note": "Results announced 4 Jun 2027; register by 5 Jul 2027" },
+        { "label": "Spring 2027 round (closed)", "date": "2026-10-07", "note": "Apply 7 Sep – 7 Oct 2026; results 4 Dec 2026; register by 4 Jan 2027" }
+      ],
+      "fees": "Tuition 3,607,000 KRW/semester, fully waived by scholarship for every international student; matriculation fee 680,000 KRW, one-time (some are exempt / can request exemption in cases of financial hardship). An application fee is mandatory, but the page that was opened does not state the amount.",
+      "how": "See the Schedule/Procedure page → apply online at ipsi3.uwayapply.com (link from the GIST iadm main page) → pay the application fee → referees send letters via Google Forms → check email in case of an interview → receive the result by email and accept → send registration documents and apostille → visa",
+      "src": [
+        { "title": "GIST Graduate Admissions — Schedule", "url": "https://www.gist.ac.kr/iadm/html/sub02/020101.html" },
+        { "title": "GIST Graduate Admissions — Procedure", "url": "https://www.gist.ac.kr/iadm/html/sub02/020102.html" },
+        { "title": "GIST Graduate Admissions — Required Documents", "url": "https://www.gist.ac.kr/iadm/html/sub02/020103.html" },
+        { "title": "GIST Graduate Admissions — FAQ", "url": "https://www.gist.ac.kr/iadm/html/sub05/0503.html" },
+        { "title": "GIST Graduate Admissions — Degree Programs", "url": "https://www.gist.ac.kr/iadm/html/sub03/0301.html" }
+      ]
+    },
+    "phd": {
+      "programmes": "Ph.D. and integrated M.S./Ph.D. in Mechanical and Robotics Engineering, EECS, Artificial Intelligence, etc.",
+      "language": [
+        "Same criteria as the master's: TOEFL iBT 80 / PBT 550, IELTS 6.5, TOEIC 750, New TEPS 285 (within 2 years)",
+        "Exempt only for citizens of, or graduates from, Australia/Canada/Ireland/NZ/UK/USA (needs approval)",
+        "If you cannot take the test in time, conditional admission is possible with an English medium-of-instruction certificate; submit the score within 6 months"
+      ],
+      "academic": [
+        "A master's degree, or expected before registration; degree/transcript for every level must be submitted",
+        "The official page sets no minimum GPA"
+      ],
+      "special": [
+        "The official page does not mention contacting a professor in advance, publications or a research proposal",
+        "GIST alumni continuing for a PhD with the same professor are accepted via a Confirmation Certificate",
+        "Applicants who pass the document screening may be interviewed"
+      ],
+      "docs": [
+        "Same as the master's: application, 2 recommendation letters (Google Forms), English test result, passport, degree/transcript for every level"
+      ],
+      "deadlines": [
+        { "label": "Fall 2027 round: apply 9 Mar – 8 Apr 2027", "date": "2027-04-08", "note": "The Fall 2029 round has not been announced; GIST opens 2 rounds a year (Spring: Sep–Oct, Fall: Mar–Apr)" }
+      ],
+      "fees": "Tuition fully waived (3,607,000 KRW/semester). Monthly allowances for every international student: student allowance 295,000 KRW (PhD), meal allowance ~100,000 KRW, international student allowance 120,000 KRW (needs GPA ≥3.0/4.5 and ≥9 credits the previous semester) + RA pay averaging about 13,740,000 KRW/year in 2022 (PhD, for those in a research project); GIST health insurance covers 60% + one health check-up a year; one inbound flight ticket refunded",
+      "how": "Same as the master's: apply online + pay the application fee → recommendation letters → interview if called → receive the result → register and send apostilled documents",
+      "src": [
+        { "title": "GIST Graduate Admissions — Procedure", "url": "https://www.gist.ac.kr/iadm/html/sub02/020102.html" },
+        { "title": "GIST Scholarships (Graduate)", "url": "https://www.gist.ac.kr/iadm/html/sub04/0401.html" },
+        { "title": "GIST Graduate Admissions — Schedule", "url": "https://www.gist.ac.kr/iadm/html/sub02/020101.html" }
+      ]
+    },
+    "intern": {
+      "programmes": "GIST Global Intern Program (GIP), 8-week summer research internship in GIST labs (each school/department selects its own)",
+      "language": [
+        "An English test result, or a certificate of studying in English, must be submitted (the official page gives no score)"
+      ],
+      "academic": [
+        "Final-year bachelor's students (seniors) or master's students",
+        "Must list 2 labs of interest and upload a research plan"
+      ],
+      "special": [
+        "IPA plays no part in selection; each department chooses",
+        "Incomplete applications will not be considered"
+      ],
+      "docs": [
+        "Degree certificate/proof of student status, transcript (English), recommendation letter, English test result or medium-of-instruction certificate, research plan"
+      ],
+      "deadlines": [
+        { "label": "GIP 2026 (past): apply 2–27 Feb 2026", "date": "2026-02-27", "note": "Internship 24 Jun – 20 Aug 2026; the 2027 round has not been announced (probably Feb)" }
+      ],
+      "fees": "The page that was opened does not state benefits (flight/accommodation/allowance)",
+      "how": "Apply online → create an email account → fill in the form → upload documents → name 2 labs → upload the research plan",
+      "src": [
+        { "title": "GIST IPA — Global Intern Program (GIP)", "url": "https://www.gist.ac.kr/ipa/html/sub03/030102.html" }
+      ]
+    },
+    "postdoc": {
+      "programmes": "InnoCORE postdoc at GIST through the GIST IGNITE group (Global Infectious Disease Response Technologies Research Group: BioMEMS/microfluidics, AI pathogen classification, molecular diagnostics, protein engineering) — not robotics; there is another group, AI-ACE (brain diseases)",
+      "language": [
+        "The page that was opened does not state a language score"
+      ],
+      "academic": [
+        "PhD in science/engineering within 5 years before the closing date (those graduating in Aug 2026 can apply after receiving the degree)",
+        "Must be in a field set by the group; first-author work, ≥3 papers in JCR top 10% journals, is 'preferred', not required"
+      ],
+      "special": [
+        "1-year contract, renewable up to 5 years, starting 1 Jun 2026 (overall research period May 2026 – Dec 2030)",
+        "Postdoc-led project funding: 20 million KRW/year/team (2 teams selected per year)",
+        "The workplace may be GIST, SNU, POSTECH, CNU or JBNU depending on the advisor"
+      ],
+      "docs": [
+        "Letter of Intent (online form) → when called for an interview, submit a CV, research plan and at least 2 recommendation letters (no prescribed format)"
+      ],
+      "deadlines": [
+        { "label": "IGNITE InnoCORE (rolling)", "date": "", "note": "No fixed closing date (open continuously)" }
+      ],
+      "fees": "Salary 90 million KRW per year (including the 4 social insurances and severance pay) + research budget, conference registration, overseas travel, relocation package",
+      "how": "Go to innocore-jobfair.com and choose the GIST IGNITE group → send a Letter of Intent → wait for the interview notice → send CV/research plan/recommendation letters. Contact ignite-recruit@gist.ac.kr; secretariat ignite@gist.ac.kr",
+      "src": [
+        { "title": "GIST IGNITE InnoCORE Postdoctoral Fellowship Recruitment — Apply", "url": "https://sites.google.com/view/ignite-gist-innocore-en/apply" },
+        { "title": "GIST IGNITE InnoCORE — Elite Postdoc Positions", "url": "https://sites.google.com/view/ignite-gist-innocore-en/innocore-fellowship" }
+      ]
+    },
+    "ug": {
+      "programmes": "International bachelor's (2027 Fall), about 15 admitted; first year has no declared major, choose a major at the end of year one; includes Mechanical and Robotics Engineering, EECS, AI; taught in English",
+      "language": [
+        "Must submit 1 English test result (TOEFL code 0144, IELTS, TEPS, TOEIC, CAE/CPE, PTE Academic, Duolingo) taken within 2 years; the guide gives no minimum score",
+        "Exempt: native speakers from US/Canada/UK/Ireland/Australia/NZ",
+        "TOPIK not required: TOPIK 2 exempts Basic Korean 1; TOPIK 3+ exempts Beginner Korean 1 (without TOPIK you take that course)"
+      ],
+      "academic": [
+        "Finish high school by 31 Jul 2027; not a Korean citizen; parents are not Korean citizens",
+        "Must submit at least 1 standardised test result (SAT, ACT, A-Level, IB, AP, etc.), strongly recommended; GED/homeschool/online not accepted"
+      ],
+      "special": [
+        "1 recommendation letter, through the online system only",
+        "Interview only for those who pass the document screening (by email)"
+      ],
+      "docs": [
+        "Application, 1 recommendation letter, high school transcript, diploma, English test result, standardised test result, passport of the applicant and parents (optional: awards ≤5, school profile, TOPIK)",
+        "Selected applicants send the apostilled high school diploma by the registration deadline"
+      ],
+      "deadlines": [
+        { "label": "Apply for Fall 2027: 1 Dec 2026 – 29 Jan 2027", "date": "2027-01-29", "note": "Selection 1 Feb – 31 Mar; results announced 30 Apr 2027 (expected); registration 4 May – 25 Jun" }
+      ],
+      "fees": "The guide only says every admitted student receives a 'full government-funded scholarship' (no figure given). Application fee not stated",
+      "how": "Create an account at service.gist.ac.kr/admission/uniforeigner → fill in the application → ask the referee to send the letter using the application number → upload documents and press Submit before the deadline → check email → send apostilled documents after admission",
+      "src": [
+        { "title": "GIST 2027 Fall Undergraduate Admission Guideline for International Applicants (PDF)", "url": "https://www.gist.ac.kr/iuadm/img/sub02/2027_Fall_Undergraduate_Admission_Guideline.pdf" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "GIST Scholarship (international graduate students)",
+      "levels": ["ms", "phd"],
+      "amount": "Student allowance 140,000 KRW/month (M.S.) or 295,000 KRW/month (Ph.D.); meal allowance ~100,000 KRW/month; international student allowance 120,000 KRW/month; RA (for those in a research project) averaging about 6,400,000 KRW/year (M.S.) and 13,740,000 KRW/year (Ph.D.) in 2022",
+      "covers": "Full tuition waiver (3,607,000 KRW/semester), 60% of health insurance + annual health check-up, one inbound flight ticket refunded; dormitory paid by the student (single room 140,000 KRW/month at 2022 rates)",
+      "eligibility": "Every international graduate student receives it automatically, no separate application; student/meal allowance requires ≥9 credits the previous semester; international allowance requires GPA ≥3.0/4.5",
+      "special": "RA salary figures are a 2022 average, not a guarantee",
+      "deadline": "2027-04-08",
+      "deadline_note": "Given automatically with admission (Fall 2027 round closes 8 Apr 2027)",
+      "url": "https://www.gist.ac.kr/iadm/html/sub04/0401.html"
+    },
+    {
+      "name": "GIST Undergraduate Scholarship (international)",
+      "levels": ["ug"],
+      "amount": "No figure given in the guide",
+      "covers": "Full government-funded scholarship for every admitted student + other supplementary funding (no details given)",
+      "eligibility": "Those admitted through the international channel",
+      "special": "",
+      "deadline": "2027-01-29",
+      "deadline_note": "Follows the Fall 2027 application round",
+      "url": "https://www.gist.ac.kr/iuadm/img/sub02/2027_Fall_Undergraduate_Admission_Guideline.pdf"
+    },
+    {
+      "name": "InnoCORE Global Postdoctoral Fellowship — GIST IGNITE",
+      "levels": ["postdoc"],
+      "amount": "90 million KRW per year (including social insurance and severance pay)",
+      "covers": "1-year contract renewable up to 5 years + research budget, relocation, postdoc-led project of 20 million KRW/year/team",
+      "eligibility": "PhD in science/engineering within 5 years (in a field set by the group)",
+      "special": "Not robotics; work is at GIST/SNU/POSTECH/CNU/JBNU depending on the advisor",
+      "deadline": "",
+      "deadline_note": "Rolling, no closing date",
+      "url": "https://sites.google.com/view/ignite-gist-innocore-en/innocore-fellowship"
+    }
+  ],
+  "unverified": [
+    "GIST graduate application fee: the official page says it must be paid but gives no amount (a third-party search result claims there is no fee, so they conflict)",
+    "Requirement to contact a professor before applying, publications, graduate research plan: not mentioned on the Procedure/Documents/FAQ pages; each school's own page was not opened",
+    "Integrated M.S./Ph.D. rules (duration, promotion criteria): the page that was opened only says the programme exists",
+    "Allowance/dormitory rates are figures from the GIST Scholarship page, which uses 2022 dormitory rates and 2022 average RA",
+    "GKS at GIST: GIST's scholarship page does not mention GKS/external scholarships",
+    "GIP: no benefits (flight/accommodation/allowance) found on the pages that could be opened; there are department-level internship programmes (e.g. EECS summer internship, GPA 3.5/4.5 condition) that appear only in search results, the actual page was not opened",
+    "InnoCORE: no GIST robotics/AI robotics research group found; the 90 million KRW salary figure comes from the IGNITE group's web page (the group's Google Sites, not the gist.ac.kr domain); applies to 2026 only",
+    "GIST bachelor's: tuition, application fee and scholarship amount are not stated in the guide; the intake of 'about 15' applies to the Fall 2027 round",
+    "Research engineer/staff jobs at GIST: no official page found"
+  ]
+}

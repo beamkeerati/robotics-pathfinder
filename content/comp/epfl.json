@@ -1,0 +1,65 @@
+{
+ "inst": "epfl",
+ "checked": "2026-11-24",
+ "items": [
+  {
+   "level": "phd",
+   "what": "EDIC (Computer and Communication Sciences) ผู้เริ่มเรียน PhD ต่อปีและทุนของคณะ IC",
+   "value": "ทุน IC fellowship 55 ทุนสำหรับรอบเข้าปี 2027 · ผู้เริ่มเรียนรวม (ทุนและจ้างตรง) ประมาณ 50 คนต่อปี · ไม่เผยแพร่จำนวนผู้สมัคร",
+   "year": "2027",
+   "official": true,
+   "note": "รอบแรกปิดรับ 1 ธ.ค.; หน้า EDIC ระบุว่าการคัดเลือก very competitive",
+   "src": {
+    "title": "EDIC Application (EPFL)",
+    "url": "https://epfl.ch/education/phd/edic-computer-and-communication-sciences/?p=10"
+   }
+  },
+  {
+   "level": "phd",
+   "what": "ELLIS PhD Program (EPFL เป็นสมาชิก) ทั้งโครงการ",
+   "value": "ผู้สมัครยื่นครบ 2,111 คน · รับ 121 คน หรือประมาณ 5.7%",
+   "year": "2025/26",
+   "official": true,
+   "note": "ร้อยละคำนวณจากตัวเลขที่ ELLIS เผยแพร่",
+   "src": {
+    "title": "ELLIS: Welcoming the 2025/2026 ELLIS PhD Program Cohort",
+    "url": "https://ellis.eu/news/welcoming-the-20252026-ellis-phd-program-cohort-following-record-application-growth"
+   }
+  },
+  {
+   "level": "intern",
+   "what": "EPFL E3 (Excellence in Engineering Program): จำนวนที่รับ",
+   "value": "รับ 27 คน จาก 16 ประเทศ ในรุ่นปี 2026 (ไม่เผยแพร่จำนวนผู้สมัคร)",
+   "year": "2026",
+   "official": true,
+   "note": "รับสมัครรอบเข้าปี 2027 ปิด 1 พ.ย. 2026; เป็นโปรแกรมสำหรับนักศึกษาปริญญาตรี",
+   "src": {
+    "title": "Apply to the E3 EPFL Excellence in Engineering Program",
+    "url": "https://actu.epfl.ch/news/apply-to-the-e3-epfl-excellence-in-engineering-p-6"
+   }
+  },
+  {
+   "level": "ms",
+   "what": "EPFL Master Excellence Fellowships: มูลค่าและจำนวน",
+   "value": "ทุนละ CHF 10,000 ต่อภาคเรียน; หน้าทางการระบุเพียงว่า limited number ไม่ให้จำนวนทุนหรือผู้สมัคร",
+   "year": "2026",
+   "official": true,
+   "note": "ผลค้นหาจากโพสต์ LinkedIn ของเจ้าหน้าที่ EPFL อ้างว่าปี 2026 มอบ 33 ทุนระดับ Master; ไม่ได้เปิดอ่านและไม่ยืนยัน",
+   "src": {
+    "title": "EPFL Master excellence fellowships",
+    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships"
+   }
+  }
+ ],
+ "signals": [
+  "ผลค้นหา (ไม่ได้เปิดอ่านหน้าเต็ม) ระบุว่า EPFL ถือว่าการรับปริญญาโทเลือกสรร พิจารณาความเกี่ยวข้องของปริญญาตรีและแรงจูงใจ",
+  "EDIC: การรับเข้าต้องผ่านคณะกรรมการ และต้องได้ทุน IC หรือแล็บยืนยันจ้างตรง (ตามหน้า EDIC)"
+ ],
+ "read": "ประเมินว่า EDIC รับราว 50 คนต่อปีจากทั่วโลกเป็นประตูแคบ ควรยื่นคู่กับ ELLIS และติดต่อแล็บหุ่นยนต์ล่วงหน้า; ปริญญาโทและฝึกงานไม่มีอัตราทางการให้เทียบ",
+ "unverified": [
+  "อัตรารับปริญญาโท EPFL (ภาพรวม/ต่างชาติ/Robotics): ไม่พบตัวเลขทางการ",
+  "จำนวนผู้สมัครและอัตรารับ EDIC / EDRS",
+  "อัตรารับ Summer@EPFL และ ERIP (หน้า ERIP ไม่ให้ตัวเลข)",
+  "จำนวนผู้สมัครและจำนวนทุน Excellence Fellowship ที่ยืนยันได้"
+ ]
+}

@@ -1,0 +1,322 @@
+{
+  "inst": "sciencetokyo",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "International Graduate Program (IGP) of Institute of Science Tokyo, taught in English with no Japanese required: IGP(A) Theme Focused, the 'Super-smart society (IPSSS)' program of the School of Engineering covering Mechanical, Systems and Control, Electrical and Electronic, Information and Communications, and Industrial Engineering (integrated master's+doctoral M+D, 3–5 years, Fall entry), and IGP(C) master's in 18 departments (Spring/Fall entry)",
+      "language": [
+        "From Spring 2025 entry, IGP no longer requires an English test score. The university assesses English through interviews/exams, but some scholarships or the professor issuing the consent letter may ask for a score (IGP FAQ)",
+        "MEXT scholarship (via IGP(A)) requires English at CEFR B2 or higher or equivalent",
+        "ADB-JSP scholarship requires TOEFL iBT / TOEIC L&R / IELTS Academic (score no older than 2 years) or a certificate that you studied in English",
+        "JASSO Honors Scholarship requires JLPT N1/N2 or EJU > 200 or English above B2 (e.g. IELTS > 5.5, TOEFL iBT > 72)"
+      ],
+      "academic": [
+        "The IGP(A)/IGP(C) pages do not state a minimum GPA or detailed eligibility (see the Application Guide PDF, which could not be read). There is an 'Application for Individual Assessment of Admission Eligibility' form for applicants who do not meet the standard criteria",
+        "MEXT scholarship (University Recommendation): minimum GPA 2.30 out of 3.00 in the latest degree, age 34 or younger as of 1 April of the first scholarship year",
+        "No GRE requirement found on the readable pages"
+      ],
+      "special": [
+        "You must obtain a consent letter from a supervisor before applying (send it to the Admissions Division by the deadline and you then receive the URL/token for the application system). The professor must be on the department's IGP faculty list. Search professors in the institute's researcher database (STRDB)",
+        "You must submit the Field of Study and Study Program form and the Evaluation sheet with Recommendation",
+        "The official page does not set a publication requirement",
+        "No Japanese needed; Japanese classes are offered regularly"
+      ],
+      "docs": [
+        "Application Guide (latest PDF) — could not be read this round, so the document list is incomplete",
+        "Field of Study and Study Program form",
+        "Evaluation sheet with Recommendation",
+        "Application for Individual Assessment of Admission Eligibility (if needed)",
+        "Consent letter from a professor",
+        "At enrollment you need an English graduation certificate and transcript"
+      ],
+      "deadlines": [
+        {"label": "IGP(A) Fall 2027 entry (latest round)", "date": "2026-11-22", "note": "Consent letter due 2026-11-15; results 2027-03-03; closed"},
+        {"label": "IGP(C) Spring 2027 entry (latest round)", "date": "2026-10-11", "note": "Consent letter due 2026-10-04; results 2026-12-03; the next IGP(C) call opens in Jan 2027"}
+      ],
+      "fees": "Application fee JPY 30,000 · enrollment fee JPY 282,000 · tuition JPY 635,400 per year (old Tokyo Tech page, which warns amounts may change; the IGP pages do not state the application fee). Privately funded international students can postpone payment and apply for a tuition exemption except for the first semester. MEXT recipients are exempt.",
+      "how": "Find a professor in the researcher database and ask for a consent letter → send the consent letter to the Admissions Division to receive the URL/token → fill in the online application and pay through e-shiharai.net → results by email. After admission the university applies for the COE (about 6–8 weeks).",
+      "src": [
+        {"title": "International Graduate Program (A) — Theme Focused", "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/igp/igp-a"},
+        {"title": "International Graduate Program (C) — Spring/Fall intake", "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c"},
+        {"title": "IGP FAQ", "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-faq.html"},
+        {"title": "Tuition and fees (Prospective students)", "url": "https://www.titech.ac.jp/english/student-support/prospective-students/tutiton"},
+        {"title": "Preparations for IGP students (privately funded)", "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/preparations-igp-privately"}
+      ]
+    },
+    "phd": {
+      "programmes": "PhD in Mechanical / Systems and Control / Electrical etc. in the School of Engineering, taught in English via IGP: IGP(B) Early Application (for applicants seeking a scholarship from their home government or organization, applying before entering the doctoral program, Fall entry) and IGP(C) (2-year master's followed by 3-year doctoral; the doctoral option depends on the department). The integrated IGP(A) cannot be used by someone who already holds a master's degree to apply for the doctorate only.",
+      "language": [
+        "IGP has not required an English score since Spring 2025, but a scholarship or professor may ask for one; the IGP(B) page also states no English score requirement",
+        "No Japanese needed, because lectures and seminars are in English"
+      ],
+      "academic": [
+        "You must hold or be equivalent to a master's degree (the department decides whether the study period can be shortened); the readable pages state no minimum GPA",
+        "IGP(B) requires proof of admission (the consent letter) to apply for funding from the agency in your own country. Past funders were CSC, LPDP (Indonesia) and DIKTI",
+        "No GRE requirement found"
+      ],
+      "special": [
+        "You must obtain a consent letter from a professor before applying (IGP(B) consent deadline was 2026-10-04 for the Fall 2027 round)",
+        "The official page does not set a publication requirement — it is judged from the Application Guide, which could not be read",
+        "Routes that fit the student's plan (PhD entry Fall 2029): IGP(B) in the August–October window of 2028 if he has a scholarship from his own government, or the Fall round of IGP(C), where the JASSO table gives the scholarship-selection window as about mid-January to mid-April (inferred from this year's pattern)"
+      ],
+      "docs": [
+        "Application Guide for IGP(B)/IGP(C) (could not be read this round)",
+        "Field of Study and Study Program form",
+        "Evaluation sheet with Recommendation",
+        "Application for Individual Assessment of Admission Eligibility",
+        "Consent letter from a professor"
+      ],
+      "deadlines": [
+        {"label": "IGP(B) Early Fall 2027 entry (latest round)", "date": "2026-10-11", "note": "Consent letter due 2026-10-04; closed; next round opens Aug 2027; results late Jan 2027"},
+        {"label": "IGP(C) Spring 2027 entry (latest round)", "date": "2026-10-11", "note": "Next round opens Jan 2027"}
+      ],
+      "fees": "Application fee JPY 30,000 · enrollment fee JPY 282,000 · tuition JPY 635,400 per year (old Tokyo Tech page). Doctoral students who receive the Support Program for Doctoral Students get JPY 180,000 per month. No page was found stating that doctoral students are salaried employees.",
+      "how": "Find a professor in your field and ask for a consent letter → to use your own government's scholarship apply to IGP(B) Early, otherwise apply to IGP(C) → submit documents through the online system → after admission, apply for a COE and student visa.",
+      "src": [
+        {"title": "International Graduate Program (B) Early", "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-b-early.html"},
+        {"title": "IGP(B) new application procedure (Fall 2027)", "url": "https://www.isct.ac.jp/en/news/kp813ony34oc"},
+        {"title": "IGP FAQ", "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-faq.html"},
+        {"title": "Tuition and fees (Prospective students)", "url": "https://www.titech.ac.jp/english/student-support/prospective-students/tutiton"}
+      ]
+    },
+    "intern": {
+      "programmes": "(1) International Visiting Student (non-degree exchange, 1–12 months, research in a professor's lab, no coursework) for undergraduates from year 2 and graduate students from non-partner universities; (2) Graduate Research Student (non-degree, requires a professor's consent, admission to graduate school not guaranteed). No officially named 'internship' programme was found.",
+      "language": [
+        "Visiting Student requires proof of English (TOEFL, TOEIC, IELTS, Duolingo English Test or equivalent); native speakers are exempt",
+        "Research Student: the page states no language requirement"
+      ],
+      "academic": [
+        "Visiting Student: undergraduate from year 2 or graduate student",
+        "Research Student: open to privately funded students / those planning to apply to graduate school, and admission is not guaranteed"
+      ],
+      "special": [
+        "You must find a professor (professor / associate professor / lecturer) who accepts you and attach the email as evidence; contact one at a time",
+        "Visiting Student has no scholarship (including JASSO Student Exchange Support) and no tuition waiver",
+        "Dormitory placement is not guaranteed, so have a backup plan"
+      ],
+      "docs": [
+        "Visiting Student: English transcript, recommendation letter from the home supervisor, proof of student status, COE form, passport copy, language score, photo, host professor's consent",
+        "Research Student: consent letter, graduation certificate, transcript, proof of application fee payment, student ID card application, digital photo, COE documents"
+      ],
+      "deadlines": [
+        {"label": "Visiting Student — every month", "date": "", "note": "The 10th of the month that is more than 3 months before the start month (e.g. 1 Sep start: deadline 10 May)"},
+        {"label": "Graduate Research Student April 2027 entry (latest round)", "date": "2026-11-15", "note": "Applications 1–15 Nov 2026; the Fall round takes applications in early to mid May; results late Jan"}
+      ],
+      "fees": "Visiting Student: tuition JPY 29,700 per month + enrollment fee JPY 84,600 + application fee JPY 9,800 (non-refundable) · Research Student: application fee JPY 9,800 + enrollment fee JPY 84,600 + tuition JPY 178,200 per 6 months",
+      "how": "Contact the international office of your home university and find a professor who accepts you → pay the application fee by credit card → ask inbound@adm.isct.ac.jp for the application system login and submit documents → Science Tokyo applies for the COE and you apply for the visa yourself.",
+      "src": [
+        {"title": "International Visiting Students (non-degree)", "url": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/non-degree/visiting"},
+        {"title": "Graduate Research Students (Prospective students)", "url": "https://www.titech.ac.jp/english/prospective-students/international/research-students"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "Science Tokyo acts as a host institution for JSPS Postdoctoral Fellowships for Research in Japan (Standard / Short-term PA for ASEAN). The researcher needs a host professor who is eligible to apply for KAKENHI grants.",
+      "language": [
+        "The JSPS pages state no language score"
+      ],
+      "academic": [
+        "Standard: PhD obtained within 6 years before the fellowship start (or expected before the start), citizenship of a country with diplomatic relations with Japan; Japanese citizens and permanent residents are not eligible",
+        "Short-term PA: citizen or permanent resident of an ASEAN country (including Thailand), PhD obtained outside Japan within 6 years, or enrolled in a doctoral program outside Japan and expected to finish within 2 years after starting research in Japan"
+      ],
+      "special": [
+        "You need a host researcher who agrees to accept you (a host can submit no more than 3 applicants)",
+        "Short-term PA uses a nominating authority system (ASEAN = JSPS Bangkok Office via AUN), with no open call",
+        "No postdoc posting at Science Tokyo related to robotics that could be read was found"
+      ],
+      "docs": [
+        "Documents per JSPS round (the full application guideline was not read)"
+      ],
+      "deadlines": [
+        {"label": "JSPS Standard (Open Call)", "date": "", "note": "The readable page gives no date; see the JSPS application schedule table"}
+      ],
+      "fees": "No application fee on the pages read; Standard pays JPY 362,000 per month living allowance + JPY 200,000 settling-in (see the scholarship list)",
+      "how": "Contact a professor at Science Tokyo to be your host → the host/institution applies through the JSPS system (Standard) or you apply through the JSPS Bangkok Office (Short-term PA)",
+      "src": [
+        {"title": "JSPS Postdoctoral Fellowships for Research in Japan (Standard)", "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/index.html"},
+        {"title": "JSPS Short-term Program (PA) for ASEAN and Africa", "url": "https://www.jsps.go.jp/english/e-fellow/e-asean-africa-s/index.html"}
+      ]
+    },
+    "ug": {
+      "programmes": "Global Scientists and Engineers Program (GSEP), a bachelor's degree in Transdisciplinary Science and Engineering, taught entirely in English, April entry",
+      "language": [
+        "No minimum score, but you must submit TOEFL iBT (including Home Edition), TOEIC L&R or IELTS Academic, with the score no older than 2 years; TOEIC-IP, TOEFL-ITP, TOEIC S&W and online IELTS are not accepted",
+        "Citizens of Australia, Canada, Ireland, New Zealand, the UK and the USA may be exempt"
+      ],
+      "academic": [
+        "The readable page gives no detailed criteria (see the application guide); some applicants must first request an 'Individual Assessment of Admission Eligibility'"
+      ],
+      "special": [
+        "There is a second-round interview and written exam (mainly online)"
+      ],
+      "docs": [
+        "See the GSEP application guide (not read)"
+      ],
+      "deadlines": [
+        {"label": "GSEP April 2027 entry (latest round)", "date": "2026-08-21", "note": "Applications 12–21 Aug 2026; results 13 Nov 2026"}
+      ],
+      "fees": "Application fee JPY 17,000 · enrollment fee JPY 282,000 · tuition JPY 635,400 per year",
+      "how": "Submit the online application at admissions.isct.ac.jp within the application period → document screening → second-round interview/exam → results",
+      "src": [
+        {"title": "The Global Scientists and Engineers Program (GSEP)", "url": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep"}
+      ]
+    },
+    "job": {
+      "programmes": "Fixed-term assistant professor positions in various departments, announced on the Science Tokyo job posting site. The readable example is an Assistant Professor in the Department of Electrical and Electronic Engineering (not directly robotics).",
+      "language": [
+        "The readable posting states no language score"
+      ],
+      "academic": [
+        "A PhD or near completion of a PhD is required"
+      ],
+      "special": [
+        "Selection is based on research and future potential. Documents include an accomplishment statement (with citation count and h-index), a 2-page research statement, a 1-page teaching statement and 2 references",
+        "Travel expenses for in-person interviews are not reimbursed",
+        "Fixed-term contract of up to 5 years, renewable for one more term of up to 5 years"
+      ],
+      "docs": [
+        "CV in the designated format, accomplishment statement, up to 3 major publications, research grants obtained, research statement, teaching statement, community engagement record, 2 references, an Excel file with applicant information"
+      ],
+      "deadlines": [
+        {"label": "Assistant Professor (EEE) starting 2027-04-01 (latest readable example)", "date": "2026-10-30", "note": "Submit via a Box folder; email is not accepted"}
+      ],
+      "fees": "Example salary for a new PhD starting in April: first year JPY 5,920,000 per year; later years minimum 5,970,000 / standard 6,650,000 / maximum 7,910,000 (including bonuses, as announced; examples under institute rules, not this position specifically)",
+      "how": "Watch the Science Tokyo job posting page and submit the documents as each posting specifies",
+      "src": [
+        {"title": "Job posting: Assistant Professor, Dept. of Electrical and Electronic Engineering (Apr 2026)", "url": "https://www.jinjika.jim.titech.ac.jp/jobposting/koubo20260413-eng_en.pdf"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Japanese Government (MEXT) Scholarship — Embassy Recommendation (Research Students)",
+      "levels": ["ms", "phd"],
+      "amount": "JPY 146,000 (non-degree research student) / 147,000 (master's) / 148,000 (PhD) per month",
+      "covers": "Application, enrollment and tuition fees waived; economy round-trip air ticket to Narita/Haneda; recipients buy their own travel insurance; duration per the program (research student up to 2 years + 6 months of Japanese first if needed)",
+      "eligibility": "Apply through the Embassy of Japan in your own country (Thailand: Embassy of Japan in Thailand); age 34 or younger as of 1 April of the first scholarship year; apply in the field you studied or a related one; selection by documents, written exam and interview",
+      "special": "The embassy only recommends; MEXT makes the final decision. Candidates who pass the first round must ask a Science Tokyo professor for a Letter of Acceptance (2027 round: request by 2026-09-01, professor issues by 2026-09-24). Usually enter as a non-degree research student first. Cannot be combined with awards that forbid concurrent funding.",
+      "deadline": "",
+      "deadline_note": "The 2027 round is closed. MEXT states that embassies accept applications around April–May of the year before enrollment (for a PhD entering 2029–2030 that means April–May 2029). The Thai embassy's announcement page returned 403, so the exact Thai dates are unknown.",
+      "url": "https://www.titech.ac.jp/english/graduate_school/international/research_students/mext_scholarship"
+    },
+    {
+      "name": "MEXT Scholarship — University Recommendation (Priority scheme, IGP(A))",
+      "levels": ["ms"],
+      "amount": "Up to JPY 148,000 per month (147,000 master's / 148,000 PhD)",
+      "covers": "Enrollment fee and tuition waived; application fee reimbursed if allocated to Science Tokyo; MEXT provides air tickets under certain conditions; initial period 2 years, extendable for doctoral study if master's GPA is 2.50 or above",
+      "eligibility": "Apply together with IGP(A); latest GPA 2.30/3.00 or higher; age 34 or younger; English CEFR B2 or higher; enter Japan on a newly obtained student visa; limited exceptions for prior MEXT recipients",
+      "special": "The General scheme has been suspended since 2026, leaving only the Priority scheme. Only some IGP(A) programs have slots, and at least 75% of nominees must be from MEXT-designated countries. You must keep a GPA of 2.30 every year. Someone who already has a master's cannot apply to IGP(A) for the doctorate only.",
+      "deadline": "2026-11-22",
+      "deadline_note": "IGP(A) Fall 2027 round (closed); MEXT results announced July–August; applications normally run mid-September to late November of the year before enrollment",
+      "url": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/scholarships/mext-university-general"
+    },
+    {
+      "name": "Monbukagakusho Honors Scholarship for Privately-Financed International Students (JASSO)",
+      "levels": ["ms", "phd", "ug"],
+      "amount": "JPY 48,000 per month (both undergraduate and graduate, academic year 2025–2026; may change each year)",
+      "covers": "Monthly payment only, no tuition waiver; 12 months for April intake, 6 months for September/October intake",
+      "eligibility": "Must enter Japan with Student status; average monthly funds from private sources must not exceed JPY 90,000; a supporter in Japan must have annual income of no more than JPY 5,000,000; language JLPT N1/N2 or EJU > 200 or English above B2 (TOEFL iBT > 72, IELTS > 5.5, TOEIC > 785); no concurrent awards that forbid it",
+      "special": "Can be reserved before arrival (pre-arrival) for GSEP/IGP admits by selecting the scholarship in the online application: IGP(A) mid-September to early December, IGP(C) Fall mid-January to mid-April. The post-enrollment route depends on JASSO invitations, which have been rare recently.",
+      "deadline": "",
+      "deadline_note": "Depends on the round: IGP(A) selection in the application mid-September to early December; IGP(C) Fall mid-January to mid-April (approximate table)",
+      "url": "https://www.titech.ac.jp/english/student-support/prospective-students/scholarships/jasso"
+    },
+    {
+      "name": "Science Tokyo Support Program for Doctoral Students (successor of JST SPRING, Science and Engineering)",
+      "levels": ["phd"],
+      "amount": "JPY 2,160,000 per year (JPY 180,000 per month) + research funds of JPY 300,000 per year",
+      "covers": "Living-expense-equivalent incentives and research funds for selected doctoral students; Off-Campus Study Plus (travel support when doing research off campus) for selected applicants only",
+      "eligibility": "Doctoral students in Science and Engineering at Science Tokyo; the announcement gives no detailed criteria and no nationality; students already supported by SPRING and those with an advance offer for April 2026 are transferred automatically",
+      "special": "Cannot be held together with Science Tokyo BOOST; recipients are not eligible for Tsubame; support of the same scale is planned for FY2027, and from FY2028 a new 'Visionary Initiatives' framework (unclear); the readable page does not say whether international students can apply",
+      "deadline": "",
+      "deadline_note": "The announcement says Application Information for April 2026 enrollees would be released in March; no clear closing date found",
+      "url": "https://www.spring-boost.i.isct.ac.jp/en/topics/135427/"
+    },
+    {
+      "name": "Tokyo Tech Tsubame Scholarship for Doctoral Students",
+      "levels": ["phd"],
+      "amount": "Standard JPY 480,000 per year; Special JPY 635,400 per year (about 20% of 2nd–3rd-year students with outstanding results)",
+      "covers": "Paid each semester (late August and late January) for the standard 3-year doctoral program",
+      "eligibility": "Doctoral students in science/engineering who enrolled in or after April 2018; not eligible if you hold awards that forbid concurrent funding (JSPS, MEXT, foreign government scholarships, BOOST), have income from regular employment, or have exceeded the standard period; in the Fall 2026 round, second-year master's students who will enter the doctorate in April 2027 can also apply",
+      "special": "An annual research achievements report through the Kyomu Web system is required; a one-page Research Plan and a Japanese bank account are required; the academic advisor must approve",
+      "deadline": "2026-11-20",
+      "deadline_note": "Fall 2026 round (students apply 9–20 Nov 2026, supervisor approval until 25 Nov) is closed",
+      "url": "https://www.titech.ac.jp/english/student-support/students/tuition/tsubame-scholarship"
+    },
+    {
+      "name": "JSPS Research Fellowship for Young Scientists — DC1 / DC2",
+      "levels": ["phd"],
+      "amount": "JPY 200,000–230,000 per month (given as a range on the JSPS page)",
+      "covers": "DC1 3 years, DC2 2 years; the page read does not state research funds (KAKENHI) or travel",
+      "eligibility": "No nationality requirement for DC, but you must already be enrolled in a doctoral program in Japan at the time of appointment (DC1: first year of the doctorate, DC2: years 2–3); PD/RPD require Japanese citizenship or permanent residency",
+      "special": "DC holders are not eligible for Tsubame; you must secure a place and advisor before applying; application dates are in the application guideline, which was not read",
+      "deadline": "",
+      "deadline_note": "The selection schedule is at https://www.jsps.go.jp/j-pd/pd_nittei.html (not opened)",
+      "url": "https://www.jsps.go.jp/english/e-pd/index.html"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Standard Program)",
+      "levels": ["postdoc"],
+      "amount": "JPY 362,000 per month + settling-in allowance of JPY 200,000",
+      "covers": "12–24 months; airfare and settling-in are not given to those already living in Japan before the start",
+      "eligibility": "PhD obtained within 6 years before the start (or expected before the start); citizenship of a country with diplomatic relations with Japan; the host must be a full-time researcher who can apply for KAKENHI",
+      "special": "Those who previously received Standard or Pathway cannot apply; a host can submit up to 3 applicants",
+      "deadline": "",
+      "deadline_note": "The readable page gives no date; see the JSPS Open Call table",
+      "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/index.html"
+    },
+    {
+      "name": "JSPS Short-term Postdoctoral Fellowships (PA) for ASEAN and Africa",
+      "levels": ["phd", "postdoc"],
+      "amount": "JPY 362,000 per month (PhD holders by the start) or JPY 200,000 (no PhD yet) + settling-in JPY 200,000 (fellowships of 3 months or more) + research support up to JPY 70,000 per month (via the host)",
+      "covers": "1–12 months; one round-trip ticket; overseas travel insurance",
+      "eligibility": "Citizen or permanent resident of an ASEAN country (including Thailand); PhD obtained outside Japan within 6 years, or enrolled in a doctoral program outside Japan and finishing within 2 years after starting research in Japan; must not have held these JSPS postdoctoral fellowships before",
+      "special": "Nomination through an overseas nominating authority only (ASEAN = JSPS Bangkok Office via AUN); no open call; you need a host at Science Tokyo",
+      "deadline": "",
+      "deadline_note": "Depends on the nominating authority; the page gives no date",
+      "url": "https://www.jsps.go.jp/english/e-fellow/e-asean-africa-s/index.html"
+    },
+    {
+      "name": "ADB-Japan Scholarship Program (ADB-JSP) at Science Tokyo",
+      "levels": ["ms"],
+      "amount": "JPY 147,000 per month + book allowance JPY 100,000 per year + thesis allowance JPY 116,250 per year + one-time establishment allowance JPY 30,000",
+      "covers": "ADB pays application, enrollment and tuition fees, round-trip airfare and health insurance; 1 year, extendable to 2 years",
+      "eligibility": "Nationals of ADB borrowing member countries (the page does not list the countries, so it cannot be confirmed that Thailand qualifies); at least 2 years of full-time work experience after the degree; preference for applicants with financial need",
+      "special": "For the IGP(C) master's, September entry only (no April); a professor's consent, a 1-page research proposal and an English score are required; no bond was found on the Science Tokyo page",
+      "deadline": "",
+      "deadline_note": "Applications mid-January to mid-April; admission results mid-July; the year is not specified",
+      "url": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/scholarships/adb-jsp"
+    },
+    {
+      "name": "Science Tokyo tuition postponement / exemption for privately funded international graduate students",
+      "levels": ["ms", "phd"],
+      "amount": "Tuition exemption (the amount exempted is not stated on this page)",
+      "covers": "Payment of the enrollment fee and tuition can be postponed; a tuition exemption can be requested except for the first semester",
+      "eligibility": "International graduate students who pay their own expenses",
+      "special": "In the first semester only postponement is available; fees already paid are not refunded",
+      "deadline": "",
+      "deadline_note": "No date on the page read",
+      "url": "https://www.titech.ac.jp/english/student-support/prospective-students/tutiton"
+    },
+    {
+      "name": "MEXT Scholarship for GSEP (University Recommendation, undergraduate)",
+      "levels": ["ug"],
+      "amount": "JPY 120,000 per month",
+      "covers": "Enrollment fee and tuition waived for 4 years",
+      "eligibility": "GSEP applicants who are nominated (8 people); must maintain a GPA of 2.3 or higher",
+      "special": "Applicants for other MEXT programs must decline GSEP's MEXT candidacy",
+      "deadline": "2026-08-21",
+      "deadline_note": "April 2027 round (closed)",
+      "url": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep"
+    }
+  ],
+  "unverified": [
+    "Application Guide PDFs of IGP(A)/(B)/(C) — not read, so the minimum GPA, the full document list and the IGP application fee are unknown",
+    "The MEXT 2027 announcement of the Embassy of Japan in Thailand (th.emb-japan.go.jp returned 403) — closing date and quota for Thailand unknown",
+    "Science Tokyo BOOST (doctoral scholarship for AI) — only found that it exists and cannot be combined with the Support Program; the detail page was not read",
+    "Amgen Scholars / specifically named short research internship programmes at Science Tokyo — not found; only the International Visiting Student programme, which charges tuition",
+    "Thai-side funders (e.g. OCSC, JICA SDGs Global Leader for civil servants) usable at Science Tokyo — no readable page found",
+    "Postdoc postings from robotics labs at Science Tokyo and the job portal (jinji2.jim.titech.ac.jp) — the site's certificate is invalid, so it was not read",
+    "Whether foreign doctoral students at Science Tokyo earn a salary as RA/TA — not found",
+    "Publication / GRE requirements for the PhD — not stated on the readable pages"
+  ]
+}

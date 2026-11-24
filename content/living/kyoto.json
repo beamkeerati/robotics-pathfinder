@@ -1,0 +1,41 @@
+{
+  "inst": "kyoto",
+  "checked": "2026-11-24",
+  "city": "Kyoto",
+  "currency": "JPY",
+  "monthly": {
+    "rent": {"low": 47200, "high": 50000, "note": "low = ห้องเดี่ยว 15 ตร.ม. ใน Okazaki International House (อัตราใหม่ของนักศึกษาที่เข้า Fall 2026 เป็นต้นไป) + ค่าเครื่องนอน 1,500 และอินเทอร์เน็ต 1,500 เยน/เดือนแยก; high = ค่าเช่าตัวอย่าง 50,000 เยน/เดือนจากหน้า Kyoto University ปี 2021 (ข้อมูลเก่า)"},
+    "food": {"low": 40000, "high": null, "note": "ตัวอย่างค่าอาหาร 40,000 เยน/เดือน จากหน้า Kyoto University ปี 2021 (ข้อมูลเก่า)"},
+    "transport": {"low": null, "high": null, "note": "หน้าตัวอย่างระบุเพียงรถบัส 480 เยนต่อเที่ยวไป-กลับ ไม่มีค่ารวมต่อเดือน"},
+    "insurance": {"low": 1600, "high": null, "note": "ประกันสุขภาพแห่งชาติ 1,600 เยน/เดือน และประกันนักศึกษา 1,800 เยน/ปี (ราว 150 เยน/เดือน) ตามตัวอย่างปี 2021; ยังไม่ได้ยืนยันอัตราปัจจุบันจากเมืองเกียวโต"},
+    "phone": {"low": 2000, "high": null, "note": "ค่าบริการพื้นฐานมือถือ ~2,000 เยน/เดือน ไม่รวมค่าโทร (ตัวอย่างปี 2021); อินเทอร์เน็ตในมหาวิทยาลัยฟรี"},
+    "other": {"low": 9000, "high": null, "note": "ค่าน้ำไฟ ~6,000 + ประกันภัยร่วม (mutual) 1,000 + ของใช้จิปาถะ 2,000 เยน/เดือน (ตัวอย่างปี 2021); ไม่รวมค่าตำรา/สันทนาการ"}
+  },
+  "official_total": "JASSO (อ้างในเอกสาร Admissions Guide ของ Kyoto) ระบุค่าครองชีพเฉลี่ยของนักศึกษาต่างชาติในเกียวโต-โอซาก้า 89,000 เยน/เดือน (ไม่รวมค่าเล่าเรียน; จากเอกสาร Student Guide to Japan 2019-2020); ตัวอย่างของ Kyoto Graduate School of Engineering ปี 2021 รวมประมาณ 110,000 เยน/เดือน (ไม่รวมค่าเดินทางและค่าโทร)",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "ไม่พบหน้าทางการที่ระบุว่าทุน MEXT/ทุน SPRING/JSPS ถูกหักภาษีหรือไม่ และไม่พบอัตราหักเงินเดือนของ postdoc/พนักงานที่ Kyoto"
+  },
+  "one_off": [
+    {"label": "ค่าแรกเข้า Okazaki International House (ชำระพร้อมค่าเช่าเดือนแรก)", "amount": 11000, "currency": "JPY"},
+    {"label": "เงินมัดจำห้องเช่าตัวอย่าง (หน้า Kyoto ปี 2021)", "amount": 40000, "currency": "JPY"},
+    {"label": "ค่าสมัครสอบเข้า ป.โท/ป.เอก (Informatics)", "amount": 30000, "currency": "JPY"},
+    {"label": "ค่าแรกเข้ามหาวิทยาลัย (graduate students)", "amount": 282000, "currency": "JPY"}
+  ],
+  "src": [
+    {"title": "Kyoto University International Support Center: Okazaki International House", "url": "https://kuiso.oc.kyoto-u.ac.jp/en/housing/okazaki/"},
+    {"title": "Kyoto University: Examples of living expenses (as of 2021)", "url": "https://crecet.env.kyoto-u.ac.jp/ddp/ddp5/?lang=en"},
+    {"title": "Kyoto University: Support, Living Expenses and Housing (Admissions Guide for International Applicants)", "url": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/5%20Support%E3%83%BBLiving%20Expenses%20and%20Houseing-32cbcfe8489674209670a73006b95716.pdf"},
+    {"title": "Kyoto University FAQ: application, admission and tuition fees", "url": "https://www.kyoto-u.ac.jp/en/education-campus/faq/2-2"},
+    {"title": "Informatics: Guidelines for Admission to the Doctoral Program (April 2027)", "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/doctor-2027-4-en.pdf"}
+  ],
+  "unverified": [
+    "ค่าเช่าอพาร์ตเมนต์ปัจจุบันนอกหอพักมหาวิทยาลัย (ค่า high ใช้ตัวอย่างปี 2021)",
+    "ค่าอาหาร ค่าเดินทาง ค่าโทรศัพท์ ค่าประกันที่เป็นตัวเลขปี 2026-2027 (ตัวอย่างที่มีเป็นปี 2021) จึงตั้งค่า high เป็น null",
+    "เบี้ยประกันสุขภาพแห่งชาติของเมืองเกียวโตตามตารางทางการ และเงินอุดหนุนค่าประกัน (แหล่งที่อ่านขัดแย้งกัน)",
+    "การหักภาษีของทุนและเงินเดือน postdoc/พนักงาน",
+    "ตัวเลขค่าเดินทางต่อเดือนและค่ายา/อื่น ๆ"
+  ]
+}

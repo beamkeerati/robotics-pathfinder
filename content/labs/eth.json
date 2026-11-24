@@ -1,0 +1,121 @@
+{
+  "inst": "eth",
+  "directory": {"title": "ETH Zürich IRIS (Institute of Robotics and Intelligent Systems, D-MAVT) และเว็บของแต่ละ lab ที่เปิดอ่านจริง", "url": "https://www.iris.ethz.ch/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "rsl",
+      "name": "Robotic Systems Lab (RSL)",
+      "pi": "",
+      "dept": "D-MAVT / IRIS (Professur für Robotersysteme)",
+      "url": "https://rsl.ethz.ch/",
+      "fields": ["legged", "control", "rl", "manipulation", "field"],
+      "fit": "high",
+      "focus": "พัฒนาหุ่นยนต์ที่มีแขนและขา (legged robots / legged manipulators) ให้ทำงานในสภาพแวดล้อมขรุขระและท้าทาย ครอบคลุมการออกแบบ actuation อัลกอริทึม control และ optimization สำหรับ locomotion และ manipulation แรงบันดาลใจจากมนุษย์และสัตว์ งานประยุกต์เช่นตรวจสอบอุตสาหกรรม กู้ภัย และ digital fabrication; GitHub ขององค์กรชื่อ leggedrobotics",
+      "members": "ศาสตราจารย์ 1 · postdoc 6 · PhD 34 · senior scientist 1 · research engineer 15 · อื่น ๆ (เจ้าหน้าที่ ช่างเทคนิค นักศึกษาฝึกงาน แขกวิชาการ) · รวม 72 คน (นับจากหน้า People)",
+      "members_n": 72,
+      "intl": "เว็บเป็นภาษาอังกฤษ; ไม่พบข้อมูลสัดส่วนนักศึกษาต่างชาติบนเว็บ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (เว็บ lab ลิงก์ไปเฉพาะสมาคมศิษย์เก่า ETH ทั่วไป)",
+      "join": "หน้า People/Research ของ lab ไม่แสดงช่องทางสมัครหรือตำแหน่งว่างโดยตรง (หน้า open positions ที่ลองเปิดเป็น 404) — ต้องดูประกาศตำแหน่งของ ETH หรือติดต่อ lab โดยตรง ติดต่อ: Professur für Robotersysteme, Leonhardstrasse 21, 8092 Zürich",
+      "levels": ["phd", "postdoc"],
+      "recent": ["Towards Intuitive and Task-Oriented Human-Robot Handovers with Legged Manipulators (Andreea Tulbure, ข่าวบนเว็บ lab)", "ร่วมแสดงหุ่นยนต์ AI 15 ตัวที่ euROBIN Final Event (ข่าวบนเว็บ lab)"],
+      "src": [
+        {"title": "RSL home", "url": "https://rsl.ethz.ch/"},
+        {"title": "RSL people", "url": "https://rsl.ethz.ch/the-lab/people.html"},
+        {"title": "RSL research", "url": "https://rsl.ethz.ch/research.html"}
+      ],
+      "unverified": ["ชื่อหัวหน้า lab (เว็บหน้าแรก/Research ไม่ระบุชื่อ)", "ชื่อหุ่นยนต์เฉพาะรุ่น (หน้า Research ไม่ระบุ)", "alumni ปลายทาง", "ตำแหน่งว่าง/วิธีสมัคร"]
+    },
+    {
+      "id": "crl",
+      "name": "Computational Robotics Lab (CRL)",
+      "pi": "Stelian Coros",
+      "dept": "Department of Computer Science (D-INFK)",
+      "url": "https://crl.ethz.ch/",
+      "fields": ["planning", "control", "legged", "manipulation", "other"],
+      "fit": "medium",
+      "focus": "รวม simulation, algorithms และ data เพื่อสร้างรากฐานของหุ่นยนต์อัจฉริยะรุ่นต่อไป: motion planning, motion control, computational design, learning solution spaces, real-to-sim digital twins และการสอนทักษะให้หุ่นยนต์จากมนุษย์",
+      "members": "ศาสตราจารย์ 1 · senior scientist 1 · postdoc/research associate 3 · PhD 11 · admin 1 · Flink Robotics 2 · รวม 19 คน (นับจากหน้า People)",
+      "members_n": 19,
+      "intl": "เว็บเป็นภาษาอังกฤษ; ไม่พบข้อมูลสัดส่วนต่างชาติ",
+      "alumni": "หน้า People ระบุอดีตสมาชิก 30 คน (PhD 17 · postdoc/research scientist 10 · อื่น ๆ 3) แต่ไม่ระบุว่าไปทำงานที่ไหน; มี spin-off Flink Robotics (สมาชิกปัจจุบัน 2 คน รวม Moritz Geilinger อดีต PhD 2021)",
+      "join": "เว็บมีหน้า student projects (ด้านหุ่นยนต์: crl-ethz.github.io) และ teaching; ไม่พบหน้า openings สำหรับ PhD — ต้องติดตามประกาศตำแหน่งของ ETH หรืออีเมลถึงศาสตราจารย์",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["ไม่พบรายชื่อผลงานล่าสุดบนหน้าแรก (มีหน้า publications แต่ไม่ได้อ่านรายการ)"],
+      "src": [
+        {"title": "CRL home", "url": "https://crl.ethz.ch/"},
+        {"title": "CRL people", "url": "http://crl.ethz.ch/people/index.html"}
+      ],
+      "unverified": ["หุ่นยนต์ที่ใช้เฉพาะรุ่น", "alumni ปลายทาง", "ตำแหน่งว่างที่เปิดอยู่", "ผลงานล่าสุด"]
+    },
+    {
+      "id": "las",
+      "name": "Learning & Adaptive Systems Group (LAS)",
+      "pi": "Andreas Krause",
+      "dept": "Institute for Machine Learning, D-INFK",
+      "url": "https://las.inf.ethz.ch/",
+      "fields": ["rl", "control", "other"],
+      "fit": "medium",
+      "focus": "กลุ่ม machine learning ที่เน้น online / active / reinforcement learning และ probabilistic modeling เพื่อ optimization, control และการตัดสินใจภายใต้ความไม่แน่นอน มีงานร่วมด้าน robot learning (เช่นบทความ CoRL 2026 ร่วมกับ Abbeel และ Sferrazza) แต่ไม่ใช่ lab หุ่นยนต์ขา",
+      "members": "ศาสตราจารย์ 1 · postdoc 4 · PhD 14 · อื่น ๆ 2 · รวม 21 คน (นับจากหน้า People)",
+      "members_n": 21,
+      "intl": "เว็บเป็นภาษาอังกฤษ; ไม่พบข้อมูลสัดส่วนต่างชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "มีหน้า openings ที่ https://las.inf.ethz.ch/openings (ยังไม่ได้อ่านรายละเอียด)",
+      "levels": ["phd", "postdoc"],
+      "recent": ["Tactile Curiosity Drives Robot Interaction (CoRL 2026, ตามที่หน้าแรกระบุ)"],
+      "src": [
+        {"title": "LAS home", "url": "https://las.inf.ethz.ch/"},
+        {"title": "LAS people", "url": "https://las.inf.ethz.ch/people"}
+      ],
+      "unverified": ["เนื้อหาหน้า openings", "alumni ปลายทาง", "ระดับที่รับ MS/intern"]
+    },
+    {
+      "id": "srl",
+      "name": "Soft Robotics Lab (SRL)",
+      "pi": "",
+      "dept": "D-MAVT / IRIS",
+      "url": "https://srl.ethz.ch/",
+      "fields": ["soft", "rl", "manipulation"],
+      "fit": "low",
+      "focus": "Soft and Biohybrid Robotics; ตัวอย่างบนหน้าแรกคือมือหุ่นยนต์ที่เดินได้ ซึ่งเรียนรู้ใช้นิ้วเป็นขาผ่าน machine learning ใน simulation",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้าสมาชิกเปิดไม่ได้)",
+      "members_n": null,
+      "intl": "เว็บเป็นภาษาอังกฤษ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ (หน้าแรกไม่มีลิงก์ openings)",
+      "levels": ["phd"],
+      "recent": ["Walking robotic hand ที่เรียนรู้ผ่าน ML ใน simulation (ข่าวหน้าแรก)", "Engineering Biohybrid Robots: Performance-Driven Biofabrication and Design (PhD thesis, Aiste Balciunaite, defended 17 Nov 2026)"],
+      "src": [{"title": "SRL home", "url": "https://srl.ethz.ch/"}],
+      "unverified": ["ชื่อหัวหน้า lab (เว็บไม่ระบุ; ชื่อ Katzschmann ปรากฏเฉพาะลิงก์โซเชียลท้ายหน้า)", "จำนวนสมาชิก", "alumni", "วิธีสมัคร"]
+    },
+    {
+      "id": "asl",
+      "name": "Autonomous Systems Lab (ASL)",
+      "pi": "",
+      "dept": "D-MAVT / IRIS",
+      "url": "https://asl.ethz.ch/",
+      "fields": ["field", "perception", "other"],
+      "fit": "low",
+      "focus": "หน้าแรกให้ข้อมูลน้อย: จากข่าวมีสปินออฟ RoBoa (Swiss Technology Award 2024), รางวัลงาน multisensor fusion และงาน robotics ด้าน aquaculture ของ guest researcher",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้า People โหลดด้วย JavaScript อ่านไม่ได้)",
+      "members_n": null,
+      "intl": "เว็บเป็นภาษาอังกฤษ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ",
+      "levels": [],
+      "recent": ["RoBoa spin-off ชนะ Swiss Technology Award 2024 (ข่าวบนเว็บ lab)", "Rik Girod best paper award, IEEE MFI 2024"],
+      "src": [{"title": "ASL home", "url": "https://asl.ethz.ch/"}],
+      "unverified": ["ชื่อหัวหน้า lab", "หัวข้อวิจัยหลัก", "จำนวนสมาชิก", "alumni", "วิธีสมัคร"]
+    }
+  ],
+  "funding": [
+    "ETH ESOP (Excellence Scholarship & Opportunity Programme) สำหรับ Master: CHF 12,000 ต่อภาคเรียน (ครอบคลุมค่าครองชีพ/เล่าเรียน) + ยกเว้นค่าเล่าเรียน; ตั้งแต่ HS27 เพิ่มเป็น CHF 13,500 ต่อภาคเรียน; ตลอดหลักสูตร 3–4 ภาคเรียน; ปี 2027/28 วางแผนให้ประมาณ 60 ทุน; ต้องจบ Bachelor ระดับท็อปราว 10% และส่ง pre-proposal ของ thesis; เปิดรับ 1–30 พ.ย. 2026 (23:59 CET) สำหรับเริ่ม HS27; แจ้งผลปลายเดือนมีนาคม",
+    "นักศึกษา PhD ของ ETH เป็นพนักงานรับเงินเดือน (fixed-rate salary): ปีแรกเป็นอัตราเริ่มต้น และปรับขึ้นตามขั้นในปีที่ 2–3 ไม่ปรับต่อตั้งแต่ปีที่ 4; หน้าเงินเดือนทางการที่อ่านไม่แสดงตัวเลข CHF (ต้องดูตารางอัตรา 2026 ใน HR/หน้า Salary เอง)"
+  ],
+  "funding_src": [
+    {"title": "ETH Excellence Scholarship (ESOP)", "url": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html"},
+    {"title": "ETH Salary (doctoral students, postdocs)", "url": "https://ethz.ch/en/the-eth-zurich/working-teaching-and-research/welcome-center/employment-contract-and-salary/salary.html"}
+  ],
+  "notes": "ESOP ปิดรับ 30 พ.ย. 2026 — เหลือเวลาน้อยมากถ้าจะสมัครรอบ HS27. เว็บของ lab ที่ ETH หลายแห่งไม่แสดงรายชื่อสมาชิกหรือตำแหน่งว่างผ่านเครื่องมืออ่านเว็บ; ควรเปิดดูหน้า People/Openings ด้วยตนเองอีกครั้ง. กลุ่มที่รู้จักกันดีเรื่องหุ่นยนต์ขา คือ RSL แต่หน้าเว็บที่อ่านไม่ระบุชื่อหัวหน้า lab."
+}

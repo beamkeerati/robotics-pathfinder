@@ -1,0 +1,67 @@
+{
+ "inst": "googledm",
+ "city": "Mountain View, CA",
+ "currency": "USD",
+ "monthly": {
+  "rent": {
+   "low": 3075,
+   "high": 4100,
+   "note": "Stanford gives rent+food+personal as a single lump of 36,900 per academic year (3 quarters; the page does not state the number of months); low = ÷12, high = ÷9; this figure already includes food and personal items"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "Included in the rent line"
+  },
+  "transport": {
+   "low": 528,
+   "high": 703,
+   "note": "6,330/year; low ÷12, high ÷9"
+  },
+  "insurance": {
+   "low": 734,
+   "high": 734,
+   "note": "Cardinal Care 8,808/year ÷ 12 = 734; no page found saying the scholarship pays for it; remove if it is paid for you"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "Not separate, included in personal"
+  },
+  "other": {
+   "low": 49,
+   "high": 65,
+   "note": "Books and supplies 585/year (personal is already included in the rent line)"
+  }
+ },
+ "official_total": "[No figure from Google DeepMind itself; Stanford used as reference] Stanford's 2026-27 estimate: living costs (rent/food/personal) 36,900 + transport 6,330 + books 585 + Cardinal Care insurance 8,808 dollars per academic year; ÷12 ≈ 4,052/month including insurance",
+ "official": false,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "This is an employer that pays a salary: salary tax is not estimated, so salary_deduction_pct is set to null (no official page gives a calculation example)"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "Stanford Financial Aid: Graduate (STEP) student budget 2026-27",
+   "url": "https://financialaid.stanford.edu/grad/step/index.html"
+  },
+  {
+   "title": "UCLA Finance: Scholarships and fellowships paid to nonresident aliens",
+   "url": "https://finance.ucla.edu/tax-records/tax-services/scholarships-fellowships-nonresident-aliens"
+  },
+  {
+   "title": "IRS: Withholding federal income tax on scholarships, fellowships and grants paid to nonresident aliens",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/withholding-federal-income-tax-on-scholarships-fellowships-and-grants-paid-to-nonresident-aliens"
+  }
+ ],
+ "unverified": [
+  "The page does not state the number of months the budget covers (3 quarters ≈ 9 months), so a ÷12 to ÷9 range is given",
+  "The page does not separate rent/food/personal",
+  "No Stanford tax page of its own found",
+  "Google DeepMind has no cost-of-living page; the Stanford (Bay Area) graduate student budget is used as a proxy; actual rents for employees may be higher",
+  "Salary tax not estimated (salary_deduction_pct = null)"
+ ],
+ "checked": "2026-11-24"
+}

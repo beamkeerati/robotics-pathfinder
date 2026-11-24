@@ -1,0 +1,51 @@
+{
+  "inst": "cityu",
+  "directory": {"title": "CityU Scholars profile (Peng Yin) + CityU lab pages", "url": "https://scholars.cityu.edu.hk/en/persons/pengyin/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "gairlab",
+      "name": "General Autonomous Intelligent Robotics Laboratory (GAIRLAB)",
+      "pi": "Peng Yin",
+      "dept": "Department of Mechanical Engineering",
+      "url": "https://scholars.cityu.edu.hk/en/persons/pengyin/",
+      "fields": ["slam", "planning", "rl", "field", "perception"],
+      "fit": "low",
+      "focus": "robotics ทั่วไป: field robotics, SLAM, planning, multi-agent systems, RL และ embodied AI ตั้งแต่ 2023 ผลงานเด่น: place recognition survey และ iLoc (T-RO 2025), MetaSLAM (multi-robot), EgoNav (RA-L, ระบุ พ.ย. 2026)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "ไม่พบข้อมูลบนเว็บ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "โปรไฟล์ระบุ Accepting PhD Students; ติดต่อผ่านช่องทางบนหน้าโปรไฟล์ (อีเมลบนหน้าอ่านไม่ได้) โทร +852 34428834 ห้อง LI-6387",
+      "levels": ["phd"],
+      "recent": ["EgoNav: Bridging Learned Waypoints and Geometry-Aware Local Control for Robust Indoor Navigation (RA-L, listed Nov 2026)", "General Place Recognition Survey: Towards Real-World Autonomy (T-RO 2025)", "iLoc: An Adaptive, Efficient, and Robust Visual Localization System (T-RO 2025)"],
+      "src": [{"title": "Peng Yin, CityU Scholars", "url": "https://scholars.cityu.edu.hk/en/persons/pengyin/"}],
+      "unverified": ["เว็บแล็บของเอง", "จำนวนสมาชิก", "ศิษย์เก่า", "งาน legged (ไม่พบ)", "หน้าคณะ MNE ของ Peng Yin เปิดไม่ได้ข้อมูล"]
+    },
+    {
+      "id": "underwater",
+      "name": "CityUHK Underwater Robotics (student team)",
+      "pi": "Ray Chak Chung Cheung (supervisor)",
+      "dept": "ทีมนักศึกษาข้ามภาควิชา (EE/ME/Data Science)",
+      "url": "https://www.ee.cityu.edu.hk/~rovteam/",
+      "fields": ["field", "other"],
+      "fit": "low",
+      "focus": "ทีม AUV/ROV และ STEM education ตั้งปี 2005 ตั้งใหม่ปี 2017 ประมาณ 30 คน นี่เป็นทีมนักศึกษา ไม่ใช่แล็บวิจัยบัณฑิต",
+      "members": "ประมาณ 30 นักศึกษา (ตามหน้าทีม) supervisor 4 คน",
+      "members_n": 30,
+      "intl": "ทีมหลากหลายเชื้อชาติ (multicultural)",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ",
+      "levels": [],
+      "recent": [],
+      "src": [{"title": "Team page", "url": "https://www.ee.cityu.edu.hk/~rovteam/"}],
+      "unverified": ["การรับสมัคร", "ความเกี่ยวข้องกับ legged/RL"]
+    }
+  ],
+  "funding": [
+    "ไม่ได้ตรวจยืนยันจากหน้าทางการของ CityU (หน้า pg / HKPFS ของ CityU โหลดไม่ได้เนื้อหา) — ผลค้นหาเห็นเพียงสไนเป็ตว่า HKPFS ปี 2027/28 HK$28,700/เดือน และ studentship 2023/24 HK$17,800/เดือน ซึ่งยังไม่ยืนยัน",
+    "HKPFS เป็นทุนรัฐบาลฮ่องกงที่ใช้ร่วมกันทุกมหาวิทยาลัย ตัวเลขยืนยันได้จากหน้า HKU Graduate School ในไฟล์ hku.json"
+  ],
+  "funding_src": [],
+  "notes": "ข้อสำคัญ: Pakpong Chirarattananon (RIS Lab, CityU) ย้ายไป University of Toronto แล้ว (หน้า ris.bme.cityu.edu.hk redirect ไป climb.mie.utoronto.ca) จึงไม่นับเป็นแล็บ CityU. ค้นไม่พบแล็บ legged/humanoid ที่เปิดอ่านได้ที่ CityU; Lu Liu (Mechanical Engineering, multi-robot control) พบเฉพาะในผลค้นหา ไม่ได้เปิดหน้ายืนยัน จึงไม่ได้ใส่"
+}

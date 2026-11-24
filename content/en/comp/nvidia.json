@@ -1,0 +1,34 @@
+{
+  "inst": "nvidia",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "NVIDIA Graduate Fellowship: cumulative number of awards since the programme began",
+      "value": "More than 220 awards worth about USD 8 million in total since 2002 (an average of about 9 awards per year, calculated from the official figures, not an acceptance rate)",
+      "year": "2026",
+      "official": true,
+      "note": "The number of applicants is not disclosed, so an acceptance rate cannot be calculated; the per-year average is a simple division of the figures NVIDIA gives",
+      "src": {"title": "NVIDIA Opens Applications for 2027-2028 Graduate Fellowships", "url": "https://blogs.nvidia.com/blog/applications-open-graduate-fellowship-awards-2026"}
+    },
+    {
+      "level": "intern",
+      "what": "Seattle Robotics Lab: number of home universities of 2026 interns stated on the lab page",
+      "value": "The 2026 intern list comes from at least 13 institutions (Toronto, UCLA, KAIST, TU Darmstadt, Rice, UIUC, Zurich, Princeton, Mila, CMU, Georgia Tech, MIT, King's College London); the number of people is not stated",
+      "year": "2026",
+      "official": true,
+      "note": "Not an acceptance rate, but it shows the profile of those who got places (top research universities)",
+      "src": {"title": "NVIDIA Seattle Robotics Lab", "url": "https://research.nvidia.com/labs/srl/"}
+    }
+  ],
+  "signals": [
+    "The Research Intern Robotics Summer 2027 posting asks for first-author publications at RSS/CoRL/ICRA/NeurIPS etc. and requires a PhD student (read from a mirror)",
+    "The Graduate Fellowship says applicants with no PhD experience at all have very little chance of an award, and you must have completed the first year of the PhD",
+    "The 2027 intern posting was posted 2026-09-23 and the mirror shows applications open until at least 2026-09-25 (a short application window)"
+  ],
+  "read": "The assessment is that during the master's at Kookmin, getting an NVIDIA research internship is fairly hard because the 2027 robotics postings that could be read focus on PhD students with top-venue publications; the more realistic path is to build up papers during the master's, then use the PhD (starting 2029) as the base to apply for internships and the Graduate Fellowship from year 2 of the PhD",
+  "unverified": [
+    "No official number of applicants or acceptance rate found for the Graduate Fellowship or internships",
+    "No figure found for the number of interns per year at the Seattle Robotics Lab"
+  ]
+}

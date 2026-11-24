@@ -1,0 +1,86 @@
+{
+  "inst": "hokkaido",
+  "checked": "2026-11-24",
+  "city": "Sapporo",
+  "currency": "JPY",
+  "monthly": {
+    "rent": {
+      "low": null,
+      "high": 38000,
+      "note": "High end ¥38,000 = one-room to 1LDK near campus (Kita-12/Kita-18 areas). The university says international dorms and share houses are cheaper but gives no figure (year of data not stated)"
+    },
+    "food": {
+      "low": null,
+      "high": null,
+      "note": "No monthly figure on the official pages (only single item prices)"
+    },
+    "transport": {
+      "low": null,
+      "high": null,
+      "note": "Not found. Most students walk or cycle and about 7% use bus or subway (base fares ¥200-210)"
+    },
+    "insurance": {
+      "low": null,
+      "high": null,
+      "note": "National Health Insurance premium not found on the pages I read"
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": "Not found"
+    },
+    "other": {
+      "low": null,
+      "high": null,
+      "note": "Not found. Utilities of ¥12,000 per month are given on the Living page (not entered in any field to avoid double-counting against the official total)"
+    }
+  },
+  "official_total": "Hokkaido University estimates about ¥100,000 per month for a single student (e3 Living costs page; tuition not included)",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "No tax or social-insurance information for stipends or doctoral pay on the pages I read. MEXT pays ¥144,000-145,000 per month (whether it is taxed was not confirmed)"
+  },
+  "one_off": [
+    {
+      "label": "e3 Special Selection exam fee (waived for MEXT recipients or prospective recipients)",
+      "amount": 30500,
+      "currency": "JPY"
+    },
+    {
+      "label": "Entrance fee (waived for MEXT/CSC recipients; self-supported students can apply for a waiver)",
+      "amount": 282000,
+      "currency": "JPY"
+    },
+    {
+      "label": "First-semester tuition (¥267,900 per semester; waived for MEXT/CSC recipients)",
+      "amount": 267900,
+      "currency": "JPY"
+    }
+  ],
+  "src": [
+    {
+      "title": "e3 Living costs and tuition fee support",
+      "url": "https://eprogram.eng.hokudai.ac.jp/e3/scholarships/fees"
+    },
+    {
+      "title": "Hokkaido University: Living in Hokkaido",
+      "url": "https://futuregrad.oia.hokudai.ac.jp/living-environment?lang=en"
+    },
+    {
+      "title": "e3 Special Selection guidelines, April 2027 enrollment",
+      "url": "https://eprogram.eng.hokudai.ac.jp/e3/images/documents/Guidline_SS_DDP_MEXT/Guideline_SS_APR2027.pdf"
+    },
+    {
+      "title": "Hokkaido University International Houses",
+      "url": "https://www.oia.hokudai.ac.jp/cier/housing/?wovn=en"
+    }
+  ],
+  "unverified": [
+    "International House dormitory rent (the fee table is a spreadsheet that could not be opened)",
+    "Food, monthly transport, phone and NHI premium",
+    "Taxation of MEXT/JSPS stipends and deduction rate on RA pay",
+    "The Living page does not state the year of the rent and utilities figures"
+  ]
+}

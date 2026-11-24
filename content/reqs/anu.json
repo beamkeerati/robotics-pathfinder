@@ -1,0 +1,97 @@
+{
+  "inst": "anu",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "Doctor of Philosophy (PhD, 4 ปีตามหน้า School of Engineering) และ Master of Philosophy (MPhil, 2 ปี) ที่ School of Engineering และ School of Computing (ANU College of Systems and Society); สอนเป็นภาษาอังกฤษ; สายหุ่นยนต์: Systems Theory and Robotics, CIICADA Lab, Robotics Group (Computing)",
+      "language": [
+        "ต้องผ่านเกณฑ์ภาษาอังกฤษของ ANU ก่อนรับ offer (สมัครได้โดยยังไม่ผ่าน แต่ต้องแสดงตอนรับ offer) — ยอมรับ IELTS, TOEFL iBT, Cambridge C1 Advanced, PTE Academic",
+        "ตัวเลขคะแนนขั้นต่ำสำหรับ HDR ไม่ปรากฏบนหน้าที่อ่านได้ (หน้า English language requirements ไม่ลงเลข) — ดู unverified"
+      ],
+      "academic": [
+        "PhD: ปริญญาตรีออสเตรเลียเกียรตินิยมอย่างน้อยอันดับ 2 (บางโปรแกรมอาจต้องอันดับ 1 ชั้นสูง) หรือเทียบเท่า, หรือปริญญาอื่นที่มีส่วนวิจัย/วิทยานิพนธ์มาก, หรือ combination ของคุณวุฒิ ผลงานตีพิมพ์ และประสบการณ์ที่เกี่ยวข้อง",
+        "School of Engineering: ผู้สมัครที่สำเร็จส่วนใหญ่อยู่ใน 5–10% บนของรุ่น",
+        "ทุน URS ต้องมี H1 (เกียรตินิยมอันดับ 1) หรือเทียบเท่า; ปริญญาโท coursework/Graduate Diploma ที่เทียบเท่าเกียรตินิยมอันดับ 1 หรือ 2 ชั้นสูงก็พิจารณาได้ (หน้าทุนรอบกลาง)"
+      ],
+      "special": [
+        "ต้องได้ supervisor ที่ ANU สนับสนุนก่อนจึงจะรับเข้าได้ (School of Engineering: ไม่ว่าใบสมัครจะดีแค่ไหนก็รับไม่ได้ถ้าไม่มี supervisor)",
+        "ส่งอีเมลหา supervisor พร้อม CV ปัจจุบันและ research proposal สั้น ๆ; supervisor จะติดต่อกลับหากสนใจ แล้วจึงยื่นใบสมัครทางการผ่านพอร์ทัล ANU",
+        "ใบสมัครต้องมี research proposal และ referee report 3 ฉบับ (ระบุผู้ให้ข้อเสนอแนะผ่านพอร์ทัล); ถ้าเอกสารไม่ครบ ANU ให้เวลา 30 วันก่อนปฏิเสธ; แนะนำยื่นก่อนวันปิดทุน 2–3 สัปดาห์เพื่อให้ referee ทัน",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ขั้นต่ำ (ระบุว่า 'research publications' นับเป็นส่วนหนึ่งของ combination ของคุณวุฒิ)"
+      ],
+      "docs": ["ใบสมัครออนไลน์", "CV", "research proposal", "transcript และใบรับรองจบ (สีและมีคำแปลภาษาอังกฤษ)", "referee report 3 ฉบับ", "หลักฐานภาษาอังกฤษเมื่อรับ offer"],
+      "deadlines": [
+        {"label": "ทุนกลาง Round 1 (ต่างชาติ) — เข้าเรียนปี 2027 (ภายใน 31 มี.ค.)", "date": "", "note": "ปิด 31 สิงหาคม ของปีก่อนเริ่มเรียน (หน้าไม่พิมพ์ปี); รอบสำหรับ entry 2027 ปิดไปแล้ว; domestic ปิด 26 ต.ค. 2026"},
+        {"label": "ทุนกลาง Round 2 (ต่างชาติและ domestic) — เริ่มภายใน 31 ส.ค. ของปีเดียวกัน", "date": "", "note": "ปิด 15 เมษายน (หน้าไม่พิมพ์ปี) รอบเล็กกว่า"}
+      ],
+      "fees": "ค่าเล่าเรียนต่างชาติไม่พบตัวเลขบนหน้าที่อ่านได้; ผู้ได้ RTP จะได้ RTP Fee Offset (รวม OSHC reimbursement สำหรับต่างชาติ) และ ANU มีหน้า Tuition Fee Scholarships (ไม่ได้อ่านรายละเอียด). Stipend ทุนกลางรอบ 2027 = AUD 40,475/ปี ปลอดภาษีสำหรับเต็มเวลา",
+      "how": "หา supervisor ที่ ANU Engineering/Computing → อีเมลพร้อม CV + proposal → เมื่อ supervisor รับ ยื่นใบสมัครทาง ANU application portal (เลือก 'Australia: ANU – Other Scholarship' เพื่อเข้าพิจารณาทุนทั้งหมด) → เอกสารและ referee 3 ฉบับ → ผลทุนส่งอีเมล ต้องตอบรับภายใน 2 สัปดาห์",
+      "src": [
+        {"title": "Postgraduate research (ANU School of Engineering)", "url": "https://eng.anu.edu.au/study/postgraduate-research"},
+        {"title": "Postgraduate research — how to apply (ANU Study)", "url": "https://study.anu.edu.au/apply/postgraduate-research"},
+        {"title": "Research Degree Scholarships (ANU Research)", "url": "https://research.anu.edu.au/postgraduate-research-candidates/research-degree-scholarships"},
+        {"title": "English language requirements (ANU Study)", "url": "https://study.anu.edu.au/apply/english-language-requirements"},
+        {"title": "PhD and MPhil FAQs (ANU College of Systems and Society)", "url": "https://systems.anu.edu.au/study/phd-mphil/faqs"}
+      ]
+    },
+    "ms": {
+      "programmes": "Master of Philosophy (MPhil) 2 ปี สายวิจัยที่ School of Engineering; ปริญญาโท coursework (เช่น Master of Engineering สาย mechatronics) ไม่ได้อ่านหน้าหลักสูตร",
+      "language": ["ต้องผ่านเกณฑ์ภาษาอังกฤษของ ANU (ไม่พบตัวเลข)"],
+      "academic": ["MPhil: ปริญญาตรีออสเตรเลียหรือสูงกว่าที่ได้เกรดรวม Distinction ขึ้นไป หรือเทียบเท่า หรือคุณวุฒิ/ประสบการณ์ที่เกี่ยวข้อง"],
+      "special": ["ต้องมี supervisor สนับสนุนเช่นเดียวกับ PhD"],
+      "docs": ["เช่นเดียวกับ PhD"],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูลบนเว็บ; URS ให้ทุน MPhil ได้ 1.5 ปี",
+      "how": "เส้นทางเดียวกับ PhD (supervisor → ใบสมัครออนไลน์)",
+      "src": [
+        {"title": "Postgraduate research (ANU School of Engineering)", "url": "https://eng.anu.edu.au/study/postgraduate-research"},
+        {"title": "Postgraduate research — how to apply (ANU Study)", "url": "https://study.anu.edu.au/apply/postgraduate-research"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "Robotics Group (School of Computing) แจ้งว่ากำลังรับ Postdoc (ระดับ A4–B) สายหุ่นยนต์ planning/decision-making",
+      "language": [],
+      "academic": ["ไม่พบเกณฑ์ทางการบนหน้าที่อ่าน"],
+      "special": ["หน้า Join Robotics ระบุตำแหน่ง Postdoc/Research Engineer/Assistant ด้านพื้นฐาน planning ที่หุ่นยนต์"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "เงินเดือนระดับ A4–B ตามหน้า (ไม่ระบุตัวเลข)",
+      "how": "ติดต่ออีเมลกลุ่ม (robotics.comp.cecc ที่ anu.edu.au) หรืออาจารย์ Hanna Kurniawati / Rahul Shome",
+      "src": [{"title": "Join Robotics (ANU School of Computing)", "url": "https://comp.anu.edu.au/join/robotics/"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Australian Government Research Training Program (RTP) Stipend Scholarship (ANU)",
+      "levels": ["phd", "ms"],
+      "amount": "AUD 40,475 ต่อปี (full-time base RTP stipend rate 2027) จ่ายทุก 2 สัปดาห์",
+      "covers": "ค่าครองชีพ 3.5 ปี (PhD); ต่างชาติที่ได้ RTP มีสิทธิ์ OSHC reimbursement ภายใต้ RTP Fee Offset (หน้าทุนไม่ได้ลงรายละเอียดค่าเล่าเรียนเพิ่ม)",
+      "eligibility": "ผู้สมัคร HDR ต่างชาติหรือในประเทศ ที่เข้าเกณฑ์รับเข้า; แข่งขันตามผลการเรียน (academic merit)",
+      "special": "ไม่ต้องสมัครแยก (เลือกในใบสมัครรับเข้า); ผู้สมัครปัจจุบันที่เรียนมาไม่ถึง 1 ปี ใช้ฟอร์มพิเศษ",
+      "deadline": "",
+      "deadline_note": "Round 1 ต่างชาติ 31 สิงหาคม (เข้าเรียนถึง 31 มี.ค. ของปีถัดไป); Round 2 15 เมษายน (เข้าเรียนถึง 31 ส.ค.); domestic Round 1 ปี 2026 ปิด 26 ต.ค. 2026",
+      "url": "https://study.anu.edu.au/scholarships/find-scholarship/australian-government-research-training-program-rtp-stipend"
+    },
+    {
+      "name": "ANU University Research Scholarship (URS)",
+      "levels": ["phd", "ms"],
+      "amount": "AUD 40,475 ต่อปี (full-time base stipend 2027)",
+      "covers": "ค่าครองชีพ 3.5 ปี (PhD) หรือ 1.5 ปี (MPhil); เดินทางและย้ายไปแคนเบอร์รา, thesis allowance, dependent child allowance",
+      "eligibility": "ผู้สมัครในประเทศหรือต่างชาติ ที่มีเกียรตินิยมอันดับ 1 (H1) หรือเทียบเท่า และไม่ใช่ Industry PhD ที่ได้ทุนเต็มเวลา; งานวิจัยสอดคล้องกับทิศทางเชิงกลยุทธ์ของ ANU",
+      "special": "ไม่ต้องสมัครแยกสำหรับผู้สมัครใหม่",
+      "deadline": "",
+      "deadline_note": "รอบเดียวกับ RTP: ต่างชาติ Round 1 ปิด 31 สิงหาคม; Round 2 ปิด 15 เมษายน",
+      "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships"
+    }
+  ],
+  "unverified": [
+    "คะแนน IELTS/TOEFL ขั้นต่ำสำหรับ PhD/MPhil ของ ANU (หน้า English language requirements ไม่ลงตัวเลข; หน้า policy ที่ลองเปิดอ่านไม่ได้; ผลค้นหาบอกเพียงว่า policy ทั่วไปมี 6.5/6.0 แต่ไม่ใช่ HDR)",
+    "ค่าเล่าเรียน PhD/MPhil ต่างชาติรายปี และรายละเอียด Tuition Fee Scholarships",
+    "วันปิดรับทุนกลางรอบ 2028–2029 (หน้าไม่ระบุปี); Round 1 ปี 2026 ต่างชาติปิด 31 สิงหาคม ไปแล้ว (หน้าไม่พิมพ์ปี)",
+    "ปริญญาโท coursework สายหุ่นยนต์/mechatronics ของ ANU, เกณฑ์รับ ค่าเล่าเรียน (หน้า programsandcourses.anu.edu.au โหลดไม่ได้)",
+    "โปรแกรม summer/vacation research ที่เปิดให้นักศึกษาต่างชาติ: ผลค้นหาแนะว่า ANU Summer Research Scholarship เปิดให้นักศึกษา ANU และ AU/NZ ภายนอก และหลายโรงเรียนไม่เปิดรอบ 2025/26 — ไม่ได้อ่านหน้าทางการ จึงไม่ใส่ระดับ intern",
+    "ข้อกำหนดวีซ่านักเรียน (ไม่ได้อ่านหน้าทางการ)",
+    "งานวิจัย legged locomotion ที่ ANU: ไม่พบกลุ่มบนเว็บทางการ",
+    "อันดับ QS ปี 2026 ของ ANU = 32 (ข่าว ANU); หน้า ANU Study ปัจจุบันแสดงอันดับ 29 ใน QS World University Rankings 2027"
+  ]
+}

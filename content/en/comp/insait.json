@@ -1,0 +1,60 @@
+{
+ "inst": "insait",
+ "checked": "2026-11-24",
+ "items": [
+  {
+   "level": "intern",
+   "what": "INSAIT SURF 2026 (Summer Research Program for Bachelor's Students)",
+   "value": "15 selected from more than 2,800 applicants worldwide (under 1%)",
+   "year": "2026",
+   "official": true,
+   "note": "The selected include 1 person from Thailand; open to bachelor's students only",
+   "src": {
+    "title": "INSAIT: over 2,800 applicants, only 15 selected",
+    "url": "https://insait.ai/with-over-2800-applicants-for-summer-internship-at-insait-only-15-top-students-get-the-opportunity-to-study-and-work-in-sofia/"
+   }
+  },
+  {
+   "level": "intern",
+   "what": "INSAIT SURF 2025",
+   "value": "10 selected from more than 4,000 applicants from over 150 countries",
+   "year": "2025",
+   "official": true,
+   "src": {
+    "title": "INSAIT welcomes the 2025 Summer Research Fellows",
+    "url": "https://insait.ai/insait-welcomes-the-2025-summer-research-fellows-10-selected-from-over-4000-applicants-worldwide/"
+   }
+  },
+  {
+   "level": "phd",
+   "what": "INSAIT PhD first cohort (applications in 2022)",
+   "value": "8 selected from more than 250 applicants",
+   "year": "2022",
+   "official": true,
+   "note": "Old figure; no figure for newer rounds",
+   "src": {
+    "title": "INSAIT's first PhD students",
+    "url": "https://foundation.insait.ai/insaits-first-phd-students-include-all-time-ranked-international-olympiad-winners-and-top-talent-from-some-of-worlds-best-universities/"
+   }
+  },
+  {
+   "level": "phd",
+   "what": "INSAIT PhD: funding and expectations on publications",
+   "value": "Funding EUR 39,684 per year before tax, up to 5 years · should have at least 3 top-tier publications (rule of thumb) · applications accepted all year, results within 2 months",
+   "year": "2026",
+   "official": true,
+   "note": "Not an admission statistic but evidence of the level of expectation",
+   "src": {
+    "title": "PhD at INSAIT",
+    "url": "https://insait.ai/phd/"
+   }
+  }
+ ],
+ "signals": [
+  "INSAIT's PhD criteria state that applicants should generally have at least 3 top-tier publications"
+ ],
+ "read": "Assessment: SURF is extremely narrow and open only to bachelor's students (he is already a master's student and may not qualify); the PhD requires a clear publication record, which is a target that can be planned for during his studies at Kookmin",
+ "unverified": [
+  "Number of applicants and admitted PhD students in the most recent year"
+ ]
+}

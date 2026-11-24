@@ -1,0 +1,71 @@
+{
+  "inst": "hmgrobotics",
+  "directory": {
+    "title": "Hyundai Motor Group Robotics LAB (현대자동차그룹 로보틱스랩)",
+    "url": "https://robotics.hyundai.com/"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "robotics-lab",
+      "name": "Hyundai Motor Group Robotics LAB (현대자동차그룹 로보틱스랩)",
+      "pi": "",
+      "dept": "Hyundai Motor Company / Kia, Korea (Korean news ties it to the 의왕연구소 Uiwang research centre)",
+      "url": "https://robotics.hyundai.com/",
+      "fields": [
+        "humanoid",
+        "manipulation",
+        "control",
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "News from Korea JoongAng Daily (2024) and Money Today (Nov 2026) says the Hyundai Motor/Kia Robotics LAB develops mobile dual-arm robots (robot hardware, software, autonomous mobility, robot hands) and co-established research labs with SNU, POSTECH and KIST through Hyundai NGV (3 years); the lab's robotics.hyundai.com web page is JavaScript and only the name '로보틱스랩' could be read, so there are no product details from an official page; no information that the lab does legged locomotion",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "Not found on the web",
+      "alumni": "Not found on the web (note from the user: Kookmin RC Lab alumni often go to the Hyundai Motor Robotics Lab, which was not checked in this round)",
+      "join": "Apply through talent.hyundai.com (Hyundai Motor Company's recruitment site; only the queue page could be read, no postings visible); old postings listed on the aggregator embedded.jobs (expired): Robotics Service System Development, Bi-Manipulator Control at Uiwang, mid/senior level; Hyundai Motor Group Global Tech Talent Recruitment 2026 had no Robotics LAB positions (only Boston Dynamics in Waltham); a Segye news item (2026-04-29) reports that Robotics LAB will move to the AVP division from May 2026 (news, not yet confirmed from an official page)",
+      "levels": [
+        "job"
+      ],
+      "recent": [
+        "Mobile dual-arm robot technology (Money Today 2026-11-13)",
+        "Joint research lab with SNU/POSTECH/KIST via Hyundai NGV (2024-10-23)"
+      ],
+      "src": [
+        {
+          "title": "Hyundai Motor Group Robotics LAB (robotics.hyundai.com; JavaScript page, only the name could be read)",
+          "url": "https://robotics.hyundai.com/"
+        },
+        {
+          "title": "Hyundai Motor Company Careers (talent.hyundai.com; only the queue page could be read)",
+          "url": "https://talent.hyundai.com"
+        },
+        {
+          "title": "Korea JoongAng Daily: Hyundai and universities unite for research lab to advance dual-arm robot technology (2024-10-23)",
+          "url": "https://www.koreajoongangdaily.com/news/2024-10-23/national/kcampus/Hyundai-and-universities-unite-for-research-lab-to-advance-dualarm-robot-technology/2161580"
+        },
+        {
+          "title": "Money Today (2026-11-13): Robotics Lab developing mobile dual-arm robots",
+          "url": "https://www.mt.co.kr/en/industry/2026/11/13/2026111215523421470"
+        }
+      ],
+      "unverified": [
+        "the lab's products/work from an official page (robotics.hyundai.com cannot be read)",
+        "street address (not found; news ties it to the 의왕연구소 Uiwang, Gyeonggi-do without giving a number)",
+        "currently open positions on talent.hyundai.com",
+        "number of members, language used in the lab"
+      ]
+    }
+  ],
+  "funding": [
+    "No scholarships or international student programmes of the Robotics LAB were found; there is a joint research project with SNU/POSTECH/KIST (2024 news) but it is not a student scholarship"
+  ],
+  "funding_src": [
+    {
+      "title": "Korea JoongAng Daily: Hyundai and universities unite for research lab to advance dual-arm robot technology (2024-10-23)",
+      "url": "https://www.koreajoongangdaily.com/news/2024-10-23/national/kcampus/Hyundai-and-universities-unite-for-research-lab-to-advance-dualarm-robot-technology/2161580"
+    }
+  ],
+  "notes": "No official programme sending Hyundai employees to Boston Dynamics, or joint team between Robotics LAB and Boston Dynamics, was found on the pages read; Hyundai Newsroom (2025-07-14) says Boston Dynamics helps Hyundai train 'robot wranglers' and advises on designing robot-ready factories (not a staff exchange). Boston Dynamics AI Institute (now RAI Institute) was set up by Hyundai Motor Group and Boston Dynamics in 2022 with an investment of over $400 million in Cambridge MA (per news; the rai-inst.com site that was read does not state ownership) as a separate research organisation. Plan to bring Atlas into Hyundai Motor Group Metaplant America (Georgia): starting with parts sequencing in 2028, expanding to assembly work in 2030 (per Korea Times reports). Hyundai Mobis will make actuators for Atlas when it goes into mass production (CES announcement 2026-01-07/08)"
+}

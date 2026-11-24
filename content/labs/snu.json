@@ -1,0 +1,289 @@
+{
+ "inst": "snu",
+ "directory": {
+  "title": "SNU Mechanical Engineering faculty profile (Frank Park) และหน้าแล็บของแต่ละกลุ่ม; ไม่พบ directory รวมของ SNU ที่เปิดได้ จึงหาแล็บจากการค้นหาและเว็บแล็บ",
+  "url": "https://me.snu.ac.kr/en/?p=7705"
+ },
+ "checked": "2026-11-24",
+ "labs": [
+  {
+   "id": "dyros",
+   "name": "Dynamic Robotic Systems Lab (DYROS)",
+   "pi": "Prof. Jaeheung Park ผู้ล่วงลับ (เว็บแล็บลงประกาศไว้อาลัย ยังไม่ระบุผู้ดูแลแล็บคนใหม่)",
+   "dept": "Graduate School of Convergence Science and Technology",
+   "url": "https://dyros.snu.ac.kr/",
+   "fields": [
+    "humanoid",
+    "legged",
+    "rl",
+    "control",
+    "manipulation"
+   ],
+   "fit": "high",
+   "focus": "locomotion และ balance control ของ humanoid (หุ่นยนต์หลักคือ TOCABI), teleoperation/avatar, foundation model จากข้อมูล teleoperation, whole-body/compliant control และ manipulation แบบ RL/imitation learning",
+   "members": "ไม่พบข้อมูลบนเว็บ",
+   "members_n": null,
+   "intl": "ไม่พบข้อมูลบนเว็บ",
+   "alumni": "ไม่พบข้อมูลบนเว็บ",
+   "join": "ข้อควรระวัง: หน้าแรกของแล็บมีประกาศไว้อาลัยว่า Prof. Jaeheung Park เสียชีวิตแล้ว และไม่ระบุผู้สืบทอดหรือผู้ดูแลแล็บ จึงควรสอบถามภาควิชา/แล็บ (อีเมลบนเว็บ park73@snu.ac.kr) ว่าแล็บยังรับนักศึกษาหรือไม่ก่อนวางแผนสมัคร",
+   "levels": [],
+   "recent": [
+    "TOCABI humanoid (แพลตฟอร์มหลักของแล็บ)"
+   ],
+   "src": [
+    {
+     "title": "DYROS home (memorial notice)",
+     "url": "https://dyros.snu.ac.kr/"
+    },
+    {
+     "title": "SNU Convergence profile",
+     "url": "https://convergence.snu.ac.kr/en/?p=7621"
+    }
+   ],
+   "unverified": [
+    "สถานะการรับนักศึกษา/ผู้นำแล็บปัจจุบัน",
+    "สมาชิก",
+    "alumni",
+    "paper ล่าสุด",
+    "เงื่อนไขการสมัคร"
+   ]
+  },
+  {
+   "id": "larr",
+   "name": "Lab for Autonomous Robotics Research (LARR)",
+   "pi": "H. Jin Kim",
+   "dept": "Department of Aerospace Engineering",
+   "url": "https://larr.snu.ac.kr/",
+   "fields": [
+    "rl",
+    "humanoid",
+    "planning",
+    "control",
+    "aerial",
+    "slam",
+    "manipulation"
+   ],
+   "fit": "medium",
+   "focus": "planning, control และ navigation ร่วมกับ AI: robotics foundation model, imitation learning, RL สำหรับ humanoid whole-body control, multi-agent RL, safe RL, SLAM/visual odometry, UAV และ aerial manipulation, excavator autonomy (หน้าเว็บไม่ระบุโปรเจกต์ quadruped โดยตรง)",
+   "members": "ศาสตราจารย์ 1 · นักวิจัย 2 · PhD 22 · MS 17 · รวมประมาณ 42 คน (นับจากหน้า People)",
+   "members_n": 42,
+   "intl": "ไม่พบข้อมูลบนเว็บ (เว็บเป็นภาษาอังกฤษ มีผู้มาเยี่ยมเยียนวิจัย 1 คน)",
+   "alumni": "หน้า alumni แยก PhD/MS แต่ไม่ได้อ่านรายชื่อ; เห็นเพียงว่ามีอดีตสมาชิกไปตำแหน่งในสถาบัน/บริษัทอื่น (ไม่มีตัวเลข)",
+   "join": "เว็บมีหัวข้อข้อมูลสำหรับ prospective students แต่หน้าที่เปิดได้ไม่แสดงรายละเอียด ควรสมัครผ่านภาควิชา Aerospace Engineering หรือ Interdisciplinary Program in AI แล้วอีเมลอาจารย์",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "ไม่พบรายชื่อ paper ในหน้าที่อ่านได้"
+   ],
+   "src": [
+    {
+     "title": "Home",
+     "url": "https://larr.snu.ac.kr/"
+    },
+    {
+     "title": "People",
+     "url": "https://larr.snu.ac.kr/?p=15"
+    }
+   ],
+   "unverified": [
+    "ที่ทำงานของ alumni",
+    "paper ล่าสุด",
+    "ขั้นตอนสมัครสำหรับต่างชาติ",
+    "งาน legged จริง ๆ ของแล็บ"
+   ]
+  },
+  {
+   "id": "rllab",
+   "name": "Robot Learning Laboratory (RLLAB)",
+   "pi": "Songhwai Oh",
+   "dept": "Department of Electrical and Computer Engineering",
+   "url": "https://rllab.snu.ac.kr/publications",
+   "fields": [
+    "rl",
+    "manipulation",
+    "planning",
+    "perception",
+    "humanoid",
+    "driving"
+   ],
+   "fit": "medium",
+   "focus": "robot learning: RL (รวม safe RL), imitation learning, manipulation และ object rearrangement, visual navigation, 3D vision, autonomous driving, multi-agent; หุ่นยนต์ที่ปรากฏในงานมี humanoid, multi-arm, micro quadrotor, acrobatic robot",
+   "members": "ศาสตราจารย์ 1 · นักศึกษาบัณฑิต 17 (ไม่แยก MS/PhD) · รวม 18 คน (นับจากหน้า People)",
+   "members_n": 18,
+   "intl": "ไม่พบข้อมูลบนเว็บ (เว็บเป็นภาษาอังกฤษ)",
+   "alumni": "มี alumni 40 คน (PhD 26, MS 8, ป.ตรี 6); 27 คนระบุที่ทำงาน: Samsung 6 (SAIT 3, Samsung Research 2, SRX 1) · Naver 3 · Tesla 2 · มหาวิทยาลัย 9 (Korea University 2 ฯลฯ, POSTECH, CMU) · NVIDIA 1 · Hyundai Motor 1 · Kakao Mobility 1 · LG CNS 1",
+   "join": "เว็บไม่มีหน้าตำแหน่งว่าง ควรสมัครผ่านภาควิชา ECE ของ SNU แล้วอีเมลอาจารย์",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "LF-Former: A Multi-Agent Policy with Ordered Decision Structures for Multi-Arm Manipulation (RA-L, 2026 accepted)",
+    "SafeIL: Safety Constrained Imitation Learning for Autonomous Systems (RAS, 2026 accepted)",
+    "GAP3D (RA-L, 2026 accepted)"
+   ],
+   "src": [
+    {
+     "title": "Publications",
+     "url": "https://rllab.snu.ac.kr/publications"
+    },
+    {
+     "title": "People",
+     "url": "https://rllab.snu.ac.kr/people"
+    },
+    {
+     "title": "Alumni",
+     "url": "https://rllab.snu.ac.kr/people/alumni"
+    }
+   ],
+   "unverified": [
+    "สัดส่วน MS/PhD ปัจจุบัน",
+    "งาน legged locomotion (ไม่พบ)",
+    "ช่องทางสมัคร"
+   ]
+  },
+  {
+   "id": "inrol",
+   "name": "Interactive & Networked Robotics Laboratory (INRoL)",
+   "pi": "Dongjun Lee",
+   "dept": "Department of Mechanical & Aerospace Engineering",
+   "url": "https://www.inrol.snu.ac.kr/",
+   "fields": [
+    "control",
+    "aerial",
+    "driving",
+    "planning",
+    "legged"
+   ],
+   "fit": "medium",
+   "focus": "ควบคุมและ mobility: autonomous driving/path planning, drone และ aerial manipulation (f-LASDRA), telerobotics/haptics, ควบคุมไฮดรอลิก excavator; งาน legged มี 1 โปรเจกต์ คือคอ (neck) แบบปรับได้เพื่อ visual-inertial state estimation ของหุ่นยนต์ขา (RA-L 2023)",
+   "members": "ศาสตราจารย์ 1 · PhD 13 · MS 9 · MS/PhD 21 · รวม 44 คน (นับจากหน้า People)",
+   "members_n": 44,
+   "intl": "เว็บเป็นภาษาอังกฤษ ไม่พบข้อมูลสัดส่วนต่างชาติ",
+   "alumni": "ไม่พบข้อมูลบนเว็บ (มีลิงก์ Alumni แต่เนื้อหาอ่านไม่ได้)",
+   "join": "ไม่พบหน้า Openings/Join ควรสมัครผ่านภาควิชา MAE แล้วอีเมลอาจารย์",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "Efficient clothoid tree-based local path planning (ICRA 2024)",
+    "Planned trajectory classification to prevent rollover and slip (RA-L 2023)",
+    "Legged robot neck design for visual-inertial state estimation (RA-L 2023)"
+   ],
+   "src": [
+    {
+     "title": "People",
+     "url": "https://www.inrol.snu.ac.kr/people"
+    },
+    {
+     "title": "Autonomous mobility",
+     "url": "https://www.inrol.snu.ac.kr/autonomous-mobility"
+    }
+   ],
+   "unverified": [
+    "alumni",
+    "ช่องทางสมัคร",
+    "สัดส่วนต่างชาติ"
+   ]
+  },
+  {
+   "id": "biorobotics",
+   "name": "Bioinspired Embodied Intelligence Robotics Laboratory (Biorobotics Lab)",
+   "pi": "Kyu-Jin Cho",
+   "dept": "Department of Mechanical & Aerospace Engineering",
+   "url": "https://www.biorobotics.snu.ac.kr/research-overview",
+   "fields": [
+    "soft",
+    "other"
+   ],
+   "fit": "medium",
+   "focus": "กลไกแรงบันดาลใจจากชีววิทยา, soft robot, soft wearable, bionic hand และหุ่นยนต์ locomotion ขนาดเล็กแบบ multi-modal (jumping, crawling, climbing, gliding) ไม่ใช่หุ่นยนต์ขาแบบ dynamic quadruped โดยตรง แต่งาน jumping ใกล้เคียงกับธีสิสของผู้สมัคร",
+   "members": "ไม่พบข้อมูลบนเว็บ (หน้า staff มีแค่หมวดบทบาท)",
+   "members_n": null,
+   "intl": "ไม่พบข้อมูลบนเว็บ",
+   "alumni": "alumni 76 รายการ (PhD 37, MS 26, BS 8); 48 คนระบุที่ทำงาน: Samsung 7 · KIST 5 · ADD 3 · MIT 3 · Hyundai Motor 2 · EPFL 2 · University of Illinois 2 · Riboddis 2 · อย่างละ 1: Harvard, Stanford, UC Berkeley, CMU, TU Delft, Virginia Tech, IIT, Max Planck, LG Electronics, Naver Labs, WIRobotics ฯลฯ",
+   "join": "เว็บมีหน้า application (ไม่ได้เปิดอ่านเนื้อหา) ควรสมัครผ่านภาควิชา MAE แล้วอีเมลอาจารย์",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "ชนะที่ 1 Form & Function University Robotics Challenge 2024 (ตามข่าวที่ค้นพบ)"
+   ],
+   "src": [
+    {
+     "title": "Research overview",
+     "url": "https://www.biorobotics.snu.ac.kr/research-overview"
+    },
+    {
+     "title": "Alumni",
+     "url": "https://www.biorobotics.snu.ac.kr/alumni"
+    },
+    {
+     "title": "Staff",
+     "url": "https://www.biorobotics.snu.ac.kr/staff"
+    }
+   ],
+   "unverified": [
+    "ชื่อ PI (ได้จากผลค้นหา ไม่ใช่หน้าที่เปิดอ่านได้)",
+    "จำนวนสมาชิกปัจจุบัน",
+    "paper ล่าสุด"
+   ]
+  },
+  {
+   "id": "fcp",
+   "name": "Robotics Laboratory (Frank C. Park)",
+   "pi": "Frank C. Park",
+   "dept": "School of Mechanical & Aerospace Engineering",
+   "url": "https://sites.google.com/robotics.snu.ac.kr/fcp/people/faculty",
+   "fields": [
+    "control",
+    "planning",
+    "manipulation",
+    "other"
+   ],
+   "fit": "low",
+   "focus": "ทฤษฎีหุ่นยนต์: mechanics, planning และ control เชิงเรขาคณิต, mathematical systems theory, machine learning/mathematical data science, computer vision",
+   "members": "ไม่พบข้อมูลบนเว็บ",
+   "members_n": null,
+   "intl": "ไม่พบข้อมูลบนเว็บ",
+   "alumni": "ไม่พบข้อมูลบนเว็บ (มีลิงก์ Alumni แต่ไม่ได้อ่านเนื้อหา)",
+   "join": "ไม่พบหน้ารับสมัครบนเว็บ ควรสมัครผ่านภาควิชา MAE แล้วอีเมลอาจารย์",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "Behavior-Controllable Stable Dynamics Models on Riemannian Configuration Manifolds (IEEE T-RO, 2025)"
+   ],
+   "src": [
+    {
+     "title": "Lab site",
+     "url": "https://sites.google.com/robotics.snu.ac.kr/fcp/people/faculty"
+    }
+   ],
+   "unverified": [
+    "สมาชิก",
+    "alumni",
+    "ช่องทางสมัคร"
+   ]
+  }
+ ],
+ "funding": [
+  "GKS (Global Korea Scholarship) สำหรับ SNU: ค่าเทอมยกเว้น 4 ภาคเรียน (ป.โท) หรือ 6 ภาคเรียน (ป.เอก) + 1,400,000 วอน/เดือน + ตั๋วเครื่องบินไป-กลับ + เรียนภาษาเกาหลี 1 ปี (ต้องได้ TOPIK 3 ภายใน 1 ปีจึงเข้าสาขาได้); รับประมาณ 40-60 คน/ปี สมัครช่วง ก.พ. ผ่านมหาวิทยาลัยหรือสถานทูต (หน้าทางการอัปเดตปี 2023)",
+  "GSFS (Graduate Scholarship for Excellent Foreign Students): ค่าเทอมยกเว้นสูงสุด 4 ภาคเรียน + ค่าครองชีพอย่างน้อย 500,000 วอน/เดือน (ต่างกันตามสาขา) ประมาณ 20 คน; ประเทศและคณะที่เข้าร่วมเปลี่ยนทุกภาคเรียน คัดเลือกโดยแต่ละคณะ/สาขา",
+  "SNU President Fellowship (SPF): ต้องเป็นอาจารย์มหาวิทยาลัยในประเทศกำลังพัฒนาที่ยังไม่มี PhD และเข้า PhD ที่ SNU; ค่าเทอมเต็มสูงสุด 6 ภาคเรียน + 1.5-2 ล้านวอน/เดือน — ไม่ตรงกับผู้สมัครป.โท จึงไม่น่าใช้",
+  "SNU Global Scholarship (GS): ผลค้นหาระบุว่าให้นักศึกษาต่างชาติในหลักสูตรบัณฑิต สมัครหลังได้รับการตอบรับ (ไม่ได้เปิดหน้าทางการเพื่อยืนยันจำนวนเงิน จึงไม่ระบุตัวเลข)",
+  "เงินเดือนจากแล็บ (RA stipend): ไม่พบตัวเลขบนหน้าของแล็บที่อ่าน"
+ ],
+ "funding_src": [
+  {
+   "title": "SNU Admissions / Graduate — scholarships before application",
+   "url": "https://en-cdn.snu.ac.kr/admission/graduate/scholarships/before_application"
+  }
+ ],
+ "notes": "สำคัญ: Prof. Jaeheung Park (DYROS ซึ่งเป็นแล็บ humanoid/legged หลักของ SNU ที่พบ) เสียชีวิตแล้วตามประกาศบนเว็บแล็บ จึงไม่ควรนับเป็นทางเลือกจนกว่าจะยืนยันสถานะแล็บ; ไม่พบแล็บ quadruped locomotion RL ของ SNU ใน ME/ECE ที่หาเจอ (งานที่ใกล้ที่สุดคือ LARR ของ H. Jin Kim ด้าน humanoid whole-body RL และ INRoL ด้าน legged state estimation); SNU ไม่มี directory แล็บรวมที่อ่านได้ ผลจึงอาจไม่ครบ"
+}

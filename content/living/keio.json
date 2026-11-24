@@ -1,0 +1,67 @@
+{
+  "inst": "keio",
+  "checked": "2026-11-24",
+  "city": "Yokohama (Hiyoshi) / Tokyo",
+  "currency": "JPY",
+  "monthly": {
+    "rent": {
+      "low": 60000,
+      "high": 108000,
+      "note": "ต่ำ = หอพัก Keio ใกล้ Hiyoshi 60,000-80,000 เยน (หน้า Faculty of Economics); สูง = ช่วงบนของหอพักนักศึกษาแลกเปลี่ยน 75,000-108,000 เยน (หน้า International Center) ไม่รวมค่าบำรุงรักษา 20,000 เยนครั้งแรก; หน้า International Center เป็นของนักศึกษาแลกเปลี่ยน ไม่ใช่บัณฑิตโดยเฉพาะ"
+    },
+    "food": {
+      "low": 30000,
+      "high": 60000,
+      "note": "ตัวอย่างในหน้า International Center: อาหาร 30,000-60,000 เยน/เดือน"
+    },
+    "transport": {
+      "low": 8000,
+      "high": null,
+      "note": "ตัวอย่างในหน้า International Center: ค่าเดินทาง 8,000 เยน+ (เป็นค่าขั้นต่ำ ไม่มีเพดาน)"
+    },
+    "insurance": {
+      "low": 1500,
+      "high": null,
+      "note": "ตัวอย่างในหน้า International Center: ประกันสุขภาพ 1,500 เยน+; ต้องเข้า National Health Insurance ถ้าอยู่เกิน 3 เดือน (ไม่รับประกันต่างประเทศ)"
+    },
+    "phone": {
+      "low": 5000,
+      "high": null,
+      "note": "ตัวอย่างในหน้า International Center: โทรศัพท์ 5,000 เยน+"
+    },
+    "other": {
+      "low": 22000,
+      "high": null,
+      "note": "หนังสือ 7,000 + เบ็ดเตล็ด 15,000 เยน (ตัวอย่างหน้า International Center)"
+    }
+  },
+  "official_total": "Keio International Center ประเมิน 130,000-180,000 เยน/เดือน (สาธารณูปโภค อาหาร เสื้อผ้า เดินทาง หนังสือ เบ็ดเตล็ด; ไม่ระบุปีและไม่ได้ระบุ Hiyoshi) และหน้า Faculty of Economics ระบุ 'อย่างน้อย 130,000 เยน/เดือน' ถ้าอยู่หอพักที่มหาวิทยาลัยอุดหนุน",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "หน้าที่อ่านของ Keio ไม่ระบุสถานะภาษีของ Design the Future Award หรือทุน MEXT และไม่มีอัตราหักจากเงินเดือน; ไม่พบตัวอย่างเงินเดือนสุทธิจากหน้าทางการ"
+  },
+  "one_off": [
+    {
+      "label": "ค่าบำรุงรักษาหอพักครั้งแรก (ชำระพร้อมค่าเช่าเดือนแรก ไม่คืน)",
+      "amount": 20000,
+      "currency": "JPY"
+    }
+  ],
+  "src": [
+    {
+      "title": "Keio International Center — housing and estimated living costs",
+      "url": "https://www.ic.keio.ac.jp/en/study/exchange/housing.html"
+    },
+    {
+      "title": "Keio Faculty of Economics — inbound exchange (cost of living, housing)",
+      "url": "https://www.keio.ac.jp/en/econ/global/exchange-inbound/"
+    }
+  ],
+  "unverified": [
+    "ตัวเลขทั้งสองหน้าเป็นของนักศึกษาแลกเปลี่ยน/คณะเศรษฐศาสตร์ ไม่ใช่ Graduate School of Science and Technology และไม่ระบุปี",
+    "ค่าเช่าหอพักเฉพาะ Hiyoshi และค่าอาหารในหอปีปัจจุบัน",
+    "เบี้ย National Health Insurance จริง (หน้าให้เพียง 1,500+) และอัตราหักภาษี/ประกันสังคมของเงินเดือน"
+  ]
+}

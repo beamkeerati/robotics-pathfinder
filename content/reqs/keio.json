@@ -1,0 +1,277 @@
+{
+  "inst": "keio",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "International Graduate Programs (IGP) — Graduate School of Science and Technology ปริญญาโท 2 ปี สอนเป็นภาษาอังกฤษทั้งหมด; School of Engineering and Design มี Curriculum of Mechanical Engineering / Electronics and Electrical Engineering / System Design Engineering; School of Informatics, Management, and Human Sciences มี Open Sciences ฯลฯ",
+      "language": [
+        "TOEFL iBT หรือ IELTS Academic (อายุผลสอบไม่เกิน 2 ปีนับถึงวันปิดรับ); ไม่พบคะแนนขั้นต่ำในคู่มือ",
+        "ยกเว้นได้ถ้าจบจากสถาบันที่สอนเป็นภาษาอังกฤษทั้งหมด โดยต้องมีเอกสารรับรองจากมหาวิทยาลัย",
+        "รหัสส่งคะแนน: TOEFL 0773 (ไม่มีรหัสสถาบันสำหรับ IELTS)"
+      ],
+      "academic": [
+        "ปริญญาตรีจากต่างประเทศ (หลักสูตร 16 ปี; 15 ปีต้องมีผลการเรียนดีเด่นในวิชาที่ภาควิชากำหนด)",
+        "ต้องยื่น GRE General Test (รหัส Keio 3843; GRE Subject Test แนะนำ); ไม่ระบุ GPA ขั้นต่ำ"
+      ],
+      "special": [
+        "ต้องติดต่ออาจารย์ที่จะเป็นที่ปรึกษาและได้รับอนุญาตก่อนสมัคร: คู่มือระบุว่าผู้ที่ไม่ทำเช่นนั้นมีโอกาสรับน้อยลงและบางกรณีอาจถูกปฏิเสธ; ต้องอัปโหลดภาพอีเมลโต้ตอบ",
+        "คัดจากเอกสารที่ยื่นเท่านั้น (หน้า Admissions criteria) ไม่ต้องเดินทางมาสอบ",
+        "ไม่พบ bond หรือข้อผูกมัดหลังเรียนสำหรับการเรียนปกติ (ADB-JSP มีเงื่อนไขกลับประเทศ ดูในรายการทุน)",
+        "คู่มือ ADB-JSP: ต้องมีประสบการณ์ทำงานเต็มเวลาอย่างน้อย 2 ปี และอายุต่ำกว่า 35 ปี (เฉพาะผู้สมัครทุนนี้)"
+      ],
+      "docs": [
+        "ใบสมัคร · financial statement · statement of purpose (ฟอร์มกำหนด) · สำเนาอีเมลกับอาจารย์ · จดหมายแนะนำ 2 ฉบับ (ผู้แนะนำอัปโหลดเอง) · สำเนาพาสปอร์ต · หลักฐานจ่ายค่าสมัคร",
+        "GRE General · TOEFL/IELTS · Transcript Request Form · ทรานสคริปต์/ใบรับรองจบ ฉบับจริงหรือ certified copy ส่งตรงจากสถาบันเดิมทางไปรษณีย์หลังอัปโหลด"
+      ],
+      "deadlines": [
+        {
+          "label": "IGP-Master's Period I (เข้า เม.ย. หรือ ก.ย. 2027)",
+          "date": "2026-10-31",
+          "note": "ออนไลน์ 1 ก.ย.-31 ต.ค. 2026 17:00 JST; ประกาศผลกลางม.ค. 2027; ชำระเงินปลายม.ค. (เม.ย.) หรือปลายพ.ค. (ก.ย.)"
+        },
+        {
+          "label": "IGP-Master's Period II (เข้า ก.ย. 2027)",
+          "date": "2027-03-31",
+          "note": "1 ก.พ.-31 มี.ค. 2027 17:00 JST; ประกาศผลกลางมิ.ย. 2027; ชำระเงินปลายมิ.ย."
+        }
+      ],
+      "fees": "ค่าสมัคร 10,000 เยน (ไม่คืนทุกกรณี) · ค่าเข้า/ค่าเรียนปีการศึกษา 2026: เข้า เม.ย. 1,232,600 เยนต่อปี (registration 70,000 + tuition 1,160,000 + health mutual aid 2,600); เข้า ก.ย. 616,350 เยนสำหรับภาคแรก (35,000 + 580,000 + 1,350); ปี 2027 ยังไม่กำหนด; ไม่ได้รับเงินเดือน",
+      "how": "ติดต่ออาจารย์และขออนุญาต → เตรียมเอกสารและ GRE/TOEFL → สมัครในระบบ webentry.st.keio.ac.jp/IGP และจ่ายค่าสมัคร → ให้สถาบันเดิมอัปโหลดและส่งเอกสารจริง → ประกาศผลในระบบ → ชำระค่าเล่าเรียนก่อนจึงจะได้เอกสารวีซ่า",
+      "src": [
+        {
+          "title": "Keio GST — IGP Application Guide, April and September 2027 enrollment (PDF)",
+          "url": "https://www.keio.ac.jp/files/6661c6208c81598bec436813613b966412cccc29c9da5a06f380ee09a764d8ef"
+        },
+        {
+          "title": "Keio GST — application schedule and fee",
+          "url": "https://www.keio.ac.jp/en/st/admissions-en/application"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "IGP ปริญญาเอก 3 ปี ใน 4 schools ของ Graduate School of Science and Technology (เช่น School of Engineering and Design: Mechanical Engineering / Electronics and Electrical Engineering / System Design Engineering) ปริญญา Ph.D. in Engineering หรือ Science; ภาษาอังกฤษหรือญี่ปุ่น",
+      "language": [
+        "ในรายการเอกสารของ ป.เอกไม่มี TOEFL/IELTS หรือ GRE (ต่างจาก ป.โท); การสอบปิดท้ายปริญญาจะตรวจความรู้พื้นฐานและภาษาอังกฤษ"
+      ],
+      "academic": [
+        "ปริญญาโท/professional degree จากสถาบันนอกญี่ปุ่น (หรือคาดว่าจะได้ก่อนเข้าเรียน) หรือเทียบเท่าโดยการตรวจสอบรายบุคคล; หรือจบ ป.โทที่ Keio GST ในฐานะนักศึกษาต่างชาติ",
+        "ไม่ระบุ GPA ขั้นต่ำ"
+      ],
+      "special": [
+        "ต้องติดต่ออาจารย์ที่จะเป็นที่ปรึกษาและได้รับอนุญาตก่อนสมัคร: คู่มือระบุว่าผู้ที่ไม่ทำเช่นนั้นมีโอกาสรับน้อยลงและบางกรณีอาจถูกปฏิเสธ; ต้องอัปโหลดภาพอีเมลโต้ตอบ",
+        "คัดจากเอกสารที่ยื่นเท่านั้น (หน้า Admissions criteria) ไม่ต้องเดินทางมาสอบ",
+        "ไม่พบ bond หรือข้อผูกมัดหลังเรียนสำหรับการเรียนปกติ (ADB-JSP มีเงื่อนไขกลับประเทศ ดูในรายการทุน)",
+        "ผู้สมัครที่ผ่านต้องส่ง research proposal ที่ที่ปรึกษาอนุมัติก่อนเข้าเรียน",
+        "การเผยแพร่ผลงานวิจัยเป็นเงื่อนไขของการส่งวิทยานิพนธ์ (เกณฑ์ต่างกันตาม school/curriculum); หน้ารับสมัครไม่ได้กำหนดผลงานตีพิมพ์ก่อนสมัคร",
+        "จบได้ใน 3 ปี (หรือ 1-2.5 ปีถ้าผลงานโดดเด่นและรวมกับ ป.โทไม่ต่ำกว่า 3 ปี)"
+      ],
+      "docs": [
+        "ใบสมัคร · financial statement · research plan (ฟอร์มกำหนด) · สำเนาอีเมลกับอาจารย์ · จดหมายแนะนำ 2 ฉบับ · สำเนาพาสปอร์ต · หลักฐานจ่ายค่าสมัคร",
+        "Transcript Request Form · ทรานสคริปต์ ป.ตรีและ ป.โท · ใบรับรองจบ/ชื่อปริญญา ป.โท ส่งจากสถาบันเดิม (ผู้จบจากจีนแผ่นดินใหญ่ต้องมี Online Verification Report)"
+      ],
+      "deadlines": [
+        {
+          "label": "IGP-Doctoral Period I (เข้า เม.ย. หรือ ก.ย. 2027)",
+          "date": "2026-10-31",
+          "note": "1 ก.ย.-31 ต.ค. 2026 17:00 JST; ประกาศผลกลางม.ค. 2027"
+        },
+        {
+          "label": "IGP-Doctoral Period II (เข้า ก.ย. 2027)",
+          "date": "2027-03-31",
+          "note": "1 ก.พ.-31 มี.ค. 2027; ประกาศผลกลางมิ.ย. 2027 — รอบสำหรับเข้า ก.ย. 2029 ยังไม่ประกาศ (น่าจะเป็นรูปแบบเดียวกัน แต่ไม่ใช่ข้อมูลทางการ)"
+        }
+      ],
+      "fees": "ค่าสมัคร 10,000 เยน · ปีการศึกษา 2026: เข้า เม.ย. 812,600 เยนต่อปี (registration 70,000 + tuition 740,000 + 2,600); เข้า ก.ย. 406,350 เยนสำหรับภาคแรก (35,000 + 370,000 + 1,350); ปี 2027 ยังไม่กำหนด; ไม่ได้เป็นพนักงาน (ทุนแยกต่างหาก)",
+      "how": "ติดต่ออาจารย์และขออนุญาต → ทำ research plan → สมัครในระบบ IGP และจ่ายค่าสมัคร → สถาบันเดิมส่งเอกสาร → ประกาศผล → ชำระเงินและขอวีซ่า; ถ้าเข้ามาสอบปากเปล่าในญี่ปุ่นได้มีหน้า D7/D2 แยก",
+      "src": [
+        {
+          "title": "Keio GST — IGP Application Guide, April and September 2027 enrollment (PDF)",
+          "url": "https://www.keio.ac.jp/files/6661c6208c81598bec436813613b966412cccc29c9da5a06f380ee09a764d8ef"
+        },
+        {
+          "title": "Keio GST — PhD programme",
+          "url": "https://www.keio.ac.jp/en/st/admissions-en/phd_program"
+        },
+        {
+          "title": "Keio GST — application schedule and fee",
+          "url": "https://www.keio.ac.jp/en/st/admissions-en/application"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Keio \"Design the Future\" Award for International Students",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "ค่าเล่าเรียนและค่าธรรมเนียมเต็มจำนวน + 200,000 เยน/เดือน + เงินก้อนย้ายถิ่น (รวมค่าเดินทาง) 150,000 เยน",
+      "covers": "ป.โท สูงสุด 2 ปี, ป.เอก/professional สูงสุด 3 ปี (หยุดเมื่อสำเร็จการศึกษาหรือครบหลักสูตรมาตรฐาน); เข้าได้ เม.ย./ก.ย. 2027 หรือ เม.ย. 2028 ตามแนวปฏิบัติปีนี้",
+      "eligibility": "นักศึกษาต่างชาติที่จบ ป.ตรีนอกญี่ปุ่น (≥ 15 ปีการศึกษา) เรียนเต็มเวลา และได้รับการเสนอชื่อจาก graduate school; ไม่ได้รับเงินจากมหาวิทยาลัยนี้หรือหน่วยงานรัฐอื่นที่มุ่งสนับสนุนการวิจัย (รวมเงินจากรัฐบาลญี่ปุ่นและองค์กรในกำกับตามภาคผนวกซึ่งไม่ได้อ่าน); ไม่จำกัดสัญชาติ",
+      "special": "Science and Technology ใช้ระบบ IGP และต้องมีที่ปรึกษาเสนอชื่อ; สัมภาษณ์ 12 ธ.ค. 2026 (ออนไลน์ได้); จ่ายเข้าบัญชีธนาคารญี่ปุ่นเท่านั้น; รับจำนวนน้อย; ถ้าสอบเข้าไม่ผ่านหรือไม่เข้าเรียนจะเพิกถอนทุน; อยู่นอกญี่ปุ่นเกิน 6 เดือนไม่ได้",
+      "deadline": "2026-10-16",
+      "deadline_note": "รอบปีการศึกษา 2027 ที่ Science and Technology (ผ่าน IGP; ปิดแล้ว); รอบสำหรับเข้า ก.ย. 2029 จะประกาศปี 2028",
+      "url": "https://www.ic.keio.ac.jp/en/life/scholarship/dfaward.html"
+    },
+    {
+      "name": "Keio University Graduate School Scholarship",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "500,000 เยน/ปี ต่อได้",
+      "covers": "ไม่พบข้อมูลบนเว็บ",
+      "eligibility": "นักศึกษาบัณฑิตที่ความประพฤติและผลการเรียนดี ตั้งใจวิจัย และมีปัญหาด้านการเงิน (หน้าไม่ได้จำกัดเฉพาะต่างชาติ)",
+      "special": "สมัครได้หลังเข้าเรียน; ประมาณ 60 คน",
+      "deadline": "",
+      "deadline_note": "ปลายก.ย.-ต.ค. (หน้าระบุเป็นกำหนดการ ไม่มีวันที่)",
+      "url": "https://www.keio.ac.jp/en/admissions/scholarship/grad/"
+    },
+    {
+      "name": "Yamaoka Kenichi Memorial Scholarship (current graduate students)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "500,000 เยน/ปี ต่อได้ (ปีสามของ ป.เอก: ค่าแนะนำวิทยานิพนธ์ 1 ปี)",
+      "covers": "ไม่พบข้อมูลบนเว็บ",
+      "eligibility": "นักศึกษาต่างชาติสัญชาติเอเชียที่เรียนด้วยทุนตนเอง ความประพฤติและผลการเรียนดี และต้องการความช่วยเหลือทางการเงิน",
+      "special": "ประมาณ 40 คนรวมนักศึกษา ป.ตรี; ผู้ถือทุนอื่นที่ขัดกันอาจไม่มีสิทธิ์ (ไม่พบกฎบนหน้า)",
+      "deadline": "",
+      "deadline_note": "เมษายน (ไม่ระบุวันที่)",
+      "url": "https://www.keio.ac.jp/en/admissions/scholarship/grad/"
+    },
+    {
+      "name": "Goldman Sachs Scholars Fund (Keio)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "500,000 เยน/ปี ต่อได้",
+      "covers": "ไม่พบข้อมูลบนเว็บ",
+      "eligibility": "นักศึกษาที่ความประพฤติและผลการเรียนดี มีความตั้งใจ และขาดแคลนทุนในฐานะนักศึกษาต่างชาติ",
+      "special": "ประมาณ 10 คนรวมนักศึกษา ป.ตรี",
+      "deadline": "",
+      "deadline_note": "เมษายน (ไม่ระบุวันที่)",
+      "url": "https://www.keio.ac.jp/en/admissions/scholarship/grad/"
+    },
+    {
+      "name": "Keio University Degree Completion Scholarship and donor-designated scholarships",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Degree Completion: ไม่เกินค่าเล่าเรียน ต่อได้ · ทุนจากผู้บริจาค: ขึ้นกับแต่ละทุน ต่อได้ 1 ปี",
+      "covers": "ไม่พบข้อมูลบนเว็บ",
+      "eligibility": "Degree Completion: รายได้ครัวเรือนเปลี่ยนกะทันหันหรือยากจนระยะยาว (ประมาณ 100 คน รวมนักศึกษาญี่ปุ่นและ ป.ตรี) · ทุนผู้บริจาค: เกณฑ์ไม่ระบุ",
+      "special": "สมัครหลังเข้าเรียน",
+      "deadline": "",
+      "deadline_note": "Degree Completion ปลายพ.ค.-มิ.ย. และพ.ย.; ทุนผู้บริจาค เม.ย.-พ.ค.",
+      "url": "https://www.keio.ac.jp/en/admissions/scholarship/grad/"
+    },
+    {
+      "name": "Asian Development Bank-Japan Scholarship Program (ADB-JSP) at Keio",
+      "levels": [
+        "ms"
+      ],
+      "amount": "เงินรายเดือนเท่าทุนรัฐบาลญี่ปุ่น (ไม่ระบุตัวเลขบนหน้า)",
+      "covers": "ตั๋วเครื่องบินไป-กลับ 1 เที่ยว + ยกเว้นค่าเล่าเรียนและค่าแรกเข้าเต็มจำนวน; ไม่เกิน 2 ปี",
+      "eligibility": "เฉพาะ ป.โท ผ่าน IGP; สัญชาติของประเทศสมาชิก ADB ที่ยังกู้ (หน้าไม่ระบุว่าไทยเข้าข่ายหรือไม่); อายุต่ำกว่า 35 ปี; ปริญญาตรีผลการเรียนดีเยี่ยม; ประสบการณ์ทำงานเต็มเวลาหลังจบอย่างน้อย 2 ปี; ไม่พำนักหรือทำงานนอกประเทศบ้านเกิดในขณะสมัคร",
+      "special": "ต้องตกลงกลับประเทศทันทีหลังจบ ป.โทและร่วมพัฒนาประเทศ; ต้องมีจดหมายแนะนำอย่างน้อย 1 ฉบับจากหัวหน้างาน; ไม่ใช่ทางเลือกสำหรับ ป.เอก",
+      "deadline": "2026-10-31",
+      "deadline_note": "ใช้กำหนดเดียวกับ IGP-Master's Period I (หน้า ADB ไม่ระบุวันที่เอง)",
+      "url": "https://www.keio.ac.jp/en/st/admissions-en/scholarships/adb/"
+    },
+    {
+      "name": "Japanese Government (MEXT) Scholarship — Embassy Recommendation (Research Students)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "143,000 เยน/เดือน (non-degree) · 144,000 เยน/เดือน (ป.โท) · 145,000 เยน/เดือน (ป.เอก) ตามหน้าของ Kyoto Univ. และ Kochi Univ. of Technology (รอบ 2027); หน้า Study in Japan ไม่ระบุตัวเลข",
+      "covers": "ยกเว้นค่าสอบ ค่าแรกเข้า และค่าเล่าเรียน + ตั๋วเครื่องบินไป-กลับ (เงื่อนไขตามที่ MEXT กำหนด)",
+      "eligibility": "สมัครผ่านสถานทูต/กงสุลญี่ปุ่นในประเทศสัญชาติ (สำหรับ Beam คือสถานเอกอัครราชทูตญี่ปุ่นประจำไทย): คัดรอบแรกด้วยเอกสาร สอบข้อเขียน และสัมภาษณ์ แล้วสถานทูตเสนอชื่อต่อ MEXT; รับสมัครราวเม.ย.-พ.ค. ของปีก่อนเข้าเรียน คัดรอบแรกราวพ.ค.-ก.ค. (หน้า Study in Japan); ต้องมีผลการเรียนถึงเกณฑ์ ภาษาอังกฤษ/ญี่ปุ่นพอทำวิจัย และสื่อสารกับอาจารย์ได้ (หน้า Kochi Univ. of Technology)",
+      "special": "Keio ระบุ MEXT Embassy Recommendation เป็นทุนที่สมัครได้ก่อนเข้าเรียน; ผลทุนแยกจากผลรับเข้าตามคู่มือ IGP; ผู้ได้ทุน MEXT ไม่มีสิทธิ์ Design the Future Award (ผู้ได้เงินจากรัฐบาลญี่ปุ่นถูกตัดสิทธิ์)",
+      "deadline": "",
+      "deadline_note": "ไม่พบวันปิดรับรอบ 2027 ของไทยบนหน้าที่เปิดอ่านได้ (หน้าสถานทูตญี่ปุ่นประจำไทยตอบ HTTP 403); ผลค้นหาระบุว่าสอบข้อเขียนรอบ 2027 ของไทยจัด 27 มิ.ย. 2026 แต่ไม่ได้อ่านหน้าต้นทาง; รอบที่ตรงกับเข้าเรียนเดือน ต.ค. 2029 คือประกาศราวเม.ย. 2029",
+      "url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html"
+    },
+    {
+      "name": "Japanese Government (MEXT) Scholarship — University Recommendation (Keio)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "ไม่พบข้อมูลบนเว็บ",
+      "covers": "ไม่พบข้อมูลบนเว็บ",
+      "eligibility": "ไม่พบข้อมูลบนเว็บ",
+      "special": "หน้า Keio ระบุว่าไม่มีการรับสมัครใหม่ตั้งแต่ AY2027; Kyoto Univ. รายงานว่า University Recommendation (General) ถูกยกเลิกสำหรับเข้าเรียนปี 2027",
+      "deadline": "",
+      "deadline_note": "ปิดรับถาวรตั้งแต่ AY2027 ตามหน้า Keio",
+      "url": "https://www.keio.ac.jp/en/st/admissions-en/scholarships"
+    },
+    {
+      "name": "MEXT Honors Scholarship for Privately-Financed International Students (JASSO)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "48,000 เยน/เดือน (JASSO ระบุว่าอาจเปลี่ยนในแต่ละปีการศึกษา)",
+      "covers": "12 เดือน (เข้าเรียนเม.ย.) หรือ 6 เดือน (เข้าเรียนก.ย./ต.ค.)",
+      "eligibility": "นักศึกษาต่างชาติทุนส่วนตัวที่ผลการเรียนและความประพฤติดี มีปัญหาด้านการเงิน และเข้าเรียนเต็มเวลาแบบรับเข้าก่อนมาญี่ปุ่น (pre-arrival admission); research student/non-degree ไม่นับเป็นเต็มเวลา",
+      "special": "หน้า JASSO ไม่ระบุว่านักศึกษา ป.เอกอยู่ในเงื่อนไขหรือไม่ (ระบุเพียง 'graduate school'); Keio เผยแพร่ประกาศทุนนี้ในหน้า International Center แต่ไม่ได้อ่านรายละเอียด",
+      "deadline": "",
+      "deadline_note": "หน้า JASSO ไม่ระบุวันปิดรับ — ต้องสมัครผ่านมหาวิทยาลัย ให้ถามที่สถานศึกษา",
+      "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/yoyaku_tonichimae.html"
+    },
+    {
+      "name": "JSPS Research Fellowships for Young Scientists (DC1 / DC2)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "200,000-230,000 เยน/เดือน + Grant-in-Aid for JSPS Fellows สูงสุด 4.5 ล้านเยน",
+      "covers": "DC1 3 ปี, DC2 2 ปี",
+      "eligibility": "ต้องลงทะเบียนในหลักสูตรเอกในญี่ปุ่น (DC1 = ปี 1, DC2 = ปี 2-3); หน้า JSPS ระบุว่า 'ไม่มีข้อกำหนดสัญชาติสำหรับ DC'",
+      "special": "Keio ไม่ได้กล่าวถึง DC ในหน้าที่อ่าน; ผู้รับ DC ไม่มีสิทธิ์ Design the Future Award ในขณะเดียวกัน (ผู้ได้เงินจากหน่วยงานรัฐญี่ปุ่นถูกตัดสิทธิ์)",
+      "deadline": "2026-06-03",
+      "deadline_note": "รอบ FY2027 (ต้นเม.ย.-3 มิ.ย. 2026 17:00 JST จากมหาวิทยาลัยถึง JSPS; กำหนดภายในมหาวิทยาลัยเร็วกว่านี้); รอบที่ตรงกับเข้า ป.เอก ต.ค. 2029 ต้องดูประกาศปี 2029-2030",
+      "url": "https://www.jsps.go.jp/english/e-pd/"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Standard)",
+      "levels": [
+        "postdoc"
+      ],
+      "amount": "362,000 เยน/เดือน + settling-in allowance 200,000 เยน",
+      "covers": "ตั๋วเครื่องบินไป-กลับ ประกันการเดินทางในต่างประเทศ; 12-24 เดือน",
+      "eligibility": "ปริญญาเอกภายใน 6 ปีก่อนวันเริ่มทุน (หรือคาดว่าจะได้ก่อนเริ่ม); สัญชาติของประเทศที่มีความสัมพันธ์ทางการทูตกับญี่ปุ่น; ไม่ใช่พลเมือง/ผู้มีถิ่นฐานถาวรของญี่ปุ่น; ผู้เคยรับทุน Standard หรือ Pathway มาก่อนไม่มีสิทธิ์",
+      "special": "ต้องมี host researcher ที่ Keio; Murata Lab ระบุว่ารับ postdoc ที่ถือ JSPS PD หรือ JSPS Postdoctoral Fellowships for Overseas Researchers",
+      "deadline": "",
+      "deadline_note": "หน้าที่เปิดอ่านไม่ระบุวันปิดรับ (อยู่ในหน้า Application Schedule แยก) — มีช่องทาง Open Call ที่ผู้ร่วมวิจัยญี่ปุ่นยื่นก่อน และช่องทางผ่าน nominating authority ต่างประเทศ",
+      "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/"
+    },
+    {
+      "name": "Royal Thai Government Science and Technology Scholarship (NSTDA / OCSC)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "ไม่พบข้อมูลบนเว็บ (หน้า NSTDA ระบุเพียงว่าครอบคลุมค่าครองชีพ)",
+      "covers": "ค่าเล่าเรียน เบี้ยครองชีพ ประกันสุขภาพ และตั๋วเครื่องบินไป-กลับสำหรับทุนต่างประเทศ; ป.เอก 3-4 ปี, ป.โท-เอก 4-5 ปี, ป.โท 1-2 ปี",
+      "eligibility": "ผู้ถือปริญญาตรีหรือโทตามสายที่ประกาศ (หน้าเว็บขัดแย้งกันในรายละเอียดว่า ป.เอกรับปริญญาตรีหรือโท)",
+      "special": "ต้องกลับมาทำงานในหน่วยงานรัฐ/มหาวิทยาลัย/สถาบันวิจัยไทยที่กำหนด ระยะเวลาขั้นต่ำมักเท่าระยะทุน; ผิดสัญญาต้องชดใช้พร้อมดอกเบี้ย; ไม่ได้ระบุว่าใช้ที่มหาวิทยาลัยใดโดยเฉพาะ",
+      "deadline": "",
+      "deadline_note": "รอบสาธารณะประมาณ: สมัคร ก.ย.-พ.ย. สอบข้อเขียน ธ.ค.-ม.ค. สัมภาษณ์ ก.พ.-มี.ค. ประกาศ เม.ย.-พ.ค. (หน้าระบุว่าเป็นการประมาณ ยืนยันทุกปีโดย OCSC)",
+      "url": "https://stscholar.nstda.or.th/en-scholarships/"
+    }
+  ],
+  "unverified": [
+    "ระดับ intern, postdoc, ug และ job ของ Keio: ไม่ได้อ่านเส้นทางทางการจึงไม่เขียน (Murata Lab ระบุรับ postdoc ที่มีทุน JSPS)",
+    "คะแนนขั้นต่ำ TOEFL/IELTS และ GRE ของ IGP ป.โท (คู่มือไม่ระบุ) และเงื่อนไขภาษาของ ป.เอก",
+    "ไทยอยู่ในรายการประเทศ ADB-JSP ที่ยังเป็นผู้กู้หรือไม่ (หน้า Keio ไม่ระบุ)",
+    "JST SPRING ของ Keio, ภาคผนวกของ Design the Future Award (ทุนที่ใช้ร่วมไม่ได้) และรายละเอียดทุน JASSO ของ Keio ไม่ได้เปิดอ่าน",
+    "หน้าสถานทูตญี่ปุ่นประจำไทย (MEXT) เปิดไม่ได้ (HTTP 403) — วันรับสมัครและจำนวนที่รับของไทยไม่ได้ยืนยัน; หน้า Study in Japan ไม่ระบุจำนวนเงิน (ตัวเลขมาจากหน้า Kyoto Univ./Kochi Univ. of Technology)",
+    "กำหนดรับสมัคร IGP และทุนสำหรับเข้าเรียน ก.ย./ต.ค. 2029 (ยังไม่ประกาศ)"
+  ]
+}

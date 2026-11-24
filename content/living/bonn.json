@@ -1,0 +1,61 @@
+{
+ "inst": "bonn",
+ "checked": "2026-11-24",
+ "city": "Bonn",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": 410,
+   "high": 410,
+   "note": "ค่าเฉลี่ยรายเดือน (DSW/DZHW Social Survey)"
+  },
+  "food": {
+   "low": 198,
+   "high": 198,
+   "note": ""
+  },
+  "transport": {
+   "low": 89,
+   "high": 89,
+   "note": "ตัวเลขคือค่าเดินทางด้วยรถยนต์ตามแบบสำรวจ ไม่ใช่ตั๋วขนส่งสาธารณะ"
+  },
+  "insurance": {
+   "low": 100,
+   "high": 100,
+   "note": "health care costs"
+  },
+  "phone": {
+   "low": 31,
+   "high": 31,
+   "note": "communication"
+  },
+  "other": {
+   "low": 142,
+   "high": 142,
+   "note": "รวมเอง: เสื้อผ้า 46 + สันทนาการ 65 + อุปกรณ์การเรียน 31"
+  }
+ },
+ "official_total": "Uni Bonn ไม่ระบุยอดรวม; ผลรวมของค่าเฉลี่ยทุกรายการที่หน้าให้ = EUR 970 ต่อเดือน (คำนวณเอง)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "ผลค้นหาพบประกาศรับสมัครปริญญาเอกของ Uni Bonn ปี 2026 ที่ใช้ TV-L E13 ที่ 65% (ไม่ได้เปิดอ่านประกาศ). ลูกจ้างปริญญาเอกในเยอรมนีส่วนใหญ่ได้ TV-L E13 ที่ 65–100%. ตัวอย่างจากเครื่องคิดเลขเอกชน (ไม่ใช่เว็บทางการ จึงไม่ใส่เป็น %): E13 ขั้น 1 ที่ 65% (ตาราง TV-L เม.ย. 2026–ก.พ. 2027, Steuerklasse I) gross 3,712.31 EUR/เดือน หักรวม 1,353.21 EUR (เว็บอ้าง 36.5% รวม VBL pension) net 2,359.10 EUR; เว็บเตือนว่าอาจต่างจากฝ่ายเงินเดือนจริง"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "Universität Bonn - Costs (average monthly expenses)",
+   "url": "https://uni-bonn.de/en/studying/application-admission-and-enrollment/costs"
+  },
+  {
+   "title": "oeffentlicher-dienst.info - TV-L E13 Stufe 1 at 65% calculator (private site)",
+   "url": "https://oeffentlicher-dienst.info/c/t/rechner/tv-l/west?g=E_13&id=tv-l&z=65"
+  }
+ ],
+ "unverified": [
+  "ตัวเลขมาจากแบบสำรวจระดับประเทศ (ปีที่หน้าอ้างอิงไม่ชัด) ไม่ใช่ราคาเช่าตลาดปัจจุบันของบอนน์",
+  "หน้าประกาศงานของ Bonn (ที่ระบุเงินเดือน) เปิดไม่ได้ (403)",
+  "อัตราหักภาษีจากเครื่องคิดเลขทางการ: ไม่พบ"
+ ]
+}

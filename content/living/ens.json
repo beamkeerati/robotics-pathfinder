@@ -1,0 +1,65 @@
+{
+ "inst": "ens",
+ "checked": "2026-11-24",
+ "city": "Paris",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  }
+ },
+ "official_total": "Campus France: งบเฉลี่ยนักศึกษาต่อเดือนประมาณ EUR 1,000 ในปารีส และ 800 ที่อื่น (ไม่ระบุปี); อีกหน้าของ Campus France บอก EUR 600–800 สำหรับอาหาร เดินทาง ที่พัก",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "contrat doctoral (สัญญาจ้างปริญญาเอก) ขั้นต่ำ 2,300 EUR brut (gross) ต่อเดือน ตั้งแต่ 2026-01-01 = 27,600 EUR gross ต่อปี; ถ้ามีงานสอนจะได้เพิ่มเป็นรายเดือน. หน้า etudiant.gouv.fr ไม่ระบุตัวเลข net หรือการหักเงินสมทบ"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "Campus France - How much does it cost to live in France",
+   "url": "https://inde.campusfrance.org/faq/how-much-does-it-cost-to-live-in-france"
+  },
+  {
+   "title": "Campus France - What is the cost of life in France",
+   "url": "https://www.campusfrance.org/en/faq/what-is-the-cost-of-life-in-france"
+  },
+  {
+   "title": "etudiant.gouv.fr - Le contrat doctoral",
+   "url": "https://www.etudiant.gouv.fr/fr/contrats-doctoraux-financement-doctoral-523"
+  }
+ ],
+ "unverified": [
+  "ไม่พบแยกหมวด (ค่าเช่า/อาหาร/เดินทาง) ของปารีสจากหน้าทางการ จึงเป็น null",
+  "ENS-PSL ไม่มีหน้าค่าครองชีพที่เปิดอ่านได้",
+  "เงินเดือนสุทธิ (net) ของ doctoral contract: ไม่พบหน้าทางการ (ผลค้นหาเจอตัวเลขเก่าเท่านั้น)"
+ ]
+}

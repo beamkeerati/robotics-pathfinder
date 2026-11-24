@@ -1,0 +1,70 @@
+{
+ "inst": "bristol",
+ "checked": "2026-11-24",
+ "city": "Bristol",
+ "currency": "GBP",
+ "monthly": {
+  "rent": {
+   "low": 775.78,
+   "high": 871.47,
+   "note": "ค่าเช่าเฉลี่ย (ต่ำ = ป.ตรี, สูง = ป.โท/วิจัย) ปี 2025/26 ไม่รวมสาธารณูปโภค"
+  },
+  "food": {
+   "low": 173.85,
+   "high": 271.86,
+   "note": "ของใช้ในบ้านรวมอาหาร"
+  },
+  "transport": {
+   "low": 34.68,
+   "high": 34.82,
+   "note": "ขนส่งสาธารณะ"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "phone": {
+   "low": 16.73,
+   "high": 24.99,
+   "note": "อินเทอร์เน็ต โทรศัพท์บ้านและมือถือ"
+  },
+  "other": {
+   "low": 228.19,
+   "high": 361.07,
+   "note": "รวมเอง: ไฟ/แก๊ส/น้ำ + ค่ารักษา + ขนส่งส่วนตัว + ซักรีด ความบันเทิง กินนอกบ้าน เสื้อผ้า ออกกำลังกาย"
+  }
+ },
+ "official_total": "Bristol (หน้า living expenses, 2025/26 ค่าเฉลี่ยต่อเดือน): ป.ตรี £1,401, บัณฑิต £1,862",
+ "official": true,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "ทุนปริญญาเอก UKRI ขั้นต่ำ £21,805 ต่อปี (London weighting £23,805) สำหรับ 1 ต.ค. 2026 ตามหน้า UKRI ซึ่งไม่พูดถึงภาษี; หน้าทุนวิจัยของ University of Bristol ระบุว่า 'Payments are in the form of a stipend, which is not considered taxable income' และ 'Full-time postgraduate research students are not deemed to be employed by the University' (ใช้เป็นหลักฐานว่า stipend ไม่เสียภาษี; เงินที่ได้จากสอนหรือเป็นลูกจ้างแยกต่างหากอาจต้องเสียภาษี — ยังไม่ได้ยืนยันกับหน้า HMRC)"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "UKRI - Get a studentship to fund your doctorate",
+   "url": "https://www.ukri.org/apply-for-funding/studentships-and-doctoral-training/get-a-studentship-to-fund-your-doctorate/"
+  },
+  {
+   "title": "University of Bristol - PhD studentships: terms and conditions",
+   "url": "https://www.bristol.ac.uk/fees-funding/postgraduate/terms-conditions/"
+  },
+  {
+   "title": "GOV.UK - Student visa: money you need (UKVI maintenance)",
+   "url": "https://www.gov.uk/student-visa/money"
+  },
+  {
+   "title": "University of Bristol - Living costs for students",
+   "url": "https://www.bristol.ac.uk/students/support/finances/advice/set-up-finances/living-expenses/"
+  }
+ ],
+ "unverified": [
+  "รายการหมวดที่ระบุรวมกันได้ £1,229 (ป.ตรี) และ £1,564 (บัณฑิต) ซึ่งต่ำกว่ายอดรวมที่หน้าระบุ — หน้าอาจละบางหมวด",
+  "ตัวเลขเป็นปี 2025/26",
+  "UKVI นอกลอนดอน £1,171 ต่อเดือน เป็นเกณฑ์วีซ่า ไม่ใช่งบของ Bristol",
+  "ประกัน: ไม่มีหมวดแยก"
+ ]
+}

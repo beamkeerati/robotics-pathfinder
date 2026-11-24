@@ -1,0 +1,540 @@
+{
+  "inst": "nus",
+  "directory": {
+    "title": "ไม่พบไดเรกทอรีแล็บทางการที่เปิดอ่านได้; ใช้เว็บของแต่ละแล็บ/อาจารย์ที่พบจากการค้นหา (NUS ME, BME, SoC)",
+    "url": "https://sites.google.com/site/cmchewhome/"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "chew-cml",
+      "name": "Control and Mechatronics Laboratory (Chee-Meng Chew) — NUS Legged Locomotion heritage",
+      "pi": "Chee-Meng Chew",
+      "dept": "Department of Mechanical Engineering",
+      "url": "https://sites.google.com/site/cmchewhome/",
+      "fields": [
+        "legged",
+        "humanoid",
+        "rl",
+        "control",
+        "manipulation",
+        "soft"
+      ],
+      "fit": "medium",
+      "focus": "งานเดิมคือ humanoid/biped (NUSBIP-III, ASLAN) และเดินแบบ dynamic บนพื้นขรุขระด้วย RL ใน control รวมถึง series elastic actuator สำหรับหุ่นขา; หัวข้อปัจจุบันที่หน้าระบุ: embodied AI (manipulation/grasping และ locomotion), RL/imitation learning, หุ่นปลากระเบน, soft gripper, humanoid/legged/AMR/USV. ตำแหน่งที่เปิดล่าสุดเป็นด้าน manipulation, deep learning, RL, soft gripper และงานใต้น้ำ มากกว่าหุ่นขา",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้า Graduate Students ลิสต์เฉพาะนักศึกษาที่จบแล้ว 27 คน: PhD 11 · Master's 16)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ลิสต์ชื่อนักศึกษาที่จบแล้ว 27 คน (PhD 11 · Master's 16) แต่ไม่ระบุที่ไปต่อ",
+      "join": "หน้า Research Positions: เปิดรับ postdoc/research fellow (robotics/mechatronics, biomimetic swimming), research assistant/engineer และ 'self-financed' PhD/MEng (หัวข้อ manipulation, deep learning, RL, soft gripper; MEng เพิ่ม climbing robot และ manta ray) ไม่มีลิงก์สมัคร ต้องติดต่อ Prof. Chew (chewcm at nus.edu.sg)",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Robotic manta ray: propulsion/pectoral fin ที่ใช้ passive flexibility",
+        "Bipedal/humanoid dynamic walking ด้วย RL ใน control (NUSBIP-III/ASLAN) — โปรเจกต์ที่ลิสต์ในหน้า research topics ไม่ระบุปี"
+      ],
+      "src": [
+        {
+          "title": "Chew home",
+          "url": "https://sites.google.com/site/cmchewhome/"
+        },
+        {
+          "title": "Current and past research topics",
+          "url": "https://sites.google.com/site/cmchewhome/current-research-topics"
+        },
+        {
+          "title": "Graduate students (former)",
+          "url": "https://sites.google.com/site/cmchewhome/graduate-students"
+        },
+        {
+          "title": "Research positions",
+          "url": "https://sites.google.com/site/cmchewhome/research-positions"
+        }
+      ],
+      "unverified": [
+        "สมาชิกปัจจุบัน",
+        "ที่ไปต่อของ alumni",
+        "ว่างานหุ่นขายังเป็นแกนหลักของแล็บหรือไม่ (ตำแหน่งที่เปิดเน้น manipulation)",
+        "ผลงานตีพิมพ์ล่าสุด (ไม่ได้เปิดหน้า Publications)",
+        "ว่าทุนมีให้ทุกตำแหน่งหรือไม่ (ตำแหน่งนักศึกษาเขียนว่า self-financed)"
+      ]
+    },
+    {
+      "id": "marmot",
+      "name": "Multi-Agent Robotic Motion Laboratory (MARMoT Lab)",
+      "pi": "Guillaume Sartoretti",
+      "dept": "Department of Mechanical Engineering",
+      "url": "https://marmotlab.org",
+      "fields": [
+        "rl",
+        "planning",
+        "legged",
+        "manipulation"
+      ],
+      "fit": "medium",
+      "focus": "multi-agent robotics แบบ learning-based: path finding กระจายศูนย์, exploration, communication learning, VLA foundation models, ยานยนต์อัตโนมัติ และ 'environmental interaction by legged and aquatic robots' (ระบุเป็นหัวข้อ ไม่ระบุรุ่นหุ่น); ข่าว NUS CDE เล่าเรื่อง layered control (CPG + sensor feedback) สำหรับหุ่นขาของ Sartoretti ที่ผ่านการจำลองบนบันไดและช่องว่าง (จากผลค้นหา)",
+      "members": "faculty 1 · postdoc 4 · staff 2 · PhD 9 · MS 4 · รวม 20 คน (นับจากหน้า People)",
+      "members_n": 20,
+      "intl": "เว็บภาษาอังกฤษ; ไม่มีข้อมูลสัดส่วนต่างชาติ",
+      "alumni": "ลิสต์ 49 คน + ป.ตรีเก่า 7 คน; ที่ระบุ: Genesis AI 1 · Alibaba 1 · Didi 1 · TikTok 1 · NUS School of Computing 2; ที่เหลือส่วนใหญ่ไม่ระบุปลายทาง",
+      "join": "อาจารย์ไม่รับนักศึกษาโดยตรง: ต้องเข้า NUS ตามกระบวนการรับของภาควิชาก่อน (merit-based) แล้วเรียนวิชาของ Sartoretti หรือติดต่อทำวิจัย; รับสอบถามเรื่อง postdoc; ห้ามส่งอีเมลหว่าน ต้องแสดงว่าอ่านงานของกลุ่มและบอกได้ว่าจะช่วยอะไร; ไม่ระบุตำแหน่งว่าง",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "ICLR 2026: ความร่วมมือกับกลุ่ม Mac Schwager เรื่องข้อจำกัดของ diffusion policy ใน manipulation",
+        "IROS 2026: 4 papers และ 2 workshops (รายละเอียดชื่อเรื่องไม่ได้ระบุ)",
+        "ICRA 2026: learning-based exploration ภายใต้ motion constraints"
+      ],
+      "src": [
+        {
+          "title": "MARMoT Lab home",
+          "url": "https://marmotlab.org"
+        },
+        {
+          "title": "People and alumni",
+          "url": "https://marmotlab.org/people.html"
+        },
+        {
+          "title": "Prospective students",
+          "url": "https://marmotlab.org/prospective_students.html"
+        },
+        {
+          "title": "NUS CDE: teaching robodogs new tricks (ผลค้นหา)",
+          "url": "https://cde.nus.edu.sg/teaching-robodogs-new-tricks"
+        }
+      ],
+      "unverified": [
+        "งาน legged ปัจจุบันของแล็บ (หน้าแล็บมีแค่หัวข้อ ไม่มีรุ่นหุ่น)",
+        "เนื้อหาหน้าข่าว NUS CDE (เปิดได้แต่ไม่ได้อ่านเนื้อหา อาศัยสรุปผลค้นหา)"
+      ]
+    },
+    {
+      "id": "biorob",
+      "name": "Biorobotics Lab (NUS BME)",
+      "pi": "Haoyong Yu",
+      "dept": "Department of Biomedical Engineering (College of Design and Engineering)",
+      "url": "https://cde.nus.edu.sg/bme/bioroboticslab/",
+      "fields": [
+        "legged",
+        "control",
+        "medical",
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "หุ่นยนต์ฟื้นฟู/ผ่าตัด/bio-inspired และ exoskeleton สวมใส่ (ข้อเข่า สะโพก ไหล่; ชุด exoskeleton ใช้กับทหารช่วยจัดของ NDP 2024; สะโพกได้รางวัลที่ 1 งานแข่งที่กวางโจว 2025 ตามข่าว CDE); เคยมีโปรเจกต์ quadruped 12-DoF (MPC + WBC) ของนักศึกษา PhD",
+      "members": "ไม่พบหน้า People ที่อ่านได้; จากหน้าผู้เขียนของแล็บเห็น PhD อย่างน้อย 2 (Niu Dixiao, Seyram Ofori) · research fellow 1 · research engineer 1 · อื่น ๆ (ยังไม่ยืนยันบทบาท)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้า careers ของแล็บระบุว่ารับ PhD, postdoc และ intern แต่รายละเอียด (คุณสมบัติ/ช่องทางสมัคร) อ่านไม่ได้; PhD ต้องสมัครผ่าน NUS CDE (BME)",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Quadruped 12-DoF torque-controlled พร้อม MPC + WBC (โปรเจกต์ 2021 ในหน้าส่วนตัวของ Xinyu Jia)",
+        "Compliant Cat Robot (โปรเจกต์ของแล็บ)"
+      ],
+      "src": [
+        {
+          "title": "Biorobotics Lab home",
+          "url": "https://cde.nus.edu.sg/bme/bioroboticslab/"
+        },
+        {
+          "title": "Biorobotics Lab careers",
+          "url": "https://cde.nus.edu.sg/bme/bioroboticslab/careers"
+        },
+        {
+          "title": "Quadruped project page (PhD student)",
+          "url": "https://jia-xinyu.github.io/projects/7_project"
+        }
+      ],
+      "unverified": [
+        "จำนวนสมาชิกปัจจุบัน (หน้า cde.nus.edu.sg ส่งเนื้อหาไม่ได้ ใช้สรุปผลค้นหา)",
+        "alumni",
+        "รายละเอียดหน้า careers",
+        "ว่า quadruped ยังเป็นงานต่อเนื่องหรือไม่"
+      ]
+    },
+    {
+      "id": "adacomp",
+      "name": "Adaptive Computing Laboratory (AdaComp@NUS)",
+      "pi": "David Hsu",
+      "dept": "School of Computing",
+      "url": "https://adacomp.org",
+      "fields": [
+        "planning",
+        "rl",
+        "hri",
+        "manipulation",
+        "perception"
+      ],
+      "fit": "medium",
+      "focus": "การตัดสินใจของหุ่นยนต์ภายใต้ความไม่แน่นอนโดยรวม planning กับ machine learning; ตอนนี้เน้น robot foundation models, open-world navigation, human-robot interaction; มีงาน quadruped guide สำหรับผู้พิการทางสายตา (CHI 2024 Best Paper Honorable Mention)",
+      "members": "faculty 1 · PhD 9 · research fellow 1 · research engineer 1 · รวม 12 คน (นับจากหน้า People)",
+      "members_n": 12,
+      "intl": "เว็บภาษาอังกฤษ; ไม่มีข้อมูลสัดส่วนต่างชาติ",
+      "alumni": "ลิสต์ alumni ละเอียด 30+ คน มีปลายทางเช่น NVIDIA (PhD 2021) · ByteDance (PhD 2021, M.Comp 2023) · DJI · Dyson (M.Comp 2023 สองคน) · Stanford postdoc (PhD 2026) · Cornell PhD (M.Comp 2024) · UC San Diego PhD (intern) · Bosch · Grab; นับตามรายชื่อ มีทั้งสายอุตสาหกรรมและวิชาการ",
+      "join": "รับ graduate study และ postdoc ผ่านฟอร์มบนหน้าเว็บ; internship/visiting student มีฟอร์มแยก (ระบุสนใจ Adaptive Computing Lab); ต้องสมัครผ่านหลักสูตรของ NUS SoC",
+      "levels": [
+        "intern",
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Quadruped robot guiding system for visually impaired people (CHI 2024, Best Paper Honorable Mention)",
+        "Workshop on open-world robot navigation (IROS 2025); workshops at RSS 2026 (open-world navigation; human-centric mobile manipulation)"
+      ],
+      "src": [
+        {
+          "title": "AdaComp home",
+          "url": "https://adacomp.org"
+        },
+        {
+          "title": "AdaComp people and alumni",
+          "url": "https://adacomp.org/people"
+        },
+        {
+          "title": "David Hsu home page",
+          "url": "https://www.comp.nus.edu.sg/~dyhsu/"
+        }
+      ],
+      "unverified": [
+        "หน้า Join Us ที่ลิงก์ไว้ไม่ได้เปิดอ่าน",
+        "งาน legged locomotion ของแล็บ (ไม่ใช่แกนหลัก)"
+      ]
+    },
+    {
+      "id": "magic",
+      "name": "MAGIC Lab (Manipulation and General Intelligence Control)",
+      "pi": "Jiafei Duan",
+      "dept": "Department of Computer Science, School of Computing",
+      "url": "https://magiclab-nus.github.io/",
+      "fields": [
+        "manipulation",
+        "rl",
+        "humanoid",
+        "perception"
+      ],
+      "fit": "medium",
+      "focus": "robot learning: dexterous manipulation, whole-body loco-manipulation, cross-embodiment learning, robot foundation model (MolmoAct2 ร่วมกับ Ai2/UW); ฮาร์ดแวร์ Franka FR3, Flexiv Rizon 4s, G1 humanoid, SO-101 ฯลฯ; มีงาน Reflex สำหรับควบคุม humanoid (2026)",
+      "members": "PhD 4 · postdoc 1 · RA 1 · master/undergrad 5 · visiting PhD 1 · รวม 12 คน (นับจากหน้าแล็บ; ก่อตั้ง 2026) · alumni 7",
+      "members_n": 12,
+      "intl": "เว็บภาษาอังกฤษ; มี visiting PhD 1 คน",
+      "alumni": "แล็บตั้งปี 2026 มี alumni 7 คนในหน้าเว็บ (ไม่ได้ตรวจปลายทาง)",
+      "join": "เปิดรับ Research Engineer/RA เต็มเวลา (ไม่ต้องมีประสบการณ์หุ่นยนต์) และวางแผนรับ PhD 2 คนในรอบหน้า; PhD ต้องสมัคร CS ของ NUS; ติดต่อ duanj1@nus.edu.sg",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "MolmoAct2 (2026)",
+        "Reflex: humanoid control (2026)",
+        "SAM2Act (2025)"
+      ],
+      "src": [
+        {
+          "title": "MAGIC Lab home",
+          "url": "https://magiclab-nus.github.io/"
+        },
+        {
+          "title": "NUS Computing news: Duan Jiafei",
+          "url": "https://www.comp.nus.edu.sg/news/teaching-robots-sleight-of-hand-asst-prof-duan-jiafei-comes-home-to-build-singapores-embodied-ai-community/"
+        }
+      ],
+      "unverified": [
+        "ปลายทางของ alumni",
+        "งาน locomotion ของ humanoid ละเอียด"
+      ]
+    },
+    {
+      "id": "hcrl",
+      "name": "Human-Centered Robotic Lab (HcRL)",
+      "pi": "Fan Shi",
+      "dept": "Department of Electrical and Computer Engineering",
+      "url": "https://nus-hcrl.github.io",
+      "fields": [
+        "manipulation",
+        "humanoid",
+        "rl",
+        "hri"
+      ],
+      "fit": "medium",
+      "focus": "robot learning และ AI ที่ปลอดภัยในสภาพแวดล้อมที่มีมนุษย์: simulator hyperelastic แบบ real-time, MPPI สำหรับ deformable object, งาน humanoid/dexterous manipulation (โครงการทุน Google 2025); PI ได้ NUS Presidential Young Professorship",
+      "members": "หน้าเว็บไม่มีหน้ารายชื่อสมาชิก; จากข่าวเห็น postdoc 1 · PhD อย่างน้อย 2 + นักศึกษาใหม่ ม.ค. 2026 อีก 4 คน (ยังไม่ยืนยันบทบาท)",
+      "members_n": null,
+      "intl": "นักศึกษาใหม่มาจาก ETH, TU Delft, HKU, HKUST, TU Munich, Lisbon (จากข่าว)",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ (หน้าไม่มีช่องทางสมัคร); PhD สมัครผ่าน ECE ของ NUS CDE",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "MPPI deformable object manipulation (CoRL 2026 Spotlight)",
+        "SIGGRAPH 2025 (2 papers)",
+        "RSS 2024 (IEEE Spectrum)"
+      ],
+      "src": [
+        {
+          "title": "HcRL home",
+          "url": "https://nus-hcrl.github.io"
+        },
+        {
+          "title": "HcRL (nus-hrl mirror)",
+          "url": "https://nus-hrl.github.io"
+        }
+      ],
+      "unverified": [
+        "ชื่อ PI เต็ม (หน้าเขียนแค่ Fan; โปรไฟล์ NUS ในผลค้นหาระบุ Fan Shi)",
+        "จำนวนสมาชิก",
+        "alumni",
+        "วิธีสมัคร"
+      ]
+    },
+    {
+      "id": "clear",
+      "name": "Collaborative, Learning, and Adaptive Robots (CLeAR) Lab",
+      "pi": "Harold Soh",
+      "dept": "Department of Computer Science, School of Computing",
+      "url": "https://clear-nus.github.io",
+      "fields": [
+        "manipulation",
+        "rl",
+        "perception",
+        "hri"
+      ],
+      "fit": "low",
+      "focus": "หุ่นยนต์ที่ trustworthy และ collaborative: dual-arm manipulation (SkillVLA), tactile sensing (GelSight Mini / Octopi, Heterogeneous Tactile Transformer), policy learning; ชนะ Overall Champion ที่ REAL-I 2026 (ICRA 2026)",
+      "members": "Director 1 · research fellow 1 · PhD 10 · research assistant 4 · FYP 1 · รวม 17 คน (นับจากหน้า People)",
+      "members_n": 17,
+      "intl": "เว็บภาษาอังกฤษ; ศิษย์เก่าไปต่อทั้งในและต่างประเทศ (เช่น Oxford, TU Darmstadt, TU Munich)",
+      "alumni": "ลิสต์ 61 คน ระบุปลายทาง 49 คน: วิชาการ 23 (เช่น Assistant Professor Zhongguancun Academy / SMU, postdoc CMU, PhD ที่ Michigan, Oxford, TU Darmstadt, Max Planck) · สถาบันวิจัย/แล็บ 12 (A*STAR 2, Light Robotics 2, AWS AI, RIKEN) · อุตสาหกรรม 14 (Shopee, ByteDance, Google, Meta, Samsung R&D, GovTech)",
+      "join": "PhD ต้องสมัคร CS PhD ของ NUS ก่อน (คณะกรรมการตัดสิน ไม่ใช่อาจารย์รายบุคคล); เปิดรับ postdoc/RA ปี 2026 ส่งอีเมลถึง harold@nus.edu.sg; แล็บทำงานกับนักศึกษา NUS หรือ exchange อย่างเป็นทางการเท่านั้น และขอไม่ให้อีเมลถามหา internship ฤดูร้อน",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "SkillVLA: skill reuse สำหรับ dual-arm manipulation (Jul 2026)",
+        "Heterogeneous Tactile Transformer (Jun 2026)",
+        "TOPO-Bench: topological mapping benchmark (ICRA, Jun 2026)"
+      ],
+      "src": [
+        {
+          "title": "CLeAR Lab home",
+          "url": "https://clear-nus.github.io"
+        },
+        {
+          "title": "CLeAR about / join",
+          "url": "https://clear-nus.github.io/about"
+        },
+        {
+          "title": "CLeAR people and alumni",
+          "url": "https://clear-nus.github.io/people"
+        }
+      ],
+      "unverified": [
+        "สถานะ postdoc (ไม่มีใครติดป้าย postdoc; มี research fellow 1)"
+      ]
+    },
+    {
+      "id": "arc",
+      "name": "Advanced Robotics Centre (ARC)",
+      "pi": "Cecilia Laschi (Director)",
+      "dept": "College of Design & Engineering + School of Computing (ศูนย์ร่วม)",
+      "url": "https://arc.nus.edu.sg/",
+      "fields": [
+        "manipulation",
+        "field",
+        "driving",
+        "medical",
+        "soft"
+      ],
+      "fit": "low",
+      "focus": "ศูนย์วิจัยหุ่นยนต์สหสาขาของ NUS ก่อตั้ง 2012/2013 ร่วมระหว่าง CDE กับ School of Computing; PI มาจาก Mechanical, BME, Computer Science ฯลฯ (เช่น Marcelo Ang, Haoyong Yu); งานรวมยานยนต์ไร้คนขับ หุ่นยนต์ซอฟต์ และการประยุกต์ใช้จริง",
+      "members": "ไม่พบข้อมูลบนเว็บที่อ่านได้ (หน้า People ส่งเนื้อหาไม่ได้)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ARC ไม่ใช่หลักสูตร: สมัครผ่านภาควิชาของ PI (Mechanical/BME/SoC) แล้วเลือกอาจารย์ที่เป็น PI ของ ARC; ตำแหน่ง research staff ดูที่ careers.nus.edu.sg",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Marcelo Ang ได้รับแต่งตั้งเป็น Academic Supervisor ของคณะกรรมการ autonomous driving ของสิงคโปร์ (ข่าว ARC)"
+      ],
+      "src": [
+        {
+          "title": "ARC home (ผ่านผลค้นหา)",
+          "url": "https://arc.nus.edu.sg/"
+        },
+        {
+          "title": "ARC academic staffs (ผ่านผลค้นหา)",
+          "url": "https://arc.nus.edu.sg/academic-staffs"
+        },
+        {
+          "title": "Ang Marcelo H Jr profile",
+          "url": "https://cde.nus.edu.sg/me/staff/ang-jr-marcelo-h"
+        }
+      ],
+      "unverified": [
+        "เนื้อหาหน้า ARC (อ่านผ่านสรุปผลค้นหา เพราะ nus.edu.sg ส่งหน้าว่าง)",
+        "สมาชิก",
+        "alumni",
+        "จำนวน PI ปัจจุบัน"
+      ]
+    },
+    {
+      "id": "soft-laschi",
+      "name": "Soft Robotics Lab (Cecilia Laschi)",
+      "pi": "Cecilia Laschi",
+      "dept": "Department of Mechanical Engineering",
+      "url": "https://cde.nus.edu.sg/me/staff/cecilia-laschi",
+      "fields": [
+        "soft",
+        "other",
+        "manipulation"
+      ],
+      "fit": "low",
+      "focus": "หุ่นยนต์ซอฟต์แรงบันดาลใจจากหมึกยักษ์ (octopus) งานทางทะเลและดูแลผู้สูงอายุ; ข่าว CDE ก.ย. 2026 รายงานการเคลื่อนไหวคล่องแคล่วของหุ่นซอฟต์จากกล้ามเนื้อเทียมเส้นเดียว",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (ข่าวเอ่ยถึงอดีต PhD ที่เป็น postdoc 1 คน: Xin Wenci)",
+      "join": "ไม่พบข้อมูลบนเว็บ; PhD สมัครผ่านภาควิชา ME ของ NUS CDE; มีประกาศ Research Engineer (Soft Robotics) บน careers.nus.edu.sg (ผ่านผลค้นหา)",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Dexterous soft robot motion จากกล้ามเนื้อเทียมเส้นเดียว (NUS CDE news, 30 ก.ย. 2026)"
+      ],
+      "src": [
+        {
+          "title": "Laschi staff page",
+          "url": "https://cde.nus.edu.sg/me/staff/cecilia-laschi"
+        }
+      ],
+      "unverified": [
+        "เนื้อหาหน้าโปรไฟล์ (ส่งหน้าว่าง ใช้สรุปผลค้นหา)",
+        "เว็บแล็บของตัวเอง",
+        "สมาชิก",
+        "alumni",
+        "วิธีสมัครโดยตรง"
+      ]
+    },
+    {
+      "id": "gm-lab",
+      "name": "Grasping and Manipulation Laboratory (G&M Lab)",
+      "pi": "Jianshu Zhou",
+      "dept": "Department of Mechanical Engineering",
+      "url": "https://sites.google.com/view/dr-jianshu-zhou-nus/bio",
+      "fields": [
+        "manipulation",
+        "perception",
+        "hri"
+      ],
+      "fit": "low",
+      "focus": "มือหุ่นยนต์ dexterous, tactile/proprioceptive sensing, data glove/teleoperation, contact-rich control; แล็บเริ่ม เม.ย. 2026",
+      "members": "แล็บใหม่ ไม่พบรายชื่อ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (แล็บใหม่)",
+      "join": "เปิดรับ PhD (Fall 2026, Spring 2027, Fall 2027), postdoc, RA และ intern: ส่ง CV + research interests ไปที่ jianshuzhou@nus.edu.sg",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "Jianshu Zhou bio / G&M Lab",
+          "url": "https://sites.google.com/view/dr-jianshu-zhou-nus/bio"
+        }
+      ],
+      "unverified": [
+        "สมาชิก",
+        "ผลงานล่าสุด",
+        "ว่า intern เปิดให้ผู้ที่ไม่ใช่นักศึกษา NUS หรือไม่"
+      ]
+    },
+    {
+      "id": "aero-intel",
+      "name": "NUS Aero Intelligence (Zhao Lin group)",
+      "pi": "Zhao Lin",
+      "dept": "Department of Electrical and Computer Engineering",
+      "url": "https://cde.nus.edu.sg/ece/news/nus-ece-team-wins-champion-title-at-safmc-2026-high-speed-drone-flock-challenge/",
+      "fields": [
+        "aerial",
+        "control",
+        "planning"
+      ],
+      "fit": "low",
+      "focus": "โดรนขับเคลื่อนด้วย AI; ทีม NUS Aero Intelligence ชนะแชมป์ SAFMC 2026 High-Speed Drone Flock Challenge (เมษายน 2026)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ",
+      "levels": [
+        "phd"
+      ],
+      "recent": [
+        "แชมป์ SAFMC 2026 High-Speed Drone Flock Challenge"
+      ],
+      "src": [
+        {
+          "title": "CDE news: SAFMC 2026 champion (ผ่านผลค้นหา)",
+          "url": "https://cde.nus.edu.sg/ece/news/nus-ece-team-wins-champion-title-at-safmc-2026-high-speed-drone-flock-challenge/"
+        }
+      ],
+      "unverified": [
+        "เว็บแล็บ (ไม่พบ)",
+        "สมาชิก",
+        "alumni",
+        "วิธีเข้าร่วม",
+        "เนื้อหาหน้าข่าว (ส่งหน้าว่าง ใช้สรุปผลค้นหา)"
+      ]
+    }
+  ],
+  "funding": [
+    "NUS Research Scholarship: ตัวเลขที่ได้มาจากสรุปผลค้นหาของหน้า NUS Graduate School terms (หน้าเปิดอ่านตรงไม่ได้): ตั้งแต่ 1 ม.ค. 2026 stipend ต่างชาติ PhD S$3,000/เดือน, MSc (research) S$2,900/เดือน, พลเมืองสิงคโปร์ S$3,800, PR S$3,400; ผ่าน PQE เพิ่มได้ถึง S$500/เดือน; ครอบคลุมค่าเล่าเรียน; ต่างชาติต้องทำ Graduate Assistantship (ไม่เกิน 50% ของชั่วโมงมาตรฐาน)",
+    "NUS Research Scholarship (หน้า SoC): ค่าเล่าเรียนเต็มจำนวน + เงินรายเดือน (ไม่ระบุตัวเลข) + เพิ่ม S$500/เดือนเป็นเวลา 2 ปีหลังผ่าน PQE; tenable 1 ปี ต่อรายปีได้ถึง 4 ปี",
+    "NUS ASEAN Research Scholarship: มีหน้าอยู่ (nusgs.nus.edu.sg) สำหรับ PhD ของนักศึกษาจากประเทศ ASEAN ยกเว้นสิงคโปร์ แต่เปิดอ่านรายละเอียด/ตัวเลขไม่ได้ ต้องตรวจเอง; ไทยเป็นสมาชิก ASEAN",
+    "SINGA: ใช้ได้กับ NUS (ดูตัวเลขและเงื่อนไขในไฟล์ astar.json; ยังไม่ได้ยืนยันจากหน้าทางการ)",
+    "ตำแหน่ง PhD/MEng ที่ Prof. Chew ลิสต์เป็นแบบ self-financed (ไม่มีทุนระบุในหน้า)"
+  ],
+  "funding_src": [
+    {
+      "title": "NUS SoC graduate scholarships",
+      "url": "https://comp.nus.edu.sg/financial-support/graduate-scholarships"
+    },
+    {
+      "title": "Chew Chee Meng: research positions",
+      "url": "https://sites.google.com/site/cmchewhome/research-positions"
+    },
+    {
+      "title": "MARMoT Lab: prospective students",
+      "url": "https://marmotlab.org/prospective_students.html"
+    },
+    {
+      "title": "NUS CDE MSc Robotics (ผ่านผลค้นหา)",
+      "url": "https://cde.nus.edu.sg/me/graduate/msc-robotics/"
+    }
+  ],
+  "notes": "NUS ไม่มีไดเรกทอรีแล็บทางการที่เปิดอ่านได้ในรอบนี้ (หน้า ME/ARC ของ CDE ไม่ส่งเนื้อหา) จึงเลือกแล็บจากการค้นหา + เว็บแล็บจริง. Legged Locomotion Group เก่า (guppy.mpe.nus.edu.sg/~legged_group, NUSBIP) เปิดไม่ติดและเนื้อหาจากผลค้นหาดูเก่า. ไม่พบแล็บที่ legged locomotion/RL เป็นแกนหลักปัจจุบันที่ยืนยันได้ จึงไม่มี fit=high. หลายแล็บ (MARMoT) ระบุว่าต้องเข้าผ่านการรับสมัครของภาควิชา ไม่จ้างนักศึกษาโดยตรง และห้ามอีเมลหว่านถึงอาจารย์ รอบเพิ่ม: หน้า nus.edu.sg/cde ส่งเนื้อหาว่างให้ fetch tool หลายหน้า (ARC, Biorobotics, Laschi) จึงใช้สรุปผลค้นหา; ไม่ได้ตรวจแล็บของ Lin Shao, Lee Wee Sun, Bryan Low, Smart Systems Institute และ rehabilitation research ซึ่งค้นหาแล้วไม่พบหน้าที่ยืนยันได้. ยังไม่พบแล็บ legged locomotion/RL ที่เป็นแกนหลักของ NUS"
+}

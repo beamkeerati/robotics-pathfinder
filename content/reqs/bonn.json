@@ -1,0 +1,155 @@
+{
+  "inst": "bonn",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "M.Sc. Computer Science (สอนอังกฤษ), M.Sc. Artificial Intelligence, M.Sc. Cyber Security — Department of Computer Science",
+      "language": [
+        "อังกฤษระดับ C1 ขึ้นไป: IELTS Academic 7.0, TOEFL iBT 95 (หรือ 5.0 ในสเกลใหม่), PTE 76, Cambridge Advanced ฯลฯ",
+        "ปริญญาตรีที่สอนเป็นอังกฤษไม่ถือเป็นหลักฐาน ต้องมีใบรับรองอยู่ดี; ไม่ต้องใช้เยอรมัน",
+        "คะแนนส่วนใหญ่ต้องยังไม่หมดอายุถึงวันเปิดเทอม"
+      ],
+      "academic": [
+        "ปริญญาตรีเทียบเท่า Bachelor เยอรมัน + ECTS ขั้นต่ำ: คณิตศาสตร์ 18, Algorithm theory/complexity/formal languages 14 (CS/AI), programming/software/information systems 18 (CS)",
+        "ต้องมีวิทยานิพนธ์ป.ตรี ≥ 12 ECTS",
+        "เกณฑ์ผู้สมัครนอก EEA เข้มมาก: รอบล่าสุดรับประมาณ top 1% ที่คะแนนขั้นต่ำ 46 points สำหรับ CS"
+      ],
+      "special": [
+        "motivation letter ≤ 4,000 ตัวอักษร",
+        "ใช้เกรดและเครดิตจาก transcript ของตนเอง ไม่ต้องแปลงเป็นเกรดเยอรมัน",
+        "จีน/อินเดีย/เวียดนามต้องมี APS (ไทยไม่อยู่ในรายการ)",
+        "ผู้สมัครที่เรียน theoretical CS ไม่พอมีโอกาสต่ำ"
+      ],
+      "docs": [
+        "แบบฟอร์ม + motivation letter",
+        "ใบปริญญาและ transcript",
+        "วิทยานิพนธ์ป.ตรี (หรือแบบร่างถ้ายังไม่เสร็จ)",
+        "CV + ประเทศที่อยู่เกิน 6 เดือนใน 5 ปี",
+        "diploma supplement + module handbook (แนะนำ)",
+        "หลักฐานภาษาอังกฤษ"
+      ],
+      "deadlines": [],
+      "fees": "ไม่ระบุค่าเล่าเรียน/ค่าสมัครในหน้าที่เปิดอ่าน (ผลค้นหาแหล่งรอง: ไม่มี tuition, ค่า semester contribution ราว EUR 324 — ยังไม่ยืนยัน)",
+      "how": "ตรวจเกณฑ์วิชาและวันที่ใน 'deadlines at a glance' ของภาควิชา → สมัครผ่านพอร์ทัลของ Bonn (application.uni-bonn.de, หน้าไม่กล่าวถึง uni-assist) → รอผล. สำหรับนักศึกษาไทยโอกาสต่ำถ้าเรียนทฤษฎี CS ไม่พอ.",
+      "src": [
+        {
+          "title": "Master application — Dept. of Computer Science",
+          "url": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-program-application"
+        },
+        {
+          "title": "Applicants from non-EU/EEA countries (undergraduate page)",
+          "url": "https://www.uni-bonn.de/en/studying/application-admission-and-enrollment/special-application-matters/applicants-from-non-eu-eec-countries"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "Promotion ที่ภาควิชา CS / Faculty of Mathematics and Natural Sciences (MNF); กลุ่ม HRL และ AIS",
+      "language": [
+        "ประกาศ HRL: 'very good English communication skills' — ไม่ระบุคะแนน"
+      ],
+      "academic": [
+        "ปริญญาโทสาขา CS/robotics/AI หรือใกล้เคียง (ปริญญาตรีอย่างเดียวไม่พอ)",
+        "ประสบการณ์วิจัยด้าน active perception, planning, mobile manipulation หรือ robot learning; เขียนโปรแกรมแข็ง; ประสบการณ์หุ่นยนต์จริง/DL/simulation เป็นข้อได้เปรียบ"
+      ],
+      "special": [
+        "ผลค้นหา: คณะ MNF ใช้ Betreuungszusage (หนังสือยืนยัน supervisor) และสมัครรับเข้า doctoral studies — ยังไม่ได้เปิดระเบียบเอง",
+        "ประกาศ HRL: ต้องการคนที่ยินดี publish, ช่วยงานแล็บ และดูแลนักศึกษา; ห้ามติดต่ออาจารย์ตรง",
+        "ประกาศขอ 'ลิงก์ paper/วิทยานิพนธ์' แต่ไม่กำหนดจำนวนผลงานตีพิมพ์"
+      ],
+      "docs": [
+        "CV",
+        "motivation letter ≤ 1 หน้า",
+        "transcript ป.ตรีและป.โท",
+        "ลิงก์วิทยานิพนธ์/paper/GitHub/Scholar",
+        "ผู้รับรอง 2 คน"
+      ],
+      "deadlines": [
+        {
+          "label": "HRL PhD (ประกาศ ต.ค. 2026)",
+          "date": "",
+          "note": "เปิดจนกว่าจะรับครบ ไม่มีวันปิดตายตัว"
+        }
+      ],
+      "fees": "ตำแหน่งเป็นงานจ้าง TV-L E13 (100%) ตามประกาศ HRL (ไม่ระบุจำนวนเงิน/ระยะสัญญา); ไม่พบข้อมูลค่าเล่าเรียนเอก",
+      "how": "สมัครผ่านแบบฟอร์มออนไลน์ของ HRL → เมื่อได้งานและ supervisor ให้สมัครรับเข้า MNF doctoral studies, ติดต่อ Pro-Motion (pro_motion@uni-bonn.de) เรื่องการเข้าเรียนเอก/วีซ่า/ที่พัก; ผู้ไม่ใช่ EU ต้องมีหลักฐานการเงินหรือสัญญาจ้างเพื่อวีซ่า และห้ามเข้าด้วยวีซ่าท่องเที่ยว Schengen.",
+      "src": [
+        {
+          "title": "HRL PhD posting",
+          "url": "https://www.hrl.uni-bonn.de/jobs/application"
+        },
+        {
+          "title": "International doctoral students — University of Bonn",
+          "url": "https://www.uni-bonn.de/en/research-and-teaching/ecrs/considering-a-doctorate/international-doctoral-students"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "DAAD Research Grants in Germany (ทุนวิจัยระยะสั้นสำหรับนักศึกษาเอก/postdoc ที่ลงทะเบียนนอกเยอรมนี)",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "amount": "EUR 1,400 ต่อเดือน + เบี้ยประกันสุขภาพ/อุบัติเหตุ/ความรับผิดส่วนบุคคล; ถ้าทุนเกิน 6 เดือนมี research allowance EUR 460 และขอ travel allowance ได้",
+      "covers": "นักศึกษาเอก 2–12 เดือน, postdoc 2–6 เดือน; การรับทุนต้องเริ่มในปี 2027 และต่ออายุไม่ได้",
+      "eligibility": "ต้องทำปริญญาเอกอยู่ที่มหาวิทยาลัย/สถาบันนอกเยอรมนี (ทำเอกทั้งหมดในเยอรมนีไม่ได้) และเริ่มเอกมาไม่เกิน 3 ปี ณ วันปิดรับ; ต้องมีหลักฐานการรับเข้า/ลงทะเบียนเอก; ต้องอยู่ในเยอรมนีไม่เกิน 15 เดือน ณ วันปิดรับ; หน้าทางการไม่ระบุสัญชาติที่ถูกจำกัด; ภาษาเป็นเกณฑ์คัดเลือกไม่มีคะแนนขั้นต่ำ",
+      "special": "ใช้ได้เมื่อ Beam เป็นนักศึกษาเอกที่อื่น (เช่น เอกที่เกาหลีหลังปี 2029) แล้วมาวิจัยระยะสั้นที่เยอรมนี — ไม่ใช่ทุนเอกเต็มหลักสูตร และใช้ไม่ได้ระหว่างโท",
+      "deadline": "",
+      "deadline_note": "หน้าทางการไม่ระบุวันที่ — ประกาศอัปเดตทุกปีช่วงไตรมาส 2 และมักตรงช่วงเดียวกับปีก่อน; พอร์ทัลเปิดอย่างน้อย 6 สัปดาห์ก่อนปิดรับ",
+      "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=57742121"
+    },
+    {
+      "name": "DAAD Development-Related Postgraduate Courses (EPOS)",
+      "levels": [
+        "ms"
+      ],
+      "amount": "ไม่ระบุในหน้าที่อ่าน",
+      "covers": "ทุนรายบุคคลสำหรับหลักสูตรโทที่เกี่ยวกับการพัฒนาในมหาวิทยาลัยเยอรมันที่คัดเลือก (งบจาก BMZ); รายละเอียดสิ่งที่ครอบคลุมไม่ระบุในหน้าที่อ่าน",
+      "eligibility": "ผู้เชี่ยวชาญ/ผู้บริหารจากประเทศกำลังพัฒนาหรือเศรษฐกิจเกิดใหม่ตามรายชื่อประเทศ (PDF) — ยังไม่ได้เปิดอ่านรายชื่อว่ามีไทยหรือไม่; แต่ละหลักสูตรมีเงื่อนไขเพิ่ม",
+      "special": "หน้าทางการไม่ได้ระบุหลักสูตรหุ่นยนต์ — ต้องเช็ก PDF รายชื่อหลักสูตร 2027/28; Beam จะเรียนโทที่เกาหลีอยู่แล้ว จึงไม่น่าเกี่ยวข้อง",
+      "deadline": "",
+      "deadline_note": "ประกาศรอบปัจจุบันอยู่ในฐานข้อมูลทุน DAAD ไม่ระบุวันที่ในหน้านี้",
+      "url": "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/"
+    },
+    {
+      "name": "Deutschlandstipendium",
+      "levels": [
+        "ug",
+        "ms"
+      ],
+      "amount": "ไม่ระบุในหน้าที่อ่าน",
+      "covers": "ทุนสำหรับนักศึกษาที่มีผลการเรียนดีในมหาวิทยาลัยรัฐ/ที่รัฐรับรองในเยอรมนี",
+      "eligibility": "นักศึกษาปีแรกขึ้นไปทุกสัญชาติสมัครผ่านมหาวิทยาลัยของตนได้ตามหน้าทางการ — ต้องเป็นนักศึกษาที่นั่นอยู่แล้ว (ไม่ใช่ทุนที่ใช้สมัครเข้าเรียน)",
+      "special": "สมัครโดยตรงกับมหาวิทยาลัยหลังลงทะเบียนเรียน; ไม่ใช่ทุนสำหรับเข้ามาจากต่างประเทศ",
+      "deadline": "",
+      "deadline_note": "แต่ละมหาวิทยาลัยกำหนดเอง",
+      "url": "https://www.deutschlandstipendium.de/deutschlandstipendium/en/"
+    },
+    {
+      "name": "DAAD RISE Worldwide / RISE Germany",
+      "levels": [
+        "intern"
+      ],
+      "amount": "ไม่ระบุในหน้าที่อ่าน",
+      "covers": "ฝึกวิจัยฤดูร้อนไม่เกิน 3 เดือน",
+      "eligibility": "RISE Worldwide = นักศึกษาปริญญาตรีสัญชาติเยอรมันที่ไปฝึกต่างประเทศ; RISE Germany (ตามข่าว KIT) = นักศึกษาปริญญาตรีจากอเมริกาเหนือ ไอร์แลนด์ สหราชอาณาจักร — นักศึกษาไทยไม่เข้าเกณฑ์",
+      "special": "ไม่ใช่ทางเลือกของ Beam; ไม่พบหน้า DAAD WISE ที่ยืนยันได้",
+      "deadline": "",
+      "deadline_note": "ไม่เกี่ยวข้อง",
+      "url": "https://www.daad.de/rise/?p=1112"
+    }
+  ],
+  "unverified": [
+    "ทุน DAAD Research Grants สำหรับปริญญาเอกเต็มหลักสูตรในเยอรมนี (ไม่ใช่แบบระยะสั้น) — ไม่ได้เปิดหน้าทางการ มีแต่ผลค้นหา (รายงาน EUR 1,300–1,400/เดือน) จึงไม่ใส่เป็นข้อมูลยืนยัน",
+    "DAAD WISE (Working Internships in Science and Engineering) — ค้นแล้วไม่พบหน้าที่ยืนยันได้",
+    "รายชื่อประเทศ EPOS (PDF) — ไม่ได้อ่านว่าไทยอยู่ในรายชื่อหรือไม่",
+    "จำนวนเงินของ Deutschlandstipendium — หน้าที่อ่านไม่ระบุ",
+    "ค่าเล่าเรียน/ค่า semester contribution ของ Bonn ในหน้าทางการที่อ่าน",
+    "วันที่รับสมัครปริญญาโท CS (หน้า deadlines at a glance ไม่ได้เปิด)",
+    "เกณฑ์เกรดขั้นต่ำสำหรับเอก และขั้นตอน anabin สำหรับเอก (หน้าปริญญาตรีบอกให้เช็ก anabin)",
+    "โปรแกรมฝึกวิจัยสำหรับนักศึกษาต่างชาติที่ Bonn",
+    "Bonn Graduate Center ในฐานะทุน — หน้าที่อ่านบอกเพียงช่วยหาทุน ไม่ใช่ทุนในตัว จึงไม่ใส่ในรายการทุน"
+  ]
+}

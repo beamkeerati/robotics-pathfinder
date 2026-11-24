@@ -1,0 +1,112 @@
+{
+  "inst": "insait",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "PhD at INSAIT (degree awarded by INSAIT at Sofia University 'St. Kliment Ohridski'): Computer Vision & Robotics (VLA, manipulation, sim-to-real, embodied perception), AI/ML; in English",
+      "language": [
+        "English is the working language; you must communicate well",
+        "TOEFL/Cambridge/IELTS results are 'helpful if available' but no minimum score is stated and they are not required"
+      ],
+      "academic": [
+        "A bachelor's or master's degree by the start date (those about to graduate may apply) in CS, data science, mathematics, physics, statistics or electrical engineering",
+        "Those with only a bachelor's must complete a master's degree within the first 2 years (fully funded)",
+        "Must have a strong CS/mathematics foundation; no minimum GPA, GRE or maximum age stated"
+      ],
+      "special": [
+        "No need for a professor to accept you before applying: shortlisted applicants have a technical interview with interested faculty; an external adviser is allowed (for example ETH Zurich, where you visit the adviser's workplace about 3 months per year, with INSAIT covering the costs)",
+        "Publications: the page says that 'in general' the thesis should be based on at least 3 works in top academic venues and must be a single continuous body of work (not a collection of articles bound together)",
+        "Must do research full-time, with no other job"
+      ],
+      "docs": [
+        "CV, degree certificate, official transcript listing every course, hours and grades",
+        "Motivation letter of ≤2 A4 pages; 2 recommendation letters (optional)",
+        "Documents must be in English or have a translation; legalization is required before a contract is issued"
+      ],
+      "deadlines": [
+        { "label": "Rolling applications all year", "date": "", "note": "No closing date; results within 2 months" }
+      ],
+      "fees": "Full funding €39,684 per year (gross) for up to 5 years (first phase up to 2 years + second phase up to 3 years); no application fee stated",
+      "how": "Apply through INSAIT's online platform ('Apply on INSAIT') and wait for results within 2 months; those who pass the criteria get a technical interview with interested faculty",
+      "src": [
+        { "title": "PhD at INSAIT", "url": "https://insait.ai/phd/" },
+        { "title": "PhD - Computer Vision (INSAIT Vision group)", "url": "https://vision.insait.ai/openings/phd-computer-vision/" }
+      ]
+    },
+    "intern": {
+      "programmes": "SURF (Summer Undergraduate Research Fellowship) in Sofia, in English",
+      "language": ["No language score stated"],
+      "academic": [
+        "Bachelor's students only (STEM), GPA ≥ 3.5/4.0 or equivalent; those who graduate with a bachelor's in the application year are eligible, and year-1 students may apply",
+        "The SURF page says 'Bachelor's students only', so master's students (such as Beam in 2027) are not eligible"
+      ],
+      "special": [
+        "No need for a professor to accept you first; a mentor helps plan the project",
+        "Must work in person in Sofia for 8–12 weeks (no remote work) and submit a final report in the form of a conference paper (often submitted to a conference) with a presentation"
+      ],
+      "docs": ["CV (PDF), unofficial transcript (PDF), 1-page motivation letter (PDF)"],
+      "deadlines": [
+        { "label": "SURF 2026 (latest published round; closed)", "date": "2026-03-08", "note": "23:59 EET; programme runs ~1 Jun–31 Aug 2026" }
+      ],
+      "fees": "Allowance €1,500 per month + INSAIT pays accommodation and travel, and helps with the visa",
+      "how": "Submit 3 files through the SURF application form by the early-March deadline of that year (must be a bachelor's student)",
+      "src": [
+        { "title": "SURF - INSAIT", "url": "https://insait.ai/surf/" },
+        { "title": "INSAIT Opens Applications for SURF 2026", "url": "https://insait.ai/insait-opens-applications-for-surf-2026-summer-research-internship-program/" }
+      ]
+    },
+    "postdoc": {
+      "programmes": "Postdoctoral positions at INSAIT (AI, ML, vision, robotics; in English)",
+      "language": ["Not stated"],
+      "academic": [
+        "PhD in CS, data science, mathematics, physics, statistics or electrical engineering (those about to graduate may apply but must hold the degree before starting)"
+      ],
+      "special": [
+        "Must submit a research statement and at least 2 recommendation letters",
+        "No need for a professor to accept you before applying (the page does not say)",
+        "The page does not state anything on publications (links to the publications page)"
+      ],
+      "docs": ["Results showing interest in CS/AI, research statement, CV, bachelor's/master's/PhD, ≥2 recommendation letters (PDF in English)"],
+      "deadlines": [
+        { "label": "Rolling all year", "date": "", "note": "Reply within 2 months" }
+      ],
+      "fees": "The page does not state a salary",
+      "how": "Apply all year via the Recruitee link on the post-doc page with all documents",
+      "src": [
+        { "title": "Post-doc at INSAIT", "url": "https://insait.ai/post-doc-at-insait/" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "INSAIT PhD Fellowship",
+      "levels": ["phd"],
+      "amount": "€39,684 per year (gross)",
+      "covers": "Up to 5 years in total; if there is an external adviser, INSAIT pays the costs of visiting the adviser (e.g. ETH Zurich about 3 months per year)",
+      "eligibility": "Bachelor's or master's in CS, data science, math, physics, statistics or EE; those with only a bachelor's must do a master's in the first 2 years (also fully funded)",
+      "special": "Must do research full-time with no other job; in general the thesis should be based on ≥3 works in top venues",
+      "deadline": "",
+      "deadline_note": "Rolling, no closing date",
+      "url": "https://insait.ai/phd/"
+    },
+    {
+      "name": "SURF (INSAIT Summer Undergraduate Research Fellowship)",
+      "levels": ["intern"],
+      "amount": "€1,500 per month",
+      "covers": "8–12 weeks in Sofia with accommodation, travel and visa help",
+      "eligibility": "STEM bachelor's students with GPA ≥3.5/4.0 (master's students not accepted)",
+      "special": "Must be in person; submit a final report in the form of a conference paper",
+      "deadline": "2026-03-08",
+      "deadline_note": "The 2026 round, closed; the 2027 round is not yet announced",
+      "url": "https://insait.ai/surf/"
+    }
+  ],
+  "unverified": [
+    "Master's: no INSAIT/Sofia University page describing a master's programme or its admission was found (search results show only that some robotics team members earned an M.Sc. in AI from Sofia University)",
+    "INSAIT Graduate Research Fellows: the main page and the PhD/SURF pages do not mention this programme, so it is not included",
+    "Research internships for master's students from other universities: none found (SURF takes bachelor's only; in 2022 an intake of bachelor's/master's students was launched per search results, but that page was not opened)",
+    "Postdoc salary and application fee: the post-doc page does not state them",
+    "Research engineer / staff jobs: the /careers page returned 404; there was news of a Robotics Research Engineer opening but no readable official application page, so the job level is not included",
+    "Website rate limit (HTTP 429): no problem found when reading pages with gaps between requests"
+  ]
+}

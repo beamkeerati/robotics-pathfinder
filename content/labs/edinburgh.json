@@ -1,0 +1,58 @@
+{
+  "inst": "edinburgh",
+  "directory": {"title": "Edinburgh Centre for Robotics (Heriot-Watt + University of Edinburgh)", "url": "https://edinburgh-robotics.org/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "slmc",
+      "name": "Statistical Machine Learning and Motor Control (SLMC) Group",
+      "pi": "Sethu Vijayakumar",
+      "dept": "School of Informatics (Institute of Perception, Action and Behaviour)",
+      "url": "https://informatics.ed.ac.uk/slmc",
+      "fields": ["humanoid", "legged", "planning", "control", "rl", "manipulation"],
+      "fit": "high",
+      "focus": "การสังเคราะห์การเคลื่อนที่ของหุ่นยนต์ตั้งแต่ planning ถึงการควบคุมและ actuator เน้น data-driven learning และ adaptation สำหรับหุ่น anthropomorphic หลาย DoF; แพลตฟอร์ม ANYmal Bedi (quadruped locomotion), ANYmal Bull + Kinova arm (legged loco-manipulation), Talos และ Valkyrie (humanoid), EVA, PR2, Baxter, KUKA iiwa",
+      "members": "10 คนปัจจุบัน: PI 1 · postdoc/senior researcher 1 · PhD 6 · MRes 2 (+ visitor/intern 3); alumni PhD 30 และ postdoc 22",
+      "members_n": 10,
+      "intl": "เว็บเป็นภาษาอังกฤษ; มี visiting researcher จากต่างประเทศ (เช่น University of Waterloo)",
+      "alumni": "alumni ประมาณ 47 คน ปลายทางที่ลิสต์: มหาวิทยาลัย/สถาบัน (Oxford, King's College London, Birmingham, Max Planck, IIT, Heriot-Watt, BIGAI Beijing) และอุตสาหกรรม (Ocado, Bosch, Huawei, Microsoft Research Asia, Dyson, OTTO Motors, Honda Research Institute); บางรายการว่าง/TBC",
+      "join": "หน้ากลุ่มมีลิงก์ Contact / Vacancies แต่ไม่อธิบายขั้นตอน; ต้องสมัคร PhD in Informatics (IPAB) และระบุ supervisor หรือโครงการที่ประกาศก่อนสมัคร",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["โครงการ Kawada Robotics: next-generation humanoids สำหรับ industrial packaging", "ข่าวบนหน้ากลุ่ม: บทความรับ IROS 2026, CoRL 2026 และ RA-L / Autonomous Robots / Journal of Field Robotics", "Talos humanoid arrives in Edinburgh (multi-contact loco-manipulation)"],
+      "src": [
+        {"title": "SLMC home", "url": "https://informatics.ed.ac.uk/slmc"},
+        {"title": "SLMC people", "url": "https://informatics.ed.ac.uk/slmc/people"},
+        {"title": "SLMC hardware", "url": "https://informatics.ed.ac.uk/slmc/lab-resources/hardware"}
+      ],
+      "unverified": ["หัวข้อ RL สำหรับ locomotion โดยตรง (หน้ากลุ่มเน้น learning for optimal planning/control)", "ตำแหน่งเปิดรับปัจจุบัน"]
+    },
+    {
+      "id": "ecr",
+      "name": "Edinburgh Centre for Robotics (ECR)",
+      "pi": "",
+      "dept": "Heriot-Watt University and University of Edinburgh partnership",
+      "url": "https://edinburgh-robotics.org/",
+      "fields": ["other"],
+      "fit": "medium",
+      "focus": "ความร่วมมือ Heriot-Watt และ Edinburgh มี investigators 80+ คน เน้น dependability, deployability และ safe interaction ระหว่างหุ่นยนต์ คน และสภาพแวดล้อม; เป็นเจ้าภาพ CDT ด้าน AI/robotics (ล่าสุด UKRI AI CDT D2AIR)",
+      "members": "80+ investigators (ตามหน้าแรก)",
+      "members_n": null,
+      "intl": "เว็บเป็นภาษาอังกฤษ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้า CDT-D2AIR เปิดไม่ได้ (404 / TLS error); ผลค้นหาระบุว่า CDT in Robotics and Autonomous Systems (RAS) รับสมัครผ่าน Heriot-Watt (rascdt@hw.ac.uk) และไม่ยืนยันว่ารับ entry 2027",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [{"title": "ECR home", "url": "https://edinburgh-robotics.org/"}],
+      "unverified": ["สถานะการรับสมัคร CDT RAS/D2AIR สำหรับ 2027", "รายชื่อกลุ่มย่อย"]
+    }
+  ],
+  "funding": [
+    "School of Informatics: นักศึกษา PhD ส่วนใหญ่ได้ทุนเต็มจำนวนครอบคลุมค่าเรียนและค่าครองชีพ (หน้า IPAB PhD); ตัวเลือกคือ School of Informatics research scholarships, research scholarships for international students และ Edinburgh Doctoral College Scholarships (ไม่ระบุจำนวนเงินบนหน้า)",
+    "รอบทุน Informatics สำหรับ International และ Home: 30 พฤศจิกายน 2026 23:59; รอบ 2 สำหรับ Home เท่านั้นประมาณต้นปี 2027",
+    "ค่าครองชีพประมาณการของมหาวิทยาลัย GBP 18,504 ต่อปี (2026-27)"
+  ],
+  "funding_src": [
+    {"title": "PhD Informatics (IPAB): Robotics, Computer Vision, Graphics", "url": "https://study.ed.ac.uk/programmes/postgraduate-research/495-informatics-ipab-robotics-computer-vision-computer-graphics"}
+  ],
+  "notes": "ต้องระบุ supervisor หรือโครงการที่ประกาศในใบสมัคร; ใบสมัครแบบไม่มีทั้งสองอย่างไม่น่าได้รับการพิจารณา Edinburgh ไม่มีกลุ่ม legged RL ที่ยืนยันบนหน้าทางการในรอบนี้ นอกจาก SLMC (ผลค้นหาพบว่ามีงาน legged RL ของ Zhibin Li ที่เคยอยู่ Edinburgh แต่ไม่ได้ยืนยันสังกัดปัจจุบัน)"
+}

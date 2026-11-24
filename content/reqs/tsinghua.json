@@ -1,0 +1,159 @@
+{
+  "inst": "tsinghua",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "ป.โทนานาชาติ 2027 ใน 54 คณะ/ภาควิชา; 40 หลักสูตรสอนอังกฤษ (ป.โทอังกฤษ 28 หลักสูตร) ที่ใกล้ robotics: Electronic Information (ภาค Electronic Engineering), Advanced Computing (ภาค CS), Intelligent Instrument and Equipment และ AI for Material Engineering (SIGS Shenzhen), Vehicle and Mobility, Global Manufacturing and Analytics; ภาค Mechanical Engineering, Automation, College of AI อยู่ใน catalog (ไม่เห็นรายละเอียดภาษาสอนของแต่ละภาค)",
+      "language": [
+        "ภาษากำหนดรายหลักสูตรใน 'Remarks of Application' ของ catalog ไม่มีตัวเลขกลาง",
+        "ผู้ไม่ใช่เจ้าของภาษาอังกฤษต้องส่ง TOEFL/IELTS ตามที่คณะกำหนด",
+        "HSK ไม่บังคับสำหรับหลักสูตรอังกฤษ (ตามคณะ); ผู้สมัคร CGS ต้องมี HSK ตามกฎทุน และเจ้าของภาษาจีนก็ไม่ได้รับยกเว้น HSK สำหรับ CGS",
+        "SIGS (Shenzhen) หน้า 2027 ระบุ IELTS 6.5 / TOEFL 85 (ก่อน 21 ม.ค. 2026) หรือ 4.5 (หลัง) ตามที่ค้นพบ แต่ตัวเลขดูไม่สอดคล้อง ควรตรวจกับ catalog"
+      ],
+      "academic": [
+        "ปริญญาตรีหรือเทียบเท่า (ต้องผ่านการรับรองวุฒิ CSCSE ก่อนลงทะเบียน มิฉะนั้นสิทธิ์ไร้ผล)",
+        "ไม่ใช่สัญชาติจีน (มีกฎเข้มสำหรับอดีตชาวจีน); ตรวจร่างกายผ่านเกณฑ์",
+        "ไม่ระบุ GPA ขั้นต่ำกลาง; บางหลักสูตรต้องมีประสบการณ์ทำงาน"
+      ],
+      "special": [
+        "หน้ากลางไม่ได้บังคับ supervisor acceptance สำหรับ ป.โท ให้ติดต่อภาค/สำนักงานหลักสูตร",
+        "สมัครได้ 2 ลำดับความสนใจ (ลำดับสองเปิดเมื่อลำดับแรกไม่ผ่าน)",
+        "คัดเลือกโดยคณะกรรมการ ผู้ผ่านเชิญสัมภาษณ์/ประเมินรวม",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์สำหรับ ป.โท"
+      ],
+      "docs": [
+        "personal statement (ในระบบ)",
+        "วุฒิ ป.ตรี + รายงานรับรอง CSCSE",
+        "transcript (+ GPA certificate ถ้าไม่ระบุ GPA)",
+        "ผลภาษา (HSK/อังกฤษ)",
+        "จดหมายแนะนำ 2 ฉบับจาก รศ. ขึ้นไป หรือผู้เชี่ยวชาญอาวุโส",
+        "passport + เอกสารสถานะสัญชาติ; สแกนสี ไม่รับรูปมือถือ"
+      ],
+      "deadlines": [
+        {"label": "รอบสมัครโดยรวม 2027", "date": "", "note": "ก.ย. 2026 – ก.พ. 2027 ตามภาควิชา (ดู Remarks of Application); ช่วงหยุด 21 ม.ค.–17 ก.พ. 2027 ให้ยื่นก่อน 2–3 สัปดาห์"},
+        {"label": "รอบแรกของผู้สมัคร CGS", "date": "", "note": "กลางเดือน ธ.ค. 2026"},
+        {"label": "SIGS (Shenzhen) 2027", "date": "2027-05-15", "note": "เปิด 15 ก.ย. 2026"}
+      ],
+      "fees": "ค่าสมัคร RMB 800 (ไม่คืน ทุน CGS จ่ายให้ไม่ได้). ค่าเล่าเรียน 2027 ป.โท สอนจีน/สองภาษา สาย วิทย์-วิศวะ RMB 33,000/ปี; อังกฤษ: Electronic Information 39,000, Advanced Computing 39,000, Intelligent Instrument and Equipment 33,000, Vehicle and Mobility 78,000 รวม 2 ปี. ประกันอุบัติเหตุ RMB 800/ปี; หอพักปักกิ่ง RMB 40/เตียง/วัน (ห้องคู่)",
+      "how": "ดู catalog 2027 และ Remarks of Application ของภาค → สมัครที่ yzbm.tsinghua.edu.cn/intlLogin จ่ายค่าสมัคร → ส่งเอกสารสถานะสัญชาติตามกำหนด → ประเมิน/สัมภาษณ์ → ถ้าต้องการทุน ระบบคัดเลือกจากผู้ผ่านการ pre-admit เท่านั้น",
+      "src": [
+        {"title": "Admission to Graduate Programs of Tsinghua University 2027 (International)", "url": "https://yz.tsinghua.edu.cn/en/info/1035/1581.htm"},
+        {"title": "2027 Graduate Application Reminders", "url": "https://yz.tsinghua.edu.cn/en/info/1035/1583.htm"},
+        {"title": "Tuition Fees of Graduate Programs for International Students 2027", "url": "https://yzbm.tsinghua.edu.cn/publish/s05/s0501/detail/bb745c8c-e817-4532-8cc1-70fa21bae1b5"},
+        {"title": "Graduate Programs in English", "url": "https://yz.tsinghua.edu.cn/en/Programs/Graduate_Programs_in_English.htm"}
+      ]
+    },
+    "phd": {
+      "programmes": "PhD นานาชาติ 2027; สาย robotics: ภาค Mechanical Engineering, Automation, Precision Instrument, Electronic Engineering, Computer Science and Technology (สอนอังกฤษเต็ม), College of AI, Tsinghua SIGS; วิศวะส่วนใหญ่ PhD สอนอังกฤษได้ (9 PhD ที่สอนอังกฤษเต็มรูปแบบ); รับผู้จบ ป.ตรีเข้า PhD ตรงใน 39 ภาค/คณะ ระยะ 4–5 ปี",
+      "language": [
+        "ตามหมายเหตุของแต่ละภาคใน catalog (Chinese: HSK ขั้นต่ำ, English: TOEFL/IELTS ตามที่ภาคกำหนด)",
+        "ผู้ที่เรียนเป็นภาษาจีนขอยกเว้น HSK ได้ด้วยความยินยอมของภาค; ผู้สมัคร CGS ต้องมี HSK ตามกฎทุน (ผล HSK อายุ 2 ปี)"
+      ],
+      "academic": [
+        "ปริญญาโทหรือเทียบเท่า (หรือ ป.ตรีใน 39 ภาคที่เปิด PhD ตรง)",
+        "รับรองวุฒิ CSCSE ก่อนลงทะเบียน",
+        "ไม่ระบุ GPA ขั้นต่ำกลาง"
+      ],
+      "special": [
+        "หน้ากลางไม่บังคับ supervisor letter ให้เช็คภาค/โปรแกรม",
+        "ต้องส่ง research experience summary หรือ research plan",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์",
+        "ผู้ผ่านเอกสารถูกเชิญประเมินรวม ส่วนใหญ่สัมภาษณ์สาธารณะ"
+      ],
+      "docs": [
+        "personal statement + research plan/experience",
+        "วุฒิ ป.ตรี และ ป.โท + รายงาน CSCSE",
+        "transcript ทั้ง ป.โทและ ป.ตรี",
+        "จดหมายแนะนำ 2 ฉบับ (ถ้า ป.ตรีเข้า PhD ตรง ต้องระบุว่าทำ PhD ตรงได้)",
+        "ผลภาษา, passport, เอกสารสถานะสัญชาติ"
+      ],
+      "deadlines": [
+        {"label": "รอบสมัครโดยรวม 2027 (เข้า ก.ย. 2027)", "date": "", "note": "ก.ย. 2026 – ก.พ. 2027 ตามภาควิชา; ยังไม่มีวันที่รอบปี 2029"}
+      ],
+      "fees": "ค่าสมัคร RMB 800. ค่าเล่าเรียน 2027: PhD สายวิทย์/วิศวะ (สอนจีน/สองภาษา) RMB 40,000/ปี; PhD สอนอังกฤษ เช่น Computer Science and Technology RMB 40,000/ปี. หน้าที่อ่านไม่ได้ระบุว่า PhD ได้เงินเดือนจากสถาบันโดยอัตโนมัติ",
+      "how": "เช็ค catalog PhD 2027 ของภาค → สมัครที่ yzbm.tsinghua.edu.cn/intlLogin → ส่งเอกสารสัญชาติ → ประเมินสัมภาษณ์ → ถ้าต้องการ CGS สมัครหลัง pre-admit ตามประกาศ",
+      "src": [
+        {"title": "Application Instructions for Bachelor's Degree Holders to Pursue Doctoral Degrees (2027)", "url": "https://yz.tsinghua.edu.cn/en/info/1035/1582.htm"},
+        {"title": "How to Apply (Tsinghua Graduate Admissions)", "url": "https://yz.tsinghua.edu.cn/en/Admissions/How_to_Apply.htm"},
+        {"title": "Tuition Fees 2027", "url": "https://yzbm.tsinghua.edu.cn/publish/s05/s0501/detail/bb745c8c-e817-4532-8cc1-70fa21bae1b5"}
+      ]
+    },
+    "intern": {
+      "programmes": "Short-term Research and Study: ห้องวิจัยเปิดรับนักศึกษา/นักวิจัยระยะสั้น เช่น ShuGuang Lab (soft/origami robotics), Learning & Neural Systems Group (ML for control), AIMS Lab (marine robotics, SIGS)",
+      "language": ["หน้าทางการไม่ระบุคะแนนภาษา"],
+      "academic": ["เงื่อนไขแล้วแต่ห้องวิจัย (ป.เอก ป.โท ป.ตรี หรือผู้วิจัยระยะสั้น)"],
+      "special": ["ติดต่อห้องวิจัยโดยตรง; ตำแหน่งบางห้อง open until filled"],
+      "docs": ["ไม่ระบุในหน้า"],
+      "deadlines": [{"label": "AIMS Lab / SIGS", "date": "", "note": "open until filled"}],
+      "fees": "หน้าไม่ระบุค่าธรรมเนียมหรือเงินสนับสนุน",
+      "how": "ติดต่อเจ้าของแล็บตามอีเมลในหน้า แล้วดูหน้า How to Apply/Application Portal",
+      "src": [
+        {"title": "Short-term Research & Study (Tsinghua)", "url": "https://yz.tsinghua.edu.cn/en/Programs/Short_term_Research___Study.htm"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Chinese Government Scholarship (CGS) Type A (Bilateral, ผ่านสถานทูต)",
+      "levels": ["ms", "phd"],
+      "amount": "ไม่ระบุจำนวนบนเว็บ Tsinghua (ให้ดู CSC)",
+      "covers": "ปกติ: ค่าเล่าเรียน หอพักฟรีหรือเงินช่วย เบี้ยเลี้ยง ประกันสุขภาพ (Full) หรือบางรายการ (Partial)",
+      "eligibility": "สมัครผ่านหน่วยงานนอกมหาวิทยาลัย เช่น สถานทูตจีน; โปรแกรมค่าเล่าเรียนสูงสมัครได้แต่ต้องจ่ายส่วนต่างเอง",
+      "special": "CGS รวมกับทุนอื่นไม่ได้ (ยกเว้นรางวัลครั้งเดียว); ถ้ายังรอผล Type A ห้ามสมัคร Type B; ถ้า Type A ถูกปฏิเสธ Type B พิจารณาเฉพาะบางรายที่โดดเด่นและยังไม่หมดเขตของคณะ; ถ้าเข้าเรียนแล้วแต่ไม่ได้ Type A ให้ถามหน่วยงาน Type A",
+      "deadline": "",
+      "deadline_note": "ตามสถานทูต; ผู้สมัคร CGS ที่ผ่านมหาวิทยาลัยควรสมัคร Tsinghua ก่อนกลางเดือน ธ.ค. 2026",
+      "url": "https://yz.tsinghua.edu.cn/en/Financial_Aid/Frequently_Asked_Questions.htm"
+    },
+    {
+      "name": "Chinese Government Scholarship (CGS) Type B (Chinese University Program) via Tsinghua",
+      "levels": ["ms", "phd"],
+      "amount": "ไม่ระบุจำนวน; ระยะ ป.โท 1–3 ปี, PhD 3–4 ปี",
+      "covers": "Full: ค่าเล่าเรียน หอพัก/เงินช่วย เบี้ยเลี้ยง ประกัน; Partial: บางรายการ",
+      "eligibility": "คัดจากผู้ที่ pre-admit แล้วเท่านั้น; มีเกณฑ์อายุและต้องมี HSK ตามกฎทุน; โปรแกรม joint-degree และโปรแกรมค่าเล่าเรียนสูงหลายแห่งไม่เสนอชื่อ Type B",
+      "special": "กฎหนึ่ง nomination: ถ้าได้รับเสนอชื่อโดยมหาวิทยาลัยหนึ่งแล้ว มหาวิทยาลัยอื่นเสนอซ้ำไม่ได้; ศ./คณะแนะนำไม่การันตี และ CSC ตัดสินขั้นสุดท้าย; Type B ผู้ที่เข้าเรียนแล้วไม่ได้ทุนสมัครซ้ำไม่ได้ (เปิดเฉพาะผู้จะสมัครเข้าเรียน); ผลมักออก ก.ค.–ส.ค.; ไม่ได้รับยกเว้น HSK แม้เป็นเจ้าของภาษาจีน",
+      "deadline": "",
+      "deadline_note": "รอบแรกกลางเดือน ธ.ค. 2026 (วันที่แน่นอนไม่ระบุ)",
+      "url": "https://yz.tsinghua.edu.cn/en/Financial_Aid/Frequently_Asked_Questions.htm"
+    },
+    {
+      "name": "Tuition Scholarships (Beijing Government Scholarship for International Students; Tsinghua University Tuition Scholarship)",
+      "levels": ["ms", "phd"],
+      "amount": "ยกเว้นค่าเล่าเรียนเต็มหรือบางส่วน 1 ปีการศึกษา (ไม่ระบุตัวเลข)",
+      "covers": "ค่าเล่าเรียน 1 ปี; BGS ปกติรวมประกันสุขภาพด้วย",
+      "eligibility": "แข่งขัน คัดจากผู้ pre-admit; สมัครรายปี",
+      "special": "ไม่ได้ทุนสมัครใหม่ปีต่อไปได้; ผลมักออก มิ.ย.–ส.ค.",
+      "deadline": "",
+      "deadline_note": "ไม่ระบุวัน",
+      "url": "https://yz.tsinghua.edu.cn/en/Financial_Aid/Financial_Aid_System.htm"
+    },
+    {
+      "name": "Bai Xian Asia Institute (BXAI) Asian Future Leaders Scholarship Program (AFLSP) 2027",
+      "levels": ["ms"],
+      "amount": "ไม่ระบุในหน้าที่อ่าน",
+      "covers": "ไม่ระบุ",
+      "eligibility": "นักศึกษาเต็มเวลาจากเอเชียที่เข้า ป.โท ปีการศึกษา 2027-2028",
+      "special": "ไม่ระบุ",
+      "deadline": "",
+      "deadline_note": "ไม่ระบุ",
+      "url": "https://yz.tsinghua.edu.cn/en/Financial_Aid/Scholarship_Application.htm"
+    },
+    {
+      "name": "Teaching / Research / Management Assistantships (นักศึกษาปัจจุบัน)",
+      "levels": ["ms", "phd"],
+      "amount": "ไม่ระบุ",
+      "covers": "ไม่ระบุ",
+      "eligibility": "นักศึกษาบัณฑิตศึกษาปัจจุบัน",
+      "special": "เปิดรับต้นแต่ละภาคการศึกษา",
+      "deadline": "",
+      "deadline_note": "ต้นภาคการศึกษา",
+      "url": "https://yz.tsinghua.edu.cn/en/Financial_Aid/Financial_Aid_System.htm"
+    }
+  ],
+  "unverified": [
+    "ไม่พบตัวเลข stipend ของ CGS บนเว็บ Tsinghua (ส่งไปที่ CSC); ไม่พบตัวเลข Beijing Government Scholarship และทุนระดับ PhD ที่ Tsinghua จ่าย",
+    "Catalog 2027 รายสาขา (Mechanical, Automation, College of AI) โหลดไม่ขึ้น (No data) จึงไม่ยืนยันภาษาสอน คะแนนภาษา วันปิดรับ และข้อกำหนด supervisor ของสาขา robotics",
+    "ข้อความ FAQ ทุนของ Tsinghua อ้างอิงปี 2023 ในบางจุด (ระบุให้สมัครก่อน 15 ธ.ค. 2023) แต่เป็นหน้าที่ยังเปิดอยู่ ใช้กฎการสมัครซ้ำ/หนึ่ง nomination จากหน้านี้ ควรตรวจกฎปีใหม่อีกครั้ง",
+    "ไม่พบเกณฑ์ผลงานตีพิมพ์ PhD, GPA ขั้นต่ำ, ข้อมูล postdoc/ job; ไม่ได้อ่านทุน Schwarzman, Asian Future Leaders รายละเอียด; ตัวเลข IELTS/TOEFL ของ SIGS ที่ค้นพบดูขัดแย้งกัน",
+    "ไม่พบกฎทางการเรื่องการสมัคร CSC ซ้ำในรอบถัดไปหลังไม่สำเร็จ นอกจากกรณีที่ระบุข้างบน (Type A ถูกปฏิเสธ → Type B เฉพาะบางราย)"
+  ]
+}

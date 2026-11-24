@@ -1,0 +1,73 @@
+{
+  "inst": "postech",
+  "directory": {"title": "POSTECH Mechanical Engineering - Faculty list", "url": "https://me.postech.ac.kr/page/member01_en"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "bird",
+      "name": "Bio-inspired Robotics and Design Laboratory (BIRD Lab)",
+      "pi": "Won Dong Shin",
+      "dept": "Department of Mechanical Engineering",
+      "url": "https://birdlab.postech.ac.kr/home",
+      "fields": ["legged", "other"],
+      "fit": "medium",
+      "focus": "ออกแบบหุ่นยนต์เคลื่อนที่หลายสภาพแวดล้อมแบบ bio-inspired และ elastic actuation (actuator ร่วมกับชิ้นส่วนยืดหยุ่น) เพื่อเพิ่มความสามารถการเคลื่อนที่; PI จบ PhD จาก EPFL เข้า POSTECH ปี 2025 เว็บไม่ระบุชื่อหุ่นยนต์",
+      "members": "ศาสตราจารย์ 1 · ป.โท/เอก 4 · ป.ตรี 6 · รวม 11 คน (นับจากหน้า People)",
+      "members_n": 11,
+      "intl": "เว็บเป็นภาษาอังกฤษ; ไม่พบข้อมูลสถานะนักศึกษาต่างชาติ",
+      "alumni": "หน้า People ระบุ 2 คน (นักศึกษาป.ตรี/ฝึกงาน) ไม่ระบุปลายทาง lab เพิ่งตั้ง",
+      "join": "เว็บไม่มีข้อมูลรับสมัคร ติดต่อ wdshin@postech.ac.kr",
+      "levels": ["intern", "ms", "phd"],
+      "recent": [],
+      "src": [{"title": "Lab home", "url": "https://birdlab.postech.ac.kr/home"}, {"title": "Research", "url": "https://birdlab.postech.ac.kr/research"}, {"title": "People", "url": "https://birdlab.postech.ac.kr/people"}, {"title": "PI page", "url": "https://birdlab.postech.ac.kr/people/pi"}],
+      "unverified": ["ว่า lab ทำหุ่นยนต์มีขาหรือไม่ (เว็บไม่ระบุแพลตฟอร์ม)", "paper", "alumni", "การรับนักศึกษาต่างชาติ"]
+    },
+    {
+      "id": "hero",
+      "name": "Hazardous and Extreme Environment Robotics Lab (HERO Lab)",
+      "pi": "ไม่พบข้อมูลบนเว็บ",
+      "dept": "POSTECH (ภาควิชาไม่ระบุในหน้าที่อ่าน)",
+      "url": "https://hero.postech.ac.kr/",
+      "fields": ["field", "perception"],
+      "fit": "low",
+      "focus": "field robot สำหรับสภาพแวดล้อมสุดขั้ว (โรงไฟฟ้านิวเคลียร์, ทะเล) รวม robotics, AI และ perception; ตั้งแต่ปี 2008; ร่วมกับ POSTECH-KHNP Robot Research Center และ Gyeongbuk Sea Grant",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าแรกมีประกาศรับนักศึกษาบัณฑิตใหม่เทอม 2 ปี 2026; ติดต่อ sncyu@postech.ac.kr",
+      "levels": ["ms", "phd"],
+      "recent": ["POSTECH-KHNP Robot Research Center (nuclear plant robotics joint project)"],
+      "src": [{"title": "Lab home", "url": "https://hero.postech.ac.kr/"}],
+      "unverified": ["ชื่อ PI (อีเมลติดต่อคือ sncyu@postech.ac.kr)", "สมาชิก", "alumni", "รายละเอียดวิจัย (หน้า Members และ Research Area ตอบ 404)"]
+    },
+    {
+      "id": "march",
+      "name": "MARCH Laboratory (Robotics & Bionics)",
+      "pi": "Keehoon Kim",
+      "dept": "Department of Mechanical Engineering",
+      "url": "http://march.postech.ac.kr",
+      "fields": ["manipulation", "hri", "medical", "control"],
+      "fit": "low",
+      "focus": "autonomous manipulation, mechanism design, haptic interface, teleoperated robot สำหรับงานอันตราย และ bionics (prosthesis, rehabilitation, surgical robot); มี spin-off MARCH Bionics",
+      "members": "ศาสตราจารย์ 1 · PhD 8 · MS 5 · ผู้ช่วย 1 · รวม 15 คน (นับจากหน้า Members)",
+      "members_n": 15,
+      "intl": "ไม่พบข้อมูลบนเว็บ",
+      "alumni": "31 คน (POSTECH 14 + KIST 17): Samsung Electronics 3 · Hyundai Motor/Rotem/HD Hyundai Robotics 6 · KIST 3 · Agency for Defense Development 2 · LivsMed 3 · Celloid 2 · March Bionics 1 · Neuromeka 1 · ศาสตราจารย์ 4 (Dongguk, Hoseo, NC State, U Washington เป็นต้น) · PhD ต่อ 1 (UT Austin) (นับคร่าวๆ จากหน้า Members)",
+      "join": "หน้าแรกมีลิงก์ Apply และ Positions (walla.my/marchlab_apply)",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["IROS 2026 Best Paper / Best Student Paper finalist (ตามข่าวบนเว็บ)", "IEEE RA-L accepted Aug 2026 (ตามข่าวบนเว็บ)"],
+      "src": [{"title": "Lab home", "url": "http://march.postech.ac.kr"}, {"title": "Members", "url": "http://march.postech.ac.kr/members"}, {"title": "Faculty page (ME)", "url": "https://me.postech.ac.kr/page/professor02_en"}],
+      "unverified": ["ตัวเลข alumni นับด้วยมือจากรายการ อาจคลาดเคลื่อนเล็กน้อย", "ไม่ใช่งาน legged"]
+    }
+  ],
+  "funding": [
+    "POSTECH TA/RA 2026 (หน้า Financial Aid): MS รวม 1,850,000 วอน/เดือน (ค่าเล่าเรียน 884,000 + ค่าครองชีพ 966,000), PhD รวม 2,200,000 วอน/เดือน (884,000 + 1,316,000); จ่ายวันที่ 25 ของเดือน อาจต่างกันตาม lab และอาจารย์เพิ่มได้",
+    "POSCO Global Scholarship (POSCO TJ Park Foundation): ค่าเล่าเรียนเต็ม + ค่าครองชีพรายเดือน สูงสุด 6 เทอม (PhD) / 4 เทอม (MS), เงินตั้งตัว 1,000,000 วอน, ประกัน NHIS; สำหรับผู้สมัครจากประเทศที่มูลนิธิกำหนด (ไม่ได้ยืนยันว่ามีไทยหรือไม่ และหน้าไม่ระบุจำนวนเงินรายเดือน)",
+    "GKS (NIIED): ตั๋วเครื่องบิน + ภาษา 1 ปี + ค่าเล่าเรียน 5,000,000 วอน/ปี + เบี้ยเลี้ยงรายเดือน (หน้าไม่ระบุจำนวน), MS 2 ปี / PhD 3 ปี",
+    "Ruth L. Satter Scholarship: 5,000,000 วอน/ปี สำหรับนักศึกษาหญิงเอเชียที่รับเข้าใหม่ 3 คน/ปี (ไม่เกี่ยวกับ Beam)",
+    "หน้า Financial Aid ไม่ได้ระบุการยกเว้นค่าเล่าเรียนแยกสำหรับนักศึกษาต่างชาติ"
+  ],
+  "funding_src": [{"title": "POSTECH Graduate Admissions - Financial Aid", "url": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/"}],
+  "notes": "จากรายชื่อภาควิชา ME ของ POSTECH ไม่พบ lab ที่เน้น legged locomotion หรือ RL สำหรับ locomotion โดยตรง; BIRD Lab (Won Dong Shin) เป็นงาน bio-inspired mobile robot ที่ใกล้ที่สุดแต่ยังไม่มีข้อมูลหุ่นยนต์บนเว็บ งานหุ่นยนต์ในภาควิชาอื่น (EE, CSE, Graduate School of AI) ยังไม่ได้สำรวจครบ"
+}

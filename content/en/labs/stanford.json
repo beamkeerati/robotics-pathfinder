@@ -1,0 +1,152 @@
+{
+  "inst": "stanford",
+  "directory": {"title": "Stanford Robotics Center — Labs (18 labs listed)", "url": "https://src.stanford.edu/labs"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "tml",
+      "name": "The Movement Lab (TML)",
+      "pi": "Karen Liu",
+      "dept": "Computer Science (per the Stanford Engineering article) · Stanford Robotics Center",
+      "url": "https://tml.stanford.edu/",
+      "fields": ["humanoid", "legged", "rl", "control"],
+      "fit": "high",
+      "focus": "Develops coordinated, efficient whole-body movement for digital characters and real robots. Covers control policies for humanoids and assistive robots, numerical simulation and optimal control, human motion modeling, and exoskeletons that anticipate loss of balance (from the SRC page and the Stanford Engineering article); the group's earlier work includes RL and sim-to-real for biped robots (from search results, documents not opened directly)",
+      "members": "Not found on the web (the lab website loads as a loading page and shows no member list)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The SRC page does not describe how to join the lab. PhD applicants apply through a department (CS or a related one) in the Autumn cycle first, then are matched with an advisor",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [
+        {"title": "SRC — The Movement Lab", "url": "https://src.stanford.edu/labs/tml-brs3n"},
+        {"title": "Stanford Engineering — Meet a few roboticists", "url": "https://engineering.stanford.edu/news/meet-few-roboticists-designing-tomorrows-technology-new-robotics-center"}
+      ],
+      "unverified": ["Number of members", "alumni", "List of recent work", "Channel/conditions for taking students", "The lab website's Members page would not load its content"]
+    },
+    {
+      "id": "asl",
+      "name": "Autonomous Systems Laboratory (ASL)",
+      "pi": "",
+      "dept": "Stanford Robotics Center (department not given on the pages read; the AA department names Marco Pavone in the Dynamics, Guidance, Control, and Autonomy group)",
+      "url": "https://stanfordasl.github.io/",
+      "fields": ["control", "legged", "humanoid", "rl", "planning"],
+      "fit": "medium",
+      "focus": "Control and design of autonomous systems, combining control theory, optimization and machine learning. Topics on the lab website: Robot Foundation Models, Embodied AI Agents, Physical AI Safety, Optimal and Learning-based Control, and Applied Autonomy (space robotics, legged and humanoid systems, vehicles, manipulation)",
+      "members": "Not found on the web (the home page does not show a count)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The lab website has a Join link to an FAQ but its contents were not read. PhD applicants apply through the AA department (Autumn 2027 closes 1 Dec 2026) or a related department",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [
+        {"title": "ASL home page", "url": "https://stanfordasl.github.io/"},
+        {"title": "SRC — ASL", "url": "https://src.stanford.edu/labs/asl-lab-dgyan"},
+        {"title": "AA PhD Admissions", "url": "https://aa.stanford.edu/academics-admissions/graduate-admissions/phd-admissions"}
+      ],
+      "unverified": ["PI name on the lab page", "Number of members", "alumni", "Recent work", "Contents of the Join/FAQ page"]
+    },
+    {
+      "id": "khatib-robotics",
+      "name": "Robotics Lab (Stanford AI Lab)",
+      "pi": "Oussama Khatib",
+      "dept": "Computer Science",
+      "url": "https://cs.stanford.edu/group/manips/",
+      "fields": ["humanoid", "control", "manipulation"],
+      "fit": "medium",
+      "focus": "Control and manipulation so that robots can work with humans in unstructured environments. Founder of operational space control and potential fields; notable robots are Ocean One (an underwater humanoid) and the Supraped concept; builds models of human motion so robots move similarly",
+      "members": "Not found on the web (the home page names only a few people)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The lab page says PhD and advanced MS applicants must apply to and enroll at Stanford first; MS/BS students are advised to take an introductory robotics course or contact lab members about an independent study",
+      "levels": ["ms", "phd"],
+      "recent": ["Ocean One (humanoid underwater robot) missions in 2016 and 2022, per the home page"],
+      "src": [
+        {"title": "Robotics Lab home", "url": "https://cs.stanford.edu/group/manips/"},
+        {"title": "SRC — Robotics Lab", "url": "https://src.stanford.edu/labs/robotics-lab-eeth8"}
+      ],
+      "unverified": ["Number of members", "alumni", "List of recent work with years/conferences"]
+    },
+    {
+      "id": "iris",
+      "name": "Intelligence through Robotic Interaction at Scale (IRIS)",
+      "pi": "",
+      "dept": "Stanford Robotics Center · SAIL · ML Group",
+      "url": "https://irislab.stanford.edu/",
+      "fields": ["rl", "manipulation", "other"],
+      "fit": "medium",
+      "focus": "Develops algorithms that let robots learn intelligent behavior through interaction, using deep reinforcement learning, meta-learning and self-supervised learning from raw sensory input",
+      "members": "Not found on the web (the People page would not load)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web (there is a Contact page but it was not read)",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [
+        {"title": "IRIS lab home", "url": "https://irislab.stanford.edu/"},
+        {"title": "SRC — IRIS", "url": "https://src.stanford.edu/labs/iris-lab-pp2ft"}
+      ],
+      "unverified": ["PI name on the pages read", "Number of members", "alumni", "How to join the lab", "Recent work"]
+    },
+    {
+      "id": "bdml",
+      "name": "Biomimetics and Dexterous Manipulation Lab (BDML)",
+      "pi": "",
+      "dept": "Stanford Robotics Center (department not given)",
+      "url": "http://bdml.stanford.edu/",
+      "fields": ["manipulation", "soft", "other"],
+      "fit": "low",
+      "focus": "Nature-inspired technology: gecko-style adhesives, actuators, robot hands, sensors; the ReachBot robot (multi-limbed climbing), and climbing/jumping/flying robots; the website does not mention legged walking robots",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [
+        {"title": "BDML home", "url": "http://bdml.stanford.edu/"},
+        {"title": "SRC — BDML", "url": "https://src.stanford.edu/labs/bdml-lab-akw7c"}
+      ],
+      "unverified": ["PI", "Number of members", "alumni", "How to join the lab", "Recent work"]
+    },
+    {
+      "id": "biomechatronics",
+      "name": "Stanford Biomechatronics Lab",
+      "pi": "Steve Collins",
+      "dept": "Stanford Robotics Center (department not given)",
+      "url": "https://biomechatronics.stanford.edu/",
+      "fields": ["legged", "control", "hri", "medical"],
+      "fit": "medium",
+      "focus": "Wearable devices (exoskeletons, prosthesis emulators) that improve walking/running efficiency and balance using human-in-the-loop optimization, including efficient walking robots and electroadhesive clutches; the PI's name is inferred from the text 'Prof. Collins' on the home page",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web (there is an Alumni page but it was not read)",
+      "join": "There is a 'Joining the Lab' page but its contents were not read",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [
+        {"title": "Biomechatronics Lab home", "url": "https://biomechatronics.stanford.edu/"},
+        {"title": "SRC — Biomechatronics Lab", "url": "https://src.stanford.edu/labs/biomechatronics-lab-msjym"}
+      ],
+      "unverified": ["Department", "Number of members", "alumni", "Conditions for joining the lab", "Recent work"]
+    }
+  ],
+  "funding": [
+    "The Mechanical Engineering PhD says 'All PhD students are fully funded' (some fellowships are competitive; applying for external funding such as the NSF GRFP is recommended, which requires US citizenship/status — the ME page does not state this condition; this comes from general knowledge and should be re-checked)",
+    "PhD in the School of Engineering (AA page): everyone in good standing receives support at least equal to a 20-hours-per-week RA, plus tuition, through a fellowship, RA/TA or training grant — amount not stated",
+    "Knight-Hennessy Scholars: full funding for up to 3 years + living stipend + one trip per year; applicants of any nationality, first bachelor's degree must have been earned within the last 7 years (Autumn 2027 = 2020 or later), and applied for separately from the department; the Autumn 2027 round closed 6 Oct 2026 (already passed)",
+    "Most MS students pay for themselves: the ME department says most MS students are self-funded, and first-year teaching/research assistantships are rare"
+  ],
+  "funding_src": [
+    {"title": "ME — Admissions FAQ", "url": "https://me.stanford.edu/admissions/admissions-frequently-asked-questions"},
+    {"title": "AA — PhD Admissions", "url": "https://aa.stanford.edu/academics-admissions/graduate-admissions/phd-admissions"},
+    {"title": "Knight-Hennessy Scholars FAQ", "url": "https://knight-hennessy.stanford.edu/admission/faqs-frequently-asked-questions"}
+  ],
+  "notes": "Stanford has no clear legged locomotion lab in the SRC list (18 labs); the closest are the Movement Lab (humanoid/RL/optimal control) and ASL (legged and humanoid under Applied Autonomy). Students apply to a department (ME, CS, EE, AA etc.), not directly to a lab, and may apply to only 1 programme per year. The Members/Alumni pages of many labs would not load, so there are no member counts."
+}

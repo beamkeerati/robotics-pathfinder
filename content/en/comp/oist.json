@@ -1,0 +1,43 @@
+{
+  "inst": "oist",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "OIST Graduate School, Class of 2024: applicants, offers and accepted students across all fields",
+      "value": "1,304 applicants · 77 offered admission · 50 accepted (including students accepted in a previous year who deferred)",
+      "year": "2024",
+      "official": true,
+      "note": "The file has a 'List of Fields' table where each field has a count of 1 (one entry combines Robotics with computational neuroscience/motor control), but the extracted text does not make clear whether the table counts applicants or accepted students; it is not split by nationality",
+      "src": {
+        "title": "OIST Graduate School — Class of 2024 Student Admissions (PDF)",
+        "url": "https://www.oist.jp/sites/default/files/2025-03/GS_SAS_sudent_admission_Class2024.pdf"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "Current size of OIST's PhD student body",
+      "value": "305 PhD students from 52 countries and territories (Sep 2026) · 57 students admitted in 2025",
+      "year": "2026",
+      "official": true,
+      "note": "A headcount, not an acceptance rate",
+      "src": {
+        "title": "OIST Facts and Figures",
+        "url": "https://www.oist.jp/education/facts-figures"
+      }
+    }
+  ],
+  "signals": [
+    "OIST says students are selected solely on merit, not to a quota, and it aims to take about 60 full-time students a year",
+    "An online Admissions Workshop interview is required; the FAQ says there are 'thousands of applicants' across its programs",
+    "The robotics-related CNRU shows 'NA' for postdocs and interns, and the NCU accepts only self-funded people for embodied evolution topics",
+    "OIST does not publish the number of Research Interns per year or the number of applicants"
+  ],
+  "read": "(An assessment, not a fact.) The OIST PhD is highly competitive: 1,304 applicants against 50 accepted students, and legged robots/control are not a strength given that the Robotics page lists only two neuro/neurorobotics units; the Research Internship is the more realistic way in because it pays and covers the flight, but its acceptance rate is unknown",
+  "unverified": [
+    "The Research Internship acceptance rate and number of applicants",
+    "Applicant/accepted counts for robotics only or for Thai nationals",
+    "Figures for the 2025-2026 classes (the file found is the Class of 2024)",
+    "Postdoc and job hiring statistics: none found"
+  ]
+}

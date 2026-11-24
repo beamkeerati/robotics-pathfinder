@@ -1,0 +1,309 @@
+{
+  "inst": "mit",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "SM in MechE (professor: Sangbae Kim) and AeroAstro (REx Lab, SPARK Lab); MEng only in MechE manufacturing; EECS has 'no terminal master's' (the MEng is only for MIT undergraduates); AeroAstro admits bachelor's graduates to the Master's and they then go through the Qualifying Process in year 2 to enter the PhD; taught in English",
+      "language": [
+        "MIT has international applicants whose native language is not English submit IELTS Academic / TOEFL iBT / Duolingo / Cambridge C1–C2 scores",
+        "EECS: TOEFL iBT ≥ 100 · IELTS ≥ 7 · Duolingo ≥ 130 (send TOEFL code 3514 dept 66/78)",
+        "MechE: IELTS ≥ 7.0 (recommended, Academic only) · TOEFL iBT ≥ 100 · Duolingo ≥ 135; waived for graduates of US institutions",
+        "AeroAstro: TOEFL iBT ≥ 100 · IELTS ≥ 7.0 · Cambridge ≥ 190; applicants below the threshold 'are not eligible for admission'; must take the test by 15 Nov to meet the 1 Dec deadline",
+        "Automatic exemption (institute level): native English speaker, or bachelor's degree within the last 5 years from a university in Australia/Canada/Ireland/NZ/UK/US; MIT does not accept additional exemption requests, and English as the medium of instruction in other countries or a master's degree does not count",
+        "International students who enrol must take the English Evaluation Test (EET) at MIT before the term starts"
+      ],
+      "academic": [
+        "Must hold a bachelor's degree (EECS: 'strong background in math, physics, CS or engineering')",
+        "MechE: GRE not required (except programme 2N/2N6); AeroAstro: GRE not accepted since 1 Jun 2020; EECS: does not use the GRE",
+        "MIT does not accept graduate transfer credit from other universities (AeroAstro FAQ)"
+      ],
+      "special": [
+        "Admission is decided by the department, not the lab; AeroAstro 'will not admit more students than faculty can advise'",
+        "No publication requirement found; the MechE/AeroAstro pages emphasise the Statement of Objectives and research-focused recommendation letters",
+        "No spring admission (AeroAstro)",
+        "MIT notes that programmes are 'self-funded' or 'fully-funded' depending on the programme — no statement guaranteeing full funding for the MechE SM was found, so check yourself"
+      ],
+      "docs": [
+        "Application through apply.mit.edu for each department",
+        "Statement of Objectives (AeroAstro splits it into Research & Technical / Professional / Personal)",
+        "3 recommendation letters (MechE ≥ 3; AeroAstro no more than 3; EECS 3)",
+        "Transcripts from every institution (unofficial at application; official when admitted)",
+        "English test results"
+      ],
+      "deadlines": [
+        {
+          "label": "MechE / AeroAstro – entry Fall 2027",
+          "date": "2026-12-01",
+          "note": "AeroAstro: 11:59 p.m. ET, no spring; MechE states Dec 1, 2026 for entry in Sept 2027"
+        }
+      ],
+      "fees": "Application fee amount not found on the pages read (fee waiver via the OGE page, up to 3 applications per person, must be requested before submitting); SM tuition figure not found on the pages read",
+      "how": "Choose a department (MechE or AeroAstro) → apply online before 1 Dec → submit letters/transcripts by early Jan (the letter system stays open) → results via the MIT Application Management system; contact professors only after admission",
+      "src": [
+        {
+          "title": "MechE – Applying for Admission",
+          "url": "https://meche.mit.edu/education/prospective-students/graduate/apply"
+        },
+        {
+          "title": "AeroAstro – Graduate Admission",
+          "url": "https://aeroastro.mit.edu/education/graduate"
+        },
+        {
+          "title": "EECS – Admission Process",
+          "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/"
+        },
+        {
+          "title": "OGE – International applicants",
+          "url": "https://oge.mit.edu/graduate-admissions/applications/international-applicants/"
+        },
+        {
+          "title": "OGE – ELP exemptions",
+          "url": "https://oge.mit.edu/graduate-admissions/admissions-policies/elp-test-requirement/elp-exemptions/"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "PhD in EECS (Robotics / AI+Decision-making / Systems Theory, Control & Autonomy; ~700 PhD students) · PhD/ScD in Mechanical Engineering (Biomimetics Lab) · PhD in AeroAstro (REx Lab, SPARK Lab); all taught in English",
+      "language": [
+        "MIT has international applicants whose native language is not English submit IELTS Academic / TOEFL iBT / Duolingo / Cambridge C1–C2 scores",
+        "EECS: TOEFL iBT ≥ 100 · IELTS ≥ 7 · Duolingo ≥ 130 (send TOEFL code 3514 dept 66/78)",
+        "MechE: IELTS ≥ 7.0 (recommended, Academic only) · TOEFL iBT ≥ 100 · Duolingo ≥ 135; waived for graduates of US institutions",
+        "AeroAstro: TOEFL iBT ≥ 100 · IELTS ≥ 7.0 · Cambridge ≥ 190; applicants below the threshold 'are not eligible for admission'; must take the test by 15 Nov to meet the 1 Dec deadline",
+        "Automatic exemption (institute level): native English speaker, or bachelor's degree within the last 5 years from a university in Australia/Canada/Ireland/NZ/UK/US; MIT does not accept additional exemption requests, and English as the medium of instruction in other countries or a master's degree does not count",
+        "International students who enrol must take the English Evaluation Test (EET) at MIT before the term starts"
+      ],
+      "academic": [
+        "Must hold a bachelor's degree by enrolment; EECS admits directly from a bachelor's (earning a master's degree along the way) or from a master's (can start the qualifiers right away; a master's from elsewhere is accepted toward the PhD requirements but without transfer credit)",
+        "People who already hold a PhD are not admitted to a second PhD in EECS",
+        "GRE: EECS does not use it (regardless of nationality); MechE not required; AeroAstro does not accept it",
+        "EECS states 'admission is extremely competitive'; no minimum GPA found"
+      ],
+      "special": [
+        "You apply to a department, not a lab; EECS: 'faculty will not discuss funding or thesis supervision with people not yet admitted'; after admission there are interviews/visits for matching",
+        "Tedrake / Sangbae Kim / Manchester (REx) say to make contact only 'after admission'; Pulkit Agrawal: apply to EECS directly",
+        "The official pages set no publication requirement; EECS asks for 2 essays (Research Activities and Goals / Academic and Intellectual Journey) and does not allow additional supplementary materials",
+        "International students must show funds per the MIT budget before an I-20/DS-2019 (F-1/J-1) is issued, even with funding; J-1 requires health insurance"
+      ],
+      "docs": [
+        "EECS application in 4 parts: background, 3 recommendation letters, Record of Subjects with grades, 2 essays",
+        "CV/resume, transcript (unofficial at application)",
+        "English test results (may be sent after the deadline for EECS)"
+      ],
+      "deadlines": [
+        {
+          "label": "EECS PhD – entry Fall 2027",
+          "date": "2026-12-01",
+          "note": "The EECS page writes the year 2026 in the closing sentence, while MechE states entry in Sept 2027; letters and transcripts can be sent until early Jan"
+        },
+        {
+          "label": "MechE / AeroAstro PhD – entry Fall 2027",
+          "date": "2026-12-01",
+          "note": "For Fall 2029 the same round is expected to be 1 Dec 2028 (estimated from this round)"
+        }
+      ],
+      "fees": "PhD is fully funded: tuition + stipend + insurance; doctoral RA base $4,269/month ($51,226/year) per OGE; application fee amount not found; fee waiver up to 3",
+      "how": "Apply through apply.mit.edu for the department → closes early December → letters can be sent until early January → results via MIT Application Management → contact professors / matching happens only after admission; international students receive the I-20/DS-2019 from the International Students Office",
+      "src": [
+        {
+          "title": "EECS – Admission Process",
+          "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/"
+        },
+        {
+          "title": "EECS – Graduate Admissions FAQs",
+          "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/graduate-admissions-faqs/"
+        },
+        {
+          "title": "EECS – Graduate Funding",
+          "url": "https://www.eecs.mit.edu/academics/graduate-programs/funding/"
+        },
+        {
+          "title": "MechE – Applying for Admission",
+          "url": "https://meche.mit.edu/education/prospective-students/graduate/apply"
+        },
+        {
+          "title": "AeroAstro – Graduate Admission",
+          "url": "https://aeroastro.mit.edu/education/graduate"
+        },
+        {
+          "title": "OGE – Salaries and stipends",
+          "url": "https://oge.mit.edu/graduate-admissions/costs-funding/stipend-rates/"
+        },
+        {
+          "title": "OGE – GRE",
+          "url": "https://oge.mit.edu/graduate-admissions/applications/standardized-tests/graduate-record-examination-gre/"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Visiting student (non-degree) doing research in a lab, not taking courses; MIT Summer Research Program (MSRP) 7 Jun – 7 Aug 2027 for undergraduates; UROP/SuperUROP for MIT students only",
+      "language": [
+        "No language requirement found for visiting students"
+      ],
+      "academic": [
+        "Visiting student: no central application; a 'faculty member must invite' you into the lab (OGE)",
+        "MSRP: only undergraduates enrolled full-time at US institutions (outside MIT), GPA ≥ 3.5; graduate students and students studying outside the US/exchange students not accepted",
+        "Biomimetics: undergrad/grad positions require being enrolled at or already admitted to MIT"
+      ],
+      "special": [
+        "Beam (a master's student in Korea) does not qualify for MSRP",
+        "A plausible route: REx Lab says it 'sometimes has openings for visiting Masters/PhD students' — you must email the professor; Biomimetics currently has 1 visiting PhD",
+        "Visa type for visiting students not found on the pages read (OGE only says F-1/J-1 are issued by the ISO after an offer)"
+      ],
+      "docs": [
+        "MSRP: personal statement, CV, transcript, 2 recommendation letters (not relevant to Beam)"
+      ],
+      "deadlines": [
+        {
+          "label": "MSRP 2027 (7 Jun – 7 Aug 2027)",
+          "date": "2027-01-19",
+          "note": "11:59 p.m. ET; Beam does not meet the criteria"
+        }
+      ],
+      "fees": "No information found on visiting-student costs/funding",
+      "how": "Read the lab's Join page (REx, Biomimetics), then email the professor with a CV/short proposal as the lab specifies",
+      "src": [
+        {
+          "title": "OGE – Exchange, special & visiting students",
+          "url": "https://oge.mit.edu/graduate-admissions/programs/exchange-special-visiting-students/"
+        },
+        {
+          "title": "MSRP – Eligibility & Application",
+          "url": "https://oge.mit.edu/msrp/application/"
+        },
+        {
+          "title": "MSRP – FAQ",
+          "url": "https://oge.mit.edu/msrp/frequently-asked-questions/"
+        },
+        {
+          "title": "REx Lab – Joining",
+          "url": "https://roboticexplorationlab.org/join.html"
+        },
+        {
+          "title": "Biomimetics Lab home",
+          "url": "https://biomimetics.mit.edu/"
+        }
+      ]
+    },
+    "postdoc": {
+      "programmes": "Postdocs by lab: Robot Locomotion Group (not advertised but strong applicants are taken), Improbable AI Lab (advertises openings), Biomimetics Lab (postgrad via email), REx Lab (has 2 postdocs)",
+      "language": [],
+      "academic": [
+        "Must hold a PhD (nothing further stated)"
+      ],
+      "special": [
+        "RLG: send CV, 2 referees, 1–2 standout works directly to Tedrake; wants people with skills/ideas the lab does not yet have",
+        "No central MIT page announcing the number or salary of postdocs was found"
+      ],
+      "docs": [
+        "CV, referees, standout publications (as the lab requests)"
+      ],
+      "deadlines": [],
+      "fees": "No salary information found",
+      "how": "Email the PI following the instructions on each lab's Positions/Openings page",
+      "src": [
+        {
+          "title": "RLG – Positions Available",
+          "url": "https://groups.csail.mit.edu/locomotion/positions.html"
+        },
+        {
+          "title": "Pulkit Agrawal – Openings",
+          "url": "https://people.csail.mit.edu/pulkitag/"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Research Assistantship (RA) – MIT",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "doctoral RA base $4,269/month ($51,226 per year, 12 months; +15% = $58,910); master's RA $3,899/month ($46,793/year)",
+      "covers": "Salary + MIT pays most of the tuition for RAs (per OGE); health insurance depending on appointment type",
+      "eligibility": "Selected by professors who find RAs after the student is admitted; no nationality restriction on the pages read",
+      "special": "First year is usually arranged by the department; renewal depends on performance and the professor's funds, not guaranteed; 9-month appointments must find summer funding themselves",
+      "deadline": "2026-12-01",
+      "deadline_note": "Considered automatically with the application (no separate submission)",
+      "url": "https://oge.mit.edu/graduate-admissions/costs-funding/stipend-rates/"
+    },
+    {
+      "name": "Teaching Assistantship (TA) – MIT",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "doctoral/master's TA base $4,369/month ($52,429 per year)",
+      "covers": "Salary + tuition depending on the appointment",
+      "eligibility": "Selected based on teaching/communication ability",
+      "special": "AeroAstro has about 20 positions per year and appoints per course",
+      "deadline": "2026-12-01",
+      "deadline_note": "Tied to the application",
+      "url": "https://oge.mit.edu/graduate-admissions/costs-funding/stipend-rates/"
+    },
+    {
+      "name": "EECS Department fellowships / first-year assistantships",
+      "levels": [
+        "phd"
+      ],
+      "amount": "Amount not stated on the page",
+      "covers": "Full tuition + monthly stipend + health insurance per the EECS page",
+      "eligibility": "Admitted EECS students are considered automatically",
+      "special": "Decided after admission; in later years you must find an RA/TA yourself",
+      "deadline": "2026-12-01",
+      "deadline_note": "Tied to the EECS application",
+      "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/graduate-admissions-faqs/"
+    },
+    {
+      "name": "AeroAstro Diversity Scholars",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Not stated",
+      "covers": "Full tuition, health insurance, monthly stipend; usually 1 year, renewable up to 3 years",
+      "eligibility": "People from diverse backgrounds (detailed conditions not read)",
+      "special": "",
+      "deadline": "2026-12-01",
+      "deadline_note": "Tied to the AeroAstro application",
+      "url": "https://aeroastro.mit.edu/education/funding/"
+    },
+    {
+      "name": "MIT-sponsored fellowship (internal)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Not stated",
+      "covers": "Full tuition, health insurance, stipend; usually 1 year and no RA/TA duty required",
+      "eligibility": "Given for outstanding academic records",
+      "special": "You must find funding for the following year yourself",
+      "deadline": "",
+      "deadline_note": "No separate submission",
+      "url": "https://aeroastro.mit.edu/education/funding/"
+    },
+    {
+      "name": "External fellowships (outside awards the student applies for personally)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Depends on the funder",
+      "covers": "From partial support up to full tuition and living costs",
+      "eligibility": "Depends on the funder (not checked which awards a Thai citizen can hold)",
+      "special": "MIT and EECS advise admitted students to apply for external/government awards as a supplement",
+      "deadline": "",
+      "deadline_note": "No single closing date",
+      "url": "https://oge.mit.edu/graduate-admissions/applications/international-applicants/"
+    }
+  ],
+  "unverified": [
+    "Application fee for EECS / MechE / AeroAstro",
+    "SM tuition (MechE/AeroAstro) and whether the SM is fully funded",
+    "Awards a Thai citizen can specifically hold at MIT, and awards limited to US citizens (the pages read do not say)",
+    "Visa type for visiting students and the official conditions for visiting graduate researchers",
+    "MechE SM criteria on number of letters/age/GPA (the MechE page states only a minimum of 3 letters)",
+    "MIT job / research staff information (job application pages not opened)",
+    "The EECS closing text says 'Dec 1, 2026' and gives the entry year as 2026, which may be text that has not been updated; MechE states entry in Sept 2027"
+  ]
+}

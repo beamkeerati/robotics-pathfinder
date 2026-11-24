@@ -1,0 +1,18 @@
+{
+  "inst": "ucla",
+  "checked": "2026-11-24",
+  "items": [],
+  "signals": [
+    "RoMeLa says the lab is 'competitive' for undergraduates and 'funded positions are limited and depend on current projects' for graduate students",
+    "RoMeLa expects a GPA of about 3.75 or higher with published papers from graduate applicants",
+    "RoMeLa takes only 1–2 visiting scholars per year, usually without funding; postdoc positions are very few and not advertised",
+    "UCLA states that international students are 30% of graduate students (Graduate Admissions page)",
+    "Per-programme statistics reports are in a dashboard (Graduate Program Statistics) that cannot be read as text, so there are no admit/application figures"
+  ],
+  "read": "Evaluator's suggestion (not a fact): RoMeLa is UCLA's clearest legged/humanoid lab but focuses more on mechanism and hardware than on RL, and the lab website has no work after 2020, so check its actual activity before applying. The most likely route is to apply for a PhD in late 2028 with published papers and email the professor; a research visit needs your own funding",
+  "unverified": [
+    "PhD admit rates of MAE/ECE/CS (the Program Statistics dashboard cannot be read)",
+    "Number of RoMeLa applicants and number admitted per year",
+    "Admit rates for MS/MEng, undergraduate, and job positions"
+  ]
+}

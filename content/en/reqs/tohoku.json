@@ -1,0 +1,351 @@
+{
+ "inst": "tohoku",
+ "checked": "2026-11-24",
+ "levels": {
+  "ms": {
+   "programmes": "International Mechanical and Aerospace Engineering Course (IMAC-G) of the Graduate School of Engineering (a Future Global Leadership programme), fully English-taught; choose 1 of 4 departments: Mechanical Systems Engineering, Finemechanics, Robotics, Aerospace Engineering; 2-year M.Eng.; academic year starts in October; 16 students accepted per year in total (all departments, master's and doctoral)",
+   "language": [
+    "TOEFL iBT 79, or TOEIC L&R 730, or IELTS Academic 6.0 or higher (scores valid within 2 years before the exam date)",
+    "Native English speakers can ask to skip the test by contacting the Graduate Academic Affairs Section before the cutoff (2026 cycle: 19 Dec 2025) and may need proof of English-medium education",
+    "TOEFL iBT 'My Best Score' is not used for preliminary screening"
+   ],
+   "academic": [
+    "Bachelor's (16 years of schooling) completed or expected by September of the entry year (2026 cycle: Sep 2026)",
+    "Evaluation point from coursework grades of at least 2.30 (calculated from the bachelor's transcript; A=3 B=2 C=1 F=0 per the table in the guideline)",
+    "Applicants without a standard qualification: age 22 or above and individual eligibility screening"
+   ],
+   "special": [
+    "A letter of acceptance from the expected supervisor (official form) is required, and applicants should contact the head of the department in advance about the research plan",
+    "Document screening first, then interview and written exam (online for applicants outside Japan); decided on interview, written exam, language and documents",
+    "The official page does not require publications (submit a copy of the graduation thesis or a ~2,000-character research summary if one exists; publications are optional extra material)",
+    "Applications are screened under Tohoku's export control rules, which can limit research topics"
+   ],
+   "docs": [
+    "CV (IMAC form) · letter of acceptance · bachelor's transcript (grading system must be shown) · certificate of (expected) degree",
+    "English score sheet · written recommendation from the president, dean or supervising faculty addressed to the Tohoku president (may be submitted later if needed)",
+    "Passport copy (in English) · exam admission ticket + photo ID form · proof of exam-fee payment · address label",
+    "Apply online through the TAO system as PDFs; documents in other languages need an issuer-certified English/Japanese translation; originals are submitted at enrolment"
+   ],
+   "deadlines": [
+    {
+     "label": "Oct 2027 intake (IMAC-G, applicants outside Japan): applications close 14 Jan 2027 16:00 JST (open 6 Jan)",
+     "date": "2027-01-14",
+     "note": "Online exam 19 Feb 2027 · results 10 Mar 2027 · start 1 Oct 2027 (IMAC admission page); a separate March 2-4, 2027 exam track is also listed"
+    }
+   ],
+   "fees": "Exam fee JPY 30,000 (MEXT recipients exempt) · admission fee JPY 282,000 · tuition JPY 267,900 per semester (535,800 per year) per the 2026 guideline (stated as provisional); the current IMAC admission page states JPY 450,000 per semester for international students residing in Japan with Student status — the meaning is unclear, ask the office",
+   "how": "Find a supervisor in the Robotics department (or another) and get a letter of acceptance → create an account and apply via TAO between 6 and 14 Jan 2027, paying the exam fee → after document screening, take the online exam on 19 Feb → results 10 Mar, then enrol; see the scholarships list for President Fellowship / MEXT",
+   "src": [
+    {
+     "title": "IMAC-G Application Guidelines 2026 (PDF)",
+     "url": "https://www.imac.mech.tohoku.ac.jp/media/files/admission/admission/2026/IMAC-G/2026_IMAC-G_Int_AdmissionGuideline_251021.pdf"
+    },
+    {
+     "title": "IMAC admission (October 2027 enrollment)",
+     "url": "https://www.imac.mech.tohoku.ac.jp/admission"
+    }
+   ]
+  },
+  "phd": {
+   "programmes": "IMAC-G doctoral programme (Ph.D. (Eng.), 3 years), English-taught and connected to the IMAC-G master's; choose the Robotics or another department; LEAP Standard/DP-Track rules apply to tuition and stipend",
+   "language": [
+    "TOEFL iBT 79, or TOEIC L&R 730, or IELTS Academic 6.0 or higher (scores valid within 2 years before the exam date)",
+    "Native English speakers can ask to skip the test by contacting the Graduate Academic Affairs Section before the cutoff (2026 cycle: 19 Dec 2025) and may need proof of English-medium education",
+    "TOEFL iBT 'My Best Score' is not used for preliminary screening"
+   ],
+   "academic": [
+    "Master's degree (or foreign equivalent) completed or expected by September of the entry year (2026 cycle: Sep 2026) — a master's finishing in Aug 2029 therefore fits an Oct 2029 entry under this rule",
+    "Evaluation point of at least 2.30 from master's coursework grades",
+    "Other routes: at least 2 years of research at a university/institute after the bachelor's plus equivalence screening, or age 24+ with individual screening"
+   ],
+   "special": [
+    "A letter of acceptance from the expected supervisor is required, and applicants should contact the department head in advance about the research plan",
+    "Selection emphasises the written exam, together with language and an interview (online) after document screening",
+    "The official page does not require publications (submit the master's thesis or a ~2,000-character summary; publications are optional extras)",
+    "The Neuro-Robotics Lab asks applicants to email Prof. Hayashibe first, and the Yamazaki lab currently accepts only doctoral-level applicants"
+   ],
+   "docs": [
+    "CV · letter of acceptance · master's and bachelor's transcripts · certificate of (expected) degree · English score sheet",
+    "Master's thesis or ~2-page A4 summary · written recommendation · passport copy · exam ticket + photo ID · proof of the JPY 30,000 exam fee"
+   ],
+   "deadlines": [
+    {
+     "label": "Oct 2026 intake (latest IMAC-G guideline read, doctoral level): applications closed 13 Jan 2026",
+     "date": "2026-01-13",
+     "note": "Online exam 20 Feb 2026 · results 11 Mar 2026; the Oct 2027 doctoral cycle was not read (the current admission page shows only the master's; the master's window closes 14 Jan 2027)"
+    }
+   ],
+   "fees": "Exam fee JPY 30,000 · admission fee JPY 282,000 · tuition JPY 535,800 per year (provisional); PhD students are not automatically salaried, but receive the LEAP incentive stipend (JPY 1,272,000 or 2,400,000 per year) and can apply for RA posts — see scholarships",
+   "how": "Get agreement and a letter of acceptance from a supervisor → apply via TAO in January of the entry year (October start) → online exam in February → results early March; after enrolling, apply for the LEAP stipend through the graduate school (deadline expected mid to late April)",
+   "src": [
+    {
+     "title": "IMAC-G Application Guidelines 2026 (PDF)",
+     "url": "https://www.imac.mech.tohoku.ac.jp/media/files/admission/admission/2026/IMAC-G/2026_IMAC-G_Int_AdmissionGuideline_251021.pdf"
+    },
+    {
+     "title": "TU-AGS LEAP Program (PDF)",
+     "url": "https://pgd.tohoku.ac.jp/data/r7/LEAP_E20260306.pdf"
+    },
+    {
+     "title": "Neuro-Robotics Lab home",
+     "url": "https://neuro.mech.tohoku.ac.jp"
+    },
+    {
+     "title": "Tohoku Robotic Systems Lab join us",
+     "url": "https://www.rs.mech.tohoku.ac.jp/join-us"
+    }
+   ]
+  },
+  "intern": {
+   "programmes": "(1) Research Student (non-degree) at the Graduate School of Engineering — the admission page says many overseas applicants enter as Research Students before the exam (not required); (2) Tohoku Engineering Short Programs, summer (Jul-Aug) and winter; (3) T-SRIP (6-week summer programme for 3rd-4th year undergraduates of partner universities); (4) lab-level exchange such as COLABS at the Yamazaki lab",
+   "language": [
+    "T-SRIP: no language score stated (materials and programme are in English)",
+    "Research Student / Short Programs: not found on the web"
+   ],
+   "academic": [
+    "T-SRIP: full-time 3rd-4th year (or equivalent) STEM students of listed partner universities, nominated by their home institution; 25-35 places; the partners named on the page do not include KMUTT or Kookmin (the page says 'include', so the list may be incomplete)",
+    "Research Student at Engineering: per a search snippet a bachelor's or higher is needed for the graduate research student (the programme table page itself could not be loaded)"
+   ],
+   "special": [
+    "Yamazaki lab: email [Applicant] with CV and transcript; exchange (COLABS, EJUST) open at any level",
+    "Ishiguro lab: the Contact page says exchange and other students are welcome"
+   ],
+   "docs": [
+    "T-SRIP: personal statement · letter of recommendation · passport name-page copy · official English transcript (submitted via Google Form after nomination)"
+   ],
+   "deadlines": [
+    {
+     "label": "T-SRIP 2026 cycle: nomination/application until 12 Feb 2026 11:59 JST",
+     "date": "2026-02-12",
+     "note": "For summer 2027 the programme page gives check-in 27 Jun - check-out 7 Aug 2027 but no application deadline"
+    }
+   ],
+   "fees": "T-SRIP: programme fee JPY 250,000 + hotel JPY 397,700 = JPY 647,700 (travel, insurance and meals extra); JASSO gives JPY 160,000 for 6 weeks to outstanding students who qualify",
+   "how": "Contact the lab directly about Research Student/exchange status (see each lab's join note); for the Short Programs contact ieed-eng@grp.tohoku.ac.jp; T-SRIP must go through a partner home institution",
+   "src": [
+    {
+     "title": "T-SRIP programme page",
+     "url": "https://www.insc.tohoku.ac.jp/english/?p=68984"
+    },
+    {
+     "title": "T-SRIP 2026 application guidelines (PDF)",
+     "url": "https://www.insc.tohoku.ac.jp/english/wp-content/uploads/2026/01/02-1.Application-Guidelines-for-Admitting-Students-through-Tohoku-University-STEM-Research-Internship-Programs-2026.pdf"
+    },
+    {
+     "title": "Graduate School of Engineering master's application procedures",
+     "url": "https://www.eng.tohoku.ac.jp/english/admission/procedure/grad.html"
+    },
+    {
+     "title": "Engineering short programs",
+     "url": "https://www.ied.eng.tohoku.ac.jp/en/?p=4657"
+    },
+    {
+     "title": "Tohoku Robotic Systems Lab join us",
+     "url": "https://www.rs.mech.tohoku.ac.jp/join-us"
+    }
+   ]
+  },
+  "postdoc": {
+   "programmes": "Postdoc in a Tohoku lab through the JSPS Postdoctoral Fellowship for Research in Japan (Standard), filed by the host researcher; the Neuro-Robotics Lab says it hosts JSPS PD/RPD fellows and project-funded specially appointed positions; the Yamazaki lab accepts postdocs",
+   "language": [
+    "Not found on the web (the JSPS guideline states no language score)"
+   ],
+   "academic": [
+    "JSPS Standard: citizen of a country with diplomatic relations with Japan (as of 1 Apr 2027 and during the fellowship) and a PhD obtained within 6 years of the fellowship start (on or after 2 Apr 2021) or expected before it starts",
+    "Previous JSPS Standard/Pathway fellows are not eligible; the host must belong to a KAKENHI-eligible institution"
+   ],
+   "special": [
+    "The host researcher files the application (up to 3 candidates) and the institution may set its own deadline more than 1 month before JSPS's",
+    "JSPS Short-term (PE) is limited to candidates from the US, Canada and Europe (Thailand not included)",
+    "JSPS PD/RPD (domestic fellowships) are for Japanese citizens or permanent residents only"
+   ],
+   "docs": [
+    "Application form and instructions in the JSPS Electronic Application System; the PhD diploma/certificate must reach JSPS before the fellowship starts"
+   ],
+   "deadlines": [
+    {
+     "label": "JSPS Standard 2nd round (arrival 1 Sep - 30 Nov 2027): host submits to JSPS by 23 Apr 2027 17:00 JST",
+     "date": "2027-04-23",
+     "note": "The 1st round closed 28 Aug 2026 (results late Dec 2026; arrival 1 Apr - 30 Sep 2027); about 120 awards per round"
+    }
+   ],
+   "fees": "No tuition; JSPS Standard pays JPY 362,000 per month + round-trip air ticket + JPY 200,000 settling-in allowance + overseas travel insurance; 12-24 months",
+   "how": "Contact a prospective host so that they file the JSPS application through the university (internal deadline applies), or apply for a postdoc post advertised by a lab",
+   "src": [
+    {
+     "title": "JSPS Postdoctoral Fellowships for Research in Japan, FY2027 application guidelines (PDF)",
+     "url": "https://www.jsps.go.jp/file/storage/j-fellow/j-fellow_14/application_requirements/2027/2027_applicationguideline_e.pdf"
+    },
+    {
+     "title": "Neuro-Robotics Lab home",
+     "url": "https://neuro.mech.tohoku.ac.jp"
+    },
+    {
+     "title": "Tohoku Robotic Systems Lab join us",
+     "url": "https://www.rs.mech.tohoku.ac.jp/join-us"
+    }
+   ]
+  }
+ },
+ "scholarships": [
+  {
+   "name": "MEXT Japanese Government Scholarship — Embassy Recommendation (Research Student / Master's / Doctoral)",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "amount": "In Sendai: JPY 145,000 (research student) · 146,000 (master's) · 147,000 (PhD) per month (Tohoku Global Learning Center page)",
+   "covers": "Application, entrance and tuition fees plus round-trip travel",
+   "eligibility": "Graduate applicants must take a six-month Japanese programme or Japanese courses; age, GPA and country-specific rules are in the Embassy of Japan in Thailand guidelines (embassy pages returned HTTP 403 and could not be read)",
+   "special": "The embassy selects and nominates but MEXT decides; MEXT recipients pay no IMAC-G exam fee and are not eligible for LEAP / JASSO Honors (no double funding)",
+   "deadline": "",
+   "deadline_note": "2027 entry: applications via embassies April-May 2026 (closed); the next round is expected April-May 2027 for 2028 entry (exact Thai dates could not be read)",
+   "url": "https://www.insc.tohoku.ac.jp/english/scholarship-for-international-students/"
+  },
+  {
+   "name": "MEXT Japanese Government Scholarship — University Recommendation (Tohoku)",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "amount": "Same as MEXT (JPY 146,000 / 147,000 per month in Sendai)",
+   "covers": "As MEXT: tuition and travel plus stipend",
+   "eligibility": "Newly arriving students from countries with diplomatic relations; October entrance only; General Selection has been discontinued and Special Selection is limited to designated programmes, with some slots still undecided — contact the program office first",
+   "special": "The IMAC page lists 8 MEXT slots shared across IMAC-U, AMC and AMB (IMAC-G not named), paying JPY 119,000 per month for 4 years (that course's figure)",
+   "deadline": "",
+   "deadline_note": "MEXT guidelines expected late November to early December, with the Special Selection slot decisions",
+   "url": "https://www.insc.tohoku.ac.jp/english/scholarship-for-international-students/"
+  },
+  {
+   "name": "Tohoku University President Fellowship (Future Global Leadership)",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "amount": "No fixed stipend stated (the AMC page says excellent students may separately receive living expenses)",
+   "covers": "Entrance fee JPY 282,000 (year 1) and tuition JPY 267,900 x 2 per year for up to 4 years (AMC page figures)",
+   "eligibility": "IMAC page: open to all non-MEXT students except special cases; AMC page: about 10 outstanding international students of that course",
+   "special": "Not combined with MEXT; IMAC-G-specific numbers and criteria not found",
+   "deadline": "",
+   "deadline_note": "No separate deadline found on the pages read",
+   "url": "https://www.imac.mech.tohoku.ac.jp/scholarships"
+  },
+  {
+   "name": "TU-AGS LEAP Program (doctoral incentive stipend + tuition waiver + research grant)",
+   "levels": [
+    "phd"
+   ],
+   "amount": "Standard Track JPY 1,272,000/year (about 106,000/month) · DP-Track JPY 2,400,000/year (200,000/month); competitive research grant up to JPY 400,000 per application",
+   "covers": "Years 1-3 of a 3-year programme; DP-Track international students get a tuition waiver of JPY 536,000/year (no entrance-fee waiver); international Standard Track students get no tuition waiver",
+   "eligibility": "Any nationality; excludes students on leave or beyond standard duration, those with annual income from work (other than RA/TF/TA/AA) of JPY 1.8M or more, MEXT recipients and other no-double-funding awards; JSPS Research Fellows get a tuition waiver; DP-Track covers 16 degree programmes (International Joint, Academia-Industry, Division for Interdisciplinary Advanced Research and Education)",
+   "special": "The stipend is miscellaneous income and must be self-declared for tax; recipients must attend Center for Promoting Graduate Studies training; whether IMAC-G counts as a DP-Track programme is unknown; amounts may change with the budget; JST SPRING has had no call since FY2025 and is replaced by this scheme",
+   "deadline": "",
+   "deadline_note": "Apply with a research plan after enrolling; expected mid to late April (follow your graduate school's deadline)",
+   "url": "https://pgd.tohoku.ac.jp/data/r7/LEAP_E20260306.pdf"
+  },
+  {
+   "name": "Tohoku University International Excellence Scholarship (from AY2027)",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "amount": "Master's: equivalent to half of annual tuition; first two years of doctoral programmes: JPY 900,000/year (about two-thirds of recipients) or JPY 450,000/year (about one-third)",
+   "covers": "For the standard period of study (eligibility reviewed at the end of year 2)",
+   "eligibility": "International students from AY2027 onward; about the top one-third of eligible students in each programme, chosen on entrance-exam results or academic performance with financial need also considered",
+   "special": "Replaces the financial-need tuition exemption that ends after AY2026; deadlines and procedure to be announced later",
+   "deadline": "",
+   "deadline_note": "Not yet announced",
+   "url": "https://www.tohoku.ac.jp/en/news/university_news/new_scholarship_program_for_international_students_2027.html"
+  },
+  {
+   "name": "JASSO Honors Scholarship for Privately Financed International Students",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "amount": "JPY 48,000 per month",
+   "covers": "12 months (Apr-Mar) or 6 months (Oct-Mar); the IMAC page says 6 months, extendable, and awarded in addition to the President Fellowship",
+   "eligibility": "Privately financed international student with Student status, full-time; language JLPT N2 / EJU Japanese 200 / English CEFR B2 or higher; monthly allowance excluding tuition at most JPY 90,000; a supporter in Japan must earn under JPY 5M per year",
+   "special": "Applied for through the university under a quota; MEXT / foreign-government scholars cannot apply; a pre-arrival admission reservation route exists depending on the graduate school",
+   "deadline": "",
+   "deadline_note": "No Tohoku deadline found on the pages read",
+   "url": "https://www.jasso.go.jp/en/study_j/scholarships/shoureihi/about.html"
+  },
+  {
+   "name": "JSPS Research Fellowship for Young Scientists (DC1 / DC2)",
+   "levels": [
+    "phd"
+   ],
+   "amount": "JPY 200,000-230,000 per month + research grant of up to JPY 4.5M per year (Grant-in-Aid for JSPS Fellows)",
+   "covers": "DC1 3 years (1st-year students) · DC2 2 years (2nd-3rd year); starts 1 April",
+   "eligibility": "Must be enrolled in a doctoral course in Japan; the JSPS page states there is no nationality requirement for DC",
+   "special": "Filed through the institution where the applicant is enrolled (internal deadline earlier than JSPS's); fellows must give up MEXT / foreign-government scholarships; JSPS Research Fellows get a tuition waiver under LEAP",
+   "deadline": "2026-06-03",
+   "deadline_note": "FY2027 round (starting Apr 2027) closed 3 Jun 2026 17:00 JST; later rounds are expected each April-June",
+   "url": "https://www.jsps.go.jp/english/e-pd/"
+  },
+  {
+   "name": "JSPS Postdoctoral Fellowships for Research in Japan (Standard)",
+   "levels": [
+    "postdoc"
+   ],
+   "amount": "JPY 362,000 per month + JPY 200,000 settling-in allowance",
+   "covers": "Round-trip air ticket, maintenance allowance, travel insurance; 12-24 months; a research Grant-in-Aid is available via the host",
+   "eligibility": "Citizen of a country with diplomatic relations with Japan; PhD within 6 years (or expected before start)",
+   "special": "A Tohoku host files on your behalf; Short-term (PE) is limited to the US, Canada and Europe so it does not apply to Thai applicants",
+   "deadline": "2027-04-23",
+   "deadline_note": "2nd round (arrival 1 Sep-30 Nov 2027); the 1st round closed 28 Aug 2026; a university's internal deadline can be more than 1 month earlier",
+   "url": "https://www.jsps.go.jp/file/storage/j-fellow/j-fellow_14/application_requirements/2027/2027_applicationguideline_e.pdf"
+  },
+  {
+   "name": "ADB-JSP (Japan Scholarship Program) at Graduate School of Environmental Studies",
+   "levels": [
+    "ms"
+   ],
+   "amount": "Not stated on the GSES page",
+   "covers": "Not stated on the GSES page",
+   "eligibility": "For citizens of ADB developing member countries who pass the GSES exam; it is the Human Security programme (Disaster Risk Reduction / Environment), not robotics, so it does not fit this field",
+   "special": "Not a Graduate School of Engineering scholarship",
+   "deadline": "2027-01-19",
+   "deadline_note": "Oct 2027 entry: documents and TAO by 19 Jan 2027; exam results around 9 Mar and ADB-JSP decision around the end of May",
+   "url": "https://sites.google.com/tohoku.ac.jp/gses-adb-jsp/ホーム"
+  },
+  {
+   "name": "RA (doctoral) / TA (master's) employment",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "amount": "Not found on the web",
+   "covers": "Paid university posts (details announced after enrolment)",
+   "eligibility": "Doctoral students for RA, master's students for TA, per the IMAC-G guideline",
+   "special": "Work income (excluding RA/TF/TA/AA) of JPY 1.8M or more per year disqualifies LEAP",
+   "deadline": "",
+   "deadline_note": "No fixed date",
+   "url": "https://www.imac.mech.tohoku.ac.jp/media/files/admission/admission/2026/IMAC-G/2026_IMAC-G_Int_AdmissionGuideline_251021.pdf"
+  },
+  {
+   "name": "Tohoku University tuition fee waiver / private foundation scholarships",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "amount": "Not found on the web",
+   "covers": "Waiver of admission fee and tuition (based on academic record / financial need); private foundation awards vary (see the Scholarship Leaflet 2026-2027)",
+   "eligibility": "Degree students with outstanding records; non-degree students ineligible; many foundation awards are applied for through Tohoku after enrolment",
+   "special": "The existing financial-need exemption ends after AY2026 and moves to the International Excellence Scholarship",
+   "deadline": "",
+   "deadline_note": "Not stated on the pages read",
+   "url": "https://www.insc.tohoku.ac.jp/english/scholarship-for-international-students/"
+  }
+ ],
+ "unverified": [
+  "Thailand's 2027 MEXT Embassy Recommendation guideline and timetable (Embassy of Japan in Thailand and bic.moe.go.th pages returned HTTP 403 / could not connect) — exact age, GPA and Thai deadlines are unconfirmed",
+  "IMAC-G doctoral guideline for the Oct 2027 cycle (the current admission page shows only the master's; the 2026 guideline is used for PhD)",
+  "Whether IMAC-G counts as a LEAP DP-Track programme (tuition waiver and JPY 2.4M)",
+  "Thai-specific funders (OCSC / Thai government, Thai-Japan programmes): none found that apply to Tohoku (search found a JICA SDGs Global Leader programme for Thai officials but its official page could not be opened)",
+  "The Engineering programme table page (eng.tohoku.ac.jp/english/admission/programs.html) returned 404, so Research Student timing and fees are unconfirmed",
+  "Tohoku robotics postdoc/job posts (no consolidated hiring page found; individual labs advertise their own) and language requirements",
+  "JST SPRING has no calls since FY2025 per the graduate school page (later criteria not confirmed)"
+ ]
+}

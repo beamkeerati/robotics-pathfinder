@@ -1,0 +1,34 @@
+{
+  "inst": "nvidia",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "NVIDIA Graduate Fellowship: จำนวนทุนสะสมตั้งแต่เริ่มโครงการ",
+      "value": "มากกว่า 220 ทุน มูลค่ารวมประมาณ USD 8 ล้าน ตั้งแต่ปี 2002 (เฉลี่ยประมาณ 9 ทุนต่อปี คำนวณจากตัวเลขทางการ ไม่ใช่อัตราการรับ)",
+      "year": "2026",
+      "official": true,
+      "note": "ไม่เปิดเผยจำนวนผู้สมัครจึงคำนวณ acceptance rate ไม่ได้; ตัวเลขเฉลี่ยต่อปีเป็นการหารอย่างง่ายของตัวเลขที่ NVIDIA ให้",
+      "src": {"title": "NVIDIA Opens Applications for 2027-2028 Graduate Fellowships", "url": "https://blogs.nvidia.com/blog/applications-open-graduate-fellowship-awards-2026"}
+    },
+    {
+      "level": "intern",
+      "what": "Seattle Robotics Lab: จำนวนมหาวิทยาลัยต้นทางของ intern ปี 2026 ที่ระบุบนหน้าแล็บ",
+      "value": "รายชื่อ intern ปี 2026 มาจากอย่างน้อย 13 สถาบัน (Toronto, UCLA, KAIST, TU Darmstadt, Rice, UIUC, Zurich, Princeton, Mila, CMU, Georgia Tech, MIT, King's College London) ไม่ระบุจำนวนคน",
+      "year": "2026",
+      "official": true,
+      "note": "ไม่ใช่อัตราการรับ แต่บอกโปรไฟล์ของคนที่ได้ที่นั่ง (มหาวิทยาลัยวิจัยชั้นนำ)",
+      "src": {"title": "NVIDIA Seattle Robotics Lab", "url": "https://research.nvidia.com/labs/srl/"}
+    }
+  ],
+  "signals": [
+    "ประกาศ Research Intern Robotics Summer 2027 ขอผลงาน first-author ระดับ RSS/CoRL/ICRA/NeurIPS ฯลฯ และต้องเป็นนักศึกษา PhD (อ่านจาก mirror)",
+    "ทุน Graduate Fellowship ระบุว่าผู้ไม่มีประสบการณ์ PhD เลยมีโอกาสได้รางวัลน้อยมาก และต้องผ่านปีแรกของ PhD",
+    "ประกาศ intern ปี 2027 โพสต์ 2026-09-23 และ mirror ระบุรับสมัครอย่างน้อยถึง 2026-09-25 (หน้าต่างสมัครสั้น)"
+  ],
+  "read": "ประเมินว่าระหว่าง ป.โท ที่ Kookmin การได้ intern วิจัยของ NVIDIA ค่อนข้างยากเพราะประกาศหุ่นยนต์ปี 2027 ที่อ่านได้เน้นนักศึกษา PhD ที่มีผลงานระดับ top venue; ทางที่สมจริงกว่าคือสะสมเปเปอร์ระหว่าง ป.โท แล้วใช้ PhD (เริ่ม 2029) เป็นฐานสมัคร intern และ Graduate Fellowship ตั้งแต่ปีที่ 2 ของ PhD",
+  "unverified": [
+    "ไม่พบจำนวนผู้สมัครหรืออัตราการรับของ Graduate Fellowship หรือ internship อย่างเป็นทางการ",
+    "ไม่พบตัวเลขจำนวน intern ต่อปีของ Seattle Robotics Lab"
+  ]
+}

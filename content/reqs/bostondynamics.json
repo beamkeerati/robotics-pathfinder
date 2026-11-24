@@ -1,0 +1,81 @@
+{
+  "inst": "bostondynamics",
+  "checked": "2026-11-24",
+  "levels": {
+    "job": {
+      "programmes": "สมัครตรงที่ bostondynamics.com/careers (Workday); ส่วนใหญ่ที่ Waltham MA (บางตำแหน่ง Billerica MA, Savannah, Indiana remote) ภาษาทำงานอังกฤษ; สายที่เกี่ยวข้อง: Atlas behavior learning/VLA, Spot ML/RL, controls reliability, perception/SLAM, embedded safety",
+      "language": [
+        "ภาษาอังกฤษในการทำงาน (ประกาศเป็นภาษาอังกฤษ); ไม่พบเกณฑ์คะแนน IELTS/TOEFL บนประกาศที่อ่าน"
+      ],
+      "academic": [
+        "Staff Research Roboticist (R3379): MS หรือ PhD ด้าน CS/ML/Robotics",
+        "Atlas Controls Reliability (R3241): ป.ตรีสายหุ่นยนต์/ME/EE/CS และประสบการณ์ 1 ปีขึ้นไป",
+        "Global Tech Talent Recruitment 2026: ป.ตรี/โท/เอก สาย STEM หรือผู้ที่กำลังจะจบ และเริ่มงานได้ไม่เกิน ส.ค. 2027 (รอบปิดแล้ว)"
+      ],
+      "special": [
+        "สิทธิ์ทำงานในสหรัฐ: หน้า careers และประกาศที่อ่านไม่มีข้อความเรื่อง visa sponsorship; หน้า Global Tech Talent ระบุว่าผู้สมัครจากอเมริกาเหนือต้องมี work authorization สำหรับงานเต็มเวลา จึงต้องถามผู้สรรหาว่า sponsor ให้พลเมืองไทยหรือไม่ (ไม่พบข้อมูลทางการ)",
+        "ระดับ Staff/Senior Staff ต้องมีประสบการณ์ deploy ML/RL หรือระบบควบคุมบนหุ่นยนต์จริง ผลงาน legged sim-to-real สำคัญ; หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์",
+        "ต้องทำงานที่ Waltham (onsite) ตามประกาศ Controls Reliability",
+        "ไม่มีภาษาเกาหลีเป็นเงื่อนไขในประกาศที่อ่าน"
+      ],
+      "docs": [
+        "ส่ง resume ผ่าน Workday (ไม่พบรายการเอกสารเพิ่มเติม); หน้า careers มี Talent Hub สำหรับอัปโหลด resume ไว้พิจารณาในอนาคต"
+      ],
+      "deadlines": [
+        {
+          "label": "Hyundai Motor Group Global Tech Talent Recruitment 2026 (ตำแหน่ง Boston Dynamics ที่ Waltham) ปิดรับ 23:59 PDT",
+          "date": "2026-06-05",
+          "note": "ปิดแล้ว; Tech Talent Forum 17-18 ก.ย. 2026 ที่ San Jose; ไม่ทราบว่ามีรอบ 2027 หรือไม่"
+        }
+      ],
+      "fees": "ช่วงเงินเดือนฐานที่ประกาศ: Staff Research Roboticist $180,000-220,000; Atlas Controls Reliability Senior Data Engineer $100,000-140,000 ต่อปี",
+      "how": "สมัครตรงที่ Workday ของ Boston Dynamics หลังจบ ป.โท (ส.ค. 2029) หรือหลัง PhD/ฝึกงาน; ในหน้าที่อ่านไม่มีเส้นทาง สมัครที่ Hyundai เพื่อไปอยู่ Boston Dynamics เพราะ Boston Dynamics จ้างเอง; แคมเปญ Hyundai Motor Group Global Tech Talent เป็นอีกช่องทางที่รวมตำแหน่ง Boston Dynamics. เตรียมผลงาน legged RL sim-to-real (เปเปอร์/วิดีโอ/โค้ด) และตรวจเรื่อง work authorization ล่วงหน้า",
+      "src": [
+        {
+          "title": "Boston Dynamics careers",
+          "url": "https://bostondynamics.com/careers/"
+        },
+        {
+          "title": "Boston Dynamics Workday job board (JSON API ของหน้า careers: 86 ตำแหน่งที่เปิด ณ 2026-11-24)",
+          "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
+        },
+        {
+          "title": "Hyundai Motor Group Global Tech Talent Recruitment 2026",
+          "url": "https://hyundaimotorgroup-talent.com/recruitment/"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Paid internship 10-12 สัปดาห์ หรือ co-op 6 เดือน สำหรับนักศึกษาเต็มเวลา ป.ตรี/ป.โท/ป.เอก สายเทคนิคและไม่ใช่เทคนิค; ฤดูรับสมัครเริ่มต้นปีใหม่; ตัวอย่างที่เปิด ณ 2026-11-24: Atlas VLA Research Intern (R3317), Advanced Manufacturing Engineering Co-Op, Manufacturing Test Engineer Co-Op, Electrical Engineer Co-Op",
+      "language": [],
+      "academic": [
+        "Atlas VLA Research Intern: กำลังเรียน PhD (ที่ต้องการ) หรือ ป.โท สายวิจัยเข้มข้นด้าน CS/Robotics/ML; ต้องมีความเชี่ยวชาญการฝึกและ deploy imitation learning (VLA/WAM)"
+      ],
+      "special": [
+        "ไม่พบข้อความเรื่อง visa/work authorization ของ internship; ตำแหน่ง Atlas VLA เป็นงานวิจัยด้าน manipulation/foundation model ไม่ใช่ legged locomotion"
+      ],
+      "docs": [
+        "resume ผ่าน Workday"
+      ],
+      "deadlines": [],
+      "fees": "ค่าตอบแทน $30-70 ต่อชั่วโมง (R3317)",
+      "how": "สมัครผ่าน Workday เมื่อเปิดรอบต้นปี; เป็นนักศึกษา ป.โท เต็มเวลาที่ Kookmin จึงเข้านิยาม full-time student ในหน้า careers แต่ต้องตรวจเรื่อง visa ในสหรัฐกับผู้สรรหา",
+      "src": [
+        {
+          "title": "Boston Dynamics careers",
+          "url": "https://bostondynamics.com/careers/"
+        },
+        {
+          "title": "Boston Dynamics Workday job board (JSON API ของหน้า careers: 86 ตำแหน่งที่เปิด ณ 2026-11-24)",
+          "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
+        }
+      ]
+    }
+  },
+  "scholarships": [],
+  "unverified": [
+    "ไม่ได้อ่านรายละเอียด R2550, R3020, R3359 และ co-op ทั้งหมด: Workday จำกัดอัตราการเรียก (HTTP 429)",
+    "ไม่พบข้อความ visa sponsorship / work authorization บนหน้า careers และประกาศที่อ่าน",
+    "ไม่พบสำนักงานในเกาหลีหรือยุโรปบนหน้าทางการ"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+ "inst": "tuda",
+ "checked": "2026-11-24",
+ "city": "Darmstadt",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": 350,
+   "high": 650,
+   "note": "ห้องในแฟลตแชร์ (TU Darmstadt)"
+  },
+  "food": {
+   "low": 120,
+   "high": 300,
+   "note": "อาหารและมื้ออาหาร"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "insurance": {
+   "low": 130,
+   "high": 130,
+   "note": "ประกันสุขภาพภาคบังคับ ประมาณ 130 ถ้าใช้"
+  },
+  "phone": {
+   "low": 10,
+   "high": 40,
+   "note": "ซิมสัญญา/เติมเงิน"
+  },
+  "other": {
+   "low": 38.36,
+   "high": 118.36,
+   "note": "รวมเอง: อินเทอร์เน็ต 10–50 + ค่าธรรมเนียมวิทยุ 18.36 + อุปกรณ์การเรียน 10–50; ไม่รวมสันทนาการและค่าเดินทาง"
+  }
+ },
+ "official_total": "TU Darmstadt: รวมประมาณ EUR 648–1,238 ต่อเดือน (ไม่รวมค่าธรรมเนียมภาคเรียนและค่าเดินทาง); BAföG ประเมิน EUR 992",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "ลูกจ้างปริญญาเอกในเยอรมนีส่วนใหญ่ได้ TV-L E13 ที่ 65–100%. ตัวอย่างจากเครื่องคิดเลขเอกชน (ไม่ใช่เว็บทางการ จึงไม่ใส่เป็น %): E13 ขั้น 1 ที่ 65% (ตาราง TV-L เม.ย. 2026–ก.พ. 2027, Steuerklasse I) gross 3,712.31 EUR/เดือน หักรวม 1,353.21 EUR (เว็บอ้าง 36.5% รวม VBL pension) net 2,359.10 EUR; เว็บเตือนว่าอาจต่างจากฝ่ายเงินเดือนจริง"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "TU Darmstadt - Costs and Budgeting",
+   "url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/internationale_studieninteressierte/austauschprogramme_inbound/artikel_details_de_en_56836.en.jsp"
+  },
+  {
+   "title": "oeffentlicher-dienst.info - TV-L E13 Stufe 1 at 65% calculator (private site)",
+   "url": "https://oeffentlicher-dienst.info/c/t/rechner/tv-l/west?g=E_13&id=tv-l&z=65"
+  }
+ ],
+ "unverified": [
+  "ค่าเดินทาง: หน้าไม่ระบุตัวเลขรายเดือน",
+  "หน้านี้ระบุว่าตัวเลขเป็น 'แนวทาง' ไม่ใช่ยอดแน่นอน และไม่ระบุปี",
+  "อัตราหักภาษีจากเครื่องคิดเลขทางการ: ไม่พบ"
+ ]
+}

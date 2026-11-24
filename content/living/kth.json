@@ -1,0 +1,62 @@
+{
+ "inst": "kth",
+ "checked": "2026-11-24",
+ "city": "Stockholm",
+ "currency": "SEK",
+ "monthly": {
+  "rent": {
+   "low": 3800,
+   "high": 8200,
+   "note": "ตัวอย่างจริง 3 คนของ KTH ปี 2026: ห้องในโถงทางเดิน 3,800; แชร์อพาร์ตเมนต์ 4,350; KTH Housing 8,200"
+  },
+  "food": {
+   "low": 2000,
+   "high": 3000,
+   "note": ""
+  },
+  "transport": {
+   "low": 300,
+   "high": 650,
+   "note": "ตั๋วนักศึกษา SL เดือนละ 650 (อีกคนจ่าย 300)"
+  },
+  "insurance": {
+   "low": 0,
+   "high": 0,
+   "note": "ทั้ง 3 คนไม่ได้จ่ายประกันแยกรายเดือน; ขึ้นกับสถานะนักศึกษา"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "other": {
+   "low": 900,
+   "high": 3000,
+   "note": "งานอดิเรก/สันทนาการ (hobbies) ตามตัวอย่าง"
+  }
+ },
+ "official_total": "KTH เผยงบตัวอย่างจากนักศึกษาต่างชาติ 3 คน (ปี 2026) รวม SEK 7,850 / 10,000 / 13,000 ต่อเดือน; ระบุว่าไม่ใช่ตัวเลขประเมินทางการหรือเกณฑ์ขอวีซ่า (หน้าแก้ไขล่าสุด 7 ก.ย. 2026)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "KTH: เงินเดือนปริญญาเอกเริ่ม SEK 33,000/เดือน และขึ้นได้ถึง 37,100 (หน้า 'become a PhD student'); หน้านี้ไม่ระบุว่า gross หรือ net และไม่พูดถึงภาษีเงินเดือน. ผลค้นหาแสดงว่า Skatteverket มี e-service คำนวณเงินหลังภาษีตามตารางภาษี แต่ยังไม่ได้เปิดอ่านและไม่มีตัวอย่างคำนวณสำหรับ KTH"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "KTH - Cost of living in Stockholm and student budget (2026 examples)",
+   "url": "https://www.kth.se/en/studies/student-life/cost-of-living-in-stockholm-and-student-budget-1.1341975"
+  },
+  {
+   "title": "KTH - Become a PhD student (salary)",
+   "url": "https://www.kth.se/en/studies/phd/become-a-phd-student"
+  }
+ ],
+ "unverified": [
+  "โทรศัพท์: ตัวอย่างของ KTH ไม่แยกรายการ",
+  "หน้าประเมินงบรายเดือนของ KTH สำหรับนักศึกษา master (ตามผลค้นหา SEK 9,450–12,350) เปิดอ่านไม่ได้ในรอบนี้ (เซิร์ฟเวอร์ปฏิเสธการเชื่อมต่อ) จึงไม่ใส่",
+  "ผลค้นหาบอกว่า KTH ปรับบันไดเงินเดือนใหม่ (ขั้น 1 = SEK 34,300) ตั้งแต่ ต.ค. 2026 แต่ไม่ได้เปิดหน้านั้น",
+  "อัตราหักภาษีสวีเดนจากแหล่งทางการ: ไม่ได้ยืนยัน"
+ ]
+}

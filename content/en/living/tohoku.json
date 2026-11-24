@@ -1,0 +1,85 @@
+{
+ "inst": "tohoku",
+ "checked": "2026-11-24",
+ "city": "Sendai",
+ "currency": "JPY",
+ "monthly": {
+  "rent": {
+   "low": 13000,
+   "high": 60000,
+   "note": "low = university dormitory JPY 13,000-33,900 (plus an unspecified maintenance fee); high = private apartment JPY 40,000-60,000 excluding utilities"
+  },
+  "food": {
+   "low": 40000,
+   "high": 60000,
+   "note": "low = 40,000 (Tohoku expenses page); high = 60,000 (living cost page)"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "Not found on the web (the official pages do not list transport separately)"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "No figure: National Health Insurance (and National Pension if aged 20+) and student insurance are required but the page gives no amount"
+  },
+  "phone": {
+   "low": 10000,
+   "high": 10000,
+   "note": "JPY 10,000 (Tohoku expenses page); the living-cost page lists only a landline at JPY 2,000 plus usage"
+  },
+  "other": {
+   "low": 30000,
+   "high": 32000,
+   "note": "Utilities plus other: low = 10,000 + 20,000 (expenses page); high = 12,000 (utilities, living-cost page) + 20,000 — sums of figures stated on the pages"
+  }
+ },
+ "official_total": "Tohoku estimates monthly expenses at JPY 80,000-150,000 (Living cost page); the Expenses page puts the dormitory case at about JPY 137,650-180,900 including tuition (own calculation); JASSO national average JPY 105,000 (privately financed international students, 2023, excluding tuition)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": true,
+  "salary_deduction_pct": null,
+  "note": "The LEAP incentive stipend is miscellaneous income and must be self-declared (kakutei shinkoku); no official statement on tax for the MEXT stipend and no official salary-deduction rate was found"
+ },
+ "one_off": [
+  {
+   "label": "IMAC-G exam fee (MEXT recipients exempt)",
+   "amount": 30000,
+   "currency": "JPY"
+  },
+  {
+   "label": "Admission fee (provisional; covered by the President Fellowship)",
+   "amount": 282000,
+   "currency": "JPY"
+  }
+ ],
+ "src": [
+  {
+   "title": "Tohoku University: Living cost",
+   "url": "https://sup.bureau.tohoku.ac.jp/en/life-e/cost-e/"
+  },
+  {
+   "title": "Tohoku University: Expenses for international students",
+   "url": "https://sup.bureau.tohoku.ac.jp/en/pre-arrival-e/expenses-e/"
+  },
+  {
+   "title": "Study in Japan: Cost of living",
+   "url": "https://studyinjapan.go.jp/en/life/cost-of-living/"
+  },
+  {
+   "title": "TU-AGS LEAP Program (PDF)",
+   "url": "https://pgd.tohoku.ac.jp/data/r7/LEAP_E20260306.pdf"
+  },
+  {
+   "title": "IMAC-G Application Guidelines 2026 (PDF)",
+   "url": "https://www.imac.mech.tohoku.ac.jp/media/files/admission/admission/2026/IMAC-G/2026_IMAC-G_Int_AdmissionGuideline_251021.pdf"
+  }
+ ],
+ "unverified": [
+  "Transport and insurance (National Health Insurance) figures not found",
+  "The year of the Living-cost page figures is not stated (an image appears to be from about 2021) so they may be dated; the Expenses page gives no year either",
+  "Housing deposit and move-in costs (not found on the pages read)",
+  "Salary tax / social-insurance deduction rate (no official page) — not needed as income is mostly stipend"
+ ]
+}

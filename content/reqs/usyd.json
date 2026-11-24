@@ -1,0 +1,86 @@
+{
+  "inst": "usyd",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "Doctor of Philosophy (Engineering) ที่ Faculty of Engineering — ใช้เวลาปกติ 3 ถึง 3.5 ปี ครอบคลุม engineering, computer science และ project management; หุ่นยนต์ทำที่ Australian Centre for Robotics (ACFR). มี Joint PhD (ต้องให้ supervisor ยื่นข้อเสนอและทำข้อตกลงนักศึกษารายบุคคล) และ master's by research / MPhil. สอนเป็นภาษาอังกฤษ",
+      "language": [
+        "เกณฑ์ IELTS ของ PhD (Engineering) ไม่ปรากฏในตาราง English Language Proficiency ฉบับ Nov 2025 ที่อ่านได้ (ตารางระบุเกณฑ์เฉพาะของคณะอื่น เช่น Business 7.0/6.5 ทุก band; ที่ Engineering ระบุเฉพาะหลักสูตร coursework บางตัวที่ 7.0 โดยไม่มี band ต่ำกว่า 6.0) — ดู unverified",
+        "หน้าสมัครบอกว่าเกณฑ์ภาษาขึ้นกับคอร์ส ประเทศ และพื้นฐานการศึกษา และมีเครื่องมือเช็กว่าต้องสอบหรือไม่"
+      ],
+      "academic": [
+        "ต้องมีประสบการณ์วิจัยจริง (thesis/โปรเจกต์ใหญ่) เทียบเท่า honours ออสเตรเลีย, master by research หรือ master coursework ที่มี dissertation",
+        "PhD: ปริญญาตรีเกียรตินิยมอันดับ 1 หรือปริญญาโทผลการเรียนสูงที่มีส่วนวิจัยมาก หรือคุณวุฒิเทียบเท่าที่แสดงศักยภาพวิจัย",
+        "คู่มือเกรดของมหาวิทยาลัย: honours class I ≈ WAM มากกว่า 80, class II ≈ WAM 75–80 (มหาวิทยาลัยอื่นจะกำหนดเทียบเท่าเป็นรายกรณี)"
+      ],
+      "special": [
+        "ต้องหา supervisor ให้ได้ก่อนยื่นใบสมัคร (ดูใน Sydney Profiles > research projects & activities) — เว้น Law/Business School",
+        "ต้องเตรียม research proposal ที่เชื่อมกับงานของ supervisor",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ขั้นต่ำ",
+        "สมัครผ่านหน้า How to apply for postgraduate research (ยื่นรับเข้าและแนบเอกสารให้ครบผ่านระบบ Sydney Courses) แล้วจึงยื่นฟอร์มทุน RTP แยกต่างหาก",
+        "ต้องได้ unconditional offer ก่อนวันปิดรับทุน ผู้ที่จบจากต่างประเทศ (off-shore) ผลทุนสุดท้ายจะออกช้ากว่า on-shore ในรอบ RP3&4"
+      ],
+      "docs": ["ใบรับรองผลการเรียนและปริญญา", "research proposal", "หลักฐานภาษาอังกฤษถ้าจำเป็น", "ฟอร์มสมัคร RTP/USYDIS (ยื่นแยก)", "ข้อมูล supervisor ที่ยืนยันแล้ว"],
+      "deadlines": [
+        {"label": "ทุน RTP/USYDIS (International) — เริ่ม Research Period 1 และ 2 ปี 2027", "date": "2026-09-11", "note": "ผลออกตั้งแต่ 10 พ.ย. 2026; ผลสุดท้าย 17 ธ.ค. 2026"},
+        {"label": "ทุน RTP/USYDIS — เริ่ม Research Period 3 และ 4 ปี 2027", "date": "2026-12-18", "note": "ผลออกตั้งแต่ 26 ก.พ. 2027; off-shore สรุปผล 18 พ.ค. 2027, on-shore 30 มิ.ย. 2027"},
+        {"label": "ทุน RTP/USYDIS — เริ่ม Research Period 1 และ 2 ปี 2028", "date": "2027-09-10", "note": "ผลออกตั้งแต่ 16 พ.ย. 2027; รอบนี้ใช้เป็นแนวสำหรับรอบก่อนปี 2029 (วันที่ของ 2029 ยังไม่ประกาศ)"}
+      ],
+      "fees": "ผู้ได้ RTP Stipend หรือ USYDIS จะได้ Fee Offset / Tuition Fee Scholarship 100% ถึง 14 research periods (RTP รวม OSHC) — ค่าเล่าเรียน international เต็มจำนวนไม่พบในหน้าที่อ่านได้. ผู้ได้ทุนได้ stipend AUD 44,293/ปี (อัตรา 2027) (หน้าทุนไม่ได้ระบุเรื่องภาษี)",
+      "how": "หา supervisor ที่ ACFR (หรือภาควิชาอื่น) → เขียน research proposal → ส่งใบสมัครรับเข้าและเอกสารผ่านระบบ Sydney Courses ก่อนวันปิดรอบทุน → ยื่นฟอร์ม RTP แยกก่อนวันปิดเดียวกัน → รับ unconditional offer + ผลทุน",
+      "src": [
+        {"title": "How to apply for postgraduate research", "url": "https://sydney.edu.au/study/applying/how-to-apply/postgraduate-research.html"},
+        {"title": "RTP scholarships – International", "url": "https://sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"},
+        {"title": "Postgraduate engineering research and PhDs", "url": "https://www.sydney.edu.au/engineering/study/postgraduate-research.html"}
+      ]
+    },
+    "ms": {
+      "programmes": "ปริญญาโท coursework ของ Faculty of Engineering ที่ปรากฏในรายการหน้า postgraduate-courses: Master of Engineering (Electrical Engineering, Mechanical Engineering, Software Engineering, Advanced Manufacturing, Biomedical ฯลฯ), Master of Professional Engineering (Aerospace ฯลฯ) และ Master of Computer Science / Master of Data Science — ไม่มีคอร์สที่ชื่อ robotics/mechatronics ชัดเจนในรายการที่อ่าน; สายวิจัยคือ master by research / MPhil",
+      "language": ["หลักสูตร Faculty of Engineering coursework ที่อยู่ในตาราง: Complex Systems, Project and Program Management, Transport = IELTS overall 7.0 ไม่มี band ต่ำกว่า 6.0; หลักสูตรอื่นดูหน้าคอร์สแต่ละตัว (ไม่พบตัวเลข)"],
+      "academic": ["Master by research / MPhil: ปริญญาตรีเกียรตินิยมอันดับ 1 หรือ 2 หรือคุณวุฒิเทียบเท่าที่แสดงประสบการณ์วิจัย"],
+      "special": ["Master by research ต้องมี supervisor ก่อนสมัครเช่นเดียวกับ PhD"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูลบนเว็บ — หน้าคอร์สของ University of Sydney โหลดตัวเลขค่าเล่าเรียนไม่ได้ (ใช้สคริปต์)",
+      "how": "ไม่ใช่เส้นทางหลักของ Beam (เขาเรียนปริญญาโทที่ Kookmin) — ถ้าสนใจให้ดูหน้าคอร์สที่ sydney.edu.au/courses",
+      "src": [
+        {"title": "Postgraduate courses — Faculty of Engineering", "url": "https://www.sydney.edu.au/engineering/study/postgraduate-courses.html"},
+        {"title": "English language proficiency tables (Nov 2025)", "url": "https://www.sydney.edu.au/content/dam/corporate/documents/about-us/governance-and-structure/academic-board/ab-standards---guidelines-/english-language-proficiency-tables.pdf"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Australian Government Research Training Program (RTP) Stipend Scholarship — International (University of Sydney)",
+      "levels": ["phd", "ms"],
+      "amount": "AUD 44,293 ต่อปี (อัตรา 2027) + relocation allowance + thesis allowance",
+      "covers": "ค่าครองชีพ; ผู้ได้ stipend จะได้ RTP Fee Offset อัตโนมัติ (ค่าเล่าเรียน 100% ถึง 14 research periods + OSHC)",
+      "eligibility": "นักศึกษาต่างชาติที่สมัครหรือกำลังเรียน HDR ที่ Sydney; มอบโดยการแข่งขัน; พิจารณาให้ผู้ที่ตั้งใจเรียน PhD และยังไม่เคยได้ทุนรัฐบาล/มหาวิทยาลัยออสเตรเลียระดับเดียวกัน",
+      "special": "ต้องสมัครรับเข้าและแนบเอกสารครบก่อนวันปิดรอบทุน แล้วยื่นฟอร์ม RTP แยก; ต้องมี unconditional offer ภายในวันปิด",
+      "deadline": "2026-09-11",
+      "deadline_note": "รอบ Research Period 1&2 ปี 2027 (ผลออก 10 พ.ย. 2026); รอบถัดไปสำหรับ RP1&2 ปี 2028 ปิด 10 ก.ย. 2027",
+      "url": "https://sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"
+    },
+    {
+      "name": "University of Sydney International Stipend Scholarship (USYDIS) + University of Sydney Tuition Fee Scholarship",
+      "levels": ["phd", "ms"],
+      "amount": "AUD 44,293 ต่อปี (อัตรา 2027) + relocation และ thesis allowance",
+      "covers": "ค่าครองชีพ; ผู้ได้ USYDIS จะได้ Tuition Fee Scholarship อัตโนมัติ ครอบคลุมค่าเล่าเรียน 100% ถึง 14 research periods",
+      "eligibility": "นักศึกษาต่างชาติที่สมัครหรือเรียน HDR; มอบโดยการแข่งขัน; ให้ preference แบบเดียวกับ RTP",
+      "special": "ยื่นพร้อมกับ RTP ผ่านฟอร์มเดียว (ใช้กำหนดเวลาเดียวกัน)",
+      "deadline": "2026-09-11",
+      "deadline_note": "รอบ RP1&2 ปี 2027; ดูตารางเวลาเดียวกับ RTP",
+      "url": "https://sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"
+    }
+  ],
+  "unverified": [
+    "เกณฑ์ IELTS/TOEFL สำหรับ PhD และ master by research ของ Faculty of Engineering (ตารางภาษาฉบับ Nov 2025 ไม่มีบรรทัด Engineering research degrees; เว็บรองกล่าวว่า IELTS 6.5 ไม่มี band ต่ำกว่า 6.0 แต่ไม่ใช่หน้าทางการ)",
+    "ค่าเล่าเรียน international ของ PhD/ปริญญาโท (ไม่พบตัวเลข)",
+    "ปริญญาโท coursework สาย robotics/mechatronics: ไม่พบคอร์สชื่อชัดเจน และเกณฑ์/ค่าเล่าเรียนของคอร์สอ่านไม่ได้",
+    "โครงการ summer/vacation research หรือ internship สำหรับนักศึกษาต่างชาติจากมหาวิทยาลัยนอกออสเตรเลียที่ ACFR/Sydney: ไม่พบหน้าทางการ (งบค้นหาเว็บหมดก่อนตรวจหน้านี้)",
+    "ข้อกำหนดวีซ่านักเรียน: ไม่ได้อ่านหน้าวีซ่าของ University of Sydney (หน้าสมัครแนะนำให้เผื่อเวลาประมวลผลวีซ่า)",
+    "จำนวน referee และรายการเอกสารที่ทางการกำหนดสำหรับ HDR",
+    "ทุนของคณะ Engineering / ทุนจากโปรเจกต์ ACFR ที่ผู้สมัครต่างชาติใช้ได้: ไม่พบหน้าอ่านได้",
+    "รอบทุน RTP สำหรับ entry ปี 2029 ยังไม่ประกาศ (ตารางครอบคลุมถึงปี 2028)"
+  ]
+}

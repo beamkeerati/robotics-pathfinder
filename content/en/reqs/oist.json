@@ -1,0 +1,201 @@
+{
+  "inst": "oist",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "OIST Graduate University PhD Program (5 years: lab rotations first, then an individually tailored curriculum and thesis; interdisciplinary STEM including neural computation / neurorobotics), taught in English; the pages read list no separate robotics major",
+      "language": [
+        "TOEFL iBT or IELTS only for applicants whose degree was taught/examined in a language other than English, taken within the last 2 years; no minimum score (used to decide on preparatory courses)",
+        "Applicants educated in English can be exempted by uploading proof (FAQ); the Apply page does not describe the waiver procedure",
+        "Japanese is not required for admission (FAQ); it matters for a partner's jobs outside OIST"
+      ],
+      "academic": [
+        "A bachelor's, master's or equivalent degree completed (or expected) before the enrollment date",
+        "No minimum GPA on the pages read; GRE and other test scores are optional (within 2 years)"
+      ],
+      "special": [
+        "Do not contact faculty before applying: the FAQ says faculty need not reply and lab placement happens after admission",
+        "An online Admissions Workshop (interviews) after shortlisting is required; there is no written exam",
+        "Publication/presentation titles and abstracts are optional; the official page does not require publications",
+        "Statement of purpose of at most 800 words (3,000 characters) on future research aspirations and fit with OIST",
+        "No bond or service obligation found on the pages read"
+      ],
+      "docs": [
+        "Transcripts and diploma (PDF), with an English explanation if not in English",
+        "Statement of purpose · CV · ID photo taken within 3 months · passport copy",
+        "2-5 recommendation letters in English from professorial-level faculty (lab members and postdocs are not eligible); the application can be submitted once at least 2 letters are received, and referees upload them directly",
+        "TOEFL iBT/IELTS score (if applicable)"
+      ],
+      "deadlines": [
+        {
+          "label": "Admissions Workshop 2027 application deadline; enrollment 1 May 2027 / 1 Sep 2027 / 1 Jan 2028",
+          "date": "2026-11-15",
+          "note": "23:59 JST; shortlist announced late Dec 2026, interviews 18 Jan-7 Feb 2027, final results mid-Feb 2027; OIST grants no extensions; the round for 2029 entry is not announced (it would presumably run about July-Nov 2028 — an inference from this round's pattern, not official information)"
+        }
+      ],
+      "fees": "No tuition for PhD students (covered by the funding package) and a stipend of about 2.6 million yen/year (taxable) rising to about 3.6 million yen; application fee 5,000 yen (non-refundable, no waiver)",
+      "how": "Apply online through the OIST Admissions site by the deadline (no need to contact faculty) → shortlisting from documents → online Admissions Workshop interview → results; after admission you do lab rotations and choose a lab",
+      "src": [
+        {
+          "title": "OIST — Application Process and Eligibility (PhD)",
+          "url": "https://www.oist.jp/admissions/phd-program/apply-phd"
+        },
+        {
+          "title": "OIST Admissions FAQ",
+          "url": "https://www.oist.jp/admissions/faq"
+        },
+        {
+          "title": "OIST Student Support",
+          "url": "https://www.oist.jp/education/student-support"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "OIST Research Internship Program: a 4-6 month research placement in an OIST research unit in STEM for people planning a PhD (last two years of a bachelor's, any year of a master's, or bachelor's/master's holders), in English",
+      "language": [
+        "No English test score is required (it may be submitted voluntarily)",
+        "Application documents must be in English (PDF)"
+      ],
+      "academic": [
+        "Last two years of a bachelor's, any year of a master's, or a bachelor's/master's holder; current or former PhD students are not eligible",
+        "Currently enrolled students need approval from their home institution"
+      ],
+      "special": [
+        "1-3 recommendation letters from professorial-level faculty (not lab members or postdocs)",
+        "Statement of purpose of at most 250 words",
+        "Placement depends on research fit, academic background, available funding and space in the unit; people aiming at the OIST PhD within one year can request Lab Rotation Equivalency if the internship is at least 4 months",
+        "The number of interns per year was not found"
+      ],
+      "docs": [
+        "Transcripts (unofficial accepted) · CV · passport copy · ID photo within 3 months · 1-3 recommendation letters · statement of purpose"
+      ],
+      "deadlines": [
+        {
+          "label": "Fall 2027 round (placement 1 Oct 2027-31 Mar 2028)",
+          "date": "2027-04-15",
+          "note": "23:59 JST; results mid-June 2027; the Spring 2027 round (placement 1 Apr-30 Sep 2027) closed 2026-10-15 with results in mid-December"
+        }
+      ],
+      "fees": "Application fee 5,000 yen (non-refundable); OIST provides 2,400 yen per working day, a round-trip air ticket and furnished housing; interns staying over 3 months must join National Health Insurance at about 1,000-1,500 yen/month (self-paid); food and miscellaneous costs average about 50,000 yen/month",
+      "how": "Pick a unit from the Faculty and Project Availability page → apply online with recommendation letters → results → OIST helps obtain the Certificate of Eligibility for the visa",
+      "src": [
+        {
+          "title": "OIST — Apply to Research Internship",
+          "url": "https://www.oist.jp/admissions/research-internship/apply-research-internship"
+        },
+        {
+          "title": "OIST — Research Internship program description",
+          "url": "https://www.oist.jp/admissions/research-internship/program-description"
+        },
+        {
+          "title": "OIST Research Intern Program (June 2026 PDF)",
+          "url": "https://www.oist.jp/sites/default/files/2026-06/Research%20Intern%20Program.202606.pdf"
+        }
+      ]
+    },
+    "postdoc": {
+      "programmes": "Postdoc/research positions are posted per research unit (for example the Neural Computation Unit takes a CV, publication list, research statement and up to three referees); English",
+      "language": [
+        "No language requirement for postdocs found on the pages read"
+      ],
+      "academic": [
+        "A PhD (per each posting)"
+      ],
+      "special": [
+        "Openings when read: the NCU lists only Brain/MINDS software and optical-quantum-NN work; CNRU shows 'NA' for postdocs",
+        "The NCU accepts people with their own funding on embodied evolution of reward functions and meta-learning even without an opening"
+      ],
+      "docs": [
+        "CV · publication list · research statement · up to three referees (per the NCU)"
+      ],
+      "deadlines": [],
+      "fees": "Not found on the web (OIST postdoc pay was not confirmed on an official page that could be opened)",
+      "how": "Check each unit's Open Positions page or OIST Careers and apply as posted; to use a JSPS fellowship you need a host at OIST first",
+      "src": [
+        {
+          "title": "NCU — open positions and how to apply",
+          "url": "https://www.oist.jp/ncu"
+        },
+        {
+          "title": "CNRU — Open Positions",
+          "url": "https://www.oist.jp/research/research-units/cnru/open-positions"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "OIST PhD Program — Research Assistantship (fully funded)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "Starts at about 2.6 million yen/year (taxable) in the first year and rises with progress to about 3.6 million yen (no monthly figure on the page)",
+      "covers": "Tuition is included in the package; furnished housing 21,600 yen/month (single) or 18,000 yen/month per person (shared); Gakkensai accident/liability insurance; conference travel budgeted separately; 5 years",
+      "eligibility": "Everyone admitted to the OIST PhD Program through the central selection (no nationality restriction on the page)",
+      "special": "No post-study obligation found on the pages read; OIST encourages external fellowships and can top up with RA/TF pay",
+      "deadline": "2026-11-15",
+      "deadline_note": "Admissions Workshop 2027 round (enrollment May/Sep 2027 or Jan 2028)",
+      "url": "https://www.oist.jp/education/student-support"
+    },
+    {
+      "name": "OIST Research Internship — daily allowance, travel and housing",
+      "levels": [
+        "intern"
+      ],
+      "amount": "2,400 yen per working day (generally taxable, but currently no tax is imposed)",
+      "covers": "One direct round-trip air ticket · furnished housing (on or off campus) · travel insurance and Gakkensai from OIST · OIST shuttle bus · CoE visa help; 4-6 months",
+      "eligibility": "Last two years of a bachelor's / master's / bachelor's or master's holders in STEM; current or former PhD students excluded",
+      "special": "Interns over 3 months pay National Health Insurance themselves (~1,000-1,500 yen/month); the allowance is wired only to a home-country account (a Japanese account cannot be opened) and paid about 2 months after the start; bring at least 2 months of yen (~100,000 yen); OIST may adjust support if the intern brings their own funds",
+      "deadline": "2027-04-15",
+      "deadline_note": "Fall 2027 round (Oct 2027-Mar 2028); the Spring 2027 round closed on 2026-10-15",
+      "url": "https://www.oist.jp/admissions/research-internship/program-description"
+    },
+    {
+      "name": "JSPS Research Fellowships for Young Scientists (DC1 / DC2)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "200,000-230,000 yen/month + Grant-in-Aid for JSPS Fellows of up to 4.5 million yen",
+      "covers": "DC1: 3 years; DC2: 2 years",
+      "eligibility": "Must be enrolled in a doctoral course in Japan (DC1 = year 1, DC2 = years 2-3); the JSPS page states 'no nationality requirement for DC applicants'",
+      "special": "OIST's Student Support policy lets RA/TF pay supplement external fellowships; the OIST pages read do not confirm whether a DC holder keeps the OIST stipend (ask the Graduate School)",
+      "deadline": "2026-06-03",
+      "deadline_note": "FY2027 round (early April to 3 June 2026, 17:00 JST, from the university to JSPS; university-internal deadlines are earlier); the round matching a PhD entry in October 2029 must be checked in the 2029-2030 announcement",
+      "url": "https://www.jsps.go.jp/english/e-pd/"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Standard)",
+      "levels": [
+        "postdoc"
+      ],
+      "amount": "362,000 yen/month + settling-in allowance of 200,000 yen",
+      "covers": "Round-trip airfare, overseas travel insurance; 12-24 months",
+      "eligibility": "PhD obtained within 6 years before the start date (or expected before it); citizen of a country with diplomatic relations with Japan; not a Japanese citizen or permanent resident; previous Standard or Pathway fellows are excluded",
+      "special": "Needs a host researcher; the pages read do not confirm OIST as a JSPS host institution (the NCU/CNRU pages do not mention it)",
+      "deadline": "",
+      "deadline_note": "The page read gives no deadline (it is on a separate Application Schedule page) — there is an Open Call route where the Japanese host applies first, and a route through an overseas nominating authority",
+      "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/"
+    },
+    {
+      "name": "Royal Thai Government Science and Technology Scholarship (NSTDA / OCSC)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Not found on the web (the NSTDA page only says a living allowance is covered)",
+      "covers": "Tuition, living allowance, medical insurance and a return airfare for overseas study; PhD 3-4 years, M.Sc.-PhD 4-5 years, M.Sc. 1-2 years",
+      "eligibility": "Bachelor's or master's holders in announced fields (the site is inconsistent on whether the PhD track takes bachelor's or master's holders)",
+      "special": "Must return to work for a designated Thai government agency, university or research institute, usually for at least the length of the scholarship; breach means repayment with interest; the page does not name specific host universities",
+      "deadline": "",
+      "deadline_note": "Indicative public round: apply Sep-Nov, written exam Dec-Jan, interviews Feb-Mar, results Apr-May (the page says these are approximate and confirmed yearly by OCSC)",
+      "url": "https://stscholar.nstda.or.th/en-scholarships/"
+    }
+  ],
+  "unverified": [
+    "OIST has no separate master's, so no ms/ug/job levels were written",
+    "MEXT (embassy/university recommendation), JASSO Honors and JST SPRING: no OIST page was found saying it takes these awards (and the OIST PhD is already fully funded), so they are not listed as OIST scholarships",
+    "OIST postdoc salary and whether OIST hosts JSPS postdoctoral fellows",
+    "A monthly figure for the PhD support (the page gives annual amounts) and the date of the round for 2029 entry",
+    "The Embassy of Japan in Thailand pages (MEXT) returned HTTP 403 — MEXT is therefore not listed for OIST"
+  ]
+}

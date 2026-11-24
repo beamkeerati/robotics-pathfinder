@@ -1,0 +1,105 @@
+{
+  "inst": "dfki",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "Doctoral studies ร่วมกับ DFKI RIC (หัวข้อวิทยานิพนธ์ทำได้ผ่านทุนหรือแหล่งทุนอื่น) — ตัว PhD ต้องผูกกับมหาวิทยาลัยที่ให้ปริญญา (Robotics Group, University of Bremen ทำงานใกล้ชิดกับ RIC)",
+      "language": [
+        "หน้าที่อ่านไม่ระบุคะแนนภาษา; ประกาศบนเว็บเป็นเยอรมันเป็นส่วนใหญ่"
+      ],
+      "academic": [
+        "ไม่พบเกณฑ์ปริญญา/เกรดบนหน้าที่อ่าน"
+      ],
+      "special": [
+        "หน้า Doctoral Studies: ถ้าสนใจให้ติดต่อ ric-sek@dfki.de (ยังไม่มี Topic Offers ลงไว้)",
+        "หน้า Job Offers: ผู้มีคุณสมบัติโดดเด่นและตรงสาขาส่งใบสมัครมาได้แม้ไม่มีประกาศ (ric-bewerbung@dfki.de)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์"
+      ],
+      "docs": [
+        "ไม่พบข้อมูลบนเว็บ"
+      ],
+      "deadlines": [],
+      "fees": "ไม่พบเงินเดือน/TV-L และค่าเล่าเรียนบนหน้าที่อ่าน",
+      "how": "อีเมลถึง ric-sek@dfki.de (เรื่องเอก) หรือ ric-bewerbung@dfki.de พร้อม CV/research interest → ได้หัวข้อและทุน → ลงทะเบียนเอกกับมหาวิทยาลัยที่ให้ปริญญา (ขั้นตอนไม่ได้อธิบายในหน้า DFKI).",
+      "src": [
+        {
+          "title": "Doctoral studies at RIC",
+          "url": "https://robotik.dfki-bremen.de/en/about-us/career/doctoral-studies"
+        },
+        {
+          "title": "RIC Job offers",
+          "url": "https://robotik.dfki-bremen.de/en/about-us/career/job-offers"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Undergraduate/Master thesis ที่ RIC (AI-REEFSHIELD, M.Sc. thesis เรื่อง dynamic legged locomotion) และงานนักศึกษาช่วยงานตามประกาศ — ไม่ใช่โปรแกรมฝึกวิจัยต่างชาติแบบเป็นทางการ",
+      "language": [
+        "ไม่พบข้อมูลบนเว็บ"
+      ],
+      "academic": [
+        "หน้า Job Offers (ล่าสุดที่เห็น 2026-11-19) ไม่มีฝึกงานสายวิจัยเปิดอยู่"
+      ],
+      "special": [
+        "ส่งใบสมัครไปที่ ric-bewerbung@dfki.de"
+      ],
+      "docs": [
+        "ไม่พบข้อมูลบนเว็บ"
+      ],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูลบนเว็บ",
+      "how": "ดูหน้า Undergraduate Thesis / Job Offers ของ RIC แล้วอีเมลหัวหน้าทีม (เช่น Mechanics & Control) พร้อมระบุหัวข้อ.",
+      "src": [
+        {
+          "title": "RIC Job offers",
+          "url": "https://robotik.dfki-bremen.de/en/about-us/career/job-offers"
+        },
+        {
+          "title": "RIC start page",
+          "url": "https://robotik.dfki-bremen.de/en/startpage.html"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "DAAD Research Grants in Germany (ทุนวิจัยระยะสั้นสำหรับนักศึกษาเอก/postdoc ที่ลงทะเบียนนอกเยอรมนี)",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "amount": "EUR 1,400 ต่อเดือน + เบี้ยประกันสุขภาพ/อุบัติเหตุ/ความรับผิดส่วนบุคคล; ถ้าทุนเกิน 6 เดือนมี research allowance EUR 460 และขอ travel allowance ได้",
+      "covers": "นักศึกษาเอก 2–12 เดือน, postdoc 2–6 เดือน; การรับทุนต้องเริ่มในปี 2027 และต่ออายุไม่ได้",
+      "eligibility": "ต้องทำปริญญาเอกอยู่ที่มหาวิทยาลัย/สถาบันนอกเยอรมนี (ทำเอกทั้งหมดในเยอรมนีไม่ได้) และเริ่มเอกมาไม่เกิน 3 ปี ณ วันปิดรับ; ต้องมีหลักฐานการรับเข้า/ลงทะเบียนเอก; ต้องอยู่ในเยอรมนีไม่เกิน 15 เดือน ณ วันปิดรับ; หน้าทางการไม่ระบุสัญชาติที่ถูกจำกัด; ภาษาเป็นเกณฑ์คัดเลือกไม่มีคะแนนขั้นต่ำ",
+      "special": "ใช้ได้เมื่อ Beam เป็นนักศึกษาเอกที่อื่น (เช่น เอกที่เกาหลีหลังปี 2029) แล้วมาวิจัยระยะสั้นที่เยอรมนี — ไม่ใช่ทุนเอกเต็มหลักสูตร และใช้ไม่ได้ระหว่างโท",
+      "deadline": "",
+      "deadline_note": "หน้าทางการไม่ระบุวันที่ — ประกาศอัปเดตทุกปีช่วงไตรมาส 2 และมักตรงช่วงเดียวกับปีก่อน; พอร์ทัลเปิดอย่างน้อย 6 สัปดาห์ก่อนปิดรับ",
+      "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=57742121"
+    },
+    {
+      "name": "DAAD RISE Worldwide / RISE Germany",
+      "levels": [
+        "intern"
+      ],
+      "amount": "ไม่ระบุในหน้าที่อ่าน",
+      "covers": "ฝึกวิจัยฤดูร้อนไม่เกิน 3 เดือน",
+      "eligibility": "RISE Worldwide = นักศึกษาปริญญาตรีสัญชาติเยอรมันที่ไปฝึกต่างประเทศ; RISE Germany (ตามข่าว KIT) = นักศึกษาปริญญาตรีจากอเมริกาเหนือ ไอร์แลนด์ สหราชอาณาจักร — นักศึกษาไทยไม่เข้าเกณฑ์",
+      "special": "ไม่ใช่ทางเลือกของ Beam; ไม่พบหน้า DAAD WISE ที่ยืนยันได้",
+      "deadline": "",
+      "deadline_note": "ไม่เกี่ยวข้อง",
+      "url": "https://www.daad.de/rise/?p=1112"
+    }
+  ],
+  "unverified": [
+    "ทุน DAAD Research Grants สำหรับปริญญาเอกเต็มหลักสูตรในเยอรมนี (ไม่ใช่แบบระยะสั้น) — ไม่ได้เปิดหน้าทางการ มีแต่ผลค้นหา (รายงาน EUR 1,300–1,400/เดือน) จึงไม่ใส่เป็นข้อมูลยืนยัน",
+    "DAAD WISE (Working Internships in Science and Engineering) — ค้นแล้วไม่พบหน้าที่ยืนยันได้",
+    "รายชื่อประเทศ EPOS (PDF) — ไม่ได้อ่านว่าไทยอยู่ในรายชื่อหรือไม่",
+    "จำนวนเงินของ Deutschlandstipendium — หน้าที่อ่านไม่ระบุ",
+    "ระดับปริญญาโท: ไม่ได้ตรวจหลักสูตร M.Sc. ของ University of Bremen (ภาษา ค่าเล่าเรียน uni-assist/anabin)",
+    "เส้นทางปริญญาเอกผ่าน University of Bremen (เกณฑ์รับเข้า ภาษา การเทียบปริญญา)",
+    "เงินเดือนและ pay scale ของ DFKI (TV-L E13 หรือไม่)",
+    "Underactuated Lab: หัวหน้าและสมาชิก",
+    "EPOS และ Deutschlandstipendium ไม่ใส่ในรายการทุนของ DFKI เพราะ DFKI ไม่ใช่มหาวิทยาลัยที่รับนักศึกษาโท"
+  ]
+}

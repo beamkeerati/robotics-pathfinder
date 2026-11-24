@@ -1,0 +1,169 @@
+{
+  "inst": "sjtu",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "SJTU international master's (2027 guide) has both Chinese-taught and fully English-taught programmes, 2–3 years; robotics/mechanical fields: School of Mechanical Engineering, School of Computer Science, School of Electronic Information and Electrical Engineering (the actual programme list is in the 2027 International Graduate Program Catalog) · Global College (ex-UM-SJTU Joint Institute) offers English-taught master's/PhD: Control Science and Engineering, Electronic Science and Technology, Information and Communication Engineering, Mechanical Engineering, Mechanics, Power Engineering and Engineering Thermophysics, Electronic Information (master's 2.5 years)",
+      "language": [
+        "English-taught programmes (per the Language Requirements document, Dec 2018 version, still on the Graduate School website): IELTS Academic 6.0 (no subtest below 5.5) or TOEFL 85 (Writing 22, Reading/Listening/Speaking 20); test results valid for 2 years",
+        "The 2027 guide gives no figures itself but points to the document 'Language Requirements for SJTU International Graduate Programs' (some schools/years use higher criteria, e.g. IELTS 6.5 / TOEFL 90 — not confirmed for 2027)",
+        "English test exempt if you graduated from high school/university in an English-speaking country, taught and examined in English, no more than 2 years before the start of study",
+        "Chinese-taught programmes: HSK 5 total 200 (subtests ≥60) or HSK 6 total 180 (subtests ≥60), results valid for 5 years; most Chinese-taught science-engineering programmes still also require English at the criteria above",
+        "Global College: everyone must pass HSK 4 before graduating (a graduation requirement, not an application requirement, per GC's 2027 bachelor's admission page)"
+      ],
+      "academic": [
+        "A bachelor's degree or equivalent is required (final-year students can apply with a certificate of expected graduation, but must have the degree before registration)",
+        "Hold an ordinary foreign passport (not Chinese nationality); no criminal record/serious disciplinary record; pass the medical examination",
+        "Age limit for scholarships: master's not over 35",
+        "The official page states no minimum grade; a CSCSE degree verification report must be attached (foreign degrees)"
+      ],
+      "special": [
+        "Some schools require a Letter of Intent for Supervision from an SJTU professor before applying: master's 16 schools including Mechanical Engineering and Computer Science (2027 guide)",
+        "The official page sets no publication requirement for the master's",
+        "A personal statement and study/research plan are required; the guide does not mention an interview/exam"
+      ],
+      "docs": [
+        "Bachelor's degree + CSCSE degree verification report (can be sent later if not yet graduated)",
+        "Full transcript (if there is no GPA, a GPA certificate is needed)",
+        "Language results (see above)",
+        "Passport (information page) valid for ≥12 months from the start of study",
+        "JPG photo <200 KB, minimum 295×413 px",
+        "2 recommendation letters from an associate professor or above, or a senior industry expert",
+        "Personal statement + research plan; colour scans only, documents in other languages need a certified translation"
+      ],
+      "deadlines": [
+        {"label": "Application system opens, 2027 guide", "date": "2026-11-05", "note": ""},
+        {"label": "CGS scholarship through the university (Type B), round 1", "date": "2026-12-15", "note": ""},
+        {"label": "CGS scholarship through the university, final round", "date": "2027-02-15", "note": ""},
+        {"label": "Shanghai Government / SJTU Scholarship", "date": "2027-03-31", "note": ""},
+        {"label": "Self-funded applicants entering Sep 2027", "date": "2027-05-31", "note": ""}
+      ],
+      "fees": "Application fee RMB 800 (non-refundable). Tuition: the 2027 guide states no figure (see the 2027 Catalog). Global College states master's RMB 100,000/year. A general 2025 figure ~RMB 28,900/year (master's) is not confirmed from an official 2027 page. University dormitory RMB 80–160/day (GC), room not guaranteed",
+      "how": "Contact a professor for a Letter of Intent (if the school requires it) → apply online at apply.sjtu.edu.cn, choosing 'Apply for Scholarship through SJTU' if you want a scholarship → pay the RMB 800 application fee → wait for the result in the system (no separate letter); if you get a CGS Type B scholarship you must also fill in CSC with agency number 10248",
+      "src": [
+        {"title": "2027 International Graduate Admissions Guide (SJTU)", "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268"},
+        {"title": "Language Requirements: SJTU International Graduate Programs", "url": "https://en.gs.sjtu.edu.cn/info/1016/1529.htm"},
+        {"title": "SJTU Global College Graduate Programs", "url": "https://gc.sjtu.edu.cn/?p=69963"},
+        {"title": "SJTU Global College Tuition Fees and Scholarships", "url": "https://gc.sjtu.edu.cn/?p=70340"}
+      ]
+    },
+    "phd": {
+      "programmes": "SJTU international PhD, Chinese-taught or fully English-taught, normally 4 years; robotics/mechanical/CS/electrical fields at the School of Mechanical Engineering, School of Computer Science and other schools; Global College offers English-taught PhDs (Control Science and Engineering, Mechanical Engineering, Electronic Information, etc.) of 4 years. Some schools admit bachelor's graduates directly into the PhD",
+      "language": [
+        "English-taught programmes: IELTS 6.0 (subtests ≥5.5) or TOEFL 85 (Dec 2018 version of the document) — the 2027 guide points to a separate document without giving figures, so check the 2027 document",
+        "Exempt if you graduated in an English-speaking country and were taught in English, no more than 2 years ago",
+        "Chinese-taught programmes: HSK 5 total 200 or HSK 6 total 180 (subtests ≥60)"
+      ],
+      "academic": [
+        "A master's degree or equivalent is required (some schools accept bachelor's applicants for a direct PhD)",
+        "Age limit for scholarships: PhD not over 40",
+        "No minimum grade criterion on the official page"
+      ],
+      "special": [
+        "A Letter of Intent for Supervision from an SJTU professor is required before applying in 25 schools/institutes including Mechanical Engineering and Computer Science (2027 guide)",
+        "The official page sets no publication requirement; you must submit a personal statement, research plan and a short summary of research experience",
+        "The guide does not mention an interview or exam"
+      ],
+      "docs": [
+        "Master's and bachelor's degrees + CSCSE verification report",
+        "Master's and bachelor's transcripts (+ GPA certificate if there is none)",
+        "2 recommendation letters (associate professor or above, or a senior industry figure)",
+        "personal statement + research plan + research experience",
+        "Letter of Intent for Supervision (if the school requires it)",
+        "Language results, passport valid ≥12 months, photo"
+      ],
+      "deadlines": [
+        {"label": "CGS scholarship through the university, round 1 (2027 guide)", "date": "2026-12-15", "note": ""},
+        {"label": "CGS scholarship, final round", "date": "2027-02-15", "note": ""},
+        {"label": "Shanghai Government / SJTU scholarship", "date": "2027-03-31", "note": ""},
+        {"label": "Self-funded, entering Sep 2027", "date": "2027-05-31", "note": "The 2029 intake has not been announced; the format is expected to be similar"}
+      ],
+      "fees": "Application fee RMB 800. Tuition is not stated in the 2027 guide; Global College states PhD RMB 90,000/year; a general 2025 figure ~RMB 45,500/year is not confirmed for 2027. Students who receive an SJTU/Government scholarship get a monthly stipend + tuition waiver (not automatically a salary)",
+      "how": "Find a professor and ask for a Letter of Intent → apply online at apply.sjtu.edu.cn → pay the application fee → results announced in the system. For the scholarship choose one route only: through the university, or through the Chinese embassy/consulate; not both",
+      "src": [
+        {"title": "2027 International Graduate Admissions Guide (SJTU)", "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/271"},
+        {"title": "SJTU Global College Graduate Programs", "url": "https://gc.sjtu.edu.cn/?p=69963"}
+      ]
+    },
+    "intern": {
+      "programmes": "Non-degree: Visiting Student Program (research topic-based) — applicants are students abroad and must be nominated by an SJTU professor; Semester Exchange (must be nominated by a partner home university); SJTU Summer Research Internship (aimed at bachelor's students who have completed ≥1 year)",
+      "language": ["The official page states no language scores (the Visiting Student Clarification document was not read)"],
+      "academic": ["Must be a student at a university abroad", "The Summer Research Internship is not open to Chinese nationals"],
+      "special": ["Visiting Student: agree a topic with a professor → the professor nominates through the school coordinator → the student fills in the online application → receives an admission notice and JW202/DQ to apply for a student visa"],
+      "docs": ["Not stated on the page read (see the Visiting Student Program Clarification)"],
+      "deadlines": [
+        {"label": "Summer Research Internship 2026 (2027 not yet announced)", "date": "", "note": "A third-party page states that in 2026 it closed on 30 May; the SJTU website itself has not been read"}
+      ],
+      "fees": "The SJTU page states no Visiting Student fee; the Summer Research Internship application fee is RMB 400 per a partner university page (not an SJTU page)",
+      "how": "Contact a professor you are interested in to agree a topic, then have the professor nominate you through the school coordinator, before applying online",
+      "src": [
+        {"title": "SJTU Non-degree Programs", "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/non-degree-programs/"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Chinese Government Scholarship (CGS) Type A (Bilateral, through the Chinese embassy/consulate)",
+      "levels": ["ms", "phd"],
+      "amount": "SJTU states no figure; see the criteria at CSC",
+      "covers": "The scholarship content follows the CSC website; SJTU gives an accommodation allowance according to the scholarship level (no free dormitory)",
+      "eligibility": "The SJTU guide recommends Type A; you must contact the Chinese embassy directly; age master's ≤35, PhD ≤40",
+      "special": "Choose one route only: through the university or through the embassy, not both; you may not hold another scholarship at the same time; the SJTU page does not mention reapplying",
+      "deadline": "",
+      "deadline_note": "Embassies usually open Nov–Apr depending on the country (no fixed date on SJTU)",
+      "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/60"
+    },
+    {
+      "name": "Chinese Government Scholarship (CGS) Type B (Chinese University Program, through SJTU)",
+      "levels": ["ms", "phd"],
+      "amount": "Amount not stated on the SJTU page",
+      "covers": "Per CSC criteria; accommodation is an allowance according to the scholarship level",
+      "eligibility": "Must have a positive pre-admission notice from SJTU; fill in CSC with agency number 10248; age master's ≤35, PhD ≤40",
+      "special": "Those not nominated for a CGS are automatically considered for the Shanghai Government/SJTU Scholarship; results are announced in the system only; the scholarship has an annual review and is usually not extended",
+      "deadline": "2027-02-15",
+      "deadline_note": "Round 1 closes 15 Dec 2026, final round 15 Feb 2027 (entering Sep 2027)",
+      "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/271"
+    },
+    {
+      "name": "Shanghai Government Scholarship (SGS)",
+      "levels": ["ms", "phd"],
+      "amount": "The 2027 SJTU guide states no figure (an undated Shanghai web page cites a reference of master's 3,000 / PhD 3,500 RMB per month, not confirmed)",
+      "covers": "Depending on the scholarship level: full or partial tuition, insurance and an accommodation allowance",
+      "eligibility": "Applicants not nominated for a CGS through the university are considered automatically; age master's ≤35, PhD ≤40; no other scholarship may be held",
+      "special": "You must apply through both Study in Shanghai and Study@SJTU (per the SJTU TDLI page); there is an annual review",
+      "deadline": "2027-03-31",
+      "deadline_note": "Entering Sep 2027",
+      "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/271"
+    },
+    {
+      "name": "SJTU Scholarship / SJTU Tuition Waiver Scholarship / School Scholarships (master's) and SJTU Fellowship / Honorary Scholarship (PhD)",
+      "levels": ["ms", "phd"],
+      "amount": "Master's/PhD: monthly stipend (amount not stated on the page); Tuition Waiver: standard tuition only",
+      "covers": "Tuition (full or partial), group health insurance, part of the accommodation cost",
+      "eligibility": "Must have received admission; no other scholarship may be held; age master's ≤35, PhD ≤40",
+      "special": "Some schools have their own scholarships, check with the school; contact gs.admission@sjtu.edu.cn",
+      "deadline": "2027-03-31",
+      "deadline_note": "Entering Sep 2027",
+      "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/62"
+    },
+    {
+      "name": "KLA Scholarship (Global College / JI)",
+      "levels": ["ms", "phd"],
+      "amount": "RMB 8,000 (one-time, as the page states)",
+      "covers": "Award from KLA Corporation (Shanghai)",
+      "eligibility": "SJTU Global College master's/PhD students",
+      "special": "Open for application every spring and summer semester",
+      "deadline": "",
+      "deadline_note": "No fixed date; accepted in rounds each semester",
+      "url": "https://gc.sjtu.edu.cn/?p=74245"
+    }
+  ],
+  "unverified": [
+    "The 2027 version of 'Language Requirements for SJTU International Graduate Programs' could not be read (the PDF link on isc.sjtu.edu.cn gives 404). The IELTS 6.0/TOEFL 85 figures come from the Dec 2018 version on the Graduate School website; another Global College 2026 page states IELTS 6.0 / TOEFL 90 for bachelor's",
+    "The standard master's/PhD tuition for 2027 (2027 Catalog) and the stipend amounts of the SGS/SJTU Scholarship could not be read; the figures ~28,900 / 45,500 RMB and 3,000/3,500 come from secondary sources or old years",
+    "No official rule found on reapplying to CSC after a rejection in the previous year (the SJTU page says only that you may not apply through two routes in the same round)",
+    "No PhD publication requirement, minimum grade, postdoc information or research engineer job application channel found for SJTU",
+    "No Shanghai scholarship other than the SGS found; the Mechanical/CS school pages were not checked one by one",
+    "Details of the 2027 Summer Research Internship and the Visiting Student Clarification document were not read"
+  ]
+}

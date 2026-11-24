@@ -1,0 +1,92 @@
+{
+  "inst": "mobis",
+  "checked": "2026-11-24",
+  "levels": {
+    "job": {
+      "programmes": "Apply through careers.mobis.com under the types 신입/경력 (관리직, 연구직), 현장직, intern, scholarship student, contract; as of 2026-11-24, 3 postings are open at the 의왕연구소 (Uiwang), none for robotics/actuator/humanoid/motion planning: [품질담당] 조향현가 신차품질 (신입, seq 4215), [품질담당] AV 품질분석 (신입, failure analysis of autonomous driving/ADAS electronic parts, seq 4216), [생산개발담당] 생산기술_제어 (경력, PLC/automated production line control, seq 4218); postings are in Korean",
+      "language": [
+        "신입 postings (seq 4216, 4215): an English test result is required (TOEIC / TOEIC Speaking / OPIC / TEPS / G-TELP taken in Korea) between 2024-12-02 and 2026-12-01; graduates of foreign universities in English-speaking countries are exempt",
+        "경력 posting (seq 4218): no language test stated, but interview round 2 includes an English interview (all postings)",
+        "Guide page (read in an earlier round): PhD holders are exempt from the language test; English or Chinese is an advantage",
+        "No mention of TOPIK or a Korean-language requirement found in the postings, but the postings, process and work are all in Korean"
+      ],
+      "academic": [
+        "신입 (4215, 4216): graduating Feb 2027 or already graduated; PhD holders must apply on the 경력 track (stated in posting 4216); an engineering master's counts as 2 years of experience on the 신입 track (Guide page)",
+        "경력 생산기술_제어 (4218): 6 or more years of experience in the field (4 or more with a master's) and PLC programming experience; not robotics research",
+        "No GPA or age criteria found in the postings"
+      ],
+      "special": [
+        "All postings: no impediment to overseas travel/visa application; men must have completed or been exempted from military service (the Korean military-service wording is explicit; a Thai male applicant must interpret it himself: the posting does not say whether it applies to foreigners)",
+        "No text on nationality, international applicants or visa sponsorship found in the postings or the Guide page",
+        "Only one posting per round can be applied to, and re-applying across postings is not possible until eliminated/withdrawn, within Mobis; other Hyundai affiliates are applied to separately",
+        "Process (4216): apply 11/18-12/1 → interview/aptitude test 12/10-12/14 → round 1 interview (Dec) → round 2 (Jan 2027, includes an English interview) → medical check → start in February 2027",
+        "Robotics unit (로보틱스개발팀/로보틱스사업실): no posting open as of 2026-11-24; Mobis will produce actuators for Boston Dynamics' Atlas as announced at CES 2026, so watch for 경력/연구직 postings from this unit"
+      ],
+      "docs": [
+        "Online application only, with a transcript of every course; once submitted it cannot be edited, you must delete it and apply again"
+      ],
+      "deadlines": [
+        {
+          "label": "[품질담당] two 신입 postings (조향현가 신차품질 seq 4215 and AV 품질분석 seq 4216) close at 15:00 KST",
+          "date": "2026-12-01",
+          "note": "Not robotics work; AV 품질분석 concerns autonomous driving electronic parts"
+        },
+        {
+          "label": "[생산개발담당] 경력 생산기술_제어 (seq 4218) closes at 15:00 KST",
+          "date": "2026-12-07",
+          "note": "PLC/production line control systems, not robotics"
+        }
+      ],
+      "fees": "",
+      "how": "The realistic route is to wait for postings after finishing the master's (Aug 2029): with a master's look at the 신입 or 경력 track as the posting states, but with a PhD you must apply on the 경력 track; prepare a Korean English-test score (if a 신입 posting asks for it) and Korean, since the postings/process are in Korean; check the military-service rule with HR before applying. Follow careers.mobis.com/jobs (linked from Instagram @hyundaimobis_recruit)",
+      "src": [
+        {
+          "title": "Hyundai Mobis careers - Jobs (list of 3 postings)",
+          "url": "https://careers.mobis.com/jobs"
+        },
+        {
+          "title": "Posting AV 품질분석 신입 (seq 4216)",
+          "url": "https://careers.mobis.com/jobs-view?seq=4216"
+        },
+        {
+          "title": "Posting 생산기술_제어 경력 (seq 4218)",
+          "url": "https://careers.mobis.com/jobs-view?seq=4218"
+        },
+        {
+          "title": "Posting 조향현가 신차품질 신입 (seq 4215)",
+          "url": "https://careers.mobis.com/jobs-view?seq=4215"
+        },
+        {
+          "title": "Hyundai Mobis careers - Guide",
+          "url": "https://careers.mobis.com/guide"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "The Guide page lists 인턴 and 연구장학생 as recruitment types but gives no details",
+      "language": [],
+      "academic": [],
+      "special": [
+        "No open intern posting found and no details on the official pages that could be read"
+      ],
+      "docs": [],
+      "deadlines": [],
+      "fees": "",
+      "how": "Check each posting at careers.mobis.com when a 인턴 or 연구장학생 round opens",
+      "src": [
+        {
+          "title": "Hyundai Mobis careers - Guide",
+          "url": "https://careers.mobis.com/guide"
+        }
+      ]
+    }
+  },
+  "scholarships": [],
+  "unverified": [
+    "No open job/intern posting in robotics, actuators, humanoids or motion planning found as of 2026-11-24 (the /jobs page lists 3 postings); the 'closed postings' switch was not turned on",
+    "No text found on international applicants (외국인), visa sponsorship or TOPIK",
+    "The 연구장학생 and 인턴 pages have no details on the Guide page",
+    "The wording 'completed or exempted from military service' does not say whether it applies to male foreign applicants",
+    "The Guide page information comes from an earlier read (not reopened this round)"
+  ]
+}

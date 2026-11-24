@@ -1,0 +1,81 @@
+{
+  "inst": "bostondynamics",
+  "checked": "2026-11-24",
+  "levels": {
+    "job": {
+      "programmes": "Apply directly at bostondynamics.com/careers (Workday); mostly in Waltham MA (some positions in Billerica MA, Savannah, Indiana remote); working language is English; relevant areas: Atlas behavior learning/VLA, Spot ML/RL, controls reliability, perception/SLAM, embedded safety",
+      "language": [
+        "English is the working language (postings are in English); no IELTS/TOEFL score requirement found in the postings read"
+      ],
+      "academic": [
+        "Staff Research Roboticist (R3379): MS or PhD in CS/ML/Robotics",
+        "Atlas Controls Reliability (R3241): bachelor's in robotics/ME/EE/CS and 1 or more years of experience",
+        "Global Tech Talent Recruitment 2026: bachelor's/master's/PhD in STEM or about to graduate, able to start by Aug 2027 at the latest (round closed)"
+      ],
+      "special": [
+        "US work authorization: the careers page and postings read have no text on visa sponsorship; the Global Tech Talent page says North American applicants must have work authorization for full-time jobs, so ask the recruiter whether they sponsor Thai citizens (no official information found)",
+        "Staff/Senior Staff levels require experience deploying ML/RL or control systems on real robots; legged sim-to-real work matters; the official page sets no publication requirement",
+        "Must work onsite in Waltham per the Controls Reliability posting",
+        "Korean is not a requirement in the postings read"
+      ],
+      "docs": [
+        "Submit a resume via Workday (no additional document list found); the careers page has a Talent Hub for uploading a resume to be considered in the future"
+      ],
+      "deadlines": [
+        {
+          "label": "Hyundai Motor Group Global Tech Talent Recruitment 2026 (Boston Dynamics positions in Waltham) closes 23:59 PDT",
+          "date": "2026-06-05",
+          "note": "Closed; Tech Talent Forum 17-18 Sep 2026 in San Jose; unknown whether there is a 2027 round"
+        }
+      ],
+      "fees": "Posted base salary ranges: Staff Research Roboticist $180,000-220,000; Atlas Controls Reliability Senior Data Engineer $100,000-140,000 per year",
+      "how": "Apply directly at Boston Dynamics' Workday after the master's (Aug 2029) or after a PhD/internship; the pages read show no route of applying at Hyundai to end up at Boston Dynamics, because Boston Dynamics hires itself; the Hyundai Motor Group Global Tech Talent campaign is another channel that includes Boston Dynamics positions. Prepare legged RL sim-to-real work (papers/videos/code) and check work authorization in advance",
+      "src": [
+        {
+          "title": "Boston Dynamics careers",
+          "url": "https://bostondynamics.com/careers/"
+        },
+        {
+          "title": "Boston Dynamics Workday job board (JSON API of the careers page: 86 open positions as of 2026-11-24)",
+          "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
+        },
+        {
+          "title": "Hyundai Motor Group Global Tech Talent Recruitment 2026",
+          "url": "https://hyundaimotorgroup-talent.com/recruitment/"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Paid internship of 10-12 weeks or 6-month co-op for full-time bachelor's/master's/PhD students in technical and non-technical areas; the application season starts in the new year; examples open on 2026-11-24: Atlas VLA Research Intern (R3317), Advanced Manufacturing Engineering Co-Op, Manufacturing Test Engineer Co-Op, Electrical Engineer Co-Op",
+      "language": [],
+      "academic": [
+        "Atlas VLA Research Intern: currently studying for a PhD (preferred) or an intensive research-track master's in CS/Robotics/ML; must have expertise in training and deploying imitation learning (VLA/WAM)"
+      ],
+      "special": [
+        "No text about visa/work authorization for internships found; the Atlas VLA position is manipulation/foundation model research, not legged locomotion"
+      ],
+      "docs": [
+        "Resume via Workday"
+      ],
+      "deadlines": [],
+      "fees": "Pay of $30-70 per hour (R3317)",
+      "how": "Apply via Workday when the early-year round opens; as a full-time master's student at Kookmin you fit the full-time student definition on the careers page, but check the US visa question with the recruiter",
+      "src": [
+        {
+          "title": "Boston Dynamics careers",
+          "url": "https://bostondynamics.com/careers/"
+        },
+        {
+          "title": "Boston Dynamics Workday job board (JSON API of the careers page: 86 open positions as of 2026-11-24)",
+          "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
+        }
+      ]
+    }
+  },
+  "scholarships": [],
+  "unverified": [
+    "Details of R2550, R3020, R3359 and all the co-ops were not read: Workday rate-limits requests (HTTP 429)",
+    "No text on visa sponsorship / work authorization found on the careers page and postings read",
+    "No office in Korea or Europe found on the official pages"
+  ]
+}

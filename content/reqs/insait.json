@@ -1,0 +1,112 @@
+{
+  "inst": "insait",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "PhD at INSAIT (ปริญญาออกโดย INSAIT ที่ Sofia University 'St. Kliment Ohridski'): Computer Vision & Robotics (VLA, manipulation, sim-to-real, embodied perception), AI/ML; ภาษาอังกฤษ",
+      "language": [
+        "ภาษาอังกฤษเป็นภาษาทำงาน; ต้องสื่อสารได้ดี",
+        "ผลสอบ TOEFL/Cambridge/IELTS 'มีประโยชน์ถ้ามี' แต่ไม่ระบุคะแนนขั้นต่ำและไม่บังคับ"
+      ],
+      "academic": [
+        "ปริญญาตรีหรือโทภายในวันเริ่ม (ผู้กำลังจบสมัครได้) สาขา CS, data science, คณิตศาสตร์, ฟิสิกส์, สถิติ หรือ electrical engineering",
+        "ผู้มีเพียงปริญญาตรีต้องเรียนปริญญาโทให้จบใน 2 ปีแรก (ได้รับทุนเต็ม)",
+        "ต้องมีพื้นฐาน CS/คณิตศาสตร์ที่แข็งแรง; ไม่ระบุ GPA ขั้นต่ำ GRE หรืออายุสูงสุด"
+      ],
+      "special": [
+        "ไม่ต้องมีอาจารย์ตอบรับก่อนสมัคร: ผู้ผ่านคัดเลือกจะมีสัมภาษณ์เทคนิคกับ faculty ที่สนใจ; อนุญาตให้มี external adviser (ตัวอย่าง ETH Zurich ซึ่งไปเยี่ยมสถานที่ทำงาน adviser ราว 3 เดือนต่อปี INSAIT รับผิดชอบค่าใช้จ่าย)",
+        "ผลงานตีพิมพ์: หน้าระบุว่า 'โดยทั่วไป' วิทยานิพนธ์ควรอิงผลงานอย่างน้อย 3 ชิ้นใน venue วิชาการชั้นนำ และต้องเป็นงานต่อเนื่องชิ้นเดียว (ไม่ใช่รวมเล่มบทความ)",
+        "ต้องทำงานวิจัยเต็มเวลา ห้ามมีงานอื่น"
+      ],
+      "docs": [
+        "CV, ใบปริญญา, ทรานสคริปต์ทางการที่ระบุทุกรายวิชา ชั่วโมง และเกรด",
+        "จดหมายแรงจูงใจ ≤2 หน้า A4; จดหมายแนะนำ 2 ฉบับ (ไม่บังคับ)",
+        "เอกสารต้องเป็นภาษาอังกฤษหรือมีคำแปล; ก่อนออกสัญญาต้องทำ legalization"
+      ],
+      "deadlines": [
+        { "label": "รับสมัครแบบ rolling ตลอดปี", "date": "", "note": "ไม่มีวันปิดรับ; แจ้งผลภายใน 2 เดือน" }
+      ],
+      "fees": "ทุนเต็ม €39,684 ต่อปี (gross) นานสูงสุด 5 ปี (ช่วงแรกสูงสุด 2 ปี + ช่วงหลังสูงสุด 3 ปี); ไม่ระบุค่าสมัคร",
+      "how": "สมัครผ่านแพลตฟอร์มออนไลน์ของ INSAIT ('Apply on INSAIT') แล้วรอการแจ้งผลภายใน 2 เดือน ผู้ผ่านเกณฑ์จะได้สัมภาษณ์เทคนิคกับ faculty ที่สนใจ",
+      "src": [
+        { "title": "PhD at INSAIT", "url": "https://insait.ai/phd/" },
+        { "title": "PhD - Computer Vision (INSAIT Vision group)", "url": "https://vision.insait.ai/openings/phd-computer-vision/" }
+      ]
+    },
+    "intern": {
+      "programmes": "SURF (Summer Undergraduate Research Fellowship) ที่ Sofia ภาษาอังกฤษ",
+      "language": ["ไม่ระบุคะแนนภาษา"],
+      "academic": [
+        "เฉพาะนักศึกษาปริญญาตรี (STEM) GPA ≥ 3.5/4.0 หรือเทียบเท่า; ผู้ที่จบปริญญาตรีในปีสมัครมีสิทธิ์ นักศึกษาปี 1 สมัครได้",
+        "หน้า SURF ระบุ 'Bachelor's students only' จึงนักศึกษาปริญญาโท (เช่น Beam ใน 2027) ไม่มีสิทธิ์"
+      ],
+      "special": [
+        "ไม่ต้องมีอาจารย์ตอบรับก่อน; มี mentor ร่วมวางแผนโครงการ",
+        "ต้องทำงาน in-person ที่ Sofia 8–12 สัปดาห์ (ห้ามรีโมต) และส่ง final report ในรูปแบบ conference paper (มักส่งเข้าที่ประชุม) พร้อมนำเสนอ"
+      ],
+      "docs": ["CV (PDF), ทรานสคริปต์ไม่เป็นทางการ (PDF), จดหมายแรงจูงใจ 1 หน้า (PDF)"],
+      "deadlines": [
+        { "label": "SURF 2026 (รอบล่าสุดที่เผยแพร่; ปิดแล้ว)", "date": "2026-03-08", "note": "23:59 EET; โปรแกรมช่วง ~1 มิ.ย.–31 ส.ค. 2026" }
+      ],
+      "fees": "เบี้ยเลี้ยง €1,500 ต่อเดือน + INSAIT จ่ายที่พักและค่าเดินทาง ช่วยวีซ่า",
+      "how": "ส่งเอกสาร 3 ไฟล์ผ่านฟอร์มสมัคร SURF ภายในกำหนดช่วงต้น มี.ค. ของปีนั้น (ต้องเป็นนักศึกษาปริญญาตรี)",
+      "src": [
+        { "title": "SURF - INSAIT", "url": "https://insait.ai/surf/" },
+        { "title": "INSAIT Opens Applications for SURF 2026", "url": "https://insait.ai/insait-opens-applications-for-surf-2026-summer-research-internship-program/" }
+      ]
+    },
+    "postdoc": {
+      "programmes": "Postdoctoral positions at INSAIT (AI, ML, vision, robotics; ภาษาอังกฤษ)",
+      "language": ["ไม่ระบุ"],
+      "academic": [
+        "PhD ใน CS, data science, คณิตศาสตร์, ฟิสิกส์, สถิติ หรือ electrical engineering (ผู้กำลังจบสมัครได้แต่ต้องมีวุฒิก่อนเริ่ม)"
+      ],
+      "special": [
+        "ต้องส่ง research statement และจดหมายแนะนำอย่างน้อย 2 ฉบับ",
+        "ไม่ต้องมีอาจารย์ตอบรับก่อนสมัคร (หน้าไม่ระบุ)",
+        "หน้าไม่ได้ระบุเรื่องผลงานตีพิมพ์ (ลิงก์ไปหน้า publications)"
+      ],
+      "docs": ["ผลสนใจใน CS/AI, research statement, CV, ปริญญาตรี/โท/เอก, จดหมายแนะนำ ≥2 ฉบับ (PDF ภาษาอังกฤษ)"],
+      "deadlines": [
+        { "label": "rolling ตลอดปี", "date": "", "note": "ตอบกลับภายใน 2 เดือน" }
+      ],
+      "fees": "หน้าไม่ระบุเงินเดือน",
+      "how": "สมัครผ่านลิงก์ Recruitee ของหน้า post-doc ตลอดปี พร้อมเอกสารทั้งหมด",
+      "src": [
+        { "title": "Post-doc at INSAIT", "url": "https://insait.ai/post-doc-at-insait/" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "INSAIT PhD Fellowship",
+      "levels": ["phd"],
+      "amount": "€39,684 ต่อปี (gross)",
+      "covers": "สูงสุด 5 ปี รวมหากมี adviser ภายนอก INSAIT จ่ายค่าใช้จ่ายเยี่ยม adviser (เช่น ETH Zurich ราว 3 เดือนต่อปี)",
+      "eligibility": "ปริญญาตรีหรือโทใน CS, data science, math, physics, statistics หรือ EE; ผู้มีปริญญาตรีเพียงอย่างเดียวต้องเรียนโทใน 2 ปีแรก (ได้ทุนเต็มเช่นกัน)",
+      "special": "ต้องทำวิจัยเต็มเวลา ห้ามมีงานอื่น; โดยทั่วไป thesis ควรอิงผลงาน ≥3 ชิ้นใน venue ชั้นนำ",
+      "deadline": "",
+      "deadline_note": "rolling ไม่มีวันปิดรับ",
+      "url": "https://insait.ai/phd/"
+    },
+    {
+      "name": "SURF (INSAIT Summer Undergraduate Research Fellowship)",
+      "levels": ["intern"],
+      "amount": "€1,500 ต่อเดือน",
+      "covers": "8–12 สัปดาห์ที่ Sofia พร้อมที่พัก ค่าเดินทาง และช่วยวีซ่า",
+      "eligibility": "นักศึกษาปริญญาตรี STEM GPA ≥3.5/4.0 (ไม่รับ ป.โท)",
+      "special": "ต้อง in-person; ส่ง final report ในรูปแบบ conference paper",
+      "deadline": "2026-03-08",
+      "deadline_note": "รอบ 2026 ที่ปิดแล้ว; รอบ 2027 ยังไม่ประกาศ",
+      "url": "https://insait.ai/surf/"
+    }
+  ],
+  "unverified": [
+    "ปริญญาโท: ไม่พบหน้า INSAIT/ Sofia University ที่อธิบายหลักสูตร ป.โท หรือการรับเข้า (ผลค้นหาแสดงเพียงว่าสมาชิกทีมหุ่นยนต์บางคนจบ M.Sc. AI จาก Sofia University)",
+    "INSAIT Graduate Research Fellows: หน้าหลักและหน้า PhD/SURF ไม่กล่าวถึงโปรแกรมนี้ จึงไม่ใส่",
+    "การฝึกวิจัยสำหรับนักศึกษา ป.โท จากมหาวิทยาลัยอื่น: ไม่พบ (SURF รับเฉพาะ ป.ตรี; ปี 2022 เปิดตัวรับ ป.ตรี/โท ตามผลค้นหาแต่ไม่ได้เปิดอ่านหน้า)",
+    "เงินเดือน postdoc และค่าสมัคร: หน้า post-doc ไม่ระบุ",
+    "งาน research engineer / ตำแหน่งเจ้าหน้าที่: หน้า /careers ตอบ 404; มีข่าวรับ Robotics Research Engineer แต่ไม่มีหน้าสมัครทางการที่อ่านได้ จึงไม่ใส่ระดับ job",
+    "ขีดจำกัดอัตราของเว็บ (HTTP 429): ไม่พบปัญหาตอนอ่านหน้าเมื่อเว้นช่วงคำขอ"
+  ]
+}

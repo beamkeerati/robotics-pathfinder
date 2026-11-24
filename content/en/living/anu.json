@@ -1,0 +1,83 @@
+{
+ "inst": "anu",
+ "city": "Canberra",
+ "currency": "AUD",
+ "monthly": {
+  "rent": {
+   "low": 1352,
+   "high": 2916,
+   "note": "ANU: shared room 312/week (low) to living alone 673/week (high) ×13/3"
+  },
+  "food": {
+   "low": 633,
+   "high": 884,
+   "note": "Groceries 146–204/week"
+  },
+  "transport": {
+   "low": 22,
+   "high": 130,
+   "note": "5–30/week"
+  },
+  "insurance": {
+   "low": 70,
+   "high": 70,
+   "note": "OSHC single student, 12 months, AUD 838 ÷ 12 = 70 (Allianz, from 1 Jul 2026 per the ANU page). Count only if the scholarship does not pay it."
+  },
+  "phone": {
+   "low": 78,
+   "high": 113,
+   "note": "Phone + internet 18–26/week"
+  },
+  "other": {
+   "low": 223,
+   "high": 441,
+   "note": "Utilities 22–71/week + textbooks 1,531–1,595/year ÷12; excludes clothing (214–1,000 per 6 months) and recreation"
+  }
+ },
+ "official_total": "ANU estimates AUD 33,000–39,000/year for a single person in Canberra (≈634–750/week ≈2,750–3,250/month); average spending per the page is 503–1,044/week; academic year (Feb–Nov 2026) 24,000–28,500; Home Affairs minimum for the visa is 29,710/year",
+ "official": true,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "RTP scholarship at UTS: UTS's official page states a living allowance of AUD 40,500/year and that it is tax-free; not every university uses the same figure, and no government page confirming the tax rule directly was loaded. Salary tax is not estimated (salary_deduction_pct = null)"
+ },
+ "one_off": [
+  {
+   "label": "Settling-in cost (room deposit + 2 weeks' rent in advance + utilities + household items), ANU estimate, lowest",
+   "amount": 2496,
+   "currency": "AUD"
+  },
+  {
+   "label": "Settling-in cost, ANU estimate, highest",
+   "amount": 5854,
+   "currency": "AUD"
+  }
+ ],
+ "src": [
+  {
+   "title": "ANU: Estimated cost of living in Canberra",
+   "url": "https://www.anu.edu.au/students/program-administration/fees-payments/cost-of-living"
+  },
+  {
+   "title": "ANU: Overseas Student Health Cover - cost (Allianz, from 1 July 2026)",
+   "url": "https://www.anu.edu.au/students/program-administration/fees-payments/overseas-student-health-cover-duration-costs"
+  },
+  {
+   "title": "UTS: Australian Government Research Training Program Stipend (AUD 40,500 tax-free)",
+   "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/australian-government-research-training-program-stipend"
+  },
+  {
+   "title": "Home Affairs: Student visa (subclass 500) - 12-month living cost AUD 29,710 (read via search-result summary; the page itself could not be loaded, HTTP 403)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+  }
+ ],
+ "unverified": [
+  "The student visa fee rises from AUD 2,000 to 2,500 from 1 Jul 2026 per a Study Australia search-result summary (the page itself could not be loaded, 404), so it is not included in one_off",
+  "Home Affairs' AUD 29,710 is the 'minimum amount that must be shown for the visa', not an actual budget, and was read via a search-result summary",
+  "OSHC: not known whether this university's scholarship pays for it",
+  "Rent and other items are the university's estimated ranges (not guaranteed)",
+  "Clothing/haircuts/doctor are not included in other",
+  "ANU: the ANU's own RTP scholarship page was not loaded; UTS's 40,500 tax-free is used only as an example"
+ ],
+ "checked": "2026-11-24"
+}

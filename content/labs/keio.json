@@ -1,0 +1,207 @@
+{
+  "inst": "keio",
+  "directory": {
+    "title": "Keio Graduate School of Science and Technology — PhD programme page (points applicants to the Staff Profile directory); labs below found through Keio faculty/lab pages",
+    "url": "https://www.keio.ac.jp/en/st/admissions-en/phd_program"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "murata",
+      "name": "Murata Lab (Cognitive Robotics / Robot Learning)",
+      "pi": "Shingo Murata",
+      "dept": "Department of Electronics and Electrical Engineering, Faculty of Science and Technology",
+      "url": "https://murata-lab.jp/?lang=en",
+      "fields": [
+        "humanoid",
+        "manipulation",
+        "hri",
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "cognitive robotics, robot learning และ computational psychiatry บนกรอบ predictive processing / free-energy principle; สร้างแบบจำลองเชิงคำนวณแล้วทดสอบบนหุ่นยนต์จริง; แล็บมี mobile manipulator, manipulator, humanoid และ mobile robot (ชื่อไฟล์ภาพบนหน้าชี้ว่าเป็น Stretch3, FR3, Rakuda-2, TurtleBot3 — เป็นข้อสังเกตจากชื่อไฟล์)",
+      "members": "PI 1 · PhD 3 (D4 1, D1 2) · MS 8 (M2 5, M1 3) · ป.ตรี B4 5 · รวม 17 คน (นับจากหน้า People เมื่อ 2026-11-24)",
+      "members_n": 17,
+      "intl": "เว็บเป็นภาษาอังกฤษและญี่ปุ่น; รับนักศึกษาในโปรแกรม Double Degree กับพันธมิตรยุโรป และ alumni หลายคนมาจาก JEMARO / Double Degree / แลกเปลี่ยนระยะสั้น; ภาษาในแล็บไม่ระบุ",
+      "alumni": "25 คน (ก.ย. 2022-ก.ย. 2026) แต่หน้าไม่ระบุนายจ้างหรือสถาบันที่ไปต่อ",
+      "join": "หน้าแล็บระบุรับ ป.ตรี ปริญญาโท-เอก และ postdoc; นักศึกษาปริญญาโท/เอกมาจาก Curriculum of Electronics and Electrical Engineering และ Double Degree; postdoc ต้องถือทุน JSPS PD หรือ JSPS Postdoctoral Fellowships for Overseas Researchers; ติดต่อ recruit@murata-lab.jp; การสมัคร IGP ต้องได้รับอนุญาตจากอาจารย์ก่อน",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Paper accepted to SII 2027 (announced 2026-10-31 on the lab page; title not read)"
+      ],
+      "src": [
+        {
+          "title": "Murata Lab home",
+          "url": "https://murata-lab.jp/?lang=en"
+        },
+        {
+          "title": "Murata Lab people and alumni",
+          "url": "https://murata-lab.jp/people/?lang=en"
+        },
+        {
+          "title": "Keio faculty profile — Shingo Murata",
+          "url": "https://www.keio.ac.jp/en/faculty/k_100015324/"
+        }
+      ],
+      "unverified": [
+        "รายชื่อ publication ล่าสุด (หน้ามีเพียงข่าวเปเปอร์ที่รับ 1 เรื่อง)",
+        "ปลายทางของ alumni",
+        "ว่าแล็บทำ locomotion ของหุ่นยนต์ขาหรือไม่ (หน้าไม่ได้ระบุ)"
+      ]
+    },
+    {
+      "id": "nozaki",
+      "name": "Nozaki Lab — Real-Haptics / Motion Control (Center for Embodied Intelligence and Robotics)",
+      "pi": "Takahiro Nozaki",
+      "dept": "Department of System Design Engineering, Faculty of Science and Technology",
+      "url": "https://www.keio.ac.jp/en/org/kgri/research-centers/2026/A26-27/",
+      "fields": [
+        "control",
+        "manipulation",
+        "other"
+      ],
+      "fit": "low",
+      "focus": "Real-Haptics (หุ่นยนต์รับรู้แรงสัมผัสโดยไม่ใช้เซนเซอร์สัมผัสแบบเดิม สืบจาก Prof. Kouhei Ohnishi), motion control ของมอเตอร์ข้อต่อ, power electronics และแขนกลสองแขน 'General Purpose Arm (GPA)'; ศูนย์ Center for Embodied Intelligence and Robotics (KGRI, ก.ค. 2026-มี.ค. 2031) มี Nozaki, Prof. Toshiyuki Murakami (Motion Control) และ Prof. Komei Sugiura (AI) เป็น PI",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบหน้ารับนักศึกษาของแล็บ; ใช้ขั้นตอน IGP (ติดต่ออาจารย์ก่อนสมัคร) โดยดูข้อมูลติดต่อใน Staff Profile ของ Keio",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "General Purpose Arm (GPA) dual-arm robot with Real-Haptics (2017 Keio press release, via the Keio interview page)"
+      ],
+      "src": [
+        {
+          "title": "Center for Embodied Intelligence and Robotics (KGRI 2026)",
+          "url": "https://www.keio.ac.jp/en/org/kgri/research-centers/2026/A26-27/"
+        },
+        {
+          "title": "Keio interview — Takahiro Nozaki",
+          "url": "https://www.keio.ac.jp/en/st/research/kyurizukai/28_nozaki-1"
+        }
+      ],
+      "unverified": [
+        "เว็บไซต์ของแล็บ สมาชิก และ alumni",
+        "งานที่เกี่ยวกับ locomotion ขา (ไม่พบในหน้าที่อ่าน)",
+        "ตำแหน่ง Assistant/Associate Professor (สองหน้าให้ต่างกัน)"
+      ]
+    },
+    {
+      "id": "ishigami",
+      "name": "Ishigami Lab — Space Robotics Group (SRG)",
+      "pi": "Genya Ishigami",
+      "dept": "Department of Mechanical Engineering, Faculty of Science and Technology",
+      "url": "https://www.srg.mech.keio.ac.jp/en/",
+      "fields": [
+        "field",
+        "planning",
+        "perception"
+      ],
+      "fit": "low",
+      "focus": "วิจัยระบบ mobility ของ planetary exploration rover และ field robot: terramechanics, autonomous mobility, robot dynamics, machine learning; หุ่นยนต์ล้อ 'Cuatro' และ 'Ashtava' (พลังงานแสงอาทิตย์); ไม่ใช่หุ่นยนต์ขา",
+      "members": "ศาสตราจารย์ 1 · researcher 2 · PhD 3 · MS 13 · ป.ตรี B4 8 · รวม 27 คน (FY2026, นับจากหน้า Member เมื่อ 2026-11-24)",
+      "members_n": 27,
+      "intl": "เว็บเป็นภาษาอังกฤษ; มีสมาชิกชื่อต่างชาติ (เช่น Buche, Galeti, Godefroy, Groux) เป็นข้อสังเกตจากชื่อ ไม่ใช่ข้อมูลที่เว็บระบุ",
+      "alumni": "97 รายการ (ประมาณ 94 คน; ป.โท 82 · ป.เอก 4 · ป.ตรี 5 · intern 5 · Project Asst. Prof. 1; ปี 2015-2026) แต่หน้าไม่ระบุปลายทาง",
+      "join": "หน้าแรกของแล็บไม่มีข้อมูลการรับสมัคร; ใช้ขั้นตอน IGP (ติดต่ออาจารย์ก่อน)",
+      "levels": [
+        "intern",
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "Lunar/planetary rover demonstrations at JAXA/ISAS open houses (lab news)",
+        "Presentations at ISTS and ICRA (lab news)"
+      ],
+      "src": [
+        {
+          "title": "SRG home",
+          "url": "https://www.srg.mech.keio.ac.jp/en/"
+        },
+        {
+          "title": "SRG members and alumni",
+          "url": "https://www.srg.mech.keio.ac.jp/en/member/"
+        }
+      ],
+      "unverified": [
+        "ผลงานตีพิมพ์ล่าสุดที่อ่านจากหน้า Publications",
+        "ปลายทางของ alumni"
+      ]
+    },
+    {
+      "id": "sola",
+      "name": "SoLa (Soft Lab), Tung Laboratory",
+      "pi": "Tung D. Ta",
+      "dept": "Keio University SFC (Shonan Fujisawa Campus)",
+      "url": "https://slg.sfc.keio.ac.jp/",
+      "fields": [
+        "soft",
+        "manipulation",
+        "other"
+      ],
+      "fit": "low",
+      "focus": "digital fabrication, soft robotics และ learning-based robotics (data-driven/foundation-model, vision-language-action) รวมถึง fabrication-aware mechanisms สำหรับ locomotion/manipulation; โครงการล่าสุดเช่น PhysRes-MPC, Probe-to-Grasp, MobiDock, GraspMAS",
+      "members": "คณาจารย์/ผู้วิจัย 2 · MS 1 · ป.ตรี 7 · รวม 10 คน (นับจากหน้า Members เมื่อ 2026-11-24)",
+      "members_n": 10,
+      "intl": "เว็บเป็นภาษาอังกฤษ; สมาชิกหลายคนเป็นนักศึกษาต่างชาติ/แลกเปลี่ยน (เช่น visiting B2) ตามรายชื่อ",
+      "alumni": "1 คน (intern, UTokyo)",
+      "join": "หน้าที่อ่านไม่มีข้อมูลการรับสมัคร; แล็บอยู่ที่ SFC ซึ่งเป็นกลุ่มบัณฑิตวิทยาลัยต่างจาก Graduate School of Science and Technology (ไม่ได้ตรวจเส้นทางสมัครของ SFC)",
+      "levels": [
+        "intern",
+        "ms"
+      ],
+      "recent": [
+        "PhysRes-MPC (listed project)",
+        "Probe-to-Grasp (listed project)",
+        "MobiDock (listed project)"
+      ],
+      "src": [
+        {
+          "title": "SoLa home",
+          "url": "https://slg.sfc.keio.ac.jp/"
+        },
+        {
+          "title": "SoLa members",
+          "url": "https://slg.sfc.keio.ac.jp/members"
+        }
+      ],
+      "unverified": [
+        "เส้นทางสมัครเข้าแล็บที่ SFC สำหรับนักศึกษาต่างชาติ",
+        "venue/ปีของโครงการล่าสุด"
+      ]
+    }
+  ],
+  "funding": [
+    "Keio 'Design the Future' Award: ค่าเล่าเรียนและค่าธรรมเนียมเต็มจำนวน + 200,000 เยน/เดือน + เงินก้อนย้ายถิ่น 150,000 เยน; ป.โท สูงสุด 2 ปี ป.เอก 3 ปี; รอบ AY2027 ปิดที่ Science and Technology 2026-10-16",
+    "Keio Graduate School Scholarship 500,000 เยน/ปี (ประมาณ 60 คน) และ Yamaoka Kenichi Memorial Scholarship 500,000 เยน/ปี สำหรับนักศึกษาต่างชาติสัญชาติเอเชียที่เรียนด้วยทุนตนเอง (ประมาณ 40 คนรวม ป.ตรี) — หลังเข้าเรียน",
+    "MEXT Embassy Recommendation (Keio รับผู้ได้ทุนนี้); MEXT University Recommendation ของ Keio ไม่รับสมัครใหม่ตั้งแต่ AY2027",
+    "ADB-JSP (เฉพาะ ป.โท ผ่าน IGP; ต้องกลับประเทศหลังจบ)"
+  ],
+  "funding_src": [
+    {
+      "title": "Keio — graduate scholarships",
+      "url": "https://www.keio.ac.jp/en/admissions/scholarship/grad/"
+    },
+    {
+      "title": "Keio — Science and Technology scholarships (pre-admission)",
+      "url": "https://www.keio.ac.jp/en/st/admissions-en/scholarships"
+    },
+    {
+      "title": "Keio 'Design the Future' Award",
+      "url": "https://www.ic.keio.ac.jp/en/life/scholarship/dfaward.html"
+    },
+    {
+      "title": "Keio — ADB-JSP",
+      "url": "https://www.keio.ac.jp/en/st/admissions-en/scholarships/adb/"
+    }
+  ],
+  "notes": "ไม่พบแล็บที่ legged locomotion/RL เป็นสายหลักที่ Keio ในหน้าที่อ่าน — แล็บที่ใกล้ที่สุดคือ Murata Lab (robot learning, humanoid/mobile manipulator) ส่วนอื่นเป็น haptics/motion control, field robotics และ soft robotics; IGP กำหนดให้ติดต่ออาจารย์และได้รับอนุญาตก่อนสมัคร และให้แนบอีเมลโต้ตอบในใบสมัคร"
+}

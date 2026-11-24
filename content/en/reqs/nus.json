@@ -1,0 +1,271 @@
+{
+  "inst": "nus",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "MSc in Robotics (ME, College of Design and Engineering, coursework, taught in English, up to 2 years full-time); Graduate Certificate in Robotics Science and Engineering / Robot Design; MSc in Electrical Engineering, MSc in Computer Engineering (ECE, coursework); MSc in Mechanical Engineering; MSc (research) / MEng with NUS Research Scholarship funding",
+      "language": [
+        "Applicants whose bachelor's was not taught in English need TOEFL iBT 85 or above, or IELTS Academic 6.0 or above (MSc Robotics criterion from search results of the CDE page)",
+        "Graduates of English-taught universities may be asked to take a test at the head of department's discretion",
+        "Scores are valid for 2 years (TOEFL/IELTS); printouts/screenshots are not accepted"
+      ],
+      "academic": [
+        "A bachelor's in Engineering, Physics, Mathematics or Computer Science with Second Class Honours (NUS) or equivalent as a minimum, which does not guarantee admission",
+        "Must earn 40 Units and a GPA >= 3.00 within the candidature period (up to 2 years full-time)"
+      ],
+      "special": [
+        "MSc Robotics, MSc EE and MSc CE are self-funded programmes with no MOE subsidy for international students; the 40% discount applies only to NUS alumni",
+        "No scholarship found for CDE's MSc coursework; one department states there is no funding for MSc by research",
+        "The official page sets no publication requirement and no professor's commitment is needed before applying (coursework)"
+      ],
+      "docs": [
+        "Transcript with an explanation of the grading system, and a copy of the degree certificate",
+        "Passport copy",
+        "TOEFL/IELTS result (submit a copy and bring the original at registration)",
+        "Application fee S$100 (not including GST) for MSc Robotics per search results"
+      ],
+      "deadlines": [
+        {"label": "MSc Robotics AY2027/28 round", "date": "", "note": "No confirmable closing date found; the page points to the CDE Application Period; check me_pg@nus.edu.sg"}
+      ],
+      "fees": "MSc Robotics (full-time, international students) AY2026/27: S$59,950 including 9% GST (the search result of the CDE page shows another table at S$61,700; not confirmed which applies to the 2027 round); acceptance fee S$5,450; application fee S$100. MSc EE/CE (ECE) AY2026/27: S$53,100 (official ECE table as of 1 Oct 2025). Not including the Miscellaneous Student Fee",
+      "how": "See the ME/ECE programme page -> apply online through NUS's graduate application system (GDA3/the same portal as CDE) -> pay the application fee -> pay the acceptance fee once accepted. For research degrees use CDE's procedure (see the PhD level)",
+      "src": [
+        {"title": "NUS MSc in Robotics (search result; the page does not deliver content to the reading tool)", "url": "https://cde.nus.edu.sg/me/graduate/msc-robotics/"},
+        {"title": "NUS ECE MSc coursework fees (PDF that could be read)", "url": "https://cde.nus.edu.sg/ece/wp-content/uploads/sites/3/2025/10/ECE_MScFees_appendix.pdf"},
+        {"title": "CDE graduate coursework tuition fees", "url": "https://cde.nus.edu.sg/graduate/graduate-programmes-by-coursework/tuition-fees"}
+      ]
+    },
+    "phd": {
+      "programmes": "PhD/EngD/Master by research in the College of Design and Engineering (Mechanical Eng, ECE, BME, ISEM, etc.); PhD in Computer Science (School of Computing); Integrative Sciences and Engineering Programme (ISEP, 4-year multidisciplinary PhD); NUS Graduate School programmes. Teaching and research are in English, with 2 intakes per year (Aug / Jan)",
+      "language": [
+        "Graduates of universities not taught in English must submit at least 1 score: TOEFL iBT 85 or IELTS Academic 6.0 (CDE's minimum criterion)",
+        "ISEP: indicative IELTS >= 6 or TOEFL iBT >= 90 (from search results)",
+        "Graduates of English-taught universities without a score may be asked to take a test or interview",
+        "Scores are valid for 2 years; GRE for 5 years"
+      ],
+      "academic": [
+        "A good GPA in a bachelor's or master's in a relevant field (CDE states no minimum figure); ISEP states a reference of CAP >= 4.00/5 (>= 80%) or GPA >= 3.2/4 (search results)",
+        "GRE is not mandatory, but the CDE page gives a reference of 320 (V+Q) and AW 3.5; ISEP 'strongly encouraged'",
+        "The official page does not state a maximum age"
+      ],
+      "special": [
+        "CDE: GPA, Statement of purpose, recommendation letters, CV, TOEFL/IELTS are required (items 1–5 mandatory); GRE and research/publications are extras (items 6–7)",
+        "A research proposal is required; each department may not accept directly: e.g. MARMoT Lab says it takes students through the department's admission process first and no mass emailing",
+        "The NUS Research Scholarship requires scholars to help with teaching/lab work up to 6 hours/week without pay, and prohibits other work or funding without permission",
+        "ISEP wants multidisciplinary ability and has a Qualifying exam; apply through the same system, choosing the programme Doctor of Philosophy (Integrative Sciences & Engineering Programme)",
+        "The NUS Research Scholarship has no bond; the AGS award for non-PR international students has a 3-year bond (see the scholarship section)"
+      ],
+      "docs": [
+        "Passport copy; transcript (the latest year first, then an official transcript in a sealed envelope from the university when shortlisted)",
+        "Copy of the degree certificate, or a letter confirming student status (if not yet graduated)",
+        "2 referee reports, submitted online by the referees (no paper needed)",
+        "Research proposal, CV, Statement of Purpose, photo",
+        "TOEFL/IELTS/GRE results; copies of publications (if any)",
+        "Application fee S$50 per programme (non-refundable)"
+      ],
+      "deadlines": [
+        {"label": "CDE Aug 2026 entry round (international applicants), latest found", "date": "2026-01-15", "note": "Per search results; the Aug 2027 round has not been found announced, expected mid-Jan 2027, confirm with the department"},
+        {"label": "CDE Jan 2027 entry round (international applicants)", "date": "2026-08-01", "note": "Already passed"},
+        {"label": "ISEP Aug 2027 entry round", "date": "2026-12-15", "note": "Apply 1 Sep – 15 Dec 2026 (from search results of the ISEP page)"}
+      ],
+      "fees": "Application fee S$50. NUS PhD tuition was not read from the official page (holders of the NUS Research Scholarship/PGF/ASEAN/ISEP get a full tuition waiver and a monthly stipend; the Miscellaneous Student Fee and insurance premium are deducted from the stipend)",
+      "how": "See professors on the ME/ECE/SoC faculty pages and email to ask about interest (many groups do not accept mass emails) -> apply online through NUS's graduate application portal, choosing the department/ISEP with 2 referees -> tick to apply for funding (Research Scholarship / ASEAN Research Scholarship, etc.) in the application; PGF and AISG require nomination by the department",
+      "src": [
+        {"title": "NUS CDE admission requirement (research programmes)", "url": "https://cde.nus.edu.sg/graduate/graduate-programmes-by-research/admission-requirement-2"},
+        {"title": "NUS CDE Graduate Research Programme Application Instructions (GDA3)", "url": "https://cde.nus.edu.sg/wp-content/uploads/2024/09/Graduate-Research-Programme-Application-Instructions_GDA3.pdf"},
+        {"title": "NUS SoC PhD scholarships", "url": "https://comp.nus.edu.sg/programmes/pg/phdcs/scholarships"},
+        {"title": "NUS ISEP prospective students", "url": "https://isep.nus.edu.sg/prospective-students/"},
+        {"title": "NUS Research Scholarship terms and conditions (PDF)", "url": "https://nusgs.nus.edu.sg/wp-content/uploads/2025/12/NUS-Research-Scholarship-Terms-Conditions-GAP-Exempted.pdf"}
+      ]
+    },
+    "intern": {
+      "programmes": "NUS Non-Graduating (research) student (exchange or fee-paying non-exchange); SERIUS (CDE 8 weeks, US/Canada only); Summer UROPS (Faculty of Science, partner universities); directly through a professor/lab",
+      "language": ["No English score criterion found on the official page"],
+      "academic": ["A currently enrolled university student; must hold a Student's Pass throughout the research period (work or salary is not allowed)"],
+      "special": [
+        "Applicants from universities with a research exchange agreement with NUS pay only miscellaneous fees; other universities apply as fee-paying non-exchange and pay a research fee per semester + miscellaneous fees",
+        "An NUS professor must agree to supervise first; search results found no CDE page specifically for visiting graduate research students",
+        "At the graduate level, the A*STAR Research Attachment (see astar.json) or NTU visiting research student is a more confirmed alternative"
+      ],
+      "docs": ["Per the NUS Registrar's Non-Graduating system (details not read)"],
+      "deadlines": [],
+      "fees": "Search results: Student's Pass S$30 (processing, non-refundable) + S$60 (issuance) + S$30 (multi-journey if any); research fee depends on faculty/semester, amount not confirmed",
+      "how": "Contact an NUS professor in the relevant field -> apply through the Registrar's Non-Graduating (research) page -> apply for a Student's Pass. The NUS Registrar and GRO pages do not deliver content to the reading tool; all information at this level comes from search results and must be rechecked",
+      "src": [
+        {"title": "NUS Registrar: Non-Graduating research (search result)", "url": "https://nus.edu.sg/registrar/prospective-students/non-graduating/research"},
+        {"title": "NUS CDE SERIUS (search result)", "url": "https://cde.nus.edu.sg/undergraduate/study-abroad-internships/incoming-students/serius"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "Research Fellow positions in labs (advertised through NUS Careers); Presidential Young Professorship (PYP) for PhD/postdoc graduates who will become tenure-track assistant professors; NUS Fellows Programme (Southeast Asia) for faculty in the region (2026 round closed)",
+      "language": ["No language score criterion found"],
+      "academic": [
+        "PYP: people finishing a PhD/postdoc or assistant professors in their first contract; no nationality restriction found (search results)",
+        "NUS Fellows (SEA): a programme for faculty, not general postdocs"
+      ],
+      "special": [
+        "PYP: start-up up to S$1m (experimental STEM) or S$500k (non-experimental) + PhD funding + white space funding S$250,000; apply any time of year by sending a CV to PYP@nus.edu.sg",
+        "Research Fellow positions in labs: contact the professor/see postings; MARMoT Lab says it accepts postdoc enquiries",
+        "The relevant NUS pages do not deliver content to the reading tool, so no confirmable NUS-wide postdoctoral fellowship was found"
+      ],
+      "docs": ["CV and supporting documents (PYP requires at least 2 external reviewer letters according to one department's page)"],
+      "deadlines": [
+        {"label": "NUS Fellows Programme (Southeast Asia) 2026 round", "date": "2026-05-29", "note": "Closed; salary S$3,000 + accommodation up to S$1,500 (search results)"}
+      ],
+      "fees": "Not found on the web",
+      "how": "Contact a professor who takes postdocs directly, or apply for the PYP by email; Research Fellow positions are advertised through NUS Careers",
+      "src": [
+        {"title": "NUS Presidential Young Professorship (search result from cde.nus.edu.sg)", "url": "https://cde.nus.edu.sg/mse/presidential-young-professorship/"},
+        {"title": "NUS Careers", "url": "https://www.nus.edu.sg/careers/nus"},
+        {"title": "MARMoT Lab prospective students", "url": "https://marmotlab.org/prospective_students.html"}
+      ]
+    },
+    "job": {
+      "programmes": "Research Fellow, Research Assistant, Research Engineer in NUS labs and centres (ME, ECE, SoC, ARC, NUS Smart Systems Institute)",
+      "language": ["Work is in English"],
+      "academic": ["Depends on each posting"],
+      "special": ["The NUS Careers page says it recruits Research Fellows/Assistants/Engineers and has an application portal, but the detailed content was not delivered"],
+      "docs": ["As per the posting"],
+      "deadlines": [],
+      "fees": "Not found on the web",
+      "how": "See postings on NUS Careers or contact a professor; foreigners need a work visa (conditions not checked)",
+      "src": [
+        {"title": "NUS Careers", "url": "https://www.nus.edu.sg/careers/nus"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "NUS Research Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "From 1 Jan 2026: international students PhD S$3,000/month, Master's S$2,900/month (SC S$3,800; PR PhD S$3,400 / Master's S$3,000); after passing the Qualifying Exam an extra amount of up to S$500/month (up to month 48 of candidature)",
+      "covers": "Tuition (tuition fee subsidy) + monthly stipend; first 1 year, renewed per semester up to 2 years (Master's) and 4 years (PhD); insurance premium and misc fees are deducted from the stipend",
+      "eligibility": "Full-time research degree at NUS; all nationalities; SoC states 'strong undergraduate degree'; no language score stated",
+      "special": "No bond; may help with teaching/lab up to 6 hours/week without pay; no other work or funding without permission; funding ends when the final thesis is submitted or 6 months after the first copy is ready for examination",
+      "deadline": "",
+      "deadline_note": "No separate closing date; tick to apply for funding in the admission application (per the department's round)",
+      "url": "https://nusgs.nus.edu.sg/wp-content/uploads/2025/12/NUS-Research-Scholarship-Terms-Conditions-GAP-Exempted.pdf"
+    },
+    {
+      "name": "NUS ASEAN Research Scholarship",
+      "levels": ["phd"],
+      "amount": "S$3,000/month, plus S$500 after passing the PhD Qualifying Examination (rate from 1 Jan 2026)",
+      "covers": "Full tuition waiver + monthly stipend, about 4 years",
+      "eligibility": "Students from ASEAN countries other than Singapore (Thailand is eligible); full-time PhD (does not cover research master's); Upper second-class honours or above",
+      "special": "No bond according to search results; must do a Graduate Assistantship; this page does not deliver content to the reading tool, information comes from search results that summarise the NUSGS page",
+      "deadline": "",
+      "deadline_note": "Apply in the admission application through GradApp; no central closing date, set by faculty",
+      "url": "https://nusgs.nus.edu.sg/scholarships/nus-asean-research-scholarship"
+    },
+    {
+      "name": "NUS President's Graduate Fellowship (PGF)",
+      "levels": ["phd"],
+      "amount": "International students S$3,900/month (SC S$4,800 + CPF, PR S$4,400) according to search results of the NUSGS page",
+      "covers": "Full tuition + NUSGS Research Incentive Award + settling allowance S$1,000 (international students) and airfare (claim must be filed within 1 month of travel); first 1 year, renewable up to 4 years",
+      "eligibility": "All nationalities; full-time PhD at NUS; people with 'exceptional promise or accomplishment in research'; no numeric academic pre-requisite",
+      "special": "Must be nominated by the department/faculty (nomination only); a small number of applicants are chosen each semester; no bond stated",
+      "deadline": "",
+      "deadline_note": "Uses the PhD admission round (department nominates)",
+      "url": "https://nusgs.nus.edu.sg/scholarships/presidents-graduate-fellowship"
+    },
+    {
+      "name": "School of Computing PhD Research Scholarship / SoC departmental scholarships",
+      "levels": ["phd"],
+      "amount": "Monthly allowance not stated on the SoC page; +S$500/month for 2 years after passing the PQE",
+      "covers": "Full tuition; first 1 year, renewable annually up to 4 years; health insurance deducted from the stipend",
+      "eligibility": "Full-time PhD with a good bachelor's in computer science, information systems or related fields; highly competitive",
+      "special": "No bond stated; PGF is nominated by SoC; SG Digital Scholarship (IMDA) for Master/PhD in AI/cybersecurity (nationality conditions not checked)",
+      "deadline": "",
+      "deadline_note": "The SoC page does not state a closing date; AISG lists SoC international applicants 15 Jun 2026 for Jan 2027",
+      "url": "https://comp.nus.edu.sg/programmes/pg/phdcs/scholarships"
+    },
+    {
+      "name": "NUS Integrative Sciences and Engineering Programme (ISEP) PhD Scholarship",
+      "levels": ["phd"],
+      "amount": "Non-Singaporean students S$3,900/month for 4 years (SC S$4,800 + CPF; PR S$4,400) + research allowance after passing the QE; an older figure states S$3,600 (search results conflict, recheck)",
+      "covers": "Full tuition waiver + monthly stipend for 4 years",
+      "eligibility": "People with multidisciplinary research potential; CAP >= 4.00/5 (>= 80%) or GPA >= 3.2/4; IELTS >= 6 or TOEFL iBT >= 90; GRE recommended",
+      "special": "International students must do a Graduate Assistantship; academic results affect renewal; no bond stated",
+      "deadline": "2026-12-15",
+      "deadline_note": "Aug 2027 round: apply 1 Sep – 15 Dec 2026; application fee S$50",
+      "url": "https://isep.nus.edu.sg/prospective-students/"
+    },
+    {
+      "name": "NUS Data Science Scholarship (through ISEP)",
+      "levels": ["phd"],
+      "amount": "International students S$3,100/month (SC S$3,600, PR S$3,400) according to search results",
+      "covers": "PhD in Data Science; tuition waiver + monthly stipend",
+      "eligibility": "CAP >= 3.8 every semester + Second upper honours or equivalent",
+      "special": "Must do a Graduate Assistantship; data/AI field (partly matches RL/learning)",
+      "deadline": "",
+      "deadline_note": "Jan round: 1 Aug – 31 Dec (search results)",
+      "url": "https://nusgs.nus.edu.sg/scholarships/data-science-scholarship"
+    },
+    {
+      "name": "AI Singapore (AISG) PhD Fellowship at NUS",
+      "levels": ["phd"],
+      "amount": "Up to S$6,700/month (AISG page); search results of the NUSGS page state S$6,300 for international students; up to S$8,000 for a conference allowance",
+      "covers": "Tuition for 4 years + monthly stipend + allowance",
+      "eligibility": "No nationality restriction (ASEAN people are encouraged); full-time PhD in AI; must be interested in fundamental AI research",
+      "special": "NUS nominates to AISG (not a direct application); must publish at leading AI venues designated by AISG; the page does not state a bond",
+      "deadline": "2026-10-22",
+      "deadline_note": "Jan 2027 round closed (NUS SoC international 15 Jun 2026; NUS Engineering 1 Jul 2026); Aug 2027 round awaiting announcement",
+      "url": "https://aisingapore.org/research/phd-fellowship/"
+    },
+    {
+      "name": "Singapore International Graduate Award (SINGA) at NUS",
+      "levels": ["phd"],
+      "amount": "Figures could not be confirmed from the official page (404); search results: S$2,200→S$2,700 after QE or S$2,700→S$3,200",
+      "covers": "PhD about 4 years; full tuition + stipend + airfare (search results); research mainly at A*STAR/NTU/NUS/SMU/SUTD",
+      "eligibility": "International students (not SC/PR) in science & engineering; a good bachelor's/master's degree",
+      "special": "Search results state no bond; apply on A*STAR's SINGA portal",
+      "deadline": "",
+      "deadline_note": "Search results: 1 Dec (Aug) / 1 Jun (Jan); not confirmed from the official page for the 2027 round",
+      "url": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa"
+    },
+    {
+      "name": "A*STAR Graduate Scholarship (AGS) / A*STAR Computing and Information Science (ACIS) Scholarship",
+      "levels": ["phd"],
+      "amount": "AGS international students STEM S$3,600/month; Specialised S$5,000; ACIS per search results S$4,550 (the official ACIS page could not be opened)",
+      "covers": "Full tuition + stipend + allowance; up to 4 years at NUS/NTU/SUTD/SMU",
+      "eligibility": "Second-Class (Upper) Honours or above; admitted to a PhD; the AGS page states that international applicants must have graduated or be about to graduate from an autonomous university in Singapore, so it may not cover people coming from Korea",
+      "special": "Non-citizens/PRs must work for a company in Singapore for 3 years; requires an A*STAR supervisor + a university professor jointly; 2 interview rounds taking about 5 months",
+      "deadline": "",
+      "deadline_note": "Closes 1 Feb (or 15 Feb) and 10 Aug every year; the official pages' dates do not agree",
+      "url": "https://www.a-star.edu.sg/scholarships/home/scholarships/ags--scholarship"
+    },
+    {
+      "name": "EDB Industrial Postgraduate Programme (EDB-IPP) at NUS",
+      "levels": ["phd", "ms"],
+      "amount": "Per the EDB-IPP rules read from the NTU page: S$4,000/month (up to S$192,000 per PhD) and a minimum company salary of S$4,500",
+      "covers": "Tuition + salary + employer CPF (per EDB's rules on the NTU page; the NUS page was not read)",
+      "eligibility": "Only Singapore citizens or PRs who are employees of a company; Thai nationals are not eligible",
+      "special": "The CDE application states that EngD/PhD-IPP and MEng-IPP applicants must have a company support letter",
+      "deadline": "",
+      "deadline_note": "NUS's closing date was not checked",
+      "url": "https://cde.nus.edu.sg/wp-content/uploads/2024/09/Graduate-Research-Programme-Application-Instructions_GDA3.pdf"
+    },
+    {
+      "name": "NUS ASEAN Undergraduate Scholarship",
+      "levels": ["ug"],
+      "amount": "Search results: 100% tuition subsidy + living allowance S$5,800/year + accommodation S$3,000/year + a one-time computer S$1,750",
+      "covers": "The whole full-time bachelor's programme",
+      "eligibility": "ASEAN citizens (Thais are eligible) other than Singaporeans; outstanding results + activities + leadership",
+      "special": "3-year bond under the MOE Tuition Grant (the figures above are confirmed from the same NTU page, the NUS page was not read); not relevant to Beam, who has already finished a bachelor's",
+      "deadline": "",
+      "deadline_note": "Per the bachelor's admission round",
+      "url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-(international-students)/asean-undergraduate-scholarship"
+    }
+  ],
+  "unverified": [
+    "The pages at nusgs.nus.edu.sg, cde.nus.edu.sg, isep.nus.edu.sg, fass.nus.edu.sg and NUS's Registrar/GRO were behind a firewall (Incapsula) and did not deliver content to the reading tool this round; the figures for the ASEAN Research Scholarship, PGF, ISEP, AISG (NUSGS side), Data Science Scholarship, MSc Robotics, Non-Graduating come from search-result summaries of those pages and must be rechecked before use",
+    "What could actually be read in full: NUS Research Scholarship terms (PDF), CDE admission requirement (PDF), CDE application instructions (PDF), ECE MSc fees (PDF), the SoC PhD scholarships page, AISG PhD Fellowship",
+    "The Aug 2027 round deadlines of CDE and the SoC PhD; MSc Robotics AY2027/28",
+    "NUS annual PhD tuition for international students and NUS tuition grant/service obligation conditions (the official NUS page was not read; the NTU page explains the same thing)",
+    "The IELTS score used by the SoC PhD (the criterion found is CDE's: IELTS 6.0/TOEFL 85)",
+    "Other NUS scholarships whose names were found but not opened: Temasek Graduate Scholarship, Commonwealth Scholarship (Thailand is not a Commonwealth country so is not eligible), NUS Medicine Graduate Studies Award, NUSGS Research Incentive Award (search results)",
+    "ISEP MSc / research master's level funding: one department states there is no funding for MSc by research; not confirmed for ME/ECE",
+    "NUS Smart Systems Institute, Rehabilitation research: no official page found stating an admission route for international students",
+    "A university-wide NUS Research Fellow/Postdoc fellowship: none found except the PYP and NUS Fellows (SEA); postdoc salary was not read"
+  ]
+}

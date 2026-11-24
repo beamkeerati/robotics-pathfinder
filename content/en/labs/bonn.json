@@ -1,0 +1,156 @@
+{
+  "inst": "bonn",
+  "directory": {
+    "title": "University of Bonn Dept. of Computer Science — Intelligent Systems and Robotics",
+    "url": "https://www.informatik.uni-bonn.de/en/research/intelligent-systems-and-robotics"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "hrl",
+      "name": "Humanoid Robots Lab",
+      "pi": "Maren Bennewitz",
+      "dept": "Department of Computer Science (Dept. VI Intelligent Systems and Robotics), University of Bonn",
+      "url": "https://www.hrl.uni-bonn.de/",
+      "fields": [
+        "humanoid",
+        "planning",
+        "perception",
+        "manipulation",
+        "hri"
+      ],
+      "fit": "medium",
+      "focus": "AI + robotics so that robots perceive, plan and act autonomously in real, cluttered/changing environments: active perception, mobile manipulation, motion planning/navigation, prediction of human motion; the stated domains are sustainable agriculture and everyday tasks; recent PhD topics: uncertainty-aware active perception, VLM-based reasoning in greenhouses. Not focused on legged locomotion",
+      "members": "group leader 1 · PhD 10 · external PhD 1 · admin 2 · technical 1 · student assistants 12 · 27 people in total (People page; excluding 5 visitors)",
+      "members_n": 27,
+      "intl": "The PhD posting calls it an 'international team' and requires very good English; a recently joined PhD student holds an EE master's from National Taiwan University",
+      "alumni": "The People page lists 16 alumni (e.g. Nils Dengler, Jorge de Heuvel, Armin Hornung, Felix Burget) but does not say where they work now",
+      "join": "Recruiting 2 PhD positions, TV-L E13 (100%), starting ASAP — apply through an online form (a single PDF < 8 MB: CV, 1-page motivation letter, bachelor's+master's transcripts, link to thesis/papers, 2 referees), open until filled; do not contact the professor/members directly, use jobs@hrl.uni-bonn.de only for form problems",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "PhD topic: uncertainty-aware active perception and mobile manipulation",
+        "PhD topic: VLM-based reasoning and robotic intervention in greenhouses"
+      ],
+      "src": [
+        {
+          "title": "HRL home",
+          "url": "https://www.hrl.uni-bonn.de/"
+        },
+        {
+          "title": "HRL people",
+          "url": "https://www.hrl.uni-bonn.de/people"
+        },
+        {
+          "title": "HRL PhD posting",
+          "url": "https://www.hrl.uni-bonn.de/jobs/application"
+        },
+        {
+          "title": "Bonn Intelligent Systems and Robotics",
+          "url": "https://www.informatik.uni-bonn.de/en/research/intelligent-systems-and-robotics"
+        }
+      ],
+      "unverified": [
+        "alumni destinations",
+        "Legged work (search results found only an image file name for a Unitree Go1)",
+        "PhD contract length (the posting does not state it)",
+        "Connection with the Lamarr Institute (the page read was only an image credit)"
+      ]
+    },
+    {
+      "id": "ais",
+      "name": "Autonomous Intelligent Systems (AIS) — NimbRo",
+      "pi": "Sven Behnke",
+      "dept": "Computer Science Institute VI, University of Bonn",
+      "url": "https://www.ais.uni-bonn.de/",
+      "fields": [
+        "humanoid",
+        "manipulation",
+        "perception",
+        "aerial",
+        "hri"
+      ],
+      "fit": "medium",
+      "focus": "Cognitive robotics and computer vision: humanoid (the NimbRo humanoid soccer team — Best Humanoid award 2024 and AdultSize winner 2019/2022/2023), NimbRo@Home (won the RoboCup@Home Open Platform League 2024), NimbRo Avatar (winner of the USD 5 million ANA Avatar XPRIZE 2022), micro air vehicles; recent projects: a robot foundation model for mobile manipulation (2025), Robotics Institute Germany (2024)",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "English website; Behnke is an ELLIS Fellow (Dec 2024)",
+      "alumni": "Not found on the web",
+      "join": "The website has a Jobs section but it shows no listings on the home page",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "NimbRo humanoid soccer — Best Humanoid Award 2024",
+        "NimbRo Avatar — ANA Avatar XPRIZE 2022",
+        "Robot foundation model for long-horizon mobile manipulation (2025)"
+      ],
+      "src": [
+        {
+          "title": "AIS home",
+          "url": "https://www.ais.uni-bonn.de/"
+        }
+      ],
+      "unverified": [
+        "Number of members (the members page returns 404)",
+        "alumni",
+        "Open positions",
+        "Whether there is current humanoid locomotion RL work"
+      ]
+    },
+    {
+      "id": "rpl",
+      "name": "Robot Perception and Learning",
+      "pi": "Hermann Blum",
+      "dept": "Department of Computer Science (Junior Professorship)",
+      "url": "https://www.informatik.uni-bonn.de/en/research/intelligent-systems-and-robotics",
+      "fields": [
+        "perception",
+        "slam",
+        "rl"
+      ],
+      "fit": "low",
+      "focus": "Robots that understand their environment semantically/geometrically and adapt to changes with self-supervised learning",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "Bonn Intelligent Systems and Robotics",
+          "url": "https://www.informatik.uni-bonn.de/en/research/intelligent-systems-and-robotics"
+        }
+      ],
+      "unverified": [
+        "The group's own website",
+        "Members",
+        "How to apply"
+      ]
+    }
+  ],
+  "funding": [
+    "PhD positions at the Humanoid Robots Lab: TV-L E13 (100%) — per the posting (amount/contract length not stated)",
+    "The Bonn Graduate Center and the DAAD scholarship database are routes to funding for international doctoral students (International Doctoral Students page); non-EU applicants must show proof of finances for the visa"
+  ],
+  "funding_src": [
+    {
+      "title": "HRL PhD posting",
+      "url": "https://www.hrl.uni-bonn.de/jobs/application"
+    },
+    {
+      "title": "International doctoral students — Bonn",
+      "url": "https://www.uni-bonn.de/en/research-and-teaching/ecrs/considering-a-doctorate/international-doctoral-students"
+    }
+  ],
+  "notes": "Bonn is strong in humanoids in the sense of perception/planning/mobile manipulation and RoboCup robots (NimbRo) rather than legged locomotion RL; the official Lamarr Institute page was not read. When applying to HRL, do not contact the professor directly"
+}

@@ -1,0 +1,57 @@
+{
+ "inst": "iit",
+ "checked": "2026-11-24",
+ "city": "Genoa",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": 250,
+   "high": 350,
+   "note": "Università di Genova: double room 250–300 EUR per person, single room 300–350 EUR; whole flat 500–700 EUR"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  }
+ },
+ "official_total": "",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "No IIT page found stating the PhD scholarship amount or whether it is gross/net; Italian PhD scholarships have a central ministry minimum (search results claim a minimum of 16,243 EUR/year gross including contributions the recipient pays, and some universities in 2026/27 go as high as 18,400–19,000); those pages have not been opened"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "Università di Genova - Accommodation",
+   "url": "https://unige.it/en/internazionale/alloggi"
+  }
+ ],
+ "unverified": [
+  "Food, transport, insurance, phone: the accommodation page does not give them (search results show a transport pass of EUR 48/month but the full guide page was not opened)",
+  "IIT PhD scholarship and INPS/tax deductions: no official page found",
+  "No monthly total from the university"
+ ]
+}

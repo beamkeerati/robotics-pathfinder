@@ -1,0 +1,56 @@
+{
+ "inst": "kuleuven",
+ "checked": "2026-11-24",
+ "city": "Leuven",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": 400,
+   "high": 1000,
+   "note": "Average range including utilities, academic year 2025-26: private room EUR 490–800 and KU Leuven residence EUR 400–1,000; low/high follow the combined range KU Leuven states (400–1,000)"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  }
+ },
+ "official_total": "KU Leuven has no monthly total on the pages that could be opened (only accommodation, EUR 400–1,000/month including utilities, 2025-26)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "No KU Leuven page was found stating the monthly doctoral scholarship amount as a net or gross figure; only an external scholarship aggregator claims the Global Minds Doctoral Scholarship is at least EUR 2,400/month, equal to a research assistant's net salary, which has not been confirmed against a KU Leuven page"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "KU Leuven - Housing for students in Leuven",
+   "url": "https://www.kuleuven.be/english/life-at-ku-leuven/housing/students"
+  }
+ ],
+ "unverified": [
+  "Food/transport/insurance/phone/other: KU Leuven has no page with figures (the guessed cost-of-living page returned 404), so these are null",
+  "KU Leuven doctoral scholarship amount (net/gross) and the EUR 2,400 figure claimed by an external site: unconfirmed"
+ ]
+}

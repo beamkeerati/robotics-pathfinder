@@ -1,0 +1,86 @@
+{
+  "inst": "laas",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "PhD in systems / robotics at LAAS-CNRS Toulouse, registered through the EDSYS doctoral school (ED 309: automatics, computer science, robotics, embedded systems); the degree is awarded by the jointly accredited Toulouse universities (UT-UT2, UT-INP, UT-INSA, UT-ISAE, UT-ENAC). Research and working language is English or French depending on the project",
+      "language": ["The pages that could be read do not state English/French scores for EDSYS (see unverified)"],
+      "academic": ["A master's or equivalent meeting the doctoral school's standard is required (details are on ADUM/EDSYS, which could not be read)", "contrat doctoral: you must be registering in the first year of the PhD; no age limit (according to the etudiant.gouv.fr page)"],
+      "special": ["LAAS announces PhDs topic by topic (project-funded) with a start date; applicants apply directly to that topic", "Official pages do not require publications", "International students: the contrat doctoral page sets no nationality condition, but check with the institution/doctoral school", "CIFRE (PhD in a company + lab) is open with no nationality condition", "The Gepetto team emphasises optimal control/MPC (Pinocchio, Crocoddyl), which fits legged locomotion"],
+      "docs": ["No central document list found on the pages that could be read; each posting states its own (the postings that could be opened had expired)"],
+      "deadlines": [],
+      "fees": "Holders of a contrat doctoral are salaried employees: national minimum 2,300 EUR per month (gross) in 2026 (2,200 in 2025), 3-year contract, extendable by 1 year in special cases; registration/tuition fees at EDSYS not found on the pages that could be read",
+      "how": "Find a PhD posting on the LAAS job offers page (or the CNRS jobs portal), then contact the team head, for example Nicolas Mansard of Gepetto, to ask about projects, then apply as the posting says. PhD status is registered through EDSYS; postings are annual and often start from September to November",
+      "src": [
+        {"title": "etudiant.gouv.fr: Le contrat doctoral", "url": "https://www.etudiant.gouv.fr/fr/contrats-doctoraux-financement-doctoral-523"},
+        {"title": "Université de Toulouse: EDSYS", "url": "https://www.utoulouse.fr/formation-doctorale/systemes"},
+        {"title": "LAAS job offers", "url": "https://www.laas.fr/en/offres/"}
+      ]
+    },
+    "intern": {
+      "programmes": "Stage (research internship) for master's students at LAAS, announced topic by topic on the job offers page, for example Gepetto 'Zero-order trajectory optimization', RIS 'Robust Motion Planning and Control for Aerial Robots', RAP 'Reinforcement Learning for Automated Vine Pruning'",
+      "language": ["Not stated in the posting summary page"],
+      "academic": ["Not stated in the posting summary page; in general a stage needs an agreement with the home university (convention) -- not yet confirmed from official pages"],
+      "special": ["The LAAS page does not explain the internship procedure for international students", "Postings open as of 2026-11-24: 2 RAP postings starting 01.03.27 and 1 starting 02.11.26"],
+      "docs": ["No document list found on the pages that could be read"],
+      "deadlines": [],
+      "fees": "No internship pay information found on the pages that could be read",
+      "how": "See the LAAS job offers page, choose an internship posting that matches a team, then send an application as the posting says or email the team head",
+      "src": [{"title": "LAAS job offers", "url": "https://www.laas.fr/en/offres/"}]
+    },
+    "postdoc": {
+      "programmes": "Postdoc positions are announced project by project on the LAAS job offers page (for example the RIS team's 'Control-Aware Motion Planning', starting 01.11.24, which has already passed)",
+      "language": [],
+      "academic": ["Not stated on the summary page"],
+      "special": ["Robotics postdoc positions as of 2026-11-24: no open postings found"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "No salary information found on the pages that could be read",
+      "how": "Follow the LAAS job offers page and contact the team head directly",
+      "src": [{"title": "LAAS job offers", "url": "https://www.laas.fr/en/offres/"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Contrat doctoral (French doctoral contract)",
+      "levels": ["phd"],
+      "amount": "Minimum 2,300 EUR per month (gross) in 2026; 2,200 in 2025",
+      "covers": "Salary as a public-sector employee for 3 years (extendable by 1 year in special cases); the employer is a higher-education institution/research organisation such as CNRS; there is a supplement for work beyond research",
+      "eligibility": "First-year PhD students, no age limit; the official page states no nationality condition",
+      "special": "Check the conditions with the institution/doctoral school; approved at institution level; LAAS announces topic by topic",
+      "deadline": "",
+      "deadline_note": "No central deadline; depends on each topic's posting",
+      "url": "https://www.etudiant.gouv.fr/fr/contrats-doctoraux-financement-doctoral-523"
+    },
+    {
+      "name": "CIFRE (Conventions industrielles de formation par la recherche)",
+      "levels": ["phd"],
+      "amount": "Not stated on the pages that could be read this round",
+      "covers": "A PhD done jointly between a company and a research lab (such as LAAS), according to the etudiant.gouv.fr page",
+      "eligibility": "The official page states 'no nationality condition'; a company must sign the contract",
+      "special": "You must find the company and the lab yourself, applying through ANRT",
+      "deadline": "",
+      "deadline_note": "Submitted all year through the company (not confirmed on the pages that could be read)",
+      "url": "https://www.etudiant.gouv.fr/fr/contrats-doctoraux-financement-doctoral-523"
+    },
+    {
+      "name": "ANITI scholarships / research internships",
+      "levels": ["intern", "phd"],
+      "amount": "Not stated",
+      "covers": "The ANITI page has Scholarships and Internships/Apprenticeships sections and news of M2 research internship scholarships (AI for health project)",
+      "eligibility": "Not stated on the home page",
+      "special": "Not confirmed to be directly related to robotics at LAAS",
+      "deadline": "",
+      "deadline_note": "See the ANITI page",
+      "url": "https://aniti.univ-toulouse.fr/"
+    }
+  ],
+  "unverified": [
+    "Language scores (IELTS/TOEFL/DELF) and application documents for EDSYS - not found on pages that could be read (adum.fr/as/ed/edsys could not be opened)",
+    "Contrat doctoral salary at CNRS per the 2026 LAAS postings (search results point to 2,300 EUR gross but the postings that could be opened had expired) -- the national minimum figure is used instead",
+    "Procedure for a stage de master for international students (convention, visa, pay)",
+    "Master's level in Toulouse (Toulouse INP / UT3 / INSA): official pages not read, so not included",
+    "Details of CIFRE requirements (minimum salary) - ANRT/ministry pages could not be opened (404/403)",
+    "Eiffel and other French government scholarships for Thai citizens were not checked"
+  ]
+}

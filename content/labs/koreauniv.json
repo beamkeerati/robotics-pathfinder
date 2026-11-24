@@ -1,0 +1,86 @@
+{
+  "inst": "koreauniv",
+  "directory": {"title": "Korea University School of Mechanical Engineering: research fields / labs", "url": "https://me.korea.ac.kr/eng/research/field.html?tkind=1"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "physical-robotics",
+      "name": "Physical Robotics Laboratory",
+      "pi": "Seungwoo Hong",
+      "dept": "School of Mechanical Engineering (dual affiliation: School of Smart Mobility)",
+      "url": "https://seungwoo-hong.github.io/",
+      "fields": ["legged", "humanoid", "rl", "control", "planning"],
+      "fit": "high",
+      "focus": "Asst. Prof. Seungwoo Hong (เริ่มที่ KU มี.ค. 2025; postdoc MIT Biomimetic Robotics Lab กับ Sangbae Kim; PhD KAIST DRCD Lab) งาน dynamic legged robots (humanoid, quadruped) ผสม model-based optimal control / whole-body MPC กับ learning และ GPU parallelization; แพลตฟอร์มที่เคยทำ: MIT Humanoid, KAIST HOUND, MARVEL, LIGHTDOG (hydraulic), Gazelle",
+      "members": "PhD 1 · MS 1 · ปริญญาตรี 14 · Postdoc 0 · รวม 16 คน (นับจากหน้า People)",
+      "members_n": 16,
+      "intl": "เว็บเป็นภาษาอังกฤษ; ไม่ระบุนักศึกษาต่างชาติหรือภาษาที่ใช้ในแล็บ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (แล็บเปิดปี 2025 ยังไม่มีศิษย์เก่า)",
+      "join": "ส่งอีเมลถึง seungwoohong@korea.ac.kr พร้อม PDF ไฟล์เดียว: cover letter 1-2 หน้า, CV, transcript (นักศึกษา) / research statement (postdoc); เว็บระบุ 'always looking' ไม่มีตำแหน่งเฉพาะ รับ graduate, postdoc และ student assistant สาย hardware design + planning/control (model-based หรือ learning-based)",
+      "levels": ["intern", "ms", "phd", "postdoc"],
+      "recent": [
+        "Agile Perceptive Multiskill Locomotion for Quadrupedal Robots in the Wild (Science Robotics, 2026, cover article)",
+        "Residual MPC: Blending Reinforcement Learning with GPU-Parallelized Model Predictive Control (IEEE T-RO, 2026, accepted)",
+        "Design of LIGHTDOG: A High Payload-to-Weight, Hose-less Hydraulic Quadrupedal Robot (IJRR, 2025, accepted)"
+      ],
+      "src": [
+        {"title": "Seungwoo Hong homepage", "url": "https://seungwoo-hong.github.io/"},
+        {"title": "People", "url": "https://seungwoo-hong.github.io/people"},
+        {"title": "Contact / how to apply", "url": "https://seungwoo-hong.github.io/contact"},
+        {"title": "KU Mechanical Engineering research fields", "url": "https://me.korea.ac.kr/eng/research/field.html?tkind=1"}
+      ],
+      "unverified": ["ศิษย์เก่า", "ทุน RA / เงินเดือนนักศึกษาในแล็บ", "ภาษาที่ใช้ในแล็บ", "โรบอตที่แล็บ KU ใช้อยู่จริง (รายการหุ่นยนต์เป็นงานเดิมจาก MIT/KAIST)"]
+    },
+    {
+      "id": "isr",
+      "name": "Intelligent Systems & Robotics Lab (ISR-LAB)",
+      "pi": "Woo Jin Chung",
+      "dept": "School of Mechanical Engineering",
+      "url": "https://isr.korea.ac.kr/",
+      "fields": ["planning", "slam", "field", "perception"],
+      "fit": "low",
+      "focus": "หุ่นยนต์เคลื่อนที่ภาคสนาม: การประเมินตำแหน่ง, traversability analysis, path planning; โครงการ human-following robot และ navigation ที่สนามบินอินชอน, หุ่นยนต์ส่งของ (ร่วมกับ Woowa Brothers), COEX, หุ่นยนต์ขนผลผลิตในเรือนกระจก",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ; ติดต่อ TEL 02-3290-3375 (Room 431 Innovation Hall)",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "ISR-LAB", "url": "https://isr.korea.ac.kr/"},
+        {"title": "KU Mechanical Engineering research fields (PI name)", "url": "https://me.korea.ac.kr/eng/research/field.html?tkind=1"}
+      ],
+      "unverified": ["ชื่อ PI บนเว็บแล็บ (ได้จากหน้าภาควิชา)", "จำนวนสมาชิก", "ศิษย์เก่า"]
+    },
+    {
+      "id": "ku-irl",
+      "name": "Intelligent Robotics Lab (KU)",
+      "pi": "Jae Bok Song",
+      "dept": "School of Mechanical Engineering",
+      "url": "https://me.korea.ac.kr/eng/research/field.html?tkind=1",
+      "fields": ["manipulation", "planning", "slam", "hri"],
+      "fit": "low",
+      "focus": "navigation, manipulation, robotic systems และ haptics (ตามหน้า research fields ของภาควิชา); ไม่ได้เปิดเว็บแล็บเองได้ (robotics.korea.ac.kr โหลดไม่สำเร็จ)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [{"title": "KU Mechanical Engineering research fields", "url": "https://me.korea.ac.kr/eng/research/field.html?tkind=1"}],
+      "unverified": ["เว็บแล็บ", "สมาชิก", "ศิษย์เก่า", "วิธีสมัคร"]
+    }
+  ],
+  "funding": [
+    "GKS University Track: NIIED 2026 guideline ระบุ Korea University เป็น Type A (general track) ติดต่อ Graduate School Administration Office graduate1@korea.ac.kr / 2-3290-1358; รายละเอียดโควตาและกำหนดการของ KU เองไม่ได้ตรวจ; สิทธิ์ตาม guideline: ค่าเรียน ค่าเครื่องบิน ค่าฝึกภาษา เบี้ยเลี้ยงรายเดือน",
+    "KU Graduate School Scholarship for International Students (ผู้เข้าใหม่ ภาคแรกเท่านั้น): Type A Global Leader — ค่าเรียนและค่าแรกเข้า 100% + เบี้ยเลี้ยง 500,000 KRW/เดือน ช่วง 4 เดือน (GPA 3.57/4.0 ขึ้นไป และ TOEFL iBT 90 / IELTS 7.0 / TOPIK 6); Type C Natural Science & Engineering — ค่าเรียน 65% (GPA 3.14/4.0 ขึ้นไป และ TOEFL iBT 82 / IELTS 6.0 / TOPIK 4); ภาคต่อไปเลือกใหม่ตาม GPA; ใช้ร่วมกับ GKS ไม่ได้",
+    "เงินช่วยเหลือจากแล็บ (RA stipend): ไม่พบข้อมูลบนเว็บ"
+  ],
+  "funding_src": [
+    {"title": "KU Graduate School: scholarship for international students", "url": "https://graduate2.korea.ac.kr/scholarship/scholarships.html"},
+    {"title": "NIIED 2026 GKS-G Application Guidelines (copy hosted on esteri.it)", "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"}
+  ],
+  "notes": "Seungwoo Hong เป็นเพียงอาจารย์ที่ตรงสาย legged/RL/MPC ของผู้ใช้ที่ KU (ข้อมูลทั้งหมดจากเว็บส่วนตัวของเขา; แล็บยังเล็กและส่วนใหญ่เป็นนักศึกษาปริญญาตรี). ต้องอีเมลถึงอาจารย์ก่อนสมัครตามหน้า Contact. ตรวจรายการแล็บ KU เฉพาะ School of Mechanical Engineering ยังไม่ได้ตรวจภาควิชาอื่น (Electrical/AI/Smart Mobility). แล็บ Mechatronics & Robotics Lab (Dae Hie Hong) และ Human-Machine Systems Lab (Shin Suk Park) ปรากฏในรายการภาควิชาแต่ไม่ได้ตรวจเว็บ จึงไม่ใส่."
+}

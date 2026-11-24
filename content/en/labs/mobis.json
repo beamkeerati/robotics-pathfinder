@@ -1,0 +1,71 @@
+{
+  "inst": "mobis",
+  "directory": {
+    "title": "Hyundai Mobis recruiting site (careers.mobis.com) - jobs list, 사업부소개 and people pages",
+    "url": "https://careers.mobis.com/jobs"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "robotics-dev",
+      "name": "로보틱스개발팀 (Robotics Development Team) / 로보틱스사업실 (Robotics Business Division)",
+      "pi": "",
+      "dept": "Hyundai Mobis R&D",
+      "url": "https://careers.mobis.com/people",
+      "fields": [
+        "humanoid",
+        "control",
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "The careers.mobis.com site has engineer profiles for the 로보틱스개발팀 (the piece '휴머노이드 액추에이터를 설계하는 방식' by Principal Researcher 김두영) and a 로보틱스사업실 unit which the /jobs page describes as planning and directing the robotics business strategy and being responsible for core robot components such as actuators from development to sales; Mobis announced at CES 2026 (7 Jan 2026) that it will produce actuators for Boston Dynamics' new Atlas once it enters mass production (Mobis's first robotics customer); as of 2026-11-24 there is no posting for this robotics unit in the list",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "The Guide page does not mention international applicants; it says only that graduates of universities abroad in English-speaking countries and PhD holders are exempt from the language test, and that interview round 2 includes an English interview",
+      "alumni": "Not found on the web",
+      "join": "Apply through careers.mobis.com (system mobis.recruiter.co.kr) under the types 신입-관리직/연구직, 경력-관리직/연구직, 현장직, intern, scholarship student, contract; PhD holders must apply on the 경력 track (as the postings state); an engineering master's counts as 2 years of experience on the 신입 track; as of 2026-11-24 only 3 postings are open, none for robotics/actuator/humanoid/motion planning",
+      "levels": [
+        "job"
+      ],
+      "recent": [
+        "Profile: 휴머노이드 액추에이터를 설계하는 방식 (김두영 책임연구원, 로보틱스개발팀)",
+        "Profile: 끝까지 물고 늘어지는 설계 (오호균 연구원, 로보틱스개발팀)",
+        "Profile: 가능성의 경계를 현실로 확장하는 일 (김단우 책임연구원, 로보틱스개발팀)"
+      ],
+      "src": [
+        {
+          "title": "Hyundai Mobis careers - Jobs (list of 3 postings + description of 로보틱스사업실)",
+          "url": "https://careers.mobis.com/jobs"
+        },
+        {
+          "title": "Hyundai Mobis careers - People (직무소개)",
+          "url": "https://careers.mobis.com/people"
+        },
+        {
+          "title": "Hyundai Mobis careers - Guide",
+          "url": "https://careers.mobis.com/guide"
+        },
+        {
+          "title": "Hyundai Mobis press release via PR Newswire (Mobis x Boston Dynamics, 2026-01-08, in German)",
+          "url": "https://www.prnewswire.com/de/news-releases/hyundai-mobis-bildet-strategisches-kooperationsrahmenwerk-mit-boston-dynamics-302656063.html"
+        }
+      ],
+      "unverified": [
+        "The content of the 3 profiles of the 로보틱스개발팀 was not read (the links are JavaScript)",
+        "The location of the 로보틱스개발팀/로보틱스사업실 was not found (the /jobs page lists workplaces 의왕연구소, 마북연구소, 강남연구소, 역삼본사 etc. but does not tie them to this unit); no street address was stated on the pages read",
+        "The '종료된 공고 포함' (include closed postings) switch on the /jobs page was not turned on",
+        "Instagram @hyundaimobis_recruit: only the profile could be opened"
+      ]
+    }
+  ],
+  "funding": [
+    "No Hyundai Mobis scholarship for international students found on the pages that could be read (the careers page mentions a 연구장학생 type without details)"
+  ],
+  "funding_src": [
+    {
+      "title": "Hyundai Mobis careers - Guide",
+      "url": "https://careers.mobis.com/guide"
+    }
+  ],
+  "notes": "Answer: as of 2026-11-24 the careers.mobis.com/jobs page shows 3 open postings (the number on the page), none for robotics/actuator/humanoid/motion planning that fits; the closest are (1) [품질담당] AV 품질분석 신입 (after-sales failure analysis of autonomous driving/ADAS electrical parts, closes 2026-12-01 https://careers.mobis.com/jobs-view?seq=4216), (2) [생산개발담당] 생산기술_제어 경력 (PLC/automated production line control systems, not robotics, requires 6 years of experience, or 4 years with a master's, closes 2026-12-07 https://careers.mobis.com/jobs-view?seq=4218) and (3) [품질담당] 조향현가 신차품질 신입 (MDPS/steering, closes 2026-12-01 seq=4215), all at the 의왕연구소 (Uiwang); the postings are in Korean; every posting requires 'no impediment to overseas travel/visa application (men must have completed or been exempted from military service)'. How the data was read: the /jobs page is server-rendered HTML (no JSON API needed); the /integratedList endpoint is used only by the 'all positions' page for the same set of postings. There are 3 old closed seq entries (1814, 1831, 1832, a 2024 서강대 SW undergraduate programme) that are irrelevant. Mobis is the actuator supplier for Atlas, not a way to apply for jobs at Boston Dynamics: see the bostondynamics and hmgrobotics files (Hyundai affiliates are applied to separately, according to the Guide page)"
+}

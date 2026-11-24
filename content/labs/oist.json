@@ -1,0 +1,161 @@
+{
+  "inst": "oist",
+  "directory": {
+    "title": "OIST Research > Robotics specialty page (lists the research units tagged robotics)",
+    "url": "https://www.oist.jp/research/specialty/robotics"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "ncu",
+      "name": "Neural Computation Unit (NCU)",
+      "pi": "Kenji Doya",
+      "dept": "Okinawa Institute of Science and Technology Graduate University (research unit)",
+      "url": "https://www.oist.jp/ncu",
+      "fields": [
+        "rl",
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "หน่วยวิจัยของ Prof. Kenji Doya พัฒนาอัลกอริทึมการเรียนรู้ที่ทนทานและยืดหยุ่น และศึกษากลไกสมองที่ทำเช่นนั้น เน้น reinforcement learning และ Bayesian inference ทั้งทฤษฎีและการทดลอง; ฝั่งหุ่นยนต์คือ Smartphone Robot Project (embodied evolution ของ reward function และ meta-learning) ไม่ใช่งานหุ่นยนต์ขา",
+      "members": "ศาสตราจารย์ 1 · postdoc 1 · นักศึกษา 13 (หน้าไม่ระบุว่า PhD หรือไม่) · staff 9 · research administrator 2 · visiting researcher 10 · รวม 36 คน (นับจากหน้า Members เมื่อ 2026-11-24)",
+      "members_n": 36,
+      "intl": "เว็บเป็นภาษาอังกฤษ; ที่ OIST โดยรวมนักศึกษา PhD 305 คนมาจาก 52 ประเทศ/เขตแดน (หน้า Facts and Figures); ภาษาที่ใช้ในแล็บไม่ระบุ",
+      "alumni": "รายชื่อ alumni 71 คน (ปี 2006-2024) แต่หน้าไม่ระบุว่าไปที่ไหนต่อ",
+      "join": "นักศึกษา/intern สมัครผ่าน OIST Graduate School (ไม่ติดต่ออาจารย์ก่อนสมัคร); หน้า unit ระบุว่ามี 'ไม่มีตำแหน่งว่างตอนนี้ แต่รับผู้ที่มีทุนของตัวเอง' สำหรับหัวข้อ embodied evolution of reward functions and meta-learning; สมัคร postdoc/ตำแหน่งวิจัยด้วย CV, publication list, research statement และผู้รับรองไม่เกิน 3 คน; อีเมลของ unit ncus@oist.jp",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Smartphone Robot Project — embodied evolution of reward functions and meta-learning (project listed on the unit page)",
+        "Unified Theory of Prediction and Action (2023-2028, project listed on the unit page)",
+        "Yokoyama et al. 2025, arXiv:2506.16147 (cited in the unit's job listing; title not read)"
+      ],
+      "src": [
+        {
+          "title": "Neural Computation Unit — home / open positions",
+          "url": "https://www.oist.jp/ncu"
+        },
+        {
+          "title": "NCU Members",
+          "url": "https://www.oist.jp/research/research-units/ncu/members"
+        },
+        {
+          "title": "OIST Robotics specialty page",
+          "url": "https://www.oist.jp/research/specialty/robotics"
+        },
+        {
+          "title": "OIST Facts and Figures",
+          "url": "https://www.oist.jp/education/facts-figures"
+        }
+      ],
+      "unverified": [
+        "จำนวน PhD จริงใน 13 นักศึกษา",
+        "ปลายทางของ alumni",
+        "รายชื่อ publication ล่าสุดที่อ่านจากหน้า Publications"
+      ]
+    },
+    {
+      "id": "cnru",
+      "name": "Cognitive Neurorobotics Research Unit (CNRU)",
+      "pi": "Jun Tani",
+      "dept": "Okinawa Institute of Science and Technology Graduate University (research unit)",
+      "url": "https://www.oist.jp/research/research-units/cnru",
+      "fields": [
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "Prof. Jun Tani ศึกษา embodied cognition ด้วย synthetic neurorobotics: พัฒนาการทางปัญญาจากประสบการณ์พฤติกรรมจำกัด การเกิด intersubjectivity และแบบจำลองหุ่นยนต์ของโรคอย่าง schizophrenia/autism; ข่าวของ unit กล่าวถึงหุ่นยนต์ที่เรียนรู้การซ้อนบล็อกและภาษา หน้าไม่ระบุชื่อรุ่นหุ่นยนต์",
+      "members": "ศาสตราจารย์ 1 · postdoc 2 · PhD 4 · staff 4 · visiting researcher 3 · รวม 14 คน (นับจากหน้า Members เมื่อ 2026-11-24)",
+      "members_n": 14,
+      "intl": "เว็บเป็นภาษาอังกฤษ; ภาษาที่ใช้ในแล็บไม่ระบุ",
+      "alumni": "รายชื่อ alumni 34 คน แต่หน้าไม่ระบุว่าไปที่ไหนต่อ",
+      "join": "หน้า Open Positions ระบุว่า PhD รับผ่านกระบวนการคัดเลือกกลางของ OIST ไม่ใช่โดยอาจารย์เอง ผู้ได้รับเข้าแล้วที่อยากเข้า unit ให้ติดต่อ Prof. Tani; ช่อง postdoc และ intern ของ unit เป็น 'NA' (ไม่มีตำแหน่ง) ณ วันที่อ่าน; ไม่มีอีเมลบนหน้า (มีหน้า Contact)",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Unit news: Curious robots mimic how children can learn to understand language (July 2026)",
+        "Unit news: AI learns better when it talks to itself (January 2026)",
+        "Unit news: New, embodied AI reveals how robots and toddlers learn to understand (January 2025)"
+      ],
+      "src": [
+        {
+          "title": "CNRU home",
+          "url": "https://www.oist.jp/research/research-units/cnru"
+        },
+        {
+          "title": "CNRU Members",
+          "url": "https://www.oist.jp/research/research-units/cnru/members"
+        },
+        {
+          "title": "CNRU Open Positions",
+          "url": "https://www.oist.jp/research/research-units/cnru/open-positions"
+        }
+      ],
+      "unverified": [
+        "รุ่นหุ่นยนต์ที่ใช้",
+        "ปลายทางของ alumni",
+        "รายชื่อ publication ล่าสุด (รายการด้านบนเป็นข่าว ไม่ใช่เปเปอร์)"
+      ]
+    },
+    {
+      "id": "ecsu",
+      "name": "Embodied Cognitive Science Unit (ECSU)",
+      "pi": "Tom Froese",
+      "dept": "Okinawa Institute of Science and Technology Graduate University (research unit)",
+      "url": "https://www.oist.jp/research/research-units/ecsu",
+      "fields": [
+        "hri",
+        "other"
+      ],
+      "fit": "low",
+      "focus": "Assoc. Prof. Tom Froese ศึกษาจิตใจกับพฤติกรรมอัจฉริยะด้วยกรอบ irruption theory และจิตวิทยา/ปรัชญาของ mind; หุ่นยนต์ปรากฏเป็นอุปกรณ์ในแล็บ (Torobo Arm, Legobots) พร้อม Enactive Torch, eye tracker, EEG hyperscanning — ไม่ใช่แล็บหุ่นยนต์ขาหรือควบคุม",
+      "members": "PI 1 · postdoc 4 · PhD 1 · technician 2 · administrator 1 · รวม 9 คน (นับจากหน้า Members เมื่อ 2026-11-24)",
+      "members_n": 9,
+      "intl": "เว็บเป็นภาษาอังกฤษ; สมาชิกคนหนึ่งเป็น JSPS Postdoctoral Fellow",
+      "alumni": "PhD ที่จบแล้ว 6 คน (2025-2026) แต่หน้าไม่ระบุว่าไปที่ไหนต่อ",
+      "join": "หน้า unit ไม่ระบุตำแหน่งว่าง; PhD สมัครผ่านการคัดเลือกกลางของ OIST",
+      "levels": [
+        "phd"
+      ],
+      "recent": [
+        "ไม่พบข้อมูลบนเว็บ"
+      ],
+      "src": [
+        {
+          "title": "ECSU home",
+          "url": "https://www.oist.jp/research/research-units/ecsu"
+        },
+        {
+          "title": "ECSU Members",
+          "url": "https://www.oist.jp/research/research-units/ecsu/members"
+        }
+      ],
+      "unverified": [
+        "รายชื่อ publication ล่าสุด",
+        "ขั้นตอนรับ intern/postdoc ของ unit"
+      ]
+    }
+  ],
+  "funding": [
+    "OIST PhD: เงินสนับสนุนเริ่มประมาณ 2.6 ล้านเยนต่อปี (ต้องเสียภาษี) ปีแรก และเพิ่มตามความก้าวหน้าถึงประมาณ 3.6 ล้านเยน; ค่าเล่าเรียนอยู่ในแพ็กเกจ; หอพัก 21,600 เยน/เดือน (ห้องเดี่ยว) หรือ 18,000 เยน/เดือนต่อคน (ห้องคู่) พร้อมเฟอร์นิเจอร์",
+    "OIST Research Internship: 2,400 เยนต่อวันทำงาน + ตั๋วเครื่องบินไป-กลับ 1 เที่ยว + ที่พักพร้อมเฟอร์นิเจอร์ (หน้า Program Description)",
+    "นักศึกษา OIST ถูกส่งเสริมให้สมัครทุนภายนอก (เช่น JSPS) และ OIST ใช้ค่า research assistantship เสริมให้ได้ (Student Support page)"
+  ],
+  "funding_src": [
+    {
+      "title": "OIST Student Support",
+      "url": "https://www.oist.jp/education/student-support"
+    },
+    {
+      "title": "OIST Research Internship — Program Description",
+      "url": "https://www.oist.jp/admissions/research-internship/program-description"
+    }
+  ],
+  "notes": "OIST ไม่มีหลักสูตรปริญญาโทแยก: รับเข้า PhD 5 ปี (ผู้จบ ป.ตรีหรือ ป.โทสมัครได้) และมีโปรแกรม Research Internship 4-6 เดือน; ไม่พบ unit ที่ทำหุ่นยนต์ขา/humanoid โดยตรงในหน้า Robotics ของ OIST (มี 2 unit: NCU และ CNRU); FAQ ของ OIST ระบุให้ไม่ติดต่ออาจารย์เพื่อขอการสนับสนุนก่อนสมัคร"
+}

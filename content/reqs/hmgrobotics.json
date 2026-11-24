@@ -1,0 +1,64 @@
+{
+  "inst": "hmgrobotics",
+  "checked": "2026-11-24",
+  "levels": {
+    "job": {
+      "programmes": "Hyundai Motor Group Robotics LAB (Hyundai Motor/Kia) ที่เกาหลี สมัครผ่าน talent.hyundai.com; หน้าอ่านได้เฉพาะหน้าคิว (netFunnel) จึงไม่เห็นประกาศ; ตำแหน่งตัวอย่างที่เคยลงที่ aggregator (หมดอายุ): Robotics Service System Development, Bi-Manipulator Control",
+      "language": [
+        "ไม่พบข้อกำหนดภาษาเกาหลีหรืออังกฤษจากหน้าทางการ (อ่านหน้า talent.hyundai.com ไม่ได้)"
+      ],
+      "academic": [
+        "Hyundai Motor Group Global Tech Talent Recruitment 2026: ป.ตรี/โท/เอก สาย STEM หรือผู้กำลังจะจบ เริ่มงานได้ไม่เกิน ส.ค. 2027 (ตำแหน่ง Boston Dynamics เท่านั้นที่เห็นบนหน้านั้น)"
+      ],
+      "special": [
+        "ไม่พบข้อความเรื่อง visa sponsorship ของ Hyundai Motor Company บนหน้าที่อ่านโดยตรง (ผลค้นหาระบุว่ารอบ Global Tech Talent ให้ visa support สำหรับตำแหน่งที่เกาหลี แต่ไม่ยืนยันจากหน้าทางการที่อ่านได้)",
+        "ประกาศเกาหลีมักมีเงื่อนไขเกณฑ์ทหารของผู้สมัครชาย เช่นที่ Mobis; ไม่ยืนยันสำหรับ Hyundai Motor",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์; ภาษาเกาหลีจำเป็นในชีวิตประจำวันที่ Uiwang (ประเมิน ไม่ใช่ข้อความทางการ)"
+      ],
+      "docs": [
+        "ไม่พบ"
+      ],
+      "deadlines": [],
+      "fees": "",
+      "how": "เส้นทางที่เป็นไปได้: จบ ป.โท ที่ Kookmin ในเกาหลี (ศิษย์เก่า RC Lab บางส่วนเข้า Hyundai Motor Robotics Lab ตามที่ผู้ใช้แจ้ง) แล้วสมัครผ่าน talent.hyundai.com เมื่อมีประกาศ (เกาหลีเรียน TOPIK/ภาษาเกาหลีช่วยมาก) หรือผ่านแคมเปญ Global Tech Talent รอบถัดไป; ควรตามประกาศและงาน job fair ของ Hyundai",
+      "src": [
+        {
+          "title": "Hyundai Motor Company Careers (talent.hyundai.com; อ่านได้เฉพาะหน้าคิว)",
+          "url": "https://talent.hyundai.com"
+        },
+        {
+          "title": "Hyundai Motor Group Robotics LAB (robotics.hyundai.com; หน้า JavaScript อ่านได้เฉพาะชื่อ)",
+          "url": "https://robotics.hyundai.com/"
+        },
+        {
+          "title": "Hyundai Motor Group Tech Talent Forum 2026 (Hyundai Newsroom)",
+          "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001272"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "ไม่พบโครงการ intern เฉพาะของ Robotics LAB บนหน้าที่อ่านได้",
+      "language": [],
+      "academic": [],
+      "special": [
+        "ไม่พบข้อมูล"
+      ],
+      "docs": [],
+      "deadlines": [],
+      "fees": "",
+      "how": "ตรวจที่ talent.hyundai.com เมื่อเปิดรอบ intern/연구장학생 ของ Hyundai Motor Company",
+      "src": [
+        {
+          "title": "Hyundai Motor Company Careers (talent.hyundai.com; อ่านได้เฉพาะหน้าคิว)",
+          "url": "https://talent.hyundai.com"
+        }
+      ]
+    }
+  },
+  "scholarships": [],
+  "unverified": [
+    "talent.hyundai.com และ robotics.hyundai.com ใช้ JavaScript/คิว อ่านประกาศและเนื้อหาไม่ได้",
+    "ไม่พบข้อความ visa sponsorship, เกณฑ์ภาษา, intern ของ Robotics LAB จากหน้าทางการ",
+    "หน้า MIT CAPD ของ Global Tech Talent Recruitment 2026 ตอบ HTTP 410 ไม่ได้อ่าน"
+  ]
+}

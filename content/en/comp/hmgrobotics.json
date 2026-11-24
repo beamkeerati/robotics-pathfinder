@@ -1,0 +1,27 @@
+{
+  "inst": "hmgrobotics",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "job",
+      "what": "New hiring plan of Boston Dynamics (a Hyundai group company) at Waltham MA",
+      "value": "1,250 positions by 2033",
+      "year": "2026",
+      "official": true,
+      "note": "This is a Boston Dynamics figure, not Robotics LAB; no application figures for Robotics LAB found",
+      "src": {
+        "title": "Boston Dynamics expands Massachusetts footprint (2026-06-24)",
+        "url": "https://bostondynamics.com/news/boston-dynamics-expands-massachusetts-footprint-with-new-323000-square-foot-facility-in-waltham/"
+      }
+    }
+  ],
+  "signals": [
+    "Hyundai Motor Group plans to send Atlas to the Metaplant America factory in 2028 (parts sequencing) and 2030 (assembly) per news reports, suggesting demand for robotics engineers in the group will grow",
+    "The 2026 Global Tech Talent Recruitment round had no Robotics LAB positions open to international applicants (only Boston Dynamics)"
+  ],
+  "read": "Assessed that Robotics LAB is a more realistic route than Boston Dynamics for a Kookmin RC Lab graduate, because it is in Korea and alumni have already gone there, but postings are few and in Korean, so Korean must be prepared and postings watched (an assessment, not a fact)",
+  "unverified": [
+    "No number of applicants or acceptance rate for Robotics LAB found",
+    "No number of positions actually open on talent.hyundai.com found"
+  ]
+}

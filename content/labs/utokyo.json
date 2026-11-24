@@ -1,0 +1,130 @@
+{
+  "inst": "utokyo",
+  "directory": {"title": "UTokyo Graduate School of Information Science and Technology (IST) — Department of Mechano-Informatics: Faculty and Labs (教員と研究室)", "url": "https://www.i.u-tokyo.ac.jp/edu/course/m-i/members.shtml"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "jsk",
+      "name": "JSK Robotics Laboratory (Jouhou System Kougaku)",
+      "pi": "Kei Okada",
+      "dept": "Department of Mechano-Informatics, Graduate School of Information Science and Technology (IST)",
+      "url": "https://www.jsk.t.u-tokyo.ac.jp/",
+      "fields": ["humanoid", "control", "manipulation", "aerial", "legged"],
+      "fit": "medium",
+      "focus": "แล็บหุ่นยนต์ฮิวมานอยด์ที่ใกล้ตัวที่สุดของ UTokyo: แพลตฟอร์ม HRP-2 หลายรุ่น, JAXON (ฮิวมานอยด์กำลังสูง), Biped Robot Platform, หุ่นกล้ามเนื้อ-โครงกระดูก (Kojiro, Kenshiro, Kengoro) และหุ่นยนต์บิน multi-rotor/multi-link; อาจารย์ Kunio Kojima ทำ high-output humanoid และ motion control หน้า research ไม่ได้กล่าวถึง RL หรือ locomotion ของขาโดยตรง",
+      "members": "อาจารย์ 1 · lecturer 2 · assistant professor 5 · cooperating chair 1 · technical staff 1 · PhD 23 (D1 4 · D2 9 · D3 10) · MS 26 (M1 11 · M2 15) · B4 7 · รวม 66 คน (นับจากหน้า Members)",
+      "members_n": 66,
+      "intl": "เว็บเป็นภาษาอังกฤษ (มีลิงก์ภาษาญี่ปุ่น); ไม่พบข้อมูลสัดส่วนนักศึกษาต่างชาติบนเว็บ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (ผลค้นหาระบุว่า Junichi Urata และ Yuto Nakanishi ออกไปตั้ง SCHAFT แต่ไม่ได้อ่านจากหน้าทางการของแล็บ)",
+      "join": "เว็บแล็บไม่มีหน้า join; หน้า information ให้ที่อยู่ (Engineering Bldg. 2, Hongo) และโทรศัพท์เท่านั้น ต้องสมัครผ่านหลักสูตร IST Mechano-Informatics (ดู reqs/utokyo) และสอบถามแล็บล่วงหน้าตามที่ FAQ ของ IST แนะนำให้ติดต่อภาควิชาก่อนยื่น",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "JSK Lab home", "url": "https://www.jsk.t.u-tokyo.ac.jp/"},
+        {"title": "JSK Members", "url": "https://www.jsk.t.u-tokyo.ac.jp/members.html"},
+        {"title": "JSK Research", "url": "https://www.jsk.t.u-tokyo.ac.jp/research.html"},
+        {"title": "JSK Information", "url": "https://www.jsk.t.u-tokyo.ac.jp/information.html"}
+      ],
+      "unverified": ["รายชื่อผลงานล่าสุด (หน้า Papers ไม่ได้เปิดอ่าน และหน้า news ล่าสุดบนเว็บหยุดที่ปี 2021)", "alumni destinations", "ช่องทางสมัคร/รับ intern", "สัดส่วนนักศึกษาต่างชาติ", "ว่าแล็บทำ RL สำหรับ legged locomotion หรือไม่ (หน้า research ไม่กล่าวถึง)"]
+    },
+    {
+      "id": "isi",
+      "name": "Laboratory for Intelligent Systems and Informatics (ISI Lab, Kuniyoshi Lab)",
+      "pi": "Yasuo Kuniyoshi",
+      "dept": "Department of Mechano-Informatics, IST",
+      "url": "https://www.isi.imi.i.u-tokyo.ac.jp/",
+      "fields": ["humanoid", "rl", "soft", "other"],
+      "fit": "medium",
+      "focus": "ระบบอัจฉริยะที่มีตัวตนทางกายภาพ (embodiment): baby robot, brain simulation, global dynamics และ standing-up humanoid; ใช้ machine learning ร่วมกับเซนเซอร์/แอคทูเอเตอร์ใหม่ ผู้ร่วมกำกับ Kohei Nakajima ทำ reservoir computing และ soft robotics",
+      "members": "คณาจารย์ 5 · postdoc/นักวิจัย 8 · PhD 16 · MS 17 · B4 6 · อื่น ๆ 6 · รวม 58 รายการ (57 คนถ้าชื่อ Koki Nakagawa ซ้ำเป็นคนเดียวกัน)",
+      "members_n": 58,
+      "intl": "เว็บมี 2 ภาษา (ญี่ปุ่น/อังกฤษ); มี research student 1 คนจาก Università di Genova; ไม่พบสัดส่วนนักศึกษาต่างชาติ",
+      "alumni": "หน้า Member แสดงรายชื่อ alumni ปี 2003-2026 แยกตามปีและระดับ (PhD/MS/ปริญญาตรี) แต่ไม่ได้นับปลายทาง; ตัวอย่างที่ได้เป็นอาจารย์: Ryuma Niiyama (Meiji University), Satoshi Nishikawa (Kyushu University)",
+      "join": "หน้า Contact ไม่อธิบายขั้นตอนสมัคร มีลิงก์ 'For Prospective Members' แยกต่างหาก (ไม่ได้เปิดอ่าน) ต้องสมัครผ่านหลักสูตร IST Mechano-Informatics",
+      "levels": ["ms", "phd"],
+      "recent": ["ผลงานใน Nature Communications พร้อมแถลงข่าว (พ.ย. 2026, หน้าแรกของแล็บ)", "รางวัล IROS 2026 Outstanding WiRA Student Paper (finalist)"],
+      "src": [
+        {"title": "ISI Lab home", "url": "https://www.isi.imi.i.u-tokyo.ac.jp/"},
+        {"title": "ISI Lab Member", "url": "https://www.isi.imi.i.u-tokyo.ac.jp/member/"},
+        {"title": "ISI Lab Contact", "url": "https://www.isi.imi.i.u-tokyo.ac.jp/contact/"}
+      ],
+      "unverified": ["ผลงานด้าน legged locomotion / RL ที่ชัดเจน (หน้าแรกไม่ระบุ)", "จำนวน alumni แยกตามปลายทาง", "หน้า For Prospective Members"]
+    },
+    {
+      "id": "trail",
+      "name": "TRAIL (Tokyo Robotics and AI Lab) — Matsuo-Iwasawa Lab",
+      "pi": "",
+      "dept": "Matsuo-Iwasawa Lab, The University of Tokyo (กลุ่มย่อย robot learning)",
+      "url": "https://trail.t.u-tokyo.ac.jp/ja",
+      "fields": ["rl", "manipulation", "planning", "other"],
+      "fit": "medium",
+      "focus": "กลุ่มย่อยของ Matsuo-Iwasawa Lab ที่ทำ robot learning เพื่อให้เกิดความฉลาดในโลกจริง: robot navigation แบบ continual learning, การเรียนรู้จากข้อมูล offline, การวัด policy/environment ของ RL, หุ่นตัดแต่งองุ่น (DEMETER) และระบบหุ่นยนต์บ้าน; RL เป็นหัวข้อหลักแต่หน้าเว็บไม่กล่าวถึงหุ่นขา/ฮิวมานอยด์",
+      "members": "หน้าแรกแสดงคณาจารย์และนักวิจัย 10 คน (ไม่มีจำนวนรวมนักศึกษา); Yutaka Matsuo (ศาสตราจารย์) และ Yusuke Iwasawa (รองศาสตราจารย์) ปรากฏในรายชื่อ",
+      "members_n": null,
+      "intl": "มีเว็บภาษาอังกฤษ แต่ข้อความหลักเป็นภาษาญี่ปุ่น; ไม่พบข้อมูลนักศึกษาต่างชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ประกาศรับสมาชิกปี 2026 เปิดให้นักศึกษาปริญญาตรีของ UTokyo (ประกาศ 24 พ.ค. 2026) ติดต่อ trail@weblab.t.u-tokyo.ac.jp; ไม่พบเส้นทางสำหรับนักศึกษาต่างชาติระดับ MS/PhD",
+      "levels": [],
+      "recent": [],
+      "src": [
+        {"title": "TRAIL home (ja)", "url": "https://trail.t.u-tokyo.ac.jp/ja"}
+      ],
+      "unverified": ["หัวหน้ากลุ่ม TRAIL", "จำนวนสมาชิกรวม", "ระดับที่รับนักศึกษาต่างชาติ", "alumni", "รายชื่อผลงานล่าสุด", "สังกัดภาควิชา/หลักสูตรที่ต้องสมัคร"]
+    },
+    {
+      "id": "ynl",
+      "name": "Dynamics Control Systems Lab (Fukao Lab)",
+      "pi": "Takanori Fukao",
+      "dept": "Department of Mechano-Informatics, IST",
+      "url": "https://www.ynl.t.u-tokyo.ac.jp/wp/",
+      "fields": ["control", "field", "driving", "aerial", "humanoid"],
+      "fit": "low",
+      "focus": "field robotics: ขับขี่อัตโนมัติ/platooning ของรถบรรทุกเล็กและรถเกษตร, หุ่นเก็บเกี่ยวกะหล่ำ/หัวหอม/แอปเปิลด้วย deep learning, รถยก, โดรนและเรือเหาะ; เมนูเว็บมีหมวด humanoid robotics และ sports robotics ด้วย (Takuzumi Nishio ในหน้าคณาจารย์ระบุ field robotics, flying robots และ humanoids)",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้า members ที่ลองเปิดเป็น 404)",
+      "members_n": null,
+      "intl": "เมนูมีลิงก์ภาษาญี่ปุ่น; ไม่พบข้อมูลนักศึกษาต่างชาติ",
+      "alumni": "เว็บมีเมนู alumni แต่ไม่ได้เปิดอ่านจนนับได้",
+      "join": "ไม่พบข้อมูลบนเว็บ; สมัครผ่านหลักสูตร IST Mechano-Informatics",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "Dynamics Control Systems Lab", "url": "https://www.ynl.t.u-tokyo.ac.jp/wp/"},
+        {"title": "IST Mechano-Informatics — Faculty and Labs", "url": "https://www.i.u-tokyo.ac.jp/edu/course/m-i/members.shtml"}
+      ],
+      "unverified": ["จำนวนสมาชิก", "alumni", "ช่องทางสมัครของแล็บ", "ผลงานล่าสุด", "ขอบเขตงาน humanoid ของ Nishio"]
+    },
+    {
+      "id": "harada",
+      "name": "Harada Lab (Machine Intelligence Laboratory)",
+      "pi": "Tatsuya Harada",
+      "dept": "Department of Mechano-Informatics, IST",
+      "url": "https://www.mi.t.u-tokyo.ac.jp/",
+      "fields": ["manipulation", "perception", "rl"],
+      "fit": "low",
+      "focus": "หน้าคณาจารย์ของ IST ระบุ intelligent robots และการรู้จำภาพในโลกจริง; หน้าแรกของแล็บเน้น video recognition, content generation, causal inference และมีข่าวโครงการ dexterous manipulation ของ Prof. Harada กับทีมที่ชนะการแข่งขัน robotics foundation model post-training ที่ RSS 2026",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้าแรกมีลิงก์ /members แต่ไม่ได้เปิดอ่าน)",
+      "members_n": null,
+      "intl": "มีเว็บภาษาอังกฤษ (/en)",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าแรกไม่มีข้อมูลการสมัคร; ติดต่อ staff(at)mi.t.u-tokyo.ac.jp",
+      "levels": ["ms", "phd"],
+      "recent": ["ทีมชนะ robotics foundation model post-training competition ที่ RSS 2026 (หน้าแรกของแล็บ)"],
+      "src": [
+        {"title": "Harada Lab home", "url": "https://www.mi.t.u-tokyo.ac.jp/"},
+        {"title": "IST Mechano-Informatics — Faculty and Labs", "url": "https://www.i.u-tokyo.ac.jp/edu/course/m-i/members.shtml"}
+      ],
+      "unverified": ["จำนวนสมาชิก", "alumni", "ขั้นตอนสมัครสำหรับต่างชาติ", "ผลงาน robotics ที่เป็นหัวข้อหลักของแล็บ"]
+    }
+  ],
+  "funding": [
+    "MEXT Scholarship (Embassy Recommendation) ผ่านสถานทูตญี่ปุ่น: ค่าครองชีพ 143,000-145,000 เยน/เดือน ยกเว้นค่าเล่าเรียน และตั๋วเครื่องบินไป-กลับ (ตามหน้า Study in Japan)",
+    "SPRING GX ของ UTokyo (ป.เอกเท่านั้น): นักศึกษาต่างชาติได้ 180,000 เยน/เดือน (ต.ค. 2026-มี.ค. 2027) แล้วลดเหลือ 90,000 เยน/เดือนตั้งแต่เม.ย. 2027 พร้อม research grant 360,000 เยน/ปี (รอบเข้า ต.ค. 2026)",
+    "UTokyo Fellowship: 200,000 เยน/เดือน สำหรับนักศึกษาต่างชาติที่เรียนด้วยทุนตนเอง ยื่นผ่านบัณฑิตวิทยาลัยที่สังกัด"
+  ],
+  "funding_src": [
+    {"title": "SPRING GX application guideline (Oct 2026 enrollment)", "url": "https://spring-gx.adm.s.u-tokyo.ac.jp/en/pdf/overview_202610.pdf"},
+    {"title": "UTokyo Fellowship", "url": "https://www.u-tokyo.ac.jp/en/prospective-students/fellowship.html"},
+    {"title": "Study in Japan — MEXT scholarships", "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"}
+  ],
+  "notes": "ข้อควรรู้: (1) UTokyo ไม่มีกลุ่ม legged locomotion/RL ที่เด่นชัดใน Dept. of Mechano-Informatics ที่อ่านได้จากเว็บ — ที่ใกล้สุดคือ JSK (humanoid) และ ISI; (2) Ko Yamamoto (humanoid control) เคยเป็นรองศาสตราจารย์ใน Mechano-Informatics ของ UTokyo แต่ข้อมูลในผลค้นหาระบุว่าตำแหน่งสิ้นสุด 2026-04 และย้ายไป University of Tsukuba (H2R-Lab) จึงไม่ได้ลงเป็นแล็บ UTokyo; (3) FAQ ของ IST ระบุว่าการติดต่ออาจารย์ก่อนสมัครขึ้นกับภาควิชา และไม่อนุญาตให้เข้าเยี่ยมแล็บหลังยื่นใบสมัคร; (4) ไม่ต้องใช้ภาษาญี่ปุ่นในการสอบและเรียนให้จบตามที่ IST ระบุ แต่บางวิชาสอนเป็นภาษาญี่ปุ่นเท่านั้น; (5) ไม่พบแล็บใน Graduate School of Engineering (เช่น Mechanical Engineering) ที่ทำ legged RL จากการค้นหา จึงยังไม่ครอบคลุม"
+}

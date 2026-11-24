@@ -1,0 +1,87 @@
+{
+  "inst": "seoultech",
+  "directory": {"title": "SeoulTech Mechanical Engineering Program: laboratories list", "url": "https://mech.seoultech.ac.kr/en/research/labor"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "kim-jy",
+      "name": "Legged/humanoid robotics group of Prof. Jung-Yup Kim (lab name not found on the web)",
+      "pi": "Jung-Yup Kim",
+      "dept": "School of Mechanical Systems Engineering / Intelligent Robotics Engineering (Department of Mechanical Design and Robot Engineering)",
+      "url": "https://pure.seoultech.ac.kr/en/persons/jung-yup-kim/",
+      "fields": ["legged", "humanoid", "rl", "control"],
+      "fit": "high",
+      "focus": "Latest work: bipedal robots STOB-v3 and SUBO-2 with RL-based locomotion, a quadruped with 3D-printed TPMS feet combined with deep RL (saves 1.4-6.2% battery), a radial underwater quadruped, and hybrid locomotion; earlier work was a hydraulic biped humanoid and Little Crabster (per the publication list)",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "No lab website found; the Department of Mechanical Design and Robot Engineering accepts international students (see notes). Email the professor before applying — the email address was not verified from a web page",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Development of Bipedal Robot STOB-v3 and Reinforcement Learning-Based Locomotion Control Considering a Single Rigid Body Model (IJPEM, 2026)",
+        "Reinforcement Learning Framework for Improving Real-World Performance of the Bipedal Robot SUBO-2 with Low-Backdrivability (IJPEM, 2026)",
+        "Energy-efficient Quadruped Robot Locomotion Via TPMS-Based Foot Design and Deep Reinforcement Learning (IJPEM-Green Technology, 2026, with Keun Park)"
+      ],
+      "src": [
+        {"title": "SeoulTech Pure profile: Jung-Yup Kim", "url": "https://pure.seoultech.ac.kr/en/persons/jung-yup-kim/"},
+        {"title": "EurekAlert: TPMS feet for quadruped robots", "url": "https://www.eurekalert.org/news-releases/1138242"}
+      ],
+      "unverified": ["Lab name and lab website", "Number of members", "Alumni", "Contact channel / open positions", "RA funding"]
+    },
+    {
+      "id": "mrl",
+      "name": "Mobile Robotics Laboratory (MRL)",
+      "pi": "Seung Jae Lee",
+      "dept": "SeoulTech (department not stated on page)",
+      "url": "https://mrl.seoultech.ac.kr/subList/20000005429",
+      "fields": ["control", "planning", "slam", "aerial", "manipulation"],
+      "fit": "low",
+      "focus": "Autonomous mobile robots: optimal / robust / adaptive control, new robot mechanisms, path planning, sensor fusion and machine learning on robot data; platforms are flying robots and wheeled robots",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Graduate applicants email Prof. Lee (seungjae_lee@seoultech.ac.kr) with their education history, research goals and reasons for wanting to study; also accepts undergraduate interns and capstone students (To Prospective Students page)",
+      "levels": ["intern", "ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "MRL prospective students", "url": "https://mrl.seoultech.ac.kr/subList/20000005429"},
+        {"title": "MRL About Us", "url": "https://mrl.seoultech.ac.kr/subList/20000005373"}
+      ],
+      "unverified": ["The PI's department", "Number of members", "Alumni", "Recent work"]
+    },
+    {
+      "id": "neuro-robotics",
+      "name": "Neuro Robotics Lab",
+      "pi": "Jinhyun Kim",
+      "dept": "Mechanical Engineering Program",
+      "url": "https://mech.seoultech.ac.kr/en/research/labor",
+      "fields": ["field", "control", "other"],
+      "fit": "low",
+      "focus": "Underwater robots (AUV, hull-cleaning robots), underwater localisation, and robust position/velocity tracking control (per the department's lab list)",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [{"title": "SeoulTech Mechanical Engineering: labs", "url": "https://mech.seoultech.ac.kr/en/research/labor"}],
+      "unverified": ["Lab website", "Members", "Alumni", "How to apply"]
+    }
+  ],
+  "funding": [
+    "GKS University Track: per the NIIED 2026 guideline, SeoulTech is Type A and has an R&D program quota of 3 places in the Department of Mechanical Design and Robot Engineering (16 places in the Department of Electrical and Information Engineering); GKS benefits: tuition (the entrance fee is waived by the university), airfare, Korean language training, monthly allowance — SeoulTech's own scholarship page does not mention GKS by name",
+    "International Graduate Student Scholarship (all new entrants, first semester): 50-100% tuition reduction, averaging about 75% per department; later semesters 50-100% if GPA is 3.5 or above, at least 6 credits are registered, and no course is below C0; does not cover the programme fee; only one award at a time among SIS / GKS / Alliance",
+    "SeoulTech Alliance Scholarship: full tuition + first-year dormitory, only for graduates of partner universities (the global.seoultech page lists partners from Malaysia, Thailand, Indonesia, Russia, Kazakhstan, Myanmar, Vietnam — which Thai universities are included was not checked)",
+    "Key Partner Country (ODA) Scholarship: full tuition + 500,000 KRW/month for 4 semesters; conditions GPA 4.0/4.5 or above, or top 10%; TOPIK 5 or IELTS 6.5 — unconfirmed whether Thailand is on the ODA country list",
+    "Lab funding (RA stipend): Not found on the web"
+  ],
+  "funding_src": [
+    {"title": "SeoulTech Graduate: scholarships for international students", "url": "https://en.seoultech.ac.kr/adm/graduate/scholar"},
+    {"title": "SeoulTech Global: scholarship page", "url": "https://global.seoultech.ac.kr/apply/scholar"},
+    {"title": "NIIED 2026 GKS-G Application Guidelines (copy hosted on esteri.it)", "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"}
+  ],
+  "notes": "At SeoulTech the clearest legged/humanoid work is Prof. Jung-Yup Kim's group, but no lab website or member list was found — email directly. The Mechanical Engineering Program's lab directory that was checked has no lab with legged/humanoid in its name. Other labs in Intelligent Robotics (BK21 Human-Centered Robot System) were not checked because no website could be found."
+}

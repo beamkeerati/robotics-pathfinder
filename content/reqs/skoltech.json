@@ -1,0 +1,144 @@
+{
+  "inst": "skoltech",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "MSc 2 ปี 120 ECTS สอนภาษาอังกฤษทั้งหมด ที่เกี่ยวข้อง: AI Robotics (ร่วมกับ Yandex), Engineering Systems: Aerospace, Robotics, and Digital Engineering, Artificial Intelligence and Machine Learning, Advanced Manufacturing Technologies, Applied Computational Mechanics, Digital Electrical Energy ฯลฯ",
+      "language": [
+        "ผู้ที่ไม่ได้เรียนเป็นภาษาอังกฤษต้องแสดงความสามารถ: TOEFL iBT ขั้นต่ำ 72",
+        "หรือ TOEFL ITP ขั้นต่ำ 543, SCT 'Linguatest' Academic English 66, Duolingo English Test ระดับ B2 ขึ้นไป",
+        "หรือหนังสือรับรองจากมหาวิทยาลัยว่าสอนเป็นภาษาอังกฤษ (ลงวันที่ ลงนาม ประทับตรา)",
+        "ถ้าไม่มีผลสอบ ผู้ถูกเรียกสัมภาษณ์สอบ English ภายใน Skoltech ฟรีในวัน Selection Weekend"
+      ],
+      "academic": [
+        "ปริญญาตรีสาขาคณิตศาสตร์ CS ICT หรือสาขาที่เกี่ยวข้อง (AI Robotics) รวมความรู้ calculus, differential equations, linear algebra, probability/statistics, discrete math และการเขียนโปรแกรม",
+        "หน้าที่อ่านได้ไม่ระบุ GPA ขั้นต่ำ หรืออายุ"
+      ],
+      "special": [
+        "หน้าทางการไม่ได้ระบุให้หาอาจารย์ที่ปรึกษาก่อนสมัคร MSc (เลือกโปรแกรมแล้วสมัครผ่านระบบ)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์; ให้ส่งประกาศนียบัตรและรางวัลซึ่งไม่บังคับแต่เพิ่มโอกาส",
+        "ขั้นตอน: ยื่นใบสมัครใน SIA → ทดสอบวิชาออนไลน์ (มี proctor) → Selection Weekend ที่มอสโก (สัมภาษณ์ + entrepreneurship challenge และสอบข้อเขียนคณิตศาสตร์ในบางโปรแกรมเช่น AI Robotics) → offer / waiting list / reject",
+        "AI Robotics: อาจารย์ที่ปรึกษา 2 คน (Skoltech + Yandex) และ industry immersion 8 สัปดาห์",
+        "เริ่มลงทะเบียนราวเดือนสิงหาคม (matriculation ก.ค.–ส.ค.); ผู้สมัครที่ถูก reject สมัครซ้ำในปีเดียวกันไม่ได้"
+      ],
+      "docs": [
+        "CV (อังกฤษ)",
+        "Motivation letter 500–1,000 คำ (อังกฤษ)",
+        "จดหมายแนะนำ 2 ฉบับ (ผู้ควบคุมโครงงาน/อาจารย์ มีช่องทางติดต่อ; แปลเป็นอังกฤษ)",
+        "ปริญญาบัตรหรือทรานสคริปต์ (แปลเป็นอังกฤษ)",
+        "หลักฐานภาษาอังกฤษ; ใบรับรอง/รางวัล (ไม่บังคับ)"
+      ],
+      "deadlines": [
+        { "label": "ช่วงรับสมัครตามกฎ 2026 (รอบเข้าเรียน ก.ย. 2026)", "date": "2026-08-25", "note": "กฎรับเข้า MSc 2026 ระบุ 20 มิ.ย.–25 ส.ค. 2026 (เลื่อนได้); รอบเข้า 2027 ยังไม่เปิดรับ เว็บแจ้งให้กลับมาดูช่วงฤดูใบไม้ร่วง/สมัครรับแจ้งเตือน" }
+      ],
+      "fees": "ไม่มีค่าเล่าเรียนสำหรับผู้ผ่านการคัดเลือก (Skoltech ออกให้); ได้ทุนเงินเดือน 40,000 รูเบิลต่อเดือนขึ้นไป (สูงสุดถึง 55,000 สำหรับ AI Robotics ผู้ได้คะแนนสูง) และประกันสุขภาพ; ค่าสมัคร 1,000 RUB (บัตรรัสเซีย) หรือ 50 USD (บัตรต่างประเทศ)",
+      "how": "เลือกโปรแกรมและเตรียมเอกสาร → ส่งใบสมัครผ่าน apply.skoltech.ru (ระบบ SIA) พร้อมจ่ายค่าสมัคร → ทำข้อสอบวิชาออนไลน์ 1–2 วันหลังปิดรับ → ผู้ผ่านเข้าสัมภาษณ์/Selection Weekend ที่มอสโก (ที่พักหอพักให้ในสุดสัปดาห์) → รับผล ประมาณ 1 สัปดาห์",
+      "src": [
+        { "title": "Skoltech Admissions", "url": "https://www.skoltech.ru/en/admissions" },
+        { "title": "How to get into Skoltech: the ultimate guide", "url": "https://student.skoltech.ru/how-to-get-into-skoltech" },
+        { "title": "MSc AI Robotics", "url": "https://msc.skoltech.ru/ai_robotics" },
+        { "title": "Skoltech MSc programs", "url": "https://www.skoltech.ru/en/msc-studies" },
+        { "title": "MSc Admission Rules 2026 (PDF)", "url": "https://back.skoltech.ru/storage/app/media/Admissions/msc-admission-rules-2026.pdf" }
+      ]
+    },
+    "phd": {
+      "programmes": "PhD (สอนภาษาอังกฤษ) ที่เกี่ยวข้อง: Engineering Systems, Computational and Data Science and Engineering, Mathematics and Mechanics (Mechanics / Computational Mechanics tracks) ฯลฯ; มีเส้นทาง 2+3 จาก MSc AI Robotics ไป PhD ตามหน้า AI Robotics",
+      "language": [
+        "หลักฐานภาษาอังกฤษใน portfolio: TOEFL iBT ≥72 หรือ TOEFL ITP ≥543",
+        "Duolingo English Test ระดับ ≥B2 หรือใบรับรอง Skoltech ระดับ ≥B2",
+        "กฎรับเข้า PhD 2026 ยังมีตารางระดับสูง (TOEFL iBT 95 / ITP 620 / DET C1 / Linguatest 86) ซึ่งอยู่ในส่วนเกณฑ์อื่น — หน้าที่อ่านไม่ได้ชัดเจนว่าใช้ตอนไหน (ตรวจกับ admissions@skoltech.ru)",
+        "ไม่พบ IELTS ในรายการของกฎรับเข้า PhD 2026"
+      ],
+      "academic": [
+        "ปริญญาโทหรือ specialist (หรือเทียบเท่าที่ Skoltech รับรอง) ที่ยังไม่หมดอายุในวันปิดรับ",
+        "เอกสารการศึกษาต่างประเทศต้องมีใบรับรองการเทียบวุฒิ (recognition) ตามกฎรัสเซียหรือใบเทียบของ Skoltech",
+        "หน้าที่อ่านไม่ระบุ GPA ขั้นต่ำ หรืออายุ; จัดอันดับตามคะแนน portfolio"
+      ],
+      "special": [
+        "หน้าที่อ่านได้ไม่ระบุว่าต้องมีอาจารย์ยอมรับก่อนสมัคร (ผลค้นหาแจ้งว่าให้ระบุอาจารย์ที่อยากทำงานด้วย — ไม่ได้เปิดหน้า)",
+        "ผลงานตีพิมพ์ถูกให้คะแนนใน portfolio: 'academic and scientific achievements' 35 คะแนนจาก 100 (ทุน รางวัล โครงการ บทความ grants ประสบการณ์) แต่ไม่ได้บังคับว่าต้องมีจำนวนเท่าใดตอนสมัคร",
+        "คะแนน portfolio รวม 100: ผลงานวิชาการ/วิทยาศาสตร์ 35, motivation letter + จดหมายแนะนำ 20, การศึกษาเพิ่มเติม/ฝึกงาน/ใบรับรอง 15, สัมภาษณ์ 10 (หมวดที่เหลือไม่ได้อ่านครบ)",
+        "สัมภาษณ์โดยคณะกรรมการ (คะแนนเต็ม 10) และ motivation letter เป็นภาษาอังกฤษ (แนะนำ 1 หน้า A4 ราว 2,000 ตัวอักษร)",
+        "การสมัครกรอกเป็นภาษารัสเซียตามกฎ (เอกสารต่างประเทศต้องมีคำแปลรัสเซียที่รับรอง) — ตรวจกับฝ่าย admissions ว่ามีกระบวนการสำหรับต่างชาติอย่างไร"
+      ],
+      "docs": [
+        "เอกสารยืนยันตัวตน, ปริญญา/ทรานสคริปต์ และใบรับรองการเทียบวุฒิ",
+        "หลักฐานภาษาอังกฤษ",
+        "motivation letter (อังกฤษ) และจดหมายแนะนำ",
+        "portfolio หลักฐานผลงาน (ตีพิมพ์ ทุน รางวัล ประสบการณ์) ไม่บังคับแต่ให้คะแนน",
+        "รูปถ่าย 3x4 ซม."
+      ],
+      "deadlines": [
+        { "label": "ช่วงรับสมัครตามกฎ 2026 (รอบเข้าเรียน ก.ย. 2026)", "date": "2026-08-25", "note": "ตามกฎรับเข้า PhD 2026 คือ 20 มิ.ย.–25 ส.ค. 2026; รอบเข้า 2027 ยังไม่เปิดรับ ตามหน้า Admissions" }
+      ],
+      "fees": "ไม่มีค่าเล่าเรียนสำหรับผู้ผ่านการคัดเลือก; ทุน PhD เริ่มต้น 75,000 รูเบิลต่อเดือน (สำหรับผู้ได้คะแนนสูง) ตามหน้า Admissions และมีประกันสุขภาพ; ค่าสมัคร PhD ไม่พบ",
+      "how": "ดูรายการสาขาที่เปิดรับ (ประกาศก่อน 20 ม.ค. ของปีรับ) → เตรียม portfolio + motivation letter + จดหมายแนะนำ → สมัครออนไลน์ → ประเมิน portfolio และสัมภาษณ์โดยคณะกรรมการ → ประกาศผลลำดับ; รอบเข้า 2029 ยังไม่ประกาศ",
+      "src": [
+        { "title": "Skoltech PhD Admission Rules 2026 (PDF)", "url": "https://back.skoltech.ru/storage/app/media/Admissions/phd-admission-rules-2026.pdf" },
+        { "title": "Skoltech Admissions", "url": "https://www.skoltech.ru/en/admissions" },
+        { "title": "Skoltech PhD programs", "url": "https://www.skoltech.ru/en/phd" },
+        { "title": "MSc AI Robotics (2+3 PhD pathway)", "url": "https://msc.skoltech.ru/ai_robotics" }
+      ]
+    },
+    "intern": {
+      "programmes": "Skoltech internship programs ทำงานกับโครงการวิทยาศาสตร์ในศูนย์วิจัยของ Skoltech (หน้าไม่ระบุสาขา)",
+      "language": [],
+      "academic": [],
+      "special": [
+        "หน้าทางการแจ้งว่า 'ขณะนี้ไม่มีตำแหน่งเปิด แต่จะประกาศเร็ว ๆ นี้'"
+      ],
+      "docs": [],
+      "deadlines": [],
+      "fees": "",
+      "how": "ติดตามประกาศที่หน้า Internships ของ Skoltech หรือติดต่อ admissions@skoltech.ru",
+      "src": [
+        { "title": "Skoltech Internships", "url": "https://www.skoltech.ru/en/internship" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Skoltech MSc scholarship (competitive, ทุนเงินเดือนโดย Skoltech)",
+      "levels": ["ms"],
+      "amount": "เริ่มที่ 40,000 รูเบิลต่อเดือน; AI Robotics สูงสุด 55,000 รูเบิลต่อเดือนสำหรับผู้สมัครคะแนนสูงสุด",
+      "covers": "ไม่มีค่าเล่าเรียน (Skoltech ออกให้), เงินเดือน, ประกันสุขภาพสำหรับนักศึกษาต่างชาติ; ไม่ต้องสมัครทุนแยก — ผู้สมัครทุกคนถูกพิจารณาอัตโนมัติ",
+      "eligibility": "ผู้ผ่านการคัดเลือกแข่งขัน; ต้องผ่าน TOEFL iBT ≥72 หรือเทียบเท่า หรือสอบภาษาภายใน",
+      "special": "ไม่ระบุพันธะ/bond ในหน้าที่อ่าน; ไม่ระบุผลงานตีพิมพ์",
+      "deadline": "",
+      "deadline_note": "รอบเข้า 2027 ยังไม่เปิด (เว็บแจ้งให้กลับมาดูช่วงฤดูใบไม้ร่วง)",
+      "url": "https://www.skoltech.ru/en/admissions"
+    },
+    {
+      "name": "Skoltech PhD scholarship (competitive)",
+      "levels": ["phd"],
+      "amount": "เริ่มที่ 75,000 รูเบิลต่อเดือนสำหรับผู้สมัครคะแนนสูงสุด",
+      "covers": "เงินเดือน และประกันสุขภาพสำหรับนักศึกษาต่างชาติ; ไม่มีค่าเล่าเรียน",
+      "eligibility": "ได้ตามผลการคัดเลือก (portfolio + สัมภาษณ์)",
+      "special": "หน้าทางการไม่ระบุพันธะ; จำนวนและรายละเอียดทุนต่อสาขาไม่ระบุ",
+      "deadline": "",
+      "deadline_note": "รอบ 2027 ยังไม่เปิด",
+      "url": "https://www.skoltech.ru/en/admissions"
+    },
+    {
+      "name": "H.R.H. Princess Maha Chakri Sirindhorn Skoltech Scholarship",
+      "levels": ["ms"],
+      "amount": "เงินเดือน 40,000–55,000 รูเบิลต่อเดือน",
+      "covers": "เงินเดือน, ค่าเดินทางไป-กลับไทย–รัสเซีย (reimbursement), industry immersion และ academic mobility, หอพัก Skoltech (ค่าเล่าเรียนของ MSc ไม่มีเรียกเก็บตามระบบปกติของ Skoltech)",
+      "eligibility": "บัณฑิตปริญญาตรีและโทจากประเทศไทย; ปีเข้าเรียน ก.ย. 2026 รับสาขา Data Science, Materials Science, Digital Electrical Energy (AI Robotics/Robotics ไม่อยู่ในรายการ); คัดเลือกโดยคณะกรรมการไทย–รัสเซีย และผู้เข้ารอบสุดท้ายเข้าเฝ้า เจ้าฟ้าฯ เป็นผู้ตัดสินผู้ชนะ 3–4 คน",
+      "special": "สมัครผ่านเว็บ OCSC และมูลนิธิเทคโนโลยีสารสนเทศตามพระราชดำริ (หน้าให้ตรวจเว็บมูลนิธิ); สัมภาษณ์ที่กรุงเทพ/ออนไลน์; ไม่ได้อ่านเงื่อนไข bond; ใช้ไม่ได้กับแผน PhD เพราะเป็นทุน MSc เท่านั้น",
+      "deadline": "",
+      "deadline_note": "หน้าทางการมีช่องวันที่ปิดรับและวันสัมภาษณ์ แต่ข้อความวันที่ไม่ปรากฏในเนื้อหาที่อ่านได้ (โหลดแบบไดนามิก) — ตรวจที่หน้าเว็บโดยตรง",
+      "url": "https://student.skoltech.ru/sirindhorn-scholarship"
+    }
+  ],
+  "unverified": [
+    "วันปิดรับสมัครและวันสัมภาษณ์ของทุน Princess Sirindhorn Skoltech Scholarship: หน้าทางการแสดงเป็นช่องว่างในเนื้อหาที่ดึงได้ — ไม่ได้ยืนยันวัน; รายละเอียดการสมัครผ่าน OCSC / Princess IT Foundation ไม่ได้เปิดอ่าน",
+    "ทุนสำหรับ MSc ปี 2029 (ปีที่เข้า PhD ของ Beam): Princess Sirindhorn เป็นทุน MSc ล้วน ไม่เหมาะกับ PhD ปี 2029",
+    "ข้อกำหนดผลงานตีพิมพ์ขั้นต่ำสำหรับการรับปริญญา PhD ของ Skoltech (หน้า 'publication and presentation requirements' ในหน้า PhD โหลดเนื้อหาแบบ accordion ไม่ได้; ผลค้นหาแจ้งว่าแนะนำ ≥2 บทความ + ≥2 งานประชุม ไม่ได้ยืนยันจากหน้าทางการ)",
+    "ว่าผู้สมัคร PhD ต้องระบุอาจารย์ที่ปรึกษาตอนสมัครหรือไม่ และรูปแบบ research proposal: ไม่ได้ยืนยันจากหน้าทางการ (กฎรับเข้า PhD 2026 กล่าวถึง portfolio และสัมภาษณ์เท่านั้น)",
+    "ตารางภาษาอังกฤษระดับสูงในกฎ PhD 2026 (TOEFL iBT 95 / DET C1 ฯลฯ) ใช้กับขั้นตอนใด ไม่ชัดเจนจากข้อความสองภาษาที่ดึงจาก PDF",
+    "วันรับสมัคร MSc/PhD จริงของรอบ 2026 (ตามหน้า student guide มีกำหนดช่วงอื่น เช่น 6 มิ.ย. เป็นตัวอย่างในหน้าสอบ) กับช่วงในกฎ (20 มิ.ย.–25 ส.ค. 2026) ต่างกัน; ใช้วันตามกฎ",
+    "ค่าสมัคร PhD, วีซ่าและเงื่อนไขการเดินทางไปรัสเซียของคนไทย, postdoc และ job: ไม่ได้อ่านหน้าทางการ จึงไม่ใส่ระดับ postdoc/job",
+    "หน้า MSc Information Science and Technology (msc.skoltech.ru/information-science-and-technology) เป็นข้อมูลเก่า (ระบุช่วงสมัคร 2021) จึงไม่ใช้"
+  ]
+}

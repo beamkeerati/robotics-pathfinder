@@ -1,0 +1,74 @@
+{
+  "inst": "utokyo",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "Expected number of students admitted to the PhD, Department of Mechano-Informatics, IST, Summer exam round AY2027",
+      "value": "Planned intake about 18 (Summer round); number of applicants not published",
+      "year": "2026",
+      "official": true,
+      "note": "A quota stated in the guide, not the actual intake, and not split by nationality; no quota stated for the Winter round",
+      "src": {"title": "AY2027 Admission Guide: Doctoral Program (IST)", "url": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_ag_d_e.pdf"}
+    },
+    {
+      "level": "ms",
+      "what": "Expected number of students admitted to the master's, Department of Mechano-Informatics, IST, Summer exam round AY2027",
+      "value": "Planned intake about 56; number of applicants not published",
+      "year": "2026",
+      "official": true,
+      "note": "A quota, not actual results; Mechano-Informatics has no Winter round from AY2027",
+      "src": {"title": "AY2027 Admission Guide: Master's Program (IST)", "url": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_ag_m_e.pdf"}
+    },
+    {
+      "level": "phd",
+      "what": "Actual number of newly enrolled PhD students, Department of Mechano-Informatics (October + April intakes of each academic year)",
+      "value": "26 (Oct 2025 and Apr 2026) · 21 (Oct 2024 and Apr 2025)",
+      "year": "2026",
+      "official": true,
+      "note": "PhD students enrolled in the department come from abroad: 52 (the statistics page's table layout is ambiguous, so the overall total cannot be confirmed); new master's enrolment was 47 (2025-26) and 56 (2024-25), counted as of 1 May 2026",
+      "src": {"title": "IST statistics (data)", "url": "https://www.i.u-tokyo.ac.jp/edu/stud/data_e.shtml"}
+    },
+    {
+      "level": "phd",
+      "what": "UTokyo SPRING GX scholarship for international students entering a PhD in the Oct 2026 round",
+      "value": "About 35 international students per round (and about 35 domestic students) across all 15 graduate schools",
+      "year": "2026",
+      "official": true,
+      "note": "Number of applicants not found; the figure above is the Oct 2026 quota",
+      "src": {"title": "SPRING GX application guideline (Oct 2026)", "url": "https://spring-gx.adm.s.u-tokyo.ac.jp/en/pdf/overview_202610.pdf"}
+    },
+    {
+      "level": "phd",
+      "what": "UTokyo Fellowship (200,000 yen/month for self-funded international students), whole university",
+      "value": "44 new recipients in 2025 · 110 current recipients · 952 in total since 2004",
+      "year": "2025",
+      "official": true,
+      "note": "All graduate schools and both master's/PhD, not split by field; number of applicants not found",
+      "src": {"title": "UTokyo Fellowship", "url": "https://www.u-tokyo.ac.jp/en/prospective-students/fellowship.html"}
+    },
+    {
+      "level": "postdoc",
+      "what": "JSPS Postdoctoral Fellowships for Research in Japan (Standard) FY2027, across all institutions in Japan",
+      "value": "120 fellowships per round (2 rounds per year)",
+      "year": "2027",
+      "official": true,
+      "note": "Not split by host university; number of applicants or success rate not found on the pages read",
+      "src": {"title": "JSPS Standard Program — application schedule", "url": "https://www.jsps.go.jp/english/e-ippan/appliguidelines.html"}
+    }
+  ],
+  "signals": [
+    "The IST graduate school sets no minimum TOEFL score, but some departments do, and IELTS is not accepted",
+    "PhD selection considers exams/oral exam, documents and the master's thesis; Mechano-Informatics has no separate written exam (oral exam instead)",
+    "The Mechano-Informatics department has many international PhD students (52 by the statistics page's count), which shows that international students are admitted in practice",
+    "TRAIL (Matsuo-Iwasawa Lab) announced recruitment for 2026 only for UTokyo undergraduates",
+    "The summer programmes UTRIP and Amgen Scholars are open only to undergraduates, so they are not an option for a master's student"
+  ],
+  "read": "Assessment by the author (not a fact): no acceptance rate is published, so difficulty cannot be judged. For a PhD in 2029, Mechano-Informatics plans about 18 places in a single Summer round; the realistic funding routes are MEXT (which requires passing the embassy round first) and SPRING GX. Contact the department/labs early, and do not count on a UTokyo internship through the summer programmes since they are open only to undergraduates.",
+  "unverified": [
+    "Numbers of applicants and successful candidates for the master's/PhD by department (the statistics page gives only enrolments and quotas)",
+    "Numbers of applicants and awardees for the MEXT Embassy Recommendation for Thailand/UTokyo",
+    "Numbers of applicants for UTRIP/Amgen, the UTokyo Fellowship, SPRING GX and JSPS DC/PD",
+    "How many students the JSK/ISI/TRAIL labs take per year and how many emails they receive"
+  ]
+}

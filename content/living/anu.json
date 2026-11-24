@@ -1,0 +1,83 @@
+{
+ "inst": "anu",
+ "city": "Canberra",
+ "currency": "AUD",
+ "monthly": {
+  "rent": {
+   "low": 1352,
+   "high": 2916,
+   "note": "ANU: ห้องแชร์ 312/สัปดาห์ (low) ถึงอยู่คนเดียว 673/สัปดาห์ (high) ×13/3"
+  },
+  "food": {
+   "low": 633,
+   "high": 884,
+   "note": "ของชำ 146–204/สัปดาห์"
+  },
+  "transport": {
+   "low": 22,
+   "high": 130,
+   "note": "5–30/สัปดาห์"
+  },
+  "insurance": {
+   "low": 70,
+   "high": 70,
+   "note": "OSHC นักเรียนเดี่ยว 12 เดือน 838 ดอลลาร์ ÷ 12 = 70 (Allianz, จาก 1 ก.ค. 2026 ตามหน้า ANU) นับเฉพาะถ้าทุนไม่จ่ายให้"
+  },
+  "phone": {
+   "low": 78,
+   "high": 113,
+   "note": "โทร+อินเทอร์เน็ต 18–26/สัปดาห์"
+  },
+  "other": {
+   "low": 223,
+   "high": 441,
+   "note": "สาธารณูปโภค 22–71/สัปดาห์ + ตำรา 1,531–1,595/ปี ÷12; ไม่รวมเสื้อผ้า (214–1,000 ต่อ 6 เดือน) และสันทนาการ"
+  }
+ },
+ "official_total": "ANU ประเมิน อยู่คนเดียวในแคนเบอร์รา 33,000–39,000 ดอลลาร์ออสเตรเลีย/ปี (≈634–750/สัปดาห์ ≈2,750–3,250/เดือน); รายจ่ายเฉลี่ยตามหน้า 503–1,044/สัปดาห์; ปีการศึกษา (ก.พ.–พ.ย. 2026) 24,000–28,500; Home Affairs ขั้นต่ำเพื่อวีซ่า 29,710/ปี",
+ "official": true,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "ทุน RTP ที่ UTS: หน้าทางการของ UTS ระบุ living allowance 40,500 ดอลลาร์/ปี และเป็น tax-free; ไม่ใช่ว่าทุกมหาวิทยาลัยใช้ตัวเลขเดียวกัน และไม่ได้โหลดหน้าภาครัฐที่ยืนยันกฎภาษีโดยตรง. ไม่ประมาณภาษีเงินเดือน (salary_deduction_pct = null)"
+ },
+ "one_off": [
+  {
+   "label": "ค่าตั้งหลัก (มัดจำห้อง + ค่าเช่าล่วงหน้า 2 สัปดาห์ + สาธารณูปโภค + ของใช้ในบ้าน) ANU ประมาณ ต่ำสุด",
+   "amount": 2496,
+   "currency": "AUD"
+  },
+  {
+   "label": "ค่าตั้งหลัก ANU ประมาณ สูงสุด",
+   "amount": 5854,
+   "currency": "AUD"
+  }
+ ],
+ "src": [
+  {
+   "title": "ANU: Estimated cost of living in Canberra",
+   "url": "https://www.anu.edu.au/students/program-administration/fees-payments/cost-of-living"
+  },
+  {
+   "title": "ANU: Overseas Student Health Cover - cost (Allianz, from 1 July 2026)",
+   "url": "https://www.anu.edu.au/students/program-administration/fees-payments/overseas-student-health-cover-duration-costs"
+  },
+  {
+   "title": "UTS: Australian Government Research Training Program Stipend (AUD 40,500 tax-free)",
+   "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/australian-government-research-training-program-stipend"
+  },
+  {
+   "title": "Home Affairs: Student visa (subclass 500) - 12-month living cost AUD 29,710 (อ่านผ่านสรุปผลค้นหา; โหลดหน้าตรงไม่ได้ HTTP 403)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+  }
+ ],
+ "unverified": [
+  "ค่าธรรมเนียมวีซ่านักเรียนเพิ่มจาก 2,000 เป็น 2,500 ดอลลาร์ ตั้งแต่ 1 ก.ค. 2026 ตามสรุปผลค้นหาจาก Study Australia (หน้าตรงโหลดไม่ได้ 404) จึงไม่ใส่ใน one_off",
+  "AUD 29,710 ของ Home Affairs คือ 'จำนวนเงินขั้นต่ำที่ต้องแสดงเพื่อขอวีซ่า' ไม่ใช่งบใช้จริง และอ่านผ่านสรุปผลค้นหา",
+  "OSHC: ไม่ทราบว่าทุนของมหาวิทยาลัยนี้จ่ายให้หรือไม่",
+  "ค่าเช่าและอื่น ๆ เป็นช่วงประมาณการของมหาวิทยาลัย (ไม่การันตี)",
+  "ค่าเสื้อผ้า/ตัดผม/หมอ ไม่รวมใน other",
+  "ANU: ไม่ได้โหลดหน้าทุน RTP ของ ANU เอง ใช้ UTS 40,500 tax-free เป็นตัวอย่างเท่านั้น"
+ ],
+ "checked": "2026-11-24"
+}

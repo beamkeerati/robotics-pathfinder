@@ -1,0 +1,144 @@
+{
+  "inst": "skoltech",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "2-year MSc, 120 ECTS, taught entirely in English. Relevant: AI Robotics (with Yandex), Engineering Systems: Aerospace, Robotics, and Digital Engineering, Artificial Intelligence and Machine Learning, Advanced Manufacturing Technologies, Applied Computational Mechanics, Digital Electrical Energy etc.",
+      "language": [
+        "Applicants not educated in English must demonstrate proficiency: TOEFL iBT minimum 72",
+        "or TOEFL ITP minimum 543, SCT 'Linguatest' Academic English 66, Duolingo English Test level B2 or above",
+        "or a university certificate that instruction was in English (dated, signed, stamped)",
+        "If you have no test result, those invited to interview can take Skoltech's internal English test free of charge on Selection Weekend"
+      ],
+      "academic": [
+        "A bachelor's degree in mathematics, CS, ICT or a related field (AI Robotics), including knowledge of calculus, differential equations, linear algebra, probability/statistics, discrete math and programming",
+        "The pages that could be read give no minimum GPA or age"
+      ],
+      "special": [
+        "The official page does not say to find an adviser before applying for the MSc (choose a programme and apply through the system)",
+        "The official page sets no requirement for published papers; certificates and awards may be submitted, which are not mandatory but improve the chances",
+        "Steps: submit the application in SIA → online subject test (proctored) → Selection Weekend in Moscow (interview + entrepreneurship challenge, and a written mathematics exam in some programmes such as AI Robotics) → offer / waiting list / reject",
+        "AI Robotics: 2 advisers (Skoltech + Yandex) and an 8-week industry immersion",
+        "Registration starts around August (matriculation Jul–Aug); rejected applicants cannot reapply in the same year"
+      ],
+      "docs": [
+        "CV (English)",
+        "Motivation letter of 500–1,000 words (English)",
+        "2 recommendation letters (project supervisor/professor with contact details; translated into English)",
+        "Degree certificate or transcript (translated into English)",
+        "English proof; certificates/awards (optional)"
+      ],
+      "deadlines": [
+        { "label": "Application window per the 2026 rules (intake Sep 2026)", "date": "2026-08-25", "note": "The 2026 MSc admission rules state 20 Jun–25 Aug 2026 (may be extended); the 2027 round is not open yet, the website says to come back in autumn/subscribe for notifications" }
+      ],
+      "fees": "No tuition for those selected (Skoltech covers it); a salary scholarship of 40,000 rubles per month and up (up to 55,000 for high-scoring AI Robotics applicants) and health insurance; application fee 1,000 RUB (Russian card) or 50 USD (foreign card)",
+      "how": "Choose a programme and prepare documents → submit the application through apply.skoltech.ru (SIA system) and pay the application fee → take the online subject exam 1–2 days after the application closes → those who pass go to the interview/Selection Weekend in Moscow (dormitory accommodation provided for the weekend) → results in about 1 week",
+      "src": [
+        { "title": "Skoltech Admissions", "url": "https://www.skoltech.ru/en/admissions" },
+        { "title": "How to get into Skoltech: the ultimate guide", "url": "https://student.skoltech.ru/how-to-get-into-skoltech" },
+        { "title": "MSc AI Robotics", "url": "https://msc.skoltech.ru/ai_robotics" },
+        { "title": "Skoltech MSc programs", "url": "https://www.skoltech.ru/en/msc-studies" },
+        { "title": "MSc Admission Rules 2026 (PDF)", "url": "https://back.skoltech.ru/storage/app/media/Admissions/msc-admission-rules-2026.pdf" }
+      ]
+    },
+    "phd": {
+      "programmes": "PhD (taught in English). Relevant: Engineering Systems, Computational and Data Science and Engineering, Mathematics and Mechanics (Mechanics / Computational Mechanics tracks) etc.; there is a 2+3 pathway from the MSc AI Robotics to a PhD according to the AI Robotics page",
+      "language": [
+        "English proof in the portfolio: TOEFL iBT ≥72 or TOEFL ITP ≥543",
+        "Duolingo English Test level ≥B2 or a Skoltech certificate at level ≥B2",
+        "The 2026 PhD admission rules also have a higher-level table (TOEFL iBT 95 / ITP 620 / DET C1 / Linguatest 86) in the section on other criteria — the page that was read does not make clear when it applies (check with admissions@skoltech.ru)",
+        "IELTS not found in the list in the 2026 PhD admission rules"
+      ],
+      "academic": [
+        "A master's or specialist degree (or an equivalent that Skoltech recognises) that has not expired on the closing date",
+        "Foreign educational documents need a recognition certificate under Russian rules or Skoltech's own equivalence certificate",
+        "The page that was read gives no minimum GPA or age; ranking is by portfolio score"
+      ],
+      "special": [
+        "The pages that could be read do not say that a professor must accept you before you apply (search results say to name the professor you want to work with — the page was not opened)",
+        "Published work is scored in the portfolio: 'academic and scientific achievements' 35 points out of 100 (scholarships, awards, projects, articles, grants, experience) but no minimum number is required at application",
+        "Total portfolio score 100: academic/scientific achievements 35, motivation letter + recommendation letters 20, additional education/internships/certificates 15, interview 10 (the remaining categories were not fully read)",
+        "Interview by a committee (maximum score 10) and a motivation letter in English (recommended 1 A4 page, about 2,000 characters)",
+        "The application is filled in in Russian under the rules (foreign documents need certified Russian translations) — check with the admissions office how the process works for international applicants"
+      ],
+      "docs": [
+        "Identity documents, degree/transcript and recognition certificate",
+        "English proof",
+        "Motivation letter (English) and recommendation letters",
+        "Portfolio of evidence of achievements (publications, scholarships, awards, experience), not mandatory but scored",
+        "3x4 cm photo"
+      ],
+      "deadlines": [
+        { "label": "Application window per the 2026 rules (intake Sep 2026)", "date": "2026-08-25", "note": "Under the 2026 PhD admission rules it is 20 Jun–25 Aug 2026; the 2027 round is not open yet, per the Admissions page" }
+      ],
+      "fees": "No tuition for those selected; PhD scholarship starting at 75,000 rubles per month (for high scorers) per the Admissions page, and health insurance; PhD application fee not found",
+      "how": "See the list of open fields (announced before 20 Jan of the intake year) → prepare the portfolio + motivation letter + recommendation letters → apply online → portfolio evaluation and committee interview → ranked results announced; the 2029 round is not announced yet",
+      "src": [
+        { "title": "Skoltech PhD Admission Rules 2026 (PDF)", "url": "https://back.skoltech.ru/storage/app/media/Admissions/phd-admission-rules-2026.pdf" },
+        { "title": "Skoltech Admissions", "url": "https://www.skoltech.ru/en/admissions" },
+        { "title": "Skoltech PhD programs", "url": "https://www.skoltech.ru/en/phd" },
+        { "title": "MSc AI Robotics (2+3 PhD pathway)", "url": "https://msc.skoltech.ru/ai_robotics" }
+      ]
+    },
+    "intern": {
+      "programmes": "Skoltech internship programs work on scientific projects in Skoltech's research centres (the page does not name fields)",
+      "language": [],
+      "academic": [],
+      "special": [
+        "The official page says 'there are no open positions at the moment, but they will be announced soon'"
+      ],
+      "docs": [],
+      "deadlines": [],
+      "fees": "",
+      "how": "Follow announcements on Skoltech's Internships page or contact admissions@skoltech.ru",
+      "src": [
+        { "title": "Skoltech Internships", "url": "https://www.skoltech.ru/en/internship" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Skoltech MSc scholarship (competitive, salary-type scholarship from Skoltech)",
+      "levels": ["ms"],
+      "amount": "Starting at 40,000 rubles per month; AI Robotics up to 55,000 rubles per month for the highest-scoring applicants",
+      "covers": "No tuition (Skoltech covers it), salary, health insurance for international students; no separate scholarship application — all applicants are considered automatically",
+      "eligibility": "Those selected competitively; must pass TOEFL iBT ≥72 or equivalent, or the internal language test",
+      "special": "No obligation/bond stated on the pages that were read; no published-paper requirement stated",
+      "deadline": "",
+      "deadline_note": "The 2027 round is not open yet (the website says to come back in autumn)",
+      "url": "https://www.skoltech.ru/en/admissions"
+    },
+    {
+      "name": "Skoltech PhD scholarship (competitive)",
+      "levels": ["phd"],
+      "amount": "Starting at 75,000 rubles per month for the highest-scoring applicants",
+      "covers": "Salary and health insurance for international students; no tuition",
+      "eligibility": "Awarded according to the selection result (portfolio + interview)",
+      "special": "The official page states no obligation; the number of awards and per-field details are not stated",
+      "deadline": "",
+      "deadline_note": "The 2027 round is not open yet",
+      "url": "https://www.skoltech.ru/en/admissions"
+    },
+    {
+      "name": "H.R.H. Princess Maha Chakri Sirindhorn Skoltech Scholarship",
+      "levels": ["ms"],
+      "amount": "Salary of 40,000–55,000 rubles per month",
+      "covers": "Salary, round-trip travel between Thailand and Russia (reimbursement), industry immersion and academic mobility, Skoltech dormitory (MSc tuition is not charged under Skoltech's normal system)",
+      "eligibility": "Bachelor's and master's graduates from Thailand; for entry in Sep 2026 the fields are Data Science, Materials Science, Digital Electrical Energy (AI Robotics/Robotics is not on the list); selected by a Thai–Russian committee, and finalists have an audience with Her Royal Highness, who decides the 3–4 winners",
+      "special": "Apply through the OCSC website and the Information Technology Foundation under the Royal Initiative (the page says to check the foundation's website); interview in Bangkok/online; the bond conditions were not read; cannot be used for the PhD plan because it is an MSc-only scholarship",
+      "deadline": "",
+      "deadline_note": "The official page has fields for the closing date and interview date, but the date text does not appear in the content that could be read (loaded dynamically) — check the web page directly",
+      "url": "https://student.skoltech.ru/sirindhorn-scholarship"
+    }
+  ],
+  "unverified": [
+    "Closing date and interview date of the Princess Sirindhorn Skoltech Scholarship: the official page shows blank fields in the content that could be fetched — dates not confirmed; application details through OCSC / the Princess IT Foundation were not opened",
+    "Scholarships for MSc in 2029 (Beam's PhD entry year): the Princess Sirindhorn scholarship is MSc only, not suitable for a 2029 PhD",
+    "Minimum publication requirements for earning a Skoltech PhD (the 'publication and presentation requirements' section on the PhD page loads as an accordion that could not be read; search results say ≥2 articles + ≥2 conferences are recommended, not confirmed from the official page)",
+    "Whether PhD applicants must name an adviser when applying, and the research proposal format: not confirmed from the official page (the 2026 PhD admission rules mention only the portfolio and interview)",
+    "At which step the higher English table in the 2026 PhD rules (TOEFL iBT 95 / DET C1 etc.) applies is unclear from the bilingual text extracted from the PDF",
+    "Actual MSc/PhD application dates for the 2026 round (the student guide page has other dates, e.g. 6 Jun as an example on the exam page) differ from the window in the rules (20 Jun–25 Aug 2026); the dates under the rules are used",
+    "PhD application fee, visa and travel conditions to Russia for Thai citizens, postdoc and jobs: official pages not read, so no postdoc/job level is included",
+    "The MSc Information Science and Technology page (msc.skoltech.ru/information-science-and-technology) is old information (states 2021 application dates), so it is not used"
+  ]
+}

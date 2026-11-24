@@ -1,0 +1,139 @@
+{
+  "inst": "hku",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Taught master's programmes (coursework, taught in English) of the Faculty of Engineering, e.g. MSc(Eng) in Mechanical Engineering, Computer Science (per mscadmissions.engg.hku.hk) — a self-funded 1-year full-time programme with no salary/stipend; for the research route (MPhil/PhD) see the phd level",
+      "language": [
+        "Applies when the bachelor's degree was not entirely taught/examined in English (outside Hong Kong)",
+        "IELTS Academic overall 6.0 with no skill below 5.5",
+        "TOEFL iBT 80 (taken before 21 Jan 2026) or 4.5 (taken from 21 Jan 2026)",
+        "Test results must be within 2 years before 1 Sep of the year of entry (from the 2026 round onwards)",
+        "The Faculty board may waive the English requirement, but normally only in special cases"
+      ],
+      "academic": [
+        "Bachelor's degree from HKU or a recognised institution, completed by 31 Aug of the year of entry",
+        "The central page states no minimum GPA; see each programme's page",
+        "Example MSc(Eng) in Civil: bachelor's in Civil / Environmental / Chemical / Mechanical Eng, CS, Math or Stats (the ME/robotics programmes themselves could not be read)"
+      ],
+      "special": [
+        "No need to find a supervisor before applying, and the official page does not specify publications",
+        "You may apply to several programmes but must pay a separate application fee for each, and can register in only one",
+        "The application fee cannot be waived and is non-refundable"
+      ],
+      "docs": [
+        "Complete certificates and transcripts (documents in other languages need an official translation)",
+        "TOEFL/IELTS results sent directly from ETS / British Council",
+        "Other documents depending on the programme (the programme pages do not list them completely)"
+      ],
+      "deadlines": [
+        { "label": "MSc(Eng) 2027-28 intake (Main Round, Civil Eng as an example for the Faculty of Engineering)", "date": "2027-01-04", "note": "Noon HKT; Clearing Round 9 Apr 2027" }
+      ],
+      "fees": "Example MSc(Eng) Civil 2027-28: non-local students HK$375,000 (local HK$250,000) for the whole 1-year programme; ME/CS fees could not yet be read from the official pages; no application fee figure found on the pages read",
+      "how": "Choose a programme from portal.hku.hk/tpg-admissions → apply online and pay the application fee → upload documents by the deadline (or within 4 weeks of creating an account) → wait for the result; applications normally open October–November",
+      "src": [
+        { "title": "HKU TPG admission requirements", "url": "https://portal.hku.hk/tpg-admissions/applying/admission-requirements" },
+        { "title": "HKU TPG FAQ", "url": "https://portal.hku.hk/tpg-admissions/applying/faq" },
+        { "title": "HKU Engineering MSc(Eng) admissions (Civil page, 2027-28 intake)", "url": "https://mscadmissions.engg.hku.hk/?p=513" },
+        { "title": "HKU Engineering MSc admissions home", "url": "https://mscadmissions.engg.hku.hk/" }
+      ]
+    },
+    "phd": {
+      "programmes": "MPhil and PhD (research, taught in English) at the Faculty of Engineering (Mechanical Engineering, Electrical & Electronic Engineering, Computer Science etc.); PhD is 4 years (from a bachelor's) or 3 years (from an MPhil)",
+      "language": [
+        "Applies when the bachelor's degree was not entirely taught/examined in English",
+        "IELTS Academic overall 6.5 with no skill below 6.0 (Faculty of Arts uses 7 / 6)",
+        "TOEFL iBT 85 (taken before 21 Jan 2026) or 4.5 (taken from 21 Jan 2026)",
+        "One sitting within 2 years; IELTS One Skill Retake and TOEFL Home Edition are not accepted; CET-6/TEM-8 cannot be used instead",
+        "Results must be sent directly from ETS / British Council only"
+      ],
+      "academic": [
+        "MPhil: Second Class Honours Div. I or above, or Div. II + a taught master's",
+        "PhD 4 years: First Class Honours (research experience preferred) or Second Class Div. I + a taught master's",
+        "PhD 3 years: Second Class Div. I or above + MPhil/research master's",
+        "The official page uses honours classes, not GPA; applicants without honours are considered case by case; there may be a selection test/interview"
+      ],
+      "special": [
+        "You must find a supervisor and discuss the research topic before submitting the application (the Faculty of Engineering procedure page states 'Discuss the proposed research areas with the potential supervisor(s) before submitting')",
+        "No mandatory publication requirement: publications are one of the evaluation criteria (research experience / track record / publications / referee comments) and an optional supporting document",
+        "A research proposal must be submitted (PDF; covering background, objectives, methodology) and the use of AI in preparing the application must be disclosed",
+        "All applicants for full-time PhD are automatically considered for the HKU Presidential PhD Scholarship and may be called for an interview",
+        "No Korean/Chinese language requirement; for HKPFS you must first apply through the RGC system"
+      ],
+      "docs": [
+        "Passport, official certificates and transcripts for all levels, with GPA/average entered in the system",
+        "English test results (directly from the testing body)",
+        "Research proposal or statement of research interest (PDF)",
+        "2 referees (must be academics; the system emails the referees, who have 14 days)",
+        "PDF files of at most 1.5 MB each and 50 MB in total; a list of publications/awards is optional"
+      ],
+      "deadlines": [
+        { "label": "2027/28 intake — Main Round (closed) and HKPFS", "date": "2026-12-01", "note": "Main Round 1 Sep–1 Dec 2026 (23:59 HKT); for HKPFS you must apply to the RGC first, by 12:00 noon the same day" },
+        { "label": "1st Clearing Round 2027", "date": "2027-04-30", "note": "Starts 2 Dec 2026; open all year; 2nd Clearing 1 May–31 Aug 2027" }
+      ],
+      "fees": "Full-time composition fee HK$47,000/year (2026/27), HK$49,500/year (2027/28), waived for HKPFS/HKU-PS holders for the standard period; not a salaried employee, but receives a Postgraduate Scholarship (PGS) of HK$19,135 per month (see scholarships); no application fee figure found on the pages read",
+      "how": "Find a professor from HKU Scholars Hub/Academic Staff pages and email to discuss the topic → prepare a research proposal + 2 referees → apply through the Graduate School's rola.hku.hk system (and apply to the RGC HKPFS first if you want the fellowship) → wait for an interview/result; applicants for the 2029 intake should prepare in Sep–Dec 2028",
+      "src": [
+        { "title": "HKU Engineering PhD/MPhil — Admission Requirements", "url": "https://engg.hku.hk/Admissions/PhD-MPhil/Admission-Requirements" },
+        { "title": "HKU Engineering PhD/MPhil — Application Procedures", "url": "https://engg.hku.hk/Admissions/PhD-MPhil/Application-Procedures" },
+        { "title": "HKU Engineering — Scholarships, Financial Assistance and Fees", "url": "https://engg.hku.hk/Admissions/PhD-MPhil/Scholarships-Financial-Assistance-and-Fees" },
+        { "title": "HKU Graduate School — Admission Requirement", "url": "https://gradsch.hku.hk/prospective_students/application/admission_requirement" },
+        { "title": "HKU Graduate School — Supporting Documents", "url": "https://gradsch.hku.hk/prospective_students/application/supporting_documents" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Hong Kong PhD Fellowship Scheme (HKPFS, RGC)",
+      "levels": ["phd"],
+      "amount": "HK$28,700 per month + conference/research travel support HK$14,400 per year (2027/28 intake); holders also receive HKU-PS (cash award HK$40,000 in the first year, then HK$20,000 per year + composition fee waiver + guaranteed first-year hall of residence)",
+      "covers": "Up to 3 years (4-year PhD gets the 4th year at the same rate); selected annually, about 300 fellowships per year; the professor/university may extend by 1 more year for outstanding students",
+      "eligibility": "New full-time PhD applicants at Hong Kong government-funded universities, all nationalities; outstanding academic results, research potential, communication, leadership; English per HKU criteria",
+      "special": "Two-step application: (1) the RGC system gives a Reference Number (can be submitted once, choosing up to 2 programmes) (2) apply to HKU stating the HKPFS number and ranking HKU first; only one of these fellowships can be held, and if you reject the first-choice offer the right is not passed on; the official page does not state publications and does not mention professors, but HKU Engineering asks you to contact a professor before applying",
+      "deadline": "2026-12-01",
+      "deadline_note": "2027/28 intake (RGC at noon and HKU by the same day); normally opens 1 Sep to early Dec every year; the 2029 round is expected in the same period of 2028",
+      "url": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme"
+    },
+    {
+      "name": "HKU Presidential PhD Scholarship (HKU-PS)",
+      "levels": ["phd"],
+      "amount": "About HK$445,800 in total in year 1 and up to about HK$428,300 per year thereafter (2027/28 intake): PGS HK$28,700/month, cash award HK$40,000 in the first year/HK$20,000 per year thereafter, travel HK$14,400/year, composition fee HK$49,500/year waived",
+      "covers": "For the standard period; guaranteed first-year hall of residence (renewable); outstanding students may receive an extra year of funding based on performance",
+      "eligibility": "All full-time PhD applicants are considered automatically; in principle every HKPFS awardee receives this scholarship, and some HKU nominees who did not get HKPFS also receive it",
+      "special": "May be called for an interview; Main Round 1 Sep–1 Dec; applying for HKPFS in parallel is recommended; the official page does not state selection criteria or publications",
+      "deadline": "2026-12-01",
+      "deadline_note": "Main Round for the 2027/28 intake",
+      "url": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hku_presidential_phd_scholar_programme"
+    },
+    {
+      "name": "HKU Postgraduate Scholarship (PGS)",
+      "levels": ["phd"],
+      "amount": "HK$19,135 per month (from 1 Sep 2026); HK$19,655 per month after PhD status is confirmed (probation)",
+      "covers": "For the standard period of full-time MPhil/PhD; covers living costs, excluding the composition fee of non-local students (unless holding HKPFS/HKU-PS)",
+      "eligibility": "Full-time MPhil/PhD students with a bachelor's of Second Class Honours Div. I or above (or equivalent) are normally eligible, subject to budget; figures are from the Faculty of Education page, which cites the central rules",
+      "special": "Rates adjusted yearly; the UGC Tuition Waiver Scheme applies to local students only; the official page does not specify publications",
+      "deadline": "",
+      "deadline_note": "No separate round; considered together with the application (per Main/Clearing round)",
+      "url": "https://web.edu.hku.hk/programme/mphil-phd/scholarships"
+    },
+    {
+      "name": "Travel Support and Fellowships (HKU Graduate School)",
+      "levels": ["phd"],
+      "amount": "The page read does not state an amount",
+      "covers": "Conference/research travel for RPg students",
+      "eligibility": "Not stated on the page read",
+      "special": "HKPFS/HKU-PS holders already receive HK$14,400 per year",
+      "deadline": "",
+      "deadline_note": "Not stated",
+      "url": "https://engg.hku.hk/Admissions/PhD-MPhil/Scholarships-Financial-Assistance-and-Fees"
+    }
+  ],
+  "unverified": [
+    "HKU application fee for MPhil/PhD and taught master's: the pages read do not state the amount (search results show HK$300 and HK$780 but that page was not opened)",
+    "Tuition and deadline for MSc(Eng) in Mechanical/Robotics/Electrical at HKU: only the Civil Eng page could be read (HK$375,000 non-local; 4 Jan 2027)",
+    "Scholarships for HKU taught master's: the FAQ page gives no amounts; no specific scholarship that could be read was found",
+    "Channels through which the HKU Faculty of Engineering accepts visiting/research interns, postdocs and research staff: the official pages were not read, so no intern/postdoc/job levels are included",
+    "The Faculty of Engineering Postgraduate Admissions Advisors page and FAQ: not opened",
+    "The 2029/30 intake has not been announced; the amounts and dates used are for the 2027/28 round and may change"
+  ]
+}

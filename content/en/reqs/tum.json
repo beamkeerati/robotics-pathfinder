@@ -1,0 +1,193 @@
+{
+  "inst": "tum",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "M.Sc. Robotics, Cognition, Intelligence (RCI) — taught in German and English, with modules required in both languages; there is also an M.Sc. Mechatronics, Robotics and Biomechanical Engineering (School of Engineering and Design; conditions not read)",
+      "language": [
+        "RCI: sufficient German and English are required — the official page states no scores and refers to a separate language certificate page",
+        "Secondary-source search results (unconfirmed): IELTS 6.5 / TOEFL iBT 88 for English"
+      ],
+      "academic": [
+        "A recognised bachelor's + passing an aptitude assessment (scored from grades and documents, then admit/reject/invite to interview)",
+        "Suitable fields: informatics, mathematics, physics, EE, ME or equivalent (search results)"
+      ],
+      "special": [
+        "Documents must include a curricular analysis, essay, statement of purpose",
+        "Those who graduated outside Germany need a Preliminary Documentation (VPD) through uni-assist",
+        "German is required for RCI — you must plan to study it"
+      ],
+      "docs": [
+        "Degree certificate/transcript",
+        "Proof of German and English",
+        "curricular analysis",
+        "essay",
+        "statement of purpose",
+        "CV",
+        "passport",
+        "VPD from uni-assist"
+      ],
+      "deadlines": [
+        {
+          "label": "Winter semester (WS) — RCI application window (year not stated on the page)",
+          "date": "",
+          "note": "WS: 1 Feb–31 May; summer semester (SS): 1 Oct–30 Nov"
+        }
+      ],
+      "fees": "Students from third countries: the RCI programme page states EUR 6,000 per semester + student union fee EUR 97.00; TUM's fees page states that from WS 2027/28 the master's is EUR 4,600 or EUR 6,800 (does not say per semester or per year, or which condition applies) — the two pages do not match and must be confirmed before applying; those who enrol before the increase keep the old rate; application fee not stated",
+      "how": "Apply online within the open window (upload complete documents) with the uni-assist VPD for foreign qualifications → aptitude assessment → result/interview.",
+      "src": [
+        {
+          "title": "M.Sc. Robotics, Cognition, Intelligence (TUM)",
+          "url": "https://tum.de/en/studies/degree-programs/detail/robotics-cognition-intelligence-master-of-science-msc"
+        },
+        {
+          "title": "TUM tuition fees",
+          "url": "https://www.tum.de/en/studies/fees"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctorate at the TUM School of Computation, Information and Technology or School of Engineering and Design; register through the TUM Graduate School (TUM-GS)",
+      "language": [
+        "There is no official language test, but very good spoken/written English is required",
+        "German is not required (but is useful in daily life)"
+      ],
+      "academic": [
+        "A master's/Diplom with above-average results: overall grade of at least 2.5 or 'good pass'",
+        "A foreign degree must entitle the holder to do a PhD in that country and be equivalent to a German degree — the TUM School decides after a supervisor has been found",
+        "Those with only a bachelor's are not accepted"
+      ],
+      "special": [
+        "A TUM professor must agree to be your supervisor first — no professor = you cannot do a PhD at TUM",
+        "Send to the professor: CV, master's certificate, motivation letter, summary of publications (if any), research proposal",
+        "You can apply all year round (mostly by email to the professor)",
+        "Publications are not mandatory on this page ('if any')"
+      ],
+      "docs": [
+        "CV",
+        "Master's certificate",
+        "motivation letter",
+        "Summary of publications",
+        "research proposal"
+      ],
+      "deadlines": [],
+      "fees": "No PhD tuition and no TV-L/percentage found on the pages read; positions advertised by chairs are paid jobs",
+      "how": "Follow postings (jobs.tum.de) or email a professor with the documents above (state your funding if any) → get a supervisor → the School considers admission and recognition of your degree → register at TUM-GS.",
+      "src": [
+        {
+          "title": "TUM Graduate School — requirements",
+          "url": "https://www.gs.tum.de/en/gs/path-to-a-doctorate/application/requirements/"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Practical Project Student (PPS) at a TUM chair; TUM PREP (summer research programme only for North American partner universities + Imperial College London)",
+      "language": [
+        "Not found on the web"
+      ],
+      "academic": [
+        "International students who take part in a TUM research project or write part of a thesis at a TUM School"
+      ],
+      "special": [
+        "A PPS can stay for up to 2 semesters",
+        "Funding through programmes such as Erasmus+ and Fulbright must go through the home university",
+        "TUM PREP is open only to North American partner universities and Imperial — not Thailand"
+      ],
+      "docs": [
+        "Not found on the web"
+      ],
+      "deadlines": [],
+      "fees": "Not found on the web",
+      "how": "Find a chair that agrees to take you, then contact the TUM Global & Alumni Office (sandra.lessing@tum.de) about a PPS.",
+      "src": [
+        {
+          "title": "Research stays for international students at TUM",
+          "url": "https://www.global.tum.de/en/comingtotum/research-stays-for-students/"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "DAAD Research Grants in Germany (short-term research grants for PhD students/postdocs enrolled outside Germany)",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "amount": "EUR 1,400 per month + health/accident/personal liability insurance premiums; if the grant exceeds 6 months there is a research allowance of EUR 460 and a travel allowance can be requested",
+      "covers": "PhD students 2–12 months, postdocs 2–6 months; the grant must start in 2027 and cannot be extended",
+      "eligibility": "Must be doing a PhD at a university/institution outside Germany (the whole PhD cannot be done in Germany) and have started the PhD no more than 3 years before the closing date; must have proof of admission/PhD enrolment; must have been in Germany no more than 15 months as of the closing date; the official page does not state restricted nationalities; language is a selection criterion with no minimum score",
+      "special": "Usable when Beam is a PhD student elsewhere (e.g. a PhD in Korea after 2029) and comes for short-term research in Germany — not a full-length PhD scholarship and not usable during the master's",
+      "deadline": "",
+      "deadline_note": "The official page states no date — the announcement is updated every year in the second quarter, usually in the same period as the previous year; the portal opens at least 6 weeks before the closing date",
+      "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=57742121"
+    },
+    {
+      "name": "DAAD Development-Related Postgraduate Courses (EPOS)",
+      "levels": [
+        "ms"
+      ],
+      "amount": "Not stated on the page read",
+      "covers": "Individual scholarship for development-related master's courses at selected German universities (funded by BMZ); what it covers is not detailed on the page read",
+      "eligibility": "Professionals/managers from developing or emerging economies on the country list (PDF) — the list has not been opened to see whether Thailand is included; each course has additional conditions",
+      "special": "The official page does not name a robotics course — the 2027/28 course list PDF must be checked; Beam will already be doing a master's in Korea, so it is probably not relevant",
+      "deadline": "",
+      "deadline_note": "The current round's announcement is in the DAAD scholarship database; no date on this page",
+      "url": "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/"
+    },
+    {
+      "name": "Deutschlandstipendium",
+      "levels": [
+        "ug",
+        "ms"
+      ],
+      "amount": "Not stated on the page read",
+      "covers": "Scholarship for students with good grades at state/state-recognised universities in Germany",
+      "eligibility": "Students from the first year up, of any nationality, can apply through their own university per the official page — you must already be a student there (not a scholarship for applying to enter)",
+      "special": "Apply directly to the university after enrolling; not a scholarship for coming from abroad",
+      "deadline": "",
+      "deadline_note": "Each university sets its own",
+      "url": "https://www.deutschlandstipendium.de/deutschlandstipendium/en/"
+    },
+    {
+      "name": "DAAD RISE Worldwide / RISE Germany",
+      "levels": [
+        "intern"
+      ],
+      "amount": "Not stated on the page read",
+      "covers": "Summer research internship of up to 3 months",
+      "eligibility": "RISE Worldwide = German bachelor's students going abroad for an internship; RISE Germany (per KIT news) = bachelor's students from North America, Ireland and the United Kingdom — Thai students do not qualify",
+      "special": "Not an option for Beam; no verifiable DAAD WISE page found",
+      "deadline": "",
+      "deadline_note": "Not relevant",
+      "url": "https://www.daad.de/rise/?p=1112"
+    },
+    {
+      "name": "TUM PREP (Practical Research Experience Program)",
+      "levels": [
+        "intern"
+      ],
+      "amount": "Not stated on the page read",
+      "covers": "Summer research internship",
+      "eligibility": "Students from selected North American partner universities and Imperial College London",
+      "special": "Not open to Beam",
+      "deadline": "",
+      "deadline_note": "—",
+      "url": "https://www.global.tum.de/en/comingtotum/research-stays-for-students/"
+    }
+  ],
+  "unverified": [
+    "DAAD Research Grants for a full-length PhD in Germany (not the short-term kind) — the official page was not opened; there are only search results (reporting EUR 1,300–1,400/month), so they are not entered as confirmed information",
+    "DAAD WISE (Working Internships in Science and Engineering) — searched, but no verifiable page found",
+    "EPOS country list (PDF) — not read to see whether Thailand is on the list",
+    "Amount of the Deutschlandstipendium — the page read does not state it",
+    "Exact English/German scores for RCI (the official page shows no figures)",
+    "Tuition for students from outside the EU conflicts (6,000 per semester vs 4,600/6,800 from WS 2027/28), and PhD tuition",
+    "TV-L E13 figure and percentage for PhD positions (postings on portal.mytum.de could not be opened)",
+    "anabin/uni-assist for the PhD (the TUM GS page mentions recognition of degrees but does not state anabin)",
+    "The year of the RCI application window",
+    "Conditions of the M.Sc. Mechatronics, Robotics and Biomechanical Engineering"
+  ]
+}

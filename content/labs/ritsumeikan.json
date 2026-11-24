@@ -1,0 +1,221 @@
+{
+  "inst": "ritsumeikan",
+  "directory": {
+    "title": "JARA (Japan Robot Association) — รายชื่อ Robotics Laboratories ของ Ritsumeikan University และเว็บของแต่ละ lab ที่เปิดอ่านจริง",
+    "url": "https://jara.jp/e/various/laboratory/alphabetically/r.html"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "humanoid",
+      "name": "Humanoid Systems Laboratory",
+      "pi": "Sang-Ho Hyon",
+      "dept": "Ritsumeikan University (Biwako-Kusatsu Campus); สังกัด course ใน Graduate School of Science and Engineering ไม่ได้ยืนยัน",
+      "url": "https://humanoidsystems.org/",
+      "fields": [
+        "legged",
+        "humanoid",
+        "control",
+        "rl",
+        "field"
+      ],
+      "fit": "high",
+      "focus": "ฮาร์ดแวร์หุ่นยนต์ใช้งานจริงด้วยระบบไฮดรอลิก: humanoid ขนาดคนจริง (H1/H1T/H2; whole-body control ด้วย MPC และ RL ตามหน้า Home), หุ่นยนต์ 4 ขาแบบขา-ล้อ CRAWHEL, wheel-legged robots, หุ่นยนต์ไฮดรอลิกแบบ modular, water-hydraulic และ exoskeleton XoR2; งานควบคุมการวิ่ง/การทรงตัวและ optimal control ของวงจรไฮดรอลิก",
+      "members": "ศาสตราจารย์ 1 · assistant professor 1 · เลขา 1 · MS 18 · ป.ตรี 10 · รวม 31 คน (นับจากหน้า Current members; ไม่มี PhD ในรายชื่อ)",
+      "members_n": 31,
+      "intl": "มีหน้า Home ภาษาอังกฤษและหน้างานวิจัยบางหน้าเป็นอังกฤษ; รายชื่อปี 2025 มี 4 ชื่อที่เขียนเป็นอักษรโรมัน (อาจเป็นนักศึกษาต่างชาติ — ไม่ยืนยัน) หน้าไม่ระบุสัญชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้า lab มีเมนู 'Lab visit / placement consultation' (ภาษาญี่ปุ่น); การเข้าเรียนต้องสมัครผ่าน GSSE English-based Regular Admissions และต้องคุยกับอาจารย์เพื่อทำ Research Plan ก่อนสมัคร (ดู reqs)",
+      "levels": [
+        "ms"
+      ],
+      "recent": [
+        "Design of lightweight hydraulic leg with integrated four-cylinder actuation unit (IEEE-RAS Humanoids 2025, Seoul)",
+        "Optimal control of a new hydraulic circuit (IEEE/ASME Transactions on Mechatronics, accepted Jul 2025)",
+        "Fishing-rod-type high-load transport robot (RoboSoft 2026)"
+      ],
+      "src": [
+        {
+          "title": "Humanoid Systems Lab home",
+          "url": "https://humanoidsystems.org/"
+        },
+        {
+          "title": "Humanoid research page",
+          "url": "https://humanoidsystems.org/humanoid/"
+        },
+        {
+          "title": "Current members",
+          "url": "https://humanoidsystems.org/new-member/"
+        },
+        {
+          "title": "Members 2025",
+          "url": "https://humanoidsystems.org/member2025/"
+        },
+        {
+          "title": "JARA laboratory list (Ritsumeikan)",
+          "url": "https://jara.jp/e/various/laboratory/alphabetically/r.html"
+        }
+      ],
+      "unverified": [
+        "alumni ปลายทาง",
+        "course/major ใน GSSE ที่อาจารย์สังกัด",
+        "ว่ารับ PhD หรือมี PhD นักศึกษาปัจจุบันหรือไม่ (รายชื่อปี 2025–2026 ไม่มี PhD)",
+        "หน้า /humanoid/ ไม่ได้ระบุ MPC/RL — ข้อความ MPC+RL มาจากหน้า Home",
+        "สัญชาติของสมาชิก"
+      ]
+    },
+    {
+      "id": "uemura",
+      "name": "Uemura-Hakamata Lab (Smart Robotics)",
+      "pi": "Mitsunori Uemura",
+      "dept": "Ritsumeikan University (Biwako-Kusatsu Campus)",
+      "url": "https://www.ritsumei.ac.jp/~uemura-m/research-en.html",
+      "fields": [
+        "legged",
+        "control",
+        "manipulation",
+        "slam"
+      ],
+      "fit": "medium",
+      "focus": "หุ่นยนต์น้ำหนักเบา: แขนที่ใช้ actuator ตัวเดียวชดเชยแรงโน้มถ่วงและแรงจับ (ลด torque ข้อต่อราว 90% ในการทดสอบ static), หุ่นยนต์ขับด้วยสายเคเบิล, การทรงตัวของหุ่นยนต์ขา (ใช้ angular momentum รอบข้อเท้า สลับ ankle/posture/stepping strategy), ควบคุมประหยัดพลังงานด้วย variable stiffness และการรู้จำวัตถุด้วยการสัมผัสแบบ SLAM",
+      "members": "ศาสตราจารย์/อาจารย์ 1 · assistant professor 1 · MS 13 (M2 6, M1 7) · ป.ตรี 13 (B4) · รวม 28 คน (นับจากหน้า Members ปี 2026; ไม่มี PhD)",
+      "members_n": 28,
+      "intl": "เว็บมีหน้าอังกฤษ; ไม่ระบุสัญชาติสมาชิก",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้า Research ไม่มีข้อมูลการรับสมาชิก; เข้าผ่าน GSSE Regular Admissions (ต้องมี pre-counseling กับอาจารย์ก่อนสมัคร)",
+      "levels": [
+        "ms"
+      ],
+      "recent": [
+        "Robotica 2019 (doi 10.1017/S0263574718001479) — ลิงก์จากหน้า Research",
+        "IEEE Transactions on Robotics 2014 (doi 10.1109/TRO.2013.2283927) — ลิงก์จากหน้า Research",
+        "ICRA 2009 (doi 10.1109/ROBOT.2009.5152717) — ลิงก์จากหน้า Research"
+      ],
+      "src": [
+        {
+          "title": "Lab research page",
+          "url": "https://www.ritsumei.ac.jp/~uemura-m/research-en.html"
+        },
+        {
+          "title": "Lab members",
+          "url": "https://www.ritsumei.ac.jp/~uemura-m/member-en.html"
+        }
+      ],
+      "unverified": [
+        "alumni ปลายทาง",
+        "หัวข้อและผลงานล่าสุด (ผลงานที่ลิงก์ไว้เป็นปี 2009–2019)",
+        "ว่ารับ PhD หรือไม่"
+      ]
+    },
+    {
+      "id": "actuation",
+      "name": "Actuation Lab (Kakogawa-Kominami Lab)",
+      "pi": "",
+      "dept": "Ritsumeikan University (Biwako-Kusatsu Campus)",
+      "url": "https://actuation-lab.com/en/",
+      "fields": [
+        "field",
+        "soft",
+        "other"
+      ],
+      "fit": "low",
+      "focus": "หุ่นยนต์กลไกและ actuator สำหรับงานสนาม: หุ่นยนต์ตรวจท่อ (AIRo, AIRo-3, XBot), หุ่นยนต์งู PEA-snake (parallel elastic actuator) และงูใต้น้ำ S-GEM, แขนหุ่นยนต์ ALFHA; หัวข้อวิจัย Dynamics, Recognition, Submersible Motor, Elastic Actuation",
+      "members": "associate professor 1 · assistant professor 1 · เลขา 1 · PhD 3 · MS 14 · ป.ตรี 12 · รวม 32 คน (ไม่รวม collaborator 8 คน; นับจากหน้า People)",
+      "members_n": 32,
+      "intl": "เว็บมีหน้าอังกฤษ; หน้า People แสดงธงญี่ปุ่น จีน อินเดียแต่ไม่ผูกกับรายคน",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้า Home ชวน 'Join us' และมีหน้า Inquiry; ไม่มีรายละเอียดขั้นตอน (หน้าไม่ระบุชื่อหัวหน้า lab โดยตรง — ข่าวกล่าวถึง Professor Kakogawa)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "นำเสนอที่ RSJ2026 (Kanazawa) และการประชุม Space Sciences and Technology ครั้งที่ 70 (ข่าวบนเว็บ lab)"
+      ],
+      "src": [
+        {
+          "title": "Actuation Lab home",
+          "url": "https://actuation-lab.com/en/"
+        },
+        {
+          "title": "Actuation Lab people",
+          "url": "https://actuation-lab.com/en/people"
+        }
+      ],
+      "unverified": [
+        "ชื่อหัวหน้า lab อย่างเป็นทางการ",
+        "alumni ปลายทาง",
+        "รายการผลงานล่าสุด (หน้า Publication ไม่ได้อ่าน)"
+      ]
+    },
+    {
+      "id": "agrifood",
+      "name": "Agrifood Robotics Laboratory (formerly Wang Lab / Cloud Robotics Laboratory)",
+      "pi": "Zhongkui Wang",
+      "dept": "Ritsumeikan University (Biwako-Kusatsu Campus)",
+      "url": "https://rits-wang-lab.com/",
+      "fields": [
+        "manipulation",
+        "perception",
+        "field"
+      ],
+      "fit": "low",
+      "focus": "หุ่นยนต์สำหรับอุตสาหกรรมอาหารและเกษตร: cloud/IoT robot system ด้วย ROS/ROS2, การหยิบอาหารด้วยภาพ, grippers แบบ shell อ่อน (บรรจุแตงกวา 9 ลูกพร้อมกัน), หุ่นยนต์จัดจาน tempura; เปลี่ยนชื่อจาก Wang Lab เป็น Agrifood Robotics Laboratory เมื่อ 17 มิ.ย. 2026",
+      "members": "ศาสตราจารย์ 1 · ผู้ช่วย/เลขา 2 · postdoc 3 · PhD 4 · MS 20 · ป.ตรี 12 · รวม 42 คน (ไม่รวมผู้ร่วมวิจัยภายนอก 16 คน; นับจากหน้า Members)",
+      "members_n": 42,
+      "intl": "เว็บมี 3 ภาษา (ญี่ปุ่น จีนตัวย่อ อังกฤษ); ไม่ระบุสัญชาติสมาชิก",
+      "alumni": "รายชื่อ alumni 31 คน ระบุปลายทาง 24 คน: บริษัท เช่น Panasonic 3 · Toyota 2 · Epson · astemo · Nissan · Hitachi · FANUC · NTT · Amazon Japan · Lenovo Japan ฯลฯ; มหาวิทยาลัย เช่น Ritsumeikan (postdoc 1 และเรียนต่อ 1) · Tokyo Institute of Science 2 · Tohoku · Hokkaido; ข่าวระบุผู้จบ PhD 5 คนในปี 2026",
+      "join": "ติดต่อผ่านหน้า Contact; ไม่มีข้อมูลตำแหน่งว่างบนหน้าที่อ่าน",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "grippers แบบ parallel shell ผลิตด้วยวิธี demolding-free สำหรับบรรจุแตงกวา",
+        "ระบบหยิบและจัดจาน tempura ด้วยกล้อง 3D (5 ชนิดใน ~1 นาที)",
+        "ระบบ cloud/IoT สำหรับหุ่นยนต์อาหาร (ROS/ROS2)"
+      ],
+      "src": [
+        {
+          "title": "Lab home",
+          "url": "https://rits-wang-lab.com/"
+        },
+        {
+          "title": "Lab members and alumni",
+          "url": "https://rits-wang-lab.com/member/"
+        },
+        {
+          "title": "Lab research",
+          "url": "https://rits-wang-lab.com/research/"
+        }
+      ],
+      "unverified": [
+        "ไม่มีงาน legged locomotion — เป็น manipulation สำหรับอาหาร",
+        "ขั้นตอนสมัครของต่างชาติ"
+      ]
+    }
+  ],
+  "funding": [
+    "MEXT (University Recommendation): ¥143,000–145,000 ต่อเดือน ยกเว้นค่าแรกเข้าและค่าเล่าเรียน ตั๋วเครื่องบินขามา KIX; ป.โท 2 ปี ป.เอก 3 ปี; ไทยอยู่ในรายชื่อประเทศที่ได้รับความสำคัญ",
+    "MEXT Embassy Recommendation: สมัครผ่านสถานทูตญี่ปุ่นในไทยก่อน แล้วขอ Letter of Provisional Acceptance จาก Ritsumeikan (ส่ง PDF ทางอีเมลถึง International Center)",
+    "Tuition Reduction Scheme (Graduate Students Category I): ลดค่าเล่าเรียน 100% ตลอดหลักสูตรมาตรฐาน สำหรับผู้จ่ายเองที่คะแนนสอบเข้าโดดเด่น; โครงการปี 2027 เป็นต้นไปยังไม่ได้ตัดสินและอาจเปลี่ยน",
+    "ทุนหลังเข้าเรียนที่ต้องผ่านการเสนอชื่อของมหาวิทยาลัย (เช่น MEXT Honors/JASSO และมูลนิธิ) รวมถึงทุนภายใน SEISEKI-YUSHUSHA, KENKYU-SHOREI และ Research Grant for Doctoral Students — หน้าไม่ระบุจำนวนเงิน",
+    "RARA Student Fellowship (RARA x SPRING): ไม่พบจำนวนเงินและสิทธิ์ของนักศึกษาต่างชาติบนหน้าที่อ่าน"
+  ],
+  "funding_src": [
+    {
+      "title": "MEXT University Recommendation, Ritsumeikan (September 2027 enrollment)",
+      "url": "https://en.ritsumei.ac.jp/admissions/monbukagakusho-university-recommendation/"
+    },
+    {
+      "title": "Graduate Student Career Path Support Center: Financial Support",
+      "url": "https://en.ritsumei.ac.jp/ru_gr/g-career/financial/"
+    },
+    {
+      "title": "Entrance Examination Guidelines for all Graduate Schools, September 2027",
+      "url": "https://www.ritsumei.ac.jp/gr/202709-E-E-Entrance_Examination_Guidelines_E_for_public_use.pdf"
+    }
+  ],
+  "notes": "GSSE (Graduate School of Science and Engineering) เปิดหลักสูตรอังกฤษ (English-based Degree Program) ใน major 'Advanced Mechanical Engineering and Robotics' (courses: Mechanical Engineering, Robotics, Micro Systems Technology) ที่ Biwako-Kusatsu Campus; ผู้สมัครต้องติดต่ออาจารย์และให้อาจารย์เซ็นชื่อใน Research Plan ก่อนสมัคร. ไม่ได้ลง Soft Robotics Lab (Hirai), Integrated Sensors and Intelligence Lab และ lab อื่นในลิสต์ JARA เพราะหน้าเว็บอ่านรายละเอียดไม่ได้หรือไม่ตรงสาย"
+}

@@ -1,0 +1,68 @@
+{
+  "inst": "xjtu",
+  "directory": {"title": "Institute of AI and Robotics, Xi'an Jiaotong University (หน้าแรกสถาบัน ไม่มีรายชื่อแล็บ)", "url": "https://iair.xjtu.edu.cn"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "eirl",
+      "name": "Embodied Intelligence Robotics Lab (具身智能机器人实验室)",
+      "pi": "Xuguang Lan",
+      "dept": "School of Artificial Intelligence / Institute of AI and Robotics",
+      "url": "https://gr.xjtu.edu.cn/zeuslan/zh_CN/zdylm/1119970/list/index.htm",
+      "fields": ["legged", "humanoid", "rl", "manipulation", "perception"],
+      "fit": "medium",
+      "focus": "perception, decision และ manipulation ในโลกจริง เชื่อม planning-control กับ deep RL / robot learning แพลตฟอร์มคือ Unitree G1 พร้อมมือ Dex3-1, Unitree Go2 EDU (quadruped), Franka Research 3 และมือ BrainCo; มีงาน quadruped locomotion ด้วย Mixture-of-Experts policy ลง RSS 2026 (บน Go2) แต่หลักของแล็บคือ manipulation และ RL",
+      "members": "นักศึกษาปัจจุบัน 42 คน: PhD 22 · MS 20 (นับจากหน้า Current Students and Alumni)",
+      "members_n": 42,
+      "intl": "หน้าเป็นภาษาจีน ไม่ระบุนักศึกษาต่างชาติ",
+      "alumni": "ศิษย์เก่ารวม 76 คน (ตัวเลขด้านล่างนับจากรายการบนหน้าเว็บ อาจคลาดเคลื่อน 1-2): Huawei 9 · Baidu 5 · Tencent 4 · BYD 3 · ByteDance 3 · Alibaba 2 · อยู่ต่อที่ XJTU 4 · เรียนต่อต่างประเทศ/ฮ่องกง 7 (HKU, UVA, Simon Fraser, UF, Auburn, ฝรั่งเศส ฯลฯ) · ที่เหลือเป็นสถาบันวิจัยและบริษัทอื่น ส่วนใหญ่ไปบริษัทเทคโนโลยีใหญ่ ไม่ใช่บริษัทหุ่นขา",
+      "join": "หน้าโปรไฟล์ของ Prof. Lan ไม่มีข้อมูลรับสมัคร (ระบุแค่ว่าเป็นที่ปรึกษา ป.โท/เอก) ควรอีเมลอาจารย์ตามที่อยู่บนหน้าโปรไฟล์ก่อนสมัคร",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Toward Reliable Sim-to-Real Predictability for MoE-based Robust Quadrupedal Locomotion (RSS 2026, Unitree Go2)",
+        "Enhancing Value Decomposition with Target Transformation in Cooperative Multi-Agent RL (IEEE TPAMI 2026)",
+        "Overview of deep learning-based LiDAR SLAM (Robotics and Autonomous Systems 2026)"
+      ],
+      "src": [
+        {"title": "Lab overview", "url": "https://gr.xjtu.edu.cn/zeuslan/zh_CN/zdylm/1119970/list/index.htm"},
+        {"title": "Current students and alumni", "url": "https://gr.xjtu.edu.cn/zeuslan/zh_CN/zdylm/1068012/list/index.htm"},
+        {"title": "Xuguang Lan research page", "url": "https://gr.xjtu.edu.cn/web/zeuslan/research"},
+        {"title": "RSS 2026 quadruped paper (arXiv)", "url": "https://arxiv.org/abs/2602.00678"}
+      ],
+      "unverified": ["ช่องทางติดต่อ/การรับนักศึกษาต่างชาติ", "ตำแหน่งที่แน่นอนของ PI และว่ากลุ่ม locomotion ในแล็บมีกี่คน", "ตัวเลข alumni (สรุปจากรายการบนหน้าเว็บด้วยเครื่องมือ อาจคลาดเคลื่อน)"]
+    },
+    {
+      "id": "xjtu-robotics-institute",
+      "name": "Institute of Robotics and Intelligent Systems / Robotics Institute (Xu Jun team)",
+      "pi": "Xuesong Mei",
+      "dept": "School of Mechanical Engineering (State Key Laboratory of Mechanical Manufacturing Systems Engineering)",
+      "url": "https://gr.xjtu.edu.cn/xujunx/zh_CN/zhym/989964/list/index.htm",
+      "fields": ["humanoid", "driving", "other"],
+      "fit": "low",
+      "focus": "ทีมของ Prof. Jun Xu (รองผู้อำนวยการ Robotics Research Institute) สังกัด Shaanxi Provincial Key Laboratory of Intelligent Robots ทำงานหุ่นยนต์แข่งขัน (Robocon, RoboMasters) และยานยนต์ไฟฟ้า; สถาบันหุ่นยนต์ของ XJTU ร่วมกับ YouiBot เปิดตัว wheeled humanoid ชื่อ Xunxiao เมื่อ เม.ย. 2025 (ข่าวทางการ XJTU) ไม่ใช่หุ่นขา",
+      "members": "postdoc 3 · PhD 18 (นักศึกษาต่างชาติ 3) · MS 14 · รวม 35 คน (ตามที่หน้าทีมระบุ)",
+      "members_n": 35,
+      "intl": "หน้าระบุว่ามี PhD ต่างชาติ 3 คน",
+      "alumni": "หน้าระบุรายชื่อศิษย์เก่าตามปีแต่ไม่บอกปลายทาง",
+      "join": "หน้าทีมไม่มีข้อมูลรับสมัคร",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": [
+        "Xunxiao wheeled humanoid robot (เปิดตัว 12 เม.ย. 2025, YouiBot-XJTU Embodied Intelligence Robotics Institute)"
+      ],
+      "src": [
+        {"title": "Jun Xu team page", "url": "https://gr.xjtu.edu.cn/xujunx/zh_CN/zhym/989964/list/index.htm"},
+        {"title": "XJTU news: Xunxiao wheeled humanoid", "url": "https://en.xjtu.edu.cn/2025-04/14/c_1088874.htm"}
+      ],
+      "unverified": ["งานวิจัยด้านหุ่นขา", "alumni ปลายทาง", "งานตีพิมพ์ล่าสุดของทีม", "ผู้นำทางวิชาการที่แท้จริง (หน้าระบุ Mei Xuesong เป็น academic leader)", "การรับนักศึกษาต่างชาติ"]
+    }
+  ],
+  "funding": [
+    "Chinese Government Scholarship (CSC) ผ่านโปรแกรม Chinese University Program ของ XJTU: ทุนเต็ม ครอบคลุมค่าเทอม ที่พัก เงินเลี้ยงชีพ ป.โท 3,000 RMB/เดือน ป.เอก 3,500 RMB/เดือน และประกันสุขภาพ สมัครออนไลน์ที่ XJTU โดยตรง ช่วงรับสมัครกลางพ.ย. ถึงกลางมี.ค. ของปีถัดไป ป.โทอายุไม่เกิน 35 ปี ป.เอกไม่เกิน 40 ปี",
+    "โปรแกรม Bilateral / Great Wall / EU / AUN: ทุนเต็มหรือบางส่วน สมัครผ่านหน่วยงานในประเทศตนหรือผู้ให้ทุน ไม่ใช่ผ่าน XJTU (รับสมัครทั่วไปม.ค.-เม.ย.) ไม่ได้ตรวจรายละเอียดรายโปรแกรม",
+    "ทุนของมหาวิทยาลัย/เมืองซีอาน (เช่นที่เห็นจากเว็บรวมทุน 3,500/4,500 RMB) ยังไม่พบหน้าทางการของ XJTU ยืนยัน จึงไม่นำมาใส่ตัวเลข"
+  ],
+  "funding_src": [
+    {"title": "XJTU Chinese Government Scholarships (School of International Education)", "url": "https://sie.xjtu.edu.cn/en/info/1020/1397.htm"}
+  ],
+  "notes": "XJTU พบแล็บที่เกี่ยวกับหุ่นขาน้อย: แล็บของ Xuguang Lan (Go2, G1) เป็นรายเดียวที่มีงาน locomotion ตีพิมพ์ ไม่พบแล็บ legged/humanoid ใน School of Mechanical Engineering ที่เปิดอ่านได้ ช่วงรับสมัคร CSC ที่ XJTU เปิดอยู่ตอนนี้ (กลาง พ.ย. ถึงกลาง มี.ค.) ดูปีที่ระบุจริงบนหน้าสมัครอีกครั้ง"
+}

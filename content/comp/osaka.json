@@ -1,0 +1,91 @@
+{
+ "inst": "osaka",
+ "checked": "2026-11-24",
+ "items": [
+  {
+   "level": "ms",
+   "what": "Graduate School of Engineering Science (基礎工学研究科) ปริญญาโท (博士前期課程) ทุกสาขารวม: โควตา ผู้สมัคร ผู้เข้าเรียน",
+   "value": "โควตา 267 · ผู้สมัคร 381 · เข้าเรียน 296",
+   "year": "2026",
+   "official": true,
+   "note": "เข้าเรียนเดือนเมษายน 2026; ทุกสัญชาติรวมกัน ทุกภาควิชา; ไม่แยกนักศึกษาต่างชาติ; ไม่มีจำนวนผู้ผ่านการคัดเลือก",
+   "src": {"title": "The University of Osaka Profile 2026 (p.26)", "url": "https://www.osaka-u.ac.jp/ja/guide/public-relations/profile/files/UOsaka_profile2026_P26.pdf/@@download/file"}
+  },
+  {
+   "level": "ms",
+   "what": "Graduate School of Engineering (工学研究科) ปริญญาโท (博士前期課程) ทุกสาขารวม: โควตา ผู้สมัคร ผู้เข้าเรียน",
+   "value": "โควตา 811 · ผู้สมัคร 1,049 · เข้าเรียน 823",
+   "year": "2026",
+   "official": true,
+   "note": "เข้าเรียนเดือนเมษายน 2026; ทุกสัญชาติรวมกัน; ไม่แยก Mechanical Engineering หรือนักศึกษาต่างชาติ",
+   "src": {"title": "The University of Osaka Profile 2026 (p.26)", "url": "https://www.osaka-u.ac.jp/ja/guide/public-relations/profile/files/UOsaka_profile2026_P26.pdf/@@download/file"}
+  },
+  {
+   "level": "phd",
+   "what": "Graduate School of Engineering Science ปริญญาเอก (博士後期課程) ทุกสาขารวม: โควตา ผู้สมัคร ผู้เข้าเรียน",
+   "value": "โควตา 70 · ผู้สมัคร 67 · เข้าเรียน 63",
+   "year": "2026",
+   "official": true,
+   "note": "เข้าเรียนเดือนเมษายน 2026 (ตามตารางของ Profile); ทุกสัญชาติรวมกัน; ไม่แยกนักศึกษาต่างชาติ",
+   "src": {"title": "The University of Osaka Profile 2026 (p.26)", "url": "https://www.osaka-u.ac.jp/ja/guide/public-relations/profile/files/UOsaka_profile2026_P26.pdf/@@download/file"}
+  },
+  {
+   "level": "phd",
+   "what": "Graduate School of Engineering ปริญญาเอก (博士後期課程) ทุกสาขารวม: โควตา ผู้สมัคร ผู้เข้าเรียน",
+   "value": "โควตา 184 · ผู้สมัคร 116 · เข้าเรียน 108",
+   "year": "2026",
+   "official": true,
+   "note": "เข้าเรียนเดือนเมษายน 2026; ทุกสัญชาติรวมกัน; ผู้สมัครน้อยกว่าโควตา",
+   "src": {"title": "The University of Osaka Profile 2026 (p.26)", "url": "https://www.osaka-u.ac.jp/ja/guide/public-relations/profile/files/UOsaka_profile2026_P26.pdf/@@download/file"}
+  },
+  {
+   "level": "ms",
+   "what": "MEXT Special Training Program for Robotics Engineers (Graduate School of Engineering Science) — จำนวนที่รับ",
+   "value": "ป.โท 4 คน · ป.เอก 4 คน (รวมสามภาควิชา)",
+   "year": "2026",
+   "official": true,
+   "note": "จำนวนที่รับสูงสุดของรอบเข้า ต.ค. 2026; ไม่เผยแพร่จำนวนผู้สมัคร",
+   "src": {"title": "2026 MEXT Robotics programme guideline (ES)", "url": "https://www.es.osaka-u.ac.jp/en/admission-aid/mext-granted/images/Robotics_2026.pdf"}
+  },
+  {
+   "level": "ms",
+   "what": "Graduate School of Engineering — International Program of Mechanical Engineering (หลักสูตรอังกฤษ ป.โท/ป.เอก) — โควตารับ",
+   "value": "รับ 'a few' (ไม่ระบุตัวเลข) ทั้ง ป.โทและ ป.เอก",
+   "year": "2027",
+   "official": true,
+   "note": "รอบเข้า ต.ค. 2027; Mechanical Engineering ยกเลิกการรับเข้า ต.ค. ตั้งแต่ปี 2028",
+   "src": {"title": "GSE Master's Programs Conducted in English (Oct 2027)", "url": "https://www.eng.osaka-u.ac.jp/wp-content/uploads/2026/08/2027-10_eng_guideline2_MC.pdf"}
+  },
+  {
+   "level": "phd",
+   "what": "Osaka University JST doctoral support project (SPRING-type) — จำนวนที่คัดเลือกต่อรอบ",
+   "value": "ประมาณ 250 คน (แผน) ทุกคณะรวมกัน",
+   "year": "2026",
+   "official": true,
+   "note": "นักศึกษา ป.เอกที่ Osaka ทุกสัญชาติ; ไม่เผยแพร่จำนวนผู้สมัคร; ตั้งแต่ปีงบประมาณ 2027 นักศึกษาต่างชาติไม่ได้เงินเดือน 180,000 เยน",
+   "src": {"title": "Osaka University JST doctoral project guideline FY2026 (Japanese)", "url": "https://itgp.osaka-u.ac.jp/jisedai/wp-content/uploads/sites/6/2025/12/2026_youkou_rev.pdf"}
+  },
+  {
+   "level": "postdoc",
+   "what": "JSPS Postdoctoral Fellowships for Research in Japan (Standard) — จำนวนทุนต่อรอบ",
+   "value": "120 ทุนต่อรอบ (รอบที่ 1 และรอบที่ 2 ปีงบประมาณ 2027 รอบละ 120)",
+   "year": "2027",
+   "official": true,
+   "note": "ทั่วโลกทุกสถาบันในญี่ปุ่น ไม่ใช่เฉพาะ Osaka; ไม่เผยแพร่จำนวนผู้สมัครในหน้าที่อ่าน",
+   "src": {"title": "JSPS Standard Program — application guidelines", "url": "https://www.jsps.go.jp/english/e-ippan/appliguidelines.html"}
+  }
+ ],
+ "signals": [
+  "Engineering Science 21st Century programme (ทุนส่วนตัว) ระบุว่ารับนักศึกษา 'จำนวนน้อย' และไม่รับประกันทุน (หน้า Graduate Admissions)",
+  "Graduate School of Engineering บังคับให้ผู้สมัครต้องได้รับอนุญาตจากอาจารย์ที่ปรึกษาก่อนยื่น และ AAD ใช้เวลาประสานอย่างน้อย 3 สัปดาห์ (ES) จึงเป็นด่านคัดกรองก่อนการสมัครจริง",
+  "ทุน MEXT Robotics special programme รับสูงสุดรวม 4 (ป.โท) + 4 (ป.เอก) ต่อรอบ และหน้าเว็บระบุว่าผลทุนเป็นการตัดสินของ MEXT จากผู้ที่มหาวิทยาลัยแนะนำ"
+ ],
+ "read": "ประเมินว่า การเข้า ป.เอกที่ Osaka (Engineering Science หรือ Engineering) ในระดับมหาวิทยาลัยดูไม่แข่งขันสูงตามสถิติ (ผู้สมัคร 67 คนต่อโควตา 70 และ 116 ต่อ 184 ในปี 2026) แต่ด่านจริงคือการได้อาจารย์ที่ปรึกษารับรองและการหาเงินสนับสนุน: ทุน MEXT รับน้อยมาก และเงินเดือน SPRING-type ตัดสำหรับนักศึกษาต่างชาติตั้งแต่ปีงบประมาณ 2027. ตัวเลขเหล่านี้เป็นระดับคณะและทุกสัญชาติ ไม่ใช่ lab ของสายขา/RL.",
+ "unverified": [
+  "จำนวนผู้ผ่านการคัดเลือก (合格者) แยกนักศึกษาต่างชาติ/รายภาควิชา (Systems Innovation, Mechanical Engineering): ไม่พบตัวเลขที่อ่านได้ (ตารางสถิติของ Profile ไม่แยก)",
+  "จำนวนผู้สมัครทุน MEXT (Embassy และ University recommendation) และอัตราสำเร็จ",
+  "จำนวนผู้สมัครและผู้ได้ FrontierLab / ทุน Super Short Term Study",
+  "จำนวนผู้สมัคร JSPS Standard fellowship และอัตราสำเร็จ",
+  "สถิติรายแล็บ (Aoi, Ishikawa ฯลฯ): ไม่พบหน้าที่ระบุจำนวนอีเมล/จำนวนรับต่อปี"
+ ]
+}

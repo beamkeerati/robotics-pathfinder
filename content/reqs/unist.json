@@ -1,0 +1,255 @@
+{
+  "inst": "unist",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Mechanical Engineering, Electrical Engineering, Computer Science and Engineering, Graduate School of Artificial Intelligence, Design/Industrial Engineering, Biomedical Engineering ฯลฯ; มี Master's, Master's-PhD Integrated และ Doctoral; ทุกวิชาสอนภาษาอังกฤษ 100% (FAQ UNIST)",
+      "language": [
+        "นักศึกษาต่างชาติต้องส่งผลสอบภาษาอังกฤษทางการ แต่ไกด์ที่อ่านได้ไม่ระบุคะแนนขั้นต่ำ",
+        "ผลสอบที่รับ: TOEIC, TOEIC S/W, TOEFL (รหัส 8807, Home Edition รับ), IELTS Academic (IELTS Online รับ), New TEPS, G-TELP, OPIc; สอบภายใน 2 ปีก่อนปิดรับ; Duolingo/IELTS Indicator ไม่รับ",
+        "ยกเว้น: ถือสัญชาติ หรือจบป.ตรีขึ้นไปในประเทศ 19 ประเทศ (Australia, Canada, Ireland, NZ, UK, USA ฯลฯ)",
+        "ยกเว้นอีก: มีใบรับรองจากมหาวิทยาลัยว่าหลักสูตรป.ตรีขึ้นไปสอนเป็นภาษาอังกฤษ — Beam อาจใช้ข้อนี้ได้ถ้า KMUTT ออกใบรับรองได้ (ต้องเช็กว่าหลักสูตรของเขาเป็นอังกฤษ)",
+        "ยกเว้นอีก: จบหรือคาดว่าจะจบหลักสูตรปกติของ UNIST",
+        "TOPIK: ไม่กำหนด"
+      ],
+      "academic": [
+        "ปริญญาตรีหรือคาดว่าจะได้ก่อนวันแรกของการเรียน (หรือเทียบเท่า)",
+        "หน้าทางการไม่ได้กำหนด GPA ขั้นต่ำ GRE หรืออายุ",
+        "ผู้ทำงานอยู่ต้องลาออกก่อนวันแรกของการเรียนถ้าสมัครทุน Government/UNIST; สมัคร 'Other Scholarship' (หน่วยงานจ่ายค่าเล่าเรียน) ได้"
+      ],
+      "special": [
+        "ขั้นที่ 1 คัดเอกสาร → ขั้นที่ 2 สัมภาษณ์ (ออนไลน์หรือต่อหน้า) ถ้าผ่านขั้นแรกแต่ไม่เข้าสัมภาษณ์ ถือว่าตัดสิทธิ์",
+        "Study Plan (3,000 ตัวอักษร) + Personal Statement (3,000 ตัวอักษร) + สาขาวิจัยที่สนใจ (500 ตัวอักษร) เป็นภาษาอังกฤษ + ตารางผลงานวิจัย",
+        "หน้าทางการไม่ได้กำหนดว่าต้องติดต่ออาจารย์ก่อน หรือต้องมีผลงานตีพิมพ์ (ฟอร์มมีช่อง Research Achievements เป็นข้อมูลประกอบ)",
+        "สมัครได้เพียง 1 หลักสูตร/1 สาขาต่อรอบ; ภาควิชาอาจเสนอเปลี่ยนประเภททุน/สาขาตามความเห็นผู้สมัคร",
+        "ไม่ต้องส่งจดหมายแนะนำสำหรับผู้สมัครทุน Government/UNIST (ต้องมีเฉพาะผู้ได้ทุนจากบริษัท/หน่วยงาน Other Scholarship)"
+      ],
+      "docs": [
+        "ใบสมัคร + Check list (Form 1) + Study Plan/Personal Statement (Form 2) พิมพ์จากระบบ",
+        "transcript และใบปริญญาตรี (หรือใบคาดว่าจะจบ/ใบรับรองสถานะนักศึกษา; ออกภายใน 2 เดือนก่อนช่วงสมัคร; ภาษาอังกฤษหรือแปลรับรอง)",
+        "ผลสอบภาษาอังกฤษ (หรือใบรับรอง medium of instruction ตามข้างบน)",
+        "ทุกอย่างรวมเป็น PDF เดียว ไม่เกิน 32 MB ตามลำดับใน Check list; ห้ามใช้มือถือ/แท็บเล็ต",
+        "ผู้ได้รับเลือกส่งฉบับจริง apostille/สถานทูต (ถ้าจบต่างประเทศ ส่งภายใน 15 ม.ค. สำหรับ Spring)"
+      ],
+      "deadlines": [
+        {
+          "label": "รอบ Spring 2027 รอบที่ 2 (ปิดแล้ว): สมัคร 6–15 ต.ค. 2026 18:00",
+          "date": "2026-10-15",
+          "note": "ส่งเอกสารถึง 16 ต.ค.; ผลขั้นแรก 24 พ.ย.; สัมภาษณ์ 27 พ.ย. – 8 ธ.ค.; ผลสุดท้าย 22 ธ.ค. 2026"
+        },
+        {
+          "label": "รอบ Fall 2027",
+          "date": "",
+          "note": "เว็บ UNIST ระบุรูปแบบ: คัดเอกสารปลายเดือนเมษายน สัมภาษณ์ปลายเดือนพฤษภาคม เริ่มเรียน 1 ก.ย. — ยังไม่ประกาศวันสมัครของรอบ Fall 2027"
+        }
+      ],
+      "fees": "ค่าสมัครผู้ถือสัญชาติต่างชาติ 50,000 KRW + ค่าธรรมเนียมระบบ 5,000 KRW (ไม่คืน). ค่าเล่าเรียน 3,840,000 KRW/ภาคเรียน. Government Scholarship: ค่าเล่าเรียนเต็ม + stipend ขั้นต่ำ 800,000 KRW/เดือน (ป.โท; 9,600,000/ปี). UNIST Scholarship: ขั้นต่ำ 17,280,000 KRW/ปี (ป.โท) รวมเงินคืนค่าเล่าเรียน; Other Scholarship: จ่ายเองทั้งหมด ไม่มี stipend. หอพักบัณฑิตมีแต่จ่ายเอง",
+      "how": "ดูหน้า Steps to Apply ที่ admg-intl.unist.ac.kr → สมัครผ่านระบบ U-WAY (ชำระค่าสมัคร) → อัปโหลด PDF เดียวทุกเอกสาร → ประกาศผลขั้น 1 ทางเว็บ → สัมภาษณ์กับภาควิชา → ลงทะเบียนยืนยัน → ส่งเอกสาร apostille เพื่อรับวีซ่า; ติดต่อ adm-g@unist.ac.kr / +82-52-217-1190",
+      "src": [
+        {
+          "title": "Guidelines for 2027 Spring 2nd UNIST Graduate Admissions [For International Applicants]",
+          "url": "https://admg-intl.unist.ac.kr/"
+        },
+        {
+          "title": "UNIST Graduate Admissions (English) — Steps to Apply",
+          "url": "https://admg-intl.unist.ac.kr/?p=33"
+        },
+        {
+          "title": "UNIST Admissions FAQ (English)",
+          "url": "https://admu-intl.unist.ac.kr/admission-eng/contact/faq.do"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral และ Integrated Master's-PhD ใน Mechanical Engineering, Electrical Engineering, CSE, Graduate School of AI ฯลฯ ภาษาอังกฤษ 100%",
+      "language": [
+        "ผลสอบภาษาอังกฤษทางการต้องส่ง (ไม่ระบุคะแนนขั้นต่ำ); รายการที่รับและการยกเว้นเหมือนป.โท",
+        "ยกเว้นสำคัญ: ใบรับรองของมหาวิทยาลัยว่าป.ตรีหรือสูงกว่าเรียนเป็นภาษาอังกฤษ (medium of instruction) — ถ้าปริญญาโทที่ Kookmin เป็นหลักสูตรอังกฤษ ขอใบรับรองได้",
+        "TOPIK ไม่กำหนด"
+      ],
+      "academic": [
+        "ปริญญาโทหรือคาดว่าจะได้ก่อนวันแรกของการเรียน; ต้องแนบ transcript/ใบปริญญาทั้งป.ตรีและป.โท",
+        "หน้าทางการไม่ได้กำหนด GPA ขั้นต่ำ"
+      ],
+      "special": [
+        "คัดเอกสาร + สัมภาษณ์ (ความรู้พื้นฐาน ความสามารถวิจัย ภาษา บุคลิก)",
+        "หน้าทางการไม่ได้กำหนดว่าต้องติดต่ออาจารย์ก่อนและไม่ได้กำหนดผลงานตีพิมพ์ (มีช่องกรอกผลงานในฟอร์ม)",
+        "นักศึกษาปริญญาเอกที่ได้ Government/UNIST Scholarship มีสิทธิ์ถูกเลือกเป็น Military Research Personnel (เกี่ยวกับชาวเกาหลี ไม่เกี่ยวกับ Beam)"
+      ],
+      "docs": [
+        "เหมือนป.โท รวม transcript+ใบปริญญาป.โท; Study Plan + Personal Statement ภาษาอังกฤษ; ผลสอบอังกฤษ"
+      ],
+      "deadlines": [
+        {
+          "label": "รอบ Spring 2027 รอบที่ 2: ปิด 15 ต.ค. 2026",
+          "date": "2026-10-15",
+          "note": "รอบ Fall 2027 ยังไม่ประกาศ; รอบ 2029 อีกไกล"
+        }
+      ],
+      "fees": "Government Scholarship: ค่าเล่าเรียนเต็ม (3,840,000 KRW/ภาคเรียน) + stipend ขั้นต่ำ 13,200,000 KRW/ปี (1,100,000 KRW/เดือน) สาขาวิศวกรรม/วิทย์. UNIST Scholarship: ขั้นต่ำ 20,880,000 KRW/ปี (รวมเงินคืนค่าเล่าเรียนผ่านอาจารย์ที่ปรึกษา). ค่าสมัคร 50,000 + 5,000 KRW",
+      "how": "เหมือนป.โท; อาจารย์/แล็บเป็นผู้จ่าย stipend จริง จึงควรเลือกแล็บล่วงหน้า (ไม่ได้บังคับตามไกด์)",
+      "src": [
+        {
+          "title": "Guidelines for 2027 Spring 2nd UNIST Graduate Admissions [For International Applicants]",
+          "url": "https://admg-intl.unist.ac.kr/"
+        },
+        {
+          "title": "UNIST Graduate Admissions (English) — Steps to Apply",
+          "url": "https://admg-intl.unist.ac.kr/?p=33"
+        }
+      ]
+    },
+    "postdoc": {
+      "programmes": "InnoCORE Research Group ที่ UNIST: Intelligent Hydrogen Technology Innovation Group และ AI-Space Solar Power Research Group (UNIST รับ AI-energy สูงสุด 100 คน); ทั้งโครงการมี 8 กลุ่ม รวม Bio-Embodied Physical AI",
+      "language": [
+        "ไม่พบเกณฑ์ภาษาในหน้าที่เปิดได้"
+      ],
+      "academic": [
+        "ข่าวระบุเป้าหมาย: นักวิทยาศาสตร์รุ่นใหม่สาย AI convergence; เกณฑ์ PhD ภายใน 5 ปีของโครงการมาจากประกาศ KAIST/GIST ไม่ใช่ UNIST"
+      ],
+      "special": [
+        "ไม่พบประกาศสมัครโดยตรงของ UNIST ที่เปิดได้; ข่าวระบุช่องทาง: job fair (บอสตัน นิวยอร์ก ซิลิคอนแวลลีย์), Nature/Science, LinkedIn"
+      ],
+      "docs": [
+        "ไม่พบรายการเอกสารของ UNIST"
+      ],
+      "deadlines": [],
+      "fees": "ข่าวระบุเงินเดือน 90 ล้านวอนต่อปีรับประกัน (พาดหัวเขียน 100 ล้านวอน — ตัวเลขขัดกันในบทความเดียวกัน)",
+      "how": "ติดตาม innocore-jobfair.com และหน้ากลุ่ม InnoCORE ของ UNIST; ติดต่อ secretariat innocore@kaist.ac.kr",
+      "src": [
+        {
+          "title": "Asiae: UNIST Launches AI Convergence 'InnoCORE Research Group'",
+          "url": "https://www.asiae.co.kr/en/article/2025061617285501014"
+        },
+        {
+          "title": "KAIST News: InnoCORE Research Group Launched",
+          "url": "https://news.kaist.ac.kr/newsen/html/news/?mode=V&mng_no=47970&GotoPage=1&skey=keyword&sval=Jobfair"
+        }
+      ]
+    },
+    "ug": {
+      "programmes": "ป.ตรีนานาชาติ Fall 2027: เลือกสาขาวิชาใหญ่ Engineering หรือ Business ตอนสมัคร แล้วเลือกภาควิชาระหว่างเรียน (Mechanical, Materials, Nuclear, Civil/Urban/Earth/Env, Design, Biomedical, Industrial, Biological, Electrical, CSE, Physics, Math, Chemistry, Business); สอนภาษาอังกฤษทั้งหมด; รับประมาณ 50 คน",
+      "language": [
+        "ต้องส่งผลสอบอังกฤษทางการ (TOEFL รหัส 8807, IELTS, TEPS, TOEIC) สอบภายใน 2 ปี — ไกด์ไม่ระบุคะแนนขั้นต่ำ",
+        "ยกเว้น: เจ้าของภาษา US, Canada, UK, Australia, NZ, Ireland",
+        "TOPIK ส่งเป็นหลักฐานเสริม (optional)"
+      ],
+      "academic": [
+        "จบมัธยมปลาย/เทียบเท่าภายในเริ่มภาค Fall 2027; ผู้ถือสัญชาติต่างชาติ: บิดามารดาไม่ใช่พลเมืองเกาหลี",
+        "ไม่รับวุฒิ GED, homeschool, online/distance; ผลมาตรฐาน SAT/ACT/IB/A-Level เป็นเอกสารเสริม"
+      ],
+      "special": [
+        "สัมภาษณ์ออนไลน์เฉพาะผู้ผ่านคัดเอกสาร (บางกรณีอาจข้าม); คะแนนตัดสิน: เอกสาร 50% + สัมภาษณ์ 50%",
+        "Personal Statement and Study Plan กรอกในระบบ studyinkorea.go.kr"
+      ],
+      "docs": [
+        "ใบสมัคร, transcript ม.ปลาย 3 ปีล่าสุด, ใบจบ/ใบคาดว่าจะจบ, ผลสอบอังกฤษ, พาสปอร์ต/บัตรประชาชน, พาสปอร์ตบิดามารดา, เอกสารยืนยันความสัมพันธ์บิดามารดา",
+        "เสริม: รางวัล ≤5, วุฒิสอบออกม.ปลาย, SAT/IB ฯลฯ, TOPIK, school profile; ต้องส่งเป็น 2 PDF แยก (เอกสารบังคับ / เสริม)"
+      ],
+      "deadlines": [
+        {
+          "label": "สมัคร Fall 2027: 2 ธ.ค. 2026 09:00 – 22 ม.ค. 2027 16:00 KST",
+          "date": "2027-01-22",
+          "note": "ประเมิน 8 มี.ค. – 9 เม.ย. 2027; สัมภาษณ์ 29 มี.ค. – 9 เม.ย.; ประกาศผล 7 พ.ค. 2027 (คาด); ชำระมัดจำ 7–18 พ.ค."
+        }
+      ],
+      "fees": "ค่าสมัคร 50,000 KRW (ไม่คืนและยกเว้นไม่ได้). ค่าเล่าเรียนวิศวกรรม 3,316,500 KRW/ภาคเรียน (Business 2,795,500) แต่ได้ยกเว้นเต็มสำหรับทุกคนในภาคแรก และต่อเนื่องถ้า GPA ≥2.7/4.3 (ครึ่งหนึ่งถ้า ≥2.0). ค่าครองชีพ: Global Uni-Star Gold 630,000 / Silver 330,000 / Global Dream 130,000 KRW ต่อเดือน (รวมอาหาร); คืนค่าประกันสุขภาพ 75,000 KRW/เดือน",
+      "how": "สร้างบัญชีที่ studyinkorea.go.kr → Plan your study → Online application → เลือก UNIST → กรอก Personal Statement/Study Plan → อัปโหลด 2 PDF → ชำระค่าสมัคร → ตรวจสถานะที่ My page → สัมภาษณ์ออนไลน์ → ประกาศผลที่ admu-intl.unist.ac.kr",
+      "src": [
+        {
+          "title": "UNIST Fall 2027 Undergraduate Admission Guidelines for International Applicants (PDF)",
+          "url": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do"
+        },
+        {
+          "title": "UNIST Admissions — Scholarships (International)",
+          "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do"
+        },
+        {
+          "title": "UNIST Scholarship Types",
+          "url": "https://www.unist.ac.kr/unist/admissions/scholarship-type.do"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "UNIST Government Scholarship (นักศึกษาบัณฑิต)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Stipend ขั้นต่ำ 9,600,000 KRW/ปี (800,000/เดือน) ป.โท และ 13,200,000 KRW/ปี (1,100,000/เดือน) PhD สายวิศวกรรม/วิทย์ (Management Engineering ต่ำกว่า)",
+      "covers": "ค่าเล่าเรียนเต็ม 3,840,000 KRW/ภาคเรียน; หอพักบัณฑิตมีแต่จ่ายเอง",
+      "eligibility": "ผู้สมัครที่เลือกประเภท Government/UNIST Scholarship และไม่ได้ทำงานกับหน่วยงานภายนอก; ผลประเมินตัดสินประเภททุนจริง",
+      "special": "เป็น stipend ขั้นต่ำสำหรับผู้ทำวิจัยในแล็บ ขึ้นกับแล็บ; ผู้ได้ทุนภายนอกเกินขั้นต่ำถูกตัดออก; ผู้ได้ UNIST Scholarship อาจถูกเลือกแปลงเป็น Government ตามอันดับภายในเฉพาะบางสาขา",
+      "deadline": "",
+      "deadline_note": "ได้พร้อมการรับเข้า; รอบ Fall 2027 ยังไม่ประกาศ",
+      "url": "https://admg-intl.unist.ac.kr/"
+    },
+    {
+      "name": "UNIST Scholarship (นักศึกษาบัณฑิต)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "รวมค่าเล่าเรียน: ขั้นต่ำ 17,280,000 KRW/ปี (ป.โท), 20,880,000 KRW/ปี (PhD)",
+      "covers": "ผู้ได้รับต้องจ่ายค่าเล่าเรียนก่อน แล้วอาจารย์ที่ปรึกษาคืนเต็มจำนวนระหว่างภาคเรียน (3,840,000 KRW)",
+      "eligibility": "ผู้สมัครที่เลือกประเภท Government/UNIST; อยู่ภายใต้เงินทุนวิจัยของแล็บ",
+      "special": "สาขา UNIST-IBS Neuroscience: 21,600,000+ KRW/ปี (ป.โท) 25,200,000+ KRW/ปี (PhD) (Biomedical Engineering เท่านั้น)",
+      "deadline": "",
+      "deadline_note": "ตามรอบสมัคร",
+      "url": "https://admg-intl.unist.ac.kr/"
+    },
+    {
+      "name": "UNIST Other Scholarship (บริษัท/หน่วยงาน/จ่ายเอง)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "ไม่มี stipend",
+      "covers": "จ่ายค่าเล่าเรียน 3,840,000 KRW/ภาคเรียนเอง",
+      "eligibility": "ผู้ได้ทุนจากบริษัท/สถาบันวิจัย/รัฐบาล/จ่ายเอง; ผู้ทำงานอยู่สมัครได้",
+      "special": "ต้องมีจดหมายแนะนำจากหน่วยงาน (Form 3) ถ้าหน่วยงานจ่าย; ต้องมียอดเงินในบัญชี >13,000 USD เป็นหลักฐานการเงินสำหรับ Other Scholarship",
+      "deadline": "",
+      "deadline_note": "ตามรอบสมัคร",
+      "url": "https://admg-intl.unist.ac.kr/"
+    },
+    {
+      "name": "UNIST Global Uni-Star / Global Dream Scholarship (ป.ตรีนานาชาติ)",
+      "levels": [
+        "ug"
+      ],
+      "amount": "Global Uni-Star Gold 630,000 KRW/เดือน, Silver 330,000 KRW/เดือน; Global Dream 130,000 KRW/เดือน (รวมอาหาร)",
+      "covers": "ยกเว้นค่าเล่าเรียนเต็ม (GPA ≥2.7) หรือครึ่ง (GPA ≥2.0) ต่อภาคเรียน; ภาคเรียนแรก ปีหนึ่งได้ยกเว้นเต็มทุกคน; คืนค่าประกันสุขภาพ 75,000 KRW/เดือน; มื้ออาหาร 2 มื้อ/วัน",
+      "eligibility": "นักศึกษาป.ตรี (หน้าทางการไม่ระบุตรง ๆ ว่าเฉพาะนานาชาติ); ต้องผ่าน 12 หน่วยกิตเทอมก่อน; ประเภทค่าครองชีพ UNIST เป็นผู้ตัดสินตอนรับเข้า",
+      "special": "",
+      "deadline": "2027-01-22",
+      "deadline_note": "ตามรอบสมัคร Fall 2027",
+      "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do"
+    },
+    {
+      "name": "InnoCORE Global Postdoctoral Fellowship — UNIST",
+      "levels": [
+        "postdoc"
+      ],
+      "amount": "90 ล้านวอนต่อปีรับประกัน (ตามข่าว Asiae; พาดหัวระบุ 100 ล้านวอน)",
+      "covers": "ตำแหน่ง postdoc ในกลุ่ม InnoCORE ของ UNIST",
+      "eligibility": "สาย AI convergence/พลังงาน (ข่าวไม่ระบุเกณฑ์ปริญญาเอกเป็นตัวเลข)",
+      "special": "",
+      "deadline": "",
+      "deadline_note": "ไม่พบประกาศปัจจุบัน",
+      "url": "https://www.asiae.co.kr/en/article/2025061617285501014"
+    }
+  ],
+  "unverified": [
+    "UNIST บัณฑิต: เนื้อหาตารางสาขา เอกสาร ทุน และข้อกำหนดภาษาอ่านจากไกด์ PDF 'Guidelines for 2027 Spring 2nd' (ไฟล์ที่ผู้ใช้ดาวน์โหลดไว้ก่อน ไม่ได้เปิด URL ไฟล์โดยตรงในรอบนี้; หน้าเว็บ admg-intl.unist.ac.kr ยืนยันรอบและช่องทางสมัคร); ไม่พบคะแนนภาษาอังกฤษขั้นต่ำ — เว็บระบุเพียงว่า English test report mandatory",
+    "ไกด์บัณฑิตรอบ Fall 2027: ยังไม่ประกาศ (รอบล่าสุดที่อ่านคือ Spring 2nd 2027)",
+    "ข้อกำหนดการติดต่ออาจารย์และผลงานตีพิมพ์ของบัณฑิต UNIST: หน้าทางการไม่กล่าวถึง ไม่ได้ตรวจเว็บรายภาควิชา",
+    "กฎ integrated MS-PhD ของ UNIST: ไกด์มีตัวเลือกหลักสูตรและตารางทุน แต่ไม่ระบุกฎการเลื่อนระดับ",
+    "GKS ที่ UNIST: เมนูมีหัวข้อ GKS-G แต่ไม่ได้เปิดอ่านรายละเอียด",
+    "การฝึกงาน/วิจัยฤดูร้อนสำหรับนักศึกษาต่างชาติที่ UNIST: ผลค้นหาเจอเฉพาะโปรแกรมเก่า (U-SURF ปี 2016, หน้าแล็บ/AIGS ที่ไม่มีรายละเอียด) จึงไม่ใส่ level intern",
+    "Postdoc UNIST: เงินเดือน/เกณฑ์ที่นำมาใช้เป็นข่าว ไม่ใช่ประกาศสมัครของ UNIST; ไม่พบงาน research engineer/staff",
+    "ไกด์ป.ตรี Fall 2027 อ่านจากไฟล์ PDF ที่ดาวน์โหลดผ่านหน้า admissions.do (articleNo=306812); ใช้ URL หน้า admissions.do เป็นแหล่งอ้างอิง",
+    "ค่าเล่าเรียนป.ตรีวิศวกรรม 3,316,500 KRW/ภาคเรียนมาจากหน้า scholarships (ไม่ระบุปีการศึกษาชัด)"
+  ]
+}

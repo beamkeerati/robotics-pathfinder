@@ -1,0 +1,184 @@
+{
+  "inst": "snu",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Global Talent Special Admission, graduate level (International Admission I = applicant and parents are foreign nationals): College of Engineering — Mechanical Engineering (including Multiscale Mechanical Design), Electrical and Computer Engineering, Computer Science and Engineering, Aerospace Engineering (including Intelligent Aerospace Systems), Materials etc.; Graduate School of Data Science. Master's, Combined Master's & Doctoral, and Doctoral are offered. Language of instruction depends on the department — the guide says to ask each department whether English-taught courses exist",
+      "language": [
+        "Must have proof of either Korean or English: TOEFL iBT 80 (4.0 if taken from 21 Jan 2026), IELTS Academic 6.0, TEPS 269",
+        "or TOPIK 3 (or completion of level 4 at a university language institute in Korea)",
+        "or an official document/school profile confirming that the whole bachelor's or master's programme was taught in English/Korean (no mandatory form)",
+        "TOEFL MyBest, iBT Home Edition, IELTS Online and One Skill Retake are accepted; TOEFL ITP and IELTS Indicator are not accepted; scores must be issued before the closing date",
+        "TOPIK is mandatory only for Business Administration (level 6), Art Management (6) and design fields (5) — not mandatory for engineering",
+        "Admitted applicants who are notified must take the Korean Proficiency Test (the result affects course selection)"
+      ],
+      "academic": [
+        "Master's/Combined: a bachelor's degree or expected by 31 Aug of that year (Fall round) — example from the Fall 2026 guide",
+        "Degrees from equivalency exams/homeschool/online are not accepted (except online study during COVID with evidence)",
+        "The official page sets no minimum GPA, GRE or age"
+      ],
+      "special": [
+        "The official page does not say whether you must contact a professor before applying; the FAQ says to ask the department",
+        "SoP/Study Plan of at most 3,000 bytes (about 600 English words) and 2 recommendation letters of at most 3,000 bytes each, submitted through the web only",
+        "The department may interview/examine/test (notified individually when needed)",
+        "The official page sets no requirement for published papers (there is an optional 'degree thesis' field and 'references' such as awards)",
+        "A Combined Master's & Doctoral option exists, but the guide gives no detailed rules"
+      ],
+      "docs": [
+        "Application form + Personal Statement/Study Plan filled in online (English or Korean)",
+        "Degree certificate/certificate of expected graduation + transcripts for every semester (scanned and uploaded; graduates of foreign universities need an apostille/Korean embassy certification before sending the originals after passing the preliminary stage)",
+        "Proof of nationality of the applicant and parents (passport) + documents showing the relationship",
+        "Language proof; each file at most 8 MB (JPG/PNG/PDF)",
+        "Application fee KRW 90,000 (non-refundable, no waiver)"
+      ],
+      "deadlines": [
+        { "label": "Spring 2027 round (closed): apply 6–9 Jul 2026 17:00", "date": "2026-07-09", "note": "Recommendation letters until 10 Jul; preliminary results 16 Oct; final results 20 Nov 2026" },
+        { "label": "Fall 2026 round (closed): apply 3–5 Mar 2026 17:00", "date": "2026-03-05", "note": "Final results 26 Jun 2026 — the Fall 2027 round is not announced yet; expected in early March 2027 following the previous year's pattern" }
+      ],
+      "fees": "Application fee KRW 90,000 (non-refundable, no waiver). First-semester tuition of the College of Engineering KRW 3,997,000 (2026 table; other colleges KRW 3,278,000–5,363,000). The GSFS scholarship (free tuition for 4 semesters + ≥KRW 500,000/month) cannot be used by people who have studied at an institution in Korea — Beam graduated from Kookmin so does not qualify",
+      "how": "See the International Admission I guide and the Announcements page → apply online through the UwayApply system within the 3–4 day window → the system emails the 2 recommenders after the application fee is paid → preliminary results, then send the originals by post → final results → registration/visa/Korean test",
+      "src": [
+        { "title": "SNU 2027 Spring Graduate Admissions Guide for International Students (PDF)", "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf" },
+        { "title": "SNU Admissions — Announcement: Online Application for 2027 Spring Graduate International Admissions", "url": "https://en.snu.ac.kr/admission/overview/notice?md=v&bbsidx=172490" },
+        { "title": "SNU Admissions — Graduate Application", "url": "https://en.snu.ac.kr/admission/graduate/application" },
+        { "title": "SNU Admissions FAQ", "url": "https://en.snu.ac.kr/admission/overview/faq/admission" }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral and Combined Master's & Doctoral at the College of Engineering (Mechanical, Electrical and Computer, CSE, Aerospace etc.) and the Graduate School of Data Science",
+      "language": [
+        "Same criteria as the master's: TOEFL iBT 80 (4.0), IELTS 6.0, TEPS 269, TOPIK 3, or a document showing the whole programme was taught in English/Korean",
+        "If the master's at Kookmin was taught entirely in English/Korean, an institutional document can replace test scores",
+        "Must take the Korean Proficiency Test if notified after admission"
+      ],
+      "academic": [
+        "A master's degree or expected by 31 Aug of the Fall round (example from the 2026 guide)",
+        "People who have studied in Korea can apply (graduates of Korean universities can apply under Admission I, but GSFS cannot be used)"
+      ],
+      "special": [
+        "The official page sets no requirement to contact a professor before applying, or for published papers — ask the department yourself",
+        "PhD applicants can apply for the SPF scholarship if they are university lecturers in a developing country without a PhD (Beam does not qualify)",
+        "The department may interview/examine"
+      ],
+      "docs": [
+        "Same as the master's, including transcripts + bachelor's and master's degree certificates; 2 recommendation letters; language proof; nationality of the applicant and parents"
+      ],
+      "deadlines": [
+        { "label": "Spring 2027 round (closed): closed 9 Jul 2026", "date": "2026-07-09", "note": "Fall 2027 round not announced yet; 2029 is not relevant yet" }
+      ],
+      "fees": "Application fee KRW 90,000; first-semester tuition of the College of Engineering KRW 3,997,000 (2026). GKS: tuition waived for 6 semesters (PhD) + KRW 1,400,000/month (per the scholarship page, updated 2023). It is not stated that every PhD student at SNU receives a salary — labs have different research funding",
+      "how": "Same as the master's: contact the department about an adviser/English-taught courses → apply online → recommendation letters → preliminary results → send the original documents → final results",
+      "src": [
+        { "title": "SNU 2027 Spring Graduate Admissions Guide for International Students (PDF)", "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf" },
+        { "title": "SNU Graduate Scholarships (before application)", "url": "https://en.snu.ac.kr/admission/graduate/scholarships/before_application" }
+      ]
+    },
+    "intern": {
+      "programmes": "(1) Visiting Fellow Program of the SNU Office of Global Affairs — Visiting Student Researcher (D-2-5 visa), short-term research with an SNU professor; (2) College of Engineering Visiting Program for students from non-partner institutions, studying 1–2 semesters and transferring credits back",
+      "language": [
+        "Visiting Student Researcher: must have enough English or Korean for the research, if the host unit requires it (no score specified)",
+        "Engineering Visiting: the web page gives no language score"
+      ],
+      "academic": [
+        "Visiting Student Researcher: enrolled in a bachelor's/master's/doctoral programme at a foreign university or research institute, having studied at least 1 semester, and invited by an SNU professor",
+        "Engineering Visiting: students from institutions that are not partners"
+      ],
+      "special": [
+        "You must find an SNU professor who agrees to be your Host Professor first — OGA does not match you (contacting a professor first is mandatory)",
+        "Must go through the procedure of the professor's home unit, then submit documents through the Host Unit to OGA",
+        "The criterion is 'foreign university' — Beam is studying at Kookmin in Korea; ask OGA whether this counts"
+      ],
+      "docs": [
+        "Visa form, passport copy valid ≥6 months, photo, Research Student Confirmation Form, degree certificate (master's or higher, per the page) with apostille/embassy certification, proof of financial status, TB certificate (if relevant)"
+      ],
+      "deadlines": [
+        { "label": "Visiting Student Researcher", "date": "", "note": "No fixed round: submit at least 2 months before the start" }
+      ],
+      "fees": "Campus usage fee: Science/Engineering/Medicine KRW 6,000/day (under 30 days, minimum KRW 200,000); paid in full before research starts, non-refundable; no salary on the official page. Engineering Visiting: pay tuition directly to SNU",
+      "how": "Contact an SNU professor to agree to be your Host → the department/Host Unit runs its internal procedure → send documents to OGA → receive official documents → apply for a D-2-5 visa → registration/orientation. Engineering Visiting: contact incoming@snu.ac.kr / +82-2-880-8634",
+      "src": [
+        { "title": "SNU OGA — Visiting Fellow Program (Visiting Student Researcher)", "url": "https://oga.snu.ac.kr/?p=13095" },
+        { "title": "SNU College of Engineering — Exchange/Visiting Program", "url": "https://eng.snu.ac.kr/en/prospective-students/exchnage-visiting-program" }
+      ]
+    },
+    "ug": {
+      "programmes": "Global Talent Division international bachelor's — first cohort planned for Fall 2027 (still a plan): no need to choose a major on entry; 2–3 semesters of intensive Korean and foundation courses, then move to a major in 10 colleges; about 36 students (no fixed quota)",
+      "language": [
+        "The official page that opened gives no language score/application dates (the news does not cover this)"
+      ],
+      "academic": [
+        "The Global Talent Division criteria were not read from an official page"
+      ],
+      "special": [
+        "All information comes from Korea Herald news reports as of 2026: the scholarship share and tuition are not officially set yet"
+      ],
+      "docs": [
+        "The document list was not read"
+      ],
+      "deadlines": [],
+      "fees": "The news reports a proposal: full tuition waiver + KRW 1,000,000/month living allowance for about the first 3 semesters (not final; SNU may charge international students higher tuition than Korean students)",
+      "how": "Wait for the Global Talent Division announcement at en.snu.ac.kr/admission (no Fall 2027 round announcement found yet)",
+      "src": [
+        { "title": "Korea Herald: SNU Global Talent Division (fall 2027 intake)", "url": "https://www.koreaherald.com/article/10930755" },
+        { "title": "SNU Admissions (English)", "url": "https://en.snu.ac.kr/admission" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Graduate Scholarship for Foreign Students (GSFS)",
+      "levels": ["ms", "phd"],
+      "amount": "At least KRW 500,000 per month (the guide says 'per year' but the scholarship page says per month; amount and duration vary by college)",
+      "covers": "Full tuition waiver for up to 4 semesters (the scholarship page says about 20 awardees)",
+      "eligibility": "International Admission I applicants who have never enrolled in or graduated from any educational institution in Korea; eligible colleges/countries change every semester",
+      "special": "Beam does not qualify for master's/PhD because he graduated from or studied at Kookmin; tick the scholarship request box in the online application",
+      "deadline": "2026-07-09",
+      "deadline_note": "Within each semester's application window (Spring 2027 round closed 9 Jul 2026)",
+      "url": "https://en.snu.ac.kr/admission/graduate/scholarships/before_application"
+    },
+    {
+      "name": "SNU President Fellowship Program (SPF)",
+      "levels": ["phd"],
+      "amount": "KRW 1,500,000–2,000,000 per month for 3–4 years",
+      "covers": "Full tuition waiver for up to 6 semesters + round-trip air ticket + health insurance + Korean language study + child-rearing allowance",
+      "eligibility": "PhD applicants under Admission I who are lecturers at a university in a developing country and do not yet have a PhD; priority to Asia, Africa, South America (~8 people/semester)",
+      "special": "Beam unlikely to qualify (not a university lecturer without a PhD)",
+      "deadline": "2026-07-09",
+      "deadline_note": "Within each semester's application window",
+      "url": "https://en.snu.ac.kr/admission/graduate/scholarships/before_application"
+    },
+    {
+      "name": "Global Korea Scholarship (GKS) — at SNU",
+      "levels": ["ms", "phd"],
+      "amount": "KRW 1,400,000 per month (including living costs, books, insurance etc.)",
+      "covers": "Tuition waiver for 4 semesters (master's) / 6 semesters (PhD) + one economy round-trip air ticket + 1 year of Korean language study",
+      "eligibility": "International students applying to SNU graduate school; must reach TOPIK 3 within 1 year to enter a degree programme (through the university or the embassy; scholarship page updated 2023, may have changed)",
+      "special": "Beam is already a GKS recipient — the page states no rule for people who previously received GKS applying for GKS again for a PhD; about 40–60 awardees per year",
+      "deadline": "",
+      "deadline_note": "Applications open in February each year",
+      "url": "https://en.snu.ac.kr/admission/graduate/scholarships/before_application"
+    },
+    {
+      "name": "SNU Visiting Fellow Program — Visiting Student Researcher",
+      "levels": ["intern"],
+      "amount": "No funding on the official page (the student pays a campus usage fee of KRW 6,000/day for science/engineering)",
+      "covers": "D-2-5 status and the right to use space/lab as agreed with the Host Professor",
+      "eligibility": "Bachelor's/master's/doctoral students abroad who have studied ≥1 semester and are invited by an SNU professor",
+      "special": "You must have your own Host Professor; there is no matching system",
+      "deadline": "",
+      "deadline_note": "Submit at least 2 months before the start",
+      "url": "https://oga.snu.ac.kr/?p=13095"
+    }
+  ],
+  "unverified": [
+    "The SNU graduate Fall 2027 guide is not announced yet; the example criterion 'by 31 Aug' and early-March application dates refer to the Fall 2026 guide (3–5 Mar 2026), not 2027",
+    "GSFS: the guide says 'KRW 500,000 per year' while the scholarships page says per month (conflict); GSFS eligibility for people who studied in Korea: the guide states clearly that they do not qualify",
+    "Unknown whether GKS rules forbid or allow former GKS-G recipients to apply again for the doctoral level — ask NIIED/SNU",
+    "Requirements on contacting professors before applying, published papers, research proposal and the Combined Master's & Doctoral rules of each engineering department: department pages were not opened (the guide and FAQ do not mention them)",
+    "The tuition of KRW 3,997,000 in the table is for 2026, and the English guide does not separate the first-entry fee",
+    "Postdoc and research engineer/staff jobs at SNU: searches found only notices from individual labs (not official university-level pages), so no postdoc/job level is included; SNU is not one of the 4 core InnoCORE institutes",
+    "SNU bachelor's Global Talent Division: only a Korea Herald news report, in which SNU itself says it is not final; no official application announcement found",
+    "SNU Summer/International Summer Program: searches found a 2024 document that was not opened, so it is not included",
+    "The FAQ that was read focuses on bachelor's and was updated in 2021; used only for the KRW 90,000 non-waivable application fee and the language criteria that match the guide"
+  ]
+}

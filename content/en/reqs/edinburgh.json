@@ -1,0 +1,62 @@
+{
+  "inst": "edinburgh",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "PhD Informatics (IPAB: Robotics, Computer Vision, Computer Graphics and Animation) at the School of Informatics, taught in English; there is a joint CDT with Heriot-Watt (Robotics and Autonomous Systems / D2AIR), applied for through Heriot-Watt, whose 2027 status is unconfirmed",
+      "language": ["IELTS Academic overall 6.5 and no less than 6.0 in every skill; IELTS One Skill Retake not accepted", "The result must be no more than 2 years old on the 1st of the month of entry", "Other tests and degrees taught in English are accepted (according to the page)"],
+      "academic": ["UK 2:1 degree or international equivalent, usually in informatics (AI, robotics, CS) and with programming experience; engineering/maths/physics may be considered", "The page does not state a minimum GPA"],
+      "special": ["An advertised project or a supervisor must be identified before applying, and the supervisor's name entered in the application; applications with neither are unlikely to be considered", "A 3-5 page research proposal is required (unless the project says otherwise)", "ATAS: the page says that if ATAS is needed, apply at least 6 months before the start (the page does not say whether robotics needs it; check with the School)", "The official page does not require published papers"],
+      "docs": ["Online application: personal statement, relevant knowledge/training, supervisor's name", "CV", "Research proposal of 3-5 pages", "Official degree certificate and transcript (certified translation if not in English)", "2 academic referees"],
+      "deadlines": [
+        {"label": "Funding round for International and Home (PhD Informatics, per page on 2026-11-24)", "date": "2026-11-30", "note": "23:59; if not seeking funding, apply at least 3 months before the start; round 2 for Home only in early 2027"}
+      ],
+      "fees": "No application fee; the 2027 page does not state the international tuition figure (it links to the fee table); search results give Informatics PhD international at GBP 33,100 per year in the 2025-26 fee table and GBP 34,800 for a May 2027 start (not confirmed from the official table); living costs about GBP 18,504 per year",
+      "how": "Find a supervisor or advertised project (e.g. the SLMC group), email to confirm, then apply online before 30 Nov to enter the School of Informatics funding round (International scholarships / Edinburgh Doctoral College Scholarships)",
+      "src": [{"title": "PhD Informatics (IPAB)", "url": "https://study.ed.ac.uk/programmes/postgraduate-research/495-informatics-ipab-robotics-computer-vision-computer-graphics"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "School of Informatics research scholarships (including scholarships for international students)",
+      "levels": ["phd"],
+      "amount": "Not stated on the page",
+      "covers": "Tuition and living costs (the page says most Informatics PhD students receive full funding)",
+      "eligibility": "The page says there are research scholarships for international students; no cap on the number of international students is stated",
+      "special": "Requires a supervisor/project and applying before the funding deadline",
+      "deadline": "2026-11-30",
+      "deadline_note": "International and Home funding round, 23:59",
+      "url": "https://study.ed.ac.uk/programmes/postgraduate-research/495-informatics-ipab-robotics-computer-vision-computer-graphics"
+    },
+    {
+      "name": "Edinburgh Doctoral College Scholarships",
+      "levels": ["phd"],
+      "amount": "Not stated on the page",
+      "covers": "Details not stated",
+      "eligibility": "Not stated on the page",
+      "special": "Listed as an option on the IPAB page",
+      "deadline": "2026-11-30",
+      "deadline_note": "School of Informatics funding round",
+      "url": "https://study.ed.ac.uk/programmes/postgraduate-research/495-informatics-ipab-robotics-computer-vision-computer-graphics"
+    },
+    {
+      "name": "CDT in Robotics and Autonomous Systems / D2AIR (Heriot-Watt + Edinburgh)",
+      "levels": ["phd"],
+      "amount": "Unconfirmed",
+      "covers": "Unconfirmed",
+      "eligibility": "Unconfirmed; apply through Heriot-Watt according to search results",
+      "special": "Not confirmed whether the 2027 cohort is open",
+      "deadline": "",
+      "deadline_note": "Contact the CDT at Heriot-Watt",
+      "url": "https://edinburgh-robotics.org/"
+    }
+  ],
+  "unverified": [
+    "International tuition for the Informatics PhD in 2026-27/2027-28 from the official table",
+    "Amounts of the School/Doctoral College scholarships and the international cap",
+    "Whether ATAS is required for a robotics PhD (page ed.ac.uk/node/98144 returned 404)",
+    "Status of the CDT RAS/D2AIR for 2027 (cdt-d2air.uk could not be opened)",
+    "Edinburgh's master's level (MSc Robotics) was not checked",
+    "Scholarships specific to Thai citizens (e.g. Thai government scholarships) were not checked"
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "inst": "iit",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "IIT does not award doctorates itself; students enroll at a partner university and then do research in an IIT group in Genoa. Robotics-related routes in the University of Genoa notice (42nd cycle, notice DR 5015 dated 12.11.2026): (1) Bioengineering and Robotics (with IIT, three-year programme, taught in English); (2) Robotics and Intelligent Machines (DRIM) — a joint 'interesse nazionale' doctorate across several universities and IIT, AI4I Foundation, with the tracks Healthcare and wellness of persons and Hostile and unstructured environments; includes the theme 'Intelligent and safe robotic systems for humanoid and legged robots' (AI4I Foundation, Dec 2026 round). The Open University via ARC@IIT says there are no positions at present",
+      "language": [
+        "UniGe notice: for selection by qualifications/work, applicants must have 'adequate knowledge of English'; no minimum IELTS/TOEFL score is given",
+        "Interview: applicants must state the foreign language they will be examined in (the BIOROB and DRIM annexes give English); but item 3.2(g) of the notice says foreign applicants in selections with an interview must have 'adequate knowledge of Italian' — it is unclear which criterion applies, so confirm with phd_drim@unige.it"
+      ],
+      "academic": [
+        "Master's degree (specialist/II level or foreign equivalent), no age or nationality limit; those who graduate after the application deadline are admitted conditionally if they obtain the degree before the enrollment date (Dec 2026 round)",
+        "Must submit the full list of bachelor's and master's courses with grade averages; no minimum GPA on the page read",
+        "Non-EU degrees: a translation certified by the Italian embassy/consulate and a Declaration of Value are required (they may be submitted within the enrollment deadline if the embassy has not issued them in time)"
+      ],
+      "special": [
+        "Must submit a research project/motivation letter on the template (up to 10 pages per the general notice) related to the chosen theme; DRIM lets you choose at most 3 themes",
+        "DRIM selection: stage 1 evaluation of qualifications (out of 60, must be >=40), stage 2 oral interview (out of 60, must be >=40), ranked separately by theme; interviews 19-22 Jan 2027 by video",
+        "According to the notice, acceptance by a professor is not required before applying, but applicants are advised to contact the theme supervisor; the DLS page asks you to send a CV to the PI for an internship/thesis",
+        "The official page sets no publication requirement (publications are part of the qualifications that are scored)",
+        "Scholarship holders must not receive another research grant at the same time, except grants that supplement a stay abroad"
+      ],
+      "docs": [
+        "Identity document (passport for non-EU applicants); CV (curriculum vitae et studiorum)",
+        "Research project / motivation letter (on the programme template); list of courses, grades and a description of the master's thesis",
+        "1-3 reference letters from professors or experts, sent directly by the referees before the deadline",
+        "Non-EU degrees: certified translation + Declaration of Value; register on UniGePass before applying; those who need a student visa must pre-enrol via Universitaly",
+        "All files as PDF in Italian or English"
+      ],
+      "deadlines": [
+        {
+          "label": "University of Genoa PhD 42nd cycle (notice DR 5015, 2026/2027)",
+          "date": "2026-12-17",
+          "note": "12:00 CET; DRIM interviews 19-22 Jan 2027; final results before 15 Feb 2027; enrollment 16-25 Feb 2027"
+        },
+        {
+          "label": "University of Genoa PhD first round 42nd cycle (DR 2458)",
+          "date": "2026-07-09",
+          "note": "Closed (12:00 CEST)"
+        }
+      ],
+      "fees": "All students must pay a EUR 16 stamp duty and the regional right-to-education tax (amount not stated in the notice read); no application fee found on the pages read; scholarship holders have income under the scholarship contract (see scholarships)",
+      "how": "Register on UniGePass → choose the programme (Bioengineering and Robotics or Robotics and Intelligent Machines) and research theme (IIT/AI4I) → submit the online application with PDF files and have referees send their letters → interview → if awarded a scholarship, enroll and submit the translated degree documents. DRIM coordinator: phd_drim@unige.it; general contact: dottorato@segreterie.unige.it",
+      "src": [
+        {
+          "title": "UniGe PhD programmes (2026/27)",
+          "url": "https://unige.it/en/students/phd-programmes"
+        },
+        {
+          "title": "UniGe call 42nd cycle (DR 5015)",
+          "url": "https://unige.it/sites/unige.it/files/2026-11/Notice%20of%20competition.pdf"
+        },
+        {
+          "title": "UniGe Annex A (Dec 2026)",
+          "url": "https://unige.it/sites/unige.it/files/2026-11/Annex%20A_0.pdf"
+        },
+        {
+          "title": "DRIM admission",
+          "url": "https://drim.i-rim.it/en/admission/"
+        },
+        {
+          "title": "IIT PhD page",
+          "url": "https://www.iit.it/phd"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Internship / master's thesis at IIT's DLS lab (Dynamic Legged Systems); IIT has an Erasmus+ link on its PhD page but its details were not read",
+      "language": [
+        "No language score given; communication is in English (the website is in English)"
+      ],
+      "academic": [
+        "Master's students or new MSc graduates (per the DLS Openings page)"
+      ],
+      "special": [
+        "No project is fixed at present; apply spontaneously with a CV to claudio.semini@iit.it",
+        "The web page does not state pay, duration or visa conditions"
+      ],
+      "docs": [
+        "CV (the DLS page does not list other documents)"
+      ],
+      "deadlines": [],
+      "fees": "Not stated",
+      "how": "Email the DLS PI directly with a CV to ask about internship/thesis projects; the lab says it takes students all year round",
+      "src": [
+        {
+          "title": "DLS openings",
+          "url": "https://dls.iit.it/openings"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "University of Genoa PhD grant funded by IIT (Bioengineering and Robotics — Bionanotechnology)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "19,500 euro/year gross (including the social security share the recipient must pay)",
+      "covers": "Grant paid monthly at the end of each month, renewed every year subject to evaluation (3 years); can be increased by up to 50% for up to 12 months for research abroad; research budget of 10% of the grant",
+      "eligibility": "Master's degree or equivalent, no age/nationality limit; selection by qualifications/work (not a legged theme — it is a Bionanotechnology topic shown as an example of the IIT grant rate)",
+      "special": "No other research grant at the same time; the grant can be received only once",
+      "deadline": "2026-12-17",
+      "deadline_note": "42nd cycle (Dec 2026)",
+      "url": "https://unige.it/sites/unige.it/files/2026-11/Annex%20A_0.pdf"
+    },
+    {
+      "name": "Robotics and Intelligent Machines (DRIM) PhD grants — IIT / AI4I Foundation topics",
+      "levels": [
+        "phd"
+      ],
+      "amount": "19,500 euro/year gross for themes funded by IIT/AI4I (Healthcare and wellness: 5 grants; Hostile and unstructured environments: 7 grants, some themes 18,500); personal budget of 3,300 euro/year for travel/research",
+      "covers": "Three-year grant renewed yearly; the theme 'Intelligent and safe robotic systems for humanoid and legged robots' (AI4I Foundation) is in the Healthcare and wellness of persons track",
+      "eligibility": "Master's degree or equivalent; ranked separately by theme, passing a minimum score of 40/60 in both stages",
+      "special": "No other research grant at the same time; non-EU degrees need a certified translation + Declaration of Value; seats reserved for non-EU applicants living abroad exist in some programmes according to the UniGe page (the number per programme is in Annex A, which was not counted)",
+      "deadline": "2026-12-17",
+      "deadline_note": "42nd cycle (Dec 2026); interviews 19-22 Jan 2027",
+      "url": "https://drim.i-rim.it/en/admission/"
+    }
+  ],
+  "unverified": [
+    "IIT's own 'A PhD at IIT' page (pay and conditions of fellowships that IIT pays itself through other partner universities) — not found; the iit.it/phd page gives only an overview",
+    "The 2029 intake is not yet announced; compared with the previous rounds: the first round closed 9 Jul 2026 and the second 17 Dec 2026 in academic year 2026/27; DLS says positions are usually announced around May-June",
+    "Seats reserved for non-EU applicants in Bioengineering and Robotics / DRIM — not counted from Annex A",
+    "Application fee and regional tax: no amounts found",
+    "IIT postdoc/research fellow/job level: the careers page could not be opened (404), so the process and salary were not confirmed",
+    "Master's and bachelor's levels: IIT does not award degrees; no official route found",
+    "The AMI website (ami.iit.it) could not be opened, so the iCub/ergoCub group's application conditions are unknown",
+    "Article 11 of notice DR 5015 says the programme will 'formally begin on 1st march 2026', which is probably a typo (the enrollment schedule is Feb 2027) — not used"
+  ]
+}

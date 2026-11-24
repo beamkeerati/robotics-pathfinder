@@ -1,0 +1,56 @@
+{
+  "inst": "zju",
+  "checked": "2026-11-24",
+  "city": "Hangzhou",
+  "currency": "CNY",
+  "monthly": {
+    "rent": {
+      "low": 1500,
+      "high": 1500,
+      "note": "ZJU: accommodation ~1,500 yuan/person/month, refundable deposit 800 (updated 2023-10-19)"
+    },
+    "food": {
+      "low": 1000,
+      "high": 1000,
+      "note": "ZJU: on-campus food ~1,000 yuan/month (updated 2023-04-12)"
+    },
+    "transport": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "insurance": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "other": {
+      "low": 1000,
+      "high": 1000,
+      "note": "ZJU estimates costs excluding accommodation at ~2,000 yuan/month; the remainder after deducting food of 1,000 is entered as transport/phone/other combined"
+    }
+  },
+  "official_total": "ZJU estimates costs excluding accommodation at about 2,000 yuan/month (including food ~1,000) plus accommodation ~1,500 (2023)",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "No official page found on the tax treatment of scholarships/relevant salaries"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "Zhejiang University - International College (living expenses / accommodation)",
+      "url": "https://www.zju.edu.cn/english/19598/list.htm"
+    }
+  ],
+  "unverified": [
+    "The page belongs to the exchange student programme, 2023, not specific to master's students",
+    "Transport/phone/insurance are not separated"
+  ]
+}

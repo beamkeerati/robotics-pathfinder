@@ -1,0 +1,40 @@
+{
+  "inst": "koreauniv",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ms",
+      "what": "โควตาทุน GKS-G (ป.โท/ป.เอก ทุกสาขา) ปี 2025 ทั้งโครงการทุกประเทศ",
+      "value": "รวม 1,820 ทุน: Embassy Track 720 ทุน + University Track 1,100 ทุน (ในช่อง University Track มี General 150 · R-GKS 465 · และช่องอื่น)",
+      "year": "2025",
+      "official": true,
+      "note": "เป็นโควตาไม่ใช่จำนวนผู้สมัคร จึงคำนวณอัตราการรับไม่ได้ ตารางในไกด์ถูกดึงจาก PDF คอลัมน์ปะปนกัน ควรตรวจกับไฟล์ต้นฉบับ",
+      "src": {
+        "title": "2025 GKS-G Application Guidelines (English) - NIIED, program quota tables",
+        "url": "https://oia.ugm.ac.id/wp-content/uploads/sites/326/2025/03/2025-GKS-G-Application-Guidelines-English.pdf"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "โควตา GKS-G ของประเทศไทย ปี 2025 (ใช้กับ ป.โทและ ป.เอก) แยกตามช่องทาง",
+      "value": "Embassy Track: ไทย 15 ทุน · University Track: ไทย General 6 + R-GKS 11 = 17 ทุน",
+      "year": "2025",
+      "official": true,
+      "note": "โควตาต่อปีของทั้งประเทศไทย ไม่ใช่ของมหาวิทยาลัยนี้โดยเฉพาะ ",
+      "src": {
+        "title": "2025 GKS-G Application Guidelines (English) - NIIED, program quota tables",
+        "url": "https://oia.ugm.ac.id/wp-content/uploads/sites/326/2025/03/2025-GKS-G-Application-Guidelines-English.pdf"
+      }
+    }
+  ],
+  "signals": [
+    "หน้า GKS ของ Korea Univ ไม่ระบุจำนวนผู้รับหรือผู้สมัคร (ระบุเกณฑ์ เช่น อายุไม่เกิน 40 ปี เกรดขั้นต่ำ 80%)"
+  ],
+  "read": "ผู้เขียนประเมินว่าไม่มีตัวเลขเฉพาะ Korea Univ ที่ตรวจได้ มีเพียงโควตา GKS ระดับประเทศ",
+  "unverified": [
+    "จำนวนผู้สมัครและผู้ได้รับทุน GKS-G จริงรายปี/รายมหาวิทยาลัย/รายสาขา (ไม่พบในหน้าของ NIIED ที่ค้น)",
+    "สถิติผู้สมัคร/ผู้ได้รับการตอบรับระดับ ป.โท-ป.เอก เฉพาะนักศึกษาต่างชาติหรือสาขาหุ่นยนต์/เครื่องกล",
+    "จำนวนนักศึกษาที่ศาสตราจารย์แต่ละแล็บรับต่อปี (ไม่พบในหน้าแล็บที่ค้น)",
+    "เอกสาร 2026 GKS-G Available Departments and Majors ที่หน้า GKS อ้างถึง ยังไม่ได้เปิด"
+  ]
+}

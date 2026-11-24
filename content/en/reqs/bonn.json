@@ -1,0 +1,155 @@
+{
+  "inst": "bonn",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "M.Sc. Computer Science (taught in English), M.Sc. Artificial Intelligence, M.Sc. Cyber Security — Department of Computer Science",
+      "language": [
+        "English at C1 or above: IELTS Academic 7.0, TOEFL iBT 95 (or 5.0 on the new scale), PTE 76, Cambridge Advanced, etc.",
+        "A bachelor's taught in English does not count as proof; a certificate is still required; German is not required",
+        "Most scores must still be valid on the start date of the semester"
+      ],
+      "academic": [
+        "A bachelor's equivalent to a German Bachelor + minimum ECTS: mathematics 18, algorithm theory/complexity/formal languages 14 (CS/AI), programming/software/information systems 18 (CS)",
+        "A bachelor's thesis of ≥ 12 ECTS is required",
+        "The criteria for applicants from outside the EEA are very tough: the latest round admitted roughly the top 1%, with a minimum of 46 points for CS"
+      ],
+      "special": [
+        "Motivation letter ≤ 4,000 characters",
+        "Use the grades and credits from your own transcript; no conversion to German grades is needed",
+        "Applicants from China/India/Vietnam need APS (Thailand is not on the list)",
+        "Applicants with too little theoretical CS have a low chance"
+      ],
+      "docs": [
+        "Form + motivation letter",
+        "Degree certificate and transcript",
+        "Bachelor's thesis (or a draft if not yet finished)",
+        "CV + countries lived in for more than 6 months in the last 5 years",
+        "Diploma supplement + module handbook (recommended)",
+        "Proof of English"
+      ],
+      "deadlines": [],
+      "fees": "Tuition/application fees are not stated on the pages opened (secondary-source search results: no tuition, semester contribution about EUR 324 — unconfirmed)",
+      "how": "Check the course requirements and dates in the department's 'deadlines at a glance' → apply through Bonn's portal (application.uni-bonn.de; the page does not mention uni-assist) → wait for the result. For Thai students the chance is low if they have not studied enough theoretical CS.",
+      "src": [
+        {
+          "title": "Master application — Dept. of Computer Science",
+          "url": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-program-application"
+        },
+        {
+          "title": "Applicants from non-EU/EEA countries (undergraduate page)",
+          "url": "https://www.uni-bonn.de/en/studying/application-admission-and-enrollment/special-application-matters/applicants-from-non-eu-eec-countries"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctorate (Promotion) at the CS department / Faculty of Mathematics and Natural Sciences (MNF); the HRL and AIS groups",
+      "language": [
+        "HRL posting: 'very good English communication skills' — no score stated"
+      ],
+      "academic": [
+        "A master's in CS/robotics/AI or similar (a bachelor's alone is not enough)",
+        "Research experience in active perception, planning, mobile manipulation or robot learning; strong programming; experience with real robots/DL/simulation is an advantage"
+      ],
+      "special": [
+        "Search results: the MNF faculty uses a Betreuungszusage (supervisor confirmation letter) and an application for admission to doctoral studies — the regulations themselves have not been opened",
+        "HRL posting: wants people willing to publish, help with lab work and look after students; do not contact the professor directly",
+        "The posting asks for a 'link to papers/thesis' but sets no required number of publications"
+      ],
+      "docs": [
+        "CV",
+        "Motivation letter ≤ 1 page",
+        "Bachelor's and master's transcripts",
+        "Links to thesis/papers/GitHub/Scholar",
+        "2 referees"
+      ],
+      "deadlines": [
+        {
+          "label": "HRL PhD (posted Oct 2026)",
+          "date": "",
+          "note": "Open until filled; no fixed closing date"
+        }
+      ],
+      "fees": "The position is a TV-L E13 (100%) job per the HRL posting (amount/contract length not stated); no information found on PhD tuition",
+      "how": "Apply through HRL's online form → once you have the job and a supervisor, apply for admission to MNF doctoral studies and contact Pro-Motion (pro_motion@uni-bonn.de) about enrolling in the PhD/visa/housing; non-EU applicants need proof of finances or an employment contract for the visa and cannot enter on a Schengen tourist visa.",
+      "src": [
+        {
+          "title": "HRL PhD posting",
+          "url": "https://www.hrl.uni-bonn.de/jobs/application"
+        },
+        {
+          "title": "International doctoral students — University of Bonn",
+          "url": "https://www.uni-bonn.de/en/research-and-teaching/ecrs/considering-a-doctorate/international-doctoral-students"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "DAAD Research Grants in Germany (short-term research grants for PhD students/postdocs enrolled outside Germany)",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "amount": "EUR 1,400 per month + health/accident/personal liability insurance premiums; if the grant exceeds 6 months there is a research allowance of EUR 460 and a travel allowance can be requested",
+      "covers": "PhD students 2–12 months, postdocs 2–6 months; the grant must start in 2027 and cannot be extended",
+      "eligibility": "Must be doing a PhD at a university/institution outside Germany (the whole PhD cannot be done in Germany) and have started the PhD no more than 3 years before the closing date; must have proof of admission/PhD enrolment; must have been in Germany no more than 15 months as of the closing date; the official page does not state restricted nationalities; language is a selection criterion with no minimum score",
+      "special": "Usable when Beam is a PhD student elsewhere (e.g. a PhD in Korea after 2029) and comes for short-term research in Germany — not a full-length PhD scholarship and not usable during the master's",
+      "deadline": "",
+      "deadline_note": "The official page states no date — the announcement is updated every year in the second quarter, usually in the same period as the previous year; the portal opens at least 6 weeks before the closing date",
+      "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=57742121"
+    },
+    {
+      "name": "DAAD Development-Related Postgraduate Courses (EPOS)",
+      "levels": [
+        "ms"
+      ],
+      "amount": "Not stated on the page read",
+      "covers": "Individual scholarship for development-related master's courses at selected German universities (funded by BMZ); what it covers is not detailed on the page read",
+      "eligibility": "Professionals/managers from developing or emerging economies on the country list (PDF) — the list has not been opened to see whether Thailand is included; each course has additional conditions",
+      "special": "The official page does not name a robotics course — the 2027/28 course list PDF must be checked; Beam will already be doing a master's in Korea, so it is probably not relevant",
+      "deadline": "",
+      "deadline_note": "The current round's announcement is in the DAAD scholarship database; no date on this page",
+      "url": "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/"
+    },
+    {
+      "name": "Deutschlandstipendium",
+      "levels": [
+        "ug",
+        "ms"
+      ],
+      "amount": "Not stated on the page read",
+      "covers": "Scholarship for students with good grades at state/state-recognised universities in Germany",
+      "eligibility": "Students from the first year up, of any nationality, can apply through their own university per the official page — you must already be a student there (not a scholarship for applying to enter)",
+      "special": "Apply directly to the university after enrolling; not a scholarship for coming from abroad",
+      "deadline": "",
+      "deadline_note": "Each university sets its own",
+      "url": "https://www.deutschlandstipendium.de/deutschlandstipendium/en/"
+    },
+    {
+      "name": "DAAD RISE Worldwide / RISE Germany",
+      "levels": [
+        "intern"
+      ],
+      "amount": "Not stated on the page read",
+      "covers": "Summer research internship of up to 3 months",
+      "eligibility": "RISE Worldwide = German bachelor's students going abroad for an internship; RISE Germany (per KIT news) = bachelor's students from North America, Ireland and the United Kingdom — Thai students do not qualify",
+      "special": "Not an option for Beam; no verifiable DAAD WISE page found",
+      "deadline": "",
+      "deadline_note": "Not relevant",
+      "url": "https://www.daad.de/rise/?p=1112"
+    }
+  ],
+  "unverified": [
+    "DAAD Research Grants for a full-length PhD in Germany (not the short-term kind) — the official page was not opened; there are only search results (reporting EUR 1,300–1,400/month), so they are not entered as confirmed information",
+    "DAAD WISE (Working Internships in Science and Engineering) — searched, but no verifiable page found",
+    "EPOS country list (PDF) — not read to see whether Thailand is on the list",
+    "Amount of the Deutschlandstipendium — the page read does not state it",
+    "Bonn's tuition/semester contribution on the official pages read",
+    "Application dates for the CS master's (the deadlines at a glance page was not opened)",
+    "Minimum grade criteria for the PhD, and the anabin procedure for the PhD (the bachelor's page says to check anabin)",
+    "Research internship programmes for international students at Bonn",
+    "Bonn Graduate Center as a funder — the page read says only that it helps find funding, it is not a scholarship in itself, so it is not in the scholarship list"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "inst": "tudelft",
+  "directory": {"title": "TU Delft Cognitive Robotics (CoR) department: research areas", "url": "https://www.tudelft.nl/en/3me/cor/research"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "lac",
+      "name": "Learning and Autonomous Control (Cognitive Robotics)",
+      "pi": "",
+      "dept": "Department of Cognitive Robotics, Faculty of Mechanical Engineering",
+      "url": "https://www.tudelft.nl/en/3me/cor/research",
+      "fields": ["legged", "rl", "control"],
+      "fit": "medium",
+      "focus": "พื้นที่วิจัย Learning and Autonomous Control (intelligent control and cognition) หน้าแผนกไม่พูดถึง legged robot แต่ผลค้นหาพบงาน quadruped RL ของพื้นที่นี้ เช่น Delft E-Go (Unitree Go1 + parallel springs), curriculum-based RL สำหรับ quadruped jumping (Atanassov, Ding, Kober, Havoutis, Della Santina, IEEE RAM 2025) และ soft quadruped (SENSE-STEP)",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้าแผนกไม่ระบุจำนวนสมาชิก)",
+      "members_n": null,
+      "intl": "แผนกรวมจาก Systems and Control กับ Biomechanical Engineering; เว็บเป็นภาษาอังกฤษ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าแผนกไม่ระบุ; PhD ประกาศเป็นรายตำแหน่งบน careers.tudelft.nl (ประกาศ robotics ที่พบปิดรับแล้ว)",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["Curriculum-based RL for quadrupedal jumping, IEEE RAM 2025 (ผลค้นหา)", "Quadrupedal Locomotion With Parallel Compliance: E-Go Design, Modeling, and Control (ผลค้นหา)", "SENSE-STEP: sim-to-real locomotion for a soft quadruped (ผลค้นหา)"],
+      "src": [{"title": "CoR research areas", "url": "https://www.tudelft.nl/en/3me/cor/research"}, {"title": "CoR department", "url": "https://www.tudelft.nl/en/3me/cor"}],
+      "unverified": ["หัวหน้า section และรายชื่อ PI (ผลค้นหาพบชื่อ Cosimo Della Santina, Jiatao Ding, Jens Kober ในผลงานแต่ไม่ได้ยืนยันบทบาท)", "สมาชิก", "alumni", "ผลงานทั้งหมดมาจากผลค้นหา ไม่ใช่หน้าแล็บ"]
+    },
+    {
+      "id": "rrs",
+      "name": "Robust Robot Systems / Robot Dynamics (Cognitive Robotics)",
+      "pi": "",
+      "dept": "Department of Cognitive Robotics, Faculty of Mechanical Engineering",
+      "url": "https://www.tudelft.nl/en/3me/cor/research",
+      "fields": ["control", "legged", "humanoid"],
+      "fit": "medium",
+      "focus": "พื้นที่ Robust Robot Systems: dynamic motion control และ motor control เชื่อมกับกลุ่ม Robot Dynamics; ผลค้นหาระบุประวัติงาน bipedal ของ Delft Biorobotics Lab (TUlip, Phides, Leo ที่เรียนรู้การเดินด้วย RL)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [{"title": "CoR research areas", "url": "https://www.tudelft.nl/en/3me/cor/research"}],
+      "unverified": ["หัวหน้า", "สมาชิก", "งานล่าสุด", "alumni", "วิธีเข้า"]
+    }
+  ],
+  "funding": [
+    "ตำแหน่ง PhD ที่ TU Delft เป็นลูกจ้าง: ประกาศปี 2026 ระบุเงินเดือนตาม CAO ของมหาวิทยาลัยดัตช์ ตั้งแต่ EUR 3,059 (ปีที่ 1) ถึง EUR 3,881 (ปีที่ 4) gross ต่อเดือน ฐาน 38 ชั่วโมง บวก holiday 8% และโบนัสปลายปี 8.3% (ตามผลค้นหาจากประกาศ careers.tudelft.nl ซึ่งหน้าที่เปิดอ่านได้หมดอายุแล้ว)",
+    "Justus & Louise van Effen Excellence Scholarships: ทุนระดับ MSc ที่ TU Delft (ดู reqs)"
+  ],
+  "funding_src": [
+    {"title": "CoR research areas", "url": "https://www.tudelft.nl/en/3me/cor/research"}
+  ],
+  "notes": "หน้าแผนก CoR ที่อ่านได้ไม่ระบุกลุ่ม legged ชัดเจน ต้องตรวจรายชื่อ section และ PI เพิ่ม แล้วหาประกาศ PhD บน careers.tudelft.nl; PhD ในเนเธอร์แลนด์คือการจ้างงาน ไม่ต้องหาทุนแยก แต่ต้องมีตำแหน่งเปิด"
+}

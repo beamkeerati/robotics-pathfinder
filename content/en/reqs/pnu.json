@@ -1,0 +1,146 @@
+{
+  "inst": "pnu",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "General Graduate School Busan campus (BK21 participating ★): School of Mechanical Engineering (Mechanical Systems Design, etc.), Dept. of Electrical and Electronics Engineering (Robotics / Intelligent Control track), Aerospace Engineering, Computer Engineering / Information Convergence Engineering (AI major), and the Robot Convergence major (joint across departments). The language of instruction is not stated in the guide (normally Korean).",
+      "language": [
+        "Must pass at least one: TOPIK (PBT/IBT) 3 / completed Korean level 3 at the PNU Language Education Institute / TOEFL iBT 80 (ITP not accepted) / IELTS 5.5 / New TEPS 326 / TOEIC 675",
+        "Or a Language Exemption Confirmation (Form 3) signed by the prospective advisor or the department head",
+        "Nepali nationals need TOPIK 5 / IELTS 6.5 / TOEFL iBT 85 or above (not relevant to Beam)",
+        "The relevant engineering departments are not on the list of those with higher requirements (the list covers: humanities-social TOPIK 4–5, law TOPIK 5, dentistry/medicine, etc.)",
+        "Language results must be valid on the application closing date"
+      ],
+      "academic": [
+        "Bachelor's degree from a university recognised by that country's education ministry; you may change fields (not restricted to your bachelor's major)",
+        "The applicant and both parents must be foreigners (Type A), or have gained Korean nationality through marriage while studying entirely abroad (Type B)",
+        "The guide gives no minimum GPA for applying (the semester 2 scholarship needs GPA ≥3.7)"
+      ],
+      "special": [
+        "Contacting a professor before applying is not required, except for some fields: Dentistry, Korean Medicine, Law, Women's Studies need an acceptance letter from the prospective advisor; recommendation letters from professors at the previous university are needed only for designated departments (Mathematics, etc.)",
+        "You must submit a Study plan and self-introduction (Form 2, Korean or English) and proof of finances; the financial guarantor is yourself, your parents or the advisor (a professor can guarantee 1 person per professor)",
+        "Master's applicants do not submit a thesis summary; the official page does not require publications",
+        "The guide does not mention interviews for master's/PhD (document screening); note for the AI Major: labs are located in Busan or Yangsan after advisors are assigned"
+      ],
+      "docs": [
+        "Online application (Jinhak Apply) printed and sent, Study plan and self-introduction, copies of passports of the applicant and both parents, family relationship documents (certified translation)",
+        "Bachelor's certificate and transcripts for all years (Apostille/Consular; issued within 1 year before the application date), language results",
+        "Proof of finances (bank balance of yourself/parents, or the professor's Form 5, or a scholarship certificate)",
+        "PNU master's graduates are exempt from the bachelor's certificate"
+      ],
+      "deadlines": [
+        {"label": "Fall 2026 round (2026학년도 후기) — online application", "date": "2026-04-24", "note": "13–24 Apr 2026 17:00; documents submitted 13 Apr – 14 May 2026; results announced 29 Jun 2026; tuition paid 7–10 Jul 2026"},
+        {"label": "Spring 2027 round", "date": "", "note": "The 2027학년도 전기 guide for foreigners was not found on the web as of the check date"}
+      ],
+      "fees": "Application fee KRW 144,000 (including the internet fee). Tuition per semester, Engineering (2026): entrance fee 181,000 + 수업료 Ⅰ 436,000 + 수업료 Ⅱ 3,363,000 = KRW 3,980,000 (the same for master's, PhD and Combined)",
+      "how": "Apply online via jinhakapply.com (link from go.pusan.ac.kr), print the application and send it with the documents by post/in person to the International Cooperation Office. Results are announced on the web; those who pass pay tuition and submit final proof of education by 31 Aug. Request a Standard Certificate of Admission for the D-2 visa",
+      "src": [
+        {"title": "PNU Graduate Admissions Guide for International Students, 2026 Fall (notice 2026-04-06)", "url": "https://international.pusan.ac.kr/bbs/international/2089/1433654/artclView.do"},
+        {"title": "PNU Admissions (go.pusan.ac.kr)", "url": "https://go.pusan.ac.kr"}
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral / Integrated Master's-Doctoral in the same departments (School of Mechanical Engineering ★, Electrical and Electronics Engineering ★, Aerospace Engineering ★, etc., Robot Convergence major)",
+      "language": [
+        "Same as the master's: TOPIK 3 / PNU LEI level 3 / TOEFL iBT 80 / IELTS 5.5 / New TEPS 326 / TOEIC 675, or Form 3 from the professor/department head",
+        "Robotics-related departments do not set higher requirements (as read in the guide)"
+      ],
+      "academic": [
+        "A master's degree or expected completion, from a state-recognised university; you may change field from your master's",
+        "You must submit a master's thesis abstract or an explanation that there is no thesis",
+        "The guide does not state a minimum GPA"
+      ],
+      "special": [
+        "Contacting a professor before applying is not required for engineering; if a professor is used as the financial guarantor, they must sign (Form 5)",
+        "The official page does not require publications; a Study plan is required",
+        "BK21 (★) departments provide research funding/living expenses through the programme, but the guide does not state amounts"
+      ],
+      "docs": [
+        "Same as the master's + master's certificate (or expected completion) + master's transcript + master's thesis summary",
+        "Recommendation letters from professors at the previous university only for designated departments"
+      ],
+      "deadlines": [
+        {"label": "Fall 2026 round (latest round published)", "date": "2026-04-24", "note": "The Fall 2029 round is not yet announced; by pattern it is April–May of the year of entry"}
+      ],
+      "fees": "Application fee KRW 144,000. Engineering tuition per semester KRW 3,980,000 (including the entrance fee)",
+      "how": "Same steps as the master's: apply online → send documents → results announced on the web → pay tuition → receive the CoA",
+      "src": [
+        {"title": "PNU Graduate Admissions Guide for International Students, 2026 Fall (notice 2026-04-06)", "url": "https://international.pusan.ac.kr/bbs/international/2089/1433654/artclView.do"}
+      ]
+    },
+    "ug": {
+      "programmes": "College of Engineering: School of Mechanical Engineering, School of Electrical and Electronics Engineering (Electrical / Electronics / Semiconductor), Aerospace Engineering, School of Computer Science and Engineering (AI major), etc. Taught in Korean.",
+      "language": [
+        "School of Mechanical Engineering: TOPIK 4 or above, or completed Korean level 4 at the PNU LEI",
+        "Electrical Engineering major: TOPIK 3; Electronics Engineering major: TOPIK 4; CSE (AI major): TOPIK 4",
+        "Only Global Studies accepts TOEFL iBT 80 / IELTS 5.5 / New TEPS 327 (TOPIK not required); most engineering programmes do not accept English in place of TOPIK"
+      ],
+      "academic": ["Graduated or expected to graduate from high school; the applicant and both parents are foreigners", "GED/home schooling/distance learning not accepted"],
+      "special": ["Interview (face-to-face in Korea, by phone or Zoom from abroad)"],
+      "docs": ["Application, high school certificate and transcript with Apostille, language results, nationality/family documents"],
+      "deadlines": [
+        {"label": "Fall 2026 (bachelor's) — online application", "date": "2026-04-24", "note": "13–24 Apr 2026; documents submitted until 8 May 2026; final results 3 Jul 2026"}
+      ],
+      "fees": "Application fee KRW 144,000. Tuition per semester, College of Engineering: entrance fee 412,000 + 수업료 2,520,000 = KRW 2,932,000 (per the bachelor's guide table of the year read)",
+      "how": "Apply online via Jinhak Apply, send documents, interview, results announced at go.pusan.ac.kr",
+      "src": [
+        {"title": "PNU Admissions (go.pusan.ac.kr)", "url": "https://go.pusan.ac.kr"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "PNU International Student Admission Scholarship (international student first-semester scholarship, master's/PhD)",
+      "levels": ["ms", "phd"],
+      "amount": "PNU master's or PhD graduates: full 수업료 Ⅱ (tuition part 2); holders of TOPIK 4 or above, or English scores TOEFL iBT 80 / IELTS 5.5 / TEPS 326 / TOEIC 675: half of 수업료 Ⅱ (the table shows this as a single row)",
+      "covers": "First semester only",
+      "eligibility": "Newly admitted students (Combined type II is not eligible); TOPIK/English holders with language results; native English speakers must submit language results separately to receive the scholarship",
+      "special": "The deadline for submitting extra language results to apply for the scholarship in the Fall 2026 round was 29 May 2026 (email iadmission@pusan.ac.kr); rules may change",
+      "deadline": "2026-05-29",
+      "deadline_note": "Extra language results submission, Fall 2026 round",
+      "url": "https://international.pusan.ac.kr/bbs/international/2089/1433654/artclView.do"
+    },
+    {
+      "name": "PNU Scholarship for enrolled international graduate students (semester 2 onwards)",
+      "levels": ["ms", "phd"],
+      "amount": "50% off 수업료 Ⅱ",
+      "covers": "Part of tuition, by ranking of grades",
+      "eligibility": "Those with previous-semester GPA ≥3.7, ranked from the best score",
+      "special": "Per the international student scholarship regulations, which may change",
+      "deadline": "",
+      "deadline_note": "Considered semester by semester",
+      "url": "https://international.pusan.ac.kr/bbs/international/2089/1433654/artclView.do"
+    },
+    {
+      "name": "PNU TOPIK Scholarship (bachelor's, first semester / later semesters)",
+      "levels": ["ug"],
+      "amount": "First semester: TOPIK 4 = full Tuition Ⅰ, TOPIK 5 = full Tuition Ⅱ, TOPIK 6 = full Tuition Ⅰ and Ⅱ; reaching TOPIK 4 or above after enrolling: KRW 400,000, up to 3 times",
+      "covers": "Tuition at the stated rates",
+      "eligibility": "TOPIK holders who submit proof (extra submission deadline 6 Jul 2026 for those who pass); from semester 2, GPA ≥2.5 (4.5) and >12 credits",
+      "special": "The table figures were extracted from a PDF unclearly; check the original",
+      "deadline": "2026-07-06",
+      "deadline_note": "Extra TOPIK submission to apply for the scholarship, Fall 2026 bachelor's round",
+      "url": "https://go.pusan.ac.kr"
+    },
+    {
+      "name": "BK21 participating departments (research funding/living expenses through the department's BK21 programme)",
+      "levels": ["ms", "phd"],
+      "amount": "The guide does not state an amount",
+      "covers": "The guide only says that departments marked ★ participate in BK21",
+      "eligibility": "Relevant departments: Mechanical Engineering, Electrical and Electronics Engineering, Aerospace Engineering (marked ★ in the admissions table)",
+      "special": "Contact the laboratory/department directly for the number and conditions of awards",
+      "deadline": "",
+      "deadline_note": "No application date in the guide",
+      "url": "https://international.pusan.ac.kr/bbs/international/2089/1433654/artclView.do"
+    }
+  ],
+  "unverified": [
+    "The 2027학년도 전기 (Spring 2027) guide for foreigners — not found; the 2026학년도 후기 (Fall 2026) guide was used, read from an already downloaded file (the notice page confirms the file name and the date 2026-04-06 but the PDF content was not read through the web)",
+    "The cited URLs are the notice page and go.pusan.ac.kr (the page loads but has no guide content), not the PDF directly",
+    "PNU's BK21 / lab stipend / GRA amounts — not found; for those who get half of 수업료 Ⅱ for TOPIK 4 vs English scores — the PDF table structure is unclear on whether the rate is the same",
+    "It is not confirmed that PNU accepts GKS-G awardees in the year Beam would enter (the list of GKS universities was not checked)",
+    "No intern / postdoc / job routes at PNU found; the department site me.pusan.ac.kr was not read (website certificate fails)",
+    "The bachelor's TOPIK scholarship figures were extracted from an abbreviated PDF table and may be inaccurate",
+    "Whether the Robot Convergence major (which appears only as a joint field in the contact list) is open to international master's/PhD applicants was not checked"
+  ]
+}

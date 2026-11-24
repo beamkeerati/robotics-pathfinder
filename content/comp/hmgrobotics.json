@@ -1,0 +1,27 @@
+{
+  "inst": "hmgrobotics",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "job",
+      "what": "แผนจ้างงานใหม่ของ Boston Dynamics (บริษัทในกลุ่ม Hyundai) ที่ Waltham MA",
+      "value": "1,250 ตำแหน่งภายใน 2033",
+      "year": "2026",
+      "official": true,
+      "note": "เป็นตัวเลขของ Boston Dynamics ไม่ใช่ Robotics LAB; ไม่พบตัวเลขการรับสมัครของ Robotics LAB",
+      "src": {
+        "title": "Boston Dynamics expands Massachusetts footprint (2026-06-24)",
+        "url": "https://bostondynamics.com/news/boston-dynamics-expands-massachusetts-footprint-with-new-323000-square-foot-facility-in-waltham/"
+      }
+    }
+  ],
+  "signals": [
+    "Hyundai Motor Group วางแผนส่ง Atlas ไปโรงงาน Metaplant America ปี 2028 (คัดแยกชิ้นส่วน) และ 2030 (ประกอบ) ตามรายงานข่าว บ่งชี้ว่าความต้องการวิศวกรหุ่นยนต์ในกลุ่มจะเพิ่ม",
+    "รอบ Global Tech Talent Recruitment 2026 ไม่มีตำแหน่ง Robotics LAB เปิดให้ผู้สมัครต่างประเทศ (มีเฉพาะ Boston Dynamics)"
+  ],
+  "read": "ประเมินว่า Robotics LAB เป็นเส้นทางที่สมจริงกว่า Boston Dynamics สำหรับบัณฑิต Kookmin RC Lab เพราะอยู่ในเกาหลีและมีศิษย์เก่าไปแล้ว แต่ประกาศมีน้อยและเป็นภาษาเกาหลี จึงต้องเตรียมภาษาเกาหลีและเฝ้าประกาศ (การประเมิน ไม่ใช่ข้อเท็จจริง)",
+  "unverified": [
+    "ไม่พบจำนวนผู้สมัครหรืออัตราการรับของ Robotics LAB",
+    "ไม่พบจำนวนตำแหน่งที่เปิดจริงใน talent.hyundai.com"
+  ]
+}

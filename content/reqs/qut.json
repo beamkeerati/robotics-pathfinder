@@ -1,0 +1,135 @@
+{
+  "inst": "qut",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Master of Robotics and Artificial Intelligence (1.5 ปี เต็มเวลา, CRICOS 111159J) และ Master of Advanced Robotics and Artificial Intelligence (2 ปี, CRICOS 114880D, รหัส EN72) ทั้งสองเรียนที่ Gardens Point (Brisbane) สอนเป็นภาษาอังกฤษ เปิดเทอมเดียวคือ February; มีโปรเจกต์ร่วมกับอุตสาหกรรม นอกจากนี้ QUT มี Master of Philosophy (MPhil, ปริญญาโทสายวิจัย) — QCR ระบุว่าทุกหัวข้อเรียนได้ทั้ง PhD และ MPhil",
+      "language": [
+        "IELTS Academic 6.5 overall และ 6.0 ทุกทักษะ (Listening/Reading/Writing/Speaking) — ตารางของหลักสูตร Master of Robotics and AI",
+        "เทียบเท่า: TOEFL iBT Australia 79 (Listening 16, Reading 16, Writing 19, Speaking 19); PTE Academic 59 (ทุกทักษะ 50+); Cambridge C1 Advanced 169",
+        "ทุกคนต้องผ่านเกณฑ์ก่อนยื่น หรือใช้เส้นทางอื่นที่ QUT ยอมรับ (ดูคู่มือ English language requirements ของแต่ละคอร์ส)"
+      ],
+      "academic": [
+        "Master of Advanced Robotics and AI: ปริญญาตรีวิศวกรรม 4 ปี สาขาที่เกี่ยวข้อง (aerospace, computer & software systems, electrical, electronics, mechatronics ฯลฯ) GPA อย่างน้อย 4.00 จากสเกล 7 ของ QUT; หรือปริญญาตรีวิศวะ 3 ปี + ประสบการณ์วิชาชีพด้านหุ่นยนต์อย่างน้อย 2 ปี",
+        "Master of Robotics and AI: หน้าเข้าเรียนใช้เงื่อนไขทำนองเดียวกัน (4 ปี GPA 4.00 หรือ 3 ปี + ประสบการณ์ 2 ปี) — ต้องเป็นสาขาวิศวกรรมที่เกี่ยวข้อง"
+      ],
+      "special": [
+        "เป็น coursework master's จึงไม่ต้องหา supervisor ก่อนสมัคร และหน้าทางการไม่ได้กำหนดผลงานตีพิมพ์",
+        "ผู้สมัครต่างชาติบางประเทศต้องสมัครผ่านตัวแทน QUT (หน้าสมัครวิจัยระบุรายชื่อ: เอเชีย เช่น บังกลาเทศ อินเดีย เนปาล ปากีสถาน เมียนมา มองโกเลีย ฯลฯ) — ไทยไม่อยู่ในรายชื่อนั้น; QUT ประเมิน GTE ภายใต้ simplified student visa framework (ข้อความจากหน้า how-to-apply ของ HDR)"
+      ],
+      "docs": ["ใบรับรองผลการเรียน (transcript) และปริญญาบัตร", "หลักฐานภาษาอังกฤษ", "รายละเอียดเอกสารเต็มของคอร์สโปรแกรมหุ่นยนต์ไม่ได้ลงรายการในหน้าที่อ่าน"],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูลบนเว็บ — ค่าเล่าเรียนของคอร์ส (international) โหลดด้วยสคริปต์ในหน้าจึงอ่านตัวเลขไม่ได้",
+      "how": "เลือกคอร์สจากหน้า International > Engineering ของ QUT → ตรวจ entry requirements ของคอร์ส → สมัครออนไลน์ (Apply now) เพื่อเข้าเรียนเทอม February. ถ้าต้องการสายวิจัยล้วนให้ใช้เส้นทาง MPhil/PhD (EOI + supervisor) แทน",
+      "src": [
+        {"title": "Master of Robotics and Artificial Intelligence (QUT, international view)", "url": "https://www.qut.edu.au/courses/master-of-robotics-and-artificial-intelligence?international"},
+        {"title": "Master of Advanced Robotics and Artificial Intelligence (QUT, international view)", "url": "https://www.qut.edu.au/courses/master-of-advanced-robotics-and-artificial-intelligence?international"},
+        {"title": "QUT International — Engineering", "url": "https://www.qut.edu.au/study/international/engineering"}
+      ]
+    },
+    "phd": {
+      "programmes": "Doctor of Philosophy (PhD) และ Master of Philosophy (MPhil) ที่ QUT Centre for Robotics — 5 โปรแกรมวิจัย: Physical interaction, Perception and localisation, Visual learning and understanding, Decision and control, Human-robot interaction; สอนเป็นภาษาอังกฤษ",
+      "language": [
+        "IELTS Academic 6.5 overall และ 6.0 ทุกทักษะ (ตารางหน้า how-to-apply); TOEFL iBT 79 (L16 R16 W21 S18); PTE Academic 58 (ทุกทักษะ 50); Cambridge 176 (ทุกทักษะ 169)",
+        "ต้องผ่านเกณฑ์ภาษาอังกฤษก่อนส่ง EOI; ถ้าเข้าศูนย์สอบไม่ได้เพราะเหตุการณ์โลก ส่ง EOI พร้อมเอกสารอธิบายได้ แต่ต้องผ่านก่อนได้ offer เต็ม"
+      ],
+      "academic": [
+        "ปริญญาตรีเกียรตินิยมอันดับ 1 หรือ 2 Division A (หรือเทียบเท่า) หรือปริญญาโท/professional doctorate (coursework หรือวิจัย)",
+        "ถ้าเป็นปริญญาโท coursework ต้องมีส่วนวิจัยอย่างน้อยราว 25% ของหลักสูตร, GPA อย่างน้อย 5.0 จากสเกล 7 ของ QUT และหลักฐานประสบการณ์วิจัย/ศักยภาพ",
+        "เครื่องมือ 'eligibility check' ของ QUT ไม่เหมาะกับผู้จบเกิน 10 ปี"
+      ],
+      "special": [
+        "ต้องได้ supervisor ตอบรับเป็นลายลักษณ์อักษรก่อนส่ง EOI (QCR: อีเมล supervisor และขอการสนับสนุนก่อนขั้นตอนที่ 2)",
+        "ต้องมี research proposal (ใช้ template ของสาขา) เห็นชอบโดย supervisor; ส่ง EOI ผ่านฟอร์มออนไลน์ → ถ้าผ่านจะได้เชิญส่งใบสมัครเต็ม → ผลภายใน 6–8 สัปดาห์ (รอบทุนอาจนานกว่า)",
+        "หน้าทางการไม่ได้กำหนดจำนวนผลงานตีพิมพ์ แต่หน้า PhD ของ QUT ระบุว่า 'ส่งเสริมให้ตีพิมพ์'",
+        "ต้องเรียนแบบ full-time ภาคปกติ (internal) จึงจะได้ทุนส่วนใหญ่",
+        "ผู้สมัครบางสัญชาติต้องสมัครผ่านตัวแทนที่ QUT รับรอง — ไทยไม่อยู่ในรายชื่อที่หน้า how-to-apply ลิสต์"
+      ],
+      "docs": ["transcript + ปริญญาบัตร", "หลักฐานภาษาอังกฤษ", "research proposal (template ของสาขา)", "ข้อความสนับสนุนจาก supervisor", "เอกสารประกอบ EOI ตามฟอร์มออนไลน์ (จำนวน referee ไม่ได้ระบุในหน้าที่อ่าน)"],
+      "deadlines": [
+        {"label": "รอบทุนประจำปี 2027 (QUT Annual Scholarship Round) — ผู้สมัครต่างชาติ", "date": "", "note": "ปิด 31 กรกฎาคม 11.59pm AEST ของทุกปี (เปิด 1 เม.ย.); ผลส่งอีเมลตั้งแต่ 21 พ.ย.; เริ่มทุนระหว่าง ม.ค.–ก.ค. หลังรอบปิด; ผู้สมัครในประเทศปิด 31 ส.ค."},
+        {"label": "EOI สำหรับการรับเข้า (ไม่ขอทุนกลาง)", "date": "", "note": "ส่งได้ตลอดปี"}
+      ],
+      "fees": "นักศึกษาต่างชาติที่ได้ stipend scholarship ของ QUT หรือทุนที่องค์กรภายนอกจ่ายแทนผ่านข้อตกลงกับ QUT จะได้ tuition fee sponsorship ฟรีอัตโนมัติ (สมัครแยกไม่ได้; ถ้ามีทุนอื่นที่ offset ค่าเล่าเรียนอยู่แล้วจะไม่ได้ซ้ำ). ถ้าไม่ได้ทุน ค่าเล่าเรียน international ไม่พบตัวเลขบนหน้าที่อ่านได้. นักศึกษาปริญญาเอกที่ได้ RTP Stipend ได้ค่าครองชีพ AUD 38,310/ปี (อัตรา 1 ม.ค. 2027) — ดูส่วนทุน",
+      "how": "เลือก supervisor และหัวข้อจากหน้า PhD topics ของ QCR → อีเมลขอการสนับสนุน → เขียน research proposal ร่วมกัน → ผ่านเกณฑ์ภาษา → ส่ง EOI ออนไลน์ (เลือกขอทุนในส่วน 'financial details' ถ้าต้องการเข้ารอบทุนประจำปี ไม่ต้องยื่นฟอร์มทุนแยก) → ใบสมัครเต็ม → offer",
+      "src": [
+        {"title": "How to apply — QUT research degrees", "url": "https://www.qut.edu.au/research/study-with-us/how-to-apply"},
+        {"title": "Doctor of Philosophy (QUT)", "url": "https://www.qut.edu.au/research/study-with-us/phd"},
+        {"title": "PhDs and Masters (QUT Centre for Robotics)", "url": "https://research.qut.edu.au/qcr/engagement/study-with-us/"},
+        {"title": "Applying for a research scholarship (QUT)", "url": "https://www.qut.edu.au/research/study-with-us/scholarships/applying-for-scholarships"}
+      ]
+    },
+    "intern": {
+      "programmes": "QCR รับ visitor ระยะสั้น/ยาว (sabbatical, industry placement) และอยู่ในเครือ InterAct mobility program; QUT Vacation Research Experience Scheme (VRES) เปิดให้นักศึกษา ป.ตรีปัจจุบันของ QUT (และ ป.โท coursework บางคน) เท่านั้น",
+      "language": ["หน้าทางการไม่ระบุเกณฑ์ภาษาสำหรับ visitor"],
+      "academic": ["Visitor: ต้องมีผลงานวิจัยโดดเด่นสำหรับระดับอาชีพ, โปรเจกต์ที่ชัดเจนตรงกับโปรแกรมของ QCR และสังกัดองค์กรวิจัยที่สอดคล้องกัน", "ต้องรู้ว่าจะทำงานกับนักวิจัย QCR คนไหน และตั้งใจส่งบทความอย่างน้อย 1 ชิ้นเข้าวารสารระดับสูงระหว่างการเยือน"],
+      "special": ["QCR ให้โต๊ะ คอมพิวเตอร์ และเข้าถึงสิ่งอำนวยความสะดวก แต่ไม่ช่วยค่าเดินทางและที่พัก; ผู้มาเยือนต้องให้สัมมนาอย่างน้อย 1 ครั้ง", "InterAct: สมาชิกที่ระบุคือ KIT, CMU, HKUST, Waseda, NICT, IIT, USC, NAIST, Stanford, Bielefeld — Kookmin ไม่อยู่ในรายชื่อ", "VRES จ่าย stipend AUD 2,500 ต่อโปรเจกต์ 6–10 สัปดาห์ (พ.ย.–ก.พ.) แต่คุณสมบัติคือเป็นนักศึกษาของ QUT จึงไม่เปิดให้นักศึกษาต่างมหาวิทยาลัย"],
+      "docs": ["อีเมลถึงทีม QCR ระบุนักวิจัยที่สนใจ วันเริ่ม ระยะเวลา โครงร่างโปรเจกต์ และเป้าหมายตีพิมพ์"],
+      "deadlines": [],
+      "fees": "ไม่มีค่าธรรมเนียมระบุ; ผู้มาเยือนรับผิดชอบค่าเดินทาง/ที่พักเอง (QCR ไม่ช่วย)",
+      "how": "ติดต่อ QCR (หน้า Visits, placements and tours) ระบุนักวิจัยเป้าหมาย ช่วงเวลา และโครงร่างโปรเจกต์ — ถ้าเป็น visiting student ระหว่างปริญญาโท ควรให้ supervisor ที่ Kookmin ช่วยแนะนำ",
+      "src": [
+        {"title": "Visits, placements and tours (QCR)", "url": "https://research.qut.edu.au/qcr/engagement/visit-exchange-opportunities/"},
+        {"title": "QUT Vacation Research Experience Scheme", "url": "https://www.qut.edu.au/study/research-degrees/qut-vacation-research-experience-scheme"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "QCR มีตำแหน่ง Research Fellow (บนหน้า Research Staff) และหน้า Join Us ลิงก์ไปรายการตำแหน่งว่างและฟอร์ม 'Work with us: Expressions of Interest'",
+      "language": [],
+      "academic": ["ไม่พบเกณฑ์ที่เป็นทางการบนหน้าที่อ่าน — แต่ละประกาศกำหนดเอง"],
+      "special": ["ตำแหน่งประกาศผ่านหมวด Jobs ของเว็บ QCR; มีฟอร์ม EOI สำหรับคนที่อยากร่วมทีม"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "เงินเดือนไม่พบบนหน้า QCR",
+      "how": "ดูประกาศที่ research.qut.edu.au/qcr (Join Us) หรือส่ง EOI ถึง QCR",
+      "src": [
+        {"title": "Join Us (QCR)", "url": "https://research.qut.edu.au/qcr/join-us/"},
+        {"title": "Research Staff (QCR)", "url": "https://research.qut.edu.au/qcr/people/research-staff/"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Research Training Program (RTP) Stipend Scholarship (QUT)",
+      "levels": ["ms", "phd"],
+      "amount": "AUD 38,310 ต่อปี (full-time) ตั้งแต่ 1 ม.ค. 2027 (2026: AUD 37,010) จ่ายทุก 2 สัปดาห์ ปรับดัชนีรายปี; thesis allowance AUD 420 (master by research) / 840 (PhD)",
+      "covers": "ค่าครองชีพ + RTP Fees Offset (ค่าเล่าเรียน) ; มี interstate relocation allowance AUD 1,520 (สำหรับผู้ย้ายข้ามรัฐภายในประเทศ)",
+      "eligibility": "ผู้สมัคร research degree ที่ผ่านเกณฑ์รับเข้าและเกณฑ์ภาษาอังกฤษ ณ เวลาสมัคร ไม่ได้รับ living allowance scholarship อื่น; หน้าทุนระบุว่าเปิดให้ Australian, Australian/NZ และ International",
+      "special": "จำนวนทุนต่อปีไม่คงที่; แข่งขันตามเกณฑ์ของแต่ละคณะ; ส่วนใหญ่ต้องเรียน full-time ภาคปกติ",
+      "deadline": "",
+      "deadline_note": "รอบ 2027 (Annual Scholarship Round): ผู้สมัครต่างชาติปิด 31 กรกฎาคม 11.59pm AEST ทุกปี; ผลตั้งแต่ 21 พ.ย.; ไม่ต้องยื่นฟอร์มทุนแยก ให้เลือกในส่วน financial details ของ EOI",
+      "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/research-training-program-stipend"
+    },
+    {
+      "name": "QUT Postgraduate Research Award (QUTPRA)",
+      "levels": ["ms", "phd"],
+      "amount": "",
+      "covers": "ระบุเพียงว่าเป็นทุนกลางที่สนับสนุนนักศึกษาที่มีศักยภาพวิจัยโดดเด่น (หน้ารายละเอียดของทุนอ่านไม่ได้ เพราะ Cloudflare)",
+      "eligibility": "ไม่พบรายละเอียด",
+      "special": "ให้ในรอบทุนประจำปีเดียวกับ RTP",
+      "deadline": "",
+      "deadline_note": "รอบประจำปีของ QUT: ต่างชาติปิด 31 กรกฎาคม ของทุกปี",
+      "url": "https://www.qut.edu.au/research/study-with-us/scholarships/applying-for-scholarships"
+    },
+    {
+      "name": "Supervisor / grant-provided PhD scholarships (QCR)",
+      "levels": ["phd"],
+      "amount": "ไม่พบข้อมูลบนเว็บ (ขึ้นกับโปรเจกต์)",
+      "covers": "ทุนที่ผูกกับโปรเจกต์หรือ grant ของ supervisor",
+      "eligibility": "ขึ้นกับประกาศของโปรเจกต์; ถามอาจารย์ที่ติดต่อ",
+      "special": "QCR ระบุว่ามีลิสต์ 'PhD Scholarship opportunities' ที่ 'somewhat up to date'",
+      "deadline": "",
+      "deadline_note": "ไม่มีวันปิดตายตัว",
+      "url": "https://research.qut.edu.au/qcr/engagement/study-with-us/"
+    }
+  ],
+  "unverified": [
+    "ค่าเล่าเรียน international ของ Master of Robotics and AI / Advanced Robotics and AI (ตัวเลขโหลดด้วย JavaScript อ่านไม่ได้)",
+    "ค่าเล่าเรียน PhD/MPhil international กรณีไม่มีทุน (หน้า PhD ไม่ระบุตัวเลข)",
+    "รายละเอียด QUTPRA (หน้าถูกบล็อกด้วย Cloudflare) และทุน CSIRO Postgraduate Top-Up / Data61 PhD Scholarship ที่ QUT (หน้า qut.edu.au/study/fees-and-scholarships ถูกบล็อก 403)",
+    "จำนวนผู้ให้ข้อเสนอแนะ (referee) และรายการเอกสารเต็มสำหรับ PhD",
+    "อันดับ QS 2026 ของ QUT ไม่ได้อ่านจากเว็บ QS (403); เห็นเลข 226 ในเว็บรอง (soledu.net, IDP) เท่านั้น",
+    "โครงการ summer/vacation research สำหรับนักศึกษาต่างชาติจากมหาวิทยาลัยนอกออสเตรเลียที่ QUT: ไม่พบ (VRES เปิดให้นักศึกษา QUT)",
+    "ข้อกำหนดวีซ่านักเรียน: อ่านเฉพาะข้อความ GTE/simplified student visa framework บนหน้า how-to-apply; ไม่ได้อ่านหน้าวีซ่าฉบับเต็ม"
+  ]
+}

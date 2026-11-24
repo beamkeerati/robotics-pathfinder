@@ -1,0 +1,70 @@
+{
+ "inst": "bristol",
+ "checked": "2026-11-24",
+ "city": "Bristol",
+ "currency": "GBP",
+ "monthly": {
+  "rent": {
+   "low": 775.78,
+   "high": 871.47,
+   "note": "Average rent (low = bachelor's, high = master's/research) for 2025/26, excluding utilities"
+  },
+  "food": {
+   "low": 173.85,
+   "high": 271.86,
+   "note": "Household goods including food"
+  },
+  "transport": {
+   "low": 34.68,
+   "high": 34.82,
+   "note": "Public transport"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "phone": {
+   "low": 16.73,
+   "high": 24.99,
+   "note": "Internet, home phone and mobile"
+  },
+  "other": {
+   "low": 228.19,
+   "high": 361.07,
+   "note": "Self-summed: electricity/gas/water + medical care + personal transport + laundry, entertainment, eating out, clothing, exercise"
+  }
+ },
+ "official_total": "Bristol (living expenses page, 2025/26 monthly average): bachelor's £1,401, graduate £1,862",
+ "official": true,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "The UKRI minimum PhD stipend is £21,805 per year (London weighting £23,805) for 1 Oct 2026 according to the UKRI page, which does not mention tax; the University of Bristol research funding page states 'Payments are in the form of a stipend, which is not considered taxable income' and 'Full-time postgraduate research students are not deemed to be employed by the University' (used as evidence that the stipend is untaxed; money from teaching or employment is separate and may be taxed - not yet confirmed with the HMRC page)"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "UKRI - Get a studentship to fund your doctorate",
+   "url": "https://www.ukri.org/apply-for-funding/studentships-and-doctoral-training/get-a-studentship-to-fund-your-doctorate/"
+  },
+  {
+   "title": "University of Bristol - PhD studentships: terms and conditions",
+   "url": "https://www.bristol.ac.uk/fees-funding/postgraduate/terms-conditions/"
+  },
+  {
+   "title": "GOV.UK - Student visa: money you need (UKVI maintenance)",
+   "url": "https://www.gov.uk/student-visa/money"
+  },
+  {
+   "title": "University of Bristol - Living costs for students",
+   "url": "https://www.bristol.ac.uk/students/support/finances/advice/set-up-finances/living-expenses/"
+  }
+ ],
+ "unverified": [
+  "The listed categories add up to £1,229 (bachelor's) and £1,564 (graduate), lower than the total the page states - the page may omit some categories",
+  "Figures are for 2025/26",
+  "UKVI outside London £1,171 per month is a visa threshold, not Bristol's budget",
+  "Insurance: no separate category"
+ ]
+}

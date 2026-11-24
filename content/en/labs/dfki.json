@@ -1,0 +1,169 @@
+{
+  "inst": "dfki",
+  "directory": {
+    "title": "DFKI Robotics Innovation Center (RIC) — Research teams and Facilities",
+    "url": "https://robotik.dfki-bremen.de/en/startpage.html"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "mc",
+      "name": "Mechanics & Control Team (+ Underactuated Lab / RealAIGym)",
+      "pi": "Dennis Mronga",
+      "dept": "DFKI Robotics Innovation Center (RIC), Bremen",
+      "url": "https://robotik.dfki-bremen.de/en/research/teams/mechanics-control",
+      "fields": [
+        "legged",
+        "humanoid",
+        "rl",
+        "control"
+      ],
+      "fit": "high",
+      "focus": "Builds agile, robust dynamic robots: model-predictive and whole-body control for quadrupeds/humanoids, RL (RealAIGym 'AI Olympics' on an underactuated double pendulum, IROS 2024), optimal control, adaptive control (estimating the mass/CoM of a quadruped carrying a load, IROS 2025), and co-design of structure and controller; uses a Unitree Go2 (field-tested at Vulcano, Italy) and the Underactuated Lab",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "RIC describes itself as having an international character; publications are in English",
+      "alumni": "Not found on the web",
+      "join": "This page lists no open positions; the Job Offers page says outstanding candidates may send an application even without an advertisement (ric-bewerbung@dfki.de); for doctoral matters contact ric-sek@dfki.de; the postings on Job Offers (latest seen 2026-11-19) include no researcher position",
+      "levels": [
+        "intern",
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "RealAIGym AI Olympics (IROS 2024; IEEE RAM)",
+        "Adaptive control quadruped mass/CoM identification (IROS 2025)",
+        "QP solver benchmark for legged control (ICRA 2025)"
+      ],
+      "src": [
+        {
+          "title": "Mechanics & Control team",
+          "url": "https://robotik.dfki-bremen.de/en/research/teams/mechanics-control"
+        },
+        {
+          "title": "RIC start page",
+          "url": "https://robotik.dfki-bremen.de/en/startpage.html"
+        },
+        {
+          "title": "RIC Job offers",
+          "url": "https://robotik.dfki-bremen.de/en/about-us/career/job-offers"
+        }
+      ],
+      "unverified": [
+        "Number and names of members",
+        "Role of Shivesh Kumar (appears as an author/credit; the head of the Underactuated Lab is not stated on the page)",
+        "alumni",
+        "Whether the team really does RL locomotion on quadrupeds (the page mentions RL on a double pendulum)"
+      ]
+    },
+    {
+      "id": "rh5",
+      "name": "RH5 humanoid (VeryHuman project)",
+      "pi": "",
+      "dept": "DFKI RIC, Bremen",
+      "url": "https://robotik.dfki-bremen.de/en/research/robot-systems/rh5",
+      "fields": [
+        "humanoid",
+        "legged",
+        "control",
+        "planning"
+      ],
+      "fit": "medium",
+      "focus": "The RH5 humanoid is 2 m tall and weighs 62 kg, with a serial-parallel hybrid architecture and a top speed of 0.5 m/s, for long-duration missions in human environments (e.g. lunar stations); research: whole-body trajectory optimization with differential dynamic programming (DDP), walking with contact-stability DDP, teleoperation with exoskeleton+VR; the page says 'this system is no longer in active use'; the VeryHuman project (2020–2024) learned/verified humanoid behaviours; the page does not mention RL",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The responsible team is not stated (the contact is Communications & Media); use RIC's application channels",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "RH5 whole-body trajectory optimization with DDP",
+        "VeryHuman (06.2020–05.2024)"
+      ],
+      "src": [
+        {
+          "title": "RH5 humanoid",
+          "url": "https://robotik.dfki-bremen.de/en/research/robot-systems/rh5"
+        }
+      ],
+      "unverified": [
+        "Team currently responsible for RH5",
+        "Members",
+        "alumni"
+      ]
+    },
+    {
+      "id": "ric",
+      "name": "Robotics Innovation Center (RIC) & University of Bremen Robotics Group",
+      "pi": "Frank Kirchner",
+      "dept": "DFKI Bremen / University of Bremen Faculty 3 (Mathematics and Computer Science)",
+      "url": "https://robotik.dfki-bremen.de/en/startpage.html",
+      "fields": [
+        "field",
+        "other",
+        "manipulation",
+        "legged"
+      ],
+      "fit": "low",
+      "focus": "A centre for land/sea/air/space mobile robots with eight teams (Mechanics & Control, Interaction & Learning, Quantum Computing, Maritime, Space, Terrestrial, Intelligent HealthCare Systems, Software Backbone); has a Locomotion Lab, an Underactuated Lab and exoskeletons (LEEDD, ExoAssist); works closely with the Robotics Group of the University of Bremen (founded 2002)",
+      "members": "RIC has more than 100 staff + more than 100 student assistants (Information for Applicants page); the Uni Bremen Robotics Group has about 17 people + 8 student assistants",
+      "members_n": 100,
+      "intl": "Described as a research department with an 'international character'; some job postings are in German",
+      "alumni": "Not found on the web",
+      "join": "The Career page has Job Offers, Doctoral Studies and Undergraduate Thesis sections; Doctoral Studies: thesis topics are done together with DFKI via scholarships/other funding, contact ric-sek@dfki.de (no topic offers posted yet); general applications ric-bewerbung@dfki.de; an M.Sc. thesis on dynamic legged locomotion with multi-modal models + optimal control is posted on the home page",
+      "levels": [
+        "intern",
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "M.Sc. thesis offer — dynamic legged locomotion using multi-modal models and optimal control",
+        "RH5 Pedes humanoid assistance robot"
+      ],
+      "src": [
+        {
+          "title": "RIC start page",
+          "url": "https://robotik.dfki-bremen.de/en/startpage.html"
+        },
+        {
+          "title": "Working at the RIC — information for applicants",
+          "url": "https://robotik.dfki-bremen.de/en/about-us/career/information-for-applicants"
+        },
+        {
+          "title": "Doctoral studies at RIC",
+          "url": "https://robotik.dfki-bremen.de/en/about-us/career/doctoral-studies"
+        },
+        {
+          "title": "University of Bremen Robotics Group",
+          "url": "https://robotik.dfki-bremen.de/en/about-us/university-of-bremen-robotics-group"
+        }
+      ],
+      "unverified": [
+        "Staff numbers for the locomotion area only",
+        "alumni",
+        "Interaction & Learning team (not opened)",
+        "Other legged work outside Mechanics & Control (the Terrestrial team does mobile manipulation, not legged)"
+      ]
+    }
+  ],
+  "funding": [
+    "No page stating the pay scale of DFKI RIC was found (DFKI is a GmbH, not a university — so it is unconfirmed whether TV-L E13 applies); the Doctoral Studies page says theses are done with 'scholarships or other funding'",
+    "The Information for Applicants page does not state salary, language, or the doctoral route via the University of Bremen"
+  ],
+  "funding_src": [
+    {
+      "title": "Doctoral studies at RIC",
+      "url": "https://robotik.dfki-bremen.de/en/about-us/career/doctoral-studies"
+    },
+    {
+      "title": "Information for applicants",
+      "url": "https://robotik.dfki-bremen.de/en/about-us/career/information-for-applicants"
+    }
+  ],
+  "notes": "RIC is a department of DFKI GmbH, not a university — a doctorate must be registered through a university (normally the University of Bremen, where Kirchner heads the group), but the pages that could be read do not explain the procedure; job postings on the RIC site are mostly in German, so send applications in English and ask about the working language in advance"
+}

@@ -1,0 +1,65 @@
+{
+ "inst": "cmu",
+ "city": "Pittsburgh, PA",
+ "currency": "USD",
+ "monthly": {
+  "rent": {
+   "low": 2716,
+   "high": 3621,
+   "note": "CMU gives housing + food together at 32,590/year for 2026-27 (the page does not state the number of months); low ÷12, high ÷9; food already included"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "Included in the rent field"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "The CMU page gives no transport cost"
+  },
+  "insurance": {
+   "low": 258,
+   "high": 258,
+   "note": "Student insurance 3,093/year ÷ 12 = 258 (uses the 2025-26 premium as the page states)"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "Not given"
+  },
+  "other": {
+   "low": 200,
+   "high": 267,
+   "note": "Books and supplies 2,400/year; the page gives no personal expenses"
+  }
+ },
+ "official_total": "CMU's 2026-27 estimate (excluding tuition): 39,089 dollars/year = fees 1,006 + housing/food 32,590 + insurance 3,093 + books 2,400 (≈3,257/month ÷12)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": true,
+  "salary_deduction_pct": null,
+  "note": "A PhD stipend in the US is taxable. The UCLA Finance page says that for degree-seeking F-1 students, the part for living/housing/travel is subject to 14% federal withholding (unless eligible under a tax treaty), while required tuition/fees/books are not taxed; if it is pay for being a TA/RA it is wages (W-2) at progressive rates. The IRS states a general rate of 30%, reducible to 14% under F visa conditions. No official page was found stating the Thailand-US treaty terms on scholarships, so none is stated; no overall deduction % is given because there is no official worked example (salary_deduction_pct = null). "
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "CMU Office of International Education: Estimated expenses 2026-27",
+   "url": "https://www.cmu.edu/oie/pre-arrival-and-settling-in/students/instructions/estimated-expenses.html"
+  },
+  {
+   "title": "UCLA Finance: Scholarships and fellowships paid to nonresident aliens",
+   "url": "https://finance.ucla.edu/tax-records/tax-services/scholarships-fellowships-nonresident-aliens"
+  },
+  {
+   "title": "IRS: Withholding federal income tax on scholarships, fellowships and grants paid to nonresident aliens",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/withholding-federal-income-tax-on-scholarships-fellowships-and-grants-paid-to-nonresident-aliens"
+  }
+ ],
+ "unverified": [
+  "The page does not separate housing from food, and has no transport/personal/phone costs (set to null)",
+  "The page does not state the number of months",
+  "CMU's own tax page was not found (the linked Tax Information page did not load)"
+ ],
+ "checked": "2026-11-24"
+}

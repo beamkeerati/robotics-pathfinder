@@ -1,0 +1,153 @@
+{
+  "inst": "tum",
+  "directory": {
+    "title": "TUM School of Computation, Information and Technology (CIT) / MIRMI — กลุ่มวิจัย",
+    "url": "https://www.ce.cit.tum.de/en/aipd/home"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "atari",
+      "name": "Applied and Theoretical Aspects of Robot Intelligence (ATARI) — AI Planning in Dynamic Environments",
+      "pi": "Majid Khadiv",
+      "dept": "TUM School of CIT และ Munich Institute of Robotics and Machine Intelligence (MIRMI)",
+      "url": "https://www.ce.cit.tum.de/en/aipd/home",
+      "fields": [
+        "humanoid",
+        "legged",
+        "control",
+        "planning",
+        "rl"
+      ],
+      "fit": "high",
+      "focus": "กรอบ optimal control + estimation + machine learning ให้หุ่นยนต์ humanoid วางแผนและทำงานที่มนุษย์ทำได้ในโลกจริง, ปฏิสัมพันธ์ที่ปลอดภัย, ปรับปรุงทักษะต่อเนื่อง; เปิดซอร์สซอฟต์แวร์/ฮาร์ดแวร์. Khadiv เข้า TUM ก.ย. 2023 (ก่อนหน้า MPI-IS 2018–2023; เคยนำทีม dynamics/control ของ humanoid Surena III) งานวิจัย locomotion และ manipulation บนหุ่นยนต์จริง",
+      "members": "PI 1 · visiting faculty 2 · postdoc 2 · PhD 8 · นักศึกษา MSc 9 · guest/visiting researcher 7 · รวม 29 คน (หน้า Members)",
+      "members_n": 29,
+      "intl": "เว็บและทีมเป็นภาษาอังกฤษ",
+      "alumni": "หน้า Members มีรายชื่อ alumni 21 คน (2026: 5, 2025: 11, 2024: 4, 2023: 1) แต่ไม่ได้นับปลายทางที่อ่านได้",
+      "join": "หน้าแรกไม่แสดงตำแหน่งว่าง มีหมวด 'Join Us' (ยังไม่ได้อ่าน); ติดต่อ majid.khadiv(at)tum.de; ผลค้นหาพบประกาศ PhD humanoid loco-manipulation (ต.ค. 2025, ASAP) — ยังไม่ได้ยืนยันว่ายังเปิด",
+      "levels": [
+        "intern",
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Majid Khadiv ร่วมเขียน review เรื่อง learning-based legged locomotion (ผลค้นหา)",
+        "เป้าหมายหุ่นยนต์: humanoid (หน้าไม่ระบุรุ่น)"
+      ],
+      "src": [
+        {
+          "title": "ATARI home",
+          "url": "https://www.ce.cit.tum.de/en/aipd/home"
+        },
+        {
+          "title": "ATARI members",
+          "url": "https://ce.cit.tum.de/en/aipd/members"
+        },
+        {
+          "title": "TUM professor profile — Khadiv",
+          "url": "https://www.professoren.tum.de/khadiv-majid"
+        }
+      ],
+      "unverified": [
+        "รุ่นหุ่นยนต์ที่แล็บมีจริง",
+        "ตำแหน่งว่างปัจจุบัน (หน้า open positions เปิดไม่ได้)",
+        "ปลายทาง alumni"
+      ]
+    },
+    {
+      "id": "am",
+      "name": "Chair of Applied Mechanics — LOLA humanoid",
+      "pi": "Daniel Rixen",
+      "dept": "TUM School of Engineering and Design (Garching)",
+      "url": "https://www.mec.ed.tum.de/en/am/research/current-projects/",
+      "fields": [
+        "humanoid",
+        "legged",
+        "control",
+        "planning"
+      ],
+      "fit": "high",
+      "focus": "สร้างหุ่นยนต์ humanoid เดินสองขา LOLA ขึ้นเองทั้งตัว งานหลักคือ real-time step planning และ gait control ให้ก้าวเดินในสภาพแวดล้อมไม่เป็นระเบียบ, ศึกษา human gait เพื่อปรับปรุงการวางแผนและจำลองสำหรับขาเทียม; หัวข้อของสมาชิก: เดินบนพื้นต่างระดับ, เท้า humanoid ที่มี skin เซ็นเซอร์สัมผัส",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้างานวิจัยไม่ระบุตำแหน่งว่าง; ติดต่อสมาชิก เช่น Moritz Sattler (research assistant, moritz.sattler@tum.de) ที่ Boltzmannstr. 15, 85748 Garching",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "LOLA: stable walking in environments with different heights (หัวข้อของ M. Sattler)",
+        "Development of a foot for humanoid robots with a contact sensors skin"
+      ],
+      "src": [
+        {
+          "title": "Chair of Applied Mechanics — research projects",
+          "url": "https://www.mec.ed.tum.de/en/am/research/current-projects/"
+        },
+        {
+          "title": "Moritz Sattler staff page",
+          "url": "https://www.mec.ed.tum.de/en/am/staff/employees/scientific-employees/moritz-sattler"
+        }
+      ],
+      "unverified": [
+        "จำนวนสมาชิก",
+        "ชื่อหัวหน้าเก้าอี้บนหน้างานวิจัย (Rixen มาจากหน้า staff ของ Sattler ที่เขียนว่า 'Prof. Rixen')",
+        "alumni",
+        "ตำแหน่งว่าง"
+      ]
+    },
+    {
+      "id": "rsi",
+      "name": "Chair of Robotics and Systems Intelligence — Machine Intelligence (MIRMI)",
+      "pi": "Sami Haddadin",
+      "dept": "TUM School of CIT / MIRMI",
+      "url": "https://ce.cit.tum.de/rsi/forschung/maschinenintelligenz",
+      "fields": [
+        "manipulation",
+        "rl",
+        "control"
+      ],
+      "fit": "low",
+      "focus": "machine learning สำหรับระบบ embodied: tactile manipulation, grasp planning, learning optimal controllers (ฝึก function approximator ด้วยคำตอบ optimal control เช่น quadrotor, manipulator), physics-informed learning, evolutionary robot synthesis; เน้นถ่ายทอดเทคโนโลยีสู่อุตสาหกรรม/คลินิก",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "RSI — Machine Intelligence",
+          "url": "https://ce.cit.tum.de/rsi/forschung/maschinenintelligenz"
+        }
+      ],
+      "unverified": [
+        "ชื่อหัวหน้า (Haddadin มาจากผลค้นหา ไม่ใช่หน้านี้)",
+        "สมาชิก",
+        "alumni",
+        "วิธีสมัคร",
+        "หน้า Robot Learning Lab ของ MIRMI เปิดไม่ได้ (404)"
+      ]
+    }
+  ],
+  "funding": [
+    "ตำแหน่ง PhD ที่ TUM เป็นงานจ้างตามประกาศของแต่ละ chair (หน้า TUM Graduate School: ต้องมี supervisor ก่อนและสมัครกับอาจารย์โดยตรง) — ไม่พบตัวเลข TV-L E13/เปอร์เซ็นต์ในหน้าที่อ่านได้ (หน้า portal.mytum.de ถูกปิดแล้วย้ายไป jobs.tum.de)",
+    "หากมีทุนส่วนตัว ให้ระบุในอีเมลแรกถึงอาจารย์ (ตามหน้า TUM GS)"
+  ],
+  "funding_src": [
+    {
+      "title": "TUM Graduate School — requirements",
+      "url": "https://www.gs.tum.de/en/gs/path-to-a-doctorate/application/requirements/"
+    }
+  ],
+  "notes": "ฐาน legged/humanoid ของ TUM: ATARI (Khadiv; optimal control + learning) และ Applied Mechanics (LOLA; planning/gait control). TUM คิดค่าเล่าเรียนผู้เรียนนอก EU/EEA ระดับโทสูง (ดู reqs) ส่วนเอกที่เป็นพนักงานไม่ได้ยืนยันว่ามีค่าเล่าเรียน"
+}

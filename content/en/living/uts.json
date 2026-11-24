@@ -1,0 +1,75 @@
+{
+ "inst": "uts",
+ "city": "Sydney",
+ "currency": "AUD",
+ "monthly": {
+  "rent": {
+   "low": 1603,
+   "high": 2383,
+   "note": "UTS: shared room near the university 370–550/week ×13/3 (the full range on the UTS page is 1,200–3,400/month; USYD 980–3,500/month)"
+  },
+  "food": {
+   "low": 400,
+   "high": 800,
+   "note": "UTS 400–800/month (an old USYD page gives 1,000–2,500)"
+  },
+  "transport": {
+   "low": 130,
+   "high": 800,
+   "note": "UTS/USYD 130–800/month (the upper end is for a very long commute)"
+  },
+  "insurance": {
+   "low": 70,
+   "high": 70,
+   "note": "OSHC single student 12 months 838 dollars ÷ 12 = 70 (Allianz price shown at ANU from 1 Jul 2026; used as a national proxy, actual prices differ by provider) count only if the scholarship does not pay it"
+  },
+  "phone": {
+   "low": 30,
+   "high": 100,
+   "note": "30–100/month"
+  },
+  "other": {
+   "low": 500,
+   "high": 1050,
+   "note": "Utilities+internet 150–400 + lifestyle/entertainment 350–650 per month; UTS textbooks ≥400 not included here"
+  }
+ },
+ "official_total": "UTS totals by the page's ranges 2,260–6,150 Australian dollars/month (I added these myself; the page does not state a total). The (old) USYD page totals 2,560–7,650 (added by me)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "RTP scholarship at UTS: the official UTS page states a living allowance of 40,500 dollars/year and says it is tax-free; not every university uses the same figure, and no government page confirming the tax rule directly was loaded. Salary tax is not estimated (salary_deduction_pct = null)"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "UTS: Cost of living in Sydney",
+   "url": "https://www.uts.edu.au/for-students/international/living-in-sydney/cost-of-living"
+  },
+  {
+   "title": "University of Sydney: Living costs (old page, with the visa figure 24,505)",
+   "url": "https://www.sydney.edu.au/study/fees-and-loans/other-costs/living-costs.html"
+  },
+  {
+   "title": "UTS: Australian Government Research Training Program Stipend (AUD 40,500 tax-free)",
+   "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/australian-government-research-training-program-stipend"
+  },
+  {
+   "title": "ANU: Overseas Student Health Cover - cost (Allianz, from 1 July 2026)",
+   "url": "https://www.anu.edu.au/students/program-administration/fees-payments/overseas-student-health-cover-duration-costs"
+  },
+  {
+   "title": "Home Affairs: Student visa (subclass 500) - 12-month living cost AUD 29,710 (read via a search result summary; the page itself could not be loaded, HTTP 403)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+  }
+ ],
+ "unverified": [
+  "The student visa fee rises from 2,000 to 2,500 dollars from 1 Jul 2026 per a search result summary from Study Australia (the page itself could not be loaded, 404), so it is not put in one_off",
+  "The Home Affairs AUD 29,710 is the 'minimum amount that must be shown to apply for the visa', not an actual spending budget, and was read via a search result summary",
+  "OSHC: unknown whether this university's scholarship pays it",
+  "Rent and other items are the university's estimated ranges (not guaranteed)",
+  "UTS figures are used mainly because the USYD page that could be loaded is an old page (it cites the visa figure 24,505, which is out of date) and USYD's ranges are very wide"
+ ],
+ "checked": "2026-11-24"
+}

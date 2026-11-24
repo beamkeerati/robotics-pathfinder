@@ -1,0 +1,253 @@
+{
+  "inst": "nagoya",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Automotive Engineering Graduate Program (G30, ป.โท ภาษาอังกฤษ) ของ Graduate School of Engineering รับเข้าภาควิชา Mechanical Systems Engineering และ Electrical Engineering; มีเส้นทางปกติของ Graduate School of Engineering แต่หน้าที่อ่านระบุภาษาสอนเฉพาะ G30 (หลักสูตรปกติบางส่วนเป็นภาษาอังกฤษ)",
+      "language": [
+        "IELTS Academic overall 6.0 (retake of one skill ได้) · TOEFL iBT 80 (ระบบเดิมก่อน ม.ค. 2026) หรือ 4.0 (ระบบใหม่) · Duolingo 110 · CEFR C1 (ต้องระบุในทรานสคริปต์)",
+        "ไม่รับ TOEIC และ TOEFL ITP; ผลสอบต้องส่งจากสถาบันสอบถึง Nagoya",
+        "ยกเว้นได้ถ้าเรียนในมหาวิทยาลัยที่ภาษาหลักในการสอนเป็นอังกฤษ โดยยื่นเอกสารรับรองภาษาที่ใช้สอนจากมหาวิทยาลัย"
+      ],
+      "academic": [
+        "จบหรือคาดว่าจะจบหลักสูตร 16 ปีนอกระบบญี่ปุ่น (หรือหลักสูตรตั้งแต่ 3 ปีที่เทียบเท่าและ Minister of Education รับรอง) ภายใน 30 ก.ย. 2027",
+        "ไม่ระบุ GPA ขั้นต่ำบนไฟล์; GRE เป็นทางเลือก; เอกสาร Grade Assessment Standards"
+      ],
+      "special": [
+        "ต้องติดต่ออาจารย์ที่หวังจะเป็น supervisor อย่างน้อย 1 คนก่อนสมัคร ส่ง CV และ research proposal และแนบอีเมลโต้ตอบ (เอกสาร K); ระบุแล็บอันดับ 1 และ 2 ในใบสมัคร",
+        "คัดจากเอกสารและสัมภาษณ์/สอบปากเปล่า (document screening + interview/oral examination)",
+        "ไม่ระบุจำนวนที่รับ (Limited); มีรอบเดียวคือ Jan 2027 ไม่มี rolling",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ (Major Publications เป็นเอกสารทางเลือก)",
+        "ไม่พบ bond หรือข้อผูกมัดหลังเรียน"
+      ],
+      "docs": [
+        "Bachelor's diploma และ transcript (ฉบับจริง/certified copy ทางไปรษณีย์หรือบริการดิจิทัลเช่น Parchment/Digitary ภายใน 22 ม.ค. 2027)",
+        "Research proposal · สรุปงานวิจัยปริญญาตรี (Summary of undergraduate graduation research) · ใบสมัคร · Grade Assessment Standards",
+        "Letter of Reference (ผู้รับรองอัปโหลดเอง; ไฟล์ไม่ระบุจำนวนฉบับ) · อีเมลกับอาจารย์ · เอกสารยืนยันสัญชาติ/สถานะพำนัก",
+        "ผลภาษาอังกฤษ · GRE (ถ้ามี) · ผลงานตีพิมพ์/เอกสารแสดงจุดเด่นอื่น (ทางเลือก)"
+      ],
+      "deadlines": [
+        {
+          "label": "รอบที่ 1 เข้าเรียน ต.ค. 2027 (AY2027) — รอบเดียว",
+          "date": "2027-01-13",
+          "note": "เปิดระบบ 5 ม.ค. 2027 09:00; ปิด 13 ม.ค. 2027 12:00 JST; เอกสารฉบับจริงภายใน 22 ม.ค.; ประกาศผล 12 มี.ค.; ชำระค่าลงทะเบียน 24 มี.ค. 2027"
+        }
+      ],
+      "fees": "ค่าสมัคร 20,000 เยน · ค่าลงทะเบียน (registration fee) 282,000 เยน · ค่าเล่าเรียน 267,900 เยน/ภาคเรียน (535,800 เยน/ปี) · ประกัน Gakkensai 2,430 เยน/2 ปี; ผู้ได้ทุน MEXT (embassy/university) ได้ค่าสมัครคืน ค่าลงทะเบียนและค่าเรียนยกเว้น; นักศึกษา ป.โทไม่ได้รับเงินเดือน",
+      "how": "เลือกอาจารย์และส่ง CV + research proposal → เตรียมเอกสาร → สมัครในระบบ Online Admissions (G30) พร้อมจ่ายค่าสมัครก่อน 13 ม.ค. 2027 → ส่งเอกสารจริง → ประกาศผล → จ่ายค่าลงทะเบียน; ข้อมูลที่อ่านเป็นของ ต.ค. 2027",
+      "src": [
+        {
+          "title": "Nagoya G30 — Automotive Engineering Graduate Program, October 2027 admission requirements (PDF)",
+          "url": "https://admissions.g30.nagoya-u.ac.jp/wp-content/uploads/2026/10/01_AY2027_G30_MAutoE_AdmissionRequirement.pdf"
+        },
+        {
+          "title": "Nagoya G30 graduate programs list and schedule",
+          "url": "https://admissions.g30.nagoya-u.ac.jp/?p=1698"
+        },
+        {
+          "title": "Graduate School of Engineering — prospective students",
+          "url": "https://www.engg.nagoya-u.ac.jp/prospective/?lang=en"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "Graduate School of Engineering ปริญญาเอกของภาควิชา Mechanical Systems Engineering (รับ 14 คนในรอบ เม.ย. 2025), Micro-Nano Mechanical Science and Engineering (8), Aerospace Engineering (8), Electrical Engineering (9), Information and Communication Engineering (8) ฯลฯ; โปรแกรม G30 ปริญญาเอกที่พบเป็นของ Civil/Environmental, Engineering Physics และ Chemistry เท่านั้น ไม่มีสาย robotics",
+      "language": [
+        "การสอบประเมินภาษา (ความสามารถภาษา) เป็นส่วนหนึ่งของการสอบข้อเขียน/ปากเปล่าตามภาควิชา; TOEFL/TOEIC ใช้เฉพาะบางภาควิชา (ไม่รวม Mechanical Systems Engineering ตามรายการในไฟล์); ไม่พบคะแนนขั้นต่ำ",
+        "ไม่พบว่าสอบเป็นภาษาอังกฤษได้ทั้งหมดสำหรับภาควิชาสาย robotics (หน้า Engineering ระบุเพียงว่ามี 'programs that can be completed entirely in English')"
+      ],
+      "academic": [
+        "จบ ป.โท หรือ professional degree (หรือคาดว่าจะจบ) หรือประเมินรายบุคคลว่าเทียบเท่า (อายุ ≥ 24 ปี)"
+      ],
+      "special": [
+        "ตัดสินจากความรู้เฉพาะ ผลสอบข้อเขียน การสอบปากเปล่าเรื่องเนื้อหาและแผนวิจัย และการคัดเอกสาร (Admissions policy)",
+        "ต้องมี Summary of Master's Thesis และ Research plan; ฟอร์มสรุปผลงานวิจัยตามที่ภาควิชากำหนด",
+        "หน้า Research Student ระบุว่าต้องได้รับอนุญาตจากอาจารย์ก่อนสมัคร; ไฟล์ปริญญาเอกไม่ได้ระบุว่าต้องติดต่อก่อน แต่ให้ติดต่อภาควิชา",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ (ในไฟล์มี bibliography of research performance ให้กรอก)"
+      ],
+      "docs": [
+        "ใบสมัครออนไลน์ + ส่งเอกสารทางไปรษณีย์ภายในช่วงรับ",
+        "Master's degree certificate (ฉบับจริง) · transcripts ป.ตรีและ ป.โท · Summary of Master's Thesis · TOEFL/TOEIC (เฉพาะบางภาควิชา) · ซองจดหมายตามแบบ"
+      ],
+      "deadlines": [
+        {
+          "label": "รอบปกติ เข้า เม.ย. 2025 (ไฟล์ภาษาอังกฤษล่าสุดที่พบ; ไม่พบ guideline ปี 2027)",
+          "date": "2024-07-05",
+          "note": "ลงทะเบียนเว็บและชำระค่าสอบ 17 มิ.ย.-5 ก.ค. 2024; ส่งเอกสาร 1-5 ก.ค. 2024; ประกาศผล 6 ก.ย. 2024"
+        }
+      ],
+      "fees": "ค่าสอบ 30,000 เยน (+ ค่าธรรมเนียมชำระเงินไม่เกิน 1,300 เยน; ยกเว้นผู้ที่เรียนต่อ ป.เอกโดยตรงตามเงื่อนไข); ค่าเล่าเรียนต่อปีตามหน้า Nagoya: 535,800 เยน (ไม่ระบุระดับ); ไม่พบค่าแรกเข้าของ ป.เอก; ไม่ได้เป็นพนักงาน",
+      "how": "ติดต่อภาควิชา (Mechanical Systems Engineering: mae_jimu) และอาจารย์ที่เกี่ยวข้อง → ลงทะเบียนเว็บและชำระค่าสอบ → ส่งเอกสารทางไปรษณีย์ → สอบข้อเขียน/ปากเปล่าตามภาควิชา; นักศึกษาต่างชาติที่มีทุน MEXT ใช้ช่องทางตามหน้า Engineering",
+      "src": [
+        {
+          "title": "Guidelines for Admission to Doctoral Program, Graduate School of Engineering, April 2025 entrance (PDF)",
+          "url": "https://www.engg.nagoya-u.ac.jp/prospective/doc/dc/3.pdf"
+        },
+        {
+          "title": "Graduate School of Engineering — prospective students",
+          "url": "https://www.engg.nagoya-u.ac.jp/prospective/?lang=en"
+        },
+        {
+          "title": "Nagoya University — costs",
+          "url": "https://en.nagoya-u.ac.jp/admissions/financial/costs/"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Research student (non-degree, ทุนส่วนตัว) ของ Graduate School of Engineering — ระดับ undergraduate หรือ graduate research student; ภาษาเอกสารอังกฤษหรือญี่ปุ่น",
+      "language": [
+        "ยื่นหลักฐานภาษา: JLPT หรือหนังสือรับรองจากครูภาษาญี่ปุ่น หรือคะแนน TOEFL/IELTS; ไม่ระบุคะแนนขั้นต่ำ"
+      ],
+      "academic": [
+        "Graduate research student: จบหรือคาดว่าจะจบ ป.โท (หรือเทียบเท่า)"
+      ],
+      "special": [
+        "ต้องได้รับอนุญาตจากอาจารย์ที่ปรึกษาก่อนปิดรับสมัคร; อาจารย์เป็นผู้ตัดสินว่าจะสัมภาษณ์ออนไลน์หรือไม่",
+        "Research proposal ~800 คำอังกฤษ (1,500 ตัวอักษรญี่ปุ่น); ผู้ผ่าน STEP 1 ต้องส่งใบรับรองวัณโรค (ตั้งแต่ 2026)",
+        "ไม่ใช่ทุน: เป็นสถานะนักศึกษาวิจัยที่จ่ายเอง"
+      ],
+      "docs": [
+        "Research proposal · application form และ declaration · transcripts ทางการ (ป.โทต้องมีทั้งสองระดับ) · ใบรับรองจบ · จดหมายแนะนำตามแบบ · หลักฐานภาษา"
+      ],
+      "deadlines": [
+        {
+          "label": "รอบเข้า เม.ย. 2027 (นักศึกษาวิจัย)",
+          "date": "2026-09-18",
+          "note": "ยื่น 1-18 ก.ย. 2026 17:00 JST; รอบเข้า ต.ค. ยื่นประมาณกลาง ก.พ. (ตามหน้า Engineering)"
+        }
+      ],
+      "fees": "ค่าสมัคร 9,800 เยน · ค่าแรกเข้า 84,600 เยน · ค่าเรียน 178,200 เยน/ภาค (29,700 เยน/เดือน); จ่ายค่าแรกเข้าและค่าเรียน 6 เดือนตอนลงทะเบียน; ไม่คืนเงิน",
+      "how": "หาอาจารย์จากรายชื่อภาควิชาและขออนุญาต → STEP 1 สมัครผ่านระบบ NU-AAS → STEP 2 ส่งเอกสารเพิ่ม; อีเมลสอบถาม eng-admission@int.engg.nagoya-u.ac.jp",
+      "src": [
+        {
+          "title": "Graduate School of Engineering — Research Student Admissions",
+          "url": "https://int-office.engg.nagoya-u.ac.jp/prospectivestudents/rs/"
+        },
+        {
+          "title": "Graduate School of Engineering — prospective students",
+          "url": "https://www.engg.nagoya-u.ac.jp/prospective/?lang=en"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Japanese Government (MEXT) Scholarship — Embassy Recommendation (Research Students)",
+      "levels": [
+        "ms",
+        "phd",
+        "intern"
+      ],
+      "amount": "143,000 เยน/เดือน (non-degree) · 144,000 เยน/เดือน (ป.โท) · 145,000 เยน/เดือน (ป.เอก) ตามหน้าของ Kyoto Univ. และ Kochi Univ. of Technology (รอบ 2027); หน้า Study in Japan ไม่ระบุตัวเลข",
+      "covers": "ยกเว้นค่าสอบ ค่าแรกเข้า และค่าเล่าเรียน + ตั๋วเครื่องบินไป-กลับ (เงื่อนไขตามที่ MEXT กำหนด)",
+      "eligibility": "สมัครผ่านสถานทูต/กงสุลญี่ปุ่นในประเทศสัญชาติ (สำหรับ Beam คือสถานเอกอัครราชทูตญี่ปุ่นประจำไทย): คัดรอบแรกด้วยเอกสาร สอบข้อเขียน และสัมภาษณ์ แล้วสถานทูตเสนอชื่อต่อ MEXT; รับสมัครราวเม.ย.-พ.ค. ของปีก่อนเข้าเรียน คัดรอบแรกราวพ.ค.-ก.ค. (หน้า Study in Japan); ต้องมีผลการเรียนถึงเกณฑ์ ภาษาอังกฤษ/ญี่ปุ่นพอทำวิจัย และสื่อสารกับอาจารย์ได้ (หน้า Kochi Univ. of Technology)",
+      "special": "Nagoya (MAutoE G30) ระบุว่าผู้ได้ทุน MEXT แบบ embassy หรือ university recommendation ได้รับค่าสมัครคืน ค่าลงทะเบียน (282,000 เยน) และค่าเรียนยกเว้น; ต้องอัปโหลดใบรับรองทุนตอนสมัคร; ผู้ได้ทุนต้องรับเข้าและผ่านการคัดของ Nagoya เอง",
+      "deadline": "",
+      "deadline_note": "ไม่พบวันปิดรับรอบ 2027 ของไทยบนหน้าที่เปิดอ่านได้ (หน้าสถานทูตญี่ปุ่นประจำไทยตอบ HTTP 403); ผลค้นหาระบุว่าสอบข้อเขียนรอบ 2027 ของไทยจัด 27 มิ.ย. 2026 แต่ไม่ได้อ่านหน้าต้นทาง; รอบที่ตรงกับเข้าเรียนเดือน ต.ค. 2029 คือประกาศราวเม.ย. 2029",
+      "url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html"
+    },
+    {
+      "name": "Japanese Government (MEXT) Scholarship — University Recommendation (Graduate School of Informatics, Data Science Education Program)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "ไม่พบข้อมูลบนเว็บ (หน้า Nagoya Informatics ไม่ระบุจำนวนเงิน; อัตรา MEXT ป.โท 144,000 / ป.เอก 145,000 เยน/เดือนตามหน้าของมหาวิทยาลัยอื่น)",
+      "covers": "ไม่พบข้อมูลบนเว็บ",
+      "eligibility": "ทางเลือก 2 สาย: Initial Two-Year Course (ระดับ ป.โท) และ Final Three-Year Course (ระดับ ป.เอก) ของโปรแกรม Data Science Education for Advanced Information Human Resource; หน้าไม่ระบุคุณสมบัติรายละเอียด ภาควิชาที่เข้าร่วม หรือภาษา",
+      "special": "ต้องติดต่ออาจารย์ที่ต้องการก่อนยื่น; เป็นโปรแกรมของ Graduate School of Informatics ไม่ใช่ Engineering; Kyoto Univ. แจ้งว่า University Recommendation (General) สำหรับ ป.โท/เอกไม่มีรับเข้า 2027 — ยังไม่ทราบว่ามีผลต่อโปรแกรมนี้หรือไม่",
+      "deadline": "2026-11-24",
+      "deadline_note": "ปิดรับ 5 pm JST วันที่ 24 พ.ย. 2026 สำหรับเข้า ต.ค. 2027 (ปิดแล้วเมื่อวันนี้); วันสอบ TBA",
+      "url": "https://www.i.nagoya-u.ac.jp/en/gs/entranceexamination/"
+    },
+    {
+      "name": "MEXT Honors Scholarship for Privately-Financed International Students (JASSO)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "48,000 เยน/เดือน (JASSO ระบุว่าอาจเปลี่ยนในแต่ละปีการศึกษา)",
+      "covers": "12 เดือน (เข้าเรียนเม.ย.) หรือ 6 เดือน (เข้าเรียนก.ย./ต.ค.)",
+      "eligibility": "นักศึกษาต่างชาติทุนส่วนตัวที่ผลการเรียนและความประพฤติดี มีปัญหาด้านการเงิน และเข้าเรียนเต็มเวลาแบบรับเข้าก่อนมาญี่ปุ่น (pre-arrival admission); research student/non-degree ไม่นับเป็นเต็มเวลา",
+      "special": "ที่ Nagoya หน้ามหาวิทยาลัยระบุว่าสมัครได้ทั้งนักศึกษา ป.ตรี/บัณฑิต/research student ที่ทุนส่วนตัว (ตัวเลขหน้า 2019: 48,000 เยน ระยะ 1 ปี สมัครปลายเมษายน ต้องผ่านเกณฑ์ GPA); ใช้ร่วมกับทุนที่ขัดกัน เช่น MEXT ไม่ได้",
+      "deadline": "",
+      "deadline_note": "หน้า JASSO ไม่ระบุวันปิดรับ — ต้องสมัครผ่านมหาวิทยาลัย ให้ถามที่สถานศึกษา",
+      "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/yoyaku_tonichimae.html"
+    },
+    {
+      "name": "THERS Make New Standards Program for the Next Generation Researchers (Nagoya Univ., JST SPRING)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "ไม่พบข้อมูลบนเว็บ ในเอกสารที่อ่าน (รอบ AY2027 ขึ้นกับการที่ JST รับโครงการ SPRING; หน้ามหาวิทยาลัยอื่นระบุ 180,000 เยน/เดือน สำหรับนักศึกษาที่มีสิทธิ์)",
+      "covers": "ค่าครองชีพ (research incentive) + กิจกรรมพัฒนาทักษะ; รับประมาณ 70 คนในรอบ AY2027 รอบที่ 1",
+      "eligibility": "รอบ AY2027 รอบที่ 1: เข้า ป.เอก เม.ย. 2027 สัญชาติญี่ปุ่นเท่านั้น (ต่างชาติเฉพาะที่เข้า Category 1 ตาม Appendix 3); ผู้ได้ทุน MEXT หรือทุนจากประเทศบ้านเกิดไม่มีสิทธิ์; JST SPRING โดยรวมจำกัดเงินค่าครองชีพเฉพาะคนญี่ปุ่น/ผู้มีถิ่นฐานตามเงื่อนไข ผู้ถือวีซ่านักเรียนไม่มีสิทธิ์ (หน้า Hiroshima Univ. สำหรับเงินตั้งแต่เม.ย. 2026)",
+      "special": "นักศึกษาต่างชาติที่ถือวีซ่านักเรียนไม่มีสิทธิ์ตามเกณฑ์ที่อ่าน — ไม่ใช่ทางเลือกจริงสำหรับ Beam เว้นแต่กฎเปลี่ยนก่อน 2029",
+      "deadline": "",
+      "deadline_note": "ไม่พบวันปิดรับในเอกสาร (ออกเดือน ก.พ. 2026)",
+      "url": "https://dec.nagoya-u.ac.jp/phd-mns/wp/wp-content/uploads/2026/02/e02.ApplicationGuidelines_2027-1-1.pdf"
+    },
+    {
+      "name": "JSPS Research Fellowships for Young Scientists (DC1 / DC2)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "200,000-230,000 เยน/เดือน + Grant-in-Aid for JSPS Fellows สูงสุด 4.5 ล้านเยน",
+      "covers": "DC1 3 ปี, DC2 2 ปี",
+      "eligibility": "ต้องลงทะเบียนในหลักสูตรเอกในญี่ปุ่น (DC1 = ปี 1, DC2 = ปี 2-3); หน้า JSPS ระบุว่า 'ไม่มีข้อกำหนดสัญชาติสำหรับ DC'",
+      "special": "Nagoya ไม่ได้กล่าวถึง DC ในหน้าที่อ่าน; ต้องสมัครผ่านมหาวิทยาลัยหลังเข้า ป.เอก; ผู้ได้ DC ไม่มีสิทธิ์ THERS (ระบุในเอกสาร THERS)",
+      "deadline": "2026-06-03",
+      "deadline_note": "รอบ FY2027 (ต้นเม.ย.-3 มิ.ย. 2026 17:00 JST จากมหาวิทยาลัยถึง JSPS; กำหนดภายในมหาวิทยาลัยเร็วกว่านี้); รอบที่ตรงกับเข้า ป.เอก ต.ค. 2029 ต้องดูประกาศปี 2029-2030",
+      "url": "https://www.jsps.go.jp/english/e-pd/"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Standard)",
+      "levels": [
+        "postdoc"
+      ],
+      "amount": "362,000 เยน/เดือน + settling-in allowance 200,000 เยน",
+      "covers": "ตั๋วเครื่องบินไป-กลับ ประกันการเดินทางในต่างประเทศ; 12-24 เดือน",
+      "eligibility": "ปริญญาเอกภายใน 6 ปีก่อนวันเริ่มทุน (หรือคาดว่าจะได้ก่อนเริ่ม); สัญชาติของประเทศที่มีความสัมพันธ์ทางการทูตกับญี่ปุ่น; ไม่ใช่พลเมือง/ผู้มีถิ่นฐานถาวรของญี่ปุ่น; ผู้เคยรับทุน Standard หรือ Pathway มาก่อนไม่มีสิทธิ์",
+      "special": "ต้องมี host researcher ที่ Nagoya; หน้าที่อ่านของ Nagoya ไม่ได้กล่าวถึงโครงการนี้",
+      "deadline": "",
+      "deadline_note": "หน้าที่เปิดอ่านไม่ระบุวันปิดรับ (อยู่ในหน้า Application Schedule แยก) — มีช่องทาง Open Call ที่ผู้ร่วมวิจัยญี่ปุ่นยื่นก่อน และช่องทางผ่าน nominating authority ต่างประเทศ",
+      "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/"
+    },
+    {
+      "name": "Private-foundation scholarships recommended by Nagoya University",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "ไม่พบข้อมูลบนเว็บ",
+      "covers": "ไม่พบข้อมูลบนเว็บ",
+      "eligibility": "หน้า Nagoya ระบุว่าองค์กรท้องถิ่น/เอกชนหลายแห่งให้ทุน มักจำกัดเฉพาะนักศึกษาปริญญา (degree students) และสมัครผ่านมหาวิทยาลัย จำนวนจำกัด",
+      "special": "ส่วนใหญ่สมัครได้เมื่อเป็นนักศึกษาแล้วเท่านั้น",
+      "deadline": "",
+      "deadline_note": "ประกาศที่บอร์ดของแต่ละ school; ไม่มีวันที่",
+      "url": "https://en.nagoya-u.ac.jp/academics/scholarship/local/index.html"
+    },
+    {
+      "name": "Royal Thai Government Science and Technology Scholarship (NSTDA / OCSC)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "ไม่พบข้อมูลบนเว็บ (หน้า NSTDA ระบุเพียงว่าครอบคลุมค่าครองชีพ)",
+      "covers": "ค่าเล่าเรียน เบี้ยครองชีพ ประกันสุขภาพ และตั๋วเครื่องบินไป-กลับสำหรับทุนต่างประเทศ; ป.เอก 3-4 ปี, ป.โท-เอก 4-5 ปี, ป.โท 1-2 ปี",
+      "eligibility": "ผู้ถือปริญญาตรีหรือโทตามสายที่ประกาศ (หน้าเว็บขัดแย้งกันในรายละเอียดว่า ป.เอกรับปริญญาตรีหรือโท)",
+      "special": "ต้องกลับมาทำงานในหน่วยงานรัฐ/มหาวิทยาลัย/สถาบันวิจัยไทยที่กำหนด ระยะเวลาขั้นต่ำมักเท่าระยะทุน; ผิดสัญญาต้องชดใช้พร้อมดอกเบี้ย; ไม่ได้ระบุว่าใช้ที่มหาวิทยาลัยใดโดยเฉพาะ",
+      "deadline": "",
+      "deadline_note": "รอบสาธารณะประมาณ: สมัคร ก.ย.-พ.ย. สอบข้อเขียน ธ.ค.-ม.ค. สัมภาษณ์ ก.พ.-มี.ค. ประกาศ เม.ย.-พ.ค. (หน้าระบุว่าเป็นการประมาณ ยืนยันทุกปีโดย OCSC)",
+      "url": "https://stscholar.nstda.or.th/en-scholarships/"
+    }
+  ],
+  "unverified": [
+    "ระดับ postdoc, ug และ job: ไม่ได้อ่านเส้นทางของ Nagoya จึงไม่เขียน",
+    "ภาษาสอนและการสอบของปริญญาเอกสาย Mechanical Systems Engineering; guideline ปี 2027 ของ Graduate School of Engineering (ไฟล์ภาษาอังกฤษที่พบคือ เม.ย. 2025; หน้า Engineering ระบุว่ามีไฟล์ AY2027 แต่เป็น PDF ภาษาญี่ปุ่น)",
+    "ข้อกำหนดภาษาและวันสอบของ ป.โทสาย Mechanical Systems Engineering ปกติ (นอก G30)",
+    "รายละเอียดการยกเว้นค่าเรียนของ Nagoya (หน้า Engineering ลิงก์ไปไฟล์ outline แต่ไม่ได้อ่าน), ทุน Interdisciplinary Frontier Fellowship, Academic Intensive Award และทุนมูลนิธิประมาณ 70 รายการที่ผลค้นหากล่าวถึง (ไม่ได้เปิดหน้าต้นทาง)",
+    "หน้าสถานทูตญี่ปุ่นประจำไทย (MEXT) เปิดไม่ได้ (HTTP 403) — วันรับสมัครและจำนวนที่รับของไทยไม่ได้ยืนยัน; หน้า Study in Japan ไม่ระบุจำนวนเงิน (ตัวเลขมาจากหน้า Kyoto Univ./Kochi Univ. of Technology)",
+    "JST SPRING/THERS และวันที่ JSPS postdoc ของรอบที่ตรงกับปี 2029"
+  ]
+}

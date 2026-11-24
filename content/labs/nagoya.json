@@ -1,0 +1,204 @@
+{
+  "inst": "nagoya",
+  "directory": {
+    "title": "Nagoya University — Department of Mechanical and Aerospace Engineering, laboratories list",
+    "url": "https://www.mae.nagoya-u.ac.jp/en/mae_labo"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "takeuchi",
+      "name": "Data-driven Systems Laboratory",
+      "pi": "Ichiro Takeuchi",
+      "dept": "Department of Mechanical Systems Engineering, Mechanical and Aerospace Engineering, Graduate School of Engineering",
+      "url": "https://www.mae.nagoya-u.ac.jp/en/mae_labo",
+      "fields": [
+        "legged",
+        "humanoid",
+        "control"
+      ],
+      "fit": "medium",
+      "focus": "รายการของภาควิชาระบุคำสำคัญของแล็บนี้ว่า brain-inspired control, optimization, การเดินสองขาที่ประหยัดพลังงาน (energy-efficient biped locomotion) และ humanoid whole-body control; รุ่นหุ่นยนต์และวิธีการละเอียดไม่ได้อยู่ในหน้าที่อ่าน",
+      "members": "Prof. Ichiro Takeuchi · Assoc. Prof. Kouichi Taji · Asst. Prof. Shion Takeno (จากหน้ารายชื่อแล็บ ไม่ใช่รายชื่อสมาชิกทั้งหมด)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "แล็บไม่มีหน้าของตัวเองที่เปิดอ่านได้; หน้ารายชื่อแล็บให้อีเมลอาจารย์เพื่อติดต่อ; โปรแกรม G30 Automotive Engineering (ป.โท ภาษาอังกฤษ) กำหนดให้ติดต่ออาจารย์อย่างน้อย 1 คนก่อนสมัคร และแนบอีเมลโต้ตอบ — ภาควิชา Mechanical Systems Engineering เป็นหนึ่งในภาควิชาที่รับตามโปรแกรมนั้น แต่ไม่ได้ยืนยันว่าแล็บนี้รับนักเรียน G30",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "ไม่พบข้อมูลบนเว็บ"
+      ],
+      "src": [
+        {
+          "title": "Laboratories — Dept. of Mechanical and Aerospace Engineering",
+          "url": "https://www.mae.nagoya-u.ac.jp/en/mae_labo"
+        }
+      ],
+      "unverified": [
+        "เว็บไซต์ของแล็บ",
+        "จำนวนสมาชิกและ alumni",
+        "ผลงานล่าสุดและหุ่นยนต์ที่ใช้",
+        "ว่าแล็บรับนักศึกษา G30/ต่างชาติหรือไม่"
+      ]
+    },
+    {
+      "id": "suzuki",
+      "name": "Mobility System Laboratory",
+      "pi": "Tatsuya Suzuki",
+      "dept": "Department of Mechanical Systems Engineering, Mechanical and Aerospace Engineering, Graduate School of Engineering",
+      "url": "https://www.mae.nagoya-u.ac.jp/en/mae_labo",
+      "fields": [
+        "legged",
+        "control",
+        "driving"
+      ],
+      "fit": "medium",
+      "focus": "คำสำคัญบนหน้ารายชื่อแล็บ: control systems, automated driving, cooperative vehicle control และ decentralized control สำหรับหุ่นยนต์หลายขา (multi-legged); ไม่ใช่งาน locomotion RL ตามที่หน้าระบุ",
+      "members": "Prof. Tatsuya Suzuki · Assoc. Prof. Hiroyuki Okuda · Asst. Prof. Kohei Honda (จากหน้ารายชื่อแล็บ ไม่ใช่รายชื่อสมาชิกทั้งหมด)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "เหมือน Data-driven Systems: ไม่มีเว็บแล็บที่เปิดอ่านได้; ติดต่ออาจารย์ทางอีเมลที่หน้ารายชื่อแล็บก่อนสมัครตามที่โปรแกรม G30 กำหนด",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "ไม่พบข้อมูลบนเว็บ"
+      ],
+      "src": [
+        {
+          "title": "Laboratories — Dept. of Mechanical and Aerospace Engineering",
+          "url": "https://www.mae.nagoya-u.ac.jp/en/mae_labo"
+        }
+      ],
+      "unverified": [
+        "เว็บไซต์ของแล็บ",
+        "จำนวนสมาชิกและ alumni",
+        "ผลงานล่าสุด",
+        "ว่าแล็บรับนักศึกษา G30/ต่างชาติหรือไม่"
+      ]
+    },
+    {
+      "id": "hasegawa",
+      "name": "Intelligent Robotics and Biomechatronics Laboratory",
+      "pi": "Yasuhisa Hasegawa",
+      "dept": "Department of Micro-Nano Mechanical Science and Engineering, Graduate School of Engineering",
+      "url": "https://www.mein.nagoya-u.ac.jp/en/index.html",
+      "fields": [
+        "control",
+        "hri",
+        "manipulation",
+        "medical"
+      ],
+      "fit": "medium",
+      "focus": "หุ่นยนต์อัจฉริยะเพื่อเสริมความสามารถของมนุษย์: Human Support (นิ้วหุ่นยนต์เสริม, ไม้เท้านำทางอัจฉริยะ, exoskeleton ช่วยวิ่ง, HSR), Biological Devices, Medical Robot (ผู้ช่วยผ่าตัดอัตโนมัติ) และ Motion Control — มี 'Multi Locomotion Robot' เป็นโครงการเดียวเกี่ยวกับ locomotion แต่หน้าไม่ให้รายละเอียดรูปแบบหุ่นยนต์",
+      "members": "คณาจารย์ 3 · staff 2 · researcher 2 · PhD 5 · MS 20 · ป.ตรี 8 · visiting 3 · รวม 43 คน (นับจากหน้า Members เมื่อ 2026-11-24)",
+      "members_n": 43,
+      "intl": "เว็บเป็นภาษาอังกฤษ; มี visiting researcher 3 คนและ researcher ต่างชาติ (เช่น Jacinto Colan เป็น Assistant Professor); ภาษาที่ใช้ในแล็บไม่ระบุ",
+      "alumni": "ประมาณ 146 คนจากรุ่นปี 2014-2026; หน้าระบุปลายทางรวมถึง Toyota Motor, Honda Motor, Panasonic และมหาวิทยาลัย/สถาบัน เช่น The University of Tokyo, RIKEN, Carnegie Mellon University แต่ไม่ได้แยกจำนวนต่อปลายทาง",
+      "join": "หน้าที่อ่านไม่มีข้อมูลการรับนักศึกษา/อีเมล; หน้ารายชื่อแล็บของภาควิชามีอีเมลติดต่ออาจารย์; ต้องติดต่ออาจารย์ก่อนสมัคร (ข้อกำหนดโปรแกรม G30 และ research student)",
+      "levels": [
+        "intern",
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "Multi Locomotion Robot (project on the lab's Research page)",
+        "Autonomous surgical assistant robot (project on the lab's Research page)",
+        "Running-assistance exoskeleton (project on the lab's Research page)"
+      ],
+      "src": [
+        {
+          "title": "Lab home",
+          "url": "https://www.mein.nagoya-u.ac.jp/en/index.html"
+        },
+        {
+          "title": "Members and alumni",
+          "url": "https://www.mein.nagoya-u.ac.jp/en/members.html"
+        },
+        {
+          "title": "Research",
+          "url": "https://www.mein.nagoya-u.ac.jp/en/research.html"
+        },
+        {
+          "title": "Laboratories — Dept. of Mechanical and Aerospace Engineering",
+          "url": "https://www.mae.nagoya-u.ac.jp/en/mae_labo"
+        }
+      ],
+      "unverified": [
+        "ผลงานตีพิมพ์ล่าสุด (หน้า Research ไม่มีรายการ)",
+        "ขั้นตอนรับนักศึกษาต่างชาติของแล็บเอง"
+      ]
+    },
+    {
+      "id": "aoyama",
+      "name": "Cyber Robotics Laboratory (Assistive Robotics)",
+      "pi": "Tadayoshi Aoyama",
+      "dept": "Department of Mechanical Systems Engineering, Graduate School of Engineering",
+      "url": "https://cyr.mae.nagoya-u.ac.jp/en/index.html",
+      "fields": [
+        "manipulation",
+        "hri",
+        "medical"
+      ],
+      "fit": "low",
+      "focus": "พัฒนาเทคโนโลยีที่ 'จัดการเวลา พื้นที่ สเกล และทักษะ' ด้วยหุ่นยนต์ สื่ออัจฉริยะ และ AI ประยุกต์กับสุขภาพ ชีววิทยา และกีฬา; หน้ารายชื่อภาควิชาระบุ robotics, human-machine systems, haptics, AI-assisted sports coaching และ remote micro-manipulation; ตั้งแล็บ 1 ต.ค. 2024",
+      "members": "ศาสตราจารย์ 1 · Asst. Prof. 1 · staff 2 · PhD 3 · MS 13 · ป.ตรี 6 · รวม 26 คน (นับจากหน้า Member เมื่อ 2026-11-24)",
+      "members_n": 26,
+      "intl": "เว็บเป็นภาษาอังกฤษ; มีนักศึกษาในโปรแกรม G30 และ JUACEP อยู่ในรายชื่อ",
+      "alumni": "6 คน (รุ่น 2025: 5 · รุ่น 2024: 1) หน้าไม่ระบุปลายทาง",
+      "join": "หน้าที่อ่านไม่มีหน้ารับสมัครนักศึกษา; ใช้อีเมลอาจารย์ที่หน้ารายชื่อแล็บของภาควิชา",
+      "levels": [
+        "intern",
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "ไม่พบข้อมูลบนเว็บ"
+      ],
+      "src": [
+        {
+          "title": "Lab home",
+          "url": "https://cyr.mae.nagoya-u.ac.jp/en/index.html"
+        },
+        {
+          "title": "Members and alumni",
+          "url": "https://cyr.mae.nagoya-u.ac.jp/en/member.html"
+        },
+        {
+          "title": "Laboratories — Dept. of Mechanical and Aerospace Engineering",
+          "url": "https://www.mae.nagoya-u.ac.jp/en/mae_labo"
+        }
+      ],
+      "unverified": [
+        "ผลงานตีพิมพ์ล่าสุดที่อ่านจากหน้า Research/Publications",
+        "ปลายทางของ alumni"
+      ]
+    }
+  ],
+  "funding": [
+    "MEXT Embassy Recommendation: 144,000 เยน/เดือน (ป.โท) และ 145,000 เยน/เดือน (ป.เอก) + ยกเว้นค่าเรียน (หน้า Kyoto Univ. / Kochi Univ. of Technology; MAutoE ของ Nagoya ยกเลิกค่าสมัครและค่าลงทะเบียนให้ผู้ได้ทุน)",
+    "Nagoya Univ. Graduate School of Informatics เปิด MEXT University Recommendation (Data Science Education) สำหรับเข้า ต.ค. 2027 ปิดรับ 2026-11-24 17:00 JST",
+    "JASSO Honors Scholarship 48,000 เยน/เดือน (หน้า Nagoya ระบุตัวเลขปี 2019; หน้า JASSO ปัจจุบัน 48,000)",
+    "ทุน THERS (JST SPRING ของ Nagoya) รอบ AY2027 รับเฉพาะสัญชาติญี่ปุ่น (ต่างชาติเฉพาะกลุ่ม Category 1)"
+  ],
+  "funding_src": [
+    {
+      "title": "Nagoya Univ. — Japanese Government (Monbukagakusho) Scholarships / JASSO",
+      "url": "https://en.nagoya-u.ac.jp/academics/scholarship/local/index.html"
+    },
+    {
+      "title": "Nagoya Graduate School of Informatics — entrance examination (MEXT track)",
+      "url": "https://www.i.nagoya-u.ac.jp/en/gs/entranceexamination/"
+    },
+    {
+      "title": "THERS MNS Program application guidelines 2027",
+      "url": "https://dec.nagoya-u.ac.jp/phd-mns/wp/wp-content/uploads/2026/02/e02.ApplicationGuidelines_2027-1-1.pdf"
+    }
+  ],
+  "notes": "ไม่พบแล็บที่ legged locomotion/RL เป็นสายหลักชัดเจนที่ Nagoya Univ. — ที่ใกล้ที่สุดคือสองแล็บในภาควิชา Mechanical Systems Engineering ที่มีคำสำคัญ biped/humanoid และ multi-legged ตามหน้ารายชื่อภาควิชา (ยังไม่ได้ยืนยันกับเว็บแล็บ); ป.โทภาษาอังกฤษที่ตรงสายคือ G30 Automotive Engineering (ภาควิชา Mechanical Systems Engineering และ Electrical Engineering) และผู้สมัครต้องติดต่ออาจารย์ก่อน"
+}

@@ -1,0 +1,51 @@
+{
+  "inst": "oxford",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "Oxford graduate research level, whole university (all departments), 2024-25 entry",
+      "value": "Applications 13,229 · offers 3,248 · admitted 1,812",
+      "year": "2024-25",
+      "official": true,
+      "note": "The web page could not be opened directly (HTTP 403); this figure was read from a summary in search results and the full page was not opened, so it should be re-checked; it is not specific to Engineering Science",
+      "src": {
+        "title": "Graduate admissions statistics 2024-25 (University of Oxford)",
+        "url": "https://assets-oxweb.admin.ox.ac.uk/2026-06/Graduate admissions statistics 2024-25.pdf"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "Oxford all graduate levels including taught, whole university, 2024-25 entry",
+      "value": "Total applications 42,065 · total admitted 6,428 (taught: applications 28,836)",
+      "year": "2024-25",
+      "official": true,
+      "note": "The web page could not be opened directly (HTTP 403); this figure was read from a summary in search results and the full page was not opened, so it should be re-checked",
+      "src": {
+        "title": "Graduate admissions statistics 2024-25 (University of Oxford)",
+        "url": "https://assets-oxweb.admin.ox.ac.uk/2026-06/Graduate admissions statistics 2024-25.pdf"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "Number of new Clarendon scholarships per year (no separate scholarship application; everyone who applies to a course is considered)",
+      "value": "More than 230 new scholarships in 2025/26 (another page says over 200 per year); number of applicants not stated",
+      "year": "2025-26",
+      "official": true,
+      "note": "The web page could not be opened directly (HTTP 403); this figure was read from a summary in search results and the full page was not opened, so it should be re-checked",
+      "src": {
+        "title": "Clarendon Scholarships - about (University of Oxford)",
+        "url": "https://www.ox.ac.uk/clarendon/about/purpose"
+      }
+    }
+  ],
+  "signals": [
+    "Oxford states that because of the large number of qualified applicants, those who do not receive a Clarendon scholarship will not be contacted",
+    "Clarendon has no separate scholarship application and is based on the course application"
+  ],
+  "read": "With 200+ Clarendon scholarships per year against tens of thousands of graduate applicants, it is assessed as extremely competitive for international applicants; you need outstanding work/recommendation letters",
+  "unverified": [
+    "Figures specific to the DPhil Engineering Science / AIMS CDT (the statistics file and Oxford pages return 403 and could not be opened)",
+    "Number of applicants per Clarendon scholarship"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "inst": "dgist",
+  "checked": "2026-11-24",
+  "city": "Daegu",
+  "currency": "KRW",
+  "monthly": {
+    "rent": {
+      "low": null,
+      "high": 700000,
+      "note": "No DGIST dormitory fee table found on the pages opened (the page only says dorm fees are not covered by the scholarship and must be paid yourself); high = upper end of the Study in Korea range"
+    },
+    "food": {
+      "low": 200000,
+      "high": 300000,
+      "note": "Study in Korea: food 200,000-300,000 won/month"
+    },
+    "transport": {
+      "low": 50000,
+      "high": 100000,
+      "note": "Study in Korea: transport 50,000-100,000 won/month"
+    },
+    "insurance": {
+      "low": null,
+      "high": null,
+      "note": "Study in Korea includes health insurance and phone costs in the 'other' category without separate figures; GKS/KAIST scholarships cover national health insurance (see tax note)"
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": "Included in the 'other' category as shown by Study in Korea"
+    },
+    "other": {
+      "low": 100000,
+      "high": 200000,
+      "note": "Study in Korea: other expenses 100,000-200,000 won, including phone and health insurance"
+    }
+  },
+  "official_total": "Study in Korea (NIIED) estimates living costs for international students at about 750,000-1,000,000 won per month (the sub-categories add up to about 850,000-1,300,000 won, a difference the website does not explain)",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "No official page found stating whether scholarship money (GKS/university scholarships) is taxed. For paid employment: NHIS states the 2026 health insurance rate = 7.19% of wages, split equally (employee about 3.595%), and long-term care insurance of 0.9448% of the same base (expressed as a share of the health premium); no official net-salary worked example found, and no total percentage (pension/employment insurance/income tax) is stated."
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "Study in Korea (NIIED) - Living expenses",
+      "url": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do"
+    },
+    {
+      "title": "NHIS - Contribution Rate",
+      "url": "https://www.nhis.or.kr/english/wbheaa02500m01.do"
+    },
+    {
+      "title": "DGIST International Admission - Dormitory",
+      "url": "https://dgist.ac.kr/iuadm/sub04_03.do"
+    }
+  ],
+  "unverified": [
+    "No official worked example of the 4 deductions (tax/social insurance) for calculating net salary",
+    "No official visa fees / deposits / airfare found",
+    "The per-category figures are national averages, not specific to the city",
+    "DGIST dorm fees are at dorm.dgist.ac.kr (could not be opened successfully)"
+  ]
+}

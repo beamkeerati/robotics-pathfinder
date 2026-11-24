@@ -1,0 +1,34 @@
+{
+ "inst": "waseda",
+ "checked": "2026-11-24",
+ "city": "Tokyo",
+ "currency": "JPY",
+ "monthly": {
+  "rent": {"low": 35000, "high": 57000, "note": "low = ค่าเช่าหอ Tokyo International Exchange Center (TIEC) Hall A ห้องเดี่ยว ¥35,000 (หน้า Waseda ไม่ระบุปี; Hall B ¥52,000); high = ค่าเฉลี่ยที่พักของนักศึกษาต่างชาติในโตเกียว ¥57,000 (JASSO 2023)"},
+  "food": {"low": null, "high": null, "note": "ไม่พบตัวเลขในหน้าที่อ่านได้ (กราฟรายหมวดของ JASSO เป็นรูปภาพ)"},
+  "transport": {"low": null, "high": null, "note": "ไม่พบตัวเลขในหน้าที่อ่านได้"},
+  "insurance": {"low": null, "high": null, "note": "ไม่พบตัวเลขในหน้าที่อ่านได้"},
+  "phone": {"low": null, "high": null, "note": "ไม่พบตัวเลขในหน้าที่อ่านได้ (หน้าหอ TIEC ระบุว่าค่าโทรศัพท์คิดตามการใช้จริง; LAN รวมในค่าเช่า)"},
+  "other": {"low": null, "high": null, "note": "ไม่พบตัวเลขในหน้าที่อ่านได้"}
+ },
+ "official_total": "JASSO (2023 Lifestyle Survey of Privately-Financed International Students) ค่าใช้จ่ายรวมเฉลี่ยทั้งประเทศ ¥105,000 ต่อเดือน (ไม่รวมค่าเล่าเรียนและค่าวิจัย); ที่พักเฉลี่ยทั้งประเทศ ¥41,000 และในโตเกียว ¥57,000",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "ไม่พบข้อมูลบนเว็บ: หน้าทางการที่อ่านได้ไม่ระบุเรื่องภาษีของทุน/เงินเดือนนักศึกษาปริญญาเอก; หน้า MEXT/JASSO ที่อ่านไม่ได้พูดถึงหักภาษี"
+ },
+ "one_off": [],
+ "src": [
+  {"title": "Study in Japan: cost of living (JASSO 2023 survey)", "url": "https://studyinjapan.go.jp/en/life/cost-of-living/"},
+  {"title": "Waseda Dormitory Desk (TIEC fees)", "url": "https://www.waseda.jp/inst/rlc/?p=786"}
+ ],
+ "unverified": [
+  "รายหมวดอาหาร/เดินทาง/ประกัน/โทรศัพท์/อื่น ๆ ของโตเกียวหรือของ Waseda: ไม่พบเป็นข้อความ (ตัวเลขรวม ¥105,000 เป็นค่าเฉลี่ยทั้งประเทศ ไม่ใช่โตเกียว)",
+  "ค่าเช่าอพาร์ตเมนต์รอบ Waseda และค่าเช่าหอ WISH: พบเฉพาะในผลค้นหา ไม่ได้เปิดหน้าอ่าน จึงไม่ใส่",
+  "ค่าธรรมเนียมแรกเข้าหอ (หน้าระบุว่าค่าเช่าเดือนแรกคิดเป็นค่าแรกเข้า ไม่คืน) ไม่มีตัวเลขของหอนอก TIEC",
+  "ปีของตัวเลขค่าเช่าหอ TIEC (หน้าไม่ระบุปี)",
+  "ค่าหักภาษีของเงินเดือน/ทุน",
+  "Graduate School of IPS อยู่ที่วิทยาเขต Kitakyushu: ตัวเลขนี้เป็นของโตเกียว ไม่ได้ค้นหาค่าครองชีพของ Kitakyushu"
+ ]
+}

@@ -1,0 +1,268 @@
+{
+  "inst": "kyoto",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Graduate School of Informatics (Systems Science, Intelligence Science and Technology, Social Informatics, etc.; an English-taught International Program exists in Intelligence Science and Technology, Social Informatics and Communications and Computer Engineering) and Graduate School of Engineering (Mechanical Engineering and Science, Aeronautics and Astronautics, etc.; the detailed documents for the mechanical group exist only in Japanese). The details below follow Informatics for the April 2027 round.",
+      "language": [
+        "Every Informatics course (including Systems Science) requires TOEFL or TOEIC (IELTS is not accepted at master's level in this round) in place of the written English exam; no minimum score is stated, but the score is converted into exam points (Systems Science 60 points)",
+        "Only scores taken within 2 years before the application deadline are valid (TOEFL iBT including Home Edition; TOEFL ITP/Essentials and IP tests are not accepted)",
+        "Not submitting a score by the deadline = 0 points for English; scores cannot be submitted on exam day",
+        "The Systems Science written exam covers mathematics and specialized subjects (Control Engineering, Probability and Statistics, etc.); no Japanese-language requirement was found in the English guidelines"
+      ],
+      "academic": [
+        "Bachelor's degree, or expected to graduate before enrolment (eligibility is verified after results are announced)",
+        "Applicants who graduated from a university outside Japan should have their educational background verified by Kyoto's Admissions Assistance Office (AAO) first",
+        "No minimum GPA or GRE requirement found in the guidelines read"
+      ],
+      "special": [
+        "The Informatics guidelines advise contacting faculty in the group of interest before applying to check fit, but a supervisor's consent letter is not required",
+        "Written exam (Mathematics + specialized subjects) and oral exam in Kyoto (1-2 Aug 2026 for the April 2027 round)",
+        "The official page does not require published papers",
+        "Graduate School of Engineering: the forms Statement of Prospective Supervisor and Statement of Preferred Research Course are required; exam details are in Japanese-only documents (contents not read)"
+      ],
+      "docs": [
+        "Application form, original transcript, English proficiency evidence (TOEFL/TOEIC), copy of passport/Residence Card, proof of application-fee payment",
+        "Informatics: applicants outside Japan pay the application fee online by credit card (another person's card is allowed) and submit documents by post or in person"
+      ],
+      "deadlines": [
+        {"label": "Informatics master's, April 2027 intake (fee payment / document submission)", "date": "2026-06-19", "note": "Period 5-19 Jun 2026 · exam 1-2 Aug 2026 · results 17 Aug 2026"},
+        {"label": "Graduate School of Engineering master's, April 2027 intake (documents arrive at the school)", "date": "2026-06-10", "note": "Online registration and payment 27 May-9 Jun 2026 (17:00); the page mixes in the year 2025 in one place, so check against the guidelines"}
+      ],
+      "fees": "Application fee 30,000 yen (Informatics, + 671 yen payment fee); admission fee 282,000 yen; tuition 535,800 yen/year (the FAQ page does not state the fiscal year); MEXT scholarship holders get the application fee refunded after enrolment",
+      "how": "Have your background verified at the AAO (graduates from outside Japan) → contact the professor/group of interest → apply online and pay the application fee in June → take the written and oral exams in August in Kyoto. MEXT scholarship holders must also pass the entrance exam.",
+      "src": [
+        {"title": "Informatics: Guidelines for Admission to the Master's Program (April 2027)", "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/master-2027-4-en.pdf"},
+        {"title": "Graduate School of Engineering: Guidelines for Applicants to 2027 Master's Program", "url": "https://www.t.kyoto-u.ac.jp/en/admissions/graduate/exam1/01master2027_e"},
+        {"title": "Kyoto University FAQ: application, admission and tuition fees", "url": "https://www.kyoto-u.ac.jp/en/education-campus/faq/2-2"}
+      ]
+    },
+    "phd": {
+      "programmes": "Graduate School of Informatics: Systems Science (groups SS-1 Mechanical Systems Control · SS-3 Integrated Dynamical Systems (optimal control) · SS-6 Learning Machines (Robotics, humanoid motor learning) · SS-7 Reinforcement Learning, etc.; 7 places in Systems Science for April 2027), Intelligence Science and Technology and Social Informatics (can be taken in English in the International Program); Graduate School of Engineering, Dept. of Mechanical Engineering and Science / Aeronautics and Astronautics (exam in August for October or April entry)",
+      "language": [
+        "Systems Science (PhD): the guidelines state 'There are no English requirements for the Doctoral Program'",
+        "Intelligence Science and Technology and Social Informatics: submit TOEFL, TOEIC or IELTS Academic (within 2 years) in place of the English exam; the score is converted to 50 points; people currently in or graduated from a master's program of Kyoto's Graduate School of Informatics are exempt",
+        "Communications and Computer Engineering: TOEFL or TOEIC only",
+        "Exams/presentations can be answered in Japanese or English (Systems Science, IST); no other Japanese requirement found in the English guidelines"
+      ],
+      "academic": [
+        "Master's degree or equivalent (completed by March 2027 for the April 2027 round); individual screening is available if you have no master's degree (age 24 or older, or at least 2 years of research after the bachelor's with academic output), which must be applied for in advance (last time by 18 May 2026)",
+        "No minimum GPA or GRE found"
+      ],
+      "special": [
+        "The guidelines advise contacting faculty in the desired group before applying to check that the topic fits; you can choose only 1 application group",
+        "Submit a Statement of Research Progress (up to about 10 A4 pages; a master's thesis may substitute) and a Research Plan of 2 A4 pages",
+        "Systems Science: written exam on 2 specialized questions (100 points each) and an oral exam worth 200 points (15-minute presentation of research progress and plan); decided by these two scores and the quota of each group",
+        "IST: short essay 100 points + oral exam 200 points (+ English 50)",
+        "A Special Selection for international students exists and requires a sealed letter of recommendation from the last institution attended",
+        "The official page does not require published papers (working-professional applicants may submit up to 3 publications)",
+        "Applicants who graduated outside Japan should have their background verified by the AAO first; exams are held in Kyoto (no remote exam found)"
+      ],
+      "docs": [
+        "Application form/photo, original transcript, Statement of Research Progress, Research Plan (2 A4 pages)",
+        "Copy of passport, English proficiency evidence (if the course requires it), proof of application-fee payment, letter of recommendation (Special Selection for international students)",
+        "At enrolment you must show proof of student visa status (Residence Certificate)"
+      ],
+      "deadlines": [
+        {"label": "Informatics PhD, April 2027 intake (fee payment / document submission)", "date": "2026-06-19", "note": "Period 5-19 Jun 2026 · exam 1-2 Aug 2026 · individual eligibility screening by 18 May 2026; the schedule of the October round (exam in Feb) was not read"},
+        {"label": "Engineering PhD (exam in August for Oct/Apr entry) and second round (Feb for Apr entry)", "date": "", "note": "The exam-schedule page gives months only; no PhD application dates were found on the pages that could be read"}
+      ],
+      "fees": "Application fee 30,000 yen (+ 671 yen fee); admission fee 282,000 yen; tuition 535,800 yen/year (Kyoto's FAQ page does not state the year); the pages read do not say PhD students are salaried, so income comes from scholarships (MEXT, DoGS SPRING, JSPS DC, etc.)",
+      "how": "Have your background verified at the AAO → contact the professor you want (e.g. Morimoto Lab, group SS-6) → prepare the Research Plan and Statement of Research Progress → apply online/submit documents in June → take the written and oral exams in August; if you want a MEXT scholarship, you must go through the Japanese embassy and obtain a Letter of Provisional Acceptance from the professor first.",
+      "src": [
+        {"title": "Informatics: Guidelines for Admission to the Doctoral Program (April 2027)", "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/doctor-2027-4-en.pdf"},
+        {"title": "Informatics: Admission (application guidelines)", "url": "https://www.i.kyoto-u.ac.jp/en/admission/application"},
+        {"title": "Graduate School of Engineering: Examination Types and Schedules", "url": "https://www.t.kyoto-u.ac.jp/en/admissions/graduate/overview"},
+        {"title": "Kyoto University FAQ: application, admission and tuition fees", "url": "https://www.kyoto-u.ac.jp/en/education-campus/faq/2-2"}
+      ]
+    },
+    "intern": {
+      "programmes": "Research student (a non-degree research student) under a professor who accepts you; short-term international student (up to 3 months); special programmes such as Amgen Scholars (undergraduates only) and KU-STAR (only students from India/Australia)",
+      "language": [
+        "The Engineering research-student page states no language requirement; Informatics does not state one in the guidelines read",
+        "Amgen Scholars: TOEFL iBT 72 or IELTS 5.5 (non-native speakers)"
+      ],
+      "academic": [
+        "Short-term international student: must be an undergraduate or master's student at a university outside Japan",
+        "Research student: must hold a degree (or have completed 16 years of schooling) and hold College Student status in Japan",
+        "Amgen Scholars: undergraduates in Asia who have completed year 1; master's and PhD students are not eligible"
+      ],
+      "special": [
+        "You must find a professor who agrees to host you first (Kyoto has an Activity Database for Education and Research)",
+        "Research students who graduated from a university outside Japan must first pass a preliminary check with the Admissions Assistance Office; the Engineering page says places are limited so it is competitive",
+        "Informatics: you need provisional approval from a professor/associate professor before submitting documents; applications are accepted at any time",
+        "The HRI lab (Kanda) does not accept research students who only want to prepare for the entrance exam",
+        "Short-term students cannot take courses for credit and housing is not guaranteed"
+      ],
+      "docs": [
+        "Application form, proof of education, transcript, recommendation letter/approval from the home institution (if the lab requires it)",
+        "Informatics research students use the Application Form for Research Student from the 2027-2028 guidelines"
+      ],
+      "deadlines": [
+        {"label": "Amgen Scholars Kyoto 2027 (undergraduates only)", "date": "2027-02-01", "note": "Opens 1 Nov 2026; programme 4 Jun-5 Aug 2027; results in late March 2027"},
+        {"label": "KU-STAR India 2026 (latest round; for Indian students only)", "date": "2026-01-27", "note": "No daily allowance; not a programme for Thai students"}
+      ],
+      "fees": "Short-term international student: tuition 29,700 yen/month (waived under inter-university agreements or special programmes); living costs about 70,000 yen/month and short-stay apartment rent 80,000-100,000 yen/month; research student: admission fee 84,600 yen + 29,700 yen/month (FAQ page); you must buy your own travel/health insurance",
+      "how": "Find a professor who will host you through the Activity Database → ask the department office whether it accepts short-term students → obtain the professor's consent → submit documents (some require an approval letter from your home institution). The university says few short-term programmes are open to international students.",
+      "src": [
+        {"title": "Kyoto University: Short-term international students", "url": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/non-degree-programs/short-term-international-students"},
+        {"title": "Graduate School of Engineering: Research students and special research students", "url": "https://www.t.kyoto-u.ac.jp/en/admissions/international/exam4"},
+        {"title": "Informatics: Admission Guidelines for International Research Students 2027-2028", "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/en/admission/application/ap_form_res_student_en.pdf"},
+        {"title": "Kyoto University Amgen Scholars Program", "url": "https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars/"},
+        {"title": "KU-STAR Program (India 2026)", "url": "https://www.kugd.k.kyoto-u.ac.jp/en/ku-star-program/"},
+        {"title": "HRI Lab: Join Us", "url": "https://www.robot.soc.i.kyoto-u.ac.jp/en/join-us/"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "Postdoc positions in individual labs (opened occasionally depending on funding) and the JSPS Postdoctoral Fellowships for Research in Japan with Kyoto as host",
+      "language": ["No language requirement found on the pages read"],
+      "academic": [
+        "JSPS Standard Program: PhD obtained within 6 years before the start date (or expected before the start), citizen of a country with diplomatic relations with Japan; Japanese nationals and permanent residents are not eligible"
+      ],
+      "special": [
+        "The HRI lab (Kanda) says postdoc positions open occasionally depending on funding; contact the lab through its Access page",
+        "A JSPS fellowship needs a host researcher at Kyoto to apply (open call) or an application through an overseas nominating authority"
+      ],
+      "docs": ["No document list found on the pages that could be read (see the JSPS application guidelines)"],
+      "deadlines": [],
+      "fees": "JSPS Standard fellowship: 362,000 yen/month + 200,000 yen settling-in + airfare + travel insurance (see the scholarship list); no salary found on the web for lab postdoc positions",
+      "how": "Contact a professor at Kyoto to be your host and have the host submit the JSPS application in the Open Call round; or apply to a postdoc position the lab announces.",
+      "src": [
+        {"title": "HRI Lab: Join Us", "url": "https://www.robot.soc.i.kyoto-u.ac.jp/en/join-us/"},
+        {"title": "JSPS: Postdoctoral Fellowships for Research in Japan (Standard Program)", "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/index.html"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "MEXT Japanese Government Scholarship: Embassy Recommendation (Research Students)",
+      "levels": ["ms", "phd"],
+      "amount": "Master's 144,000 yen/month · PhD 145,000 yen/month · non-degree 143,000 yen/month · +3,000 yen/month if the research is in Kyoto City (2,000 yen in Uji/Inuyama)",
+      "covers": "Exempts exam, admission and tuition fees; one round-trip air ticket; until completion of the programme within the standard period (non-degree up to 2 years including 6 months of Japanese training)",
+      "eligibility": "Graduated or about to graduate from a bachelor's degree or higher, aged 34 or younger as of 1 April of the arrival year; selected by the Japanese embassy in the applicant's country, then reviewed by MEXT",
+      "special": "You need a Letter of Provisional Acceptance from a professor at Kyoto (requested through the AAO) and must also pass the programme's entrance exam; Kyoto says most MEXT students come through the embassy; requests for the Letter this year were accepted until 2026-09-01 (JST); the HRI lab of Kanda accepts only embassy-recommended MEXT students; the Thai embassy's own requirements were not read",
+      "deadline": "2026-09-01",
+      "deadline_note": "Last day to request a Letter of Provisional Acceptance in the 2026 round (for entry in 2027); typical schedule: apply at the embassy in April · first screening May-Aug · results Jan-Mar; the deadline of the Embassy of Japan in Thailand was not found",
+      "url": "https://www.kyoto-u.ac.jp/en/education-campus/procedures/scholarships/mext"
+    },
+    {
+      "name": "MEXT Scholarship: University Recommendation (General Program / Special Selection)",
+      "levels": ["ms", "phd"],
+      "amount": "Same as the MEXT scholarship above (144,000 / 145,000 yen/month)",
+      "covers": "Same as MEXT (tuition, exam/admission fees, air ticket)",
+      "eligibility": "General Program: Kyoto says it is expected to be discontinued from the 2027 academic year and will not recruit for entrants in 2027; Special Selection: apply to a special programme approved by MEXT and be nominated by the university (programmes change every year)",
+      "special": "It was not checked whether any robotics programme is in the Special Selection list; do not plan on it for 2029 until Kyoto announces",
+      "deadline": "",
+      "deadline_note": "No General Program round for 2027; each Special Selection programme sets its own dates",
+      "url": "https://www.kyoto-u.ac.jp/en/education-campus/procedures/scholarships/mext"
+    },
+    {
+      "name": "JASSO Honors Scholarship for Privately-Financed International Students (Monbukagakusho Honors Scholarship)",
+      "levels": ["ms", "phd"],
+      "amount": "48,000 yen/month (as of April 2026)",
+      "covers": "Monthly stipend only (duration not stated on the page read)",
+      "eligibility": "Privately financed international students admitted to a university in Japan; must hold 'student' status",
+      "special": "Apply through Kyoto only (no direct applications to JASSO or the university); MEXT holders are not the target group; the stipend must be returned if visa status changes",
+      "deadline": "",
+      "deadline_note": "Kyoto's page gives no date; follow the instructions of your graduate school/faculty on KULASIS",
+      "url": "https://www.kyoto-u.ac.jp/en/current/how-to/financial-aid/scholarships-for-international-students"
+    },
+    {
+      "name": "University-nominated private foundation scholarships (about 90 programmes)",
+      "levels": ["ms", "phd"],
+      "amount": "30,000-180,000 yen/month depending on the foundation",
+      "covers": "Depends on each programme",
+      "eligibility": "Varies by foundation: some limit the field, some require Japanese, and many cannot be combined with MEXT",
+      "special": "Each programme takes 1-2 people nominated by the faculty/graduate school; the school's deadline is more than 1 month earlier than the foundation's; privately financed students take priority over MEXT students; some scholarships with direct application are announced on KULASIS",
+      "deadline": "",
+      "deadline_note": "Set by each graduate school/faculty",
+      "url": "https://www.kyoto-u.ac.jp/en/current/how-to/financial-aid/scholarships-for-international-students"
+    },
+    {
+      "name": "DoGS SPRING Program (Kyoto University Division of Graduate Studies; JST SPRING)",
+      "levels": ["phd"],
+      "amount": "Not found on the web (the announcement of 26 Jan 2026 says details from AY2027 onward are undecided and will be posted on the DoGS website)",
+      "covers": "The announcement says the 'Research Incentive Grant' for international students will continue",
+      "eligibility": "PhD students of Kyoto (the AY2026 round still includes international students); conditions for later years not yet announced",
+      "special": "The programme is under review (JST is reviewing SPRING and Kyoto is reviewing its support framework as a candidate 'University for International Research Excellence'); you apply after entering Kyoto or through the Early-offer category; no Kyoto programme named SPRING GX was found",
+      "deadline": "",
+      "deadline_note": "No dates found for the 2027+ rounds; the announcement says the schedule for the AY2026 Autumn selection will be posted on the DoGS website",
+      "url": "https://www.kugd.k.kyoto-u.ac.jp/wp-content/uploads/2026/01/announce20260126en.pdf"
+    },
+    {
+      "name": "JSPS Research Fellowships for Young Scientists: DC1 / DC2",
+      "levels": ["phd"],
+      "amount": "200,000-230,000 yen/month",
+      "covers": "DC1 3 years · DC2 2 years (tuition not included)",
+      "eligibility": "No nationality restriction; you must be enrolled in a PhD programme in Japan: DC1 = year 1, DC2 = years 2-3 as of 1 April of the start year; you must find your own advisor/host",
+      "special": "MEXT or foreign-government scholarship holders who get a DC must give up the earlier scholarship (per a JSPS page of another institution that was read); apply through your home university, which has an earlier internal deadline",
+      "deadline": "2026-06-03",
+      "deadline_note": "FY2027 round: universities submit to JSPS by 3 Jun 2026 17:00 (round closed); a PhD entrant of 2029 would fall in the FY2030 round, about Apr-Jun 2029",
+      "url": "https://www.jsps.go.jp/english/e-pd/index.html"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Standard Program)",
+      "levels": ["postdoc"],
+      "amount": "362,000 yen/month (for PhD holders)",
+      "covers": "12-24 months; settling-in allowance 200,000 yen; round-trip airfare; travel insurance (those already in Japan do not get the ticket/settling-in)",
+      "eligibility": "PhD obtained within 6 years before the start date; citizen of a country with diplomatic relations with Japan; not a Japanese national/permanent resident; must not have held a Standard fellowship before",
+      "special": "A host researcher at Kyoto must submit the application (Open Call), or you apply through a nominating authority in your country; each host can submit at most 3 applications; the JSPS page says nothing specific about Thailand",
+      "deadline": "",
+      "deadline_note": "No date found on the page read (there is an Application Schedule (Open Call) page that was not opened)",
+      "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/index.html"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Short-term PA: ASEAN and Africa)",
+      "levels": ["intern", "postdoc"],
+      "amount": "362,000 yen/month (PhD holders) or 200,000 yen/month (without a PhD) + research support of up to 70,000 yen/month (requested by the host)",
+      "covers": "1-12 months; round-trip airfare; settling-in 200,000 yen (for stays of 3 months or more); travel insurance",
+      "eligibility": "Citizen or permanent resident of an ASEAN member country (including Thailand); PhD obtained outside Japan within 6 years, or currently enrolled in a PhD programme and expected to finish within 2 years of starting research in Japan; awarded only once per person",
+      "special": "Apply only through an overseas nominating authority (no open call); the host must be a researcher at an institution designated by MEXT and eligible for KAKENHI (e.g. a professor at Kyoto); which body is Thailand's nominating authority was not checked",
+      "deadline": "",
+      "deadline_note": "Set by each country's nominating authority; no date found on the JSPS page",
+      "url": "https://www.jsps.go.jp/english/e-fellow/e-asean-africa-s/index.html"
+    },
+    {
+      "name": "Kyoto University Amgen Scholars Program",
+      "levels": ["intern"],
+      "amount": "180,000 yen (paid in 2 installments of 90,000 yen)",
+      "covers": "Economy-class flight to Osaka; accommodation in Kyoto; commuting allowance to Katsura/Uji; participants buy their own health insurance",
+      "eligibility": "Undergraduates at Asian universities who have completed year 1; master's and PhD students are not eligible; TOEFL iBT 72 or IELTS 5.5; fields listed are biology, chemistry, statistics, chemical/biomolecular engineering - no robotics found",
+      "special": "About 10 participants; the Asia Symposium is mandatory; interest in a PhD expected; no other allowance stated",
+      "deadline": "2027-02-01",
+      "deadline_note": "2027 round: opens 1 Nov 2026, closes 1 Feb 2027 15:00 JST; programme 4 Jun-5 Aug 2027; someone who is now a master's student is therefore not eligible",
+      "url": "https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars/"
+    },
+    {
+      "name": "Kyoto University tuition exemption and admission fee exemption/deferment",
+      "levels": ["ms", "phd"],
+      "amount": "Full or half exemption (the page gives no proportion or income criteria)",
+      "covers": "Tuition (master's/PhD students) and admission fee (exemption for graduate level only; deferment at all levels)",
+      "eligibility": "Graduate students with good academic records who have financial difficulty or who suffer the stated events; international students are treated as their own financial supporters",
+      "special": "Late applications are not accepted; those disciplined within 6 months are not eligible; new students must file a pre-application for the admission fee",
+      "deadline": "2026-10-02",
+      "deadline_note": "Second semester of academic year 2026-27: data submission via EOAS 11 Sep-2 Oct 2026, then documents 5-9 Oct 2026 (the page lists the dates under the second-semester heading, so confirm with the Student Affairs Division)",
+      "url": "https://www.kyoto-u.ac.jp/en/current/how-to/tuition/tuition-exemption"
+    },
+    {
+      "name": "ADB-Japan Scholarship Program (ADB-JSP) at Kyoto University",
+      "levels": ["ms"],
+      "amount": "Not found on the web (the page with the award rates was not read)",
+      "covers": "Not found on the web",
+      "eligibility": "Kyoto has only these programmes: Global Environmental Studies (International Environmental Management), Agriculture (Special Course), Engineering (International Course in Management of Civil Infrastructure / Urban and Regional Development), Economics and i-MBA - no robotics programme, so it cannot be used for Beam's field",
+      "special": "Usable only for the master's programmes ADB designates",
+      "deadline": "",
+      "deadline_note": "No deadline found on the page read",
+      "url": "https://www.adb.org/work-with-us/careers/japan-scholarship-program/institutions"
+    }
+  ],
+  "unverified": [
+    "Deadlines and conditions of the MEXT embassy recommendation at the Embassy of Japan in Thailand (the embassy pages could not be opened, HTTP 403)",
+    "Thai-side funders (e.g. OCSC, other Thai government scholarships) usable for studying at Kyoto: no page confirming this was found",
+    "No SPRING GX scholarship of Kyoto was found, and no UTRIP-style research internship for international master's students at Kyoto was found (KU-STAR is limited to India/Australia, Amgen to undergraduates)",
+    "Exam details for the Graduate School of Engineering master's/PhD (Japanese documents), PhD application dates, and the October round of Informatics",
+    "Fees for a specific year (the FAQ page gives no year; the fee table of the Admissions Guide 2026-27 was unreadable), and the Engineering research-student page states a cost of about 1.5 million yen/year that does not match 29,700 yen/month, so it was not used",
+    "Bachelor's level (Kyoto iUP, Special Selection) and the job / research engineer route were not checked",
+    "Duration and detailed conditions of the JASSO Honors Scholarship"
+  ]
+}

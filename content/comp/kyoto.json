@@ -1,0 +1,65 @@
+{
+  "inst": "kyoto",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "จำนวนที่นั่ง ป.เอก Systems Science Course (Informatics) รอบเข้า April 2027 (สอบ ส.ค. 2026) รวมนักศึกษาต่างชาติและ working professionals",
+      "value": "รับ 7 คน (ทั้ง Informatics ป.เอก รวม 57 คน) · ไม่เผยแพร่จำนวนผู้สมัครในไกด์",
+      "year": "2027",
+      "official": true,
+      "note": "เป็นโควตา ไม่ใช่อัตราการรับ; ตัวเลขรวมที่นั่งเล็กน้อยของนักศึกษาต่างชาติและ working professionals",
+      "src": {"title": "Informatics: Guidelines for Admission to the Doctoral Program (April 2027)", "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/doctor-2027-4-en.pdf"}
+    },
+    {
+      "level": "phd",
+      "what": "จำนวนนักศึกษาที่เข้าเรียน ป.เอก Systems Science Course ของ Informatics (ทั้งหมด / ที่เป็นนักศึกษาต่างชาติ)",
+      "value": "ปี 2023: เข้าเรียน 14 คน (ต่างชาติ 5) · ปี 2022: 6 คน (ต่างชาติ 3) · ปี 2021: 5 คน (ต่างชาติ 0)",
+      "year": "2021-2023",
+      "official": true,
+      "note": "หน้า statistics ของคณะแสดงจำนวนผู้เข้าเรียน ไม่ใช่ผู้สมัคร จึงคำนวณอัตราการรับไม่ได้; ตัวเลขนักศึกษาต่างชาติเป็นส่วนย่อยของยอดรวม",
+      "src": {"title": "Graduate School of Informatics: admission data", "url": "https://www.i.kyoto-u.ac.jp/admission/data/"}
+    },
+    {
+      "level": "ms",
+      "what": "จำนวนที่นั่ง ป.โท Systems Science Course (Informatics) รอบเข้า April 2027",
+      "value": "รับ 28 คน (ไม่เผยแพร่จำนวนผู้สมัคร)",
+      "year": "2027",
+      "official": true,
+      "note": "โควตาของรอบ April 2027 ตามไกด์; ไม่ใช่อัตราการรับ",
+      "src": {"title": "Informatics: Guidelines for Admission to the Master's Program (April 2027)", "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/master-2027-4-en.pdf"}
+    },
+    {
+      "level": "ms",
+      "what": "จำนวนนักศึกษาที่เข้าเรียน ป.โท Systems Science Course ของ Informatics (ทั้งหมด / ต่างชาติ)",
+      "value": "ปี 2023: 33 คน (ต่างชาติ 13) · ปี 2022: 29 คน (ต่างชาติ 7) · ปี 2021: 38 คน (ต่างชาติ 14)",
+      "year": "2021-2023",
+      "official": true,
+      "note": "เป็นจำนวนผู้เข้าเรียน ไม่ใช่ผู้สมัคร",
+      "src": {"title": "Graduate School of Informatics: admission data", "url": "https://www.i.kyoto-u.ac.jp/admission/data/"}
+    },
+    {
+      "level": "intern",
+      "what": "Kyoto University Amgen Scholars Program 2027 (เฉพาะนักศึกษา ป.ตรีในเอเชีย)",
+      "value": "รับประมาณ 10 คน (ไม่เผยแพร่จำนวนผู้สมัคร)",
+      "year": "2027",
+      "official": true,
+      "note": "ป.โท/ป.เอกไม่มีสิทธิ์ จึงเทียบกับ Beam ไม่ได้ตรง ๆ",
+      "src": {"title": "Kyoto University Amgen Scholars Program", "url": "https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars/"}
+    }
+  ],
+  "signals": [
+    "หน้า research student ของ Graduate School of Engineering ระบุว่าการรับเข้า 'competitive due to limited space' และผู้ที่จบนอกญี่ปุ่นต้องตรวจเบื้องต้นกับ Admissions Assistance Office ก่อน",
+    "แล็บ HRI (Kanda) รับ MEXT เฉพาะแบบ embassy recommendation และไม่ตอบคำขอ MEXT แบบ university recommendation; ไม่รับ research student ที่มาเตรียมสอบเข้าอย่างเดียว",
+    "Morimoto Lab (Learning Machines) เปิดให้เยี่ยมชมแล็บได้ทุกเมื่อ และรับ OA/RA เป็นครั้งคราว; มีสมาชิก PhD 4 คน, MS 6 คน ณ ที่อ่านจากหน้า People",
+    "Kyoto ระบุว่า MEXT แบบ university recommendation (General Program) จะไม่รับสำหรับผู้เข้าเรียนปี 2027 ทำให้เส้นทางทุน MEXT หลักคือสถานทูต",
+    "Informatics ป.เอก Systems Science ตัดสินจากข้อสอบเขียน 200 คะแนน + ปากเปล่า 200 คะแนน ภายใต้โควตาของแต่ละกลุ่มวิจัย (ไม่มีเกณฑ์ภาษาอังกฤษ)"
+  ],
+  "read": "การประเมินของผู้เขียน: PhD ที่ Kyoto ไม่มีตัวเลขอัตราการรับให้เทียบ แต่ที่นั่ง Systems Science เพียง 7 ที่/ปีและผู้เข้าเรียนจริง 5-14 คน/ปีบ่งชี้ว่าแต่ละกลุ่มรับน้อย ต้องมีอาจารย์ (เช่น Morimoto) ตกลงรับและต้องมีทุน (MEXT สถานทูต, SPRING, JSPS DC) จึงน่าจะต้องเริ่มติดต่อก่อนสมัครอย่างน้อย 1 ปี; การฝึกงานช่วงเรียน ป.โทที่ Kyoto ทำได้ทางเดียวคือผ่าน short-term student/research student ที่อาจารย์รับเอง เพราะโปรแกรมที่เปิดให้ ป.โทไทยแทบไม่มี",
+  "unverified": [
+    "จำนวนผู้สมัครและอัตราการรับของ ป.โท/ป.เอก ทุกหลักสูตรของ Informatics และ Engineering (กลุ่ม Mechanical/Aeronautics)",
+    "จำนวนผู้ได้รับ MEXT embassy recommendation ที่เลือก Kyoto และจำนวนผู้สมัครจากประเทศไทย",
+    "อัตราการรับของ JSPS DC1/DC2 และจำนวนทุน DoGS SPRING",
+    "จำนวนที่แล็บแต่ละแห่ง (Morimoto, Senda/Aoi, Hosoda) รับต่อปีและจำนวนอีเมลที่ได้รับ"
+  ]
+}

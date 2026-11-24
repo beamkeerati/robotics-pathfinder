@@ -1,0 +1,138 @@
+{
+  "inst": "seoultech",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "General Graduate School (Master's / Doctoral / Combined): Dept. of Mechanical Design and Robot Engineering, Mechanical Engineering, Automotive Engineering, Electrical and Information Engineering, Electronic Engineering, Computer Science and Engineering, Smart ICT Convergence Engineering, Applied Artificial Intelligence (TOPIK 3), Data Science (TOPIK 3), MSDE (English track). หลักสูตรปกติสอนเกาหลีเป็นหลัก; MSDE เป็นหลักสูตรอังกฤษ",
+      "language": [
+        "ภาษาเกาหลีทั่วไป: TOPIK 3 ขึ้นไป หรือจบภาษาเกาหลีระดับ 4 ที่ SeoulTech / มหาวิทยาลัยที่ผ่าน IEQAS, Sejong Institute ระดับกลาง, KIIP ฯลฯ",
+        "หน้าทางการระบุว่า ป.โทส่วนใหญ่ 'generally exempt' จากคะแนนภาษา แต่บางภาควิชาต้อง TOPIK 3: Data Science, Industrial Design, Visual Design, Ceramic Arts, Business Admin, TESOL, Optometry, AI Business, Applied AI, AI and Public Policy ฯลฯ; Creative Writing / Digital Culture Policy ต้อง TOPIK 6",
+        "ภาควิชา Mechanical Design and Robot Engineering ไม่อยู่ในรายการที่ต้องใช้ TOPIK ในไกด์ Fall 2026",
+        "MSDE (English track): TOEFL iBT 80 หรือ IELTS 6.0 ขึ้นไป; ยกเว้นผู้มาจากประเทศที่ภาษาอังกฤษเป็นทางการ (ไกด์ระดับปริญญาตรีระบุคะแนนนี้ใช้กับ MSDE)",
+        "ผลสอบ TOPIK รอบ Fall 2026 รับถึงครั้งที่ 104 (PBT) และครั้งที่ 12 (IBT)"
+      ],
+      "academic": [
+        "ต้องจบปริญญาตรีหรือคาดว่าจะจบ; ผู้จบจากต่างประเทศต้องมี Apostille หรือรับรองกงสุล",
+        "ผู้สมัครและบิดามารดาต้องเป็นชาวต่างชาติ (ไม่ถือสัญชาติเกาหลี)",
+        "ไกด์ไม่ระบุ GPA ขั้นต่ำ; ถ้า GPA ไม่ใช่สเกล 4.0/4.3/4.5/5.0/10.0/100 ต้องส่งรายงานแปลง GPA (เช่น WES, Scholaro)",
+        "ไม่รับผู้ที่กำลังเรียนหรือลาพักที่ SeoulTech"
+      ],
+      "special": [
+        "ต้องส่ง Personal Statement and Study Plan; ผู้ผ่านการคัดเอกสารจึงได้สัมภาษณ์ (ออนไลน์ Zoom หรือที่มหาวิทยาลัย); ขาดสัมภาษณ์ = ตัดสิทธิ์ ไม่มีสัมภาษณ์ซ้ำ",
+        "ไกด์ไม่ได้บังคับให้ติดต่ออาจารย์ก่อนสมัคร แต่หากอาจารย์ที่ปรึกษาของ SeoulTech เป็นผู้ค้ำประกันการเงิน สำนักงานต่างประเทศจะติดต่ออาจารย์เอง; หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์",
+        "ต้องมี Bank Balance Certificate ≥ KRW 20,000,000 เมื่อผ่าน (หรือหนังสือรับรองทุนที่ครอบทั้งค่าเรียนและค่าครองชีพ)",
+        "ทุน SeoulTech–Seoul RISE มีข้อผูกพัน: ต้องเข้าร่วมงานวิจัยร่วมอุตสาหกรรม, ได้ TOPIK 4 ขึ้นไป, และตั้งใจทำงาน/พำนักระยะยาวในเกาหลี"
+      ],
+      "docs": [
+        "ใบสมัครออนไลน์ global.seoultech.ac.kr + ต้นฉบับใบสมัคร, Checklist (Form 1), Academic Records Consent (Form 2)",
+        "Personal Statement and Study Plan, ใบปริญญาตรีและ transcript ต้นฉบับ พร้อม Apostille หรือ consular confirmation (ออกไม่เกิน 6 เดือนก่อนปิดรับ)",
+        "ผลภาษา (TOPIK/TOEFL/IELTS ตามภาควิชา), สำเนาพาสปอร์ตผู้สมัครและบิดามารดา, เอกสารสัญชาติและความสัมพันธ์ครอบครัว (แปลรับรอง)",
+        "ส่งเอกสารต้นฉบับทางไปรษณีย์หรือด้วยตนเองที่ Office of International Affairs"
+      ],
+      "deadlines": [
+        {"label": "รอบ Fall 2026 (ปริญญาโท/เอก) — รับสมัครออนไลน์", "date": "2026-05-15", "note": "20 เม.ย. – 15 พ.ค. 2026 17:00; ประกาศผล 26 มิ.ย. 2026; ลงทะเบียนต้น ก.ค."},
+        {"label": "รอบ Spring 2027", "date": "", "note": "หน้าเว็บระบุรอบ 1 ประมาณเดือนตุลาคม และรอบ 2 เดือนธันวาคม ยังไม่พบวันที่แน่นอน"}
+      ],
+      "fees": "ค่าสมัคร KRW 120,000 (สมัครสาขาที่สองเพิ่ม KRW 50,000 — กฎนี้อยู่ในหมวดปริญญาตรี). ค่าเทอมต่อภาคเรียน Master's/Combined สาขา Engineering/Natural Science KRW 3,674,000; Doctoral KRW 4,138,000 (ตามไกด์ Fall 2026)",
+      "how": "สมัครออนไลน์ที่ global.seoultech.ac.kr พร้อมจ่ายค่าสมัคร ส่งเอกสารฉบับจริงทางไปรษณีย์ ผ่านการคัดเอกสารแล้วสัมภาษณ์ รอผลทางอีเมล แล้วจ่ายค่าเทอม ยื่น bank statement ขอ Certificate of Admission และวีซ่า",
+      "src": [
+        {"title": "SeoulTech Graduate Admission (global.seoultech.ac.kr)", "url": "https://global.seoultech.ac.kr/apply/graduate"},
+        {"title": "SeoulTech Fall Semester 2026 Admission Guidelines for International Students (PDF)", "url": "https://global.seoultech.ac.kr/storage/irt2/ckfinder/files/EBB35718E5664CCCA435391B09F75F16.pdf"}
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral / Combined ในภาควิชาเดียวกับ ป.โท (Mechanical Design and Robot Engineering, Mechanical Engineering, Electrical and Information Engineering, Computer Science and Engineering, Smart ICT, Applied AI ฯลฯ)",
+      "language": [
+        "กฎเดียวกับ ป.โท: ส่วนใหญ่ไม่บังคับคะแนนภาษา; ภาควิชาที่ระบุต้อง TOPIK 3 (เช่น Applied AI, Data Science); MSDE ต้อง TOEFL iBT 80 / IELTS 6.0",
+        "ภาษาที่ใช้เรียน/วิจัยขึ้นกับห้องแล็บ (ไกด์ไม่ระบุ)"
+      ],
+      "academic": [
+        "ต้องมีปริญญาโทหรือคาดว่าจะจบ (ส่งใบปริญญาโท + transcript โทและตรี)",
+        "บิดามารดาและผู้สมัครไม่ถือสัญชาติเกาหลี",
+        "ไกด์ไม่ระบุ GPA ขั้นต่ำ"
+      ],
+      "special": [
+        "ต้องส่ง Personal Statement and Study Plan และสัมภาษณ์; หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์",
+        "ไม่บังคับให้อาจารย์ตอบรับก่อนสมัครในไกด์ แต่ผู้ค้ำประกันการเงินอาจเป็นอาจารย์ที่ปรึกษา (จำกัด 1 นักศึกษาต่ออาจารย์ตามกฎเกาหลี)",
+        "ทุนรายสาขา RISE มีข้อผูกพันงาน/พำนักในเกาหลี (ดูรายการทุน)",
+        "Bank balance ≥ KRW 20,000,000 หรือหนังสือรับรองทุน เมื่อผ่าน"
+      ],
+      "docs": [
+        "ใบสมัครออนไลน์ + Personal Statement and Study Plan",
+        "ใบปริญญาโท (คาดว่าจะจบ) และ transcript โทและตรี พร้อม Apostille/consular confirmation",
+        "ผลภาษาตามภาควิชา, พาสปอร์ตผู้สมัครและบิดามารดา, เอกสารสัญชาติ",
+        "Bank balance certificate หรือ Form 5 เมื่อผ่าน"
+      ],
+      "deadlines": [
+        {"label": "รอบ Fall 2026 — รับสมัครออนไลน์ (รอบล่าสุดที่เผยแพร่)", "date": "2026-05-15", "note": "ไม่พบรอบ Fall 2029 หรือ Spring 2029"}
+      ],
+      "fees": "ค่าสมัคร KRW 120,000. ค่าเทอมต่อภาคเรียน Doctoral Engineering/Natural Science KRW 4,138,000. ไกด์ไม่ระบุเงินเดือนนักศึกษาเอก",
+      "how": "สมัครทางเดียวกับ ป.โท (global.seoultech.ac.kr) พร้อม study plan; สำหรับ Beam รอบ Fall ประมาณเดือนเมษายน–พฤษภาคม 2029 ตามแพตเทิร์นปัจจุบัน",
+      "src": [
+        {"title": "SeoulTech Graduate Admission (global.seoultech.ac.kr)", "url": "https://global.seoultech.ac.kr/apply/graduate"},
+        {"title": "SeoulTech Fall Semester 2026 Admission Guidelines for International Students (PDF)", "url": "https://global.seoultech.ac.kr/storage/irt2/ckfinder/files/EBB35718E5664CCCA435391B09F75F16.pdf"}
+      ]
+    },
+    "ug": {
+      "programmes": "College of Engineering — School of Mechanical System Engineering (Intelligent Robotics Engineering), Mechanical Engineering, Electrical and Information Engineering, Computer Science and Engineering ฯลฯ; สอนเกาหลีเป็นหลัก. Global School of Liberal Studies (ใหม่ปี 2026) รับผ่าน Engineering Track; ตั้งแต่ปี 2027 การรับนักศึกษาต่างชาติป.ตรีส่วนใหญ่ผ่าน Global School",
+      "language": [
+        "TOPIK 3 ขึ้นไป หรือจบภาษาเกาหลีระดับ 4 ที่ SeoulTech / มหาวิทยาลัย IEQAS หรือเทียบเท่าตามรายการในไกด์",
+        "หลักสูตรอังกฤษ (MSDE ต้องใช้ TOEFL iBT 80 / IELTS 6.0; Business Admin English Track / Global IT Convergence ใช้ TOEFL iBT 71 / IELTS 5.5)"
+      ],
+      "academic": ["จบมัธยมปลายหรือคาดว่าจะจบ", "ผู้สมัครและบิดามารดาเป็นชาวต่างชาติ", "GED / home schooling / online ไม่รับ"],
+      "special": ["ประเมินจากเอกสารและสัมภาษณ์", "ภาควิชาศิลปะต้องส่ง portfolio"],
+      "docs": ["ใบสมัคร, ใบจบ ม.ปลายและ transcript พร้อม Apostille, ผลภาษา, เอกสารสัญชาติ/ครอบครัว, bank balance KRW 20,000,000 (เมื่อผ่าน)"],
+      "deadlines": [
+        {"label": "รอบที่ 1 Fall 2026 (ปริญญาตรี)", "date": "2026-04-17", "note": "23 มี.ค. – 17 เม.ย. 2026; รอบที่ 2 วันที่ 8–16 มิ.ย. 2026"}
+      ],
+      "fees": "ค่าสมัคร KRW 120,000. ค่าเทอมต่อภาค College of Engineering KRW 3,047,230",
+      "how": "สมัครที่ global.seoultech.ac.kr ส่งเอกสารฉบับจริง ผ่านคัดเอกสาร/สัมภาษณ์",
+      "src": [
+        {"title": "SeoulTech Fall Semester 2026 Admission Guidelines for International Students (PDF)", "url": "https://global.seoultech.ac.kr/storage/irt2/ckfinder/files/EBB35718E5664CCCA435391B09F75F16.pdf"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "SeoulTech International Student Scholarship (A) — ทุนนักศึกษาต่างชาติ ป.โท/เอก",
+      "levels": ["ms", "phd"],
+      "amount": "เทอมแรก 50–100% ของค่าเทอมตามผลการเรียนและภาษา (อัตราเปลี่ยนตามเทอม); เทอมต่อไป ลด 75% ตามค่าเฉลี่ยของภาค",
+      "covers": "ค่าเทอมบางส่วน; ระยะ ป.โท 4 เทอม + 1 เทอมเสริม; ป.เอก 4 เทอม + 2 เทอมเสริม; Combined 7 + 2",
+      "eligibility": "นักศึกษาต่างชาติที่เข้าใหม่ทุกคน (เทอมแรก); เทอมถัดไปต้องได้ ≥6 หน่วยกิตในเทอมก่อน, GPA ≥3.5, ไม่มีเกรดต่ำกว่า C0",
+      "special": "ได้ทุนเดียวเท่านั้น (ลำดับ RISE → Alliance → International Student); เทอมที่เกินกำหนดไม่ได้ทุน",
+      "deadline": "2026-05-15",
+      "deadline_note": "ได้รับการพิจารณาอัตโนมัติเมื่อสมัครรอบ Fall 2026",
+      "url": "https://global.seoultech.ac.kr/storage/irt2/ckfinder/files/EBB35718E5664CCCA435391B09F75F16.pdf"
+    },
+    {
+      "name": "SeoulTech Alliance Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "ค่าเทอมเต็ม + ค่าหอพักในมหาวิทยาลัยปีแรก (เทอมแรก); เทอมต่อไป ค่าเทอมเต็ม",
+      "covers": "ระยะ ป.โท 4 เทอม + 1; ป.เอก 5 เทอม + 1; Combined 7 + 2",
+      "eligibility": "จบปริญญาตรีขึ้นไปจากมหาวิทยาลัยพันธมิตรของ SeoulTech: ในไทยคือ Mahidol, Chulalongkorn, Chiang Mai, Thammasat (KMUTT ไม่อยู่ในรายการ); เทอมต่อไปต้อง ≥6 หน่วยกิต GPA ≥3.5 ไม่มีต่ำกว่า C0",
+      "special": "รายชื่อพันธมิตรอาจเปลี่ยน; ได้ทุนเดียว; Beam จบ KMUTT จึงไม่เข้าเกณฑ์ตามรายการที่อ่าน",
+      "deadline": "2026-05-15",
+      "deadline_note": "พิจารณาตอนสมัครรอบ Fall 2026",
+      "url": "https://global.seoultech.ac.kr/storage/irt2/ckfinder/files/EBB35718E5664CCCA435391B09F75F16.pdf"
+    },
+    {
+      "name": "SEOULTECH–Seoul RISE Program Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "ค่าเทอมเต็มในระยะเรียนปกติ + ทุนเข้าร่วมโปรแกรม RISE เพิ่ม (จำนวนเงินไม่ระบุ)",
+      "covers": "ค่าเทอมเต็ม; จำนวนผู้รับขึ้นกับงบประมาณรายปี",
+      "eligibility": "นักศึกษา ป.โท/เอก สายวิทย์-วิศวะ ที่เข้าร่วม RISE ได้ และตั้งใจทำงานและพำนักระยะยาวในเกาหลี; ภาควิชาสัมภาษณ์เสนอชื่อ แล้ว RISE Program Office คัดเลือกขั้นสุดท้าย",
+      "special": "ข้อผูกพัน: ร่วมงานวิจัยอุตสาหกรรม-วิชาการตั้งแต่เทอมแรก, ได้ TOPIK 4 ขึ้นไป, ทำงานและพำนักในเกาหลี",
+      "deadline": "",
+      "deadline_note": "ไม่ระบุวันที่; คัดเลือกหลังสัมภาษณ์ของภาควิชา",
+      "url": "https://global.seoultech.ac.kr/storage/irt2/ckfinder/files/EBB35718E5664CCCA435391B09F75F16.pdf"
+    }
+  ],
+  "unverified": [
+    "ไกด์รอบ Spring 2027 (ภาคต้น) และ Fall 2027 ที่เป็นวันที่แน่นอน — หน้าเว็บบอกเพียงเดือน (ตุลาคม/ธันวาคม และเมษายน/มิถุนายน) ไม่พบ PDF ปี 2027",
+    "ไม่ชัดเจนในข้อความ PDF ว่าคอลัมน์รอบรับสมัครของบัณฑิตวิทยาลัย (20 เม.ย.–15 พ.ค. 2026) เป็นของ ป.โท/เอกทั้งหมดหรือไม่ และเส้นตายส่งเอกสารฉบับจริงของ ป.โท/เอก",
+    "ค่าสมัครระดับ ป.โท/เอก KRW 120,000 อ่านจากตารางค่าสมัคร (Graduate Single Application)",
+    "ไม่พบข้อกำหนดของภาควิชา Mechanical Design and Robot Engineering เรื่องการติดต่ออาจารย์ก่อน/ผลงาน/ภาษา; ไม่พบเงินเดือนห้องปฏิบัติการหรือ BK21 ของ SeoulTech; หน้า /apply/scholar ยังไม่ได้โหลด",
+    "SeoulTech เป็นมหาวิทยาลัย GKS-G ที่กำหนดหรือไม่ ไม่ได้ตรวจ",
+    "ไม่พบเส้นทาง intern / postdoc / job ของ SeoulTech ในหน้าที่อ่าน"
+  ]
+}

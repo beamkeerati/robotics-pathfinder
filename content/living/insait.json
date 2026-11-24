@@ -1,0 +1,69 @@
+{
+ "inst": "insait",
+ "checked": "2026-11-24",
+ "city": "Sofia",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": null,
+   "high": null,
+   "note": "หอพัก Sofia University ประมาณ 50–70 BGN ต่อเดือน (หน้า Sofia University) — เป็นเงินเลฟ ไม่ได้แปลงเป็น EUR และ INSAIT ไม่ใช่นักศึกษา SU โดยตรง ไม่ใส่ตัวเลข"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  }
+ },
+ "official_total": "",
+ "official": false,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "INSAIT: 'full PhD fellowships at EUR 39,684 gross per year' (หน้า PhD) แต่หน้า FAQ เขียนว่า '36,000 EUR / year gross' — สองหน้าขัดกัน; ทั้งคู่เป็นตัวเลข gross และไม่มีหน้าไหนบอกยอด net, ภาษี หรือประกันสังคม"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "INSAIT - PhD at INSAIT",
+   "url": "https://insait.ai/phd/"
+  },
+  {
+   "title": "INSAIT - PhD Program FAQ",
+   "url": "https://insait.ai/phd-program-frequently-asked-questions/"
+  },
+  {
+   "title": "Sofia University - Being a student in Sofia",
+   "url": "https://uni-sofia.bg/index.php/eng/admission/international_students/being_a_student_in_sofia"
+  },
+  {
+   "title": "Educations.com - Study in Bulgaria: Housing",
+   "url": "https://educations.com/study-guides/europe/study-in-bulgaria/housing-20579"
+  }
+ ],
+ "unverified": [
+  "ไม่พบค่าครองชีพของโซเฟียจากหน้าทางการ (Educations.com ซึ่งเป็นเว็บภายนอก ให้ช่วง EUR 300–500 รวมค่าเช่า อาหาร เดินทาง แต่ไม่บอกว่าเป็นโซเฟียหรือทั้งประเทศ จึงไม่ใส่ในตัวเลขหมวด)",
+  "เงินเดือนสุทธิของ INSAIT, อัตราภาษีเงินได้บัลแกเรีย, ประกันสุขภาพที่ INSAIT จ่ายให้: หน้า INSAIT ไม่พูดถึง",
+  "ตัวเลข fellowship ขัดกัน (39,684 vs 36,000 EUR ต่อปี)"
+ ]
+}

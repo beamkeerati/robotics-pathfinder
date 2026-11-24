@@ -1,0 +1,63 @@
+{
+  "inst": "tudelft",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "MSc Robotics (24 เดือน) ที่ TU Delft สอนเป็นอังกฤษ ผู้สมัครต่างชาติควรมีพื้นฐาน Python, linear algebra, statistics, control theory, mechatronics และ rigid body dynamics และต้องอธิบายใน motivation letter พร้อมรหัสวิชาและเกรด",
+      "language": ["IELTS Academic รวม 7.0 และไม่ต่ำกว่า 6.5 ทุกทักษะ (หน้า MSc admission requirements)", "TOEFL iBT: ใบรับรองหลัง 21 ม.ค. 2026 รวม 5 และ 4.5 ต่อทักษะ; ก่อนหน้านั้น 100 รวม และ 22 ต่อทักษะ; ไม่รับ MyBest", "Cambridge C1 Advanced/C2 Proficiency รวม 185", "ผลสอบต้องไม่เก่าเกิน 2 ปีวันยื่น"],
+      "academic": ["ปริญญาตรีที่เทียบได้กับมหาวิทยาลัยวิจัยดัตช์; สมัครระหว่างเรียนได้แต่ต้องจบก่อนเริ่มปีการศึกษา", "CGPA อย่างน้อย 75% ของเต็ม (ไม่ปัดเศษ) เว้นแต่มีข้อกำหนดเฉพาะประเทศ", "สาย direct-entry ของเนเธอร์แลนด์: Mechanical Engineering, Aerospace Engineering; ปริญญาต่างประเทศใช้เส้นทาง non-Dutch BSc"],
+      "special": ["ต้องมี verification number ของ IELTS/TOEFL", "เอกสารต้องเป็น PDF ที่ค้นข้อความได้รวมถึง transcript", "ข้อกำหนดผลงานตีพิมพ์: ไม่มี (หน้าไม่ระบุ)"],
+      "docs": ["motivation letter ที่เทียบรายวิชาพื้นฐานกับหลักสูตรที่เรียน (พร้อมรหัสวิชา เกรด)", "transcript และ degree เป็น PDF", "เอกสารเต็มดูหน้า Required Documents (ไม่ได้เปิดอ่าน)"],
+      "deadlines": [],
+      "fees": "ค่าเรียน non-EU (institutional fee) ผลค้นหาแหล่งรองระบุ EUR 25,633 ต่อปี ไม่ยืนยันปีและไม่ยืนยันจากหน้า TU Delft; ค่า statutory EU/EEA 2026-27 EUR 2,694 (ตัวเลขทั่วไปของเนเธอร์แลนด์ ไม่ใช่ของ TU Delft)",
+      "how": "ตรวจว่าปริญญาตรีเข้าตรงได้ แล้วสมัครออนไลน์ผ่านพอร์ทัลของ TU Delft พร้อมคะแนนภาษา, transcript, motivation letter ตามหน้า MSc Robotics admission; วันปิดดูหน้า Dates & Deadlines (ไม่ได้อ่าน)",
+      "src": [
+        {"title": "MSc Robotics admission and application", "url": "https://tudelft.nl/onderwijs/opleidingen/masters/robotics/msc-robotics/admission-and-application"},
+        {"title": "MSc admission requirements (international diploma)", "url": "https://tudelft.nl/onderwijs/toelating-en-aanmelding/msc-international-diploma/admission-requirements"}
+      ]
+    },
+    "phd": {
+      "programmes": "PhD ที่แผนก Cognitive Robotics (Faculty of Mechanical Engineering) เป็นการจ้างงานโดย TU Delft ผ่านประกาศรายตำแหน่ง ผู้รับเข้าลงทะเบียน TU Delft Graduate School (Doctoral Education Programme) สอนและทำงานเป็นภาษาอังกฤษ",
+      "language": ["ต้องใช้ภาษาอังกฤษได้ตามระดับของ Graduate School (คะแนนที่แน่นอนไม่ได้อ่านจากหน้าทางการ)"],
+      "academic": ["ประกาศส่วนใหญ่ขอปริญญาโท (MSc) ในสาขาที่เกี่ยวข้อง หรือใกล้จบ (ตามประกาศ 2026 ในผลค้นหา)"],
+      "special": ["ไม่มี 'การสมัครเข้า' แยก: ต้องมีตำแหน่ง PhD เปิดและสมัครผ่านปุ่มสมัครออนไลน์ (ประกาศระบุว่าอีเมลไม่รับพิจารณา)", "หน้าทางการที่อ่านได้ไม่กำหนดผลงานตีพิมพ์"],
+      "docs": ["CV, motivation/cover letter, สำเนาปริญญาและ transcript ปริญญาตรีและโท, บางประกาศขอ MSc thesis หรือบทคัดย่อ (ตามประกาศ 2026 ในผลค้นหา)"],
+      "deadlines": [],
+      "fees": "ผู้รับตำแหน่งเป็นพนักงานรับเงินเดือน ไม่ต้องจ่ายค่าเรียน: ประกาศปี 2026 ระบุ EUR 3,059 (ปี 1) ถึง EUR 3,881 (ปี 4) gross ต่อเดือน ฐาน 38 ชม. + holiday 8% + โบนัสปลายปี 8.3% (ผลค้นหา; หน้าประกาศที่เปิดได้หมดอายุ); บางคณะ EUR 3,204-4,051",
+      "how": "ติดตามประกาศ PhD บน careers.tudelft.nl (ประกาศ robotics ล่าสุดที่เปิดอ่านปิดรับแล้ว) หรืออีเมลหัวหน้า section เพื่อสอบถามตำแหน่ง แล้วสมัครผ่านปุ่มออนไลน์ของประกาศ",
+      "src": [{"title": "CoR research areas", "url": "https://www.tudelft.nl/en/3me/cor/research"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Justus & Louise van Effen Excellence Scholarships",
+      "levels": ["ms"],
+      "amount": "ผลค้นหาจากแหล่งรองขัดแย้งกัน (ค่าเล่าเรียนเต็ม + เงินค่าครองชีพ หรือราว EUR 30,000 ต่อปีสำหรับ non-EU)",
+      "covers": "ทุน MSc 2 ปีที่ TU Delft ไม่ยืนยันขอบเขตที่แน่นอน",
+      "eligibility": "ต้องได้รับ (conditional) admission หลักสูตร MSc 2 ปีปกติ; นักศึกษา BSc ปัจจุบันและผู้เริ่ม MSc ที่ TU Delft แล้วไม่มีสิทธิ์; มีอย่างน้อย 16 ทุนต่อปี (2 ต่อคณะ)",
+      "special": "จำนวน reference letter ขัดแย้ง (1 หรือ 2); หน้าทางการ TU Delft ตอบ 404 ไม่ยืนยัน",
+      "deadline": "2026-12-01",
+      "deadline_note": "รับเข้า 2027 ตามแหล่งรอง (23:59 CET); แจ้งผลภายในปลาย มี.ค. 2027; ไม่ได้ยืนยันจากหน้าทางการ",
+      "url": "https://www.tudelft.nl/en/education/practical-matters/scholarships/justus-louise-van-effen-excellence-scholarships/"
+    },
+    {
+      "name": "TU Delft PhD position (salaried employment)",
+      "levels": ["phd"],
+      "amount": "EUR 3,059-3,881 gross ต่อเดือน (ปี 1-4) ตามประกาศ 2026",
+      "covers": "เงินเดือนเต็มตามสัญญาจ้าง + holiday allowance และโบนัสปลายปี; ไม่มีค่าเรียน",
+      "eligibility": "MSc ที่เกี่ยวข้อง; ทุกสัญชาติสมัครได้ตามประกาศ",
+      "special": "ต้องมีตำแหน่งเปิด; ไม่ยืนยันจากหน้า TU Delft ที่ยังเปิดอยู่",
+      "deadline": "",
+      "deadline_note": "ตามแต่ละประกาศ",
+      "url": "https://www.tudelft.nl/en/3me/cor/research"
+    }
+  ],
+  "unverified": [
+    "วันปิดรับสมัคร MSc Robotics สำหรับ non-EU (หน้า Dates & Deadlines ไม่ได้เปิดอ่าน)",
+    "ค่าเรียน non-EU ปี 2026-27 และ 2027-28 จากหน้าทางการของ TU Delft",
+    "หน้า van Effen ของ TU Delft ตอบ 404 -- วันที่ จำนวนเงินและเงื่อนไขมาจากแหล่งรอง",
+    "คะแนนภาษาอังกฤษของ PhD และเอกสารกลางของ Graduate School",
+    "ประกาศ PhD ด้าน legged locomotion ที่เปิดอยู่ ณ 2026-11-24 ไม่พบ",
+    "ระดับ intern/postdoc/job ของ TU Delft ไม่ได้ตรวจ"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "inst": "oxford",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "DPhil in Engineering Science (Department of Engineering Science, ORI) และ EPSRC CDT in Autonomous Intelligent Machines and Systems (AIMS, programme code 004018; 4 ปี: ปีที่ 1 มี taught courses แบบสัปดาห์ละหนึ่งวิชาราว 16 วิชา และ research project 2 โครงการ หนึ่งกับอุตสาหกรรม, ปีที่ 2-4 วิจัย DPhil, internship อุตสาหกรรม 2-3 เดือน) สอนเป็นอังกฤษ",
+      "language": ["Oxford ใช้ระดับ Higher/Standard ตามหลักสูตร; ระดับของ DPhil Engineering Science และคะแนน IELTS ที่แน่นอนไม่ได้ยืนยันจากหน้าทางการ (ผลค้นหาจากแหล่งรองระบุ IELTS 7.0) ดู unverified"],
+      "academic": ["ปริญญาโท/ตรีผลการเรียนระดับ first-class หรือเทียบเท่าตามปกติของ Oxford (ไม่ได้ยืนยันบนหน้าที่อ่านได้)", "ATAS: Oxford ระบุว่า ATAS อาจใช้กับ Masters/DPhil บางสาขาวิทยาศาสตร์และวิศวกรรม และภาควิชาจะแจ้งหลังได้รับ offer ว่าต้องมีหรือไม่ (ขึ้นกับหัวข้อวิจัย)"],
+      "special": ["AIMS: นักศึกษาเลือกโครงการและ supervisor หลักตอนเริ่มปีที่ 2 จากรายชื่อ supervisor ที่อนุมัติ (ENG/CS) หรือเสนอโครงการเอง", "DPhil ปกติ: ควรติดต่อ supervisor ก่อน (ไม่ได้ยืนยันจากหน้า Oxford)", "หน้า AIMS ไม่ระบุผลงานตีพิมพ์ที่ต้องมี"],
+      "docs": ["ไม่ได้ยืนยันรายการเอกสาร (หน้า Oxford admissions ตอบ 403)"],
+      "deadlines": [
+        {"label": "DPhil in Engineering Science รับเข้า 2027-28 (กำหนด funding รอบแรก)", "date": "2026-12-02", "note": "12:00 น. เวลาอังกฤษ ตามผลค้นหาของหน้าหลักสูตรทางการ ไม่ได้เปิดอ่านตรง (403)"}
+      ],
+      "fees": "ค่าเล่าเรียน Overseas ของ DPhil Engineering Science ปี 2025-26 = GBP 33,370 ต่อปี (course information sheet 2025-26 ตามผลค้นหา); ปี 2026-27/2027-28 ยังไม่ยืนยัน; ยังมีค่า college fee แยก ไม่ยืนยันจำนวน; ผู้ได้ทุน Clarendon หรือ CDT ไม่ต้องจ่ายค่าเรียน",
+      "how": "เลือกกลุ่มใน Oxford Robotics Institute (เช่น Havoutis หรือ Fallon) → สมัคร DPhil in Engineering Science ออนไลน์ก่อนกำหนด funding เพื่อเข้าพิจารณา Clarendon อัตโนมัติ หรือสมัคร AIMS CDT ที่ aims.robots.ox.ac.uk (เปิดรับ entry ตุลาคม 2027; ไม่ระบุวันปิดบนหน้า)",
+      "src": [
+        {"title": "AIMS CDT: Study", "url": "https://aims.robots.ox.ac.uk/study"},
+        {"title": "ORI home", "url": "https://ori.ox.ac.uk/"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Clarendon Scholarships",
+      "levels": ["ms", "phd"],
+      "amount": "living grant อย่างน้อยเท่า UKRI minimum doctoral stipend (2025-26 ราว GBP 20,780 ตามแหล่งรอง; 2027-28 ยังไม่ประกาศ)",
+      "covers": "ค่าเล่าเรียนเต็ม (Home และ Overseas) + living grant ตามที่หน้า Oxford ระบุ (จากผลค้นหา)",
+      "eligibility": "ไม่จำกัดสัญชาติ; พิจารณาอัตโนมัติเมื่อสมัครทันกำหนด funding ของหลักสูตร; ไม่รวมผู้ถือ deferred offer 2027-28 หรือนักศึกษา Oxford ที่ต่อปริญญาเดิม",
+      "special": "บางทุนร่วมกับ college/department; ไม่ต้องสมัครแยก",
+      "deadline": "2026-12-02",
+      "deadline_note": "ตามกำหนด funding ของหลักสูตร DPhil Engineering Science (ผลค้นหา ไม่ได้อ่านตรง)",
+      "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants"
+    },
+    {
+      "name": "EPSRC CDT AIMS studentship",
+      "levels": ["phd"],
+      "amount": "ผลค้นหาระบุ stipend GBP 31,000 สำหรับ TechExpert pilot (Home fee status); ไม่ยืนยันสำหรับนานาชาติ",
+      "covers": "studentship เต็มจำนวน 4 ปี ตามที่หน้า AIMS ลิงก์ไปที่ EPSRC/industry studentships",
+      "eligibility": "หน้า AIMS ไม่ระบุสิทธิ์นักศึกษานานาชาติและเพดาน; UKRI โดยทั่วไปจำกัดนานาชาติราว 30% (แหล่งรอง)",
+      "special": "อีเมล aims-cdt@robots.ox.ac.uk ตามผลค้นหา; มี industry studentships (เช่น MathWorks เริ่ม ต.ค. 2027)",
+      "deadline": "",
+      "deadline_note": "หน้า AIMS บอกเปิดรับ entry ต.ค. 2027 ไม่ระบุวันปิด",
+      "url": "https://aims.robots.ox.ac.uk/study"
+    },
+    {
+      "name": "Global Rhodes Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "ไม่ระบุบนหน้าที่อ่านได้",
+      "covers": "ไม่ระบุบนหน้าที่อ่านได้",
+      "eligibility": "สำหรับประเทศที่ไม่มี constituency (ไทยไม่มีของตัวเองตามผลค้นหา)",
+      "special": "หน้า Rhodes House ระบุว่า Board of Trustees ระงับการมอบ Global Rhodes Scholarships ทันที",
+      "deadline": "",
+      "deadline_note": "ถูกระงับ ณ 2026-11-24",
+      "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/global/eligibilitycriteria/"
+    }
+  ],
+  "unverified": [
+    "คะแนน IELTS/TOEFL ที่แน่นอนของ DPhil Engineering Science (ผลค้นหาแหล่งรอง: IELTS 7.0; หน้า Oxford ตอบ 403)",
+    "ค่า college fee, ค่าสมัคร, เอกสารสมัคร, จำนวน referee, GPA ขั้นต่ำ",
+    "ข้อกำหนดว่าต้องมี supervisor ก่อนสมัครหรือไม่",
+    "ค่าเล่าเรียน Overseas 2026-27 และ 2027-28",
+    "ATAS: ไม่ยืนยันว่า DPhil สาขา robotics ต้องมี ATAS (หน้า Oxford บอกว่าภาควิชาแจ้งหลัง offer)",
+    "เพดานนักศึกษานานาชาติของ AIMS และ stipend ที่แน่นอน",
+    "ทุน college ที่ไทยใช้ได้ และทุนอื่น เช่น Oxford-Thai ไม่ได้ตรวจ",
+    "ระดับ ms (MSc/MEng) ของ Oxford ไม่ได้ตรวจ"
+  ]
+}

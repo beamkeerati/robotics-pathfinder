@@ -1,0 +1,39 @@
+{
+ "inst": "osaka",
+ "checked": "2026-11-24",
+ "city": "Toyonaka / Suita (Osaka)",
+ "currency": "JPY",
+ "monthly": {
+  "rent": {"low": 40000, "high": 62000, "note": "University of Osaka housing at Toyonaka (International House A/B Wing): Studio A 40,000 yen, Studio B 62,000 yen per month (electricity, gas etc. extra); C Wing (international student dormitory) rent not found; national average rent for privately financed international students is 41,000 yen (JASSO 2023)"},
+  "food": {"low": null, "high": null, "note": "No per-category figure found on the official pages that could be read"},
+  "transport": {"low": null, "high": null, "note": "No per-category figure found on the official pages that could be read"},
+  "insurance": {"low": null, "high": null, "note": "No figure found on the official pages that could be read"},
+  "phone": {"low": null, "high": null, "note": "No per-category figure found on the official pages that could be read"},
+  "other": {"low": null, "high": null, "note": "No per-category figure found on the official pages that could be read"}
+ },
+ "official_total": "The University of Osaka advises preparing about 100,000–120,000 yen per month for living expenses (exchange programme page); JASSO 2023 national average for privately financed international students is 105,000 yen per month (excluding tuition and research costs)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "No official statement on tax for the MEXT scholarship was found. The only statement is that the 180,000 yen per month research stipend of Osaka's JST doctoral project is treated as miscellaneous income subject to income and resident tax, and that it ends social-insurance dependent status and requires national pension payments. No deduction rate for researcher/postdoc salaries was found."
+ },
+ "one_off": [
+  {"label": "Graduate School of Engineering admission fee (MEXT scholars exempt)", "amount": 282000, "currency": "JPY"},
+  {"label": "Graduate School of Engineering application fee (MEXT scholars exempt)", "amount": 30000, "currency": "JPY"}
+ ],
+ "src": [
+  {"title": "Financial Aid for Student Exchange Programs (University of Osaka)", "url": "https://www.osaka-u.ac.jp/en/international/inbound/exchange_program/finance"},
+  {"title": "Study in Japan — Cost of living (JASSO)", "url": "https://studyinjapan.go.jp/en/life/cost-of-living/"},
+  {"title": "The University of Osaka International House, Toyonaka", "url": "https://www.osaka-u.ac.jp/en/schools/facilities/BandB/azlmhe"},
+  {"title": "GSE Doctoral Programs Conducted in English (Oct 2027) — fees", "url": "https://www.eng.osaka-u.ac.jp/wp-content/uploads/2026/08/2027-10_eng_guideline_DCrev.pdf"},
+  {"title": "Osaka University JST doctoral project guideline FY2026 (Japanese) — tax note", "url": "https://itgp.osaka-u.ac.jp/jisedai/wp-content/uploads/sites/6/2025/12/2026_youkou_rev.pdf"}
+ ],
+ "unverified": [
+  "Food, transport, health insurance, phone and other per-category costs for Osaka/Toyonaka: no official page gives figures, so they are null",
+  "Rent for C Wing (international student dormitory) and other Osaka dormitories: figures not read (the dormitory information PDF was unreadable); the 40,000–62,000 figures are for Studio rooms in A/B Wing, which are open to Osaka students but shared with several other groups",
+  "JASSO's Kinki-region living cost figure: the page read does not show a Kinki value, so the national average is used",
+  "Tax/social-insurance deduction rate for postdoc/researcher salaries at Osaka: no official page found",
+  "Tax on the MEXT scholarship: no statement read"
+ ]
+}

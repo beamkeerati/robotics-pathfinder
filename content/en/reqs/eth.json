@@ -1,0 +1,198 @@
+{
+  "inst": "eth",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "MSc Robotics, Systems and Control (RSC) of D-MAVT together with D-ITET/D-INFK, 90 ECTS, 1.5 years, taught in English",
+      "language": [
+        "Proof of English at C1 level is required by the application deadline (RSC programme page)",
+        "Only TOEFL, IELTS, Cambridge C1 Advanced (result no more than 2 years old) and C2 Proficiency / C1 Advanced grade A (no more than 5 years old) are accepted; other certificates are not accepted",
+        "Exemption is possible if the entire bachelor's programme was taught in English and the university issues a central certificate (e.g. from the Registrar) with a stamp/signature",
+        "The minimum IELTS/TOEFL scores are not given on the page that was read (they are in the Admission Directive PDF)"
+      ],
+      "academic": [
+        "Bachelor's degree in Electrical Engineering & IT, Mechanical Engineering or Computer Science",
+        "GRE General Test is mandatory if the bachelor's degree is not from an EU/EFTA country: expected minimum Analytical 4.5 (85%), Quantitative 168 (80%), Verbal 158 (82%); GRE score code 3331",
+        "Minimum grade averages are given per country on the minimum-grade-requirements page, but it could not be read which value applies to Thailand; countries not in the table must be 'among the best of the cohort'",
+        "Meeting the criteria does not guarantee admission; the committee looks at grades, university ranking, recommendation letters and the motivation letter"
+      ],
+      "special": [
+        "No need to contact professors before applying, but you must choose 3 tutors in order of preference",
+        "1-page A4 motivation letter (English) giving reasons for choosing the programme and tutors",
+        "The official page sets no publication requirement",
+        "No bond or post-study obligation according to the official page (no such text found)"
+      ],
+      "docs": [
+        "2 academic recommendation letters (grades, class rank, communication skills)",
+        "Transcript and degree certificate; documents not in DE/FR/IT/EN need a translation by the university or an authorized translator, together with the original",
+        "English test result (TOEFL sent via ETS code 9038) and GRE",
+        "ETH may check documents directly with the institution and ask for the original paper copy"
+      ],
+      "deadlines": [
+        { "label": "Autumn 2027 round (applicants with a bachelor's degree from outside Switzerland; the dates page says open 1–30 Nov 2026)", "date": "2026-11-30", "note": "11:59 CET" }
+      ],
+      "fees": "Tuition: the studies/financial page gives tuition + semester fees totaling CHF 804/semester (international student rate not separated); a search result from ETH's fees page says that from HS2025 transfer students pay CHF 2,190/semester (page not yet opened directly); application fee CHF 150 according to a search result (page not opened directly)",
+      "how": "Read the RSC requirement profile, then apply online via eApply during 1–30 Nov 2026, with the GRE and English tests done before the deadline. Submit 2 recommendation letters and choose 3 tutors. The decision is announced afterwards (no date found on the pages read)",
+      "src": [
+        { "title": "Robotics, Systems and Control MSc (admission)", "url": "https://ethz.ch/en/studies/master/application/master-robotics.html" },
+        { "title": "Application dates", "url": "https://ethz.ch/en/studies/master/application/dates.html" },
+        { "title": "Language requirements", "url": "https://ethz.ch/en/studies/master/application/language-requirements.html" },
+        { "title": "Minimum overall average grades", "url": "https://ethz.ch/en/studies/master/application/international-bachelor/prerequisites/minimum-grade-requirements.html" },
+        { "title": "Required application documents", "url": "https://ethz.ch/en/studies/master/application/international-bachelor/application-documents.html" },
+        { "title": "Financial", "url": "https://ethz.ch/en/studies/financial.html" }
+      ]
+    },
+    "phd": {
+      "programmes": "Dr. sc. ETH Zurich in the D-MAVT / D-ITET / D-INFK departments (e.g. robotics groups), working as a scientific assistant, in English",
+      "language": [
+        "The central page gives no English score for the PhD (depends on the department/position)"
+      ],
+      "academic": [
+        "A university master's degree is required, with all courses completed and grades verifiable via eApply",
+        "An ETH professor must offer a doctoral position before you can register",
+        "The minimum grade criterion for the PhD is not given on the page read"
+      ],
+      "special": [
+        "A position from a professor is needed first (apply to an advertised position, or contact the research group directly); PhD registration follows later",
+        "The official page sets no publication requirement (each research group sets its own)",
+        "Most doctoral students work as scientific assistants and help teach in the department"
+      ],
+      "docs": [
+        "Complete master's degree and transcript (uploaded via eApply after getting a position)",
+        "The rest depends on the research group's job posting"
+      ],
+      "deadlines": [],
+      "fees": "Most PhD students have an employment contract as a scientific assistant (fixed-rate salary, year 1 and then automatic increases in years 2-3 according to the HR page), but the HR page that was opened does not show the table figures, so no amount is given",
+      "how": "Find an open PhD position in a research group (or write to a professor directly) until you receive a position offer, then register via eApply at the Doctoral Administration with your complete master's degree and grades",
+      "src": [
+        { "title": "Doctorate at ETH Zurich", "url": "https://ethz.ch/en/doctorate.html" },
+        { "title": "Admission requirements (doctorate)", "url": "https://ethz.ch/en/doctorate/registration-admission/zulassungsbedingungen.html" },
+        { "title": "Salary (ETH welcome center)", "url": "https://ethz.ch/en/the-eth-zurich/working-teaching-and-research/welcome-center/employment-contract-and-salary/salary.html" }
+      ]
+    },
+    "intern": {
+      "programmes": "ETH Robotics Student Fellowship (RobotX, summer) and ETH Student Summer Research Fellowship (SSRF, D-INFK) for students from other universities",
+      "language": [
+        "SSRF: good English is required; there may be an interview to assess language",
+        "Robotics Student Fellowship: all documents are in English; no language score given"
+      ],
+      "academic": [
+        "Robotics Student Fellowship: must be a master's student in robotics or a nearby field (or a 4th-year student with outstanding results from a top university), expected to graduate in Jan 2028 or later; passport valid for 6 months after the end of the programme",
+        "SSRF: enrolled in a bachelor's/master's in CS or a nearby field, having completed 2 years of study, expected to graduate in the year after the programme or later; ETH students are not eligible"
+      ],
+      "special": [
+        "Do not contact professors directly: name the 3 labs you want (RSF) or 1-2 research areas (SSRF); no prior agreement from a professor is needed",
+        "RSF requires attending the whole period 2 Jul–27 Aug 2027",
+        "The official pages of both programmes set no publication requirement"
+      ],
+      "docs": [
+        "RSF: CV (Europass), official transcript, motivation letter ≤1 page, 2 referees with 2 recommendation letters",
+        "SSRF: CV (Europass), official transcript (EN/DE/FR/IT), GPA, motivation letter ≤1 page, submitted via SiROP"
+      ],
+      "deadlines": [
+        { "label": "SSRF summer 2027 (open 1 Nov–16 Dec 2026)", "date": "2026-12-16", "note": "13:00 CET; programme 2 Jul–27 Aug 2027" },
+        { "label": "Robotics Student Fellowship summer 2027", "date": "2027-02-27", "note": "Midnight CET; results announced" }
+      ],
+      "fees": "SSRF: CHF 4,000 support for accommodation/living costs, and travel/visa costs can be reimbursed against receipts; RSF: the application page gives no amount (a search result says CHF 4,000 but this is not confirmed from the official page)",
+      "how": "RSF: submit CV, transcript, motivation letter and 2 recommendation letters and choose 3 labs before 27 Feb 2027. SSRF: apply via SiROP before 16 Dec 2026 and choose research areas",
+      "src": [
+        { "title": "ETH Robotics Student Fellowship: How to apply", "url": "https://robotx.ethz.ch/education/robotics-student-fellowship/how-to-apply.html" },
+        { "title": "ETH SSRF: How to apply", "url": "https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html" },
+        { "title": "ETH Student Summer Research Fellowship", "url": "https://inf.ethz.ch/studies/summer-research-fellowship.html" }
+      ]
+    },
+    "postdoc": {
+      "programmes": "ETH Postdoctoral Fellowship (2 years) and hosting a Marie Skłodowska-Curie fellow (see notes), in English",
+      "language": ["No language score given on the page read"],
+      "academic": [
+        "Must hold a PhD at submission (or receive it within 6 months) and have obtained the PhD no more than 2 years before the deadline",
+        "Must have at least 1 peer-reviewed journal article or a thesis award",
+        "Must not have lived/worked/studied in Switzerland for more than 12 months in the 3 years before applying; must not have worked mainly at ETH/EPFL/UZH for more than 6 months in 3 years"
+      ],
+      "special": [
+        "An ETH professor must act as host with a guaranteed position of at least 50% throughout the project and issue an invitation letter",
+        "2 external reference letters are needed, sent directly to the Grants Office 10 days before the deadline",
+        "Publications are set as a condition (at least 1)",
+        "An online interview of about 15 minutes if you pass the first round"
+      ],
+      "docs": ["Invitation letter from the host", "2 reference letters", "Documents the host uploads in eResearch"],
+      "deadlines": [
+        { "label": "ETH Postdoctoral Fellowship (closes twice a year)", "date": "", "note": "1 March and 1 September at 17:00 Swiss time (the page does not state the year)" }
+      ],
+      "fees": "100% salary at ETH's postdoc rate (the salary table is in the guidelines PDF; figures not read) plus CHF 12,000 per year for research and travel, for 2 years, not renewable",
+      "how": "Contact an ETH professor to be your host, then submit via the Grants Office (eResearch) before 1 Mar or 1 Sep; the decision comes about 4 months after the deadline and you can start within 8 months",
+      "src": [
+        { "title": "ETH Postdoctoral Fellowships", "url": "https://grantsoffice.ethz.ch/funding-opportunities/internal/eth-fellowships.html" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Excellence Scholarship & Opportunity Programme (ESOP)",
+      "levels": ["ms"],
+      "amount": "CHF 12,000 per semester (rising to CHF 13,500 from HS27) plus a tuition waiver",
+      "covers": "Living costs and tuition for the whole programme (3-4 semesters) plus mentorship and the ETH Foundation network; about 60 scholarships for the 2027/28 academic year",
+      "eligibility": "Very good bachelor's results (top 10% of the programme, grade A, self-assessed); must apply in the first round; not eligible if already enrolled in a master's at ETH or already holding a master's degree",
+      "special": "Must submit a self-written thesis pre-proposal and recommendation letters from 2 professors (if the programme does not ask for them); there may be a phone/video interview in February; the official page sets no publication requirement; there is no separate scholarship called 'Master Scholarship Programme' on the page",
+      "deadline": "2026-11-30",
+      "deadline_note": "The round for an HS27 start is open 1–30 Nov 2026 via eApply; results announced at the end of March",
+      "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
+    },
+    {
+      "name": "ETH Student Summer Research Fellowship (ETH SSRF)",
+      "levels": ["intern"],
+      "amount": "CHF 4,000 for accommodation and living costs",
+      "covers": "2 months in summer (2 Jul–27 Aug 2027) plus reimbursement of travel and visa costs against receipts",
+      "eligibility": "Bachelor's/master's students in CS or a nearby field worldwide, except ETH students; having completed 2 years of study",
+      "special": "Do not contact professors directly; name 1-2 research areas; the page does not mention publications",
+      "deadline": "2026-12-16",
+      "deadline_note": "Summer 2027 round open 1 Nov–16 Dec 2026; results announced in late Feb 2027",
+      "url": "https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html"
+    },
+    {
+      "name": "ETH Robotics Student Fellowship (RSF)",
+      "levels": ["intern"],
+      "amount": "Not stated on the application page",
+      "covers": "Summer research internship 2 Jul–27 Aug 2027 in RobotX robotics labs (choose 3 labs)",
+      "eligibility": "Master's students in robotics/nearby fields expected to graduate in Jan 2028 or later, or 4th-year students with outstanding results from a top university",
+      "special": "Do not contact professors directly; 2 recommendation letters are required; the page does not mention publications",
+      "deadline": "2027-02-27",
+      "deadline_note": "Summer 2027 round, midnight CET",
+      "url": "https://robotx.ethz.ch/education/robotics-student-fellowship/how-to-apply.html"
+    },
+    {
+      "name": "ETH Robotics Research Fellowship",
+      "levels": ["phd", "postdoc"],
+      "amount": "Not fixed; decided case by case and does not cover all costs",
+      "covers": "Funding for external researchers to visit for 3–6 months of research with RobotX members",
+      "eligibility": "PhD students, postdocs, senior researchers or faculty from research institutions; must be endorsed by a RobotX member and have a clear research project",
+      "special": "Must contact a RobotX professor and agree on a project first; must submit a CV with a publication list, a recommendation letter from the host, and proof of initial funding; not for master's students",
+      "deadline": "",
+      "deadline_note": "The page does not state a deadline",
+      "url": "https://robotx.ethz.ch/education/robotics-research-fellowship.html"
+    },
+    {
+      "name": "ETH Postdoctoral Fellowship",
+      "levels": ["postdoc"],
+      "amount": "Full 100% salary at the ETH rate + CHF 12,000 per year for research and travel",
+      "covers": "2 years, not renewable",
+      "eligibility": "PhD no more than 2 years old, at least 1 peer-reviewed article or a thesis award, not a former ETH/UZH member (main work there >6 months in 3 years)",
+      "special": "Needs an ETH professor as host and 2 reference letters; publications are expected",
+      "deadline": "",
+      "deadline_note": "1 March and 1 September every year at 17:00 Swiss time",
+      "url": "https://grantsoffice.ethz.ch/funding-opportunities/internal/eth-fellowships.html"
+    }
+  ],
+  "unverified": [
+    "Minimum IELTS/TOEFL scores for the MSc RSC: not on the pages read (they are in the requirement profile PDF 'MSc RSC Appendix', which was not read); a third-party source says IELTS 7 / TOEFL 100 but this is unconfirmed",
+    "GRE Verbal: the English page that was read says 158 (82%) but a search result from the German page says 159 (80%), so 158 is used",
+    "Minimum grade average for Thailand: the minimum-grade page does not name the country next to the values in the text that could be read",
+    "International tuition CHF 2,190/semester and application fee CHF 150: from search results of ETH pages only, the pages were not opened directly (the tuition PDF and /tuition-fees.html could not be read)",
+    "ETH PhD salary: the HR page shows no figures (search results had several figures from old sources, not included)",
+    "ETH Robotics Student Fellowship amount: not in the application page (search results/scholarship aggregators say CHF 4,000, unconfirmed); 2027 programme dates are taken from the application page",
+    "ETH AI Center PhD/Postdoc Fellowships and RobotX Postdoctoral Fellowship (closes 27 Nov 2026): found only in search results, official pages not opened, so not included",
+    "MSCA Postdoctoral Fellowship at ETH: search results give the EU deadline of 9 Sep 2026 but the ETH page was not opened",
+    "ETH Master Scholarship Programme: no page of this name found; ESOP is the main master's scholarship",
+    "English requirement for the PhD at ETH and conditions of each department (D-MAVT, D-ITET): not found on the central pages"
+  ]
+}

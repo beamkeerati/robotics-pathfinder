@@ -1,0 +1,217 @@
+{
+  "inst": "caltech",
+  "directory": {
+    "title": "Caltech CAST – People (director, steering committee, affiliate faculty)",
+    "url": "https://cast.caltech.edu/people"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "amber",
+      "name": "AMBER Lab (Advanced Mechanics and Bipedal Robotics)",
+      "pi": "Aaron D. Ames",
+      "dept": "Mechanical and Civil Engineering / Control and Dynamical Systems (Computing + Mathematical Sciences)",
+      "url": "https://www.bipedalrobotics.com/",
+      "fields": [
+        "legged",
+        "humanoid",
+        "control",
+        "medical"
+      ],
+      "fit": "high",
+      "focus": "ทฤษฎีและการทดลองด้าน bipedal robot, nonlinear/hybrid control (hybrid zero dynamics, control Lyapunov / barrier functions), real-time optimization และ prosthesis; แพลตฟอร์มที่เว็บระบุ: AMBER 3M, Cassie (Agility Robotics), AMPRO prosthesis",
+      "members": "ศาสตราจารย์ 1 · postdoc 8 · PhD 12 · รวม 21 คน (นับจากหน้า People; ไม่นับ visiting students)",
+      "members_n": 21,
+      "intl": "เว็บอังกฤษ; มี visiting students จาก TU Munich, ETH Zürich, TU Delft (หน้า People ระบุเป็นรายชื่อไม่ครบ); หน้าเว็บมีทีท่าว่าไม่ได้อัปเดตบ่อย (แพลตฟอร์ม/ทุนบางส่วนเก่า)",
+      "alumni": "PhD alumni 2020–2025 จำนวน 14 คน มีปลายทางระบุ 5: Figure 2 (Noel Csomay-Shanklin, Jenna Reher) · อาจารย์ Tufts 1 · อาจารย์ Univ. of Minnesota 1 · Motional 1; ที่เหลือหน้าไม่ระบุ",
+      "join": "ไม่มีหน้า Join; มีเพียงแบบฟอร์ม Contact และที่อยู่ B121 Gates Thomas; ต้องสมัครผ่านภาควิชา (ME ผ่าน MCE หรือ CDS ผ่าน CMS) แล้วจับคู่กับ Prof. Ames; มี visiting students (MS/PhD) จากยุโรป — วิธีเชิญไม่ระบุ",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "AMBER 3M (custom bipedal robot) และ Cassie experiments",
+        "AMPRO transfemoral powered prosthesis",
+        "Control barrier function / CLF-QP safety-critical control (งานหลักของแล็บ; ปีของบทความไม่ได้อ่าน)"
+      ],
+      "src": [
+        {
+          "title": "AMBER Lab home",
+          "url": "https://www.bipedalrobotics.com/"
+        },
+        {
+          "title": "People",
+          "url": "https://www.bipedalrobotics.com/people"
+        },
+        {
+          "title": "Research",
+          "url": "https://www.bipedalrobotics.com/research.html"
+        },
+        {
+          "title": "Contact",
+          "url": "https://www.bipedalrobotics.com/contact.html"
+        }
+      ],
+      "unverified": [
+        "วิธีสมัครเฉพาะแล็บ / ต้องอีเมลก่อนหรือไม่",
+        "ผลงานตีพิมพ์ล่าสุด (ไม่ได้เปิดหน้า Publications)",
+        "เวลาอัปเดตของหน้าเว็บ"
+      ]
+    },
+    {
+      "id": "cast",
+      "name": "Center for Autonomous Systems and Technologies (CAST)",
+      "pi": "Aaron Ames (Director)",
+      "dept": "Division of Engineering and Applied Science ร่วมกับ GPS และ JPL",
+      "url": "https://cast.caltech.edu/",
+      "fields": [
+        "field",
+        "aerial",
+        "legged",
+        "humanoid",
+        "perception",
+        "planning"
+      ],
+      "fit": "medium",
+      "focus": "ศูนย์รวมนักวิจัย EAS, GPS และ JPL สร้างระบบอัตโนมัติรุ่นต่อไป: drone, autonomous exploration, bio-inspired systems, LEONARDO bipedal robot, M4 (multi-modal robot), งาน legged/humanoid ของ Ames และ Mars cave exploration",
+      "members": "ผู้อำนวยการ 1 · Associate Director 1 · Steering Committee 7 · Affiliate faculty/JPL ~30 · staff 3 (ไม่ใช่แล็บเดี่ยว)",
+      "members_n": null,
+      "intl": "เว็บอังกฤษ; ศูนย์มีความร่วมมือกับ Technology Innovation Institute (Abu Dhabi) ตามข่าว",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "CAST ไม่รับนักศึกษาเอง: ต้องเข้า Caltech ผ่านภาควิชาของอาจารย์ที่เป็นสมาชิก; ใช้รายชื่อ affiliate เพื่อหาอาจารย์ (เช่น Soon-Jo Chung, Joel Burdick, Yisong Yue, Anima Anandkumar, Georgia Gkioxari, Richard Murray)",
+      "levels": [
+        "phd"
+      ],
+      "recent": [
+        "LEONARDO bipedal robot (ขี่ skateboard / เดินบน slackline)",
+        "Mid-air transformation of flying-rolling robot (M4)",
+        "CAST robotics video — Gold Telly Award (May 2026)"
+      ],
+      "src": [
+        {
+          "title": "CAST home",
+          "url": "https://cast.caltech.edu/"
+        },
+        {
+          "title": "CAST People",
+          "url": "https://cast.caltech.edu/people"
+        }
+      ],
+      "unverified": [
+        "จำนวนนักศึกษาและศิษย์เก่าของศูนย์",
+        "วิธีเข้าร่วมระดับ visiting"
+      ]
+    },
+    {
+      "id": "arcl",
+      "name": "Autonomous Robotics and Control Lab (ARCL)",
+      "pi": "Soon-Jo Chung",
+      "dept": "Control and Dynamical Systems (CMS) / Aerospace; JPL Senior Research Scientist",
+      "url": "https://aerospacerobotics.caltech.edu/",
+      "fields": [
+        "control",
+        "aerial",
+        "legged",
+        "planning",
+        "perception"
+      ],
+      "fit": "medium",
+      "focus": "อัลกอริทึมควบคุม/ประมาณค่าที่พิสูจน์ได้ทางคณิตศาสตร์สำหรับระบบ aerospace: nonlinear control + machine learning (Neural-Fly), drone/spacecraft swarms, LEONARDO (legged + thrusters), thermal-camera perception, Indy Autonomous Challenge",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าเว็บไม่มี Join/People ที่เปิดได้; Chung เป็น Option Representative ของ CDS ใน CMS จึงสมัครผ่าน CDS option",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Neural-Fly: Rapid Adaptation of Deep Learning (Science Robotics, 2022)",
+        "LEONARDO (Science Robotics cover, 2022)",
+        "S-FEAST (Science Robotics, Dec 2024)"
+      ],
+      "src": [
+        {
+          "title": "ARCL home",
+          "url": "https://aerospacerobotics.caltech.edu/"
+        },
+        {
+          "title": "ARCL News",
+          "url": "https://aerospacerobotics.caltech.edu/aerospacerobotics"
+        },
+        {
+          "title": "CMS – Control and Dynamical Systems",
+          "url": "https://www.cms.caltech.edu/academics/grad_cds"
+        }
+      ],
+      "unverified": [
+        "จำนวนสมาชิก",
+        "ศิษย์เก่า",
+        "วิธีสมัคร/ตำแหน่งว่าง"
+      ]
+    },
+    {
+      "id": "burdick",
+      "name": "Burdick Research Group (Robotics & BioEngineering)",
+      "pi": "Joel Burdick",
+      "dept": "Mechanical and Civil Engineering / Bioengineering",
+      "url": "https://robotics.caltech.edu/wiki/",
+      "fields": [
+        "field",
+        "planning",
+        "medical",
+        "aerial",
+        "perception"
+      ],
+      "fit": "low",
+      "focus": "robotics และ bioengineering ด้าน spinal cord injury; โปรเจกต์: DARPA Subterranean Challenge (Team CoSTAR นำโดย JPL), SQUID folding drone, preference-based learning สำหรับ exoskeleton (ร่วมกับ Yisong Yue)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ",
+      "levels": [
+        "phd"
+      ],
+      "recent": [
+        "Team CoSTAR — DARPA Subterranean Challenge",
+        "SQUID: Self-Quick-Unfolding Investigative Drone"
+      ],
+      "src": [
+        {
+          "title": "Burdick Group Wiki",
+          "url": "https://robotics.caltech.edu/wiki/"
+        }
+      ],
+      "unverified": [
+        "จำนวนสมาชิก",
+        "ศิษย์เก่า",
+        "วิธีสมัคร",
+        "ปีของโปรเจกต์ (หน้า wiki อาจเก่า)"
+      ]
+    }
+  ],
+  "funding": [
+    "Caltech PhD ทุกคน 'ได้รับทุนเต็ม': tuition + mandatory fees + stipend ตราบที่ลงทะเบียนเต็มเวลาและผลงานเป็นไปตามเกณฑ์; stipend 12 เดือน $48,244 (ตั้งแต่ 1 Sep 2025) และเพิ่มเป็น $50,000 ตั้งแต่ 1 Sep 2026",
+    "ประมาณ >98% ของผู้ได้รับเข้าได้รับแพ็กเกจ tuition + stipend ตามหน้า GSO; ทุนมาจาก RA/TA, Institute fellowships หรือ external fellowships; ไม่ต้องยื่นขอ financial aid แยก",
+    "Master's students: สถาบัน 'โดยทั่วไปไม่ให้ทุน' แต่ภาควิชาแต่งตั้ง TA/RA ได้; ต้องดูหน้า financing a graduate education",
+    "เงื่อนไขสำคัญ: แหล่งทุนส่วนใหญ่ต้องมี work authorization ดังนั้นการลงทะเบียน PhD 'ต้องมีหลักฐาน work authorization' เว้นแต่ภาควิชาจัดค่าตอบแทนพิเศษ"
+  ],
+  "funding_src": [
+    {
+      "title": "Caltech Graduate Studies – Financial Support",
+      "url": "https://gradoffice.caltech.edu/financialsupport"
+    },
+    {
+      "title": "Caltech Graduate Studies – FAQ for applicants",
+      "url": "https://gradoffice.caltech.edu/admissions/faq-applicants"
+    },
+    {
+      "title": "Caltech Graduate Studies – Internal fellowships",
+      "url": "https://gradoffice.caltech.edu/financialsupport/fellowships_internal"
+    }
+  ],
+  "notes": "ต้องสมัคร 'option' เดียวต่อรอบ (ไม่รับหลายภาควิชาพร้อมกัน; กรรมการอาจส่งต่อให้ option อื่นโดยไม่คิดค่าสมัครเพิ่ม). Caltech รับเข้าเฉพาะ Fall. AMBER ไม่มีหน้า Join; อาจารย์ใน CAST อยู่หลายภาควิชา จึงต้องเลือก option ให้ตรง (ME/MCE, CDS/CMS, AE)."
+}

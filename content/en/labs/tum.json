@@ -1,0 +1,153 @@
+{
+  "inst": "tum",
+  "directory": {
+    "title": "TUM School of Computation, Information and Technology (CIT) / MIRMI — research groups",
+    "url": "https://www.ce.cit.tum.de/en/aipd/home"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "atari",
+      "name": "Applied and Theoretical Aspects of Robot Intelligence (ATARI) — AI Planning in Dynamic Environments",
+      "pi": "Majid Khadiv",
+      "dept": "TUM School of CIT and Munich Institute of Robotics and Machine Intelligence (MIRMI)",
+      "url": "https://www.ce.cit.tum.de/en/aipd/home",
+      "fields": [
+        "humanoid",
+        "legged",
+        "control",
+        "planning",
+        "rl"
+      ],
+      "fit": "high",
+      "focus": "A framework of optimal control + estimation + machine learning so that humanoid robots can plan and do tasks humans can do in the real world, interact safely, and keep improving their skills; open-source software/hardware. Khadiv joined TUM in Sep 2023 (previously MPI-IS 2018–2023; led the dynamics/control team of the humanoid Surena III). Research on locomotion and manipulation on real robots",
+      "members": "PI 1 · visiting faculty 2 · postdoc 2 · PhD 8 · MSc students 9 · guest/visiting researchers 7 · 29 people in total (Members page)",
+      "members_n": 29,
+      "intl": "The website and team work in English",
+      "alumni": "The Members page lists 21 alumni (2026: 5, 2025: 11, 2024: 4, 2023: 1) but their destinations are not readable/counted",
+      "join": "The home page shows no open positions; there is a 'Join Us' section (not yet read); contact majid.khadiv(at)tum.de; search results show a PhD posting for humanoid loco-manipulation (Oct 2025, ASAP) — not yet confirmed whether it is still open",
+      "levels": [
+        "intern",
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Majid Khadiv co-authored a review of learning-based legged locomotion (search results)",
+        "Target robots: humanoid (the page does not name a model)"
+      ],
+      "src": [
+        {
+          "title": "ATARI home",
+          "url": "https://www.ce.cit.tum.de/en/aipd/home"
+        },
+        {
+          "title": "ATARI members",
+          "url": "https://ce.cit.tum.de/en/aipd/members"
+        },
+        {
+          "title": "TUM professor profile — Khadiv",
+          "url": "https://www.professoren.tum.de/khadiv-majid"
+        }
+      ],
+      "unverified": [
+        "Which robot models the lab actually has",
+        "Current open positions (the open positions page could not be opened)",
+        "Alumni destinations"
+      ]
+    },
+    {
+      "id": "am",
+      "name": "Chair of Applied Mechanics — LOLA humanoid",
+      "pi": "Daniel Rixen",
+      "dept": "TUM School of Engineering and Design (Garching)",
+      "url": "https://www.mec.ed.tum.de/en/am/research/current-projects/",
+      "fields": [
+        "humanoid",
+        "legged",
+        "control",
+        "planning"
+      ],
+      "fit": "high",
+      "focus": "Built the whole LOLA biped humanoid robot in-house. The main work is real-time step planning and gait control for walking in unstructured environments, plus studying human gait to improve planning and simulation for prosthetic legs; members' topics: walking on uneven-height ground, a humanoid foot with a tactile-sensor skin",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The research page lists no open positions; contact members such as Moritz Sattler (research assistant, moritz.sattler@tum.de) at Boltzmannstr. 15, 85748 Garching",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "LOLA: stable walking in environments with different heights (topic of M. Sattler)",
+        "Development of a foot for humanoid robots with a contact sensors skin"
+      ],
+      "src": [
+        {
+          "title": "Chair of Applied Mechanics — research projects",
+          "url": "https://www.mec.ed.tum.de/en/am/research/current-projects/"
+        },
+        {
+          "title": "Moritz Sattler staff page",
+          "url": "https://www.mec.ed.tum.de/en/am/staff/employees/scientific-employees/moritz-sattler"
+        }
+      ],
+      "unverified": [
+        "Number of members",
+        "Name of the chair holder on the research page (Rixen comes from Sattler's staff page, which says 'Prof. Rixen')",
+        "alumni",
+        "Open positions"
+      ]
+    },
+    {
+      "id": "rsi",
+      "name": "Chair of Robotics and Systems Intelligence — Machine Intelligence (MIRMI)",
+      "pi": "Sami Haddadin",
+      "dept": "TUM School of CIT / MIRMI",
+      "url": "https://ce.cit.tum.de/rsi/forschung/maschinenintelligenz",
+      "fields": [
+        "manipulation",
+        "rl",
+        "control"
+      ],
+      "fit": "low",
+      "focus": "Machine learning for embodied systems: tactile manipulation, grasp planning, learning optimal controllers (training function approximators with optimal-control solutions, e.g. quadrotor, manipulator), physics-informed learning, evolutionary robot synthesis; emphasis on transferring technology to industry/clinics",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "RSI — Machine Intelligence",
+          "url": "https://ce.cit.tum.de/rsi/forschung/maschinenintelligenz"
+        }
+      ],
+      "unverified": [
+        "Name of the head (Haddadin comes from search results, not this page)",
+        "Members",
+        "alumni",
+        "How to apply",
+        "MIRMI's Robot Learning Lab page could not be opened (404)"
+      ]
+    }
+  ],
+  "funding": [
+    "PhD positions at TUM are paid jobs advertised by each chair (TUM Graduate School page: you need a supervisor first and apply to the professor directly) — no TV-L E13 figure/percentage was found on the pages that could be read (the portal.mytum.de page has been closed and moved to jobs.tum.de)",
+    "If you have your own funding, state it in the first email to the professor (per the TUM GS page)"
+  ],
+  "funding_src": [
+    {
+      "title": "TUM Graduate School — requirements",
+      "url": "https://www.gs.tum.de/en/gs/path-to-a-doctorate/application/requirements/"
+    }
+  ],
+  "notes": "TUM's legged/humanoid base: ATARI (Khadiv; optimal control + learning) and Applied Mechanics (LOLA; planning/gait control). TUM charges high tuition at master's level for students from outside the EU/EEA (see reqs); whether PhD students who are employees pay tuition has not been confirmed"
+}

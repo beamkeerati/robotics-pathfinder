@@ -1,0 +1,153 @@
+{
+  "inst": "sjtu",
+  "directory": {"title": "หน้าโปรไฟล์อาจารย์ School of Mechanical Engineering (ไม่พบไดเรกทอรีแล็บรวมที่อ่านได้ จึงไล่จากหน้าอาจารย์และเว็บแล็บแต่ละแห่ง)", "url": "https://me.sjtu.edu.cn/en/FullTimeTeacher/gaofeng.html"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "rl2lab",
+      "name": "Real Life & Real Learning Lab (RL2 Lab)",
+      "pi": "Yue Gao",
+      "dept": "AI Institute / School of Computer Science, SJTU (และ Shanghai Innovation Institute)",
+      "url": "https://gaoyue.sjtu.edu.cn/",
+      "fields": ["legged", "humanoid", "rl", "perception", "manipulation", "hri"],
+      "fit": "high",
+      "focus": "แล็บหลักด้าน humanoid / quadruped / hexapod locomotion ด้วย reinforcement learning (sim-to-real, whole-body imitation, loco-manipulation) บน Unitree G1 และหุ่นขาอื่น นอกจากนี้ทำ vision-language-action สำหรับ navigation/manipulation และ social robotics",
+      "members": "ศาสตราจารย์ 1 · PhD 26 · MS 10 · ปริญญาตรี 6 · รวม 43 คน (นับจากหน้า Members)",
+      "members_n": 43,
+      "intl": "เว็บไซต์เป็นภาษาอังกฤษ PI จบ PhD จาก Cornell; หน้าเว็บไม่ได้ระบุว่ามีนักศึกษาต่างชาติหรือไม่",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (หน้า Members ไม่มีส่วน alumni)",
+      "join": "หน้าแรกประกาศรับ prospective PhD / Master / summer intern / นักศึกษาปริญญาตรี ให้ส่ง CV ทางอีเมล rl2lab.sjtu@gmail.com โดยใช้รูปแบบหัวเรื่องตามที่หน้าเว็บกำหนด [Prospective PhD/Master/Summer Internship] ชื่อ - สาขา - ปี ไม่มีหน้า Join แยก",
+      "levels": ["intern", "ms", "phd"],
+      "recent": [
+        "HiWET: Hierarchical World-Frame End-Effector Tracking for Long-Horizon Humanoid Loco-Manipulation (RSS 2026)",
+        "Coordinated Humanoid Robot Locomotion with Symmetry Equivariant Reinforcement Learning Policy (AAAI 2026)",
+        "Contrastive Forward Prediction Reinforcement Learning for Adaptive Fault-Tolerant Legged Robots (CoRL 2025)"
+      ],
+      "src": [
+        {"title": "Home", "url": "https://gaoyue.sjtu.edu.cn/"},
+        {"title": "Members", "url": "https://gaoyue.sjtu.edu.cn/members.html"},
+        {"title": "Biography", "url": "https://gaoyue.sjtu.edu.cn/biography.html"}
+      ],
+      "unverified": ["alumni ปลายทางของศิษย์เก่า", "ช่องทางรับนักศึกษาต่างชาติโดยเฉพาะ / ทุนของแล็บ", "สังกัดหลักของ PI (หน้าเว็บเขียนทั้ง AI Institute และ School of Computer Science)"]
+    },
+    {
+      "id": "gaofeng",
+      "name": "Feng Gao legged-robot group (Institute of Design and Control Engineering for Heavy Equipment)",
+      "pi": "Feng Gao",
+      "dept": "School of Mechanical Engineering (หัวหน้า State Key Laboratory of Mechanical System and Vibration)",
+      "url": "https://me.sjtu.edu.cn/en/FullTimeTeacher/gaofeng.html",
+      "fields": ["legged", "control", "field"],
+      "fit": "high",
+      "focus": "กลุ่มของ Prof. Feng Gao ทำกลไกและหุ่นยนต์ขาเชิงกล (quadruped / hexapod / parallel-leg) หน้าโปรไฟล์ระบุโครงการ 863 ด้าน quadruped bionic robot และงานตีพิมพ์เรื่อง hexapod ก้าวข้ามสิ่งกีดขวาง, quadruped quasi-passive walking, สิทธิบัตรหุ่นเดินสี่ขา เน้นการออกแบบกลไกมากกว่า RL",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าโปรไฟล์ไม่มีข้อมูลรับนักศึกษา อีเมลที่ระบุคือ fengg@sjtu.edu.cn (ไม่ได้ระบุว่าใช้สำหรับนักศึกษา) สมัครผ่านระบบรับนักศึกษานานาชาติของ SJTU สาขา Mechanical Engineering ส่วนการอีเมลหาอาจารย์ก่อนเป็นข้อแนะนำทั่วไป ไม่ได้มาจากหน้าเว็บ",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Tian et al. 2016: external disturbance identification for quadruped with parallel-serial leg structure (Int. J. Mech. Mater. Des.)",
+        "Xu et al. 2016: six-legged robot stepping over obstacles by indirect force estimation (Chin. J. Mech. Eng.)",
+        "Pan and Gao 2017: position model complexity of walking robots with different parallel leg topologies (Mech. Mach. Theory)"
+      ],
+      "src": [
+        {"title": "Feng Gao faculty profile (English)", "url": "https://me.sjtu.edu.cn/en/FullTimeTeacher/gaofeng.html"},
+        {"title": "Feng Gao faculty profile (teacher_directory)", "url": "https://me.sjtu.edu.cn/teacher_directory1/gaofeng.html"}
+      ],
+      "unverified": ["เว็บส่วนตัว gf.sjtu.edu.cn โหลดไม่ได้ จึงไม่มีรายชื่อสมาชิก/alumni/งานล่าสุด", "งานล่าสุดที่อ่านได้มีแค่ปี 2016-2017 จากหน้าโปรไฟล์ (ข่าวหุ่น hexapod guide robot ที่เห็นจากการค้นหาไม่ได้เปิดอ่านเอง)", "ชื่อแล็บเฉพาะของกลุ่มขา", "การรับนักศึกษาต่างชาติ"]
+    },
+    {
+      "id": "hejun",
+      "name": "Jun He group (wheel-legged planetary rovers / space robots)",
+      "pi": "Jun He",
+      "dept": "School of Mechanical Engineering (Institute of Design and Control Engineering for Heavy Equipment)",
+      "url": "https://me.sjtu.edu.cn/en/FullTimeTeacher/hejun.html",
+      "fields": ["legged", "control", "planning", "field"],
+      "fit": "medium",
+      "focus": "ออกแบบและควบคุมรถสำรวจดาวแบบล้อ-ขา (wheel-legged rover) ด้วย terrain-adaptive control และ MPC, วางแผนการเคลื่อนที่ และหุ่นยนต์อวกาศ/ดาวเทียม มีบทความ review เรื่อง multi-legged robots และหุ่นขาสำหรับสำรวจดาวเคราะห์น้อย",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าโปรไฟล์ไม่ได้ระบุการรับนักศึกษา มีลิงก์ไปหน้า Job Opportunity ของคณะเท่านั้น",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Zhu, He et al.: probabilistic path planning for a wheel-legged rover (IEEE T-RO 2025)",
+        "Stiffness optimization for wheel-legged rovers (Mechanism and Machine Theory 2024)",
+        "Terrain-adaptive wheel speed allocation for wheel-legged rover, TAWL (IEEE/ASME T-Mech 2022)"
+      ],
+      "src": [
+        {"title": "Jun He faculty profile", "url": "https://me.sjtu.edu.cn/en/FullTimeTeacher/hejun.html"}
+      ],
+      "unverified": ["สมาชิก/alumni", "เว็บแล็บของกลุ่ม (ช่อง Website ในโปรไฟล์ว่าง)", "การรับนักศึกษาต่างชาติ"]
+    },
+    {
+      "id": "raplab",
+      "name": "Robotics Autonomy and Planning Lab (RAP Lab)",
+      "pi": "Zhongqiang (Richard) Ren",
+      "dept": "Global College (UM-SJTU Joint Institute)",
+      "url": "https://rap-lab.github.io/",
+      "fields": ["planning", "control", "field"],
+      "fit": "medium",
+      "focus": "motion planning และ path planning สำหรับหุ่นยนต์เดี่ยวและหลายตัว ใช้ combinatorial search, optimal control (มีงาน Horizon-Optimal Trajectory Optimization) และ mixed integer programming หัวข้อเด่นคือ multi-agent path finding, multi-agent motion planning, moving-target TSP ไม่ใช่งานหุ่นขา แต่ใกล้สาย optimal control / planning",
+      "members": "อาจารย์ 1 · postdoc 1 · PhD 3 · MS 3 · ปริญญาตรี 6 · staff 1 · รวม 15 คน (นับจากหน้า Team ที่เปิดอ่านวันนี้)",
+      "members_n": 15,
+      "intl": "เว็บเป็นสองภาษา อังกฤษ/จีน หน้าเว็บไม่ได้บอกจำนวนนักศึกษาต่างชาติ PI จบ PhD จาก CMU",
+      "alumni": "ศิษย์เก่า 6 คน: PhD ที่ UC Berkeley 1 · PhD ที่ NUS 1 · MS ที่ NTU Singapore 1 · MS ที่ CMU 1 · MS ที่ JHU 1 · intern ต่อที่ CMU 1 (ส่วนใหญ่เป็นผู้ช่วยวิจัยระดับปริญญาตรี) ทิศทางคือไปเรียนต่อต่างประเทศ ไม่มีใครไปบริษัทตามหน้าเว็บ",
+      "join": "หน้าแรกประกาศหา staff และ postdoc ให้อีเมลหา Prof. Ren และระบุว่านักศึกษาที่ขอสมัครแบบ 保研 หากไม่ได้รับตอบกลับให้ถือว่าปฏิเสธ (อีเมลมาก) หน้า Team ไม่มี intern ที่มีชื่อ แต่ alumni บางคนเป็น remote intern จึงน่าอีเมลถามได้",
+      "levels": ["intern", "ms", "phd", "postdoc"],
+      "recent": [
+        "Horizon-Optimal Trajectory Optimization (หน้าโครงการ พ.ค. 2026)",
+        "Moving Target TSP (IEEE T-RO 2025); ICRA 2025 Best Paper Finalist (MT-TSP 3D)",
+        "Probabilistic connectivity and ergodic optimization for multi-robot (RSS 2025)"
+      ],
+      "src": [
+        {"title": "Home (mirror เก็บ 2026-06-03)", "url": "https://rap-lab.github.io/"},
+        {"title": "Team", "url": "https://rap-lab.github.io/team/"},
+        {"title": "Zhongqiang Ren page (mirror เก็บ 2026-06-03)", "url": "https://rap-lab.github.io/team/zren/"}
+      ],
+      "unverified": ["จำนวนนักศึกษาต่างชาติ", "alumni ที่ไปทำงานบริษัท", "หน้า Team อ่านสดวันนี้ ส่วนหน้าแรกและรายละเอียดงานอ่านจาก mirror ที่เก็บ 2026-06-03"]
+    },
+    {
+      "id": "irmv",
+      "name": "Intelligent Robotics and Machine Vision Lab (IRMV Lab)",
+      "pi": "",
+      "dept": "School of Automation and Intelligent Sensing (Department of Automation)",
+      "url": "https://irmv.sjtu.edu.cn",
+      "fields": ["perception", "manipulation", "aerial", "driving", "medical", "soft", "rl"],
+      "fit": "low",
+      "focus": "visual perception และ visual servoing ในสภาพแวดล้อมไม่เป็นระเบียบ: grasping, UAV, soft robots, medical robots, autonomous driving, multi-agent control และ RL ไม่ใช่งานหุ่นขา",
+      "members": "อาจารย์ 10 · postdoc 9 · PhD 54 · MS 48 · รวม 121 คน (นับจากหน้า Team)",
+      "members_n": 121,
+      "intl": "เว็บเป็นภาษาอังกฤษ ไม่ระบุนักศึกษาต่างชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (มีลิงก์ Alumni แต่ไม่มีรายการ)",
+      "join": "หน้าแรกประกาศรับ faculty, postdoc, PhD และ Master ให้ดูรายละเอียดที่ส่วน open positions ในหน้า Contact (ไม่ได้เปิดอ่านเอง)",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": [
+        "IEEE T-RO (ข่าว ต.ค. 2026)",
+        "Science Advances (ข่าว 20 ต.ค. 2026)",
+        "6 papers at NeurIPS 2026 (ข่าว 25 ก.ย. 2026)"
+      ],
+      "src": [
+        {"title": "Home", "url": "https://irmv.sjtu.edu.cn"},
+        {"title": "Team", "url": "http://irmv.sjtu.edu.cn/team/"}
+      ],
+      "unverified": ["ชื่อหัวหน้าแล็บ (หน้าแรกพูดถึง Prof. Hesheng Wang เฉพาะในข่าวรางวัล ไม่ยืนยันว่าเป็น PI)", "alumni", "งานด้านหุ่นขา (ไม่พบ)"]
+    }
+  ],
+  "funding": [
+    "Chinese Government Scholarship (CSC): สมัครได้ 2 ช่องทาง ผ่าน SJTU (Type B เลือก Apply for Scholarship through SJTU และลงทะเบียน CSC ใช้รหัสหน่วยงาน 10248) หรือผ่านสถานทูต/กงสุลจีนในประเทศตน (Type A) เลือกได้ช่องทางเดียว หน้า SJTU ไม่ระบุจำนวนเงินของ ป.โท/เอก (ให้ดูตามเว็บ CSC)",
+    "Shanghai Government Scholarship: รวมเข้ากับ SJTU Scholarship แล้ว ผู้สมัครบัณฑิตศึกษาไม่ต้องสมัครแยก เลือก Apply for scholarships through SJTU ตอนส่งใบสมัคร หน้าเว็บไม่ระบุจำนวนเงิน",
+    "SJTU Scholarship (ป.โท/ป.เอกนานาชาติ): หน้า SJTU ระบุว่าครอบคลุมเงินเลี้ยงชีพรายเดือน ค่าเทอมมาตรฐาน ประกันสุขภาพ และเงินช่วยค่าที่พักบางส่วน แต่ไม่ระบุจำนวนเงินสำหรับ ป.โท/เอก (ตัวเลขที่เห็นบนหน้าเป็นของปริญญาตรี ห้ามนำมาใช้)",
+    "Tuition Waiver Scholarship (ป.โท): ยกเว้นค่าเทอมมาตรฐานและประกันสุขภาพ ไม่มีเงินเลี้ยงชีพ/ที่พัก บางคณะมี school/college scholarship แยก",
+    "ค่าเทอม Global College ตามหน้า gc.sjtu.edu.cn วันที่ตรวจ 2026-11-24: ป.โท CNY 100,000/ปี, ป.เอก CNY 90,000/ปี (อ่านซ้ำ 2 ครั้งได้ค่าเท่ากัน) ซึ่งต่างจากสำเนาที่เก็บไว้เมื่อ มิ.ย. 2026 ที่เป็น CNY 28,900/ปี (ป.โท) และ 45,500/ปี (ป.เอก) ต้องเปิดหน้าตรวจเองอีกครั้งก่อนตัดสินใจ",
+    "SJTU ไม่มีหอพักฟรี หอพักในมหาวิทยาลัย CNY 80-160/วัน จำนวนจำกัด ไม่รับประกัน (หน้า Global College)"
+  ],
+  "funding_src": [
+    {"title": "SJTU Chinese Government Scholarship", "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/60"},
+    {"title": "SJTU Shanghai Government Scholarship", "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/61"},
+    {"title": "SJTU Scholarship (Master's/Doctoral)", "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/62"},
+    {"title": "Global College graduate tuition fees and scholarships", "url": "https://gc.sjtu.edu.cn/admission/graduate-admission/tuition-fees-and-scholarships/"}
+  ],
+  "notes": "ค่าเทอมบนหน้า Global College เปลี่ยนไปมากเมื่อเทียบกับสำเนา มิ.ย. 2026 (ป.โท 28,900 เป็น 100,000 CNY/ปี) ให้ยืนยันกับ gc-gradadm@sjtu.edu.cn ก่อนใช้ตัวเลขใด ๆ ในไฟล์นี้แล็บที่เป็น legged RL โดยตรงมีแค่ RL2 Lab (Yue Gao) ส่วนกลุ่ม Feng Gao เน้นกลไก IRMV ไม่ใช่งานหุ่นขา ใส่ตามที่ผู้ใช้ขอ"
+}

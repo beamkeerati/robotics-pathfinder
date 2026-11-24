@@ -1,0 +1,66 @@
+{
+  "inst": "postech",
+  "checked": "2026-11-24",
+  "city": "Pohang",
+  "currency": "KRW",
+  "monthly": {
+    "rent": {
+      "low": 149000,
+      "high": 700000,
+      "note": "low = POSTECH master's-PhD dormitory, standard double room KRW 149,000/month (Spring 2026 semester); single room 225,000-267,000; 24 Community 319,000-404,000; high = upper end of the Study in Korea range"
+    },
+    "food": {
+      "low": 200000,
+      "high": 300000,
+      "note": "Study in Korea: food KRW 200,000-300,000/month"
+    },
+    "transport": {
+      "low": 50000,
+      "high": 100000,
+      "note": "Study in Korea: transport KRW 50,000-100,000/month"
+    },
+    "insurance": {
+      "low": null,
+      "high": null,
+      "note": "Study in Korea includes health insurance and phone in the 'other' category, with no separate figure; GKS/KAIST scholarships cover national health insurance (see the tax note)"
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": "Included in the 'other' category as shown by Study in Korea"
+    },
+    "other": {
+      "low": 100000,
+      "high": 200000,
+      "note": "Study in Korea: other expenses KRW 100,000-200,000, including phone and health insurance"
+    }
+  },
+  "official_total": "Study in Korea (NIIED) estimates international students' living costs at about KRW 750,000-1,000,000 per month (the sub-categories add up to about KRW 850,000-1,300,000, a difference the website does not explain)",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "No official page found stating whether scholarship money (GKS/university scholarships) is taxed. For salaried work: NHIS states the 2026 health insurance rate = 7.19% of wages, split equally (employee about 3.595%), and the long-term care premium 0.9448% of the same base (calculated as a share of the health premium); no official net-pay calculation example found, and no total percentage (pension/employment/income tax) is given"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "Study in Korea (NIIED) - Living expenses",
+      "url": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do"
+    },
+    {
+      "title": "NHIS - Contribution Rate",
+      "url": "https://www.nhis.or.kr/english/wbheaa02500m01.do"
+    },
+    {
+      "title": "POSTECH - Dormitory",
+      "url": "https://postech.ac.kr/eng/student-life/dormitory.do"
+    }
+  ],
+  "unverified": [
+    "No official example of the four deductions (tax/social insurance) for calculating net pay found",
+    "No official visa fee / deposit / air ticket figures found",
+    "The category figures are nationwide midpoints, not specific to the city",
+    "The POSTECH dormitory fee table was read from text extracted from a distorted table, with columns matched in order"
+  ]
+}

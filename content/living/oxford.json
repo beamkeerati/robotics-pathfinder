@@ -1,0 +1,69 @@
+{
+ "inst": "oxford",
+ "checked": "2026-11-24",
+ "city": "Oxford",
+ "currency": "GBP",
+ "monthly": {
+  "rent": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  }
+ },
+ "official_total": "Oxford ประเมินว่านักศึกษาบัณฑิตคนเดียวแบบเต็มเวลาใช้ £1,405–2,105 ต่อเดือน ในปี 2026-27 (ไม่รวมค่าเรียน; แนะนำให้คูณจำนวนเดือน) — อ่านจากผลค้นหาของหน้า ox.ac.uk เพราะเปิดหน้าตรงไม่ได้ (403)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "ทุนปริญญาเอก UKRI ขั้นต่ำ £21,805 ต่อปี (London weighting £23,805) สำหรับ 1 ต.ค. 2026 ตามหน้า UKRI ซึ่งไม่พูดถึงภาษี; หน้าทุนวิจัยของ University of Bristol ระบุว่า 'Payments are in the form of a stipend, which is not considered taxable income' และ 'Full-time postgraduate research students are not deemed to be employed by the University' (ใช้เป็นหลักฐานว่า stipend ไม่เสียภาษี; เงินที่ได้จากสอนหรือเป็นลูกจ้างแยกต่างหากอาจต้องเสียภาษี — ยังไม่ได้ยืนยันกับหน้า HMRC)"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "UKRI - Get a studentship to fund your doctorate",
+   "url": "https://www.ukri.org/apply-for-funding/studentships-and-doctoral-training/get-a-studentship-to-fund-your-doctorate/"
+  },
+  {
+   "title": "University of Bristol - PhD studentships: terms and conditions",
+   "url": "https://www.bristol.ac.uk/fees-funding/postgraduate/terms-conditions/"
+  },
+  {
+   "title": "GOV.UK - Student visa: money you need (UKVI maintenance)",
+   "url": "https://www.gov.uk/student-visa/money"
+  },
+  {
+   "title": "Oxford - Graduate living costs (search result; page returned 403)",
+   "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/living-costs"
+  }
+ ],
+ "unverified": [
+  "ตัวเลขรายเดือนของ Oxford ยังไม่ได้เปิดหน้าเต็ม (403) และไม่มีตัวแยกหมวด",
+  "UKVI: ตัวเลขข้อกำหนดทางการเงินวีซ่า (นอกลอนดอน £1,171 ต่อเดือน สูงสุด 9 เดือน) เป็นเกณฑ์วีซ่า ไม่ใช่ประมาณการงบของ Oxford",
+  "ผลค้นหาแจ้งว่าตัวเลข UKVI จะปรับขึ้นหลัง 30 พ.ย. 2026 แต่ไม่ได้ยืนยันบน GOV.UK"
+ ]
+}

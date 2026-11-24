@@ -1,0 +1,39 @@
+{
+  "inst": "sii",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "Applicants and selectees of Shanghai Innovation Institute (SII), combined from 5 selection camps across 45 fields (PhD and master's not separated, cohort not specified)",
+      "value": "More than 3,300 applicants · more than 800 selected (5 selection camps)",
+      "year": "2025",
+      "official": false,
+      "note": "Reported by China Daily in Sep 2025, citing the institute's data; share of international students not stated",
+      "src": {
+        "title": "China Daily — Shanghai Innovation Institute first anniversary (15 Sep 2025)",
+        "url": "https://www.chinadaily.com.cn/a/202509/15/WS68c7d679a3108622abca0dad_2.html"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "Number of SII mentors",
+      "value": "81 full-time faculty · more than 130 adjunct faculty · more than 120 industry mentors",
+      "year": "2025",
+      "official": true,
+      "note": "From the Shanghai government's news page (1-year anniversary); the publisher is a government body, not SII itself; use only to gauge cohort size",
+      "src": {
+        "title": "Shanghai Innovation Institute marks first anniversary with AI innovations",
+        "url": "https://english.shanghai.gov.cn/en-IndustrialInnovation-Scitechcenter/20250916/4d6fd38abb7a4ebeaadda4aeac20da8b.html"
+      }
+    }
+  ],
+  "signals": [
+    "SII selects through intensive training camps and hackathons, not mainly by academic scores (per media reports)"
+  ],
+  "read": "Our assessment: SII values real ability, which suits someone with legged-robot/RL work, but we did not find whether it admits international students in the same way",
+  "unverified": [
+    "Intake numbers split by PhD/master's, and any international quota",
+    "Cohort size at the first intake",
+    "Number of participants in each selection camp"
+  ]
+}

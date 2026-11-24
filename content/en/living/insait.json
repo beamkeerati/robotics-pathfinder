@@ -1,0 +1,69 @@
+{
+ "inst": "insait",
+ "checked": "2026-11-24",
+ "city": "Sofia",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": null,
+   "high": null,
+   "note": "Sofia University dormitory about 50–70 BGN per month (Sofia University page) — in leva, not converted to EUR, and INSAIT students are not directly SU students, so no figure entered"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  }
+ },
+ "official_total": "",
+ "official": false,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "INSAIT: 'full PhD fellowships at EUR 39,684 gross per year' (PhD page) but the FAQ page says '36,000 EUR / year gross' — the two pages contradict each other; both are gross figures and neither page gives a net amount, tax or social security"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "INSAIT - PhD at INSAIT",
+   "url": "https://insait.ai/phd/"
+  },
+  {
+   "title": "INSAIT - PhD Program FAQ",
+   "url": "https://insait.ai/phd-program-frequently-asked-questions/"
+  },
+  {
+   "title": "Sofia University - Being a student in Sofia",
+   "url": "https://uni-sofia.bg/index.php/eng/admission/international_students/being_a_student_in_sofia"
+  },
+  {
+   "title": "Educations.com - Study in Bulgaria: Housing",
+   "url": "https://educations.com/study-guides/europe/study-in-bulgaria/housing-20579"
+  }
+ ],
+ "unverified": [
+  "No Sofia living costs found from official pages (Educations.com, an external site, gives a range of EUR 300–500 including rent, food, transport but does not say whether it is Sofia or the whole country, so it is not entered in the category figures)",
+  "INSAIT net salary, Bulgarian income tax rate, and health insurance paid by INSAIT: the INSAIT pages do not mention them",
+  "The fellowship figures conflict (39,684 vs 36,000 EUR per year)"
+ ]
+}

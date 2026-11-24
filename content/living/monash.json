@@ -1,0 +1,76 @@
+{
+ "inst": "monash",
+ "city": "Melbourne (Clayton)",
+ "currency": "AUD",
+ "monthly": {
+  "rent": {
+   "low": 1192,
+   "high": 1950,
+   "note": "รายสัปดาห์ ×13/3: ห้องแชร์ย่าน Clayton 275–380/สัปดาห์ (low = 275); ที่พักในแคมปัส 350–450/สัปดาห์ รวมสาธารณูปโภค (high = 450)"
+  },
+  "food": {
+   "low": 650,
+   "high": 2167,
+   "note": "Monash ให้ 'ของชำและกินนอกบ้าน' 150–500/สัปดาห์; ปลายบนคือกินนอกบ้านบ่อย"
+  },
+  "transport": {
+   "low": 108,
+   "high": 217,
+   "note": "25–50/สัปดาห์ (บัตร Myki)"
+  },
+  "insurance": {
+   "low": 70,
+   "high": 70,
+   "note": "OSHC นักเรียนเดี่ยว 12 เดือน 838 ดอลลาร์ ÷ 12 = 70 (ราคา Allianz ที่ ANU แสดง ตั้งแต่ 1 ก.ค. 2026; ใช้เป็นตัวแทนประเทศ ราคาจริงแต่ละผู้ให้บริการต่างกัน) นับเฉพาะถ้าทุนไม่จ่ายให้"
+  },
+  "phone": {
+   "low": 87,
+   "high": 199,
+   "note": "โทร+อินเทอร์เน็ต 20–46/สัปดาห์"
+  },
+  "other": {
+   "low": 173,
+   "high": 347,
+   "note": "สาธารณูปโภค (แก๊ส น้ำ ไฟ) 40–80/สัปดาห์ ไม่รวมในห้องแชร์ส่วนใหญ่; ไม่มีตัวเลขค่าหนังสือ/สันทนาการ (Monash บอกว่าไม่รวม)"
+  }
+ },
+ "official_total": "Monash ประเมินนักศึกษาต่างชาติคนเดียวต้องใช้ 30,000–45,000 ดอลลาร์ออสเตรเลีย/ปี (≈2,500–3,750/เดือน ÷12) ไม่รวมค่าเล่าเรียน ตำรา รถยนต์ และสังคม; Home Affairs กำหนดแสดงเงินค่าครองชีพขั้นต่ำ 29,710/ปี (≈2,476/เดือน) สำหรับวีซ่า",
+ "official": true,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "ทุน RTP ที่ UTS: หน้าทางการของ UTS ระบุ living allowance 40,500 ดอลลาร์/ปี และเป็น tax-free; ไม่ใช่ว่าทุกมหาวิทยาลัยใช้ตัวเลขเดียวกัน และไม่ได้โหลดหน้าภาครัฐที่ยืนยันกฎภาษีโดยตรง. ไม่ประมาณภาษีเงินเดือน (salary_deduction_pct = null)"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "Monash: Cost of living (อ่านผ่านสรุปผลค้นหา; โหลดตรงไม่ได้ HTTP 403)",
+   "url": "https://www.monash.edu/study/why-choose-monash/our-locations/life-in-melbourne/cost-of-living"
+  },
+  {
+   "title": "Monash Accommodation: Private rental (Clayton shared AUD 275-380/week)",
+   "url": "https://monash.edu/accommodation/students/private-rental"
+  },
+  {
+   "title": "ANU: Overseas Student Health Cover - cost (Allianz, from 1 July 2026)",
+   "url": "https://www.anu.edu.au/students/program-administration/fees-payments/overseas-student-health-cover-duration-costs"
+  },
+  {
+   "title": "UTS: Australian Government Research Training Program Stipend (AUD 40,500 tax-free)",
+   "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/australian-government-research-training-program-stipend"
+  },
+  {
+   "title": "Home Affairs: Student visa (subclass 500) - 12-month living cost AUD 29,710 (อ่านผ่านสรุปผลค้นหา; โหลดหน้าตรงไม่ได้ HTTP 403)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+  }
+ ],
+ "unverified": [
+  "ค่าธรรมเนียมวีซ่านักเรียนเพิ่มจาก 2,000 เป็น 2,500 ดอลลาร์ ตั้งแต่ 1 ก.ค. 2026 ตามสรุปผลค้นหาจาก Study Australia (หน้าตรงโหลดไม่ได้ 404) จึงไม่ใส่ใน one_off",
+  "AUD 29,710 ของ Home Affairs คือ 'จำนวนเงินขั้นต่ำที่ต้องแสดงเพื่อขอวีซ่า' ไม่ใช่งบใช้จริง และอ่านผ่านสรุปผลค้นหา",
+  "OSHC: ไม่ทราบว่าทุนของมหาวิทยาลัยนี้จ่ายให้หรือไม่",
+  "ค่าเช่าและอื่น ๆ เป็นช่วงประมาณการของมหาวิทยาลัย (ไม่การันตี)",
+  "Monash ทุกหน้าโหลดตรงไม่ได้ (HTTP 403) ตัวเลขมาจากสรุปผลค้นหาที่อ้างหน้า Monash; ควรตรวจซ้ำ",
+  "ไม่ทราบปีของตัวเลข Monash"
+ ],
+ "checked": "2026-11-24"
+}

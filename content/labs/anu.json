@@ -1,0 +1,84 @@
+{
+  "inst": "anu",
+  "directory": {"title": "ANU School of Engineering — Research clusters and groups; ANU School of Computing — Robotics group", "url": "https://eng.anu.edu.au/research"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "anu-str",
+      "name": "Systems Theory and Robotics Group (STR)",
+      "pi": "Robert Mahony",
+      "dept": "School of Engineering, ANU College of Systems and Society (Mechatronics cluster)",
+      "url": "https://eng.anu.edu.au/people/robert-mahony",
+      "fields": ["control", "aerial", "slam", "perception"],
+      "fit": "medium",
+      "focus": "ทฤษฎีระบบ nonlinear และการควบคุมที่ประยุกต์กับหุ่นยนต์และ computer vision: nonlinear attitude/state estimation (Mahony filter), quadrotor control ที่เป็นมาตรฐานอุตสาหกรรมโดรน, geometric optimisation, visual state estimation, การประมวลผล event camera แบบ asynchronous และ inertial navigation รุ่นใหม่ — Mahony เป็น FAA, FTSE, FIEEE; เหมาะกับคนที่อยากได้พื้นฐาน control/estimation มากกว่า legged locomotion",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้าโปรไฟล์ไม่มีรายชื่อนักศึกษา; หน้าสาขา Mechatronics ลิงก์ไปรายชื่อทั้งคลัสเตอร์ ไม่ได้นับ)",
+      "members_n": null,
+      "intl": "เว็บเป็นภาษาอังกฤษ ไม่พบสัดส่วนนักศึกษาต่างชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ต้องได้ supervisor สนับสนุนก่อน (School of Engineering ระบุว่าไม่รับเข้าหากไม่มี supervisor): ส่งอีเมลพร้อม CV และ research proposal สั้น ๆ → ถ้า supervisor สนใจจะติดต่อกลับ → ยื่นใบสมัครทางการ",
+      "levels": ["ms", "phd"],
+      "recent": ["Mahony ได้รับเลือกเป็น Fellow ของ ATSE ปี 2025 จากงานบุกเบิก aerial robotics และ state estimation", "Mahony filter (ตัวกรอง attitude estimation)", "Asynchronous algorithms for event-camera data"],
+      "src": [
+        {"title": "Robert Mahony (ANU School of Engineering)", "url": "https://eng.anu.edu.au/people/robert-mahony"},
+        {"title": "Aerial robotics pioneer joins ATSE Fellowship", "url": "https://systems.anu.edu.au/news/2025/09/24/aerial-robotics-pioneer-joins-prestigious-atse-fellowship"},
+        {"title": "Mechatronics cluster (ANU Engineering)", "url": "https://eng.anu.edu.au/research/clusters/mechatronics"}
+      ],
+      "unverified": ["จำนวนสมาชิกและศิษย์เก่า", "ผลงานรายปีล่าสุดพร้อม venue", "ว่ามีงาน legged robotics หรือไม่ (ไม่พบ)"]
+    },
+    {
+      "id": "anu-robotics-comp",
+      "name": "Robotics Group, ANU School of Computing",
+      "pi": "Hanna Kurniawati",
+      "dept": "School of Computing, ANU College of Systems and Society",
+      "url": "https://comp.anu.edu.au/research/groups/robotics/",
+      "fields": ["planning", "rl", "manipulation", "hri"],
+      "fit": "medium",
+      "focus": "sequential decision-making สำหรับหุ่นยนต์: motion planning, task and motion planning (TAMP), manipulation planning, multi-robot planning, planning ภายใต้ความไม่แน่นอน (partially observable), motion planning ที่มี safety constraints, Bayesian Reinforcement Learning และ integrated planning and learning; ประยุกต์กับ asset maintenance และ helicopter emergency medical services. Hanna Kurniawati เป็น SmartSat CRC Chair in System Autonomy; Rahul Shome (Senior Lecturer) เน้น planning สำหรับ collaborative automation และได้ King-Sun Fu Memorial Best Paper Honourable Mention ที่ ICRA 2025",
+      "members": "ผู้วิจัยหลัก 2 คน (Kurniawati, Shome) · PhD ของ Shome 3 คน ตามหน้าโปรไฟล์ (Arkapravo Nandi, Hao Lu, Subhransu Bhattacharjee) — ไม่ใช่จำนวนรวม",
+      "members_n": null,
+      "intl": "เว็บเป็นภาษาอังกฤษ; หน้า Join us บอกว่ากำลังรับ PhD, research engineers/assistants และ postdocs หลายตำแหน่ง",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้า Join Robotics ระบุว่ากลุ่มวางแผนรับ PhD หลายคน, Research Engineers/Assistants และ Postdocs ด้าน planning/decision-making; ติดต่อ robotics.comp.cecc ที่ anu.edu.au หรืออีเมลอาจารย์ (Rahul Shome แจ้งว่ามีตำแหน่ง PhD และ research position เรื่อง collaborative automation); ทุน PhD ขั้นต่ำ AUD 34K ต่อปี ปลอดภาษี (ตัวเลขเก่าบนหน้า Join — อัตรา RTP ปี 2027 คือ AUD 40,475)",
+      "levels": ["phd", "postdoc", "ms"],
+      "recent": ["Shome et al., IEEE Transactions on Robotics — ได้รับ King-Sun Fu Memorial Best Paper Award Honourable Mention ที่ ICRA 2025", "Project: Algorithms in Robotics for Task and Motion Planning (diffusion policies ใน TAMP, HRI ใน task-level reasoning)", "Tappy — research platform for autonomous decision-making (ข่าวของกลุ่ม)"],
+      "src": [
+        {"title": "Robotics group (ANU School of Computing)", "url": "https://comp.anu.edu.au/research/groups/robotics/"},
+        {"title": "Join Robotics (ANU School of Computing)", "url": "https://comp.anu.edu.au/join/robotics/"},
+        {"title": "Rahul Shome (ANU School of Computing)", "url": "https://comp.anu.edu.au/people/rahul-shome"}
+      ],
+      "unverified": ["จำนวนสมาชิกทั้งกลุ่ม", "ศิษย์เก่า", "ข้อมูล venue ของ paper อื่นนอกจาก ICRA 2025 award", "ไม่พบงาน legged locomotion"]
+    },
+    {
+      "id": "anu-ciicada",
+      "name": "CIICADA Lab (Control, Information, Intelligence, Communications, Automation, Decision, and Autonomy)",
+      "pi": "",
+      "dept": "School of Engineering, ANU College of Systems and Society (inter-cluster lab)",
+      "url": "https://eng.anu.edu.au/research/groups/CIICADA-lab",
+      "fields": ["control", "planning", "other"],
+      "fit": "low",
+      "focus": "แล็บข้ามคลัสเตอร์ด้าน control, optimisation, game theory, systems and control theory, autonomy, quantum systems และ complex networks; ครอบคลุมการประยุกต์ในหุ่นยนต์ โทรคมนาคม พลังงาน และกลาโหม — เน้นทฤษฎี/คณิตศาสตร์พื้นฐาน ไม่ใช่งานหุ่นยนต์ขา",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ติดต่อ supervisor ที่รายชื่อบนหน้า People ของ School of Engineering (กรองตามคลัสเตอร์ Mechatronics) ตามขั้นตอน PhD ของ ANU",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [{"title": "CIICADA Lab", "url": "https://eng.anu.edu.au/research/groups/CIICADA-lab"}],
+      "unverified": ["หัวหน้าแล็บ", "จำนวนสมาชิก", "ผลงาน"]
+    }
+  ],
+  "funding": [
+    "ANU Australian Government RTP Stipend Scholarship: AUD 40,475 ต่อปี (อัตราเต็มเวลา 2027) จ่ายทุก 2 สัปดาห์ นาน 3.5 ปี (PhD); นักศึกษาต่างชาติที่ได้ RTP จะได้ OSHC reimbursement ภายใต้ RTP Fee Offset",
+    "ANU University Research Scholarship (URS): AUD 40,475 ต่อปี (อัตรา 2027) นาน 3.5 ปี (PhD) / 1.5 ปี (MPhil); ต้องมีผลเกียรตินิยมอันดับ 1 (H1) หรือเทียบเท่า; รวมค่าเดินทาง/ย้ายถิ่นฐานไปแคนเบอร์รา, thesis allowance, dependent child allowance",
+    "ไม่ต้องสมัครแยก — ติ๊ก 'Australia: ANU – Other Scholarship' ในใบสมัคร HDR เพื่อเข้าพิจารณาทุนทั้งหมด",
+    "หน้ากลุ่ม Robotics (School of Computing) บอกว่าทุน PhD ขั้นต่ำ AUD 34K ต่อปีปลอดภาษี — ตัวเลขเก่ากว่าอัตรา 2027"
+  ],
+  "funding_src": [
+    {"title": "Research Degree Scholarships (ANU Research)", "url": "https://research.anu.edu.au/postgraduate-research-candidates/research-degree-scholarships"},
+    {"title": "ANU University Research Scholarships", "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships"},
+    {"title": "Australian Government RTP Stipend (ANU)", "url": "https://study.anu.edu.au/scholarships/find-scholarship/australian-government-research-training-program-rtp-stipend"}
+  ],
+  "notes": "ANU ไม่มีกลุ่ม legged locomotion/RL locomotion ที่พบบนเว็บทางการ กลุ่มที่ใกล้ที่สุดคือ planning/RL (School of Computing) และ nonlinear control/estimation (Mahony). มหาวิทยาลัยจัดโครงสร้างใหม่เป็น ANU College of Systems and Society (School of Engineering + School of Computing); ทุนขึ้นกับการได้ supervisor ก่อน (School of Engineering: 'cannot be accepted … without the support of an ANU Engineering researcher')"
+}

@@ -1,0 +1,39 @@
+{
+  "inst": "insait",
+  "directory": {"title": "INSAIT Vision Group – People page", "url": "https://vision.insait.ai/people/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "vision",
+      "name": "Vision Group at INSAIT (Computer Vision & Robotics)",
+      "pi": "Luc Van Gool",
+      "dept": "INSAIT, Sofia University 'St. Kliment Ohridski'",
+      "url": "https://vision.insait.ai",
+      "fields": ["rl", "manipulation", "perception", "other"],
+      "fit": "medium",
+      "focus": "กลุ่ม computer vision และ multimodal AI ที่มีสายหุ่นยนต์: robotics foundation models สำหรับ physical AI — VLA, dexterous manipulation, sim-to-real transfer, embodied perception และการเรียนรู้จากประสบการณ์ของมนุษย์/หุ่นยนต์ (โครงการเช่น LADDER, AR-VLA) ไม่ได้ระบุสาย legged locomotion",
+      "members": "faculty 4 · postdoc/research scientist 5 · PhD 23 · รวม 32 คน (นับจากหน้า People; ไม่รวม visitor 2); หน้าติดแท็ก Robotics ให้ PhD 4 คน (Nikolay Nikolov, Giuliano Albanese, Anna-Maria Halacheva, Sombit Dey)",
+      "members_n": 32,
+      "intl": "ภาษาทำงานคือภาษาอังกฤษ; รายชื่อสมาชิกมีหลายสัญชาติ (ชื่อจากหลายประเทศ) แต่ไม่ได้ระบุสัญชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "รับสมัคร PhD แบบ rolling ผ่านแพลตฟอร์มของ INSAIT: CV, ใบรับรองปริญญา, transcript, motivation letter ไม่เกิน 2 หน้า A4, (แนะนำ) จดหมายรับรอง 2 ฉบับ, ผลภาษาอังกฤษถ้ามี; แจ้งผลภายใน 2 เดือน มี technical interview กับ advisor ผู้สนใจ; ตอนที่ตรวจมีตำแหน่ง 'PhD, Computer Vision' และ 'Postdoc, Computer Vision' (onsite ที่ Sofia); ผู้ถือแค่ปริญญาตรีทำ Master ในสองปีแรกโดยได้ทุนเต็ม",
+      "levels": ["phd", "postdoc"],
+      "recent": ["LADDER (ladderrobotics.ai) — โครงการหุ่นยนต์ที่ลิงก์จากหน้ากลุ่ม", "AR-VLA (arvla.insait.ai) — งาน vision-language-action", "ไม่พบรายชื่อ paper บนหน้าที่เปิดอ่านได้"],
+      "src": [
+        {"title": "Vision Group home", "url": "https://vision.insait.ai"},
+        {"title": "People page", "url": "https://vision.insait.ai/people/"},
+        {"title": "Openings", "url": "https://vision.insait.ai/openings/"},
+        {"title": "PhD Computer Vision opening", "url": "https://vision.insait.ai/openings/phd-computer-vision/"}
+      ],
+      "unverified": ["alumni ไปไหน", "รายชื่อ paper ล่าสุด (ไม่ได้เปิดโครงการ LADDER/AR-VLA)", "กลุ่มอื่นของ INSAIT ที่เกี่ยวกับหุ่นยนต์ (ไม่พบในหน้าที่อ่าน)", "ไม่มีรับ MS/intern ที่ระบุบนหน้า openings (มีแต่ PhD และ postdoc)"]
+    }
+  ],
+  "funding": [
+    "ทุน PhD ของ INSAIT: fellowship เต็มจำนวน €39,684 ต่อปี (gross) ตามหน้า opening PhD ของ Vision Group; ไม่เกิน 5 ปี (ราว 2 ปีแรกเน้นวิจัยเชิงสำรวจ แล้วอีกไม่เกิน 3 ปีเน้นวิทยานิพนธ์)",
+    "ผู้ที่มีแค่ปริญญาตรีทำปริญญาโทในสองปีแรกโดยได้รับทุนเต็ม; ถ้ามี external adviser มักไปอยู่แล็บนั้นราว 3 เดือน/ปี INSAIT จ่ายให้ทั้งหมด"
+  ],
+  "funding_src": [
+    {"title": "INSAIT Vision Group – PhD Computer Vision opening", "url": "https://vision.insait.ai/openings/phd-computer-vision/"}
+  ],
+  "notes": "ปริญญาออกโดย INSAIT ที่ Sofia University; คุณสมบัติ: ปริญญาตรี/โท (หรือคาดว่าจะจบก่อนเริ่ม) สาขา CS, data science, คณิตศาสตร์, ฟิสิกส์, สถิติ หรือ electrical engineering (หุ่นยนต์ควรอธิบายในจดหมายว่าเกี่ยวกับ EE/CS อย่างไร); เป็นสถาบันที่เน้น PhD/postdoc ไม่ใช่โปรแกรม MS เฉพาะหุ่นยนต์; ผลค้นหาข้างนอกพูดถึง Graduate Research Fellowship แยกต่างหาก (ไม่ได้ยืนยันจากหน้าทางการ)"
+}

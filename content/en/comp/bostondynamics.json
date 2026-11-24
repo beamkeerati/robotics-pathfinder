@@ -1,0 +1,52 @@
+{
+  "inst": "bostondynamics",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "job",
+      "what": "Number of positions open on Boston Dynamics' Workday on the check date (all areas: engineering, business, technicians)",
+      "value": "86 positions (mostly Waltham MA)",
+      "year": "2026",
+      "official": true,
+      "note": "Counted from the job board's JSON API; there is no job title for legged locomotion/controls directly, only Spot ML/RL and Atlas controls reliability",
+      "src": {
+        "title": "Boston Dynamics Workday job board (JSON API of the careers page: 86 open positions as of 2026-11-24)",
+        "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
+      }
+    },
+    {
+      "level": "job",
+      "what": "Boston Dynamics' plan for new hiring in the Greater Boston area from the expansion into the 1601 Trapelo Road building",
+      "value": "1,250 new jobs by 2033",
+      "year": "2026",
+      "official": true,
+      "note": "Announced on 2026-06-24",
+      "src": {
+        "title": "Boston Dynamics expands Massachusetts footprint (2026-06-24)",
+        "url": "https://bostondynamics.com/news/boston-dynamics-expands-massachusetts-footprint-with-new-323000-square-foot-facility-in-waltham/"
+      }
+    },
+    {
+      "level": "intern",
+      "what": "Pay for Atlas VLA Research Intern (a PhD-level intern position)",
+      "value": "$30-70 per hour",
+      "year": "2026",
+      "official": true,
+      "note": "Not a difficulty figure, but it indicates the level of the position",
+      "src": {
+        "title": "Boston Dynamics Workday job board (JSON API of the careers page: 86 open positions as of 2026-11-24)",
+        "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
+      }
+    }
+  ],
+  "signals": [
+    "Staff Research Roboticist (ML/RL for Spot) requires an MS/PhD and experience deploying on real robots; pay of $180,000-220,000 indicates an experienced-level role",
+    "Atlas VLA Research Intern requires a PhD (preferred) or an intensive research-track master's",
+    "No text on visa sponsorship found on the official pages, which adds uncertainty for Thai applicants"
+  ],
+  "read": "Assessed that Boston Dynamics is realistic only after the master's in 2029, if there is clearly visible legged RL sim-to-real work (ICRA/IROS/CoRL papers or code/videos); an internship during the studies is possible in the ML/RL area, but US work authorization must be resolved first (an assessment, not a fact)",
+  "unverified": [
+    "No acceptance rate or number of applicants found for Boston Dynamics or the Global Tech Talent Recruitment",
+    "Number of interns per year not found"
+  ]
+}

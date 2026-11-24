@@ -1,0 +1,239 @@
+{
+  "inst": "kit",
+  "directory": {
+    "title": "KIT Institute for Information Management in Engineering (IMI) — Research > Labs, and the IAR/H2T websites",
+    "url": "https://www.imi.kit.edu/english/4418.php"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "mairo",
+      "name": "Machine Intelligence and Robotics Lab (MaiRo)",
+      "pi": "Arne Rönnau",
+      "dept": "Institute for Information Management in Engineering (IMI), KIT",
+      "url": "https://www.imi.kit.edu/english/4418.php",
+      "fields": [
+        "legged",
+        "rl",
+        "control",
+        "manipulation",
+        "perception"
+      ],
+      "fit": "high",
+      "focus": "Confirmed that the MaiRo Lab exists at KIT — it is an IMI lab (not an IAR lab) developing robots that move in unfamiliar environments, handle objects and adapt, combining robot design, dynamics and perception with machine learning. Research topics: Legged Locomotion (RL for dynamic skills such as balancing, balance recovery, biped walking, silent quadrupeds), Dynamic/Mobile Manipulation, Hardware Design, Perception & Navigation; the photo on the web page is an ANYmal with a DynaArm arm",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "The website is in English; no information found on the share of international students",
+      "alumni": "Not found on the web",
+      "join": "The IMI Jobs page (read 2026-11-24) says there is currently no research assistant position open; apply by email to info@imi.kit.edu with a cover letter, CV and transcript; there is a section for student assistants and internships (no specific positions listed yet)",
+      "levels": [
+        "intern",
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Legged Locomotion research area: RL for dynamic locomotion + silent quadruped locomotion (the lab's Legged Locomotion page)",
+        "KIT Vacancy No. 1065/2025 — postdoc Machine Intelligence and Robotics (search results mention ANYmal D + Unitree GO2 but the page could not be opened)"
+      ],
+      "src": [
+        {
+          "title": "MaiRo — Machine Intelligence and Robotics Lab",
+          "url": "https://www.imi.kit.edu/english/4418.php"
+        },
+        {
+          "title": "Legged Locomotion",
+          "url": "https://www.imi.kit.edu/english/4840.php"
+        },
+        {
+          "title": "Prof. Arne Rönnau",
+          "url": "https://imi.kit.edu/english/21_4229.php"
+        },
+        {
+          "title": "IMI Jobs",
+          "url": "https://www.imi.kit.edu/english/4184.php"
+        },
+        {
+          "title": "IMI Team",
+          "url": "https://www.imi.kit.edu/english/21.php"
+        }
+      ],
+      "unverified": [
+        "Number of members in this lab alone (the IMI Team page does not separate who is in MaiRo; the whole institute has 17 research associates)",
+        "alumni",
+        "List of robots actually used (the page gives no names; ANYmal is seen from the photo; ANYmal D/Unitree GO2 come from search results for the postdoc posting, whose page could not be opened)",
+        "Latest publications"
+      ]
+    },
+    {
+      "id": "alr",
+      "name": "Autonomous Learning Robots Lab (ALR)",
+      "pi": "Gerhard Neumann",
+      "dept": "Institute for Anthropomatics and Robotics (IAR), Department of Informatics",
+      "url": "https://alr.iar.kit.edu/",
+      "fields": [
+        "rl",
+        "manipulation",
+        "control"
+      ],
+      "fit": "medium",
+      "focus": "Since Jan 2020, developing machine learning for robots: diffusion-based policies, imitation learning, RL on point clouds, graph network simulators, variational inference; holds the ERC Consolidator Grant SMARTI³ (AR teleoperation + robot foundation models). Focuses on general robot learning, not legged directly",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "The website is in English; publications at NeurIPS/ICML/ICLR/CoRL",
+      "alumni": "Not found on the web",
+      "join": "The home page does not list open positions or how to apply (the lab's main website is alr-kit.de according to this page, not yet opened)",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "SMARTI³ — ERC Consolidator Grant",
+        "Diffusion-based policies / imitation learning (NeurIPS, ICML, ICLR, CoRL — per the lab page)"
+      ],
+      "src": [
+        {
+          "title": "ALR Lab home",
+          "url": "https://alr.iar.kit.edu/"
+        }
+      ],
+      "unverified": [
+        "Number of members",
+        "alumni",
+        "Open positions"
+      ]
+    },
+    {
+      "id": "h2t",
+      "name": "High Performance Humanoid Technologies Lab (H²T)",
+      "pi": "Tamim Asfour",
+      "dept": "Institute for Anthropomatics and Robotics (IAR)",
+      "url": "https://h2t.iar.kit.edu/english/index.php",
+      "fields": [
+        "humanoid",
+        "manipulation",
+        "perception",
+        "hri"
+      ],
+      "fit": "medium",
+      "focus": "ARMAR family of humanoid robots (ARMAR-III, -6, latest ARMAR-7 for homes/care facilities): grasping and mobile manipulation, learning from observing humans, human motion modelling, active vision/haptics, the ArmarX software architecture; also works on exoskeletons and prosthetic hands — locomotion is not the main focus",
+      "members": "1 professor · 2 postdocs/seniors · 16 PhD · 4 staff · 23 people in total (counted from the Team page; excluding 2 external PhDs and 1 honorary professor)",
+      "members_n": 23,
+      "intl": "The website is in English",
+      "alumni": "The home page mentions only Dr. Jianfeng Gao (Informatics Department outstanding dissertation award 2024/2025) — no alumni list to count",
+      "join": "There is a Jobs page on the website (no listings on the home page) — check the postings; no information found on a contact-the-professor-first application route",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "ARMAR-7 humanoid",
+        "ArmarX software architecture"
+      ],
+      "src": [
+        {
+          "title": "H²T home",
+          "url": "https://h2t.iar.kit.edu/english/index.php"
+        },
+        {
+          "title": "H²T team",
+          "url": "https://h2t.iar.kit.edu/english/team.php"
+        }
+      ],
+      "unverified": [
+        "alumni destinations",
+        "Current open positions"
+      ]
+    },
+    {
+      "id": "hcr",
+      "name": "Optimization and Biomechanics for Human-Centred Robotics (BioRobotics Lab, IAR-HCR)",
+      "pi": "Katja Mombaur",
+      "dept": "Institute for Anthropomatics and Robotics (IAR)",
+      "url": "https://hcr.iar.kit.edu",
+      "fields": [
+        "humanoid",
+        "control",
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "Four topics: Optimization, Humanoid Robots, Biomechanics, Wearable and Mobility Assistance Robots — building motion generation, control and learning that combine models with optimization; the website does not state legged/MPC directly and does not name robots",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The home page has a Thesis Topics section but does not show open positions",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "IAR-HCR home",
+          "url": "https://hcr.iar.kit.edu"
+        }
+      ],
+      "unverified": [
+        "Number of members",
+        "alumni",
+        "Robot platforms",
+        "Open positions",
+        "Recent work"
+      ]
+    },
+    {
+      "id": "irl",
+      "name": "Intuitive Robots Lab (IRL)",
+      "pi": "",
+      "dept": "Institute for Anthropomatics and Robotics (IAR)",
+      "url": "https://www.irl.iar.kit.edu/42.php",
+      "fields": [
+        "rl",
+        "manipulation"
+      ],
+      "fit": "low",
+      "focus": "The page that could be opened is only the site map (Research, Team, Jobs, Lectures, Thesis, Events including the RIG Foundation Model Bootcamp) — no research details to read",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The website has Jobs and Thesis sections but their content has not been read",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "IRL sitemap",
+          "url": "https://www.irl.iar.kit.edu/42.php"
+        }
+      ],
+      "unverified": [
+        "Lab head (the Darmstadt IAS alumni page lists Rudolf Lioutikov as Assistant Professor at KIT, but it is not confirmed that he heads IRL)",
+        "Research",
+        "Number of members",
+        "Open positions"
+      ]
+    }
+  ],
+  "funding": [
+    "PhD researcher positions at KIT are usually employee positions (research associate) via each lab's job postings — the KHYS page lists 'job positions' as the main route; no TV-L figure/percentage found in the pages that could be read",
+    "KHYS (Karlsruhe House of Young Scientists) lists options: doctoral programs, scholarships, State Graduate Funding (LGF), KIT Graduate Excellence Program (GradExcPro), Aspirant Grant (Doc) and Research Travel Grant for international applicants — amounts not yet read",
+    "The IMPULSE (formerly MINTernship) programme grant is only for partner universities (Waterloo, Western Ontario, QUT, UNC Charlotte) — Beam does not meet the criteria"
+  ],
+  "funding_src": [
+    {
+      "title": "KHYS — Karlsruhe House of Young Scientists",
+      "url": "https://www.khys.kit.edu/english/index.php"
+    },
+    {
+      "title": "IMPULSE Summer Research Program",
+      "url": "https://www.intl.kit.edu/staff/22883.php"
+    }
+  ],
+  "notes": "The MaiRo Lab is real: the Machine Intelligence and Robotics Lab of Prof. Arne Rönnau at the Institute for Information Management in Engineering (IMI), KIT Faculty of Mechanical Engineering — it is KIT's most direct-fit legged locomotion lab (the other groups are strong in humanoid/manipulation/robot learning). When the Jobs page was read (2026-11-24) there was no open research assistant position, so follow the postings at jobs.pse.kit.edu and you can email enquiries to info@imi.kit.edu"
+}

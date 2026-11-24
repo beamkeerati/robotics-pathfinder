@@ -1,0 +1,102 @@
+{
+  "inst": "csiro",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "CSIRO ไม่ออกปริญญาเอกเอง นักศึกษาต้องลงทะเบียน PhD ที่มหาวิทยาลัยออสเตรเลียแล้วมี co-supervisor จาก CSIRO ผ่านทุนเสริม 2 แบบ: (1) CSIRO Postgraduate Top-Up Scholarship (ทุนเสริมต่อจาก RTP หรือทุนหลักเทียบเท่า) และ (2) CSIRO Industry PhD (iPhD) 4 ปี ร่วมกับพันธมิตรอุตสาหกรรม. หุ่นยนต์: Robotics and Autonomous Systems Group (Data61, Pullenvale/Brisbane) ซึ่งเคยมี PhD ร่วมกับ QUT Centre for Robotics (หัวข้อ multi-legged robots)",
+      "language": ["ขึ้นกับมหาวิทยาลัยที่ลงทะเบียน (QUT: IELTS 6.5 / 6.0 ทุกทักษะ; ANU, UTS, Sydney ดูไฟล์ของแต่ละแห่ง) — CSIRO เองไม่พบเกณฑ์ภาษาแยกบนหน้าที่อ่านได้"],
+      "academic": [
+        "Top-Up: ผู้สมัครปริญญาเอกที่ได้ (หรือคาดว่าจะได้) เกียรตินิยมอันดับ 1 หรือ 2 ชั้นสูงหรือเทียบเท่า และคาดว่าจะได้ RTP หรือทุนหลักเทียบเท่าที่เริ่มในปีเดียวกัน (ตามหน้า UOW)",
+        "iPhD: ต้องผ่านเกณฑ์รับเข้า PhD ของมหาวิทยาลัยพาร์ทเนอร์"
+      ],
+      "special": [
+        "ข้อจำกัดสัญชาติ — Top-Up: หน้าของ UOW ระบุว่า 'available only to domestic candidates' (เฉพาะผู้สมัคร domestic) และ UOW จัดกลุ่ม 'Student type: Domestic students'",
+        "ข้อจำกัดสัญชาติ — iPhD: หน้าของ ANU ระบุว่าโปรแกรมเปิดให้ 'eligible Australian and New Zealand citizens and Australian permanent residents' เท่านั้น",
+        "สรุปสำหรับนักศึกษาไทย: ทั้งสองทุนปิดสำหรับผู้ไม่มีสัญชาติ/ถิ่นพำนักออสเตรเลีย/นิวซีแลนด์ ตามหน้าที่อ่านได้ — ต้องสมัครทุนมหาวิทยาลัย/RTP แล้วหา CSIRO เป็น co-supervisor โดยตรง",
+        "ต้องมีโปรเจกต์ที่ co-supervise โดย CSIRO และมหาวิทยาลัย; ผู้สมัครต้องติดต่อ supervisor ที่มหาวิทยาลัยก่อน"
+      ],
+      "docs": ["ตามที่มหาวิทยาลัยพาร์ทเนอร์กำหนด; ใบสมัคร Top-Up ผ่านหน้า CSIRO Careers (Studentships and Scholarships) ตามหน้า UOW"],
+      "deadlines": [],
+      "fees": "ไม่มีค่าธรรมเนียมแยก — Top-Up เป็นเงินเสริมต่อจากทุนหลัก; ตัวเลขจำนวนเงินไม่พบบนหน้าที่โหลดได้ (หน้า csiro.au ตอบ HTTP 503)",
+      "how": "นักศึกษาต่างชาติควรเลือกมหาวิทยาลัยที่ร่วมงานกับ CSIRO (เช่น QUT) แล้วอีเมล supervisor ก่อนว่ามีโปรเจกต์ร่วมกับ RASG หรือไม่ ส่วน Top-Up/iPhD ให้ถือว่าไม่เปิดให้สัญชาติไทยจนกว่า CSIRO จะแจ้งต่างจากนี้",
+      "src": [
+        {"title": "CSIRO Top Up Scholarships (University of Wollongong)", "url": "https://www.uow.edu.au/research/graduate-research/scholarships/items/csiro-top-up-scholarships.php"},
+        {"title": "CSIRO Industry PhD Program (ANU)", "url": "https://science.anu.edu.au/study/research/iPhD"},
+        {"title": "Anthony Vanderkop — joint QCR/CSIRO RASG PhD", "url": "https://research.qut.edu.au/qcr/?p=4810"}
+      ]
+    },
+    "intern": {
+      "programmes": "CSIRO Undergraduate Vacation Studentships (หลายสาขา รวมกลุ่ม 'Technology') และโปรแกรม postgraduate studentship/internship ตามสายธุรกิจ; ที่ RASG ติดต่อผ่านหน้า 'Careers and Placements' ของ CSIRO Robotics",
+      "language": [],
+      "academic": ["จากข้อมูลที่ค้นเจอ (ไม่ได้เปิดหน้าหลักของ CSIRO): ต้องกำลังเรียนปริญญาตรีที่สถาบันอุดมศึกษาออสเตรเลีย — นักศึกษามหาวิทยาลัยนอกออสเตรเลียจึงไม่เข้าเกณฑ์ ยกเว้นประกาศเฉพาะกลุ่มบางประกาศที่เปิดให้ international ที่มี work rights เต็ม"],
+      "special": ["หน้าประกาศ 'Undergraduate Vacation Studentships – Technology' บน jobs.csiro.au ระบุว่าปิดรับแล้ว (หน้าลงวันที่ 14 ก.ค. 2026) แต่ไม่ระบุคุณสมบัติหรือเงินเดือน", "รอบ 2026/27 ปิดแล้ว; รอบ 2027/28 ปกติประกาศราวเดือนกรกฎาคม (ข้อมูลจากรอบก่อน ไม่ใช่ประกาศทางการ)"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูลบนเว็บ (หน้าประกาศไม่ระบุเงินเดือน)",
+      "how": "ติดตามประกาศที่ jobs.csiro.au ช่วงกลางปี; สำหรับนักศึกษาต่างประเทศ ให้ลองวิธี visiting student ผ่าน supervisor ที่มหาวิทยาลัยพาร์ทเนอร์ (เช่น QUT QCR) มากกว่า",
+      "src": [
+        {"title": "Undergraduate Vacation Studentships – Technology (CSIRO jobs)", "url": "https://jobs.csiro.au/job/Various-Undergraduate-Vacation-Studentships-Technology/1364274166/"},
+        {"title": "Contact us — Careers and Placements (CSIRO Robotics)", "url": "https://research.csiro.au/robotics/contact-us/"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "CSIRO Early Research Career (CERC) Postdoctoral Fellowships และ CERC Engineering Fellowships (ประกาศเป็นตำแหน่งแยกตามหัวข้อ เช่น ปัจจุบันที่ลิสต์อยู่เป็นสาย biomass, PFAS, chemical profiling, aquaculture — ไม่ใช่หุ่นยนต์); ที่ RASG ติดตามประกาศผ่านหน้า Careers",
+      "language": [],
+      "academic": ["CERC Postdoctoral Fellow: จบปริญญาเอกแล้ว", "CERC Engineering Fellow: ปริญญาตรีวิศวกรรม + MSc หรือ MEng พร้อมผลงานวิจัยและพัฒนาเทียบเท่า", "รายละเอียดระยะเวลา (เช่น ≤ 3 ปีหลังจบ) และเงินเดือนอยู่ในแต่ละประกาศ — หน้าที่อ่านไม่ระบุ"],
+      "special": ["หน้าหลัก CERC ที่อ่านได้ไม่ระบุข้อจำกัดสัญชาติหรือวีซ่า (แต่ละประกาศอาจระบุ — ต้องเปิดอ่านเป็นรายตำแหน่ง)"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "เงินเดือนไม่พบบนหน้า CERC หลัก",
+      "how": "ดูประกาศบน jobs.csiro.au (หน้า CERC Postdoctoral and Engineering Fellowships) แล้วสมัครตามตำแหน่ง; ตรวจสอบเรื่องสิทธิ์ทำงานและวีซ่าในรายละเอียดงาน",
+      "src": [
+        {"title": "CERC Postdoctoral and Engineering Fellowships (CSIRO jobs)", "url": "https://jobs.csiro.au/go/CERC-Postdoctoral-and-Engineering-Fellowships/7829300"},
+        {"title": "Work with us — Careers (CSIRO Robotics)", "url": "https://research.csiro.au/robotics/work-with-us/"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "CSIRO Postgraduate Top-Up Scholarship",
+      "levels": ["phd"],
+      "amount": "ไม่พบข้อมูลบนเว็บ (หน้าที่โหลดได้ไม่ระบุจำนวน)",
+      "covers": "ทุนเสริมต่อยอดจากทุนหลักของมหาวิทยาลัย (เช่น RTP) สำหรับโปรเจกต์ที่ co-supervise โดย CSIRO และมหาวิทยาลัยในหัวข้อวิจัยเร่งด่วนของ CSIRO",
+      "eligibility": "PhD ที่ได้หรือคาดว่าจะได้เกียรตินิยมอันดับ 1/2 ชั้นสูงหรือเทียบเท่า และคาดว่าจะได้ RTP หรือทุนเทียบเท่าที่เริ่มปีเดียวกัน; หน้า UOW ระบุ 'เฉพาะผู้สมัคร domestic' ในหัวข้อวิจัยที่เปิด",
+      "special": "ไม่เปิดให้ผู้สมัครต่างชาติตามหน้า UOW; สมัครผ่านหน้า CSIRO Careers — Studentships and Scholarships",
+      "deadline": "",
+      "deadline_note": "ไม่พบวันปิดรับบนหน้าที่อ่านได้",
+      "url": "https://www.uow.edu.au/research/graduate-research/scholarships/items/csiro-top-up-scholarships.php"
+    },
+    {
+      "name": "CSIRO Industry PhD (iPhD) Program",
+      "levels": ["phd"],
+      "amount": "ไม่พบข้อมูลบนเว็บ",
+      "covers": "แพ็กเกจทุน 4 ปีร่วม CSIRO–มหาวิทยาลัย–พันธมิตรอุตสาหกรรม พร้อมเวลาทำงานกับอุตสาหกรรม",
+      "eligibility": "เฉพาะพลเมือง/ผู้มีถิ่นพำนักถาวรออสเตรเลีย และพลเมืองนิวซีแลนด์ ที่ผ่านเกณฑ์รับเข้า PhD ของมหาวิทยาลัยพาร์ทเนอร์ (ตามหน้า ANU)",
+      "special": "ไม่เปิดให้ผู้สมัครไทย; เงื่อนไขอาจเปลี่ยนตามโปรแกรม",
+      "deadline": "",
+      "deadline_note": "ไม่พบวันปิดรับบนหน้าที่อ่านได้ (หน้า CSIRO อ่านไม่ได้)",
+      "url": "https://science.anu.edu.au/study/research/iPhD"
+    },
+    {
+      "name": "CSIRO Early Research Career (CERC) Postdoctoral / Engineering Fellowships",
+      "levels": ["postdoc"],
+      "amount": "ไม่พบข้อมูลบนเว็บ (ระบุในแต่ละประกาศ)",
+      "covers": "ตำแหน่งงานวิจัยของ CSIRO",
+      "eligibility": "ปริญญาเอก (Postdoctoral) หรือปริญญาตรีวิศวกรรม + MSc/MEng พร้อมผลงานเทียบเท่า (Engineering)",
+      "special": "ไม่พบข้อกำหนดสัญชาติบนหน้าหลัก ตรวจในแต่ละประกาศ",
+      "deadline": "",
+      "deadline_note": "ขึ้นกับแต่ละประกาศ",
+      "url": "https://jobs.csiro.au/go/CERC-Postdoctoral-and-Engineering-Fellowships/7829300"
+    }
+  ],
+  "unverified": [
+    "หน้าหลักของ CSIRO (csiro.au: postgraduate scholarships, undergraduate vacation studentships, CERC, iPhD rules) ตอบ HTTP 503 ทุกครั้ง จึงอ่านเกณฑ์สัญชาติ จำนวนเงิน และวันปิดรับจากต้นทางไม่ได้ — ข้อมูลข้างต้นมาจากหน้าของ UOW/ANU และ jobs.csiro.au",
+    "จำนวนเงิน Top-Up และ iPhD และวันเปิด-ปิด EOI/สมัคร",
+    "คุณสมบัติและเงินเดือน vacation studentship, postgraduate studentship (รอบ 2027/28 ยังไม่ประกาศ)",
+    "ว่า vacation studentship ของ CSIRO เปิดให้นักศึกษามหาวิทยาลัยนอกออสเตรเลียหรือไม่ (ผลค้นหาระบุว่าบางประกาศ เช่น Space and Astronomy เปิดให้ international ที่ 'full work rights' แต่ไม่ได้เปิดหน้านั้น)",
+    "CERC: ไม่พบบทบัญญัติสัญชาติ/วีซ่าและเงินเดือน",
+    "ไม่มีงานหุ่นยนต์ใน CERC ที่ลิสต์อยู่ ณ วันที่ตรวจ",
+    "วีซ่านักเรียน: CSIRO ไม่ใช่สถาบันที่ออก CoE วีซ่านักเรียน — ไม่พบหน้าทางการ",
+    "อันดับ QS: CSIRO ไม่ใช่มหาวิทยาลัย จึงไม่มีอันดับ"
+  ]
+}

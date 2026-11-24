@@ -1,0 +1,41 @@
+{
+  "inst": "utokyo",
+  "checked": "2026-11-24",
+  "city": "Tokyo",
+  "currency": "JPY",
+  "monthly": {
+    "rent": {"low": 65200, "high": 100000, "note": "Low = UTokyo Komaba Annex dormitory, single room for international students, room fee 63,200 + common service fee 2,000 (utilities and internet of 14,300 not included); high = a small private one-person apartment in Tokyo at about 80,000-100,000 (the UTokyo page gives an example of 80,000 + 5,000 management fee)"},
+    "food": {"low": 50000, "high": 60000, "note": "UTokyo says many international students spend about 50,000-60,000 yen/month"},
+    "transport": {"low": null, "high": null, "note": "No figure found on the official pages that could be opened"},
+    "insurance": {"low": 1400, "high": 2000, "note": "National Health Insurance at the minimum rate when a no-income declaration is filed for the previous year (about 1,400-2,000 yen/month), covering 70%; the premium is higher if there was income in the previous year"},
+    "phone": {"low": 5000, "high": null, "note": "Internet and phone 'over 5,000 yen/month' for one person (UTokyo housing page); no upper limit given"},
+    "other": {"low": 14300, "high": null, "note": "Only the Komaba Annex dormitory's utilities and internet, 14,300 yen/month (ordinary rented rooms: 'over 10,000' for utilities per the UTokyo page); no figure found for books/leisure"}
+  },
+  "official_total": "UTokyo gives only itemised figures: a small one-person rented room in Tokyo about 80,000-100,000 yen/month and food about 50,000-60,000 yen/month (no university total); families typically spend 1.5-2 times as much as a single person",
+  "official": true,
+  "tax": {
+    "stipend_taxed": true,
+    "salary_deduction_pct": null,
+    "note": "SPRING GX states that the living allowance is miscellaneous income subject to income tax and local tax, and recipients must file a tax return themselves; no official page was found with a net-pay example for a postdoc/employee, and the tax status of the MEXT scholarship was not found"
+  },
+  "one_off": [
+    {"label": "Komaba Annex dormitory entrance fee (international students, non-refundable; 23,000 until 31 Mar 2027 and 28,000 from 1 Apr 2027)", "amount": 28000, "currency": "JPY"},
+    {"label": "Initial costs of renting a private room (UTokyo's example: 2 months' deposit + 2 months' key money + agent fee + insurance + key exchange + first partial rent; furniture not included)", "amount": 488580, "currency": "JPY"},
+    {"label": "Moving costs (one person, estimated 30,000-60,000; low figure used)", "amount": 30000, "currency": "JPY"}
+  ],
+  "src": [
+    {"title": "UTokyo — Living expenses / financial procedures", "url": "https://www.u-tokyo.ac.jp/adm/inbound/en/finance-living.html"},
+    {"title": "UTokyo Komaba Annex — dormitory fees", "url": "https://www.u-tokyo.ac.jp/en/administration/housing-office/housing/shukusha/komaba_annex.html"},
+    {"title": "UTokyo Housing Office — useful tips (initial costs)", "url": "https://www.u-tokyo.ac.jp/adm/housing-office/en/useful_tips/1-04.html"},
+    {"title": "UTokyo GSFS ILO — social security (NHI)", "url": "https://www.ilo.k.u-tokyo.ac.jp/current_en/social_security_c_en"},
+    {"title": "SPRING GX application guideline (Oct 2026)", "url": "https://spring-gx.adm.s.u-tokyo.ac.jp/en/pdf/overview_202610.pdf"}
+  ],
+  "unverified": [
+    "Transport costs",
+    "Leisure/books/clothing costs",
+    "Upper limit of phone and internet costs",
+    "Deduction rate for tax + social insurance from a salary (postdoc/employee) and the tax status of the MEXT scholarship",
+    "National Health Insurance premium once there is income (e.g. SPRING GX or a salary) — the official page gives only the minimum rate",
+    "Other UTokyo dormitory fees (e.g. Mitaka International Hall) were not opened directly"
+  ]
+}

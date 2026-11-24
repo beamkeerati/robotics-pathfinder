@@ -1,0 +1,61 @@
+{
+  "inst": "rai",
+  "checked": "2026-11-24",
+  "levels": {
+    "intern": {
+      "programmes": "Internship (Research, Intern/Co-op) ที่ Zurich; Master's Thesis (Zurich) 2 หัวข้อ: Physical Recursive Self Improvement (P-RSI) และ Learning-based World Representation; ยังมี intern ด้านวิศวกรรม (Autonomous Agent, Software, Sensor Calibration) ภาษาอังกฤษ",
+      "language": ["ไม่ระบุคะแนนภาษา"],
+      "academic": ["นักศึกษา MS หรือ PhD ด้านที่เกี่ยวกับหุ่นยนต์ใน 'top university' (ข้อความในประกาศ)"],
+      "special": [
+        "ความรู้กว้างด้าน state/world estimation, active control ของระบบพลวัต, planning",
+        "เชี่ยวชาญอย่างน้อยหนึ่งภาษา (Python, C++, C) หรือมีประวัติด้านออกแบบอิเล็กทรอนิกส์/ฮาร์ดแวร์",
+        "ประสบการณ์กับระบบที่มี physical interaction ซับซ้อน (locomotion และ manipulation)",
+        "ผลงานตีพิมพ์ระดับ top-tier เป็น bonus ไม่บังคับ",
+        "ระยะเวลาประมาณ 6 เดือน full-time ที่ Zurich; ประกาศไม่มีข้อความวีซ่า/work permit"
+      ],
+      "docs": ["CV", "motivation letter (ทักษะ ความสนใจ ช่วงที่ว่าง)", "transcript ฉบับสมบูรณ์"],
+      "deadlines": [],
+      "fees": "ไม่ระบุค่าตอบแทนในประกาศ",
+      "how": "สมัครผ่านลิงก์ Apply ของประกาศ Internship ในหน้า Careers (ระบบ Lever) ส่ง CV, motivation letter และ transcript",
+      "src": [{"title": "RAI Institute Internship (Zurich)", "url": "https://jobs.lever.co/rai/c121ffe1-e462-4902-a32f-d4f4aec02bc0"}, {"title": "Careers", "url": "https://rai-inst.com/careers/"}]
+    },
+    "job": {
+      "programmes": "Applied Scientist - Learning-Based Navigation and Locomotion (Zurich); Research Engineer - Robotics (Zurich); Sim2Real Robotics Research Scientist - Manipulation (Cambridge); Robotics Software Engineer (Interactive Mobility, Cambridge) ฯลฯ ภาษาอังกฤษ ทุกตำแหน่ง on-site",
+      "language": ["ไม่ระบุ"],
+      "academic": [
+        "Applied Scientist: MS/PhD หรือประสบการณ์อุตสาหกรรมเทียบเท่า ด้าน robotics/CS และ R&D อย่างน้อย 2 ปี",
+        "Research Engineer - Robotics: BS/MS/PhD ด้าน robotics, CS, engineering, คณิตศาสตร์, ฟิสิกส์ หรือประสบการณ์เทียบเท่า; ควรมีประสบการณ์เกิน 2 ปี"
+      ],
+      "special": [
+        "Applied Scientist: ต้องมี sim-to-real กับ legged robot หรือ highly dynamic mobile vehicle, RL/control/imitation learning, perception-based control, Python หรือ C++ ขั้นสูง, PyTorch และ simulator, ประสบการณ์ hardware 'essential'",
+        "Preferred: MPC, Isaac Lab, ROS/ROS2, CUDA, ผลงานตีพิมพ์ใน top venue (ไม่บังคับ)",
+        "Research Engineer: C++/Python/Linux แข็งแรง, hardware จริงเป็นข้อได้เปรียบ, focus RL for robotic control กับ zero-shot sim-to-real",
+        "ประกาศไม่มีข้อความ visa sponsorship / work permit"
+      ],
+      "docs": ["สมัครผ่าน Lever ตามประกาศ (เอกสารไม่ระบุละเอียดในหน้าที่อ่านได้)"],
+      "deadlines": [],
+      "fees": "",
+      "how": "เลือกตำแหน่งในหน้า Careers (สถานที่ Cambridge MA หรือ Zurich) แล้วกด Apply ที่ Lever",
+      "src": [{"title": "Applied Scientist, Learning-Based Navigation and Locomotion", "url": "https://jobs.lever.co/rai/bc686db9-9b82-42aa-ba65-b086f8a423d4"}, {"title": "Research Engineer - Robotics", "url": "https://jobs.lever.co/rai/da2d4ddb-0391-4ac6-bc73-1092a083bdb6"}]
+    },
+    "postdoc": {
+      "programmes": "Visiting Fellows (นักวิจัย/อาจารย์รับเชิญจากมหาวิทยาลัยชั้นนำ เช่น CMU, ETH Zurich, Olin) — ไม่ใช่โปรแกรม postdoc ที่เปิดรับสมัครทั่วไปตามหน้าเว็บ",
+      "language": [],
+      "academic": [],
+      "special": ["หน้าเว็บไม่ระบุคุณสมบัติ ระยะเวลา หรือวิธีสมัคร"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "",
+      "how": "ไม่พบวิธีสมัคร ต้องติดต่อสถาบันโดยตรง",
+      "src": [{"title": "Visiting Fellows", "url": "https://rai-inst.com/about/visiting-fellows-overview/"}]
+    }
+  },
+  "scholarships": [],
+  "unverified": [
+    "ไม่พบโปรแกรม residency บนหน้า Careers",
+    "ไม่พบข้อความ visa sponsorship / work permit ในประกาศใด ๆ ที่อ่านได้",
+    "ไม่ทราบว่าตำแหน่งสถานะปิดหรือเปิดหลังวันที่ตรวจ (หน้า Careers ณ 2026-11-24 แสดง 24 ตำแหน่ง)",
+    "ไม่พบจำนวนเงินเดือน/ค่าตอบแทน intern",
+    "ไม่พบทุนหรือ fellowship ของ RAI Institute สำหรับนักศึกษา PhD"
+  ]
+}

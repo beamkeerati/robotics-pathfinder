@@ -1,0 +1,260 @@
+{
+  "inst": "osaka",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "(1) Graduate School of Engineering Science (基礎工学研究科): Engineering Science 21st Century Master's/Doctoral Course Program (taught entirely in English) and the MEXT Special Training Program for Robotics Engineers for human-intelligent robot symbiotic society (Departments of Systems Innovation / Mechanical Science and Bioengineering / Materials Engineering Science). (2) Graduate School of Engineering (工学研究科): Master's Degree Programs Conducted in English — International Program of Mechanical Engineering (4 areas: Complex Mechanics, Thermo and Fluid Dynamics, Design and Integration, Control and Intelligence); the Oct 2027 round is the last entrance exam for Mechanical Engineering's October intake.",
+      "language": [
+        "MEXT Robotics special programme (ES, entry Oct 2026): TOEFL iBT above 79 / IELTS 6.0 or equivalent (TOEFL-CBT 213, PBT 550); exempt if English is the first language, if graduated from a university in an English-speaking country, or with an institution certificate that teaching and exams were in English",
+        "Graduate School of Engineering (entry Oct 2027): must have a 'good command of English'; submit TOEIC L&R, TOEFL iBT, IELTS or Cambridge CPE (no minimum score found in the document); exempt if English is the first language, if graduated from a country where English is an official language, or if the bachelor's/master's was taught in English with an institution certificate",
+        "Japanese: ES says students can attend with almost no Japanese; the Graduate School of Engineering advises improving Japanese during the course"
+      ],
+      "academic": [
+        "Bachelor's degree (or expected to graduate before the entry date): 16 years of schooling, or a bachelor's from a foreign university with 3+ years of study; otherwise must be 22 or older and pass a Preliminary Examination of Applicant's Qualifications",
+        "MEXT programme: born on or after 2 Apr 1991 (Oct 2026 round), nationality of a country with diplomatic relations with Japan, must obtain a student visa; previous MEXT scholarship holders are ineligible except in certain cases",
+        "No minimum GPA or GRE found in the documents read (ES asks for a transcript showing GPA)"
+      ],
+      "special": [
+        "Graduate School of Engineering: every applicant must consult and obtain permission from the prospective supervisor (and division head) before applying, and name the supervisor on the application; confirm Mechanical Engineering exam details with the supervisor",
+        "Graduate School of Engineering Science (21st Century programme): find a suitable lab, then contact the Admissions Assistance Desk (AAD) and wait for approval (at least 3 weeks) before contacting the professor; only a small number of students are accepted, the programme is unrelated to MEXT and no scholarship is guaranteed",
+        "MEXT Robotics programme: applicants are asked to contact a professor beforehand where possible; document screening (by mid-December) then interview (mid-January), MEXT result announced end of June; must take part in activities promoting understanding between Japan and the home country",
+        "No publications are required by the official page"
+      ],
+      "docs": [
+        "MEXT Robotics (ES): application form, Details of Proposed Study of about 2,000 words, bachelor's thesis abstract ≤ 2,000 words, graduation-date certificate, transcript with GPA, passport copy, English score report (TOEFL via ETS code 5413), recommendation letter from the dean addressed to the President of Osaka (must not be written by the supervisor), photo",
+        "Graduate School of Engineering (entry Oct 2027): application form, Statement of Purpose ≤ 2 pages (research proposal), original graduation certificate, original transcript (in English or with a certified translation), English score report, 1 recommendation letter (from a supervisor/employer), passport copy, application fee receipt of 30,000 yen"
+      ],
+      "deadlines": [
+        { "label": "ES MEXT Robotics special programme (entry Oct 2026 — latest round published)", "date": "2025-11-14", "note": "Documents emailed by 23:59 JST; the web page says the school is applying to continue the programme for Oct 2027 entry and will post guidelines if approved" },
+        { "label": "Graduate School of Engineering — Master's programmes in English, entry Oct 2027 (winter exam)", "date": "2026-11-06", "note": "Applications 26 Oct–6 Nov 2026 at 15:00 JST; results 14 Dec 2026; no spring exam for Oct 2027 entry, and Mechanical Engineering takes no October entry from 2028" }
+      ],
+      "fees": "Graduate School of Engineering (entry Oct 2027): admission fee 282,000 yen + tuition 535,800 yen per year + application fee 30,000 yen (MEXT scholars are exempt); ES 21st Century: no application fee figure found on the pages read; privately financed students who do outstandingly in the exam may get a full tuition exemption",
+      "how": "MEXT route: follow the ES Robotics special programme announcement (or apply via the Embassy of Japan in Thailand) and email the documents before the deadline. Self-funded route: choose a lab → contact AAD (ES) or obtain the professor's permission (GSE) → submit the application in the winter or spring exam round → request a tuition exemption when applying.",
+      "src": [
+        { "title": "Graduate Admissions — Graduate School of Engineering Science", "url": "https://www.es.osaka-u.ac.jp/en/admission-aid/graduate-admissions/index.html" },
+        { "title": "MEXT-granted programmes (ES)", "url": "https://www.es.osaka-u.ac.jp/en/admission-aid/mext-granted" },
+        { "title": "2026 MEXT Robotics programme guideline (ES)", "url": "https://www.es.osaka-u.ac.jp/en/admission-aid/mext-granted/images/Robotics_2026.pdf" },
+        { "title": "Graduate School of Engineering — Admissions for international students", "url": "https://www.eng.osaka-u.ac.jp/en/entrance/f_admissions" },
+        { "title": "GSE Master's Programs Conducted in English (Oct 2027)", "url": "https://www.eng.osaka-u.ac.jp/wp-content/uploads/2026/08/2027-10_eng_guideline2_MC.pdf" }
+      ]
+    },
+    "phd": {
+      "programmes": "(1) Graduate School of Engineering Science: Engineering Science 21st Century Doctoral Course Program (English) and the MEXT Robotics special programme (PhD level); (2) Graduate School of Engineering: Doctoral Degree Programs Conducted in English — International Program of Mechanical Engineering etc. (a few places). Both are direct routes into the labs of Aoi / Ishikawa / Harada etc.",
+      "language": [
+        "MEXT Robotics (ES): TOEFL iBT above 79 / IELTS 6.0 or equivalent, with the same exemptions as the master's level",
+        "Graduate School of Engineering (entry Oct 2027): must have good English; submit TOEIC/TOEFL iBT/IELTS/Cambridge (no minimum score found); exempt if the bachelor's/master's was taught in English with an institution certificate"
+      ],
+      "academic": [
+        "Must hold a master's degree (or expect to by 30 Sep 2027 for Oct 2027 entry) or an equivalent course of study; otherwise must be 24 or older and pass a Preliminary Examination of Applicant's Qualifications (consult the Admission Section by 19 Sep 2026 for the winter round or 3 Apr 2027 for the spring round)",
+        "No minimum GPA or GRE found in the documents read"
+      ],
+      "special": [
+        "Graduate School of Engineering: the prospective supervisor's permission is required before applying, with the supervisor named on the form, and exam details must be confirmed with the supervisor; applicants abroad are screened on documents, with an interview and/or academic exam possible",
+        "ES: must go through AAD before contacting a professor (at least 3 weeks); for MEXT Robotics, students already in the same programme's master's course get priority",
+        "No publications are required by the official page; a Statement of Purpose (research proposal) of at most 2 pages and an abstract of the master's/bachelor's thesis of at most 2 pages are required"
+      ],
+      "docs": [
+        "Graduate School of Engineering: application form, Statement of Purpose ≤ 2 pages, original master's diploma/certificate, original master's transcript (and bachelor's if needed) in English, English score report, 1 recommendation letter, passport copy, thesis abstract ≤ 2 pages, application fee receipt of 30,000 yen",
+        "MEXT Robotics (ES): application form, Details of Proposed Study ~2,000 words, master's thesis abstract ≤ 2,000 words, transcript with GPA, graduation certificate, dean's recommendation letter, English score report"
+      ],
+      "deadlines": [
+        { "label": "Graduate School of Engineering — Doctoral programmes in English, entry Oct 2027 (winter exam)", "date": "2026-10-30", "note": "Applications 26–30 Oct 2026 at 15:00 JST; already passed" },
+        { "label": "Graduate School of Engineering — Doctoral programmes in English, entry Oct 2027 (spring exam)", "date": "2027-04-30", "note": "Applications 19–30 Apr 2027 at 15:00 JST" },
+        { "label": "ES MEXT Robotics special programme (PhD, entry Oct 2026 — latest round published)", "date": "2025-11-14", "note": "The Oct 2027 round has not been announced on the pages read" }
+      ],
+      "fees": "Graduate School of Engineering (entry Oct 2027): admission fee 282,000 yen + tuition 535,800 yen per year + application fee 30,000 yen; both admission fee and tuition are waived for MEXT scholars, and the admission fee is waived for graduates of Osaka's English master's programmes continuing on; no statement found that PhD students are automatically salaried by the university (see the scholarship list)",
+      "how": "Choose a lab → obtain the professor's permission (GSE) or go through AAD (ES) → submit the application in the winter or spring round of the October-entry year → request tuition exemption and apply for scholarships. For Oct 2029 entry no round has been announced; use the Oct 2027 round as a calendar model (applications close in late October and late April).",
+      "src": [
+        { "title": "GSE Doctoral Programs Conducted in English (Oct 2027)", "url": "https://www.eng.osaka-u.ac.jp/wp-content/uploads/2026/08/2027-10_eng_guideline_DCrev.pdf" },
+        { "title": "Graduate School of Engineering — Admissions for international students", "url": "https://www.eng.osaka-u.ac.jp/en/entrance/f_admissions" },
+        { "title": "Graduate Admissions — Graduate School of Engineering Science", "url": "https://www.es.osaka-u.ac.jp/en/admission-aid/graduate-admissions/index.html" },
+        { "title": "2026 MEXT Robotics programme guideline (ES)", "url": "https://www.es.osaka-u.ac.jp/en/admission-aid/mext-granted/images/Robotics_2026.pdf" }
+      ]
+    },
+    "intern": {
+      "programmes": "FrontierLab@OsakaU (places international students in labs of the Schools of Science / Engineering Science / Engineering / Information Science and Technology; ES's short FrontierLab Mini is 2–12 weeks) and ES's Regular Exchange Program (up to 1 year, Special Auditor status)",
+      "language": [
+        "FrontierLab@OsakaU: TOEFL iBT 80 or IELTS 6.0 or higher, Cambridge English CEFR B2 or higher, an assessment report from the home university's language centre, a certificate that English is the medium of instruction, or JLPT N2 (any one); an English presentation is required at the end of the term",
+        "ES Regular Exchange: JLPT N2 or higher if taking courses in Japanese; research can be done in English if the lab agrees"
+      ],
+      "academic": [
+        "FrontierLab Mini (ES): must come from a university with an exchange agreement with the School of Engineering Science and have completed at least 1 year of study (the document read is the undergraduate-level version) — not known whether Kookmin has an agreement",
+        "FrontierLab@OsakaU: students are placed in labs of the 4 schools above (outline page read; no grade requirement stated)"
+      ],
+      "special": [
+        "Must first find a supervisor and contact them through AAD to ask whether acceptance is possible; after approval, receive the documents through the supervisor",
+        "No application or admission fee; tuition is waived if there is a tuition-waiver agreement with the home university",
+        "No publications are required by the official page"
+      ],
+      "docs": [
+        "Application form, recommendation letter, transcript, certificate of enrolment from the partner university (stating the expected graduation date), language proof, passport copy"
+      ],
+      "deadlines": [
+        { "label": "FrontierLab Mini / Regular Exchange (ES) — no fixed deadline", "date": "", "note": "Apply 4 months before the desired start if a visa is needed (visa approval takes at least 3 months), or 2 months if visa-exempt" }
+      ],
+      "fees": "No application or admission fee; tuition is waived when there is a waiver agreement with the home university (the number waived depends on the agreement); no internship pay/stipend amount found",
+      "how": "Have the home university (Kookmin) check whether it has an agreement with Osaka → choose a professor → contact through AAD → obtain the documents through the professor → submit 2–4 months before travelling → apply for the Super Short Term Study scholarship (for FrontierLab Mini) or a JASSO exchange scholarship.",
+      "src": [
+        { "title": "FrontierLab@OsakaU — Outline", "url": "https://www.osaka-u.ac.jp/en/international/inbound/exchange_program/frontierlab/frontierlabguide" },
+        { "title": "Studying at the School of Engineering Science as an Exchange Student (undergraduate level)", "url": "https://www.es.osaka-u.ac.jp/en/admission-aid/Non-degree/images/20251001_Studying at the School of Engineering Science as an Exchange Student.pdf" },
+        { "title": "Financial Aid for Student Exchange Programs", "url": "https://www.osaka-u.ac.jp/en/international/inbound/exchange_program/finance" }
+      ]
+    },
+    "postdoc": {
+      "programmes": "No university postdoc programme was found that could be read; the main route read is the JSPS Postdoctoral Fellowships for Research in Japan (Standard), with Osaka as the host institution and a lab professor as host (e.g. labs with specially appointed researchers such as Harada Lab)",
+      "language": ["No language score is stated in the JSPS pages/documents read"],
+      "academic": [
+        "JSPS Standard: citizen of a country with diplomatic relations with Japan; PhD obtained within 6 years before the fellowship start date (for the FY2026 round, on or after 2 Apr 2020)"
+      ],
+      "special": [
+        "The host (researcher in Japan) submits the application through the host institution, via an electronic system in Japanese — the applicant must find a host first; a host may submit at most 3 applications",
+        "The official pages read do not require publications for the Standard category"
+      ],
+      "docs": ["Application documents submitted by the host through the institution (full document list not read)"],
+      "deadlines": [
+        { "label": "JSPS Postdoctoral Fellowships (Standard) FY2027 — 2nd round", "date": "2027-04-23", "note": "17:00 JST; arrival 1 Sep–30 Nov 2027; results early Aug 2027 (the 1st round closed 28 Aug 2026 and has passed)" }
+      ],
+      "fees": "JSPS Standard: 362,000 yen per month + economy round-trip airfare + settling-in allowance of 200,000 yen + overseas travel insurance, for 12–24 months (FY2026 document)",
+      "how": "Contact a professor at Osaka to act as host → the host submits the application to JSPS through the host institution in the relevant round (FY2027 round 2 closes 23 Apr 2027).",
+      "src": [
+        { "title": "JSPS Standard Program — application guidelines", "url": "https://www.jsps.go.jp/english/e-ippan/appliguidelines.html" },
+        { "title": "JSPS International Fellowships for Research in Japan — FY2026 guidelines", "url": "https://www.jsps.go.jp/file/storage/j-fellow/j-fellow_14/application_requirements/2026/2026_applicationguideline_e.pdf" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Japanese Government (MEXT) Scholarship — Embassy Recommendation (Research Students)",
+      "levels": ["ms", "phd"],
+      "amount": "No amount for this route found on the pages that could be read (for the Osaka special programme route see the next item)",
+      "covers": "Japanese-government scholarship route via the embassy: apply through the Japanese embassy/consulate in your own country; the embassy does the first screening and MEXT makes the final decision",
+      "eligibility": "Documents must be submitted only to the Japanese embassy/consulate of your own country (do not send them directly to MEXT); documents: FY2027 application form, placement preference form, Field of Study and Research Plan, medical certificate, recommendation letter; for Thai nationals see the Embassy of Japan in Thailand's announcement",
+      "special": "Recruitment is around April–May of the year before entry, with first screening May–July; the Embassy of Japan in Thailand site (th.emb-japan.go.jp) returned 403, so the Thai schedule was not read directly",
+      "deadline": "",
+      "deadline_note": "The deadline for Thailand was not read from an official page; per the Study in Japan page, applications are taken April–May of the year before entry (check against the Thai embassy announcement for the 2028+ rounds)",
+      "url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html"
+    },
+    {
+      "name": "MEXT Scholarship — Special Training Program for Robotics Engineers (University recommendation, Graduate School of Engineering Science, Osaka)",
+      "levels": ["ms", "phd"],
+      "amount": "Master's 147,000 yen per month · PhD 148,000 yen per month (fiscal 2026; subject to change with the budget)",
+      "covers": "Exam/admission/tuition fees at Osaka waived + economy airfare both ways; duration equals the regular length of the course; master's students can continue to the PhD with outstanding results after review",
+      "eligibility": "Nationality of a country with diplomatic relations with Japan; born on or after 2 Apr 1991 (Oct 2026 round); TOEFL iBT > 79 / IELTS 6.0 or equivalent; ineligible if a previous Japanese-government scholarship holder (with some exceptions) or applying to another MEXT programme at the same time",
+      "special": "4 master's and 4 PhD places in total across three departments (Materials Engineering Science, Mechanical Science and Bioengineering, Systems Innovation); must carry out activities promoting Japan–home country relations; no other Japanese scholarship at the same time; the Oct 2027 round is still awaiting approval to continue the programme",
+      "deadline": "2025-11-14",
+      "deadline_note": "Oct 2026 round (latest published — closed); MEXT results announced end of June 2026; the web page says the school is applying to continue the programme for Oct 2027 entry",
+      "url": "https://www.es.osaka-u.ac.jp/en/admission-aid/mext-granted/images/Robotics_2026.pdf"
+    },
+    {
+      "name": "MEXT Scholarship (Special Programs) — Graduate School of Engineering, Oct 2027 entry",
+      "levels": ["ms", "phd"],
+      "amount": "No amount found on the pages read",
+      "covers": "The GSE page says only that MEXT Special Programs exist for master's and PhD English programmes for Oct 2027 entry, and that MEXT scholars are exempt from the application fee and admission/tuition fees",
+      "eligibility": "Only for applicants who are not applying for another MEXT scholarship in fiscal 2026; the remaining criteria are in a guideline that was not read",
+      "special": "Uses a separate application guideline (the regular guideline does not accept applicants through MEXT university recommendation)",
+      "deadline": "",
+      "deadline_note": "No deadline found on the pages read",
+      "url": "https://www.eng.osaka-u.ac.jp/en/entrance/f_admissions"
+    },
+    {
+      "name": "Monbukagakusho Honors Scholarship for Privately Financed International Students (JASSO)",
+      "levels": ["ms", "phd"],
+      "amount": "48,000 yen per month (per the JASSO page; may change each academic year)",
+      "covers": "October entry: paid for 6 months (Oct–Mar); April entry: 12 months; offered as a pre-arrival reservation programme or applied for after arrival",
+      "eligibility": "Privately financed international students with excellent academic and character records who face financial difficulty; must study full-time at a graduate school; research students and non-degree students are excluded",
+      "special": "Apply through the school you will enter (JASSO does not accept applications directly); no deadline found",
+      "deadline": "",
+      "deadline_note": "No deadline stated; ask the school you will enter",
+      "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/yoyaku_tonichimae.html"
+    },
+    {
+      "name": "Tuition Fee Exemption for International Honors Students (University of Osaka)",
+      "levels": ["ms", "phd"],
+      "amount": "Full tuition exemption of 535,800 yen per year (fiscal 2025)",
+      "covers": "Tuition for the standard length of the programme (leave of absence counts within this period)",
+      "eligibility": "Privately financed international students with 'Student' status who do outstandingly in a qualifying graduate entrance exam; not receiving tuition aid from MEXT, a foreign government or a scholarship foundation",
+      "special": "Separate from the Tuition Fee Exemption Program for students with financial difficulties; no application process found (some schools have you apply together with the exam application)",
+      "deadline": "",
+      "deadline_note": "Depends on the school — ask the graduate school you will enter",
+      "url": "https://www.osaka-u.ac.jp/en/international/inbound/Scholarships/tokutai"
+    },
+    {
+      "name": "Osaka University Tuition Fee Exemption Program (financial hardship)",
+      "levels": ["ms", "phd"],
+      "amount": "No amount found on the current page",
+      "covers": "Tuition exemption (partial or full, not stated) for privately financed students with financial difficulty but good academic results",
+      "eligibility": "Privately financed students who study well but have difficulty paying tuition",
+      "special": "Recipients of the International Honors exemption should not apply for this programme",
+      "deadline": "",
+      "deadline_note": "Generally late March (first semester) and late September (second semester)",
+      "url": "https://www.osaka-u.ac.jp/en/international/inbound/support/support-office/campuslife/scholarship"
+    },
+    {
+      "name": "Osaka University JST Next-generation Challenging Researchers Project (doctoral support, SPRING-type)",
+      "levels": ["phd"],
+      "amount": "Fiscal 2026: 180,000 yen per month + 480,000 yen per year research funds; from fiscal 2027 international students no longer receive the 180,000 yen (research funds of 480,000 yen per year only)",
+      "covers": "Research stipend (taxable as miscellaneous income) for up to 3 years; requires at least 7 extra credits (taught mainly in Japanese) and 10 years of JST follow-up surveys",
+      "eligibility": "Osaka PhD students in any year (any nationality/residence status) with no more than 3 years in the programme; excludes JSPS Research Fellows, those with income/scholarships over 2.4 million yen per year, and international students who hold MEXT or home-government scholarships; about 250 places",
+      "special": "Apply after enrolling (must be a current Osaka student); the supervisor must submit a recommendation; spring round (April start)",
+      "deadline": "2026-01-27",
+      "deadline_note": "Fiscal 2026 round (latest published — closed): web registration 6–14 Jan 2026 and documents until 27 Jan 2026 at 17:00 — the new MEXT policy announced says international students' stipends are cut from fiscal 2027",
+      "url": "https://itgp.osaka-u.ac.jp/jisedai/wp-content/uploads/sites/6/2025/12/2026_youkou_rev.pdf"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Standard)",
+      "levels": ["postdoc"],
+      "amount": "362,000 yen per month (for those holding a PhD before the start)",
+      "covers": "Economy round-trip airfare + settling-in allowance of 200,000 yen + overseas travel insurance; 12–24 months",
+      "eligibility": "Nationality of a country with diplomatic relations with Japan; PhD obtained within 6 years before the fellowship start date; a host at a Japanese institution",
+      "special": "The host submits the application through the institution (the applicant must find a host); publication requirements were not read",
+      "deadline": "2027-04-23",
+      "deadline_note": "FY2027 round 2 (17:00 JST; fellowship starts 1 Sep–30 Nov 2027); round 1 closed 28 Aug 2026 and has passed; 120 fellowships per round",
+      "url": "https://www.jsps.go.jp/english/e-ippan/appliguidelines.html"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Short-term, PA — ASEAN and Africa)",
+      "levels": ["postdoc"],
+      "amount": "Not found on the web (the detail page was not read)",
+      "covers": "Not found on the web",
+      "eligibility": "The JSPS page says it is open to pre- and postdoctoral researchers from ASEAN and Africa for short-term collaborative research with Japanese research groups",
+      "special": "See this programme's own documents (via an Overseas Nominating Authority, per the JSPS page menu)",
+      "deadline": "",
+      "deadline_note": "Schedule not read",
+      "url": "https://www.jsps.go.jp/english/e-fellow/index.html"
+    },
+    {
+      "name": "University of Osaka Scholarship for Super Short Term Study (FrontierLab Mini) / JASSO scholarship for exchange students",
+      "levels": ["intern"],
+      "amount": "No amount found for Super Short Term Study; JASSO for incoming exchange students: roughly 320,000–400,000 yen per semester or 800,000–880,000 yen per year (estimate on the university page)",
+      "covers": "Only for exchange students coming for the FrontierLab Mini programme (Super Short Term Study) — holders of other study-abroad scholarships are excluded; JASSO is selected by document screening, is not guaranteed and does not cover all living costs",
+      "eligibility": "Exchange students from institutions with an agreement with the School of Engineering Science / Osaka",
+      "special": "Not available to holders of other study-abroad scholarships for Super Short Term Study",
+      "deadline": "",
+      "deadline_note": "No deadline found — ask the School of Engineering Science",
+      "url": "https://www.osaka-u.ac.jp/en/international/inbound/exchange_program/finance"
+    },
+    {
+      "name": "Scholarships from private organisations and local governments (via University of Osaka)",
+      "levels": ["ms", "phd"],
+      "amount": "The current page gives no amounts (an older 2014–15 page gave 30,000–200,000 yen per month, mostly 50,000–100,000, some being loans)",
+      "covers": "Depends on each scholarship",
+      "eligibility": "Depends on each scholarship; most open after enrolment",
+      "special": "Announced via the KOAN system and the schools; contact your department",
+      "deadline": "",
+      "deadline_note": "No fixed deadline",
+      "url": "https://www.osaka-u.ac.jp/en/international/inbound/support/support-office/campuslife/scholarship"
+    }
+  ],
+  "unverified": [
+    "Minimum IELTS/TOEFL for the Graduate School of Engineering (English-programme master's/PhD): the document says only 'good command of English' and gives no number; the ES 21st Century programme (self-funded) language requirement was not read",
+    "Exam schedule and criteria for the Engineering Science 21st Century programme (Winter 2026 / Summer 2027): the page gives no dates and the guideline PDF was not read; ES application fee not found",
+    "Pay/salary of ordinary Osaka PhD students (not a scholarship): no official page found",
+    "MEXT Embassy Recommendation for Thailand: the Embassy of Japan in Thailand site (th.emb-japan.go.jp) returned 403, so the deadline, age, GPA and monthly amount for the 2027/2028 rounds were not read",
+    "JSPS DC1/DC2: the nationality requirement for DC was not read directly (the JSPS page read says domestic PD fellowships require citizenship or permanent residency), so it is not listed",
+    "ADB-Japan Scholarship Program: the list of 17 institutions in Japan does not include Osaka University, so it is not listed",
+    "Thai-side funders (OCSC / NSTDA / Thai government scholarships for Japan): no page found confirming they can be used at Osaka, so not listed; JICA SDGs Global Leader is for civil servants",
+    "Levels ug and job: no official route read (only ES's undergraduate-level exchange document, used as intern-level information)",
+    "Oct 2029 application round (the year the user would apply for a PhD): not yet announced, the Oct 2027 round is used only as a model; the MEXT special programme round for Oct 2027 is still awaiting approval",
+    "Postdoc living costs/salary at Osaka itself and the amount for JSPS PA: not read"
+  ]
+}

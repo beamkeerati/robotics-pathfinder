@@ -1,0 +1,79 @@
+{
+  "inst": "mpiis",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "International Max Planck Research School for Intelligent Systems (IMPRS-IS) — ปริญญาเอกสหสาขา ดำเนินโดย MPI-IS ร่วมกับ University of Stuttgart และ University of Tübingen (ส่วนหนึ่งของ Cyber Valley) สาขาที่ประกาศรับ: AI, Machine Learning, Control Systems and Optimization, Robotics and Human-Robot Interaction, Soft Robotics and Materials, Computer Vision ฯลฯ ใช้ภาษาอังกฤษทั้งหมด; ทางเลือกอื่น: Max Planck ETH Center for Learning Systems (CLS) doctoral fellowship",
+      "language": [
+        "IMPRS-IS: ผู้ไม่ใช่เจ้าของภาษาต้องแสดงหลักฐานภาษาอังกฤษ — TOEFL หรือหลักฐานอื่น เช่น เคยเรียน/ทำงานในสภาพแวดล้อมภาษาอังกฤษ หรือเขียนวิทยานิพนธ์/บทความเป็นภาษาอังกฤษ; หน้าทางการไม่ระบุคะแนนขั้นต่ำ",
+        "IMPRS-IS: GRE เป็นทางเลือก (optional)",
+        "CLS: ต้องพูดและเขียนอังกฤษได้ดี; TOEFL/GRE ไม่บังคับ ใช้หลักฐานอื่นแทนได้ (เรียน/ทำงานเป็นภาษาอังกฤษ หรือวิทยานิพนธ์ภาษาอังกฤษ)"
+      ],
+      "academic": [
+        "ต้องมีปริญญาโท (ได้รับแล้วหรือคาดว่าจะได้เร็วๆ นี้) ใน Engineering, Computer Science, Cognitive Science, Mathematics, Control Theory, Neuroscience, Materials Science, Physics หรือสาขาที่เกี่ยวข้อง",
+        "CLS: ต้องมีปริญญาโทระดับ 'excellent' (ได้รับแล้วหรือคาดว่าจะได้); ผู้ที่มีเพียงปริญญาตรีไม่มีสิทธิ์; ปริญญาโทต้องจบก่อนสัญญาเริ่ม",
+        "หน้าทางการไม่ระบุเกรดขั้นต่ำ ข้อจำกัดอายุ หรือการจัดอันดับมหาวิทยาลัยเดิม"
+      ],
+      "special": [
+        "IMPRS-IS: ไม่ต้องติดต่ออาจารย์ก่อนสมัคร — ระบุรายชื่อ faculty ที่สนใจในพอร์ทัล; faculty เป็น supervisor หลักหรือร่วมได้ ส่วน associated faculty เป็นได้เฉพาะ co-supervisor",
+        "IMPRS-IS: หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ (CV ให้ใส่ publication ถ้ามี; ผลงาน/portfolio เป็นเอกสารเสริม)",
+        "IMPRS-IS: มีจดหมายแรงจูงใจ 2 หน้า และสัมภาษณ์ที่ Stuttgart/Tübingen — IMPRS-IS จ่ายค่าเดินทางสัมภาษณ์",
+        "IMPRS-IS: นโยบาย AI — ใช้ AI ปรับภาษา/สไตล์ได้ แต่ห้ามสร้างความคิดหรือเนื้อหาต้นฉบับ",
+        "CLS: ต้องไปแลกเปลี่ยน 12 เดือนที่หุ้นส่วนอีกฝั่ง (ETH Zurich หรือ Max Planck); ตามประกาศปี 2025 ลงทะเบียนที่ ETH และรับปริญญาจาก ETH"
+      ],
+      "docs": [
+        "CV (การศึกษา ประสบการณ์ ผลงาน การนำเสนอ รางวัล) และใบแสดงผลการเรียนแบบไม่เป็นทางการจากทุกมหาวิทยาลัย",
+        "จดหมายแรงจูงใจ 2 หน้า (ทำไมสนใจ IMPRS-IS, หัวข้อที่สนใจ) และรายชื่อ faculty ที่อยากทำงานด้วย",
+        "ผู้รับรอง 3 คน (ชื่อและอีเมล) — ส่งจดหมายเองผ่านระบบก่อนเส้นตาย; เน้นอาจารย์ที่ปรึกษาวิจัยปัจจุบัน/อดีต",
+        "หลักฐานภาษาอังกฤษ (ถ้าจำเป็น); ทางเลือก: GRE, วิทยานิพนธ์/บทความ/portfolio",
+        "CLS: ใบปริญญาและ transcript, motivation letter, CV, reference 2-3 ฉบับผ่านระบบออนไลน์ (ไม่รับทางอีเมลหรือไปรษณีย์)"
+      ],
+      "deadlines": [
+        {"label": "IMPRS-IS รอบเข้าปี 2027 (เริ่มกุมภาพันธ์ 2027 หรือหลังจากนั้น)", "date": "2026-11-15", "note": "รับปีละครั้ง; พอร์ทัลเปิดอีกครั้งในเดือนกันยายน (ปีถัดไป); เส้นตายสิ้นวัน AoE"},
+        {"label": "CLS รอบเข้าปี 2026 (ประกาศ 2025)", "date": "2025-11-05", "note": "23:59 CET; รอบเข้า 2027 ปิดรับแล้ว (หน้าเว็บไม่ระบุวัน) รอบถัดไปคือ Fall 2027 ซึ่งปกติเปิดเดือนกันยายน-ตุลาคม"}
+      ],
+      "fees": "ไม่พบค่าสมัครหรือค่าเล่าเรียนบนหน้าที่อ่าน; นักศึกษาเป็นพนักงานได้รับเงินเดือนตามสัญญาจ้าง (ดู scholarships)",
+      "how": "เลือก faculty ที่ตรงกับ legged/RL/control (เช่น C. David Remy, Georg Martius ซึ่งอยู่ในรายชื่อ faculty ปี 2025) → ส่งใบสมัครออนไลน์ที่ portal ของ IMPRS-IS ก่อนเส้นตายกลางเดือนพฤศจิกายน → อาจารย์/เจ้าหน้าที่คัดเลือก → สัมภาษณ์ที่ Stuttgart/Tübingen → รับสัญญาจ้าง. สำหรับรอบเข้าฤดูใบไม้ร่วง 2029 ให้สมัครพฤศจิกายน 2028 (ตามรอบปีละครั้ง)",
+      "src": [
+        {"title": "IMPRS-IS application", "url": "https://imprs.is.mpg.de/application"},
+        {"title": "IMPRS-IS FAQ", "url": "https://imprs.is.mpg.de/faqs"},
+        {"title": "IMPRS-IS 2025 recruitment ad", "url": "https://www.isa.uni-stuttgart.de/dokumente/IMPRS-IS_2025_Recruitment_Ad.pdf"},
+        {"title": "CLS doctoral programme", "url": "https://learning-systems.org/apply"},
+        {"title": "CLS 2025 call (connectionists)", "url": "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/2025-September/043549.html"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "IMPRS-IS doctoral employment contract",
+      "levels": ["phd"],
+      "amount": "อย่างน้อย 75% ของ E13 ตามสเกล TVöD/TV-L (หน้า FAQ ปัจจุบัน); ไม่ระบุยอดเป็นยูโร",
+      "covers": "สัญญาจ้างเต็มเวลาสามปีแรก ต่อได้; Max Planck ระบุทั่วไปว่าสัญญาทุนวิจัยดอกเตอร์ 3 ปี ต่อได้อีก 1 ปี ค่าจ้างขั้นต่ำเกือบ 2,700 ยูโร gross/เดือนตามหน้า mpg.de (ตัวเลขทั่วไปของ Max Planck ไม่ใช่เฉพาะ IMPRS-IS)",
+      "eligibility": "ปริญญาโทในสาขาที่เกี่ยวข้อง; คัดเลือกแบบแข่งขัน; ไม่จำกัดสัญชาติบนหน้าที่อ่าน",
+      "special": "เป็นสัญญาจ้างภายใต้กฎ Max Planck และมหาวิทยาลัยหุ้นส่วน; ไม่พบเงื่อนไขพันธะใช้ทุน; ไม่พบข้อกำหนดเรื่องวีซ่าบนหน้า IMPRS-IS",
+      "deadline": "2026-11-15",
+      "deadline_note": "รอบเข้าปี 2027; รับปีละครั้ง",
+      "url": "https://imprs.is.mpg.de/faqs"
+    },
+    {
+      "name": "Max Planck ETH Center for Learning Systems (CLS) doctoral fellowship",
+      "levels": ["phd"],
+      "amount": "ไม่ระบุบนหน้าที่อ่าน (ประกาศว่า 'fully funded')",
+      "covers": "ทุนเต็มจำนวน; ต้องแลกเปลี่ยน 12 เดือนระหว่าง ETH Zurich กับ Max Planck; เริ่มได้เร็วสุดราว 1 เมษายน ช้าสุดพฤศจิกายน",
+      "eligibility": "ปริญญาโทระดับ excellent (ได้รับหรือคาดว่าจะได้) ในสาขาที่เกี่ยวข้อง สนใจวิจัยพื้นฐานด้าน ML, robotics, computer vision; อังกฤษดี",
+      "special": "ต้องมี co-supervisor ฝั่งตรงข้าม (ETH และ Max Planck/ELLIS); สมัครออนไลน์เท่านั้น",
+      "deadline": "",
+      "deadline_note": "รอบ 2027 ปิดแล้ว วันที่ไม่ระบุบนหน้า; รอบถัดไป Fall 2027 (ปกติ ก.ย.-ต.ค.; รอบก่อน 5 พ.ย. 2025)",
+      "url": "https://learning-systems.org/apply"
+    }
+  ],
+  "unverified": [
+    "จำนวนเงินเดือนเป็นยูโรของ IMPRS-IS: FAQ ปัจจุบันระบุ 75% ของ E13 แต่ผลค้นหาก่อนหน้ามีตัวเลข 65% (ต่างฉบับ) — ยืนยันกับ imprs@is.mpg.de",
+    "เกณฑ์ภาษาอังกฤษขั้นต่ำ (คะแนน TOEFL/IELTS) ไม่ระบุ",
+    "ค่าสมัคร ค่าเล่าเรียน วีซ่า และเงื่อนไขพิเศษสำหรับผู้สมัครนอก EU/ชาวไทย ไม่ระบุบนหน้า IMPRS-IS (ติดต่อ imprs@is.mpg.de)",
+    "ฝึกงาน (RIGI internship) และ postdoc ของ MPI-IS: เว็บ is.mpg.de ติด bot check และหน้า cyber-valley เปิดไม่ได้ จึงไม่ได้ยืนยันเงื่อนไข",
+    "ระดับ ms/ug/job: MPI-IS เป็นสถาบันวิจัย ไม่พบเส้นทางทางการที่อ่านได้",
+    "หน้า IMPRS-IS advertisement (PDF 2027) อ่านไม่ได้ ใช้ประกาศปี 2025 ยืนยันรายชื่อ faculty และเนื้อหาทั่วไป",
+    "คะแนนขั้นต่ำเกรด/อายุ/การจัดอันดับมหาวิทยาลัย ไม่ระบุ"
+  ]
+}

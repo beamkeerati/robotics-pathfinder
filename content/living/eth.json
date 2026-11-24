@@ -1,0 +1,61 @@
+{
+ "inst": "eth",
+ "checked": "2026-11-24",
+ "city": "Zurich",
+ "currency": "CHF",
+ "monthly": {
+  "rent": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  }
+ },
+ "official_total": "ETH แนะนำให้คำนวณ CHF 20,000–26,000 ต่อปี สำหรับค่าครองชีพและค่าเรียนโดยเฉลี่ย (ประมาณ CHF 1,667–2,167 ต่อเดือน; ตัวเลขต่อเดือนหารเองจากยอดรายปี)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "หน้า ETH ที่เปิดอ่านได้ไม่ระบุอัตราเงินเดือนนักศึกษาปริญญาเอก (doctoral student) ทั้ง gross และ net และไม่ระบุอัตราหักภาษี/ประกันสังคม; หน้าทุนของ ETH (ผ่านผลค้นหา ไม่ได้เปิดอ่านหน้าเต็ม) บอกแค่ว่าทุนจะถูกเติมด้วยงานพาร์ทไทม์ให้ถึง 'เงินเดือนต่ำสุดของ doctoral student ที่ ETH' โดยไม่บอกตัวเลข"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "ETH Zurich - Financial (living and study costs)",
+   "url": "https://www.ethz.ch/en/studies/financial.html"
+  },
+  {
+   "title": "EPFL - Manage your budget (Swiss figure for reference)",
+   "url": "https://www.epfl.ch/education/studies/en/preparation-epfl/manage-budget"
+  }
+ ],
+ "unverified": [
+  "ETH ไม่แยกค่าเช่า/อาหาร/เดินทาง/ประกันเป็นหมวด (มีแค่ยอดรวมรายปี) จึงเว้นหมวดเป็น null",
+  "เงินเดือนปริญญาเอกของ ETH และอัตราหักภาษี/ประกันสังคมของสวิส: หน้าทางการหาไม่พบ (หน้า ethz.ch/en/doctorate/employment.html ไม่มีตัวเลข และหน้า salary ที่ลิงก์ให้ตอบ 404)",
+  "ตัวเลข 20,000–26,000 ไม่ระบุปีที่ประเมิน"
+ ]
+}

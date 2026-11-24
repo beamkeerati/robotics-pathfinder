@@ -1,0 +1,83 @@
+{
+  "inst": "usyd",
+  "directory": {"title": "Australian Centre for Robotics (ACFR), University of Sydney — Research centres and institutes", "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics.html"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "acfr-control",
+      "name": "ACFR — Planning, dynamics and control",
+      "pi": "Ian Manchester (ACFR Director)",
+      "dept": "Australian Centre for Robotics, Faculty of Engineering, University of Sydney",
+      "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics/planning--dynamics-and-control.html",
+      "fields": ["control", "planning", "rl", "legged"],
+      "fit": "medium",
+      "focus": "Motion planning and control algorithms so robots can work in challenging environments, covering wheeled and legged ground robots, drones, boats, and robot arms and hands; uses system identification and machine learning so robots learn to predict the future from experience. Project listed on the page: Robust learning of dynamical systems (making models learned from data trustworthy and safe). Prof Manchester is interested in control/estimation/identification of nonlinear systems",
+      "members": "ACFR as a whole: 10 academics · 8 research fellows/associates · 2 managers · 1 technician (counted from the centre page, excluding students); no figure found for this group alone",
+      "members_n": 21,
+      "intl": "The website is in English; no information found on the share of international students",
+      "alumni": "Not found on the web",
+      "join": "You must find a supervisor before applying for the University of Sydney HDR (see the academic's Sydney Profiles > research projects & activities page); the ACFR centre has no application page of its own",
+      "levels": ["ms", "phd"],
+      "recent": ["Robust learning of dynamical systems (ACFR project)", "ARIAM Hub — ARC Research Hub in Intelligent Robotic Systems for Asset Management (Manchester is a co-founder)"],
+      "src": [
+        {"title": "Planning, dynamics and control (ACFR)", "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics/planning--dynamics-and-control.html"},
+        {"title": "ACFR centre page", "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics.html"},
+        {"title": "Ian Manchester profile", "url": "https://profiles.sydney.edu.au/ian.manchester"}
+      ],
+      "unverified": ["The real legged robots ACFR uses (no platform name or person doing legged locomotion found)", "Number of PhD students", "Where alumni go", "Latest papers with venue"]
+    },
+    {
+      "id": "acfr-mapping",
+      "name": "ACFR — Mapping and scene understanding / Sensing and perception",
+      "pi": "",
+      "dept": "Australian Centre for Robotics, Faculty of Engineering, University of Sydney",
+      "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics/mapping-and-scene-understanding.html",
+      "fields": ["slam", "perception"],
+      "fit": "low",
+      "focus": "Fundamental techniques for building 3D maps and understanding changing environments; the Sensing and perception group focuses on how machines perceive and understand the world to achieve next-generation autonomy",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Same as ACFR: you need a supervisor before applying for the HDR",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [
+        {"title": "Mapping and scene understanding (ACFR)", "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics/mapping-and-scene-understanding.html"},
+        {"title": "Sensing and perception (ACFR)", "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics/sensing-and-perception.html"}
+      ],
+      "unverified": ["Group leader and members", "Recent work"]
+    },
+    {
+      "id": "acfr-field",
+      "name": "ACFR — Robotic systems (agriculture, marine, transport, defence, forestry)",
+      "pi": "",
+      "dept": "Australian Centre for Robotics, Faculty of Engineering, University of Sydney",
+      "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics/agriculture-and-the-environment.html",
+      "fields": ["field", "aerial", "perception"],
+      "fit": "low",
+      "focus": "Field robotic systems used in practice: unmanned aerial/ground vehicles for agriculture and weeds, sensor fusion for forestry assessment, intelligent transport systems in cities, marine AUVs, security and defence work (perception, path planning) — the ACFR was formerly named the Australian Centre for Field Robotics",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Same as ACFR: find a supervisor first",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [
+        {"title": "Agriculture and the environment (ACFR)", "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics/agriculture-and-the-environment.html"},
+        {"title": "ACFR centre page", "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics.html"}
+      ],
+      "unverified": ["Leader and members of each group", "Alumni", "Recent work"]
+    }
+  ],
+  "funding": [
+    "Australian Government RTP Stipend Scholarship (international): AUD 44,293 per year (2027 rate) + relocation and thesis allowance + RTP Fee Offset (100% tuition for up to 14 research periods, and OSHC); awarded competitively",
+    "University of Sydney International Stipend Scholarship (USYDIS): AUD 44,293 per year (2027 rate) + 100% Tuition Fee Scholarship for up to 14 research periods — USYDIS recipients automatically get the tuition scholarship",
+    "PhD applicants and people who have not previously held a comparable Australian government/university scholarship get priority (preference per the scholarship page)"
+  ],
+  "funding_src": [
+    {"title": "RTP scholarships – International (University of Sydney)", "url": "https://sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"}
+  ],
+  "notes": "ACFR is strong in field robotics, perception/SLAM and control theory; the official web pages do not name a group that does legged locomotion/RL locomotion directly (the Planning, dynamics and control page mentions 'wheeled and legged ground robots' in just one line). The official pages say you must secure a supervisor before submitting an HDR application, and a research proposal is prepared."
+}

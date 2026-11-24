@@ -1,0 +1,108 @@
+{
+  "inst": "csiro",
+  "directory": {"title": "CSIRO Robotics (Data61 Robotics and Autonomous Systems Group) — About us / Research & Technology", "url": "https://research.csiro.au/robotics/about-us/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "csiro-legged",
+      "name": "CSIRO Legged Robots (Robotics and Autonomous Systems Group, Data61)",
+      "pi": "Navinda Kottege (group leader)",
+      "dept": "CSIRO Data61 — Robotics and Autonomous Systems Group (QCAT, Pullenvale, Brisbane)",
+      "url": "https://research.csiro.au/robotics/?p=861",
+      "fields": ["legged", "control", "field", "rl"],
+      "fit": "high",
+      "focus": "กลุ่ม legged robotics ตั้งแต่ปี 2012: โมเดล การควบคุม การรับรู้ และการนำทางของหุ่นยนต์หลายขาในภูมิประเทศขรุขระและที่แคบ (ท่ออุตสาหกรรม โครงสร้างใต้ดิน) แพลตฟอร์มที่ระบุบนหน้า: hexapod MAX (สูง ~2.2 ม. น้ำหนักต่ำกว่า 60 กก.), Zee, Weaver, Gizmo, Magnapods (เท้าแม่เหล็กปีนโครงเหล็ก) และ Rescuebot, มีหน้าโปรเจกต์ DARPA SubT Challenge; มีงาน evolutionary computing สำหรับ legged locomotion, terrain classification จากความผิดพลาดของข้อต่อ (proprioceptive), controller โอเพนซอร์ส OpenSHC",
+      "members": "ไม่พบข้อมูลบนเว็บ — หน้ากลุ่มไม่มีรายชื่อสมาชิก มีเพียงชื่อผู้เขียนที่ปรากฏบ่อย (Marko Bjelonic, Tirthankar Bandyopadhyay, Alberto Elfes, Ryan Steindl, Fletcher Talbot, Benjamin Tam, Eranda Tennakoon, Russell Buchanan, Peyman Moghadam) และหน้าเยี่ยมชมปี 2022 ระบุเจ้าหน้าที่ Ross Dungavell, David Haddon, Lauren Hanson, Brendan Tidd, Tom Molnar",
+      "members_n": null,
+      "intl": "เว็บและงานทำเป็นภาษาอังกฤษ; ไม่พบข้อมูลสัดส่วนชาวต่างชาติ — ชื่อผู้เขียนหลากหลาย",
+      "alumni": "ไม่ใช่มหาวิทยาลัยจึงไม่มี alumni; มีนักศึกษา PhD ร่วม QUT–CSIRO (Anthony Vanderkop, multi-legged robots บนพื้นทราย/ดิน) และอดีตนักศึกษา QCR ที่กลายเป็นเจ้าหน้าที่ CSIRO เช่น Amelia Luu (Wildcat Robotics Field Engineer), Brendan Tidd",
+      "join": "CSIRO ไม่รับ PhD เอง นักศึกษาปริญญาเอกต้องลงทะเบียนที่มหาวิทยาลัยพันธมิตร (เช่น QUT ร่วม RASG) แล้วขอทุน top-up/iPhD (ดูไฟล์ reqs) ติดต่อกลุ่มผ่านหน้า Contact us (โทร +61 7 3327 4444, QCAT, 1 Technology Court, Pullenvale QLD 4069); หน้า Work with us ระบุว่าเปิดให้ร่วมมือกับ academia",
+      "levels": ["phd", "postdoc", "intern"],
+      "recent": ["Probe-before-step walking strategy for multi-legged robots on terrain with risk of collapse (paper บนเว็บกลุ่ม)", "A model for posture adaptation of legged robots while navigating confined spaces", "CSIRO's Dynamic Hexapod: Development and Deployment in the DARPA SubT Challenge (ICRA 2020 workshop talk)"],
+      "src": [
+        {"title": "Legged Robots (CSIRO Robotics)", "url": "https://research.csiro.au/robotics/?p=861"},
+        {"title": "Legged tag (papers)", "url": "https://research.csiro.au/robotics/tag/legged"},
+        {"title": "QUT University Student Visit (staff names)", "url": "https://research.csiro.au/robotics/qut-university-student-visit/"},
+        {"title": "Contact us (CSIRO Robotics)", "url": "https://research.csiro.au/robotics/contact-us/"},
+        {"title": "Anthony Vanderkop (QCR PhD with CSIRO RASG)", "url": "https://research.qut.edu.au/qcr/?p=4810"}
+      ],
+      "unverified": ["จำนวนสมาชิกปัจจุบัน", "ว่ากลุ่ม legged ยังดำเนินการเต็มกำลังหรือไม่ — หน้าเก่าสุดบางส่วนเป็นปี 2016–2020; หน้า Research areas ปี 2025 ไม่ลิสต์ legged เป็นหัวข้อแยก", "RL locomotion ของกลุ่ม (ไม่พบ)", "ผลงานปีล่าสุดกับ venue"]
+    },
+    {
+      "id": "csiro-robot-world",
+      "name": "CSIRO Robot-World Interaction & Robotics Foundation Models",
+      "pi": "",
+      "dept": "CSIRO Data61 — Robotics and Autonomous Systems Group",
+      "url": "https://research.csiro.au/robotics/robot-world-interaction/",
+      "fields": ["manipulation", "rl", "perception", "other"],
+      "fit": "medium",
+      "focus": "ปัญหา open-world: ผสาน model-based กับ ML และ foundation-model pipeline เพื่อปิดช่องว่างด้าน dexterity และความพร้อมใช้จริง; กลุ่ม Robotics Foundation Models สร้างโมเดลที่ผูกกับโลกกายภาพและเชื่อม world representation กับ action",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ผ่านมหาวิทยาลัยพันธมิตร/ประกาศงานของ CSIRO (ดูไฟล์ reqs)",
+      "levels": ["phd", "postdoc"],
+      "recent": [],
+      "src": [
+        {"title": "Robot-World Interaction", "url": "https://research.csiro.au/robotics/robot-world-interaction/"},
+        {"title": "Robotics Foundation Models", "url": "https://research.csiro.au/robotics/robotics-foundation-models/"}
+      ],
+      "unverified": ["หัวหน้าและสมาชิก", "ผลงานและแพลตฟอร์ม (หน้าทั้งสองสั้นมาก)"]
+    },
+    {
+      "id": "csiro-navigation",
+      "name": "CSIRO AI for Robot Navigation / NavStack",
+      "pi": "",
+      "dept": "CSIRO Data61 — Robotics and Autonomous Systems Group",
+      "url": "https://research.csiro.au/robotics/artificial-intelligence-for-robot-navigation/",
+      "fields": ["planning", "field", "slam"],
+      "fit": "medium",
+      "focus": "นำทางหุ่นยนต์หลายตัวผ่านสภาพแวดล้อม unstructured (แนวปะการัง ป่า ถ้ำ เหมือง ไซต์ก่อสร้าง ทุ่งเลี้ยงสัตว์) เน้นพื้นที่ที่มีพืชพรรณ ไม่มั่นคง ลื่น หรือมีพลวัตอย่างกระแสน้ำ โดยต่อยอดจาก SLAM (WildCat) และซอฟต์แวร์นำทาง NavStack; ร่วมมือ CSIRO–Japan ในหุ่นยนต์ถ้ำบนดวงจันทร์ (ถ้ำ Chillagoe พ.ย. 2025)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ผ่านมหาวิทยาลัยพันธมิตร/ประกาศงาน",
+      "levels": ["phd", "postdoc"],
+      "recent": ["CSIRO-Japan collaboration advances lunar cave robotics (พ.ย. 2025)", "Wildcat 3D SLAM (ผลิตภัณฑ์/เทคโนโลยี)", "NavStack robot navigation & multi-agent teaming"],
+      "src": [
+        {"title": "Artificial Intelligence for Robot Navigation", "url": "https://research.csiro.au/robotics/artificial-intelligence-for-robot-navigation/"},
+        {"title": "Research & Technology (CSIRO Robotics)", "url": "https://research.csiro.au/robotics/research-areas/"}
+      ],
+      "unverified": ["หัวหน้าและสมาชิก", "ผลงานวิชาการล่าสุด"]
+    },
+    {
+      "id": "csiro-slam",
+      "name": "CSIRO Localisation and Mapping (Wildcat 3D SLAM)",
+      "pi": "",
+      "dept": "CSIRO Data61 — Robotics and Autonomous Systems Group",
+      "url": "https://research.csiro.au/robotics/localisation-and-mapping/",
+      "fields": ["slam", "perception"],
+      "fit": "low",
+      "focus": "อัลกอริทึมและซอฟต์แวร์ 3D SLAM ที่ให้แผนที่ 3 มิติแม่นยำและ trajectory ของเซนเซอร์ทั้งในอาคารและกลางแจ้ง; ใช้จริงกับสถานที่เกิดเหตุของตำรวจควีนส์แลนด์ การทำแผนที่ถ้ำครั้งแรก รอยเท้าไดโนเสาร์ และการประเมินการกัดเซาะชายหาด",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ผ่านมหาวิทยาลัยพันธมิตร/ประกาศงาน",
+      "levels": ["phd", "postdoc"],
+      "recent": ["Wildcat 3D SLAM software", "3D Situational Awareness (multi-camera real-time platform)"],
+      "src": [
+        {"title": "Localisation and Mapping", "url": "https://research.csiro.au/robotics/localisation-and-mapping/"}
+      ],
+      "unverified": ["หัวหน้าและสมาชิก"]
+    }
+  ],
+  "funding": [
+    "CSIRO PhD Top-Up Scholarship: ทุนเสริม (supplementary) ต่อจากทุนหลักอย่าง RTP — หน้า UOW ระบุว่าเปิดเฉพาะผู้สมัคร domestic (ไม่ใช่นักศึกษาต่างชาติ) และต้องเรียนร่วมกับ CSIRO",
+    "CSIRO Industry PhD (iPhD): ทุน 4 ปี ร่วมกับมหาวิทยาลัยและพันธมิตรอุตสาหกรรม — หน้า ANU ระบุว่าเปิดให้เฉพาะพลเมือง/ผู้มีถิ่นพำนักถาวรออสเตรเลีย และพลเมืองนิวซีแลนด์",
+    "ทางที่นักศึกษาไทยเป็นไปได้จริงคือเข้า PhD ที่มหาวิทยาลัยด้วยทุน RTP/ทุนมหาวิทยาลัยก่อน (เช่น QUT ร่วม RASG) แล้วร่วมงานกับ CSIRO เป็นที่ปรึกษาร่วม (QCR–CSIRO PhD ของ Anthony Vanderkop เป็นตัวอย่าง) — ต้องถามเงื่อนไขทุนกับ supervisor"
+  ],
+  "funding_src": [
+    {"title": "CSIRO Top Up Scholarships (University of Wollongong)", "url": "https://www.uow.edu.au/research/graduate-research/scholarships/items/csiro-top-up-scholarships.php"},
+    {"title": "CSIRO Industry PhD Program (ANU College of Science and Medicine)", "url": "https://science.anu.edu.au/study/research/iPhD"},
+    {"title": "QCR PhD and Masters (QUT)", "url": "https://research.qut.edu.au/qcr/engagement/study-with-us/"}
+  ],
+  "notes": "CSIRO เป็นหน่วยงานวิจัยแห่งชาติ ไม่ใช่มหาวิทยาลัย: หน้า csiro.au ตอบ HTTP 503 ทุกครั้งที่เรียกจากเครื่องนี้ จึงอ่านข้อกำหนดทุน/สตูเดนต์ชิปจากหน้าทางการของ CSIRO โดยตรงไม่ได้ (ข้อมูลทุนมาจากหน้าของมหาวิทยาลัยพันธมิตรและหน้างาน jobs.csiro.au). RASG ตั้งอยู่ 2 ไซต์: Brisbane (QCAT, Pullenvale) และ Clayton (Victoria). Legged robotics ของกลุ่มเน้น hexapod แบบ model-based/พฤติกรรม ไม่พบงาน RL locomotion"
+}

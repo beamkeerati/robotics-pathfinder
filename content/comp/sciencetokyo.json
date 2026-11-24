@@ -1,0 +1,49 @@
+{
+  "inst": "sciencetokyo",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ug",
+      "what": "ปริญญาตรี GSEP (Global Scientists and Engineers Program) ผู้ผ่านการคัดเลือกเข้าเรียน April 2025 (จำนวนที่นับได้จากรายชื่อเลขที่สมัครในประกาศผล)",
+      "value": "รับ 23 คน (นับเลขที่สมัครที่ประกาศ 23 หมายเลข) · ไม่เผยแพร่จำนวนผู้สมัคร",
+      "year": "2025",
+      "official": true,
+      "note": "ตัวเลข 23 เป็นการนับเองจากรายชื่อเลขที่สมัครในประกาศ ไม่ใช่ตัวเลขที่สถาบันระบุเป็นข้อความ ไม่พบจำนวนผู้สมัคร จึงคำนวณอัตราไม่ได้",
+      "src": {"title": "Announcement of successful applicants of GSEP commencing April 2025", "url": "https://www.titech.ac.jp/english/admissions/pdf/announcement-finalsuccessfulapplicantsgsep2025.pdf"}
+    },
+    {
+      "level": "ug",
+      "what": "ทุน MEXT สำหรับ GSEP (University Recommendation) จำนวนผู้สมัครที่ Science Tokyo เสนอชื่อ — รอบเข้า April 2027",
+      "value": "เสนอชื่อ 8 คน",
+      "year": "2027",
+      "official": true,
+      "note": "ไม่พบจำนวนผู้สมัครทุน",
+      "src": {"title": "The Global Scientists and Engineers Program (GSEP)", "url": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep"}
+    },
+    {
+      "level": "phd",
+      "what": "Tsubame Scholarship for Doctoral Students: สัดส่วนผู้ได้ทุนแบบ special (JPY 635,400) ในหมู่ผู้ได้ทุนปี 2–3",
+      "value": "ประมาณ 20% ของผู้ได้ทุนปีที่ 2 และ 3 ได้แบบ special · จำนวนผู้ได้ทุนรวมและผู้สมัครไม่ระบุ",
+      "year": "2026",
+      "official": true,
+      "note": "เป็นสัดส่วนภายในกลุ่มผู้ได้ทุนแล้ว ไม่ใช่อัตราการได้ทุนต่อผู้สมัครทั้งหมด",
+      "src": {"title": "Tsubame Scholarship for Doctoral Students", "url": "https://www.titech.ac.jp/english/student-support/students/tuition/tsubame-scholarship"}
+    }
+  ],
+  "signals": [
+    "ผู้สมัคร IGP ทุกรอบต้องได้ consent letter จากอาจารย์ก่อนจึงจะได้ URL สมัคร ซึ่งทำให้อาจารย์เป็นด่านคัดกรองแรก (IGP FAQ และหน้า IGP)",
+    "ทุน MEXT แบบ University Recommendation (IGP(A) Priority) มีโควตาเฉพาะบางหลักสูตร และผู้ถูกเสนอชื่ออย่างน้อย 75% ต้องมาจากประเทศที่ MEXT กำหนด สกีม General ถูกระงับตั้งแต่ปี 2026",
+    "ทุน MEXT แบบ Embassy Recommendation: สถานทูตเสนอชื่อได้ แต่ MEXT เป็นผู้ตัดสินสุดท้าย ผู้ได้รับการเสนอชื่อไม่ได้ทุนทุกคน (ตามที่ Science Tokyo ระบุในหน้า MEXT)",
+    "ทุน JASSO ช่องทางหลังเข้าเรียนต้องรอ JASSO เชิญ และ Science Tokyo ระบุว่าช่วงหลังมานี้ผู้ได้รับเชิญหายาก จึงควรใช้ช่องทาง pre-arrival ตอนสมัคร IGP",
+    "Support Program for Doctoral Students (ต่อจาก SPRING) ย้ายนักศึกษาเดิมและผู้ได้ advance offer เข้าอัตโนมัติ และหน้าประกาศไม่ระบุว่าต่างชาติสมัครได้ จึงไม่ชัดว่ามีที่ว่างสำหรับผู้เข้าใหม่ปี 2029",
+    "หน้า IGP(C) และ IGP(B) ปิดรับแล้วและระบุว่ารอบถัดไปเปิด ม.ค. 2027 และ ส.ค. 2027 ตามลำดับ"
+  ],
+  "read": "เป็นการประเมินของผู้ตรวจ ไม่ใช่ข้อเท็จจริง: Science Tokyo ไม่เผยแพร่อัตราการรับระดับบัณฑิตศึกษา จึงวัดความยากเชิงตัวเลขไม่ได้ สำหรับ PhD ปี 2029 ด่านหลักน่าจะเป็นการได้ consent letter จากอาจารย์ และการได้ทุน (MEXT สถานทูต หรือ Support Program) มากกว่าตัวเกณฑ์รับเข้า; ส่วน internship ที่นี่เป็น visiting student แบบจ่ายค่าเล่าเรียนเอง ไม่มีทุน ผู้ที่ได้อาจารย์รับแล้วเข้าได้ค่อนข้างตรงไปตรงมา",
+  "unverified": [
+    "จำนวนผู้สมัครและผู้รับเข้า IGP(A)/(B)/(C) รายปี (ไม่พบหน้าที่เผยแพร่)",
+    "อัตราการได้รับทุน MEXT ของผู้สมัครไทยและโควตาของประเทศไทย (หน้าสถานทูตไทยตอบ 403)",
+    "จำนวนผู้ได้ Support Program for Doctoral Students / BOOST และ Tsubame รายปี",
+    "สถิติการรับของแต่ละแล็บหุ่นยนต์ (เว็บแล็บที่อ่านได้ไม่ระบุจำนวนที่รับหรือจำนวนอีเมลที่ได้รับ)",
+    "ข้อมูลการรับ postdoc และงานวิจัยที่เกี่ยวกับหุ่นยนต์ของสถาบัน"
+  ]
+}

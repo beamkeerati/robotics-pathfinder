@@ -1,0 +1,74 @@
+{
+  "inst": "utokyo",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "จำนวนที่คาดว่าจะรับ (expected number of students) ปริญญาเอก ภาควิชา Mechano-Informatics, IST รอบสอบ Summer AY2027",
+      "value": "รับตามแผนประมาณ 18 คน (รอบ Summer); ไม่เผยแพร่จำนวนผู้สมัคร",
+      "year": "2026",
+      "official": true,
+      "note": "เป็นโควตาตามคู่มือ ไม่ใช่จำนวนที่รับจริง และไม่แยกสัญชาติ; รอบ Winter ไม่ระบุโควตา",
+      "src": {"title": "AY2027 Admission Guide: Doctoral Program (IST)", "url": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_ag_d_e.pdf"}
+    },
+    {
+      "level": "ms",
+      "what": "จำนวนที่คาดว่าจะรับ ปริญญาโท ภาควิชา Mechano-Informatics, IST รอบสอบ Summer AY2027",
+      "value": "รับตามแผนประมาณ 56 คน; ไม่เผยแพร่จำนวนผู้สมัคร",
+      "year": "2026",
+      "official": true,
+      "note": "เป็นโควตา ไม่ใช่ผลจริง; ไม่มีรอบ Winter ของ Mechano-Informatics ตั้งแต่ AY2027",
+      "src": {"title": "AY2027 Admission Guide: Master's Program (IST)", "url": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_ag_m_e.pdf"}
+    },
+    {
+      "level": "phd",
+      "what": "จำนวนนักศึกษาที่เข้า ป.เอกจริง ภาควิชา Mechano-Informatics (ต.ค.+เม.ย. ของแต่ละปีการศึกษา)",
+      "value": "26 คน (ต.ค. 2025 และ เม.ย. 2026) · 21 คน (ต.ค. 2024 และ เม.ย. 2025)",
+      "year": "2026",
+      "official": true,
+      "note": "นักศึกษา ป.เอกที่ลงทะเบียนอยู่ในภาควิชานี้ มาจากต่างประเทศ 52 คน (หน้าสถิติจัดตารางกำกวม ยืนยันตัวเลขรวมไม่ได้); ป.โทรับเข้าจริง 47 คน (2025-26) และ 56 คน (2024-25) นับ ณ 1 พ.ค. 2026",
+      "src": {"title": "IST statistics (data)", "url": "https://www.i.u-tokyo.ac.jp/edu/stud/data_e.shtml"}
+    },
+    {
+      "level": "phd",
+      "what": "ทุน SPRING GX ของ UTokyo สำหรับนักศึกษาต่างชาติที่เข้า ป.เอกรอบ ต.ค. 2026",
+      "value": "รับประมาณ 35 คนต่อรอบสำหรับนักศึกษาต่างชาติ (และประมาณ 35 คนสำหรับนักศึกษาในประเทศ) ในทุก 15 บัณฑิตวิทยาลัย",
+      "year": "2026",
+      "official": true,
+      "note": "ไม่พบจำนวนผู้สมัคร; จำนวนข้างต้นเป็นโควตา ต.ค. 2026",
+      "src": {"title": "SPRING GX application guideline (Oct 2026)", "url": "https://spring-gx.adm.s.u-tokyo.ac.jp/en/pdf/overview_202610.pdf"}
+    },
+    {
+      "level": "phd",
+      "what": "UTokyo Fellowship (ทุน 200,000 เยน/เดือน สำหรับนักศึกษาต่างชาติทุนตนเอง) ทั้งมหาวิทยาลัย",
+      "value": "ผู้รับใหม่ 44 คนในปี 2025 · ผู้รับปัจจุบัน 110 คน · สะสมตั้งแต่ปี 2004 รวม 952 คน",
+      "year": "2025",
+      "official": true,
+      "note": "ทุกบัณฑิตวิทยาลัยและทั้ง ป.โท/ป.เอก ไม่แยกสาขา; ไม่พบจำนวนผู้สมัคร",
+      "src": {"title": "UTokyo Fellowship", "url": "https://www.u-tokyo.ac.jp/en/prospective-students/fellowship.html"}
+    },
+    {
+      "level": "postdoc",
+      "what": "JSPS Postdoctoral Fellowships for Research in Japan (Standard) FY2027 ทั่วทุกสถาบันในญี่ปุ่น",
+      "value": "120 ทุนต่อรอบ (2 รอบต่อปี)",
+      "year": "2027",
+      "official": true,
+      "note": "ไม่แยกมหาวิทยาลัยโฮสต์; ไม่พบจำนวนผู้สมัครหรืออัตราผ่านในหน้าที่อ่าน",
+      "src": {"title": "JSPS Standard Program — application schedule", "url": "https://www.jsps.go.jp/english/e-ippan/appliguidelines.html"}
+    }
+  ],
+  "signals": [
+    "บัณฑิตวิทยาลัย IST ไม่กำหนดคะแนน TOEFL ขั้นต่ำ แต่บางภาควิชากำหนดเอง และไม่รับ IELTS",
+    "การคัดเลือก ป.เอกพิจารณาข้อสอบ/สอบปากเปล่า เอกสาร และวิทยานิพนธ์ ป.โท; Mechano-Informatics ไม่มีข้อสอบข้อเขียนแยก (สอบปากเปล่าแทน)",
+    "ภาควิชา Mechano-Informatics มีนักศึกษา ป.เอกต่างชาติหลายคน (52 คนจากการนับของหน้าสถิติ) แสดงว่ามีผู้ต่างชาติได้เข้าเรียนจริง",
+    "TRAIL (Matsuo-Iwasawa Lab) ประกาศรับสมาชิกเฉพาะนักศึกษาปริญญาตรีของ UTokyo ปี 2026",
+    "UTRIP และ Amgen Scholars (ฤดูร้อน) เปิดเฉพาะนักศึกษาปริญญาตรี จึงไม่ใช่ทางเลือกสำหรับนักศึกษา ป.โท"
+  ],
+  "read": "การประเมินของผู้เขียน (ไม่ใช่ข้อเท็จจริง): ไม่มีอัตราผ่านที่เผยแพร่ จึงตัดสินความยากไม่ได้ ในทางเข้าเรียน ป.เอกปี 2029 โควตา Mechano-Informatics ปีละประมาณ 18 คนใน Summer รอบเดียว การสมัครทุนที่เป็นไปได้จริงคือ MEXT (ต้องผ่านรอบสถานทูตก่อน) และ SPRING GX; ควรติดต่อภาควิชา/แล็บเร็ว และไม่ควรคาดหวัง internship ที่ UTokyo ผ่านโปรแกรมฤดูร้อนเพราะเปิดเฉพาะ ป.ตรี",
+  "unverified": [
+    "จำนวนผู้สมัคร/ผู้ผ่านของ ป.โท/ป.เอก แยกภาควิชา (หน้าสถิติให้เฉพาะจำนวนผู้เข้าเรียนและโควตา)",
+    "จำนวนผู้สมัครและจำนวนผู้ได้ทุน MEXT Embassy Recommendation สำหรับประเทศไทย/UTokyo",
+    "จำนวนผู้สมัคร UTRIP/Amgen, UTokyo Fellowship, SPRING GX, JSPS DC/PD",
+    "จำนวนที่แล็บ JSK/ISI/TRAIL รับต่อปีและจำนวนอีเมลที่ได้รับ"
+  ]
+}

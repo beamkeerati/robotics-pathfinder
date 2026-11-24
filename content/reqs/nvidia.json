@@ -1,0 +1,68 @@
+{
+  "inst": "nvidia",
+  "checked": "2026-11-24",
+  "levels": {
+    "intern": {
+      "programmes": "NVIDIA University Recruiting: Intern (นักศึกษา BS/MS/PhD/MBA, ตลอดปี อย่างน้อย 12 สัปดาห์), Ignite (ปี 1-2, 12 สัปดาห์ฤดูร้อน); งานหุ่นยนต์เช่น Research Intern, Robotics - Summer 2027 (Seattle Robotics Lab) ใช้ภาษาอังกฤษ",
+      "language": ["หน้าที่อ่านไม่ระบุคะแนนภาษาอังกฤษ"],
+      "academic": ["Research Intern Robotics Summer 2027: ต้องเป็นนักศึกษา PhD ด้าน robotics, ML, CS, EE/ME หรือสาขาใกล้เคียง", "ประกาศปี 2026 ที่เกี่ยวกับ humanoid loco-manipulation เปิดรับ MS หรือ PhD แต่ปิดรับแล้ว (อ่านจาก mirror)"],
+      "special": ["ประกาศปี 2027 ต้องการผลงาน first-author ระดับ RSS, CoRL, ICRA, NeurIPS, ICML, ICLR, CVPR, ECCV", "Python ขั้นเชี่ยวชาญ, PyTorch/JAX, ROS2 และ simulator เช่น Isaac Sim, Isaac Lab, Newton, MuJoCo; C++/CUDA/Warp เป็นข้อได้เปรียบ", "สถานที่: Santa Clara CA และ Seattle WA (ประกาศปี 2027); ค่าตอบแทน USD 38-94 ต่อชั่วโมง", "ไม่มีข้อความเรื่องวีซ่า/work authorization ในหน้า recruiting และประกาศที่อ่านได้"],
+      "docs": ["สมัครผ่านหน้า careers ของ NVIDIA (ระบบ Workday/Eightfold); เอกสารที่ต้องใช้ไม่ระบุในหน้าที่อ่าน"],
+      "deadlines": [{"label": "Research Intern, Robotics - Summer 2027 (โพสต์ 2026-09-23)", "date": "", "note": "หน้า mirror ระบุรับอย่างน้อยถึง 2026-09-25; หน้าทางการไม่ระบุวันปิด ควรตรวจสอบสถานะปัจจุบัน"}],
+      "fees": "intern ได้รับค่าตอบแทนรายชั่วโมง USD 38-94 ตามประกาศ Summer 2027",
+      "how": "ค้นหา intern ผ่านปุ่ม Apply Now ในหน้า University Recruiting ซึ่งเปิดเว็บ careers ของ NVIDIA กรอง intern/new college grad แล้วเลือกตำแหน่ง robotics; ระหว่างเรียน ป.โท ให้ดูประกาศที่เปิดให้ MS ด้วย",
+      "src": [
+        {"title": "NVIDIA University Recruiting", "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/"},
+        {"title": "Research Intern, Robotics - Summer 2027 (job board mirror)", "url": "https://jobs.anitab.org/companies/nvidia/jobs/94475558-research-intern-robotics-summer-2027"}
+      ]
+    },
+    "phd": {
+      "programmes": "NVIDIA Graduate Fellowship (ทุนสำหรับนักศึกษา PhD ที่มหาวิทยาลัยใดก็ได้ทั่วโลก) และ PhD internship ของ NVIDIA Research",
+      "language": ["หน้าที่อ่านไม่ระบุคะแนนภาษา"],
+      "academic": ["ต้องผ่านปีแรกของ PhD แล้วตอนสมัคร (กรณียกเว้นต้องมีงานวิจัยก่อนหน้ามาก)", "มหาวิทยาลัยต้องเป็นผู้บริหารเงินทุน", "งานวิจัยควรเกี่ยวข้องกับเทคโนโลยี NVIDIA (หุ่นยนต์เป็นหนึ่งในสาขาที่ระบุ)"],
+      "special": ["ต้องไปฝึกงานแบบ in-person ที่สำนักงานวิจัย NVIDIA ในประเทศ US, Canada, Germany, Sweden, Finland, Switzerland, Israel, Taiwan หรือ Singapore ก่อนปีทุน", "ผู้รับทุนปัจจุบัน/อดีตสมัครซ้ำได้ขณะเรียนเต็มเวลา", "ไม่ได้ระบุว่าต้องมีผลงานตีพิมพ์ แต่ผู้ประเมินดู student quality, research quality และ relevance ต่อ NVIDIA", "นักศึกษา PhD ต่างชาติสมัครได้"],
+      "docs": ["จดหมายแนะนำต้องส่งภายในวันปิดรับ (จำนวนจดหมายไม่ระบุในหน้าที่อ่านได้)"],
+      "deadlines": [{"label": "รอบทุนปี 2027-2028", "date": "2026-10-30", "note": "เปิดรับ 2026-09-30 ประกาศผล 2027-01-15 (หน้าโครงการ); รอบถัดไปคาดว่าช่วงเดียวกันของปี แต่ยังไม่ประกาศ"}],
+      "fees": "ทุนสูงสุด USD 60,000 ต่อปี จ่ายผ่านมหาวิทยาลัย (ห้ามหัก overhead/indirect)",
+      "how": "ทุนนี้สมัครได้หลังจบปีแรกของ PhD ผู้ที่เข้า PhD ฤดูใบไม้ร่วง 2029 จะสมัครได้เร็วสุดรอบประมาณ ต.ค. 2030; สมัครออนไลน์ผ่านหน้า Graduate Fellowship ของ NVIDIA Research",
+      "src": [
+        {"title": "NVIDIA Graduate Fellowship", "url": "https://research.nvidia.com/graduate-fellowships?ncid=em-anno-418307"},
+        {"title": "NVIDIA blog 2027-2028 fellowships", "url": "https://blogs.nvidia.com/blog/applications-open-graduate-fellowship-awards-2026"}
+      ]
+    },
+    "job": {
+      "programmes": "New College Grad (NCG) และตำแหน่งประจำ เช่น researcher/engineer ด้าน robotics, foundation models, simulation (หน้า GEAR) อยู่ใน careers ของ NVIDIA",
+      "language": ["ไม่ระบุ"],
+      "academic": ["NCG สำหรับผู้จบใหม่; ตำแหน่ง research มักขอ PhD (ไม่ได้ยืนยันจากประกาศ full-time ที่อ่านได้)"],
+      "special": ["หน้า University Recruiting ไม่มีข้อความเรื่องวีซ่า/work authorization", "ไม่พบประกาศงานประจำ legged locomotion ของ NVIDIA ที่อ่านได้จากหน้าทางการในรอบนี้"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "",
+      "how": "ใช้เส้นทาง intern เป็น pipeline หลัก (หน้า recruiting เรียก internship ว่า primary pipeline สำหรับ new college grad) แล้วสมัคร NCG หรือตำแหน่งประจำผ่านเว็บ careers",
+      "src": [
+        {"title": "NVIDIA University Recruiting", "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/"},
+        {"title": "GEAR lab (open positions note)", "url": "https://research.nvidia.com/labs/gear/"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "NVIDIA Graduate Fellowship Program",
+      "levels": ["phd"],
+      "amount": "up to USD 60,000 per award",
+      "covers": "stipend, tuition และ mandatory fees จ่ายผ่านมหาวิทยาลัย; มี required summer internship ที่สำนักงานวิจัย NVIDIA",
+      "eligibility": "นักศึกษา PhD เต็มเวลาที่ผ่านปีแรกแล้ว, รับสมัครทั่วโลก, นักศึกษาต่างชาติสมัครได้",
+      "special": "ต้องฝึกงานภาคฤดูร้อนแบบ in-person ที่สำนักงาน NVIDIA ในประเทศที่รองรับ (US, Canada, Germany, Sweden, Finland, Switzerland, Israel, Taiwan, Singapore) ก่อนปีทุน; หน้าที่อ่านไม่ได้ระบุว่าต้องให้มหาวิทยาลัยเสนอชื่อ (แต่มหาวิทยาลัยต้องบริหารเงินทุน)",
+      "deadline": "2026-10-30",
+      "deadline_note": "รอบ 2027-2028 (ปิดแล้ว); ประกาศผล 2027-01-15",
+      "url": "https://research.nvidia.com/graduate-fellowships?ncid=em-anno-418307"
+    }
+  ],
+  "unverified": [
+    "หน้า research.nvidia.com/graduate-fellowships ตอบ 403 ในการเปิดครั้งแรก; อ่านได้ผ่านลิงก์ที่มี ncid; หน้าหัวเรื่องระบุว่ารอบ 2027-28 ปิดแล้ว",
+    "ไม่พบประกาศงานบน nvidia.wd5.myworkdayjobs / careers ที่โหลดได้โดยตรง ใช้ mirror ของ anitab แทน ถือเป็นไม่เป็นทางการ",
+    "ไม่พบข้อความ visa sponsorship ของ NVIDIA ในหน้าที่อ่านได้",
+    "ชื่อทีม Isaac / ที่ตั้งทีม humanoid ภายนอก Seattle ไม่ได้ยืนยันจากหน้าทางการ",
+    "จำนวนจดหมายแนะนำและเอกสารของ Graduate Fellowship ไม่ได้อ่านจากหน้าทางการ"
+  ]
+}

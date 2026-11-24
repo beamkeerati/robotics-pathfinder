@@ -1,0 +1,222 @@
+{
+  "inst": "mit",
+  "directory": {
+    "title": "MIT EECS admission process page (ลิงก์ Faculty Interests Guide) + lab sites read individually",
+    "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "biomimetics",
+      "name": "Biomimetic Robotics Laboratory",
+      "pi": "Sangbae Kim",
+      "dept": "Department of Mechanical Engineering",
+      "url": "https://biomimetics.mit.edu/",
+      "fields": [
+        "legged",
+        "humanoid",
+        "control",
+        "rl",
+        "manipulation"
+      ],
+      "fit": "high",
+      "focus": "ออกแบบและควบคุมหุ่นยนต์โดยเรียนรู้จากสัตว์: MIT Mini Cheetah (quadruped), MIT Humanoid, proprioceptive manipulation; งานวิจัยบนเว็บมีทั้ง whole-body MPC ของ legged robot, ผสาน model-based control กับ RL และ actuator design",
+      "members": "ศาสตราจารย์ 1 · postdoc 1 · PhD 2 · SM 3 · MEng 1 · visiting PhD 1 · รวม 9 คน (นับจากสถานะ Current ในหน้า People)",
+      "members_n": 9,
+      "intl": "เว็บอังกฤษ; alumni จำนวนมากเป็นชาวเกาหลี/ต่างชาติที่ไปทำงานต่อที่เกาหลีและทั่วโลก; มี visiting PhD ปัจจุบัน",
+      "alumni": "จากรายชื่อ Former: Meta 5 · Apptronik 3 · Boston Dynamics 3 + (AI Institute 1) · The Robotics AI Institute 2 · Figure AI 1 · Intuitive Surgical 2 · NAVER Labs 2 · Hyundai Motor 2 · อาจารย์มหาวิทยาลัย 7 (Korea Univ, KAIST, UIUC, Notre Dame, USC, UMass Amherst, Michigan) — ตัวเลขนับจากหน้า (ไม่ระบุว่าจบระดับใด)",
+      "join": "ส่งอีเมลถึง apply2biomimetics (ที่ mit.edu) พร้อมคำอธิบายสั้นๆ CV และ transcript โดยหัวเรื่องบอกระดับ (undergrad/grad/postgrad); ระดับ undergrad และ grad 'ต้องกำลังเรียนหรือได้รับเข้า MIT แล้ว'; โครงการ UROP มีหน้ารวมโปรเจกต์",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "MIT Mini Cheetah (first four-legged robot to backflip, 2019)",
+        "MIT Humanoid robot",
+        "Tailoring Solution Accuracy for Fast Whole-body Model Predictive Control of Legged Robots (ปี/venue ไม่ได้อ่านจากหน้า)"
+      ],
+      "src": [
+        {
+          "title": "Biomimetic Robotics Lab home",
+          "url": "https://biomimetics.mit.edu/"
+        },
+        {
+          "title": "People",
+          "url": "https://biomimetics.mit.edu/people"
+        },
+        {
+          "title": "Research",
+          "url": "https://biomimetics.mit.edu/research"
+        }
+      ],
+      "unverified": [
+        "ปี/venue ของบทความวิจัย",
+        "จำนวน PhD ที่รับต่อปี"
+      ]
+    },
+    {
+      "id": "rlg",
+      "name": "Robot Locomotion Group",
+      "pi": "Russ Tedrake",
+      "dept": "EECS / CSAIL (part of Robotics @ MIT)",
+      "url": "https://groups.csail.mit.edu/locomotion/",
+      "fields": [
+        "control",
+        "planning",
+        "manipulation",
+        "humanoid",
+        "legged",
+        "rl"
+      ],
+      "fit": "medium",
+      "focus": "ใช้ dynamical systems, control theory และ machine learning เพื่อให้หุ่นยนต์คล่องตัวและแข็งแรง; ปัจจุบันเน้น manipulation (control + perception + learning) ส่วนโปรเจกต์ก่อนหน้ารวม humanoid, dynamic walking บนภูมิประเทศขรุขระ, flight control ของ UAV; พัฒนา Drake toolbox",
+      "members": "ศาสตราจารย์ 1 · postdoc 1 · PhD 6 · UROP 2 · staff (software engineer) 1 · รวม 11 คน (ไม่นับธุรการ)",
+      "members_n": 11,
+      "intl": "เว็บอังกฤษ; alumni มี visiting PhD จาก TU Berlin/Max-Planck และอาจารย์ในหลายประเทศ",
+      "alumni": "Boston Dynamics 7 (PhD/postdoc/MS) · Toyota Research Institute 2 · NVIDIA 2 · OpenAI 1 · Amazon Robotics 2 · อาจารย์มหาวิทยาลัย 10+ (Princeton 2, UCSB, Harvard, UW, UIUC, Georgia Tech, Cambridge, Oxford, CMU CS ฯลฯ) — นับจากรายชื่อ Alumni ในหน้า People",
+      "join": "ตำแหน่งนักศึกษา: ต้อง 'ได้รับเข้าโปรแกรม graduate ของ MIT แล้ว' จึงจะพิจารณา (ให้ departmental graduate office ส่งข้อมูลการรับเข้าไปให้ Russ Tedrake); postdoc: ไม่ได้ประกาศหาแต่ผู้สมัครเก่งสามารถส่ง CV + referee 2 คน + ผลงานเด่น 1–2 ชิ้นถึง Tedrake ได้",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Superfast Configuration-Space Convex Set Computation on GPUs for Online Motion Planning (Werner, Cheng, Stewart, Tedrake, Rus)",
+        "Drake (open-source robotics toolbox)"
+      ],
+      "src": [
+        {
+          "title": "Robot Locomotion Group home",
+          "url": "https://groups.csail.mit.edu/locomotion/"
+        },
+        {
+          "title": "People",
+          "url": "https://groups.csail.mit.edu/locomotion/people.html"
+        },
+        {
+          "title": "Positions Available",
+          "url": "https://groups.csail.mit.edu/locomotion/positions.html"
+        }
+      ],
+      "unverified": [
+        "ปีของโปรเจกต์/ผลงาน",
+        "จำนวนผู้สมัครและที่รับต่อปี"
+      ]
+    },
+    {
+      "id": "improbable",
+      "name": "Improbable AI Lab",
+      "pi": "Pulkit Agrawal",
+      "dept": "EECS / CSAIL (affiliated LIDS)",
+      "url": "https://people.csail.mit.edu/pulkitag/",
+      "fields": [
+        "rl",
+        "manipulation",
+        "legged",
+        "perception",
+        "control"
+      ],
+      "fit": "medium",
+      "focus": "สร้างเครื่องจักรที่มีความสามารถ manipulation และ locomotion แบบมนุษย์ผ่าน 'computational sensorimotor learning' (perception, control, hardware, RL); งานเด่นของแล็บ: in-hand object re-orientation (CoRL 2021 Best Paper), diffusion policy / robot learning",
+      "members": "ศาสตราจารย์ 1 · postdoc 2 · graduate 12 · research staff 1 · MEng/UROP 4 · รวม 20 คน (นับจากหัวข้อ Research Group)",
+      "members_n": 20,
+      "intl": "เว็บอังกฤษ; ยังไม่ระบุสัญชาติสมาชิก; โดเมน improbableai.mit.edu ยังขึ้น 'coming soon' ใช้หน้าส่วนตัวของ PI แทน",
+      "alumni": "จาก Lab Alumni: Google 1 · OpenAI 1 · IBM 1 · Boston Dynamics 1 · startup (DexMate, Tangible, stealth) 3 · postdoc ไป TU Delft 1 — นับจากหน้า (ระดับ PhD 2024–2025 เป็นหลัก)",
+      "join": "มี opening สำหรับ PhD, postdoc และ MIT UROP/SuperUROP; สำหรับ PhD ให้สมัครตรงกับ MIT EECS admissions; ตำแหน่งอื่นส่งอีเมลพร้อม resume",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Diffusion Policy Policy Optimization (ICLR 2025, co-author)",
+        "Efficient Diffusion Transformer Policies with Mixture of Expert Denoisers (ICLR 2025)",
+        "DEXOP — Best Paper, RSS 2025 Dexterous Manipulation Workshop"
+      ],
+      "src": [
+        {
+          "title": "Pulkit Agrawal homepage / Improbable AI Lab",
+          "url": "https://people.csail.mit.edu/pulkitag/"
+        }
+      ],
+      "unverified": [
+        "สัดส่วนงาน legged locomotion ในแล็บปัจจุบัน (หน้าไม่แยกโปรเจกต์ชัด)",
+        "เว็บแล็บ improbableai.mit.edu ยังไม่เปิด"
+      ]
+    },
+    {
+      "id": "rex",
+      "name": "Robotic Exploration Lab (REx Lab)",
+      "pi": "Zac Manchester",
+      "dept": "Department of Aeronautics and Astronautics",
+      "url": "https://roboticexplorationlab.org/",
+      "fields": [
+        "control",
+        "planning",
+        "legged",
+        "humanoid",
+        "aerial"
+      ],
+      "fit": "medium",
+      "focus": "control, motion planning และ navigation สำหรับหุ่นยนต์ที่สำรวจโลกและอวกาศ; งานด้าน legged ได้แก่ whole-body MPC ของ quadruped (MPPI), 'linear models for whole-body MPC' บน humanoid/quadruped, contact-rich optimization (QP with complementarity), loco-manipulation แบบ Sumo",
+      "members": "ศาสตราจารย์ 1 · postdoc 2 · visitor 1 · staff 1 · PhD 6 · MS 1 · รวม 12 คน (นับจากหน้า People)",
+      "members_n": 12,
+      "intl": "เว็บอังกฤษ; รับ visiting master/PhD เป็นครั้งคราว (มี visitor จาก TU Delft ในหน้า People)",
+      "alumni": "รายชื่อ alumni ยาว (แล็บเดิมอยู่ CMU/Stanford): The Robotics AI Institute (RAI) 5 · Google DeepMind 2 · Tesla 2 · Apptronik 1 · Boston Dynamics 1 · NVIDIA 1 · OpenAI 1 · Applied Intuition 1 · SpaceX 1 · postdoc ได้เป็นอาจารย์ที่ Michigan · PhD ต่อ (MIT, CMU, Northwestern) — นับจากหน้า People",
+      "join": "สมัคร graduate program ของ MIT AeroAstro แล้ว 'ติดต่อ Zac หลังได้รับเข้า' เท่านั้น; visiting master/PhD มีบางครั้ง; undergrad ฤดูร้อนให้สมัคร MIT Summer Research Program (แต่ MSRP รับเฉพาะนักศึกษาที่เรียนในสหรัฐ)",
+      "levels": [
+        "intern",
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Sumo: Dynamic and Generalizable Whole-Body Loco-Manipulation",
+        "Whole-body Control of Legged Robots with MPPI",
+        "The Surprising Effectiveness of Linear Models for Whole-Body MPC"
+      ],
+      "src": [
+        {
+          "title": "REx Lab home",
+          "url": "https://roboticexplorationlab.org/"
+        },
+        {
+          "title": "People",
+          "url": "https://roboticexplorationlab.org/people.html"
+        },
+        {
+          "title": "Joining",
+          "url": "https://roboticexplorationlab.org/join.html"
+        }
+      ],
+      "unverified": [
+        "ปี/venue ของงานวิจัยที่ลิสต์",
+        "จำนวนที่รับต่อปี"
+      ]
+    }
+  ],
+  "funding": [
+    "MIT doctoral RA (12 เดือน) ฐานเงินเดือน $4,269 ต่อเดือน ($51,226 ต่อปี; ช่วง +15% = $58,910) · master's RA $3,899/เดือน ($46,793/ปี) · doctoral TA $4,369/เดือน ($52,429/ปี) — ตามอัตราฐานของ MIT Graduate Student Union (แต่ละ department อาจจ่ายสูงกว่า)",
+    "EECS PhD: ผู้ได้รับเข้า 'ได้ทุนเต็มตลอดโปรแกรม' (full tuition + stipend + health insurance) เมื่อผลงานเป็นไปตามเกณฑ์ ผ่าน RA / TA / fellowship; คณะพิจารณา fellowship ให้ผู้รับเข้าอัตโนมัติ; ปีหลังๆ ต้องหา RA จากอาจารย์เอง",
+    "AeroAstro: ทุน SM/PhD ส่วนใหญ่เป็น Research Assistantship จากโครงการ (NASA, Boeing, USAF, NSF ฯลฯ); มี Diversity Scholars, TA (~20 ตำแหน่งต่อปี) และ MIT/external fellowship",
+    "MIT เตือนว่าเงินช่วยเหลือต่างชาติจำกัด และเงิน RA/TA อาจไม่พอค่าใช้จ่ายใน Cambridge/Boston จึงแนะนำให้หาทุนภายนอกเสริม"
+  ],
+  "funding_src": [
+    {
+      "title": "MIT OGE – Salaries and stipends",
+      "url": "https://oge.mit.edu/graduate-admissions/costs-funding/stipend-rates/"
+    },
+    {
+      "title": "MIT EECS Graduate Admissions FAQ (Q17 funding)",
+      "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/graduate-admissions-faqs/"
+    },
+    {
+      "title": "MIT AeroAstro Funding",
+      "url": "https://aeroastro.mit.edu/education/funding/"
+    },
+    {
+      "title": "MIT OGE – International applicants",
+      "url": "https://oge.mit.edu/graduate-admissions/applications/international-applicants/"
+    }
+  ],
+  "notes": "MIT ไม่รับสมัครเข้าหลักสูตรของ lab โดยตรง: ต้องสมัคร department (EECS, MechE, AeroAstro) แล้วอาจารย์เลือกเอง; EECS ระบุว่าอาจารย์ 'จะไม่คุยเรื่องทุนหรือการเป็นที่ปรึกษากับผู้ที่ยังไม่ได้รับเข้า'. EECS รับเฉพาะ PhD (ไม่มี terminal master's; MEng สำหรับนักศึกษา MIT เท่านั้น). Visiting student ไม่มีใบสมัครกลาง ต้องให้อาจารย์เชิญและห้ามลงวิชา."
+}

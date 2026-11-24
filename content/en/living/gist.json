@@ -1,0 +1,65 @@
+{
+  "inst": "gist",
+  "checked": "2026-11-24",
+  "city": "Gwangju",
+  "currency": "KRW",
+  "monthly": {
+    "rent": {
+      "low": 74200,
+      "high": 700000,
+      "note": "low = dorm A/B (2024) 3-person room 74,200 KRW/month, 2-person room 112,600 KRW/month, deposit 140,000; the same page says no water/electricity charge; high = upper end of the Study in Korea range"
+    },
+    "food": {
+      "low": 200000,
+      "high": 300000,
+      "note": "Study in Korea: food 200,000-300,000 KRW/month"
+    },
+    "transport": {
+      "low": 50000,
+      "high": 100000,
+      "note": "Study in Korea: transport 50,000-100,000 KRW/month"
+    },
+    "insurance": {
+      "low": null,
+      "high": null,
+      "note": "Study in Korea lumps health insurance and phone into 'other' with no separate figure; GKS/KAIST scholarships cover national health insurance (see the tax note)"
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": "Included in 'other' as shown by Study in Korea"
+    },
+    "other": {
+      "low": 100000,
+      "high": 200000,
+      "note": "Study in Korea: other expenses 100,000-200,000 KRW, including phone and health insurance"
+    }
+  },
+  "official_total": "Study in Korea (NIIED) estimates international students' cost of living at about 750,000-1,000,000 KRW per month (the sub-categories add up to roughly 850,000-1,300,000 KRW, and the website does not explain the difference)",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "No official page found saying whether scholarship money (GKS/university scholarship) is taxed. For salaried work: NHIS states the 2026 health insurance rate = 7.19% of wages, split half and half (employee about 3.595%), plus long-term care at 0.9448% of the same base (calculated as a proportion of the health premium); no official net-salary calculation example found, and no overall percentage (pension/employment/income tax) is stated"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "Study in Korea (NIIED) - Living expenses",
+      "url": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do"
+    },
+    {
+      "title": "NHIS - Contribution Rate",
+      "url": "https://www.nhis.or.kr/english/wbheaa02500m01.do"
+    },
+    {
+      "title": "GIST International Admission - Dormitory",
+      "url": "https://www.gist.ac.kr/iuadm/html/sub03/0303.html"
+    }
+  ],
+  "unverified": [
+    "No official example of tax/4 social insurance deductions found for calculating net salary",
+    "No official visa fee/deposit/flight ticket cost found",
+    "The per-category figures are national midpoints, not specific to the city"
+  ]
+}

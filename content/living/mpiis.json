@@ -1,0 +1,62 @@
+{
+ "inst": "mpiis",
+ "checked": "2026-11-24",
+ "city": "Stuttgart/Tübingen",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": 350,
+   "high": 600,
+   "note": "ห้องในแฟลตแชร์ (ไม่รวมค่าไฟ น้ำ ความร้อน) ตาม Uni Stuttgart; อีกหน้าบอก 350–500"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "transport": {
+   "low": 30,
+   "high": 30,
+   "note": "ประมาณ 30 EUR (หน้าไม่ระบุว่ารายเดือนหรือเทอม)"
+  },
+  "insurance": {
+   "low": 130,
+   "high": 130,
+   "note": "ประกันสุขภาพภาคบังคับนักศึกษาอายุไม่เกิน 30 ปี ประมาณ 130 EUR; ลูกจ้างจ่ายผ่านเงินเดือน"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "other": {
+   "low": 18.36,
+   "high": 18.36,
+   "note": "ค่าธรรมเนียมวิทยุ-โทรทัศน์เท่านั้น; อาหารและอื่นๆ หน้าไม่ระบุ"
+  }
+ },
+ "official_total": "Universität Stuttgart: ผู้เรียนต่างชาติต้องมีอย่างน้อย EUR 992 ต่อเดือนสำหรับค่าครองชีพ (ใช้เป็นตัวเลขของสตุตการ์ต; MPI-IS มีทั้งสองวิทยาเขต)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "ลูกจ้างปริญญาเอกในเยอรมนีส่วนใหญ่ได้ TV-L E13 ที่ 65–100%. ตัวอย่างจากเครื่องคิดเลขเอกชน (ไม่ใช่เว็บทางการ จึงไม่ใส่เป็น %): E13 ขั้น 1 ที่ 65% (ตาราง TV-L เม.ย. 2026–ก.พ. 2027, Steuerklasse I) gross 3,712.31 EUR/เดือน หักรวม 1,353.21 EUR (เว็บอ้าง 36.5% รวม VBL pension) net 2,359.10 EUR; เว็บเตือนว่าอาจต่างจากฝ่ายเงินเดือนจริง. ยังไม่พบหน้า Max-Planck/MPI-IS ที่ระบุอัตราจ้างของ MPI-IS เอง"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "Universität Stuttgart - Financing your studies (international)",
+   "url": "https://www.uni-stuttgart.de/en/study/new-in-stuttgart/finances/international/"
+  },
+  {
+   "title": "oeffentlicher-dienst.info - TV-L E13 Stufe 1 at 65% calculator (private site)",
+   "url": "https://oeffentlicher-dienst.info/c/t/rechner/tv-l/west?g=E_13&id=tv-l&z=65"
+  }
+ ],
+ "unverified": [
+  "Tübingen: หน้า costs-and-funding ของ Uni Tübingen เปิดไม่ได้ (เซิร์ฟเวอร์ปฏิเสธ) ใช้ตัวเลข Stuttgart",
+  "อาหาร, โทรศัพท์: หน้า Stuttgart ไม่ให้ตัวเลข",
+  "อัตราหักภาษีเยอรมนีจากแหล่งทางการ/เครื่องคิดเลขทางการ: ไม่พบ (ตัวอย่างข้างต้นมาจากเว็บเอกชน)",
+  "MPI-IS จ้างตามระบบ TV-L/TVöD และอัตรา % ต่างกันตามตำแหน่ง ไม่ได้ยืนยัน"
+ ]
+}

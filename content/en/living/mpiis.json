@@ -1,0 +1,62 @@
+{
+ "inst": "mpiis",
+ "checked": "2026-11-24",
+ "city": "Stuttgart/Tübingen",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": 350,
+   "high": 600,
+   "note": "Room in a shared flat (excluding electricity, water, heating) per Uni Stuttgart; another page says 350–500"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "transport": {
+   "low": 30,
+   "high": 30,
+   "note": "About 30 EUR (the page does not say whether monthly or per semester)"
+  },
+  "insurance": {
+   "low": 130,
+   "high": 130,
+   "note": "Compulsory health insurance for students aged under 30 about 130 EUR; employees pay through salary"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "other": {
+   "low": 18.36,
+   "high": 18.36,
+   "note": "Broadcasting (radio-TV) fee only; food and others not stated on the page"
+  }
+ },
+ "official_total": "Universität Stuttgart: international students must have at least EUR 992 per month for living costs (used as the Stuttgart figure; MPI-IS has both campuses)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "Most PhD employees in Germany get TV-L E13 at 65–100%. Example from a private calculator (not an official site, so not entered as a %): E13 step 1 at 65% (TV-L table Apr 2026–Feb 2027, Steuerklasse I) gross 3,712.31 EUR/month, total deductions 1,353.21 EUR (the site claims 36.5% including VBL pension), net 2,359.10 EUR; the site warns it may differ from the actual payroll office. No Max-Planck/MPI-IS page stating MPI-IS's own employment rate was found"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "Universität Stuttgart - Financing your studies (international)",
+   "url": "https://www.uni-stuttgart.de/en/study/new-in-stuttgart/finances/international/"
+  },
+  {
+   "title": "oeffentlicher-dienst.info - TV-L E13 Stufe 1 at 65% calculator (private site)",
+   "url": "https://oeffentlicher-dienst.info/c/t/rechner/tv-l/west?g=E_13&id=tv-l&z=65"
+  }
+ ],
+ "unverified": [
+  "Tübingen: the Uni Tübingen costs-and-funding page cannot be opened (server refused); Stuttgart figures used",
+  "Food, phone: the Stuttgart page gives no figures",
+  "German tax deduction rate from an official source/official calculator: not found (the example above comes from a private site)",
+  "MPI-IS employs under the TV-L/TVöD system and the % rate varies by position — not confirmed"
+ ]
+}

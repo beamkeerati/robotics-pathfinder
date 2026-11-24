@@ -1,0 +1,12 @@
+{
+ "inst": "skoltech",
+ "checked": "2026-11-24",
+ "items": [],
+ "signals": [
+  "หน้า admissions ของ Skoltech ไม่แสดงสถิติผู้สมัคร/ผู้ได้รับ และแนะนำให้ติดต่อ admissions@skoltech.ru"
+ ],
+ "read": "ไม่มีข้อมูลตัวเลขให้ประเมิน",
+ "unverified": [
+  "สถิติผู้สมัคร/ผู้ได้รับของ Skoltech ทุกระดับ"
+ ]
+}

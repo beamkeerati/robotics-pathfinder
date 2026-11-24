@@ -1,0 +1,71 @@
+{
+  "inst": "cityu",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "MPhil และ PhD (สายวิจัย สอนภาษาอังกฤษ) ของ College of Engineering เช่น Electrical Engineering (ต้องเลือกหัวข้อวิจัยจากรายการของภาควิชา), Mechanical Engineering ฯลฯ; สายเรียนรายวิชา (taught MSc) ไม่ได้ครอบคลุมในไฟล์นี้",
+      "language": [
+        "ใช้เมื่อภาษาที่ใช้สอนในปริญญาตรีไม่ใช่ภาษาอังกฤษ",
+        "IELTS ไม่ต่ำกว่า 6.5 (รวม)",
+        "TOEFL iBT 79 (สอบก่อน 21 ม.ค. 2026) หรือ 4.5 (สอบตั้งแต่ 21 ม.ค. 2026)",
+        "ผลสอบมีอายุ 2 ปีนับจากวันสอบ และต้องยังไม่หมดอายุเมื่อยื่นใบสมัคร",
+        "ผู้ยื่นที่โดดเด่นอาจใช้ CET-6 อย่างน้อย 490 ได้ แต่ CET ใช้ยื่น HKPFS ไม่ได้ (หน้า EE ปรับปรุง 16 ต.ค. 2023 อาจล้าสมัย)"
+      ],
+      "academic": [
+        "MPhil: ปริญญาตรีสาขาที่เกี่ยวข้อง First หรือ Second Class Honours จากมหาวิทยาลัยที่ได้รับการยอมรับ",
+        "PhD: ปริญญาตรี First Class Honours หรือปริญญาโท; นักศึกษา MPhil ของ CityU โอนเป็น PhD ได้",
+        "หน้าทางการใช้ระดับ honours ไม่ได้ระบุ GPA ตัวเลข"
+      ],
+      "special": [
+        "หน้าของภาควิชา EE ระบุว่าไม่บังคับให้ติดต่ออาจารย์ก่อนสมัคร แต่ต้องระบุอย่างน้อย 1 หัวข้อวิจัยที่สนใจจากรายการของภาควิชา (ภาควิชาอื่นอาจต่างออกไป ผลค้นหาแสดงว่า Mechanical Engineering แนะนำให้ติดต่ออาจารย์ก่อน — ไม่ได้เปิดอ่านหน้านั้น)",
+        "หน้าทางการที่อ่านไม่ได้กำหนดผลงานตีพิมพ์",
+        "ผู้ถือทุนจาก HKPFS ใช้เกณฑ์ภาษาอังกฤษ IELTS/TOEFL เท่านั้น"
+      ],
+      "docs": [
+        "หน้าที่อ่านได้ไม่ได้ระบุรายการเอกสาร (เว็บหลัก cityu.edu.hk ถูกบล็อกไม่ให้เปิดอ่านอัตโนมัติ); ต้องมีผลภาษาอังกฤษส่งผ่านระบบ e-delivery ไปยัง Graduate Studies ตามผลค้นหา"
+      ],
+      "deadlines": [
+        { "label": "HKPFS รอบเข้า 2027/28 — RGC (วันเดียวกันทุกมหาวิทยาลัย)", "date": "2026-12-01", "note": "ตามหน้า HKU ที่อ่านได้ ไม่ใช่หน้า CityU; กำหนด CityU เองยังไม่ได้อ่านจากหน้าทางการ ปกติรับตลอดปีสำหรับผู้ไม่สมัครทุน" }
+      ],
+      "fees": "หน้าที่อ่านได้ไม่ระบุค่าเล่าเรียนและค่าสมัคร; ผู้ถือ HKPFS ได้ entrance scholarship ครอบคลุมค่าเล่าเรียนและหอพักปีแรก (มูลค่า HK$81,096 ตามหน้าเก่าของ CityU Business)",
+      "how": "เลือกหัวข้อวิจัย/ภาควิชาและแนะนำให้ติดต่ออาจารย์ → ส่งผลภาษาอังกฤษ → สมัครออนไลน์ผ่านระบบ CityU School of Graduate Studies → หากสมัคร HKPFS ต้องสมัคร RGC ก่อน (วันที่ 1 ธ.ค. ของปีก่อนเข้า) แล้วสมัครกับ CityU ระบุเลขอ้างอิง",
+      "src": [
+        { "title": "CityU EE — Research degree admissions", "url": "https://www.ee.cityu.edu.hk/current_students/research_degree/admissions" },
+        { "title": "CityU Business — Research degree scholarships", "url": "https://www.cb.cityu.edu.hk/ms/research_degree/scholarship/" },
+        { "title": "HKU — Hong Kong PhD Fellowship Scheme (RGC deadline)", "url": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Hong Kong PhD Fellowship Scheme (HKPFS) — ผ่าน CityU",
+      "levels": ["phd"],
+      "amount": "หน้า CityU Business (ไม่ระบุปี) ให้ HK$26,600/เดือน + travel HK$13,300/ปี; อัตรารอบ 2027/28 ตามหน้า HKU คือ HK$28,700/เดือน + HK$14,400/ปี (อัตราของ RGC เดียวกันทุกมหาวิทยาลัย)",
+      "covers": "ผู้ถือทุนที่สมัครผ่าน CityU ได้ Chow Yei Ching School of Graduate Studies Entrance Scholarship มูลค่า HK$81,096 ครอบคลุมค่าเล่าเรียนและหอพักปีแรก; ระยะเวลาทุน RGC ตามหน้า HKU ได้ถึง 3 ปี",
+      "eligibility": "ผู้สมัคร PhD เต็มเวลาใหม่ ทุกสัญชาติ; ผลการเรียนโดดเด่น (หน้า HKU); IELTS/TOEFL ตามเกณฑ์ ไม่รับ CET",
+      "special": "ต้องสมัคร RGC ก่อนแล้วสมัครกับมหาวิทยาลัยโดยระบุเลขอ้างอิง; สมัครได้ใบเดียวเลือกได้ 2 โปรแกรม; ไม่ได้อ่านหน้า HKPFS ของ CityU เองได้ (ถูกบล็อก)",
+      "deadline": "2026-12-01",
+      "deadline_note": "รอบเข้า 2027/28 ตามหน้า HKU ที่ระบุวันเดียวกันทั่วฮ่องกง; รอบ 2029 ประมาณ ก.ย.–ธ.ค. 2028",
+      "url": "https://www.cb.cityu.edu.hk/ms/research_degree/scholarship/"
+    },
+    {
+      "name": "UGC Scholarship (CityU)",
+      "levels": ["phd"],
+      "amount": "ประมาณ HK$17,000 ต่อเดือน + ยกเว้นค่าเล่าเรียน HK$42,000 สำหรับนักศึกษา PhD ที่ผลการเรียนโดดเด่น (ตัวเลขจากหน้า CityU Business ไม่ระบุปี อาจล้าสมัย)",
+      "covers": "ตามหน้าที่อ่านมีเงินช่วยกิจกรรมวิจัยและประชุมนานาชาติสำหรับผู้มีสิทธิ์; ระยะเวลาไม่ได้ระบุ",
+      "eligibility": "นักศึกษา PhD ทั่วไปสำหรับเงินเดือน; ค่าเล่าเรียนสำหรับผู้โดดเด่น; เกณฑ์อื่นไม่ได้ระบุ",
+      "special": "ไม่ได้ระบุว่านักศึกษาต่างชาติได้สิทธิ์หรือไม่ และไม่ได้ระบุผลงานตีพิมพ์; รายละเอียดทุนอยู่ที่หน้า scholarships-financial-aid-and-fees ซึ่งเปิดอ่านไม่ได้",
+      "deadline": "",
+      "deadline_note": "ไม่ได้ระบุ",
+      "url": "https://www.cb.cityu.edu.hk/ms/research_degree/scholarship/"
+    }
+  ],
+  "unverified": [
+    "เว็บหลัก cityu.edu.hk (Graduate Studies, apply-now, entrance-requirements, scholarships-financial-aid-and-fees, HKPFS about-the-scheme) ถูก Incapsula บล็อกการอ่านอัตโนมัติ จึงอ่านเฉพาะหน้าภาควิชา EE (ปรับปรุง 16 ต.ค. 2023) และหน้า CityU Business (ไม่ระบุปี); ตัวเลขทุนอาจล้าสมัย",
+    "CityU Presidential PhD Scholarship (STEM, ผลค้นหาแจ้ง HK$26,900/เดือน 4 ปี และเคยมี 50% tuition grant) และ Entrance Scholarship/ top-up ปัจจุบัน: เปิดอ่านหน้าทางการไม่ได้ จึงไม่ใส่เป็นทุน; ตรวจที่ phd.scholarship@cityu.edu.hk",
+    "ค่าเล่าเรียน PhD/MPhil ต่อปีและค่าสมัครของ CityU: ไม่พบ",
+    "เอกสารที่ต้องส่ง จำนวนผู้รับรอง และกำหนดสมัครของ CityU เอง (นอก HKPFS): ไม่พบ",
+    "หลักสูตร taught master's (MSc Mechanical Engineering ฯลฯ), intern, postdoc, job: ไม่ได้อ่านหน้าทางการ จึงไม่ใส่ระดับ ms/intern/postdoc/job",
+    "ภาควิชา Mechanical Engineering แนะนำให้ติดต่ออาจารย์ก่อนสมัคร (ข้อมูลจากผลค้นหา ไม่ได้เปิดหน้า) — ภาควิชา EE ว่าไม่บังคับ"
+  ]
+}

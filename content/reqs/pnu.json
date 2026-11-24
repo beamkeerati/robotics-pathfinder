@@ -1,0 +1,146 @@
+{
+  "inst": "pnu",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "General Graduate School Busan campus (BK21 participating ★): School of Mechanical Engineering (Mechanical Systems Design ฯลฯ), Dept. of Electrical and Electronics Engineering (สาย Robotics / Intelligent Control), Aerospace Engineering, Computer Engineering / Information Convergence Engineering (AI major), และ Robot Convergence major (ร่วมระหว่างภาค). ภาษาสอนไม่ระบุในไกด์ (ปกติเกาหลี)",
+      "language": [
+        "ต้องผ่านอย่างน้อยหนึ่งข้อ: TOPIK (PBT/IBT) 3 / จบภาษาเกาหลีระดับ 3 ที่ PNU Language Education Institute / TOEFL iBT 80 (ไม่รับ ITP) / IELTS 5.5 / New TEPS 326 / TOEIC 675",
+        "หรือ Language Exemption Confirmation (Form 3) ที่อาจารย์ที่จะเป็นที่ปรึกษาหรือหัวหน้าภาควิชาเซ็น",
+        "ผู้ถือสัญชาติเนปาลต้อง TOPIK 5 / IELTS 6.5 / TOEFL iBT 85 ขึ้นไป (ไม่เกี่ยวกับ Beam)",
+        "ภาควิชาวิศวกรรมที่เกี่ยวข้องไม่อยู่ในรายการที่กำหนดเกณฑ์สูงกว่า (รายการเฉพาะ: มนุษย์-สังคม TOPIK 4–5, กฎหมาย TOPIK 5, ทันตะ/แพทย์ ฯลฯ)",
+        "ผลภาษาต้องมีผล ณ วันปิดรับสมัคร"
+      ],
+      "academic": [
+        "ปริญญาตรีจากมหาวิทยาลัยที่กระทรวงศึกษาของประเทศนั้นรับรอง; เปลี่ยนสาขาได้ (ไม่จำกัดตามสาขาตรี)",
+        "ผู้สมัครและบิดามารดาต้องเป็นชาวต่างชาติ (Type A) หรือแต่งงานแล้วได้สัญชาติเกาหลีโดยเรียนต่างประเทศทั้งหมด (Type B)",
+        "ไกด์ไม่ระบุ GPA ขั้นต่ำสำหรับสมัคร (ทุนเทอม 2 ต้อง GPA ≥3.7)"
+      ],
+      "special": [
+        "ไม่บังคับติดต่ออาจารย์ก่อนสมัคร ยกเว้นบางสาขา: Dentistry, Korean Medicine, Law, Women's Studies ต้องมีหนังสือตอบรับของอาจารย์ที่จะเป็นที่ปรึกษา; จดหมายแนะนำจากอาจารย์มหาวิทยาลัยเดิมเฉพาะภาควิชาที่กำหนด (Mathematics เป็นต้น)",
+        "ต้องส่ง Study plan and self-introduction (Form 2, เกาหลีหรืออังกฤษ) และหลักฐานการเงิน; ผู้ค้ำประกันการเงินเป็นตัวเอง บิดามารดา หรืออาจารย์ที่ปรึกษา (อาจารย์ค้ำได้ 1 คนต่ออาจารย์)",
+        "ผู้สมัคร ป.โทไม่ต้องส่งสรุปวิทยานิพนธ์; หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์",
+        "ไกด์ไม่ได้ระบุสัมภาษณ์สำหรับ ป.โท/เอก (เป็นการคัดเอกสาร); หมายเหตุ AI Major: ห้องแล็บตั้งอยู่ที่ Busan หรือ Yangsan หลังจัดอาจารย์"
+      ],
+      "docs": [
+        "ใบสมัครออนไลน์ (Jinhak Apply) พิมพ์ส่ง, Study plan and self-introduction, สำเนาพาสปอร์ตผู้สมัครและบิดามารดา, เอกสารความสัมพันธ์ครอบครัว (แปลรับรอง)",
+        "ใบปริญญาตรีและ transcript ทุกปี (Apostille/Consular; ออกไม่เกิน 1 ปีก่อนวันสมัคร), ผลภาษา",
+        "หลักฐานการเงิน (Bank balance ของตนเอง/บิดามารดา หรือ Form 5 ของอาจารย์ หรือ scholarship certificate)",
+        "ผู้จบปริญญาโท PNU ได้รับยกเว้นใบปริญญาตรี"
+      ],
+      "deadlines": [
+        {"label": "รอบ Fall 2026 (2026학년도 후기) — สมัครออนไลน์", "date": "2026-04-24", "note": "13–24 เม.ย. 2026 17:00; ส่งเอกสาร 13 เม.ย. – 14 พ.ค. 2026; ประกาศผล 29 มิ.ย. 2026; จ่ายค่าเทอม 7–10 ก.ค. 2026"},
+        {"label": "รอบ Spring 2027", "date": "", "note": "ไม่พบไกด์ 2027학년도 전기 สำหรับต่างชาติบนเว็บ ณ วันตรวจ"}
+      ],
+      "fees": "ค่าสมัคร KRW 144,000 (รวมค่าธรรมเนียมอินเทอร์เน็ต). ค่าเรียนต่อภาค สาย Engineering (ปี 2026): ค่าแรกเข้า 181,000 + 수업료 Ⅰ 436,000 + 수업료 Ⅱ 3,363,000 = KRW 3,980,000 (ป.โท ป.เอก และ Combined เท่ากัน)",
+      "how": "สมัครออนไลน์ผ่าน jinhakapply.com (ลิงก์จาก go.pusan.ac.kr) พิมพ์ใบสมัครพร้อมเอกสารส่งทางไปรษณีย์/ด้วยตนเองถึงสำนักงานระหว่างประเทศ (International Cooperation Office) ผลประกาศบนเว็บ ผู้ผ่านชำระค่าเทอมและส่งหลักฐานการศึกษาฉบับสุดท้ายภายใน 31 ส.ค. ขอ Standard Certificate of Admission เพื่อวีซ่า D-2",
+      "src": [
+        {"title": "PNU Graduate Admissions Guide for International Students, 2026 Fall (notice 2026-04-06)", "url": "https://international.pusan.ac.kr/bbs/international/2089/1433654/artclView.do"},
+        {"title": "PNU Admissions (go.pusan.ac.kr)", "url": "https://go.pusan.ac.kr"}
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral / Integrated Master's-Doctoral ในภาควิชาเดียวกัน (School of Mechanical Engineering ★, Electrical and Electronics Engineering ★, Aerospace Engineering ★ ฯลฯ, Robot Convergence major)",
+      "language": [
+        "เหมือน ป.โท: TOPIK 3 / PNU LEI ระดับ 3 / TOEFL iBT 80 / IELTS 5.5 / New TEPS 326 / TOEIC 675 หรือ Form 3 จากอาจารย์/หัวหน้าภาค",
+        "ภาควิชาที่เกี่ยวกับหุ่นยนต์ไม่ได้กำหนดเกณฑ์สูงกว่า (ตามที่อ่านในไกด์)"
+      ],
+      "academic": [
+        "ปริญญาโทหรือคาดว่าจะจบ จากมหาวิทยาลัยที่รัฐรับรอง; เปลี่ยนสาขาจากปริญญาโทได้",
+        "ต้องส่งสรุปวิทยานิพนธ์ ป.โท (abstract) หรือคำอธิบายว่าไม่มีวิทยานิพนธ์",
+        "ไกด์ไม่ระบุ GPA ขั้นต่ำ"
+      ],
+      "special": [
+        "ไม่บังคับติดต่ออาจารย์ก่อนสมัครสำหรับวิศวะ; ถ้าใช้อาจารย์เป็นผู้ค้ำประกันการเงินต้องให้อาจารย์ลงชื่อ (Form 5)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์; ต้องส่ง Study plan",
+        "สาขา BK21 (★) มีทุนวิจัย/ค่าครองชีพผ่านโครงการ แต่ไกด์ไม่ระบุจำนวนเงิน"
+      ],
+      "docs": [
+        "เหมือน ป.โท + ใบปริญญาโท (หรือคาดว่าจะจบ) + transcript ป.โท + สรุปวิทยานิพนธ์ ป.โท",
+        "จดหมายแนะนำจากอาจารย์มหาวิทยาลัยเดิมเฉพาะภาควิชาที่กำหนด"
+      ],
+      "deadlines": [
+        {"label": "รอบ Fall 2026 (รอบล่าสุดที่เผยแพร่)", "date": "2026-04-24", "note": "ยังไม่ประกาศรอบ Fall 2029; ตามแพตเทิร์น คือเมษายน–พฤษภาคม ของปีที่เข้า"}
+      ],
+      "fees": "ค่าสมัคร KRW 144,000. ค่าเรียน Engineering ต่อภาค KRW 3,980,000 (รวมค่าแรกเข้า)",
+      "how": "ขั้นตอนเดียวกับ ป.โท: สมัครออนไลน์ → ส่งเอกสาร → ประกาศผลบนเว็บ → ชำระค่าเทอม → รับ CoA",
+      "src": [
+        {"title": "PNU Graduate Admissions Guide for International Students, 2026 Fall (notice 2026-04-06)", "url": "https://international.pusan.ac.kr/bbs/international/2089/1433654/artclView.do"}
+      ]
+    },
+    "ug": {
+      "programmes": "College of Engineering: School of Mechanical Engineering, School of Electrical and Electronics Engineering (Electrical / Electronics / Semiconductor), Aerospace Engineering, School of Computer Science and Engineering (AI major) ฯลฯ สอนเกาหลี",
+      "language": [
+        "School of Mechanical Engineering: TOPIK 4 ขึ้นไป หรือจบภาษาเกาหลีระดับ 4 ที่ PNU LEI",
+        "Electrical Engineering major: TOPIK 3; Electronics Engineering major: TOPIK 4; CSE (AI major): TOPIK 4",
+        "สาขาที่ยอมรับ TOEFL iBT 80 / IELTS 5.5 / New TEPS 327 มีเฉพาะ Global Studies (TOPIK ไม่บังคับ); วิศวะส่วนใหญ่ไม่รับภาษาอังกฤษแทน TOPIK"
+      ],
+      "academic": ["จบมัธยมปลายหรือคาดว่าจะจบ; ผู้สมัครและบิดามารดาเป็นชาวต่างชาติ", "GED/home schooling/distance learning ไม่รับ"],
+      "special": ["สัมภาษณ์ (ในเกาหลี face-to-face, ต่างประเทศโทรศัพท์หรือ Zoom)"],
+      "docs": ["ใบสมัคร, ใบจบ ม.ปลายและ transcript พร้อม Apostille, ผลภาษา, เอกสารสัญชาติ/ครอบครัว"],
+      "deadlines": [
+        {"label": "Fall 2026 (ปริญญาตรี) — สมัครออนไลน์", "date": "2026-04-24", "note": "13–24 เม.ย. 2026; ส่งเอกสารถึง 8 พ.ค. 2026; ประกาศผลสุดท้าย 3 ก.ค. 2026"}
+      ],
+      "fees": "ค่าสมัคร KRW 144,000. ค่าเทอมต่อภาค College of Engineering: ค่าแรกเข้า 412,000 + 수업료 2,520,000 = KRW 2,932,000 (ตามตารางไกด์ ป.ตรี ปีที่อ่าน)",
+      "how": "สมัครออนไลน์ผ่าน Jinhak Apply ส่งเอกสาร สัมภาษณ์ ประกาศผลที่ go.pusan.ac.kr",
+      "src": [
+        {"title": "PNU Admissions (go.pusan.ac.kr)", "url": "https://go.pusan.ac.kr"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "PNU International Student Admission Scholarship (ทุนนักศึกษาต่างชาติ เทอมแรก, ป.โท/เอก)",
+      "levels": ["ms", "phd"],
+      "amount": "ผู้จบ ป.โทหรือเอกจาก PNU: ได้ 수업료 Ⅱ (ค่าเทอมส่วนที่ 2) เต็ม; ผู้ถือ TOPIK 4 ขึ้นไป หรือคะแนนอังกฤษ TOEFL iBT 80 / IELTS 5.5 / TEPS 326 / TOEIC 675: 수업료 Ⅱ ครึ่งหนึ่ง (ตารางแสดงเป็นแถวเดียว)",
+      "covers": "เทอมแรกเท่านั้น",
+      "eligibility": "นักศึกษาเข้าใหม่ (Combined type II ไม่เข้าเกณฑ์); ผู้ถือ TOPIK/อังกฤษที่มีผลภาษา; เจ้าของภาษาอังกฤษต้องยื่นผลภาษาแยกจึงได้ทุน",
+      "special": "กำหนดส่งผลภาษาเพิ่มเพื่อขอทุนในรอบ Fall 2026 คือ 29 พ.ค. 2026 (อีเมล iadmission@pusan.ac.kr); หลักเกณฑ์อาจเปลี่ยน",
+      "deadline": "2026-05-29",
+      "deadline_note": "ส่งผลภาษาเพิ่ม รอบ Fall 2026",
+      "url": "https://international.pusan.ac.kr/bbs/international/2089/1433654/artclView.do"
+    },
+    {
+      "name": "PNU Scholarship for enrolled international graduate students (เทอม 2 เป็นต้นไป)",
+      "levels": ["ms", "phd"],
+      "amount": "ลด 50% ของ 수업료 Ⅱ",
+      "covers": "ค่าเทอมบางส่วน ตามลำดับผลการเรียน",
+      "eligibility": "ผู้มี GPA เทอมก่อน ≥3.7 เรียงตามคะแนนดีที่สุด",
+      "special": "ตามระเบียบทุนนักศึกษาต่างชาติ อาจเปลี่ยนแปลง",
+      "deadline": "",
+      "deadline_note": "พิจารณาเป็นรายภาคเรียน",
+      "url": "https://international.pusan.ac.kr/bbs/international/2089/1433654/artclView.do"
+    },
+    {
+      "name": "PNU TOPIK Scholarship (ปริญญาตรี เทอมแรก / เทอมต่อไป)",
+      "levels": ["ug"],
+      "amount": "เทอมแรก: TOPIK 4 = Tuition Ⅰ เต็ม, TOPIK 5 = Tuition Ⅱ เต็ม, TOPIK 6 = Tuition Ⅰ และ Ⅱ เต็ม; ได้ TOPIK 4 ขึ้นไปหลังเข้าเรียน KRW 400,000 สูงสุด 3 ครั้ง",
+      "covers": "ค่าเทอมตามอัตรา",
+      "eligibility": "ผู้ถือ TOPIK ที่ส่งหลักฐาน (กำหนดส่งเพิ่ม 6 ก.ค. 2026 สำหรับผู้ผ่าน); เทอม 2 ต้อง GPA ≥2.5 (4.5) และ >12 หน่วยกิต",
+      "special": "ตัวเลขตารางสกัดจาก PDF ไม่ชัด ต้องตรวจต้นฉบับ",
+      "deadline": "2026-07-06",
+      "deadline_note": "ส่ง TOPIK เพิ่มเพื่อขอทุน รอบ Fall 2026 ป.ตรี",
+      "url": "https://go.pusan.ac.kr"
+    },
+    {
+      "name": "BK21 participating departments (ทุนวิจัย/ค่าครองชีพผ่านโครงการ BK21 ของภาควิชา)",
+      "levels": ["ms", "phd"],
+      "amount": "ไกด์ไม่ระบุจำนวนเงิน",
+      "covers": "ไกด์ระบุเพียงว่าภาควิชาที่มี ★ เป็นภาคร่วมโครงการ BK21",
+      "eligibility": "ภาควิชาที่เกี่ยวข้อง: Mechanical Engineering, Electrical and Electronics Engineering, Aerospace Engineering (มี ★ ในตารางรับสมัคร)",
+      "special": "จำนวนและเงื่อนไขทุนติดต่อห้องปฏิบัติการ/ภาควิชาโดยตรง",
+      "deadline": "",
+      "deadline_note": "ไม่มีวันรับสมัครในไกด์",
+      "url": "https://international.pusan.ac.kr/bbs/international/2089/1433654/artclView.do"
+    }
+  ],
+  "unverified": [
+    "ไกด์ 2027학년도 전기 (Spring 2027) สำหรับต่างชาติ — ไม่พบ; ใช้ไกด์ 2026학년도 후기 (Fall 2026) ที่อ่านจากไฟล์ดาวน์โหลดไว้แล้ว (หน้า notice ยืนยันชื่อไฟล์และวันที่ 2026-04-06 แต่ไม่ได้อ่านเนื้อหา PDF ผ่านเว็บ)",
+    "URL ที่อ้างคือหน้า notice และ go.pusan.ac.kr (หน้าโหลดได้แต่ไม่มีเนื้อหาไกด์) ไม่ใช่ PDF โดยตรง",
+    "จำนวนเงิน BK21/เงินเดือนห้องแล็บ/GRA ของ PNU — ไม่พบ; ผู้ที่ได้ 수업료 Ⅱ ครึ่งหนึ่งสำหรับ TOPIK 4 vs คะแนนอังกฤษ — โครงสร้างตาราง PDF ไม่ชัดเจนว่าอัตราเท่ากันหรือไม่",
+    "ไม่ได้ยืนยันว่า PNU รับทุน GKS-G ในปีที่ Beam เข้าเรียน (ไม่ได้ตรวจรายชื่อมหาวิทยาลัย GKS)",
+    "ไม่พบเส้นทาง intern / postdoc / job ของ PNU; ไม่ได้อ่านเว็บภาควิชา me.pusan.ac.kr (ใบรับรองเว็บไม่ผ่าน)",
+    "ตัวเลขทุน TOPIK ป.ตรี สกัดจาก PDF ตารางย่อ อาจคลาดเคลื่อน",
+    "ไม่ได้ตรวจชื่อภาควิชา Robot Convergence major (ปรากฏเป็นสาขาร่วมในรายการติดต่อเท่านั้น) ว่าเปิดรับ ป.โท/เอกต่างชาติหรือไม่"
+  ]
+}

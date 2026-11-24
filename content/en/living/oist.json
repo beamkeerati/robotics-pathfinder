@@ -1,0 +1,71 @@
+{
+  "inst": "oist",
+  "checked": "2026-11-24",
+  "city": "Onna-son, Okinawa",
+  "currency": "JPY",
+  "monthly": {
+    "rent": {
+      "low": 18000,
+      "high": 21600,
+      "note": "Low = shared two-room campus apartment (18,000 yen/person/month) · high = furnished single apartment (21,600 yen/month); electricity, gas, water and internet are paid by the resident"
+    },
+    "food": {
+      "low": 50000,
+      "high": null,
+      "note": "The 50,000 yen/month figure covers 'food and miscellaneous expenses' together (OIST Research Intern document), so it is placed here and not repeated under other"
+    },
+    "transport": {
+      "low": null,
+      "high": null,
+      "note": "An OIST shuttle bus is available; no commuting or car cost was found (public transport around Onna is limited)"
+    },
+    "insurance": {
+      "low": 1000,
+      "high": 1500,
+      "note": "Research Interns staying over 3 months pay National Health Insurance of ~1,000-1,500 yen/month; for PhD students the pages read only say OIST provides Gakkensai (accident/liability) and give no health-insurance premium"
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": "Not found on the web"
+    },
+    "other": {
+      "low": null,
+      "high": null,
+      "note": "Already included in the food line (miscellaneous)"
+    }
+  },
+  "official_total": "OIST states only 'food and miscellaneous expenses of about 50,000 yen/month on average' (Research Intern document, June 2026) + campus rent of 18,000-21,600 yen/month; no university total",
+  "official": true,
+  "tax": {
+    "stipend_taxed": true,
+    "salary_deduction_pct": null,
+    "note": "The Student Support page calls the PhD support (2.6-3.6 million yen/year) 'taxable'; no official tax/social-security rate was found so no percentage is given; the Research Intern allowance of 2,400 yen/day is generally taxable at 10.21% (residents) or 20.42% (non-residents) but currently no tax is imposed"
+  },
+  "one_off": [
+    {
+      "label": "Initial cost of an off-campus 1LDK (average rent 60,000 x 4 months per OIST's Initial cost chart; not needed if you live on campus)",
+      "amount": 240000,
+      "currency": "JPY"
+    }
+  ],
+  "src": [
+    {
+      "title": "OIST Student Support",
+      "url": "https://www.oist.jp/education/student-support"
+    },
+    {
+      "title": "OIST Research Intern Program (June 2026)",
+      "url": "https://www.oist.jp/sites/default/files/2026-06/Research%20Intern%20Program.202606.pdf"
+    },
+    {
+      "title": "OIST — Initial cost for settling in Okinawa (PDF)",
+      "url": "https://www.oist.jp/sites/default/files/2025-03/Initial%20cost%20for%20settling%20in%20Okinawa_20240701.pdf"
+    }
+  ],
+  "unverified": [
+    "Transport, phone and PhD health-insurance premium (not stated on the pages read)",
+    "The 50,000 yen figure is for Research Interns (2026), not a PhD budget; rent figures differ between documents, so the Student Support page numbers are used",
+    "Tax and social-security rates for OIST postdoc/employee salaries"
+  ]
+}

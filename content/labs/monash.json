@@ -1,0 +1,193 @@
+{
+  "inst": "monash",
+  "directory": {"title": "Monash Robotics - Our people / Research (Faculty of Engineering)", "url": "https://www.monash.edu/engineering/robotics/about/our-people"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "monash-robotics",
+      "name": "Monash Robotics (Human-centred robotics group, director Dana Kulić)",
+      "pi": "Dana Kulić",
+      "dept": "Faculty of Engineering (ECSE และ Mechanical & Aerospace Engineering)",
+      "url": "https://www.monash.edu/engineering/robotics",
+      "fields": ["humanoid", "rl", "control", "hri", "manipulation", "perception", "legged"],
+      "fit": "medium",
+      "focus": "กลุ่มวิจัยหุ่นยนต์ระดับคณะวิศวกรรม (ไม่ใช่แล็บเดียว) หัวข้อหลักคือ Perception and Learning, Human-Robot Interaction, Design and Manipulation และ Modelling and Control (เทคนิคแบบ optimisation-based control ผสม deep learning) Prof. Kulić มีความสนใจด้าน robot learning, humanoid robots และ HRI ส่วนโปรเจกต์ legged ที่พบบนเว็บมีเพียงหัวข้อ 'Stability Control of a Biped Robot Based on Efficient Reinforcement Learning' (หัวหน้าโปรเจกต์ Ao Xi) ซึ่งใช้ hybrid model-free + model-based RL ควบคุมสมดุลหุ่นเดินสองขาบนแท่นหมุน ส่วนแพลตฟอร์มในห้องปฏิบัติการเป็นหุ่นยนต์แขนและ mobile manipulator (Fetch, Franka Panda, Pepper, UR, ABB YuMi, Clearpath Jackal) ไม่ใช่หุ่นยนต์ขา",
+      "members": "ศาสตราจารย์/อาจารย์ 7 (Kulić เป็น Director) · Research Fellow 9 · นักศึกษาปริญญาโท-เอก (Postgraduate Student) 29 · รวมประมาณ 45 คน (นับจากหน้า Our people; ยังมีอาจารย์ที่เกี่ยวข้องอีกราว 6 คนที่อยู่ภาควิชาอื่น)",
+      "members_n": 45,
+      "intl": "เว็บไซต์เป็นภาษาอังกฤษ ภาษาทำงานคืออังกฤษ ชื่อสมาชิกจำนวนมากเป็นชื่อต่างชาติ/เอเชีย แสดงว่ามีนักศึกษานานาชาติ (ประเมินจากชื่อ ไม่ได้ระบุสัญชาติบนเว็บ) หน้า PhD opportunities เขียนถึง 'Domestic students & International students' ชัดเจน",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (หน้า Our people ไม่มีรายชื่อศิษย์เก่าและปลายทางการทำงาน)",
+      "join": "ปริญญาเอก/Master by Research: ติดต่ออาจารย์ที่ตรงสาขาก่อน (หน้าเว็บของกลุ่มและหน้า Faculty ของ Engineering แนะนำให้หา supervisor และติดต่อก่อนสมัคร แต่การติดต่อไม่รับประกันที่นั่ง) แล้วสมัครผ่าน myApp Portal ของ Monash Graduate Research Office หน้า PhD opportunities ระบุหัวข้อ robot learning, robot control, computer/robotic vision, multi-robot, aerial และ field robotics และรายชื่อ supervisor (Kulić, Chen, Arashpour, Abdi, Fang, Chung, Burke) อีเมลติดต่อกลุ่ม robotics@monash.edu รับ enquiry เรื่อง graduate study และ post-doc โดยตรง ไม่พบหน้าสมัครฝึกงาน (internship) ของกลุ่มบนเว็บ",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": [
+        "Stability Control of a Biped Robot Based on Efficient Reinforcement Learning (โปรเจกต์ใน Monash Robotics, lead Ao Xi)",
+        "Pointgoal Navigation using Hierarchical Reinforcement Learning (โปรเจกต์ Perception and Learning)",
+        "The Robot Barista (Fetch mobile manipulator, Wesley Chan และ Nicole Robinson)"
+      ],
+      "src": [
+        {"title": "Monash Robotics home", "url": "https://www.monash.edu/engineering/robotics"},
+        {"title": "Monash Robotics - Research", "url": "https://www.monash.edu/engineering/robotics/projects"},
+        {"title": "Research topic: Modelling and Control", "url": "https://www.monash.edu/engineering/robotics/projects/research-topics/modelling-and-control"},
+        {"title": "Project: biped RL stability control", "url": "https://www.monash.edu/engineering/robotics/projects/stability-control-of-a-biped-robot-based-on-efficient-reinforcement-learning"},
+        {"title": "Our people", "url": "https://www.monash.edu/engineering/robotics/about/our-people"},
+        {"title": "Facilities", "url": "https://www.monash.edu/engineering/robotics/about/facilities"},
+        {"title": "PhD opportunities", "url": "https://www.monash.edu/engineering/robotics/phd-opportunities"},
+        {"title": "Contact us", "url": "https://www.monash.edu/engineering/robotics/about/contact-us"},
+        {"title": "Dana Kulić profile", "url": "https://www.monash.edu/engineering/danakulic"}
+      ],
+      "unverified": ["ปลายทางของศิษย์เก่า", "การรับฝึกงาน/summer research ของกลุ่ม", "ไม่พบหุ่นยนต์ขา (quadruped/biped) ที่เป็นแพลตฟอร์มจริงของกลุ่มบนเว็บ มีเพียงโปรเจกต์ biped RL หนึ่งหัวข้อ", "จำนวนสมาชิกนับจากหน้ารายชื่อซึ่งรวมนักศึกษาหลายภาควิชา"]
+    },
+    {
+      "id": "burke",
+      "name": "Robot learning and control as inference (Michael Burke)",
+      "pi": "Michael Burke",
+      "dept": "Department of Electrical and Computer Systems Engineering (ECSE)",
+      "url": "https://michaelburke.co.za",
+      "fields": ["rl", "control", "perception", "manipulation", "field"],
+      "fit": "medium",
+      "focus": "กลุ่มของ Michael Burke เน้น probabilistic machine learning และ computer vision สำหรับหุ่นยนต์: control as inference, representation learning สำหรับหุ่นยนต์, vision-based robot control, imitation/learning from demonstration และ field robotics เจ้าตัวเขียนตำรา 'physical AI' ออนไลน์ ไม่พบการทำงานกับหุ่นยนต์ขาบนหน้าเว็บ",
+      "members": "ไม่พบข้อมูลบนเว็บ (เว็บส่วนตัวไม่มีหน้า Members; เป็นอาจารย์ 1 คนในรายชื่อ Monash Robotics)",
+      "members_n": null,
+      "intl": "เว็บเป็นภาษาอังกฤษ รับ PhD นานาชาติผ่านระบบสมัครกลางของ Monash (PI จบจาก Cambridge เคยทำงานแอฟริกาใต้และ Edinburgh)",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้า Faculty ระบุว่าเปิดรับ expression of interest จาก PhD ในหัวข้อ control as inference, representation learning for robotics, vision-based robot control, robot learning และ field robotics โดยให้กรอกแบบฟอร์ม expression of interest ตามหน้า PhD opportunities แล้วสมัครตามขั้นตอนของ Monash Graduate Research ผู้สอนระบุว่า 'supervision load is typically quite full' แต่ยังยินดีคุยโปรเจกต์ที่ตรงกับความสนใจ เป็น Director Graduate Research ของภาควิชา ECSE ด้วย",
+      "levels": ["phd"],
+      "recent": [
+        "Control as inference (lab manifesto, เอกสารบนเว็บส่วนตัว)",
+        "Physical AI and intelligent robotics (ตำราออนไลน์)",
+        "สอนวิชา ECE4078/5178 Intelligent robotics (2026-)"
+      ],
+      "src": [
+        {"title": "Michael Burke faculty profile", "url": "https://www.monash.edu/engineering/michaelburke"},
+        {"title": "Michael Burke personal site", "url": "https://michaelburke.co.za"},
+        {"title": "Monash Robotics PhD opportunities", "url": "https://www.monash.edu/engineering/robotics/phd-opportunities"}
+      ],
+      "unverified": ["จำนวนสมาชิกกลุ่ม", "ศิษย์เก่า", "ผลงานตีพิมพ์ล่าสุด (เว็บส่วนตัวระบุว่าไม่ได้อัปเดตรายการโปรเจกต์)", "การรับฝึกงาน"]
+    },
+    {
+      "id": "chung",
+      "name": "Shared autonomy, MPC and UAS (Hoam Chung)",
+      "pi": "Hoam Chung",
+      "dept": "Department of Mechanical and Aerospace Engineering",
+      "url": "https://www.monash.edu/engineering/hoamchung",
+      "fields": ["control", "aerial", "planning", "field"],
+      "fit": "medium",
+      "focus": "Dr. Hoam Chung (PhD UC Berkeley) วิจัย shared autonomy, model predictive control (ทฤษฎีและการนำไปใช้), โดรนขนาดเล็ก, ระบบเรียลไทม์ และ UAV/UGV/UUV โปรเจกต์ที่ระบุบนหน้าได้แก่ hybrid unmanned aerial system สำหรับตรวจรางรถไฟ (Rail Manufacturing CRC PhD scholarship) และเทคโนโลยี UAS ยกน้ำหนักสูงร่วมกับบริษัท XM2/STFG ไม่ใช่หุ่นยนต์ขา แต่ MPC เป็นเครื่องมือเดียวกับที่ใช้ควบคุมหุ่นยนต์ขา",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "เว็บเป็นภาษาอังกฤษ รับ PhD นานาชาติผ่านระบบกลางของ Monash",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ติดต่ออีเมลอาจารย์ (อยู่บนหน้าโปรไฟล์) แล้วสมัคร PhD ผ่านระบบกลางของ Monash Graduate Research หน้า Monash Robotics PhD opportunities ระบุชื่อเขาเป็นหนึ่งใน supervisor แหล่งทุนที่เห็นบนหน้าคือ Rail Manufacturing CRC PhD Scholarship (ตามโปรเจกต์ ไม่แน่ว่าเปิดรับตอนนี้หรือสำหรับต่างชาติ)",
+      "levels": ["phd"],
+      "recent": [
+        "Hybrid Unmanned Aerial System for Railway Inspection (Rail Manufacturing CRC)",
+        "Control and navigation of micro UAV in small railway culverts and tunnels",
+        "Next generation high-payload commercial UAS (Faculty seed funding, XM2/STFG)"
+      ],
+      "src": [
+        {"title": "Hoam Chung faculty profile", "url": "https://www.monash.edu/engineering/hoamchung"},
+        {"title": "Monash Robotics PhD opportunities", "url": "https://www.monash.edu/engineering/robotics/phd-opportunities"}
+      ],
+      "unverified": ["จำนวนสมาชิก", "ศิษย์เก่า", "ตำแหน่ง PhD ที่เปิดอยู่ตอนนี้และสิทธิ์ของนักศึกษาต่างชาติ", "เว็บเฉพาะของกลุ่ม (ไม่พบ)"]
+    },
+    {
+      "id": "lmga",
+      "name": "Laboratory of Motion Generation and Analysis (LMGA)",
+      "pi": "Chao Chen",
+      "dept": "Department of Mechanical and Aerospace Engineering",
+      "url": "https://www.monash.edu/engineering/lmga",
+      "fields": ["soft", "manipulation", "planning", "perception", "field", "medical", "rl"],
+      "fit": "low",
+      "focus": "แล็บของ Prof. Chao Chen (ก่อตั้ง 2008) วิจัย soft robotics, motion planning และ robotic intelligence ในงานเกษตร (ระบบเก็บแอปเปิล Monash Apple Retrieving System ได้รางวัล Project of the Year 2023 ของ Engineers Australia Victoria), หุ่นยนต์การแพทย์ (continuum robot) และโครงสร้างพื้นฐาน ไม่ใช่หุ่นยนต์ขา แต่ Dr. Ao Xi (จบ 2020) เป็นศิษย์เก่าของแล็บและเป็นหัวหน้าโปรเจกต์ biped RL ใน Monash Robotics",
+      "members": "ศาสตราจารย์ 1 · Research Fellow/postdoc 2 · PhD 14 · รวม 17 คน (นับจากหน้า Our people; หน้า Master students ว่าง)",
+      "members_n": 17,
+      "intl": "เว็บเป็นภาษาอังกฤษ ชื่อ PhD ส่วนใหญ่เป็นชื่อต่างชาติ/เอเชียใต้และจีน ระบุว่ามี visiting scholars",
+      "alumni": "หน้า Our people มีรายชื่อ Past students (ปริญญาเอกที่จบ 2011-2025 ราว 22 คน เช่น Dr Ao Xi 2020, Dr Tianhao Liu 2025, Dr H. Zhou 2023) แต่ไม่ระบุที่ทำงานหลังจบ ดังนั้นนับปลายทางไม่ได้",
+      "join": "หน้า Research news ระบุว่ามีโปรเจกต์สำหรับนักศึกษา Master และ PhD ให้ติดต่อ Prof. Chao Chen โดยตรงทางอีเมล แล้วสมัครผ่านระบบกลางของ Monash Graduate Research",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Monash Apple Retrieving System (MARS), Project of the Year 2023 Engineers Australia Victoria",
+        "A bioinspired gripper with continuously stable structure",
+        "A deep learning-based multi-modal approach to robust place recognition in challenging orchard environments"
+      ],
+      "src": [
+        {"title": "LMGA home", "url": "https://www.monash.edu/engineering/lmga"},
+        {"title": "LMGA people", "url": "https://www.monash.edu/engineering/lmga/our-people"},
+        {"title": "LMGA research news", "url": "https://www.monash.edu/engineering/lmga/research-news"},
+        {"title": "Chao Chen faculty profile", "url": "https://www.monash.edu/engineering/chaochen"}
+      ],
+      "unverified": ["ปลายทางของศิษย์เก่า", "การรับฝึกงาน", "ตำแหน่งที่เปิดรับตอนนี้"]
+    },
+    {
+      "id": "rmi",
+      "name": "Robotics in Medicine and Interaction Laboratory (Elahe Abdi)",
+      "pi": "Elahe Abdi",
+      "dept": "Department of Mechanical and Aerospace Engineering",
+      "url": "https://www.monash.edu/engineering/elaheabdi",
+      "fields": ["hri", "medical", "control", "manipulation"],
+      "fit": "low",
+      "focus": "Dr. Elahe Abdi (PhD EPFL 2017) เป็น Director ของ Robotics in Medicine and Interaction Laboratory วิจัย human-robot interaction, shared autonomy และ haptics ในงานผ่าตัดช่วยด้วยหุ่นยนต์ การก่อสร้าง (ควบคุมเครนแบบ underactuated) และหุ่นยนต์บริการ",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้าโปรไฟล์ระบุนักศึกษา PhD ที่ดูแลหลายคนเป็นรายบุคคล แต่ไม่ได้นับรวมเป็นสมาชิกแล็บ)",
+      "members_n": null,
+      "intl": "เว็บภาษาอังกฤษ ผู้นำแล็บเป็นนักวิจัยต่างชาติ (จบ EPFL) ไม่ระบุสัดส่วนนักศึกษาต่างชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (มีรายชื่อ PhD ที่ผ่านการดูแลแต่ไม่ระบุปลายทาง)",
+      "join": "ติดต่ออาจารย์ทางอีเมลบนหน้าโปรไฟล์ แล้วสมัครผ่านระบบกลางของ Monash Graduate Research เธอเป็นหนึ่งใน supervisor ที่ระบุในหน้า Monash Robotics PhD opportunities",
+      "levels": ["phd"],
+      "recent": [
+        "Shared autonomy in robot-assisted surgery (work allocation framework)",
+        "Automation in construction: crane control for prefabricated wall module installation",
+        "Social robots as service providers"
+      ],
+      "src": [
+        {"title": "Elahe Abdi faculty profile", "url": "https://www.monash.edu/engineering/elaheabdi"},
+        {"title": "Monash Robotics PhD opportunities", "url": "https://www.monash.edu/engineering/robotics/phd-opportunities"}
+      ],
+      "unverified": ["จำนวนสมาชิก", "ศิษย์เก่า", "เว็บเฉพาะของแล็บ (ไม่พบ ใช้หน้าโปรไฟล์คณะแทน)", "การรับฝึกงาน"]
+    },
+    {
+      "id": "icon",
+      "name": "ICON Research Lab (construction robotics, Yihai Fang)",
+      "pi": "Yihai Fang",
+      "dept": "Department of Civil and Environmental Engineering",
+      "url": "https://monash-iconlab.github.io/index.html",
+      "fields": ["manipulation", "planning", "hri", "perception"],
+      "fit": "low",
+      "focus": "แล็บของ A/Prof Yihai Fang วิจัยระบบก่อสร้างอัจฉริยะ: หุ่นยนต์ร่วมงานกับคน (collaborative robots) ประกอบโครงสร้างอัตโนมัติ, digital twin และ AI (LLM/VLM วางแผนงานหุ่นยนต์) มี Construction Robotics Lab ที่มีแขน UR10e, MiR100 และหุ่นยนต์ ABB บนราง",
+      "members": "Director 1 · postdoc 1 · PhD 5 · รวม 7 คน (นับจากหน้า Team)",
+      "members_n": 7,
+      "intl": "เว็บเป็นภาษาอังกฤษ ชื่อสมาชิกส่วนใหญ่เป็นชื่อจีน/เอเชีย มีหน้า Join Us สำหรับ PhD",
+      "alumni": "Dr Songbo Hu (Lecturer ที่ UNSW) · Dr Tanghan Jiang (Postdoc ที่ HKU) · Dr Leo Yu (sessional academic ที่ Monash/Western Sydney) · Dr Seyed Mostafa Hallaji (Engineer Scientist ที่ Melbourne Water) · Dr Jian Tsen Goh (IT infrastructure ที่ Acciona AU) รวม 5 คน",
+      "join": "หน้า Join Us ของแล็บเปิดรับ PhD ด้านก่อสร้างอัตโนมัติ หุ่นยนต์ digital twin และ safety engineering ติดต่อ Yihai.Fang@monash.edu แล้วสมัครผ่านระบบกลางของ Monash ต้องเป็นผู้ที่สนใจงานก่อสร้าง/หุ่นยนต์ร่วมงานคน ไม่ใช่หุ่นยนต์ขา",
+      "levels": ["phd", "postdoc"],
+      "recent": [
+        "Advancing Human-Robot Collaboration in Construction Structural Assembly through Task Optimization and AR Assistance (postdoc project)",
+        "Large Language Model-Driven Task Planning and Execution for Robotic Structural Assembly (PhD project)",
+        "Vision-Language Model for Construction Human-Robot Collaborative Assembly (PhD project)"
+      ],
+      "src": [
+        {"title": "ICON Lab home", "url": "https://monash-iconlab.github.io/index.html"},
+        {"title": "Yihai Fang faculty profile", "url": "https://www.monash.edu/engineering/yihaifang"}
+      ],
+      "unverified": ["ตำแหน่ง PhD ที่เปิดอยู่ตอนนี้และทุน (ไม่ได้เปิดหน้า join-us.html)", "ผลงานตีพิมพ์ล่าสุด (หน้ารายการ publications ไม่ได้อ่าน)"]
+    }
+  ],
+  "funding": [
+    "Research Training Program (RTP) Stipend: ค่าครองชีพสำหรับ PhD/Master by Research ที่ Monash Australia เปิดให้นักศึกษานานาชาติด้วย อัตรา A$41,100 ต่อปี (อัตราปี 2027) จ่ายทุกสองสัปดาห์ มี relocation allowance A$1,000 จากรัฐอื่นในออสเตรเลีย หรือ A$2,000 จากต่างประเทศ (ตามตารางอัตราของ Monash) ตรวจสิทธิ์: ต้องผ่านเกณฑ์วิชาการและ ELP แข่งขันสูง",
+    "Monash Graduate Scholarship (MGS): ทุนค่าครองชีพของมหาวิทยาลัยเอง เปิดให้นักศึกษานานาชาติ มูลค่า A$41,100 ต่อปี (อัตราปี 2027) เท่ากับ RTP",
+    "Monash International Tuition Scholarship (MITS): ครอบคลุมค่าเล่าเรียน PhD/Master by Research ทั้งหมด และเบี้ยประกัน OSHC แบบหนึ่งกรมธรรม์ สำหรับนักศึกษานานาชาติ ใช้คู่กับ stipend ได้ ไม่ต้องเลือกทุนเอง เพราะผู้สมัครที่มีสิทธิ์จะถูกพิจารณาทุนที่เปิดทั้งหมดอัตโนมัติพร้อมใบสมัครหลักสูตร",
+    "รอบสมัครทุนนานาชาติ (หน้า MITS): Round 1 ปิด 28 กุมภาพันธ์ (ปีเข้าเรียน 2027 เลื่อนให้เร็วขึ้น) และ Round 3 ปิด 31 สิงหาคม หน้าเดียวกันยังเขียน 'applications close 31 March and 31 July' ซึ่งขัดกัน ให้ตรวจวันปิดจริงในระบบ myApp ก่อนสมัคร",
+    "Coursework Master of Engineering (E6014, 1 ปี เต็มเวลา ที่ Clayton): ค่าเล่าเรียนนานาชาติ A$60,740 ต่อปีสำหรับปี 2027 (ตามหน้าหลักสูตร Monash) ทุนโดยทั่วไปมีให้ 'over 360 types of scholarships' แต่ไม่พบทุนเฉพาะ Master of Engineering ของนักศึกษาไทยบนหน้าที่อ่าน"
+  ],
+  "funding_src": [
+    {"title": "Stipend and allowance rates (Monash Graduate Research)", "url": "https://www.monash.edu/graduate-research/study/scholarships/fees-scholarships/rates"},
+    {"title": "Research Training Program (RTP) Stipend", "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship"},
+    {"title": "Monash Graduate Scholarship (MGS)", "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-scholarship-mgs"},
+    {"title": "Monash International Tuition Scholarship (MITS)", "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-tuition-scholarship"},
+    {"title": "English language proficiency requirements for graduate research admission", "url": "https://www.monash.edu/graduate-research/study/apply/english-language-proficiency-requirements-for-admission"},
+    {"title": "Graduate research admission criteria", "url": "https://www.monash.edu/graduate-research/study/apply/admission-criteria"},
+    {"title": "How to apply - Faculty of Engineering graduate research", "url": "https://www.monash.edu/engineering/future-students/graduate-research/how-to-apply"},
+    {"title": "Master of Engineering (E6014) international course page", "url": "https://www.monash.edu/study/courses/find-a-course/engineering-e6014?international=true"},
+    {"title": "Monash QS World University Rankings 2026 news release", "url": "https://www.monash.edu/news/articles/monash-records-best-ever-result-in-the-qs-world-university-rankings-2026"},
+    {"title": "Monash QS World University Rankings 2027 news release", "url": "https://www.monash.edu/news/articles/monash-achieves-highest-ever-position-in-qs-world-university-rankings-2027"}
+  ],
+  "notes": "อันดับ QS World University Rankings 2026: Monash อยู่อันดับเสมอที่ 36 ของโลก (ประกาศ 19 มิถุนายน 2025 จากสถาบัน 1,501 แห่ง ตามข่าวทางการของ Monash) และใน QS 2027 ขึ้นเป็นอันดับ 31 (ประกาศ 18 มิถุนายน 2026) · Monash Robotics เป็นกลุ่มรวมระดับคณะ ไม่ใช่แล็บเดียว และไม่พบกลุ่มหุ่นยนต์ขา/locomotion RL โดยเฉพาะบนเว็บ มีเพียงโปรเจกต์ biped RL หัวข้อเดียว (Ao Xi ศิษย์เก่า LMGA) ดังนั้นสำหรับเป้าหมาย legged locomotion Monash เหมาะเป็นตัวเลือกด้าน robot learning/control มากกว่า · ภาษาอังกฤษสำหรับ PhD/Master by Research คณะ Engineering: IELTS Academic 6.5 overall และไม่มีทักษะต่ำกว่า 6.0 (ตารางสำหรับ Engineering, IT, Science ฯลฯ; ตัวเลขนี้ต่ำกว่าเกณฑ์ของ Arts/Business/Education/Law ที่ 7.0) ใช้ผลสอบจากศูนย์สอบจริง อายุไม่เกิน 2 ปี ผู้ที่เรียนอย่างน้อยสองปีเต็มเวลาแบบสอนและประเมินเป็นภาษาอังกฤษอาจได้รับการยกเว้น ซึ่งไม่น่าตรงกับผู้จบในไทยหลักสูตรไทย · Master of Engineering (E6014) ต้องใช้ IELTS Academic 6.5 overall และทุกทักษะไม่ต่ำกว่า 6.0 (หรือ PTE 58, TOEFL iBT 79) และต้องจบวิศวกรรม 4 ปีที่สัมพันธ์กับสาขา เฉลี่ยอย่างน้อย High Credit (65%) · เกณฑ์วิชาการ PhD: ปริญญาตรี 4 ปีที่มี thesis/โปรเจกต์วิจัย เกรดเทียบ Honours Second Class Division A (หน้าสาขา Robotics เขียนว่า Honours 1 หรือเทียบเท่า) หรือปริญญาโทที่มีวิจัย; Master by Research ต้องเทียบ Honours 2B (65 ขึ้นไป) · ต้องหา supervisor และติดต่อก่อนสมัคร (คณะ Engineering ระบุชัด) และมีการตรวจ International Research Safeguards/critical technology สำหรับบางโครงการ · ค่าทุน/ค่าเล่าเรียนเป็นเงินดอลลาร์ออสเตรเลีย (A$)"
+}

@@ -1,0 +1,67 @@
+{
+  "inst": "caltech",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "Mechanical and Civil Engineering (MCE) – applications and offers in a typical year (covering Applied Mechanics, Civil, Mechanical)",
+      "value": "250–300 applications · 25–30 offers per typical year",
+      "year": "Year not stated ('in a typical year')",
+      "official": true,
+      "note": "All nationalities; not ME only; offer ≠ enrolment",
+      "src": {
+        "title": "MCE – Graduate Programs",
+        "url": "https://www.mce.caltech.edu/academics/grad"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "Share of admitted Caltech students who receive a tuition + stipend package",
+      "value": "On average > 98% of those offered admission receive a funding package",
+      "year": "Year not stated",
+      "official": true,
+      "note": "The main exception is the terminal master's",
+      "src": {
+        "title": "Graduate Studies – FAQ for applicants",
+        "url": "https://gradoffice.caltech.edu/admissions/faq-applicants"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "Academic record of successful applicants",
+      "value": "Most have a US GPA ≥ 3.5 (4.0 scale) and/or are in the top 5–10% of their class; no minimum GPA",
+      "year": "2026",
+      "official": true,
+      "note": "Refers to 'most successful applicants'",
+      "src": {
+        "title": "Graduate Studies – FAQ for applicants",
+        "url": "https://gradoffice.caltech.edu/admissions/faq-applicants"
+      }
+    },
+    {
+      "level": "intern",
+      "what": "SURF – share of applicants who received an award in the past",
+      "value": "> 85% of applicants got a SURF",
+      "year": "Year not stated ('in the past')",
+      "official": true,
+      "note": "Answer under the FAQ heading for Caltech applicants; outside students find a mentor harder and Beam does not meet the criteria",
+      "src": {
+        "title": "SURF FAQs",
+        "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/faqs"
+      }
+    }
+  ],
+  "signals": [
+    "GSO: 'Admission to Caltech graduate study is highly competitive'; faculty committees review every part and look for a 'match between the professor and the applicant's research'",
+    "The PhD is deliberately small (MCE ~25–30 offers per year across all fields) and runs on one option per round",
+    "PhD registration requires evidence of work authorization — a hurdle for international students who must ask the option directly",
+    "AMBER Lab has no Join page; SURF requires a mentor first, and the official source says visiting students 'may have a harder time finding a mentor'",
+    "The only terminal master's are Aeronautics, EE and Space Engineering, and the Institute generally gives no master's funding"
+  ],
+  "read": "Assessment (not a fact): Caltech admits very few per field, but admitted students are fully funded; for Beam, who will have a master's from Kookmin and legged-control research, applying to ME or CDS (close to AMBER/Chung) in the December 2028 round means competing with top-level applicants, so he should prepare ICRA/IROS/CDC-level papers and strong recommendation letters; there is no official internship programme open to master's students before that.",
+  "unverified": [
+    "Number of applicants and acceptance rate of CDS/CMS and ME for a specific year, and for international students",
+    "AMBER Lab statistics (number admitted per year)",
+    "Postdoc / job statistics"
+  ]
+}

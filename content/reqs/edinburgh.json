@@ -1,0 +1,62 @@
+{
+  "inst": "edinburgh",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "PhD Informatics (IPAB: Robotics, Computer Vision, Computer Graphics and Animation) ที่ School of Informatics สอนเป็นอังกฤษ; มี CDT ร่วม Heriot-Watt (Robotics and Autonomous Systems / D2AIR) ซึ่งสมัครผ่าน Heriot-Watt และยังไม่ยืนยันสถานะ 2027",
+      "language": ["IELTS Academic รวม 6.5 และไม่ต่ำกว่า 6.0 ทุกทักษะ; ไม่รับ IELTS One Skill Retake", "ผลสอบต้องไม่เก่าเกิน 2 ปี ณ วันที่ 1 ของเดือนเริ่มเรียน", "รับ test อื่นและปริญญาที่สอนเป็นอังกฤษ (ตามหน้า)"],
+      "academic": ["ปริญญา UK 2:1 หรือเทียบเท่านานาชาติ โดยปกติสาย informatics (AI, robotics, CS) และมีประสบการณ์เขียนโปรแกรม; สาย engineering/maths/physics อาจพิจารณา", "หน้าไม่ระบุ GPA ขั้นต่ำ"],
+      "special": ["ต้องระบุโครงการที่ประกาศหรือ supervisor ก่อนสมัคร และกรอกชื่อ supervisor ในใบสมัคร; ใบสมัครที่ไม่มีทั้งสองไม่น่าได้รับการพิจารณา", "ต้องมี research proposal 3-5 หน้า (เว้นแต่โครงการระบุเป็นอย่างอื่น)", "ATAS: หน้าสั่งว่าถ้าต้องมี ATAS ให้ยื่นใบสมัครก่อนเริ่มอย่างน้อย 6 เดือน (หน้าไม่ระบุว่า robotics ต้องมีหรือไม่; ต้องตรวจกับ School)", "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์"],
+      "docs": ["ใบสมัครออนไลน์: personal statement, ความรู้/การฝึกอบรมที่เกี่ยวข้อง, ชื่อ supervisor", "CV", "research proposal 3-5 หน้า", "ใบรับรองปริญญาและ transcript ทางการ (แปลรับรองถ้าไม่ใช่อังกฤษ)", "ผู้รับรองทางวิชาการ 2 คน"],
+      "deadlines": [
+        {"label": "รอบ funding สำหรับ International และ Home (PhD Informatics ตามหน้า 2026-11-24)", "date": "2026-11-30", "note": "23:59; ถ้าไม่ขอทุนให้สมัครล่วงหน้าอย่างน้อย 3 เดือนก่อนเริ่ม; รอบ 2 เฉพาะ Home ต้นปี 2027"}
+      ],
+      "fees": "ไม่มีค่าสมัคร; ค่าเรียนนานาชาติของหน้า 2027 ไม่ระบุตัวเลข (ลิงก์ไปตารางค่าเรียน); ผลค้นหาระบุ Informatics PhD นานาชาติ GBP 33,100 ต่อปี ใน fee table 2025-26 และ GBP 34,800 สำหรับเริ่ม พ.ค. 2027 (ไม่ยืนยันจากตารางทางการ); ค่าครองชีพประมาณ GBP 18,504 ต่อปี",
+      "how": "ค้นหา supervisor หรือโครงการที่ประกาศ (เช่น กลุ่ม SLMC) อีเมลเพื่อยืนยัน แล้วสมัครออนไลน์ก่อน 30 พ.ย. เพื่อเข้ารอบทุน School of Informatics (International scholarships / Edinburgh Doctoral College Scholarships)",
+      "src": [{"title": "PhD Informatics (IPAB)", "url": "https://study.ed.ac.uk/programmes/postgraduate-research/495-informatics-ipab-robotics-computer-vision-computer-graphics"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "School of Informatics research scholarships (รวมทุนสำหรับนักศึกษานานาชาติ)",
+      "levels": ["phd"],
+      "amount": "ไม่ระบุบนหน้า",
+      "covers": "ค่าเรียนและค่าครองชีพ (หน้าระบุว่านักศึกษา PhD Informatics ส่วนใหญ่ได้รับทุนเต็ม)",
+      "eligibility": "หน้าระบุว่ามี research scholarships for international students; ไม่ระบุเพดานจำนวนนักศึกษานานาชาติ",
+      "special": "ต้องมี supervisor/โครงการ และสมัครก่อนกำหนด funding",
+      "deadline": "2026-11-30",
+      "deadline_note": "รอบ funding International และ Home 23:59",
+      "url": "https://study.ed.ac.uk/programmes/postgraduate-research/495-informatics-ipab-robotics-computer-vision-computer-graphics"
+    },
+    {
+      "name": "Edinburgh Doctoral College Scholarships",
+      "levels": ["phd"],
+      "amount": "ไม่ระบุบนหน้า",
+      "covers": "ไม่ระบุรายละเอียด",
+      "eligibility": "ไม่ระบุบนหน้า",
+      "special": "ลิสต์เป็นตัวเลือกบนหน้า IPAB",
+      "deadline": "2026-11-30",
+      "deadline_note": "รอบ funding ของ School of Informatics",
+      "url": "https://study.ed.ac.uk/programmes/postgraduate-research/495-informatics-ipab-robotics-computer-vision-computer-graphics"
+    },
+    {
+      "name": "CDT in Robotics and Autonomous Systems / D2AIR (Heriot-Watt + Edinburgh)",
+      "levels": ["phd"],
+      "amount": "ไม่ยืนยัน",
+      "covers": "ไม่ยืนยัน",
+      "eligibility": "ไม่ยืนยัน; สมัครผ่าน Heriot-Watt ตามผลค้นหา",
+      "special": "ไม่ยืนยันว่า cohort 2027 เปิดรับ",
+      "deadline": "",
+      "deadline_note": "ติดต่อ CDT ที่ Heriot-Watt",
+      "url": "https://edinburgh-robotics.org/"
+    }
+  ],
+  "unverified": [
+    "ค่าเรียนนานาชาติของ PhD Informatics ปี 2026-27/2027-28 จากตารางทางการ",
+    "จำนวนเงินของ School/Doctoral College scholarships และเพดานนานาชาติ",
+    "ATAS ต้องใช้กับ robotics PhD หรือไม่ (หน้า ed.ac.uk/node/98144 ตอบ 404)",
+    "สถานะ CDT RAS/D2AIR สำหรับ 2027 (cdt-d2air.uk เปิดไม่ได้)",
+    "ระดับ ms (MSc Robotics) ของ Edinburgh ไม่ได้ตรวจ",
+    "ทุนเฉพาะคนไทย (เช่น ทุนรัฐบาลไทย) ไม่ได้ตรวจ"
+  ]
+}

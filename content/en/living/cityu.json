@@ -1,0 +1,63 @@
+{
+  "inst": "cityu",
+  "checked": "2026-11-24",
+  "city": "Hong Kong",
+  "currency": "HKD",
+  "monthly": {
+    "rent": {
+      "low": 3450,
+      "high": 6400,
+      "note": "CityU Ma On Shan 2026/27 research PG: double room 3,450 (UGC) / 4,300 (non-UGC); single room 5,150 / 6,400 per month; stay from 27 Aug 2026 - 16 Aug 2027"
+    },
+    "food": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "transport": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "insurance": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "other": {
+      "low": null,
+      "high": null,
+      "note": ""
+    }
+  },
+  "official_total": "CityU does not give a living-cost estimate; the Postgraduate Studentship (government scholarships only) is HK$19,100/month in 2026/27; PolyU (another Hong Kong university, used as a city comparison) estimates accommodation, food, transport, laundry and personal costs together at HK$75,000-120,000 per academic year (≈HK$6,250-10,000/month)",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "The IRD (PAM 39e) has an example: salary HK$40,000/month, MPF deduction HK$1,500/month, basic allowance HK$132,000 gives net chargeable income HK$99,000 and tax at progressive rates HK$3,940 (example for tax year 2024/25 as summarised by search results, the PDF itself was not opened); MPF is deductible up to HK$18,000/year; no page found stating tax on scholarships"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "CityU - PG Hall Fees (Ma On Shan, research)",
+      "url": "https://www.cityu.edu.hk/sro/StudentHousing/mos/rpg_new.html"
+    },
+    {
+      "title": "CityU - Research degree scholarships, financial aid and fees",
+      "url": "https://www.cityu.edu.hk/pg/research-degree-programmes/scholarships-financial-aid-and-fees"
+    },
+    {
+      "title": "PolyU - General Expenses (research postgraduate)",
+      "url": "https://www.polyu.edu.hk/study/pg/research-postgraduate/general-expenses-rpg"
+    }
+  ],
+  "unverified": [
+    "No monthly food/transport/phone/insurance costs found for CityU"
+  ]
+}

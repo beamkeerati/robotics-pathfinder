@@ -1,0 +1,171 @@
+{
+  "inst": "sciencetokyo",
+  "directory": {
+    "title": "Robotics Society of Japan (robogaku.jp) — รายชื่อ 34 แล็บหุ่นยนต์ของ Institute of Science Tokyo + หน้ารวมแล็บหุ่นยนต์ของภาควิชา Mechanical Engineering",
+    "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "endo",
+      "name": "G. Endo Laboratory (Gen Endo Lab)",
+      "pi": "Gen Endo",
+      "dept": "Department of Mechanical Engineering, School of Engineering",
+      "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/",
+      "fields": ["legged", "field", "other"],
+      "fit": "high",
+      "focus": "แล็บหุ่นยนต์ขาที่เน้นการออกแบบกลไกและฮาร์ดแวร์: ตระกูล TITAN (หุ่นสี่ขาแบบ sprawling เช่น TITAN-XII, TITAN-XIII, TITAN-E1), HexaLegs หุ่นหกขาตรวจแปลงเกษตร และ Roller-Walker หุ่นขาผสมล้อ (1994–2012) เว็บระบุเป้าหมายว่าสร้างระบบหุ่นยนต์ใช้งานจริงแก้ปัญหาสังคมแล้วสาธิตด้วยฮาร์ดแวร์ ไม่พบหน้าที่ระบุงาน RL สำหรับ locomotion",
+      "members": "ศาสตราจารย์ 1 · ผู้ช่วยศาสตราจารย์ 1 · นักวิจัย 2 · PhD 5 · MS 8 · ป.ตรี 3 · รวม 20 คน ไม่นับธุรการ 1 คน (นับจากหน้า Members ปี FY2026)",
+      "members_n": 20,
+      "intl": "เว็บไซต์มีทั้งภาษาอังกฤษและญี่ปุ่น ไม่พบข้อมูลสัดส่วนนักศึกษาต่างชาติบนหน้าเว็บ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (หน้า Members ไม่มีส่วน alumni)",
+      "join": "หน้าเว็บของแล็บไม่ระบุขั้นตอนรับนักศึกษา; ตามกติกาของ Science Tokyo ผู้สมัครต่างชาติต้องได้ consent letter จากอาจารย์ก่อนสมัคร IGP หน้าของ Nabae Lab (ใช้ห้องแล็บร่วมกับ Endo Lab) ประกาศ info session ออนไลน์ 19 พ.ค. 2026 สำหรับคนที่อยากเข้าแล็บ",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "TITAN-E1 หุ่นสี่ขารุ่นล่าสุด (JSME ROBOMECH 2022, Sapporo)",
+        "TITAN-XIII หุ่นสี่ขา sprawling น้ำหนักเบาสำหรับเดินแบบไดนามิก",
+        "HexaLegs หุ่นหกขาสำหรับตรวจติดตามพื้นที่เกษตร"
+      ],
+      "src": [
+        {"title": "G. Endo Laboratory — Home", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/"},
+        {"title": "G. Endo Laboratory — Walking Robot", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/?p=57"},
+        {"title": "G. Endo Laboratory — Members", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/members"},
+        {"title": "G. Endo Laboratory — About Lab", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/about_lab"},
+        {"title": "G. Endo Laboratory — Links", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/links"}
+      ],
+      "unverified": [
+        "ผลงานตีพิมพ์ล่าสุด (หน้า Publications โหลดไม่ขึ้น หน้า Research ตอบ HTTP 500)",
+        "ว่าแล็บทำ RL / MPC กับหุ่นขาหรือไม่",
+        "alumni และที่ทำงานของผู้จบ",
+        "สัดส่วนนักศึกษาต่างชาติ",
+        "ช่องทางติดต่ออาจารย์โดยตรง (เว็บมีเฉพาะอีเมล webmaster)"
+      ]
+    },
+    {
+      "id": "nabae",
+      "name": "Nabae Laboratory",
+      "pi": "Hiroyuki Nabae",
+      "dept": "Department of Mechanical Engineering, School of Engineering",
+      "url": "https://sites.google.com/view/nabaelab/home",
+      "fields": ["soft", "other"],
+      "fit": "low",
+      "focus": "แล็บที่เน้นตัวขับเคลื่อน (actuator) แบบใหม่และการใช้ในหุ่นยนต์/เมคาทรอนิกส์ เช่น Back-stretchable McKibben muscle (กล้ามเนื้อเทียม) และ vine-type power soft gripper ที่รับน้ำหนักได้มากและปรับรูปตามวัตถุ",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าเว็บประกาศ info session ออนไลน์สำหรับผู้สนใจเข้าบัณฑิตวิทยาลัย วันที่ 19 พ.ค. 2026 (ลงทะเบียนผ่านฟอร์ม) และ info session ร่วมของแล็บสำหรับนักศึกษาปี 4 วันที่ 18 และ 25 มี.ค. 2026; หน้า Contact ไม่แสดงอีเมลในข้อความที่อ่านได้",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "Nabae Lab — Home", "url": "https://sites.google.com/view/nabaelab/home"},
+        {"title": "Robotics labs of Dept. of Mechanical Engineering (Endo / Nabae / Suzumori)", "url": "https://www.robotics.mech.e.titech.ac.jp/"}
+      ],
+      "unverified": [
+        "จำนวนสมาชิก",
+        "alumni",
+        "ผลงานล่าสุด",
+        "สัดส่วนนักศึกษาต่างชาติ",
+        "อีเมลติดต่อ"
+      ]
+    },
+    {
+      "id": "maeda",
+      "name": "Shingo Maeda Laboratory",
+      "pi": "Shingo Maeda",
+      "dept": "Department of Mechanical Engineering (ตามรายชื่อใน robogaku.jp)",
+      "url": "https://sites.google.com/view/maedalab/home",
+      "fields": ["soft", "other"],
+      "fit": "low",
+      "focus": "Soft robotics (soft actuator, ปั๊ม, เซนเซอร์, หุ่นยนต์อ่อนและอุปกรณ์สวมใส่, กล้ามเนื้อเทียม), chemical robotics (gel robot ที่ขับเคลื่อนด้วยปฏิกิริยาเคมี) และ mechanics ของวัสดุอ่อน",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "หน้าเว็บเป็นภาษาอังกฤษ และลิสต์ลิงก์ทุน/การสมัครของ Tokyo Tech, JSPS และโปรแกรมนานาชาติ ไม่พบข้อมูลสัดส่วนนักศึกษาต่างชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "เว็บระบุให้สมัครผ่านหน้า admissions ของภาควิชา Mechanical Engineering และบอกว่ายินดีต้อนรับผู้ที่สนใจมาเยี่ยมชมแล็บ",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "Maeda Lab — Home", "url": "https://sites.google.com/view/maedalab/home"},
+        {"title": "robogaku.jp — Science Tokyo robotics labs", "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"}
+      ],
+      "unverified": [
+        "จำนวนสมาชิก",
+        "alumni",
+        "ผลงานล่าสุด",
+        "ภาควิชาสังกัดที่แน่ชัดจากหน้าของแล็บเอง",
+        "อีเมลติดต่อ"
+      ]
+    },
+    {
+      "id": "hatanaka",
+      "name": "Hatanaka Laboratory (Cyber-Physical Systems)",
+      "pi": "Takeshi Hatanaka",
+      "dept": "Department of Systems and Control Engineering, School of Engineering",
+      "url": "https://hatanakalab.wixsite.com/website",
+      "fields": ["control", "field", "hri"],
+      "fit": "low",
+      "focus": "ระบบ cyber-physical-social/human: การตัดสินใจแบบกระจายเพื่อประสานงานเครือข่ายระบบควบคุม, networked robotics และ human-robot collaboration ประยุกต์กับ smart agriculture, smart sky/ocean, การจัดการพลังงาน และ plant phenotyping ใน plant factory (ไม่ใช่หุ่นขา)",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้าแรกไม่แสดงรายชื่อสมาชิก; ข่าวระบุผู้จบ 2 ป.โทและ 1 ป.ตรี ในเดือน 03/2026 และ 1 ป.เอก 2 ป.โท 2 ป.ตรี ในเดือน 09/2026)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (ข่าวบอกเฉพาะจำนวนผู้จบ ไม่บอกที่ทำงาน)",
+      "join": "หน้าแรกไม่ระบุขั้นตอนสมัครหรือช่องทางติดต่อ",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "Hatanaka Lab — Home", "url": "https://hatanakalab.wixsite.com/website"},
+        {"title": "robogaku.jp — Science Tokyo robotics labs", "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"}
+      ],
+      "unverified": [
+        "จำนวนสมาชิกปัจจุบัน",
+        "alumni",
+        "ผลงานล่าสุด",
+        "ช่องทางติดต่อและเงื่อนไขรับนักศึกษา"
+      ]
+    },
+    {
+      "id": "miura",
+      "name": "Miura Laboratory",
+      "pi": "三浦智 (Miura, ผู้ช่วยศาสตราจารย์ระดับ associate professor)",
+      "dept": "Department of Mechanical Engineering, School of Engineering",
+      "url": "https://www.miuralab.org/",
+      "fields": ["hri", "medical", "control"],
+      "fit": "low",
+      "focus": "human-machine interface, physical AI, หุ่นยนต์ผ่าตัด/การแพทย์/ฟื้นฟูสมรรถภาพ, brain-machine interface, VR/AR, human augmentation, biomechanics และการควบคุม/เมชชีนเลิร์นนิง",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้าแรกแค่เอ่ยว่ามีนักศึกษาปริญญาเอกที่ทำงานประจำ, JSPS PD/DC และนักวิจัยต่างชาติ)",
+      "members_n": null,
+      "intl": "หน้าแรกระบุว่าผู้สมัครต่างชาติระดับ ป.โท/ป.เอก สมัครผ่าน IGP, YSEP หรือ AOTULE ได้",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ติดต่อผ่านหน้า Contact ของเว็บ แล็บจัด info session ทุกฤดูใบไม้ผลิ",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "Miura Lab — Home", "url": "https://www.miuralab.org/"}
+      ],
+      "unverified": [
+        "ชื่อเต็มของ PI เป็นอักษรโรมัน (หน้าแรกเขียนเป็นคันจิ)",
+        "จำนวนสมาชิก",
+        "alumni",
+        "ผลงานล่าสุด (หน้า Research ไม่ได้อ่าน)"
+      ]
+    }
+  ],
+  "funding": [
+    "MEXT (ทุนรัฐบาลญี่ปุ่น) Embassy Recommendation: ค่าครองชีพ JPY 146,000 (นักศึกษาวิจัย non-degree) / 147,000 (ป.โท) / 148,000 (ป.เอก) ต่อเดือน, ยกเว้นค่าสมัคร ค่าแรกเข้า ค่าเล่าเรียน และมีตั๋วเครื่องบินไป-กลับ",
+    "MEXT University Recommendation (Priority scheme) ผ่าน IGP(A): ค่าครองชีพสูงสุด JPY 148,000 ต่อเดือน (147,000 ป.โท / 148,000 ป.เอก) ยกเว้นค่าเล่าเรียน",
+    "Science Tokyo Support Program for Doctoral Students (FY2026, สาขา Science and Engineering): JPY 2,160,000 ต่อปี (180,000 ต่อเดือน) + ค่าวิจัย JPY 300,000 ต่อปี สำหรับนักศึกษาเอกที่ได้รับเลือก",
+    "Tsubame Scholarship (นักศึกษาเอกที่เรียนด้วยทุนตัวเอง): JPY 480,000 ต่อปี (special JPY 635,400 สำหรับปี 2–3 ที่ผลการเรียนเด่น)",
+    "JASSO Honors Scholarship: JPY 48,000 ต่อเดือน สำหรับนักศึกษาที่ไม่ได้ทุนอื่น (เทียบระดับ ป.โท/ป.เอก ปีการศึกษา 2025–2026)",
+    "JSPS DC1/DC2: JPY 200,000–230,000 ต่อเดือน (ไม่จำกัดสัญชาติ แต่ต้องเรียนปริญญาเอกที่ญี่ปุ่นอยู่แล้ว)"
+  ],
+  "funding_src": [
+    {"title": "Science Tokyo — MEXT Embassy Recommendation (graduate)", "url": "https://www.titech.ac.jp/english/graduate_school/international/research_students/mext_scholarship"},
+    {"title": "Science Tokyo — MEXT University Recommendation (General/Priority)", "url": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/scholarships/mext-university-general"},
+    {"title": "Science Tokyo Support Program for Doctoral Students FY2026", "url": "https://www.spring-boost.i.isct.ac.jp/en/topics/135427/"},
+    {"title": "Tsubame Scholarship for Doctoral Students", "url": "https://www.titech.ac.jp/english/student-support/students/tuition/tsubame-scholarship"},
+    {"title": "Science Tokyo — JASSO Scholarship", "url": "https://www.titech.ac.jp/english/student-support/prospective-students/scholarships/jasso"},
+    {"title": "JSPS — Research Fellowships for Young Scientists (DC/PD)", "url": "https://www.jsps.go.jp/english/e-pd/index.html"}
+  ],
+  "notes": "Science Tokyo = Tokyo Tech + TMDU ควบรวมเมื่อ 1 ต.ค. 2024 เว็บแล็บส่วนใหญ่ยังใช้โดเมน titech.ac.jp บางแล็บ (เช่น Okada, Kanezaki, Yamakita) เปิดไม่ได้เพราะใบรับรองเว็บไม่ตรง จึงไม่ได้ใส่ ผู้สมัครต่างชาติต้องได้ consent letter จากอาจารย์ก่อนสมัคร IGP; ค้นอาจารย์ได้จากฐานข้อมูลนักวิจัยของสถาบัน (STRDB/STAR Search). หมายเหตุ: ไม่พบแล็บที่ทำ RL สำหรับ locomotion หรือ humanoid โดยตรงบนเว็บที่อ่านได้ การค้นหาในรอบนี้ครอบคลุมแล็บแค่บางส่วนของ 34 แล็บที่ robogaku.jp ลิสต์"
+}

@@ -1,0 +1,129 @@
+{
+  "inst": "qut",
+  "directory": {"title": "QUT Centre for Robotics (QCR) — Our People / Research Programs", "url": "https://research.qut.edu.au/qcr/people/chief-investigators/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "qcr-physical",
+      "name": "QCR Physical Interaction program",
+      "pi": "Chris Lehnert (Program Lead)",
+      "dept": "QUT Centre for Robotics, Queensland University of Technology",
+      "url": "https://research.qut.edu.au/qcr/physical-interaction/",
+      "fields": ["manipulation", "humanoid", "legged", "field"],
+      "fit": "medium",
+      "focus": "A program studying how robots interact with the physical world (contact forces, grasping, movement); the example on the program page is a legged robot walking on the ground; projects include Humanoid Robots, Tactile-based Robotic Manipulation, Harvey (a capsicum-picking robot), Continuum robots and a PhD topic on off-road mobile manipulation. QCR has no program on legged locomotion directly, but has a joint QCR–CSIRO PhD on multi-legged robots on soft terrain (Anthony Vanderkop)",
+      "members": "The team on the program page lists about 10 names (the page gives no total); no exact number found",
+      "members_n": null,
+      "intl": "The site is in English; QCR's student and researcher lists show names of many nationalities (inferred from names, not an official figure)",
+      "alumni": "QCR's Alumni Destinations page (whole centre, not split by program) lists where alumni work, e.g. Amazon Robotics, Waymo, Bosch, Wayve, Oxbotica, Meta, Google X, DeepMind, Apple, CSIRO, Rheinmetall, Boeing (no counts)",
+      "join": "First contact a supervisor matching the topic (you need their supporting email), then submit an EOI through QUT's online form; international applicants can submit an EOI all year round; QCR's PhD topics page lists open topics and can be filtered by program",
+      "levels": ["ms", "phd", "intern"],
+      "recent": ["PhD project: multi-legged robots on deformable terrain (Anthony Vanderkop, QCR + CSIRO RASG)", "Project: Humanoid Robots (listed on the Physical interaction page)", "Project: Off-road Mobile Manipulation (PhD topic)"],
+      "src": [
+        {"title": "Physical interaction program", "url": "https://research.qut.edu.au/qcr/physical-interaction/"},
+        {"title": "Anthony Vanderkop (PhD researcher)", "url": "https://research.qut.edu.au/qcr/?p=4810"},
+        {"title": "Alumni Destinations", "url": "https://research.qut.edu.au/qcr/alumni-destinations/"}
+      ],
+      "unverified": ["Exact number of members of this program", "How many legged/humanoid robots QCR itself has (the Our robots page does not name platforms)"]
+    },
+    {
+      "id": "qcr-visual-learning",
+      "name": "QCR Visual Learning and Understanding program",
+      "pi": "Niko Suenderhauf (Program Lead, Deputy Centre Director)",
+      "dept": "QUT Centre for Robotics, Queensland University of Technology",
+      "url": "https://research.qut.edu.au/qcr/visual-learning-understanding-2/",
+      "fields": ["rl", "perception", "slam", "planning"],
+      "fit": "medium",
+      "focus": "Robots learning to interpret their environment and make decisions: safe and reliable machine learning, semantic mapping/SLAM, Reinforcement Learning for Robot Navigation and Interaction (ARC Discovery), LLM-powered service robots. This is robot learning for perception and navigation, not locomotion",
+      "members": "Not found on the web (centre level: more than 100 full-time researchers, including 15 core academics and more than 60 PhD/Masters students, per the Our People page)",
+      "members_n": null,
+      "intl": "The site is in English and work is done in English",
+      "alumni": "See the centre-level QCR Alumni Destinations (Amazon, Waymo, DeepMind, Google etc.), not split by program",
+      "join": "Same as the whole centre: choose a topic on the PhD topics page → email the supervisor → submit an online EOI (open all year for international applicants) → wait 6–8 weeks for the result",
+      "levels": ["ms", "phd"],
+      "recent": ["Reinforcement Learning for Robot Navigation and Interaction (ARC DP22, 2022-2025)", "Learning Robotic Navigation and Interaction from Object-based Semantic Maps (ARC DP22)", "From Chat to Chores: The Future of LLM-Powered Service Robots"],
+      "src": [
+        {"title": "Visual learning and understanding program", "url": "https://research.qut.edu.au/qcr/visual-learning-understanding-2/"},
+        {"title": "QCR Investigators", "url": "https://research.qut.edu.au/qcr/people/chief-investigators/"}
+      ],
+      "unverified": ["Number of members of this program", "Venue/year details of papers (the program page lists only projects)"]
+    },
+    {
+      "id": "qcr-decision-control",
+      "name": "QCR Decision and Control program",
+      "pi": "Jason Ford (Program Lead)",
+      "dept": "QUT Centre for Robotics, Queensland University of Technology",
+      "url": "https://research.qut.edu.au/qcr/decision-control/",
+      "fields": ["control", "planning", "aerial"],
+      "fit": "medium",
+      "focus": "Robot decision making and control under uncertainty: model-based filtering/estimation/detection, planning, networked systems; most projects are UAV (aerial manipulation, mission planning, navigation under canopy) and LunaRoo (a hopping lunar robot); PhD topics include model predictive control of connected vehicle platoons and coordinated control of multi-robot systems",
+      "members": "No total on the page (the team is led by Prof Jason Ford, with several PhD students and investigators listed)",
+      "members_n": null,
+      "intl": "The site is in English",
+      "alumni": "See the centre-level QCR Alumni Destinations (not split by program)",
+      "join": "Email Prof Ford or a supervisor on the team first, then submit an EOI through QUT's form (both PhD and MPhil)",
+      "levels": ["ms", "phd"],
+      "recent": ["LunaRoo — A hopping Lunar science platform (project)", "PhD topic: Model predictive control of connected vehicle platoons", "PhD topic: Coordinated control of multi-robot systems for dynamic task execution"],
+      "src": [
+        {"title": "Decision and control program", "url": "https://research.qut.edu.au/qcr/decision-control/"},
+        {"title": "PhD and Masters Topics", "url": "https://research.qut.edu.au/qcr/phd-topics/"}
+      ],
+      "unverified": ["Number of members of the program", "Whether QCR's MPC is used on legged robots (not found)"]
+    },
+    {
+      "id": "qcr-perception-localisation",
+      "name": "QCR Perception and Localisation program",
+      "pi": "Michael Milford (Program Lead; Centre Director; ARC Laureate Fellow)",
+      "dept": "QUT Centre for Robotics, Queensland University of Technology",
+      "url": "https://research.qut.edu.au/qcr/perception-localisation/",
+      "fields": ["slam", "perception"],
+      "fit": "low",
+      "focus": "Mapping and localisation for autonomous robots/vehicles: visual place recognition robust to seasons/weather, lifelong localisation, inspiration from animal navigation (neuro-autonomy, AUSMURI), event cameras and neuromorphic sensors",
+      "members": "The team is led by Milford with Felipe Gonzalez as deputy, research fellows (Tobias Fischer, Adam Hines, Alejandro Fontan Villacampa etc.) and several PhD students — the page gives no total",
+      "members_n": null,
+      "intl": "The site is in English; a Visiting Researcher (Fulbright) is on the list",
+      "alumni": "See the centre-level QCR Alumni Destinations",
+      "join": "Contact a supervisor + submit an EOI following QUT's process; open PhD topics can be viewed on the PhD topics page",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["AUSMURI: Neuro-Autonomy — neuroscience-inspired perception and navigation (project)", "PhD topic: Event-based localisation for ultra-fast systems", "PhD topic: Neuromorphic sensors and engineering for place recognition"],
+      "src": [
+        {"title": "Perception and localisation program", "url": "https://research.qut.edu.au/qcr/perception-localisation/"},
+        {"title": "QCR Research Staff", "url": "https://research.qut.edu.au/qcr/people/research-staff/"}
+      ],
+      "unverified": ["Number of members of the program"]
+    },
+    {
+      "id": "qcr-hri",
+      "name": "QCR Human-Robot Interaction program",
+      "pi": "Laurianne Sitbon (Program Lead)",
+      "dept": "QUT Centre for Robotics, Queensland University of Technology",
+      "url": "https://research.qut.edu.au/qcr/human-interaction/",
+      "fields": ["hri"],
+      "fit": "low",
+      "focus": "Human-centred HRI: collaborative robotics for inclusion, HRI in manufacturing (Australian Cobotics Centre, ARM Hub), ethical and labour impacts, social robots; PhD topics include respectful ambient interactions with assistive robotic technology",
+      "members": "No total found on the page",
+      "members_n": null,
+      "intl": "The site is in English",
+      "alumni": "See the centre-level QCR Alumni Destinations",
+      "join": "Contact a supervisor + EOI following QUT's process (not a direct fit for legged work — included as background)",
+      "levels": ["phd"],
+      "recent": ["Social Robots for Inclusion (project)", "Robotic Blended Sonification (project)", "Humanoid Robots (project)"],
+      "src": [
+        {"title": "Human-robot interaction program", "url": "https://research.qut.edu.au/qcr/human-interaction/"}
+      ],
+      "unverified": ["number of members"]
+    }
+  ],
+  "funding": [
+    "QUT Research Training Program (RTP) Stipend: living allowance AUD 38,310/year (full-time) from 1 Jan 2027 (2026 = AUD 37,010) + RTP Fees Offset through QUT's annual scholarship round (international students can apply)",
+    "International students who receive a QUT stipend scholarship (or a scholarship from an organisation with a contract with QUT) automatically receive tuition fee sponsorship (cannot be applied for separately)",
+    "Funding tied to the supervisor's project/grant (supervisor-provided) — ask the professor directly. QCR has a list of 'PhD Scholarship opportunities' that is not guaranteed to be up to date",
+    "The QUT Postgraduate Research Award (QUTPRA) is another central scholarship in the same round (its details page was not read)"
+  ],
+  "funding_src": [
+    {"title": "RTP Stipend Scholarship (QUT)", "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/research-training-program-stipend"},
+    {"title": "Applying for a research scholarship (QUT)", "url": "https://www.qut.edu.au/research/study-with-us/scholarships/applying-for-scholarships"},
+    {"title": "PhDs and Masters (QCR)", "url": "https://research.qut.edu.au/qcr/engagement/study-with-us/"}
+  ],
+  "notes": "QCR is strong in SLAM/perception/robot vision and field robotics, not legged locomotion; the legged-related points are the joint QCR–CSIRO RASG PhD (multi-legged robots) and some alumni who went to CSIRO Data61. You need written support from a supervisor before submitting an EOI; QCR is a member of the InterAct mobility program (Kookmin is not among the members listed on the visits page) and does not help visitors with travel/accommodation costs"
+}

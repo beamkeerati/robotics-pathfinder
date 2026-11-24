@@ -1,0 +1,39 @@
+{
+  "inst": "edinburgh",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "UKRI scholarships per CDT of the School of Informatics per year (per 1 CDT)",
+      "value": "Up to 10 scholarships per year per CDT; UKRI funding for overseas students is 'strictly limited'",
+      "year": "2026",
+      "official": true,
+      "note": "This is the maximum number of awards; no number of applicants",
+      "src": {
+        "title": "Informatics UKRI and School funding (Edinburgh Student Funding)",
+        "url": "https://registryservices.ed.ac.uk/student-funding/postgraduate/uk-eu/science-engineering/informatics/ukridoc"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "CDT Robotics & Autonomous Systems (Edinburgh–Heriot-Watt) funding for non-EU applicants according to an old FAQ document",
+      "value": "Funding that covers overseas tuition: 1 HWU James Watt Scholarship per year, otherwise applicants must find their own funding ('Funding is significantly more competitive')",
+      "year": "2015",
+      "official": true,
+      "note": "The document was created in 2015 and may be out of date, and CDT-RAS is closed to applications, so use it as an overview only",
+      "src": {
+        "title": "CDT-RAS Admission FAQs (Edinburgh Centre for Robotics)",
+        "url": "https://www.edinburgh-robotics.org/sites/default/files/Admission%20FAQs.pdf"
+      }
+    }
+  ],
+  "signals": [
+    "CDT-RAS took the 2019–2023 cohorts and is now closed (edinburgh-robotics.org/node/1); its successor is CDT-D2AIR",
+    "Applications to the RAS CDT are handled by Heriot-Watt (Edinburgh's funding page)"
+  ],
+  "read": "PhD funding for international students in robotics at Edinburgh is very scarce; assessed as depending on external funding or a professor's project funding",
+  "unverified": [
+    "Number of applicants per year to the Informatics PhD / CDT-D2AIR",
+    "Number of Edinburgh Global Research Scholarship recipients per applicant"
+  ]
+}

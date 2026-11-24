@@ -1,0 +1,64 @@
+{
+  "inst": "hmgrobotics",
+  "checked": "2026-11-24",
+  "levels": {
+    "job": {
+      "programmes": "Hyundai Motor Group Robotics LAB (Hyundai Motor/Kia) in Korea, apply through talent.hyundai.com; only the queue page (netFunnel) could be read, so no postings are visible; example positions once listed on an aggregator (expired): Robotics Service System Development, Bi-Manipulator Control",
+      "language": [
+        "No Korean or English language requirement found from official pages (the talent.hyundai.com page could not be read)"
+      ],
+      "academic": [
+        "Hyundai Motor Group Global Tech Talent Recruitment 2026: bachelor's/master's/PhD in STEM or about to graduate, able to start work no later than Aug 2027 (only Boston Dynamics positions were visible on that page)"
+      ],
+      "special": [
+        "No statement about Hyundai Motor Company visa sponsorship found directly on the pages read (search results say the Global Tech Talent round gives visa support for positions in Korea, but this is not confirmed from an official page that could be read)",
+        "Korean postings often carry military service conditions for male applicants, such as at Mobis; not confirmed for Hyundai Motor",
+        "The official page sets no publications; Korean is needed in daily life at Uiwang (an assessment, not an official statement)"
+      ],
+      "docs": [
+        "Not found"
+      ],
+      "deadlines": [],
+      "fees": "",
+      "how": "A possible route: finish a master's at Kookmin in Korea (some RC Lab alumni join the Hyundai Motor Robotics Lab, as the user reports), then apply through talent.hyundai.com when postings appear (studying TOPIK/Korean helps a lot) or through the next Global Tech Talent campaign; follow Hyundai's postings and job fairs",
+      "src": [
+        {
+          "title": "Hyundai Motor Company Careers (talent.hyundai.com; only the queue page could be read)",
+          "url": "https://talent.hyundai.com"
+        },
+        {
+          "title": "Hyundai Motor Group Robotics LAB (robotics.hyundai.com; JavaScript page, only the name could be read)",
+          "url": "https://robotics.hyundai.com/"
+        },
+        {
+          "title": "Hyundai Motor Group Tech Talent Forum 2026 (Hyundai Newsroom)",
+          "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001272"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "No internship programme specific to Robotics LAB found on the pages that could be read",
+      "language": [],
+      "academic": [],
+      "special": [
+        "No information found"
+      ],
+      "docs": [],
+      "deadlines": [],
+      "fees": "",
+      "how": "Check talent.hyundai.com when Hyundai Motor Company opens an intern/연구장학생 round",
+      "src": [
+        {
+          "title": "Hyundai Motor Company Careers (talent.hyundai.com; only the queue page could be read)",
+          "url": "https://talent.hyundai.com"
+        }
+      ]
+    }
+  },
+  "scholarships": [],
+  "unverified": [
+    "talent.hyundai.com and robotics.hyundai.com use JavaScript/a queue, so postings and content cannot be read",
+    "No visa sponsorship statement, language criteria or Robotics LAB internship found from official pages",
+    "The MIT CAPD page for Global Tech Talent Recruitment 2026 returned HTTP 410 and was not read"
+  ]
+}

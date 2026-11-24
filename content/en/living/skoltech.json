@@ -1,0 +1,65 @@
+{
+  "inst": "skoltech",
+  "checked": "2026-11-24",
+  "city": "Moscow",
+  "currency": "RUB",
+  "monthly": {
+    "rent": {
+      "low": 6500,
+      "high": 23000,
+      "note": "Skoltech Students Quarter prices per bed/month from 1 Sep 2025: bunk bed 6,500; 3-4 people 10,000; double room 13,500-15,000; 2-bedroom apartment 19,000; single room 21,000-23,000"
+    },
+    "food": {
+      "low": 8000,
+      "high": null,
+      "note": "HSE (another Moscow university): cooking yourself about 2,000 rubles/week (≈8,000/month, calculated by us); dinner out 400-600; no official maximum given"
+    },
+    "transport": {
+      "low": 720,
+      "high": 1700,
+      "note": "Skoltech: Troika 20 trips 720, 40 trips 1,440, 60 trips 1,700 rubles"
+    },
+    "insurance": {
+      "low": null,
+      "high": null,
+      "note": "No monthly insurance cost for Skoltech found (HSE: minimum insurance ~7,500/year)"
+    },
+    "phone": {
+      "low": 300,
+      "high": 500,
+      "note": "Skoltech: mobile plans 300-500 rubles/month (Beeline/Megafon/MTS)"
+    },
+    "other": {
+      "low": 300,
+      "high": 300,
+      "note": "University housing Wi-Fi 300 rubles/month/1 device"
+    }
+  },
+  "official_total": "HSE (not Skoltech) estimates average essential costs in Moscow at 20,000-25,000 rubles/month, a room in a shared apartment ~25,000; Skoltech does not publish a total figure",
+  "official": false,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "No official page on tax on stipends/salary found; search results say Skoltech pays a master's stipend of 40,000 and a PhD stipend of 75,000 rubles/month (from the admissions page, which was not opened directly)"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "Skoltech Students Quarter dormitories",
+      "url": "https://accommodation.skoltech.ru/accommodation-dorms-quarter"
+    },
+    {
+      "title": "Skoltech - Life in Moscow",
+      "url": "https://global.skoltech.ru/life-in-moscow"
+    },
+    {
+      "title": "HSE - Costs of living (Moscow)",
+      "url": "https://hse.ru/en/ma/sna/costs-living"
+    }
+  ],
+  "unverified": [
+    "No official monthly food cost found (an estimate from HSE is used)",
+    "The total figure comes from HSE, not Skoltech, and gives no year",
+    "No procedure for tax on the stipend found"
+  ]
+}

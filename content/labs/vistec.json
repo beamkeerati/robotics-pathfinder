@@ -1,0 +1,52 @@
+{
+  "inst": "vistec",
+  "directory": {"title": "VISTEC School of IST (หน้าหลัก + กลุ่มวิจัย 5 กลุ่ม รวม Robotics)", "url": "https://vistec.ac.th/information-science-and-technology"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "brain",
+      "name": "Bio-inspired Robotics & Neural Engineering (BRAIN) Lab",
+      "pi": "Poramate Manoonpong (หัวหน้ากลุ่ม bio-inspired robotics); Theerawit Wilaiprasitporn (neural engineering)",
+      "dept": "School of Information Science and Technology (IST), VISTEC",
+      "url": "https://brain.vistec.ac.th",
+      "fields": ["legged", "control", "soft", "field", "other"],
+      "fit": "high",
+      "focus": "ทำหุ่นยนต์ขาที่ได้แรงบันดาลใจจากสัตว์ (stick insect, dung beetle, gecko, millipede, hexapod MORF) โดยเน้น adaptive neural motor control, decentralized control และการเรียนรู้ของหุ่นขาในโลกจริง (เช่น Hebbian plastic neural network แบบ zero-shot sim-to-real บนหุ่น 18-DOF และ 16-DOF) นอกจากนี้มีหุ่นเดินท่อ (inchworm) และงาน quadruped ตามที่เว็บระบุ ส่วนสายที่สองคือ neural engineering / BCI",
+      "members": "PI 2 · postdoc 3 · research engineer 4 · PhD 6 · MS 8 · ผู้ดูแลธุรการ/โครงการ 2 · รวม 25 คน (นับจากหน้า People)",
+      "members_n": 25,
+      "intl": "เว็บเป็นภาษาอังกฤษ; ไม่มีหน้าที่ระบุสัดส่วนนักศึกษาต่างชาติหรือภาษาทำงานโดยตรง",
+      "alumni": "หน้า People ลิสต์ alumni 27 คน (ส่วนใหญ่เป็น research engineer ราว 16 · postdoc ราว 5 · PhD 2 · MS 1 · ฝึกงาน 2) แต่ไม่ระบุว่าไปทำงานหรือเรียนต่อที่ไหน",
+      "join": "เว็บแล็บไม่มีหน้ารับสมัครโดยตรง; ติดต่อผ่านผู้ดูแล ARIA/Bio-inspired Robotics (Ms. Chanadda Pornpattananikom) หรืออีเมลถึง Prof. Manoonpong; สมัครเรียนผ่านระบบรับสมัครกลางของ VISTEC (admission.vistec.ac.th รอบ 2027 เปิด 1 ต.ค. 2026 ถึง 15 ก.พ. 2027 ตามหน้า IST) มีหน้า Education ที่ระบุโปรแกรมฝึกงาน/Co-op ของ VISTEC แต่ไม่มีรายละเอียดรับ intern ของแล็บ",
+      "levels": ["intern", "ms", "phd", "postdoc"],
+      "recent": [
+        "Chuthong, Büscher, Gorb, Manoonpong: decentralized neural control ให้หุ่นขาเดินต่อได้หลังสูญเสียขา (Advanced Intelligent Systems 2025)",
+        "Leung et al.: Hebbian plastic neural networks, zero-shot sim-to-real locomotion บนหุ่น dung beetle 18-DOF และ gecko 16-DOF (arXiv:2503.12406, 2025)",
+        "Homchanthanakul & Manoonpong: proactive body joint adaptation สำหรับหุ่นหลายปล้องบนภูมิประเทศไม่เรียบ (IEEE RA-L 2023)"
+      ],
+      "src": [
+        {"title": "BRAIN VISTEC home", "url": "https://brain.vistec.ac.th"},
+        {"title": "Lab members", "url": "https://brain.vistec.ac.th/people/"},
+        {"title": "Bio-inspired robotics research", "url": "https://brain.vistec.ac.th/research/bio-inspired-robotics/"},
+        {"title": "Education", "url": "https://brain.vistec.ac.th/education/"},
+        {"title": "Contact", "url": "https://brain.vistec.ac.th/contact/"},
+        {"title": "VISTEC IST school page", "url": "https://vistec.ac.th/information-science-and-technology"}
+      ],
+      "unverified": [
+        "ที่ไปต่อของ alumni (หน้า People ไม่ระบุ)",
+        "ช่องทางและเงื่อนไขรับนักศึกษาต่างชาติ/ผู้ฝึกงานของแล็บโดยตรง (ไม่พบหน้า Join)",
+        "รายการ publications ล่าสุดจากหน้า Publications (หน้าไม่แสดงรายชื่อ ใช้หน้า Research แทน)",
+        "การใช้ RL/MPC บน quadruped จริง: เว็บกล่าวถึงหุ่น quadruped แต่ไม่ให้รายละเอียดเมธอด"
+      ]
+    }
+  ],
+  "funding": [
+    "ทุน VISTEC Scholarship (PTT and Sponsors) เป็นทุนเริ่มต้นของนักศึกษา MS: ครอบคลุมค่าเล่าเรียนและค่าวิจัย และเงินเดือน (stipend) 15,000-20,000 บาท/เดือน (หน้าไม่แยกเรทของ MS), ทุนไปประชุมนานาชาติ, ไม่มี bond ผูกพันหลังจบ",
+    "PhD: ทุน VISTEC (PTT and Sponsors) เป็นค่าเริ่มต้น + Srimedhi scholarship (ผลการเรียน/ภาษาอังกฤษโดดเด่น มีแผนวิจัยต่างประเทศชัดเจน) + VISTEC-RGJ PhD scholarship (ต้องผ่านกรรมการทั้ง VISTEC และ RGJ); stipend 15,000-20,000 บาท/เดือน; นักศึกษา PhD ทุกคนอาจไปฝึกวิจัยที่แล็บชั้นนำต่างประเทศได้ถึง 1 ปี; ไม่มี bond",
+    "หน้าทุนไม่ระบุคุณสมบัติผู้สมัครต่างชาติและวงเงินค่าเล่าเรียนที่แน่ชัด (โทร +66 33-014-444 ตามหน้า)"
+  ],
+  "funding_src": [
+    {"title": "VISTEC Scholarship and Support", "url": "https://www.vistec.ac.th/education/scholarship-and-support"},
+    {"title": "VISTEC IST school page (admissions 2027 dates)", "url": "https://vistec.ac.th/information-science-and-technology"}
+  ],
+  "notes": "VISTEC อยู่ที่ Wangchan Valley จ.ระยอง รับสมัครรอบ 2027 ตั้งแต่ 1 ต.ค. 2026 ถึง 15 ก.พ. 2027 (Open House 30 ม.ค. 2027) ตามหน้า IST. IST มีกลุ่มวิจัย 5 กลุ่ม (Scalable Data Systems, Computer Vision, Networking, Robotics, Brain-Computer Interfaces) แล็บที่เกี่ยวกับหุ่นยนต์ขาที่พบมีแล็บเดียวคือ BRAIN Lab (มีศูนย์ ARIA ด้วย ตามที่ผลค้นหาระบุ); แนวงานเป็น bio-inspired neural control มากกว่า RL/MPC แบบหุ่นขาเชิงอุตสาหกรรม. ตัวเลขทุนจากหน้าทางการ ส่วนเว็บอื่นที่อ้างยอดรวมหลายล้านบาทไม่ควรเชื่อ"
+}

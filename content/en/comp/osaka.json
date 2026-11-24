@@ -1,0 +1,91 @@
+{
+ "inst": "osaka",
+ "checked": "2026-11-24",
+ "items": [
+  {
+   "level": "ms",
+   "what": "Graduate School of Engineering Science (基礎工学研究科) master's course (博士前期課程), all fields combined: quota, applicants, enrolled",
+   "value": "Quota 267 · applicants 381 · enrolled 296",
+   "year": "2026",
+   "official": true,
+   "note": "April 2026 entry; all nationalities combined, all departments; international students not separated; number of offers not given",
+   "src": {"title": "The University of Osaka Profile 2026 (p.26)", "url": "https://www.osaka-u.ac.jp/ja/guide/public-relations/profile/files/UOsaka_profile2026_P26.pdf/@@download/file"}
+  },
+  {
+   "level": "ms",
+   "what": "Graduate School of Engineering (工学研究科) master's course (博士前期課程), all fields combined: quota, applicants, enrolled",
+   "value": "Quota 811 · applicants 1,049 · enrolled 823",
+   "year": "2026",
+   "official": true,
+   "note": "April 2026 entry; all nationalities combined; Mechanical Engineering and international students not separated",
+   "src": {"title": "The University of Osaka Profile 2026 (p.26)", "url": "https://www.osaka-u.ac.jp/ja/guide/public-relations/profile/files/UOsaka_profile2026_P26.pdf/@@download/file"}
+  },
+  {
+   "level": "phd",
+   "what": "Graduate School of Engineering Science doctoral course (博士後期課程), all fields combined: quota, applicants, enrolled",
+   "value": "Quota 70 · applicants 67 · enrolled 63",
+   "year": "2026",
+   "official": true,
+   "note": "April 2026 entry (per the Profile table); all nationalities combined; international students not separated",
+   "src": {"title": "The University of Osaka Profile 2026 (p.26)", "url": "https://www.osaka-u.ac.jp/ja/guide/public-relations/profile/files/UOsaka_profile2026_P26.pdf/@@download/file"}
+  },
+  {
+   "level": "phd",
+   "what": "Graduate School of Engineering doctoral course (博士後期課程), all fields combined: quota, applicants, enrolled",
+   "value": "Quota 184 · applicants 116 · enrolled 108",
+   "year": "2026",
+   "official": true,
+   "note": "April 2026 entry; all nationalities combined; applicants fewer than the quota",
+   "src": {"title": "The University of Osaka Profile 2026 (p.26)", "url": "https://www.osaka-u.ac.jp/ja/guide/public-relations/profile/files/UOsaka_profile2026_P26.pdf/@@download/file"}
+  },
+  {
+   "level": "ms",
+   "what": "MEXT Special Training Program for Robotics Engineers (Graduate School of Engineering Science) — number of places",
+   "value": "4 master's · 4 PhD (across three departments)",
+   "year": "2026",
+   "official": true,
+   "note": "Maximum places for the Oct 2026 round; number of applicants not published",
+   "src": {"title": "2026 MEXT Robotics programme guideline (ES)", "url": "https://www.es.osaka-u.ac.jp/en/admission-aid/mext-granted/images/Robotics_2026.pdf"}
+  },
+  {
+   "level": "ms",
+   "what": "Graduate School of Engineering — International Program of Mechanical Engineering (English master's/PhD) — admission quota",
+   "value": "'A few' places (no number given) for both master's and PhD",
+   "year": "2027",
+   "official": true,
+   "note": "Oct 2027 round; Mechanical Engineering ends October intake from 2028",
+   "src": {"title": "GSE Master's Programs Conducted in English (Oct 2027)", "url": "https://www.eng.osaka-u.ac.jp/wp-content/uploads/2026/08/2027-10_eng_guideline2_MC.pdf"}
+  },
+  {
+   "level": "phd",
+   "what": "Osaka University JST doctoral support project (SPRING-type) — number selected per round",
+   "value": "About 250 (planned), all schools combined",
+   "year": "2026",
+   "official": true,
+   "note": "Osaka PhD students of any nationality; number of applicants not published; from fiscal 2027 international students no longer receive the 180,000 yen stipend",
+   "src": {"title": "Osaka University JST doctoral project guideline FY2026 (Japanese)", "url": "https://itgp.osaka-u.ac.jp/jisedai/wp-content/uploads/sites/6/2025/12/2026_youkou_rev.pdf"}
+  },
+  {
+   "level": "postdoc",
+   "what": "JSPS Postdoctoral Fellowships for Research in Japan (Standard) — number of fellowships per round",
+   "value": "120 fellowships per round (rounds 1 and 2 of fiscal 2027, 120 each)",
+   "year": "2027",
+   "official": true,
+   "note": "Worldwide, all institutions in Japan, not only Osaka; number of applicants not published on the page read",
+   "src": {"title": "JSPS Standard Program — application guidelines", "url": "https://www.jsps.go.jp/english/e-ippan/appliguidelines.html"}
+  }
+ ],
+ "signals": [
+  "The Engineering Science 21st Century programme (self-funded) says it accepts only a 'small number' of students and does not guarantee a scholarship (Graduate Admissions page)",
+  "The Graduate School of Engineering requires the supervisor's permission before applying, and AAD takes at least 3 weeks to liaise (ES), so this acts as a screening step before the actual application",
+  "The MEXT Robotics special programme takes at most 4 (master's) + 4 (PhD) per round, and the web page says the MEXT scholarship result is MEXT's decision from among those the university recommends"
+ ],
+ "read": "Assessment: at university level, PhD admission at Osaka (Engineering Science or Engineering) does not look highly competitive by the statistics (67 applicants for 70 places and 116 for 184 in 2026), but the real hurdles are getting a supervisor's approval and finding funding: MEXT places are very few, and the SPRING-type stipend is cut for international students from fiscal 2027. These figures are school-level and all nationalities, not for a legged/RL lab.",
+ "unverified": [
+  "Number of offers (合格者) split by international students / by department (Systems Innovation, Mechanical Engineering): no readable figure found (the Profile statistics table does not split them)",
+  "Number of applicants for MEXT (Embassy and University recommendation) and the success rate",
+  "Number of applicants and awardees for FrontierLab / the Super Short Term Study scholarship",
+  "Number of applicants for the JSPS Standard fellowship and the success rate",
+  "Per-lab statistics (Aoi, Ishikawa etc.): no page found stating email volume or yearly intake"
+ ]
+}

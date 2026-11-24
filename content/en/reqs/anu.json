@@ -1,0 +1,97 @@
+{
+  "inst": "anu",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "Doctor of Philosophy (PhD, 4 years per the School of Engineering page) and Master of Philosophy (MPhil, 2 years) at the School of Engineering and the School of Computing (ANU College of Systems and Society); taught in English; robotics areas: Systems Theory and Robotics, CIICADA Lab, Robotics Group (Computing)",
+      "language": [
+        "You must meet ANU's English requirement before receiving an offer (you can apply without having met it, but must show it when accepting the offer) — IELTS, TOEFL iBT, Cambridge C1 Advanced, PTE Academic are accepted",
+        "Minimum score figures for HDR do not appear on the pages that could be read (the English language requirements page gives no numbers) — see unverified"
+      ],
+      "academic": [
+        "PhD: an Australian bachelor's degree with at least Second Class Honours (some programmes may need high First Class) or equivalent, or another degree with a substantial research/thesis component, or a combination of qualifications, publications and relevant experience",
+        "School of Engineering: most successful applicants are in the top 5–10% of their cohort",
+        "The URS scholarship requires H1 (First Class Honours) or equivalent; a coursework master's/Graduate Diploma equivalent to First Class or high Second Class Honours can also be considered (central scholarship round page)"
+      ],
+      "special": [
+        "You must have the support of an ANU supervisor before you can be admitted (School of Engineering: however good the application, it cannot be accepted without a supervisor)",
+        "Email a supervisor with your current CV and a short research proposal; the supervisor replies if interested, and then you submit the formal application through the ANU portal",
+        "The application needs a research proposal and 3 referee reports (name the referees through the portal); if documents are incomplete ANU gives 30 days before rejecting; it is recommended to apply 2–3 weeks before the scholarship deadline so referees have time",
+        "The official page sets no minimum number of publications (it says 'research publications' count as part of the combination of qualifications)"
+      ],
+      "docs": ["Online application", "CV", "research proposal", "transcript and graduation certificate (in colour, with English translation)", "3 referee reports", "English proof when accepting the offer"],
+      "deadlines": [
+        {"label": "Central scholarship Round 1 (international) — entry in 2027 (by 31 Mar)", "date": "", "note": "Closes 31 August of the year before starting (the page does not print the year); the round for 2027 entry has already closed; domestic closes 26 Oct 2026"},
+        {"label": "Central scholarship Round 2 (international and domestic) — start by 31 Aug of the same year", "date": "", "note": "Closes 15 April (the page does not print the year), a smaller round"}
+      ],
+      "fees": "No international tuition figure found on the pages that could be read; RTP holders receive the RTP Fee Offset (including OSHC reimbursement for international students) and ANU has a Tuition Fee Scholarships page (details not read). The 2027 central scholarship stipend = AUD 40,475/year, tax-free for full-time",
+      "how": "Find a supervisor at ANU Engineering/Computing → email with CV + proposal → once the supervisor accepts, submit the application through the ANU application portal (choose 'Australia: ANU – Other Scholarship' to be considered for all scholarships) → documents and 3 referees → scholarship results are sent by email, and you must reply within 2 weeks",
+      "src": [
+        {"title": "Postgraduate research (ANU School of Engineering)", "url": "https://eng.anu.edu.au/study/postgraduate-research"},
+        {"title": "Postgraduate research — how to apply (ANU Study)", "url": "https://study.anu.edu.au/apply/postgraduate-research"},
+        {"title": "Research Degree Scholarships (ANU Research)", "url": "https://research.anu.edu.au/postgraduate-research-candidates/research-degree-scholarships"},
+        {"title": "English language requirements (ANU Study)", "url": "https://study.anu.edu.au/apply/english-language-requirements"},
+        {"title": "PhD and MPhil FAQs (ANU College of Systems and Society)", "url": "https://systems.anu.edu.au/study/phd-mphil/faqs"}
+      ]
+    },
+    "ms": {
+      "programmes": "Master of Philosophy (MPhil), 2 years, research track at the School of Engineering; coursework master's (e.g. Master of Engineering in mechatronics) — programme page not read",
+      "language": ["You must meet ANU's English requirement (no figures found)"],
+      "academic": ["MPhil: an Australian bachelor's degree or higher with an overall grade of Distinction or above, or equivalent, or relevant qualifications/experience"],
+      "special": ["You need a supporting supervisor, as with the PhD"],
+      "docs": ["Same as the PhD"],
+      "deadlines": [],
+      "fees": "Not found on the web; URS can fund an MPhil for 1.5 years",
+      "how": "Same route as the PhD (supervisor → online application)",
+      "src": [
+        {"title": "Postgraduate research (ANU School of Engineering)", "url": "https://eng.anu.edu.au/study/postgraduate-research"},
+        {"title": "Postgraduate research — how to apply (ANU Study)", "url": "https://study.anu.edu.au/apply/postgraduate-research"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "The Robotics Group (School of Computing) says it is recruiting Postdocs (level A4–B) in robot planning/decision-making",
+      "language": [],
+      "academic": ["No official criteria found on the pages read"],
+      "special": ["The Join Robotics page lists Postdoc/Research Engineer/Assistant positions on the foundations of robot planning"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "Salary at level A4–B per the page (no figure given)",
+      "how": "Contact the group by email (robotics.comp.cecc at anu.edu.au) or Hanna Kurniawati / Rahul Shome",
+      "src": [{"title": "Join Robotics (ANU School of Computing)", "url": "https://comp.anu.edu.au/join/robotics/"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Australian Government Research Training Program (RTP) Stipend Scholarship (ANU)",
+      "levels": ["phd", "ms"],
+      "amount": "AUD 40,475 per year (full-time base RTP stipend rate 2027), paid fortnightly",
+      "covers": "Living allowance for 3.5 years (PhD); international students with an RTP are eligible for OSHC reimbursement under the RTP Fee Offset (the scholarship page gives no further tuition details)",
+      "eligibility": "International or domestic HDR applicants who meet the admission criteria; competitive on academic merit",
+      "special": "No separate application needed (select it in the admission application); current candidates who have studied for less than 1 year use a special form",
+      "deadline": "",
+      "deadline_note": "Round 1 international 31 August (enrolment until 31 Mar of the following year); Round 2 15 April (enrolment until 31 Aug); domestic Round 1 in 2026 closed 26 Oct 2026",
+      "url": "https://study.anu.edu.au/scholarships/find-scholarship/australian-government-research-training-program-rtp-stipend"
+    },
+    {
+      "name": "ANU University Research Scholarship (URS)",
+      "levels": ["phd", "ms"],
+      "amount": "AUD 40,475 per year (full-time base stipend 2027)",
+      "covers": "Living allowance for 3.5 years (PhD) or 1.5 years (MPhil); travel and relocation to Canberra, thesis allowance, dependent child allowance",
+      "eligibility": "Domestic or international applicants with First Class Honours (H1) or equivalent who are not full-time funded Industry PhD candidates; research aligned with ANU's strategic directions",
+      "special": "No separate application needed for new applicants",
+      "deadline": "",
+      "deadline_note": "Same rounds as the RTP: international Round 1 closes 31 August; Round 2 closes 15 April",
+      "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships"
+    }
+  ],
+  "unverified": [
+    "Minimum IELTS/TOEFL scores for ANU PhD/MPhil (the English language requirements page gives no figures; the policy page could not be opened; search results only say the general policy has 6.5/6.0 but that is not for HDR)",
+    "Annual international PhD/MPhil tuition fees, and details of Tuition Fee Scholarships",
+    "Central scholarship closing dates for the 2028–2029 rounds (the page gives no year); international Round 1 for 2026 closed on 31 August (the page does not print the year)",
+    "ANU coursework master's in robotics/mechatronics, admission criteria and tuition (the programsandcourses.anu.edu.au page could not be loaded)",
+    "Summer/vacation research programmes open to international students: search results suggest the ANU Summer Research Scholarship is open to ANU students and external AU/NZ students, and several schools are not running the 2025/26 round — the official page was not read, so no internship level is included",
+    "Student visa requirements (official page not read)",
+    "Legged locomotion research at ANU: no group found on the official web",
+    "ANU's 2026 QS ranking = 32 (ANU news); the current ANU Study page shows rank 29 in the QS World University Rankings 2027"
+  ]
+}

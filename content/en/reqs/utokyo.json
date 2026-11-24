@@ -1,0 +1,316 @@
+{
+  "inst": "utokyo",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Graduate School of Information Science and Technology (IST) — Department of Mechano-Informatics (robotics, mechatronics, soft robotics, etc.); exams and study possible in English (some courses are taught only in Japanese); the English Program on Intelligent Information Processing was abolished from the AY2026 exams",
+      "language": [
+        "Submit a TOEFL Institutional Score Report (taken on or after 2024-09-01 for the Summer AY2027 round, or 2025-03-01 for the Winter round)",
+        "IELTS not accepted; graduates of English-language universities and native speakers must still submit TOEFL",
+        "The graduate school sets no minimum score, but some departments may (no figure found for Mechano-Informatics)",
+        "Japanese is not required for the exams"
+      ],
+      "academic": [
+        "Bachelor's degree or equivalent with 16 years of schooling in total (or expected to complete by 31 March of the entry year)",
+        "Applicants outside the standard criteria may request individual eligibility screening if aged 22 or over (documents must be sent in advance)",
+        "No minimum GPA or GRE found in the general guide"
+      ],
+      "special": [
+        "Selection starts with document screening, then written exams only for those who pass, and oral exams as needed; Mechano-Informatics uses the oral exam in place of a specialised written exam",
+        "Whether to contact a professor before applying depends on the department (FAQ); lab visits are not allowed after submitting the application; the department-specific guide was not read",
+        "The official page sets no publication requirement at master's level",
+        "From AY2027 Mechano-Informatics has no Winter exam for the master's (only Information Physics and Computing and Creative Informatics do)"
+      ],
+      "docs": [
+        "Online application form + photo",
+        "Transcript and degree certificate (or certificate of expected completion); a Japanese or English translation is needed if in another language",
+        "TOEFL Institutional Score Report",
+        "UTokyo Security Export Control Confirmation Form (applicants of foreign nationality)",
+        "Department-specific documents and recommendation letters if the department requires them (number not found)"
+      ],
+      "deadlines": [
+        {"label": "Summer round AY2027 (entry April 2027 / October 2027) application", "date": "2026-06-04", "note": "Application period 29 May-4 June 2026, 14:00 JST; results 2026-09-09"}
+      ],
+      "fees": "Exam fee 30,000 yen (waived for MEXT scholarship holders); admission fee 282,000 yen; tuition 267,900 yen per half-year (535,800 yen/year), estimates for AY2027; waived for MEXT scholarship holders; not salaried",
+      "how": "See the Faculty and Labs page and choose a lab → contact the department as the FAQ advises → apply through the WEB Application system, uploading PDFs and submitting TOEFL → pass document screening → exam → receive the Letter of Acceptance, then apply for the visa (normally about 3 months).",
+      "src": [
+        {"title": "IST — Master's and Doctoral admissions (AY2027)", "url": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml"},
+        {"title": "AY2027 Admission Guide: Master's Program", "url": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_ag_m_e.pdf"},
+        {"title": "IST FAQ for prospective students", "url": "https://www.i.u-tokyo.ac.jp/edu/entra/faq_e.shtml"},
+        {"title": "English Program on Intelligent Information Processing (abolished)", "url": "https://www.i.u-tokyo.ac.jp/edu/entra/epiip_e.shtml"}
+      ]
+    },
+    "phd": {
+      "programmes": "IST Department of Mechano-Informatics, doctoral programme; exams can be taken in English; Summer and Winter rounds every year",
+      "language": [
+        "Submit a TOEFL Institutional Score Report (exemption only under the conditions in the department guide)",
+        "IELTS not accepted; the graduate school sets no minimum score, but some departments may",
+        "Mechano-Informatics assesses English as part of the exam (no figure found)"
+      ],
+      "academic": [
+        "Must hold or be expected to hold a master's degree or equivalent (Japanese or foreign) by 31 March of the entry year (30 September for October entry)",
+        "Or a bachelor's degree + at least 2 years of research, or age 24 or over, through individual eligibility screening (documents must be sent before applying)",
+        "A master's thesis or substitute must be submitted"
+      ],
+      "special": [
+        "Selection considers exams, documents and the master's thesis; Mechano-Informatics uses document screening + English assessment + a specialised oral exam (online exam on 2 Feb 2027 for the Winter round)",
+        "Department-specific documents must be prepared, such as a Research Plan, Preference Card and Expertise Assessment Card",
+        "The official page sets no publication requirement",
+        "No rule found that a professor must agree before applying (the FAQ says it depends on the department)",
+        "UTokyo Security Export Control screening is required before enrolment and may delay permission"
+      ],
+      "docs": [
+        "Online application form + photo; master's transcript; degree certificate / certificate of expected completion",
+        "TOEFL Institutional Score Report",
+        "Security Export Control Confirmation Form",
+        "Department-specific documents (Research Plan etc.); recommendation letters if required (uploaded by the recommender)"
+      ],
+      "deadlines": [
+        {"label": "Winter round AY2027 (entry April/October 2027)", "date": "2026-11-17", "note": "Application period 11-17 Nov 2026, 14:00 JST; recommendation letters by 2026-11-24; exam 2 Feb 2027; results 15 Feb 2027"},
+        {"label": "Summer round AY2027 (previous round)", "date": "2026-06-04", "note": "Applications 29 May-4 June 2026; exams 24 Aug-1 Sep 2026; results 9 Sep 2026"}
+      ],
+      "fees": "Exam fee 30,000 yen (waived for MEXT scholarship holders); admission fee 282,000 yen; tuition 260,400 yen per half-year (520,800 yen/year), AY2027 estimates; waived for MEXT scholarship holders; not an automatically salaried position — see SPRING GX / IST-RA",
+      "how": "Choose a lab from Faculty and Labs and ask the department → apply online in the Summer round (October entry) or the Winter round → document screening/exam → receive the Letter of Acceptance → visa → enrol. Those who want SPRING GX apply together with the application for October entry.",
+      "src": [
+        {"title": "AY2027 Admission Guide: Doctoral Program", "url": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_ag_d_e.pdf"},
+        {"title": "IST — Master's and Doctoral admissions (AY2027)", "url": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml"},
+        {"title": "Mechano-Informatics admissions (Doctoral Winter)", "url": "https://www.i.u-tokyo.ac.jp/edu/course/m-i/admission_e.shtml"},
+        {"title": "IST FAQ for prospective students", "url": "https://www.i.u-tokyo.ac.jp/edu/entra/faq_e.shtml"}
+      ]
+    },
+    "intern": {
+      "programmes": "Graduate International Research Student (non-degree, at IST/UTokyo); the summer programmes UTRIP and Amgen Scholars are open only to undergraduates",
+      "language": [
+        "No language requirement found for the research student level on the pages read",
+        "UTRIP: non-native speakers must submit TOEFL/IELTS or equivalent (exempt if educated in English continuously for 8 years)",
+        "Amgen Scholars: TOEFL iBT 72 or IELTS 5.5, or proof of English-medium study"
+      ],
+      "academic": [
+        "UTRIP: must have completed at least 1 year of a bachelor's programme and still be an undergraduate at a university outside Japan; the page does not mention master's students",
+        "Amgen: undergraduates in the Asia region only (those who already hold a bachelor's are not eligible); biology/biomedical fields",
+        "Research student: bachelor's degree or higher (per the tuition page)"
+      ],
+      "special": [
+        "UTRIP is open to 'natural science or related field' and does not clearly name engineering; applicants need one recommender",
+        "Amgen: two recommendation letters (one from faculty at the current institution) and interest in pursuing a PhD",
+        "For Beam, a master's student during internship years, UTRIP/Amgen do not fit; the options are research student status or contacting a lab directly (no official page found for JSK/ISI taking interns)"
+      ],
+      "docs": [
+        "UTRIP: online application + GPA + language evidence + recommendation form",
+        "Amgen: application + 2 recommendation letters + language scores"
+      ],
+      "deadlines": [
+        {"label": "UTRIP summer 2027 (6 weeks) — currently open", "date": "2026-12-25", "note": "17:00 JST; recommendation form same deadline; undergraduates only"},
+        {"label": "UTokyo Amgen Scholars summer 2027 (3 Jun-5 Aug 2027)", "date": "2027-02-01", "note": "15:00 JST; undergraduates in Asia only"}
+      ],
+      "fees": "Research student: exam fee 9,800 yen, admission fee 84,600 yen, tuition 28,900 yen/month (346,800 yen/year) per the UTokyo fees page; Amgen: stipend 280,000 yen + airfare + accommodation (insurance not included); UTRIP: the application page does not state financial support",
+      "how": "A master's student must apply as a research student or use his home university's exchange agreement; summer programmes (UTRIP/Amgen) are applied for online through the programme websites.",
+      "src": [
+        {"title": "UTRIP — Apply now", "url": "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/index.html"},
+        {"title": "UTokyo Amgen Scholars — Program overview", "url": "https://www.u-tokyo.ac.jp/en/prospective-students/amgen_program.html"},
+        {"title": "UTokyo tuition and fees (incl. research students)", "url": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html"},
+        {"title": "IST FAQ for prospective students", "url": "https://www.i.u-tokyo.ac.jp/edu/entra/faq_e.shtml"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "JSPS Postdoctoral Fellowships for Research in Japan (Standard Program) with UTokyo as the host institution; no official UTokyo/IST page announcing general postdoc positions was found",
+      "language": ["Not found on the web (the JSPS pages do not state a language score)"],
+      "academic": [
+        "Doctorate obtained within 6 years before the fellowship start, or expected before the start",
+        "Citizen of a country with diplomatic relations with Japan; Japanese nationals and permanent residents are not eligible",
+        "12-24 months; the host must belong to a Japanese research institution and be a full-time researcher (a host may submit at most 3 applications)"
+      ],
+      "special": [
+        "A host researcher must be found first; the application is submitted by the host institution to JSPS",
+        "The official page sets no publication requirement (the pages read do not detail selection criteria)"
+      ],
+      "docs": ["JSPS application through the host institution (document details were not read from the official page)"],
+      "deadlines": [
+        {"label": "JSPS Standard FY2027 round 1 (arrival in Japan 1 Apr-30 Sep 2027)", "date": "2026-08-28", "note": "Host institution submits to JSPS by 17:00 JST; results late Dec 2026; institutions often set earlier internal deadlines"},
+        {"label": "JSPS Standard FY2027 round 2 (arrival 1 Sep-30 Nov 2027)", "date": "2027-04-23", "note": "17:00 JST; results early Aug 2027; 120 fellowships per round"}
+      ],
+      "fees": "Maintenance allowance 362,000 yen/month + settling-in allowance 200,000 yen (not paid to those already living in Japan) + round-trip airfare + overseas travel insurance",
+      "how": "Contact a host researcher at UTokyo → prepare the application together → the host institution submits it to JSPS in the relevant round.",
+      "src": [
+        {"title": "JSPS Standard Program — overview", "url": "https://www.jsps.go.jp/english/e-ippan/index.html"},
+        {"title": "JSPS Standard Program — application schedule", "url": "https://www.jsps.go.jp/english/e-ippan/appliguidelines.html"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Japanese Government (MEXT) Scholarship — Embassy Recommendation (Research Students)",
+      "levels": ["ms", "phd"],
+      "amount": "143,000-145,000 yen/month (per the Study in Japan page)",
+      "covers": "Exemption from tuition/admission/exam fees (IST waives them for MEXT scholarship holders) + round-trip airfare; duration follows the programme (master's/PhD) plus up to 6 months of preparatory education",
+      "eligibility": "Under 35; eligible to apply to a master's/PhD programme in Japan; must first pass the initial selection at the Embassy of Japan in Thailand (documents, written exam, interview)",
+      "special": "Only the embassy can recommend, and MEXT makes the final decision; do not contact UTokyo faculty before passing the first round (UTokyo page); IST sets its own deadline of 2026-09-01 (23:59 JST) for AY2027; Thailand's 2027 round (search results say documents had to reach the embassy by 2 June 2026 — the embassy page could not be opened directly because of 403, so unconfirmed)",
+      "deadline": "2026-09-01",
+      "deadline_note": "IST/UTokyo deadline for AY2027 (after the embassy round); the next embassy round for Thailand has not been announced",
+      "url": "https://www.i.u-tokyo.ac.jp/edu/inter_ex/oir/scholarship_e.shtml"
+    },
+    {
+      "name": "Japanese Government (MEXT) Scholarship — University Recommendation (General Selection)",
+      "levels": ["ms", "phd"],
+      "amount": "143,000-145,000 yen/month (MEXT research-student rate)",
+      "covers": "Tuition exemption + airfare (per the Study in Japan page)",
+      "eligibility": "Must be a student from a partner university or within the quota chosen by UTokyo/the school",
+      "special": "IST says it no longer accepts applications from AY2027, and MEXT has indicated the University Recommendation (General) is not expected from AY2026; other graduate schools may offer other categories",
+      "deadline": "",
+      "deadline_note": "No longer offered at IST",
+      "url": "https://www.u-tokyo.ac.jp/en/prospective-students/mext_scholarship.html"
+    },
+    {
+      "name": "MEXT Honors Scholarship for Privately-Financed International Students (JASSO)",
+      "levels": ["ms", "phd"],
+      "amount": "48,000 yen/month (graduate level; per JASSO and IST)",
+      "covers": "Monthly payments for 12 months (Apr-Mar) or 6 months (Oct-Mar)",
+      "eligibility": "Privately-financed international students with Student status; good academic record; JLPT N2 or English CEFR B2; average remittances from home not above 90,000 yen/month",
+      "special": "Applied for through the university and each institution may recommend only a limited number; cannot be combined with conflicting scholarships (e.g. MEXT)",
+      "deadline": "",
+      "deadline_note": "Usually around April, with a second round in October if places remain (per the IST page)",
+      "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html"
+    },
+    {
+      "name": "The University of Tokyo Special Scholarship for International Students (UTokyo Fellowship)",
+      "levels": ["ms", "phd"],
+      "amount": "200,000 yen/month",
+      "covers": "Monthly support for the standard period of study of the programme; the page does not mention a tuition waiver",
+      "eligibility": "Self-funded international students with outstanding academic records; recipients include both master's and PhD students; IST states it is for self-funded students admitted to its doctoral programme",
+      "special": "Applied for through the graduate school of affiliation, not directly with the university; IST sends details only to eligible individuals",
+      "deadline": "",
+      "deadline_note": "No date on the official page (it is in the AY2026 Application Guidelines PDF, which was not opened)",
+      "url": "https://www.u-tokyo.ac.jp/en/prospective-students/fellowship.html"
+    },
+    {
+      "name": "UTokyo Foundation for Supporting International Students",
+      "levels": ["ms", "phd"],
+      "amount": "50,000 yen/month",
+      "covers": "Monthly payments",
+      "eligibility": "International students with good academic results who have financial difficulties",
+      "special": "",
+      "deadline": "",
+      "deadline_note": "Accepted twice a year (dates not stated)",
+      "url": "https://www.i.u-tokyo.ac.jp/edu/inter_ex/oir/scholarship_e.shtml"
+    },
+    {
+      "name": "Private organization scholarships (registration through IST Office of International Relations)",
+      "levels": ["ms", "phd"],
+      "amount": "Not found on the web (depends on each organisation)",
+      "covers": "Not found on the web",
+      "eligibility": "Privately-financed international students who register in the stated window; students cannot choose the scholarship and must register again each time",
+      "special": "",
+      "deadline": "",
+      "deadline_note": "Registration in February and August each year",
+      "url": "https://www.i.u-tokyo.ac.jp/edu/inter_ex/oir/scholarship_e.shtml"
+    },
+    {
+      "name": "SPRING GX (UTokyo, JST) — doctoral project students",
+      "levels": ["phd"],
+      "amount": "International students: 180,000 yen/month (Oct 2026-Mar 2027), then 90,000 yen/month from Apr 2027 (UTokyo's own support programme) + research grant 360,000 yen/year; the living allowance is treated as miscellaneous income and is taxable",
+      "covers": "Living allowance + research grant + overseas travel as reviewed; for the standard period of the doctoral programme",
+      "eligibility": "Those admitted (or applying) to a UTokyo doctoral programme in September/October of the round's year; not eligible if receiving a Japanese or home-country government scholarship (including JICA) or a scholarship equivalent to 2.4 million yen/year; about 35 international students accepted",
+      "special": "Must apply for JSPS DC (unless ineligible); if a JSPS DC is awarded the project's financial support ends but the student must stay in the project and join its activities; the academic advisor's consent is required; can be applied for together with BOOST NAIS; the figures above are for the Oct 2026 round",
+      "deadline": "2026-07-29",
+      "deadline_note": "Oct 2026 entry round (applications 13-29 July 2026, 15:00 JST; announcement 17 Sep 2026); a spring-entry round opens early in the year (no 2027 date found); the round for Oct 2029 has not been announced",
+      "url": "https://www.cis-trans.jp/spring_gx/index-e.html"
+    },
+    {
+      "name": "IST Doctoral Student Special Research Assistant (IST-RA)",
+      "levels": ["phd"],
+      "amount": "Not found on the web (links to guidelines that were not opened)",
+      "covers": "RA appointment year by year, extendable up to the standard study period if annual evaluations are good",
+      "eligibility": "IST doctoral students at UTokyo; the page describes them as 'outstanding doctoral students' (detailed criteria not found)",
+      "special": "",
+      "deadline": "2026-06-19",
+      "deadline_note": "2027 round: the page states applications 5-19 June 2026 (the online system is listed as opening 6 June, which does not match the page's dates)",
+      "url": "https://www.i.u-tokyo.ac.jp/edu/financial-support/ist-ra/index_e.shtml"
+    },
+    {
+      "name": "WINGS programmes (World-leading Innovative Graduate Study Program), UTokyo",
+      "levels": ["phd"],
+      "amount": "Not found on the web (the official page says to contact each programme)",
+      "covers": "Not found on the web",
+      "eligibility": "19 integrated master's-doctoral programmes, such as the International Graduate Program of Innovation for Intelligent World and WINGS-CFS",
+      "special": "Benefits cannot be received twice together with SPRING GX",
+      "deadline": "",
+      "deadline_note": "Each programme sets its own",
+      "url": "https://www.u-tokyo.ac.jp/en/academics/wings.html"
+    },
+    {
+      "name": "JSPS Research Fellowships for Young Scientists (DC1 / DC2)",
+      "levels": ["phd"],
+      "amount": "200,000-230,000 yen/month + Grants-in-Aid for JSPS Fellows up to 4.5 million yen",
+      "covers": "DC1 3 years, DC2 2 years",
+      "eligibility": "No nationality requirement for DC; must be enrolled in a doctoral course in Japan (DC1 first year, DC2 second-third year)",
+      "special": "Applied for through the institution of affiliation (earlier internal deadlines); SPRING GX recipients must apply",
+      "deadline": "2026-06-03",
+      "deadline_note": "FY2027 round (early Apr-3 June 2026, 17:00 JST); the round matching Oct 2029 entry must be checked in the 2029 announcement",
+      "url": "https://www.jsps.go.jp/english/e-pd/index.html"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Standard)",
+      "levels": ["postdoc"],
+      "amount": "362,000 yen/month + settling-in 200,000 yen",
+      "covers": "Round-trip airfare, overseas travel insurance, 12-24 months; research grant through the host (Grant-in-Aid for JSPS Research Fellow)",
+      "eligibility": "Doctorate within 6 years; not a Japanese national/permanent resident; host at UTokyo",
+      "special": "A host researcher is required; former Standard fellows are not eligible again",
+      "deadline": "2027-04-23",
+      "deadline_note": "FY2027 round 2 (round 1 closed 2026-08-28); about 120 fellowships per round",
+      "url": "https://www.jsps.go.jp/english/e-ippan/appliguidelines.html"
+    },
+    {
+      "name": "ADB-JSP (Asian Development Bank — Japan Scholarship Program) at UTokyo GSFS",
+      "levels": ["ms"],
+      "amount": "Not found on the web (the UTokyo page does not state the amount)",
+      "covers": "Not found on the web",
+      "eligibility": "Master's only; must meet ADB-JSP requirements; age 35 or under; at UTokyo only the Graduate School of Frontier Sciences (10 departments/programmes) accepts it, not IST Mechano-Informatics",
+      "special": "Does not apply to IST's robotics programmes; doctoral applicants are directed to MEXT",
+      "deadline": "2026-12-10",
+      "deadline_note": "GSFS round for Oct 2027 entry (except Integrated Biosciences, which applies in November)",
+      "url": "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/adb_jsp/"
+    },
+    {
+      "name": "UTokyo Research Internship Program (UTRIP)",
+      "levels": ["intern"],
+      "amount": "Not found on the web (the application page does not state it; a third-party source claims 270,000 yen/month, which is unconfirmed)",
+      "covers": "6 weeks of full-time research; details are on the Financial Support page (not opened)",
+      "eligibility": "Undergraduates outside Japan who have completed at least 1 year, in natural science or related fields; master's applicants are not mentioned",
+      "special": "Must have health insurance valid in Japan; engineering is not clearly named; Beam will be a master's student in 2027-29, so he likely does not qualify",
+      "deadline": "2026-12-25",
+      "deadline_note": "Summer 2027 programme (current round; the 2026 round closed 2026-01-07)",
+      "url": "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/index.html"
+    },
+    {
+      "name": "UTokyo Amgen Scholars Program",
+      "levels": ["intern"],
+      "amount": "280,000 yen (for meals, personal expenses and local transport)",
+      "covers": "Round-trip airfare, accommodation near the Hongo/Yayoi campus, online Japanese classes; insurance not included",
+      "eligibility": "Undergraduates in Asia who have completed their first year and do not already hold a bachelor's; TOEFL iBT 72 or IELTS 5.5 or English-medium study; interest in a PhD",
+      "special": "Biology/biomedical fields (including bioengineering); two recommendation letters needed; Beam would not qualify as a master's student",
+      "deadline": "2027-02-01",
+      "deadline_note": "15:00 JST; programme 3 Jun-5 Aug 2027; results mid-to-late March 2027",
+      "url": "https://www.u-tokyo.ac.jp/en/prospective-students/amgen_program.html"
+    },
+    {
+      "name": "Royal Thai Government Science and Technology Scholarship (NSTDA / OCSC)",
+      "levels": ["ms", "phd"],
+      "amount": "Not found on the web (the page says only that it follows the cost of living where the scholar studies)",
+      "covers": "Full tuition, living allowance, health insurance, research support and airfare (overseas); PhD 3-4 years, MSc-PhD 4-5 years",
+      "eligibility": "B.Sc. or M.Sc. holders in the announced priority fields (15 clusters); no GPA/language criteria found",
+      "special": "Must return and serve a Thai government agency (period not stated, typically equal to the scholarship length); repayment with interest if breached; usable abroad in general, UTokyo is not named",
+      "deadline": "",
+      "deadline_note": "General-public round: apply Sep-Nov, written exam Dec-Jan, interview Feb-Mar, results Apr-May (indicative, per the page)",
+      "url": "https://stscholar.nstda.or.th/en-scholarships/"
+    }
+  ],
+  "unverified": [
+    "Minimum TOEFL score for Mechano-Informatics (in the department guide / TOEFL guidelines PDF, which were not opened)",
+    "Department-specific document list, number of recommendation letters and exam dates for the Mechano-Informatics master's (the department guide must be checked)",
+    "Terms and funding of IST-RA, the UTokyo Fellowship (deadline), WINGS, ADB-JSP and UTRIP",
+    "The Embassy of Japan in Thailand page (MEXT Research Students) could not be opened (HTTP 403) — the 2 June 2026 application date comes from search results, not from reading the page",
+    "JICA SDGs Global Leader (for Thai government officials) was not checked because the page found could not be opened (404)",
+    "Postdoc/research-assistant positions advertised directly by UTokyo and the route for research staff jobs (not found)",
+    "Bachelor's level for international students (not checked) and the job route"
+  ]
+}

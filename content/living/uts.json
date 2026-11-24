@@ -1,0 +1,75 @@
+{
+ "inst": "uts",
+ "city": "Sydney",
+ "currency": "AUD",
+ "monthly": {
+  "rent": {
+   "low": 1603,
+   "high": 2383,
+   "note": "UTS: ห้องแชร์ใกล้มหาวิทยาลัย 370–550/สัปดาห์ ×13/3 (ช่วงเต็มของหน้า UTS 1,200–3,400/เดือน; USYD 980–3,500/เดือน)"
+  },
+  "food": {
+   "low": 400,
+   "high": 800,
+   "note": "UTS 400–800/เดือน (หน้า USYD เก่าให้ 1,000–2,500)"
+  },
+  "transport": {
+   "low": 130,
+   "high": 800,
+   "note": "UTS/USYD 130–800/เดือน (ปลายบนคือกรณีเดินทางไกลมาก)"
+  },
+  "insurance": {
+   "low": 70,
+   "high": 70,
+   "note": "OSHC นักเรียนเดี่ยว 12 เดือน 838 ดอลลาร์ ÷ 12 = 70 (ราคา Allianz ที่ ANU แสดง ตั้งแต่ 1 ก.ค. 2026; ใช้เป็นตัวแทนประเทศ ราคาจริงแต่ละผู้ให้บริการต่างกัน) นับเฉพาะถ้าทุนไม่จ่ายให้"
+  },
+  "phone": {
+   "low": 30,
+   "high": 100,
+   "note": "30–100/เดือน"
+  },
+  "other": {
+   "low": 500,
+   "high": 1050,
+   "note": "สาธารณูปโภค+อินเทอร์เน็ต 150–400 + ไลฟ์สไตล์/บันเทิง 350–650 ต่อเดือน; ตำรา UTS ≥400 ไม่รวมในนี้"
+  }
+ },
+ "official_total": "UTS รวมตามช่วงของหน้า 2,260–6,150 ดอลลาร์ออสเตรเลีย/เดือน (ผมบวกเอง หน้าไม่ได้ระบุรวม). หน้า USYD (เก่า) รวม 2,560–7,650 (บวกเอง)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "ทุน RTP ที่ UTS: หน้าทางการของ UTS ระบุ living allowance 40,500 ดอลลาร์/ปี และเป็น tax-free; ไม่ใช่ว่าทุกมหาวิทยาลัยใช้ตัวเลขเดียวกัน และไม่ได้โหลดหน้าภาครัฐที่ยืนยันกฎภาษีโดยตรง. ไม่ประมาณภาษีเงินเดือน (salary_deduction_pct = null)"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "UTS: Cost of living in Sydney",
+   "url": "https://www.uts.edu.au/for-students/international/living-in-sydney/cost-of-living"
+  },
+  {
+   "title": "University of Sydney: Living costs (หน้าเก่า มีตัวเลขวีซ่า 24,505)",
+   "url": "https://www.sydney.edu.au/study/fees-and-loans/other-costs/living-costs.html"
+  },
+  {
+   "title": "UTS: Australian Government Research Training Program Stipend (AUD 40,500 tax-free)",
+   "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/australian-government-research-training-program-stipend"
+  },
+  {
+   "title": "ANU: Overseas Student Health Cover - cost (Allianz, from 1 July 2026)",
+   "url": "https://www.anu.edu.au/students/program-administration/fees-payments/overseas-student-health-cover-duration-costs"
+  },
+  {
+   "title": "Home Affairs: Student visa (subclass 500) - 12-month living cost AUD 29,710 (อ่านผ่านสรุปผลค้นหา; โหลดหน้าตรงไม่ได้ HTTP 403)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+  }
+ ],
+ "unverified": [
+  "ค่าธรรมเนียมวีซ่านักเรียนเพิ่มจาก 2,000 เป็น 2,500 ดอลลาร์ ตั้งแต่ 1 ก.ค. 2026 ตามสรุปผลค้นหาจาก Study Australia (หน้าตรงโหลดไม่ได้ 404) จึงไม่ใส่ใน one_off",
+  "AUD 29,710 ของ Home Affairs คือ 'จำนวนเงินขั้นต่ำที่ต้องแสดงเพื่อขอวีซ่า' ไม่ใช่งบใช้จริง และอ่านผ่านสรุปผลค้นหา",
+  "OSHC: ไม่ทราบว่าทุนของมหาวิทยาลัยนี้จ่ายให้หรือไม่",
+  "ค่าเช่าและอื่น ๆ เป็นช่วงประมาณการของมหาวิทยาลัย (ไม่การันตี)",
+  "ใช้ตัวเลข UTS เป็นหลัก เพราะหน้า USYD ที่โหลดได้เป็นหน้าเก่า (อ้างตัวเลขวีซ่า 24,505 ซึ่งล้าสมัยแล้ว) และช่วงของ USYD กว้างมาก"
+ ],
+ "checked": "2026-11-24"
+}

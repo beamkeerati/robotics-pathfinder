@@ -1,0 +1,166 @@
+{
+  "inst": "monash",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Master of Advanced Engineering — Robotics Engineering specialisation (called Master of Advanced Robotics Engineering), coursework, taught in English, Faculty of Engineering, Clayton campus, Australia; a full-fee programme with no stipend (unlike the research track at phd level)",
+      "language": [
+        "Applicants must meet the university's English requirements (the programme page does not put the score on the page)",
+        "The English requirements page that could be read is for graduate research: Engineering IELTS 6.5 overall, no skill below 6.0 — not confirmed whether coursework uses the same figures"
+      ],
+      "academic": [
+        "A 4-year engineering bachelor's (or equivalent) in a field related to the specialisation as approved by the faculty",
+        "An average of at least High Credit (65%)",
+        "Suited to those who want to continue in robotics/automation/AI"
+      ],
+      "special": [
+        "No need to find a supervisor before applying (coursework programme; the page does not state it)",
+        "Official pages do not require publications",
+        "Official pages do not state that any language other than English is required"
+      ],
+      "docs": [
+        "The pages read do not list the coursework documents (see the course page at study.monash)"
+      ],
+      "deadlines": [],
+      "fees": "2027 international students A$59,740 per 48 credit points (one full-time year) (domestic A$51,840); application fee not found",
+      "how": "Check the entry requirements on the course page at study.monash → apply as the steps on the course page say (the coursework application steps were not read) → pay tuition yourself; the related coursework scholarship pages were not read",
+      "src": [
+        { "title": "Master of Advanced Engineering — Robotics Engineering specialisation", "url": "https://www.monash.edu/engineering/master-advanced-engineering/specialisations/robotics-engineering" }
+      ]
+    },
+    "phd": {
+      "programmes": "PhD and Master by Research (research track) in the Faculty of Engineering, such as Mechanical, Aerospace and Mechatronics Engineering and Electrical and Computer Systems Engineering, Clayton campus (taught in English); a track with a stipend, unlike coursework",
+      "language": [
+        "Those whose first language is not English must show evidence: a test result or a degree studied entirely in English for ≥2 years in a country/institution Monash recognises",
+        "Engineering/IT/Science: IELTS Academic 6.5 overall (Reading/Listening/Speaking/Writing no lower than 6.0)",
+        "TOEFL iBT 79 overall (Reading 13, Listening 12, Speaking 18, Writing 21) before 21 Jan 2026; from 21 Jan 2026 the new scale applies: 4.0 overall (R 3.5, L 3.0, S 3.5, W 4.5)",
+        "PTE Academic 58 overall (50 in each skill); C1 Advanced 176 (169 in each skill)",
+        "You must test at a test centre; home-based/online tests are not accepted; results must be no more than 2 years old and must not have expired on the start date",
+        "If the score is not met: Monash English Program (Standard) for Engineering or a conditional offer"
+      ],
+      "academic": [
+        "PhD: a bachelor's of ≥4 years in a related field with a project/thesis and an average equivalent to Honours Second Class Division A (H2A) or higher, or a master's with research of ≥25% of one year, or qualifications + experience that the GRC considers equivalent",
+        "The Engineering HDR scholarships page gives priority to those equivalent to Monash H1 or higher",
+        "Master by Research: equivalent to Honours H2B (65 or above)",
+        "You must show research/project work in your degree (thesis/project) or relevant professional experience",
+        "Applicants or projects may be screened under sanctions law/export control/Critical Technology rules, which may delay the start date (consult the professor)"
+      ],
+      "special": [
+        "You must identify and contact a suitable supervisor before submitting the application (Engineering: 'Before you apply, you need to identify and contact a potential supervisor'); the form requires the name of your preferred supervisor; contact does not guarantee a place",
+        "A research proposal must be submitted (research question, method, relation to work at Monash)",
+        "Publications are not mandatory, but Engineering asks you to attach any journal/conference papers you have, and Monash selects scholarships on 'academic excellence, research outputs and prior research experience'",
+        "The Engineering EASE scholarship requires an EOI interview with 5 professors; some groups of international applicants may not meet the criteria (see scholarships)",
+        "No other language is required"
+      ],
+      "docs": [
+        "Passport, certified copies of transcripts for every qualification, degree certificate, explanation of the grading system",
+        "English language evidence",
+        "Research proposal and an Academic CV of no more than 2 pages (including publications/awards)",
+        "At least 2 referees (give names and contact details)",
+        "Translation of non-English documents by a certified translator (NAATI preferred)"
+      ],
+      "deadlines": [
+        { "label": "Scholarship round R1 (international) for entry Jul–Dec 2027", "date": "2027-02-28", "note": "Opens 1 Sep 2026; for 2027 the closing date was brought forward from 31 Mar to 28 Feb" },
+        { "label": "Scholarship round R3 (international) for entry Jan–Jun of the next year", "date": "", "note": "Opens 4 May, closes 31 Aug according to the Engineering/MGRO page, but the Fees-Offset page says the 2026 R3 round was moved to 31 Jul — use the latest date on the official page when announced" },
+        { "label": "Admission-only (with external funding or an Industry PhD project)", "date": "", "note": "Can apply all year" }
+      ],
+      "fees": "International tuition for the research track requires a Tuition scholarship (RTP Fees-Offset worth A$43,140–63,040 per year in 2027, or MITS); without one you must pay tuition yourself (the research-track international rate is not stated on the pages read); MGS/RTP Stipend holders receive a stipend of A$41,100 per year (2027) + relocation A$2,000 from overseas; application fee not found",
+      "how": "Look for a professor at Find a supervisor / Engineering Projects Directory and email first (EOI interview) → prepare a research proposal + CV + referees → apply through My.App and apply for scholarships in the same round (everyone is automatically considered for central scholarships) → the faculty/professor considers it and may call you for interview; scholarship results are usually announced within 6–10 weeks",
+      "src": [
+        { "title": "Monash Graduate Research — How to apply", "url": "https://www.monash.edu/graduate-research/study/apply" },
+        { "title": "Monash Engineering — How to apply (graduate research)", "url": "https://www.monash.edu/engineering/future-students/graduate-research/how-to-apply" },
+        { "title": "Monash — Academic entry requirements (admission criteria)", "url": "https://www.monash.edu/graduate-research/study/apply/admission-criteria" },
+        { "title": "Monash — English language proficiency requirements for admission", "url": "https://www.monash.edu/graduate-research/study/apply/english-language-proficiency-requirements-for-admission" },
+        { "title": "Monash Engineering — Higher degree by research scholarships", "url": "https://www.monash.edu/engineering/future-students/scholarships/higher-degree-by-research-scholarships" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Monash Graduate Scholarship (MGS)",
+      "levels": ["phd"],
+      "amount": "A$41,100 per year or A$1,574.71 per 2 weeks (2027 rate; 2026 is A$37,145) + relocation A$2,000 from overseas",
+      "covers": "A living-allowance stipend for PhD/Master by Research at Australian campuses; open to international and domestic students; there is tuition funding for international students that can be packaged with the stipend",
+      "eligibility": "Uses Monash's admission and English criteria and passes a competitive selection (measured on academic excellence, research outputs, prior research experience); applicants do not choose scholarships themselves, they are automatically considered for all available scholarships",
+      "special": "Bond conditions not read; you must apply in an open scholarship round; a central scholarship for Australian campuses only (Malaysia/Indonesia are separate)",
+      "deadline": "2027-02-28",
+      "deadline_note": "R1 international round, entry Jul–Dec 2027; R3 late in the year (see the latest date on the central page)",
+      "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-scholarship-mgs?international=true"
+    },
+    {
+      "name": "Research Training Program (RTP) Stipend",
+      "levels": ["phd"],
+      "amount": "A$41,100 per year (2027) + relocation A$2,000 from overseas (the central rates page uses the same figure as MGS)",
+      "covers": "Living costs, at Australian campuses; tuition funding for international students is available to package with the stipend",
+      "eligibility": "Same criteria as MGS; funding from the Australian government, open to international and domestic students through competitive selection",
+      "special": "You must apply together with the programme application in My.App",
+      "deadline": "2027-02-28",
+      "deadline_note": "R1 international round (moved from 31 Mar)",
+      "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship"
+    },
+    {
+      "name": "Research Training Program (RTP) Fees-Offset / Monash International Tuition Scholarship (MITS)",
+      "levels": ["phd"],
+      "amount": "RTP Fees-Offset worth A$43,140–63,040 per year (2027); MITS covers tuition and a single OSHC health insurance policy (according to the rates page; the MITS page itself was not read)",
+      "covers": "Course tuition + a single OSHC policy (international students only) for the duration of the scholarship",
+      "eligibility": "International students get a Fees-Offset only through competitive selection; new applicants must receive an invitation to apply from the faculty before starting to apply",
+      "special": "Selected on academic excellence, research outputs and prior research experience",
+      "deadline": "",
+      "deadline_note": "According to the central scholarship rounds (R1/R3 for international students) — the Fees-Offset page says the 2026 R3 round closes 31 Jul",
+      "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-fees-offset"
+    },
+    {
+      "name": "Ex Animo Scholarship for Engineering (EASE)",
+      "levels": ["phd"],
+      "amount": "A$41,000 per year (2027, indexed annually)",
+      "covers": "A PhD stipend in the Faculty of Engineering, Clayton campus, until the funds run out",
+      "eligibility": "Must meet one of: a B.Eng.(Hons) H1 or a Monash Engineering Clayton coursework master's with WAM ≥80%, or (domestic applicants only) an H1 from a Go8/named university; qualification obtained in 2023 or later; must study full-time on-campus and must not have previously studied or held a research scholarship at Monash",
+      "special": "Evidence of an EOI interview with 5 professors is required; you must also apply for Monash's central scholarships; international applicants who graduated from other universities outside Monash/Go8 appear not to meet the criteria (except as Monash specifies further)",
+      "deadline": "",
+      "deadline_note": "Uses the central scholarship rounds, no specific date on the page",
+      "url": "https://www.monash.edu/engineering/future-students/scholarships/higher-degree-by-research-scholarships/ex-animo-scholarship-for-engineering-ease"
+    },
+    {
+      "name": "Faculty / department / supervisor-funded scholarships (Monash Engineering)",
+      "levels": ["phd"],
+      "amount": "Not stated — depends on the project and professor",
+      "covers": "Tuition funding, stipend and top-up from the department, faculty, a professor's research funds or other strategic sources",
+      "eligibility": "Considered case by case; priority to those with qualifications equivalent to Monash H1 or higher",
+      "special": "Depends on the research project and professor; the faculty can consider high-quality applications all year outside scholarship rounds",
+      "deadline": "",
+      "deadline_note": "All year",
+      "url": "https://www.monash.edu/engineering/future-students/scholarships/higher-degree-by-research-scholarships"
+    },
+    {
+      "name": "Co-funded Monash Graduate Scholarship (CF-MGS)",
+      "levels": ["phd"],
+      "amount": "According to the MGS rate (A$41,100 in 2027)",
+      "covers": "Stipend + tuition funding from the faculty for international students",
+      "eligibility": "According to the MGS criteria",
+      "special": "The official page says 'not currently offered'",
+      "deadline": "",
+      "deadline_note": "Not open",
+      "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/co-funded-monash-graduate-scholarship-cf-mgs"
+    },
+    {
+      "name": "Monash International Merit Scholarship",
+      "levels": ["ug"],
+      "amount": "A$15,000 per year (awards from 2026; previously A$10,000)",
+      "covers": "Paid annually until the minimum credit points of the bachelor's programme are complete",
+      "eligibility": "International students who receive an unconditional offer into a full-time undergraduate programme at Monash Australia; considered automatically; must maintain a Distinction (70%) average",
+      "special": "Does not apply to existing Monash students/transfers from other Australian universities/Pathway programmes",
+      "deadline": "",
+      "deadline_note": "No application needed",
+      "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-merit-5770"
+    }
+  ],
+  "unverified": [
+    "No Monash page found that uses the term 'MITS' and explains it in full: all that could be read is that the rates table says 'Monash International Tuition Scholarship — course tuition fees and single OSHC policy'; MITS's own criteria/application deadline are unknown",
+    "Monash coursework master's level: coursework English scores, documents, application deadlines, application fee and coursework scholarships — the relevant pages were not read, so deadlines are left empty",
+    "Application fee for the research track and detailed bond/health-insurance conditions of MGS/RTP: not found",
+    "Monash scholarships specifically for Thai or ASEAN students: no official page found",
+    "Scholarship holders must read the RTP policy and procedures conditions page, which was not opened",
+    "The 2029 entry round has not been announced; the round dates and rates entered are for the 2027 round",
+    "Monash intern/postdoc/job levels: there are 'Research internships' (for existing HDR students) but they were not read, so the level is not included"
+  ]
+}

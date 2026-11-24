@@ -1,0 +1,65 @@
+{
+ "inst": "ucla",
+ "city": "Los Angeles, CA",
+ "currency": "USD",
+ "monthly": {
+  "rent": {
+   "low": 1518,
+   "high": 2025,
+   "note": "งบ 'All Housing' 2026-27 ที่พัก 18,221/ปี (หน้าไม่ระบุเดือน) low ÷12, high ÷9"
+  },
+  "food": {
+   "low": 879,
+   "high": 1172,
+   "note": "10,546/ปี low ÷12, high ÷9"
+  },
+  "transport": {
+   "low": 318,
+   "high": 424,
+   "note": "3,819/ปี"
+  },
+  "insurance": {
+   "low": 626,
+   "high": 626,
+   "note": "ประกันสุขภาพ 7,515/ปี ÷ 12 = 626 (หน้าบอกว่าสละได้ถ้ามีประกันเอง; ไม่ได้ตรวจว่าทุนจ่ายให้หรือไม่)"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่แยก รวมใน personal"
+  },
+  "other": {
+   "low": 435,
+   "high": 580,
+   "note": "personal 3,219 + หนังสือ/อุปกรณ์ 2,004 ต่อปี"
+  }
+ },
+ "official_total": "UCLA Financial Aid ประเมิน 2026-27 (ชาวแคลิฟอร์เนีย) 60,932 ดอลลาร์/ปี รวมค่าธรรมเนียมมหาวิทยาลัย 15,608 และประกัน 7,515; ค่าครองชีพ+ประกัน (ไม่รวมค่าธรรมเนียม) ≈ 45,324/ปี; ผู้ไม่ใช่ชาวแคลิฟอร์เนียบวกค่าเล่าเรียนเพิ่ม 15,102",
+ "official": true,
+ "tax": {
+  "stipend_taxed": true,
+  "salary_deduction_pct": null,
+  "note": "เงิน stipend ปริญญาเอกในสหรัฐฯ ต้องเสียภาษี. หน้า UCLA Finance ระบุว่านักศึกษา F-1 ระดับปริญญา ส่วนที่เป็นค่าครองชีพ/ที่พัก/เดินทาง ถูกหักภาษีรัฐบาลกลาง 14% (เว้นแต่มีสิทธิ์ตามสนธิสัญญาภาษี) ส่วนค่าเล่าเรียน/ค่าธรรมเนียม/หนังสือที่จำเป็นไม่ถูกเก็บภาษี; ถ้าเป็นเงินตอบแทนการเป็น TA/RA จะเป็นเงินเดือน (W-2) ตามอัตราก้าวหน้า. IRS ระบุอัตราทั่วไป 30% ลดเหลือ 14% ได้ตามเงื่อนไขวีซ่า F. ไม่พบหน้าทางการที่ระบุเงื่อนไขสนธิสัญญาไทย-สหรัฐเรื่องทุน จึงไม่ระบุ; ไม่ให้ตัวเลขหักรวมเป็น % เพราะไม่มีตัวอย่างคำนวณทางการ (salary_deduction_pct = null). หมายเหตุภาษีนี้อ้างหน้า UCLA Finance โดยตรง."
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "UCLA Financial Aid: Graduate cost of attendance 2026-27",
+   "url": "https://financialaid.ucla.edu/Graduate/Cost-of-Attendance"
+  },
+  {
+   "title": "UCLA Finance: Scholarships and fellowships paid to nonresident aliens",
+   "url": "https://finance.ucla.edu/tax-records/tax-services/scholarships-fellowships-nonresident-aliens"
+  },
+  {
+   "title": "IRS: Withholding federal income tax on scholarships, fellowships and grants paid to nonresident aliens",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/withholding-federal-income-tax-on-scholarships-fellowships-and-grants-paid-to-nonresident-aliens"
+  }
+ ],
+ "unverified": [
+  "หน้าไม่ระบุจำนวนเดือนของงบ",
+  "หน้าสนธิสัญญาภาษีไม่ได้กล่าวถึงประเทศไทย",
+  "ไม่ได้ตรวจว่าทุน/ภาควิชาจ่ายประกันให้หรือไม่"
+ ],
+ "checked": "2026-11-24"
+}

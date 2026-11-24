@@ -1,0 +1,277 @@
+{
+  "inst": "keio",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "International Graduate Programs (IGP) — Graduate School of Science and Technology two-year master's, entirely in English; the School of Engineering and Design has the Mechanical Engineering / Electronics and Electrical Engineering / System Design Engineering curricula; the School of Informatics, Management, and Human Sciences has Open Sciences etc.",
+      "language": [
+        "TOEFL iBT or IELTS Academic (taken within 2 years of the deadline); no minimum score found in the guide",
+        "Waived if the degree came from an institution teaching entirely in English, with the university's official certification",
+        "Score code: TOEFL 0773 (no institution code for IELTS)"
+      ],
+      "academic": [
+        "A foreign bachelor's degree (16 years of schooling; 15 years needs an outstanding record in the courses the school deems essential)",
+        "An official GRE General Test score is required (Keio code 3843; the GRE Subject Test is encouraged); no minimum GPA stated"
+      ],
+      "special": [
+        "Contact the prospective advisor and obtain permission before applying: the guide says applicants who do not are less likely to be accepted and may be rejected; a screenshot of the email exchange must be uploaded",
+        "Screening is based only on the submitted documents (Admissions criteria) — no trip to Japan for an exam",
+        "No bond found for regular study (ADB-JSP has a return-home condition, see the scholarships)",
+        "ADB-JSP applicants: at least 2 years of full-time work experience and under 35 (this scholarship only)"
+      ],
+      "docs": [
+        "Application form · financial statement · statement of purpose (prescribed form) · copy of emails with the advisor · 2 recommendation letters (uploaded by the referees) · passport copy · proof of fee payment",
+        "GRE General · TOEFL/IELTS · Transcript Request Form · transcripts/graduation certificate, originals or certified copies mailed directly by the home institution after upload"
+      ],
+      "deadlines": [
+        {
+          "label": "IGP-Master's Period I (April or September 2027 entry)",
+          "date": "2026-10-31",
+          "note": "Online 1 Sep-31 Oct 2026, 17:00 JST; results mid-January 2027; payment late January (April entry) or late May (September entry)"
+        },
+        {
+          "label": "IGP-Master's Period II (September 2027 entry)",
+          "date": "2027-03-31",
+          "note": "1 Feb-31 Mar 2027, 17:00 JST; results mid-June 2027; payment late June"
+        }
+      ],
+      "fees": "Application fee 10,000 yen (non-refundable) · AY2026 fees: April entry 1,232,600 yen for the year (registration 70,000 + tuition 1,160,000 + health mutual aid 2,600); September entry 616,350 yen for the first term (35,000 + 580,000 + 1,350); AY2027 fees not yet set; not salaried",
+      "how": "Contact and get permission from an advisor → prepare documents and GRE/TOEFL → apply in the IGP online system and pay the fee → home institution uploads and mails originals → results in the system → pay tuition (visa documents are issued only after payment)",
+      "src": [
+        {
+          "title": "Keio GST — IGP Application Guide, April and September 2027 enrollment (PDF)",
+          "url": "https://www.keio.ac.jp/files/6661c6208c81598bec436813613b966412cccc29c9da5a06f380ee09a764d8ef"
+        },
+        {
+          "title": "Keio GST — application schedule and fee",
+          "url": "https://www.keio.ac.jp/en/st/admissions-en/application"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "IGP doctoral programme (3 years) in the 4 schools of the Graduate School of Science and Technology (for example School of Engineering and Design: Mechanical Engineering / Electronics and Electrical Engineering / System Design Engineering), Ph.D. in Engineering or Science; English or Japanese",
+      "language": [
+        "The doctoral document list has no TOEFL/IELTS or GRE (unlike the master's); the final doctoral examination tests basic knowledge and English skills"
+      ],
+      "academic": [
+        "A master's/professional degree from an institution outside Japan (or expected before enrollment), an equivalent by individual review, or a Keio GST master's as an international student",
+        "No minimum GPA stated"
+      ],
+      "special": [
+        "Contact the prospective advisor and obtain permission before applying: the guide says applicants who do not are less likely to be accepted and may be rejected; a screenshot of the email exchange must be uploaded",
+        "Screening is based only on the submitted documents (Admissions criteria) — no trip to Japan for an exam",
+        "No bond found for regular study (ADB-JSP has a return-home condition, see the scholarships)",
+        "Successful applicants must submit a research proposal approved by their advisor before enrolling",
+        "Publishing research results is a requirement for submitting the dissertation (criteria differ by school/curriculum); the admission pages do not require publications before applying",
+        "Standard duration 3 years (or 1-2.5 years with outstanding results, if master's plus doctoral total at least 3 years)"
+      ],
+      "docs": [
+        "Application form · financial statement · research plan (prescribed form) · copy of emails with the advisor · 2 recommendation letters · passport copy · proof of fee payment",
+        "Transcript Request Form · bachelor's and master's transcripts · master's graduation certificate with degree title, sent by the home institution (mainland-China graduates also need an Online Verification Report)"
+      ],
+      "deadlines": [
+        {
+          "label": "IGP-Doctoral Period I (April or September 2027 entry)",
+          "date": "2026-10-31",
+          "note": "1 Sep-31 Oct 2026, 17:00 JST; results mid-January 2027"
+        },
+        {
+          "label": "IGP-Doctoral Period II (September 2027 entry)",
+          "date": "2027-03-31",
+          "note": "1 Feb-31 Mar 2027; results mid-June 2027 — the round for September 2029 entry is not announced (it would probably follow the same pattern, but that is not official)"
+        }
+      ],
+      "fees": "Application fee 10,000 yen · AY2026: April entry 812,600 yen per year (registration 70,000 + tuition 740,000 + 2,600); September entry 406,350 yen for the first term (35,000 + 370,000 + 1,350); AY2027 fees not yet set; not salaried (funding is separate)",
+      "how": "Contact and get permission from an advisor → write a research plan → apply in the IGP system and pay → home institution sends documents → results → pay and apply for the visa; a separate D7/D2 page exists for applicants who can sit an oral exam in Japan",
+      "src": [
+        {
+          "title": "Keio GST — IGP Application Guide, April and September 2027 enrollment (PDF)",
+          "url": "https://www.keio.ac.jp/files/6661c6208c81598bec436813613b966412cccc29c9da5a06f380ee09a764d8ef"
+        },
+        {
+          "title": "Keio GST — PhD programme",
+          "url": "https://www.keio.ac.jp/en/st/admissions-en/phd_program"
+        },
+        {
+          "title": "Keio GST — application schedule and fee",
+          "url": "https://www.keio.ac.jp/en/st/admissions-en/application"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Keio \"Design the Future\" Award for International Students",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Full academic fees and expenses + 200,000 yen/month + a one-time relocation grant (incl. travel) of 150,000 yen",
+      "covers": "Up to 2 years (master's), up to 3 years (doctoral/professional), stopping at degree conferral or the end of the standard programme; entry April/September 2027 or April 2028 under this year's guidelines",
+      "eligibility": "International students with a bachelor's degree from outside Japan (15 or more years of schooling), enrolling full-time and recommended by the graduate school; must not receive funds from Keio or other public bodies that support research (including Japanese-government and affiliated funds listed in an appendix that was not read); no nationality restriction",
+      "special": "Science and Technology uses the IGP system and requires advisor nomination; interviews on 12 Dec 2026 (remote allowed); paid only to a Japanese bank account; a small number of recipients; the award is revoked if entrance fails or you do not enroll; you may not stay outside Japan for more than 6 months",
+      "deadline": "2026-10-16",
+      "deadline_note": "AY2027 round at Science and Technology (through IGP; closed); the round for September 2029 entry would be announced in 2028",
+      "url": "https://www.ic.keio.ac.jp/en/life/scholarship/dfaward.html"
+    },
+    {
+      "name": "Keio University Graduate School Scholarship",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "500,000 yen/year, renewable",
+      "covers": "Not found on the web",
+      "eligibility": "Graduate students with excellent character and grades, motivated to research, with financial difficulty (the page does not limit it to international students)",
+      "special": "Available after enrollment; about 60 recipients",
+      "deadline": "",
+      "deadline_note": "Late September to October (scheduled, no date on the page)",
+      "url": "https://www.keio.ac.jp/en/admissions/scholarship/grad/"
+    },
+    {
+      "name": "Yamaoka Kenichi Memorial Scholarship (current graduate students)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "500,000 yen/year, renewable (third-year doctoral students: dissertation guidance fee for one year)",
+      "covers": "Not found on the web",
+      "eligibility": "Privately-financed international students of Asian nationality with excellent character and grades who need financial aid",
+      "special": "About 40 recipients including undergraduates; the page states no rule on combining with other awards",
+      "deadline": "",
+      "deadline_note": "April (no date given)",
+      "url": "https://www.keio.ac.jp/en/admissions/scholarship/grad/"
+    },
+    {
+      "name": "Goldman Sachs Scholars Fund (Keio)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "500,000 yen/year, renewable",
+      "covers": "Not found on the web",
+      "eligibility": "Students with excellent character and grades, strong motivation, and a need for aid as international students",
+      "special": "About 10 recipients including undergraduates",
+      "deadline": "",
+      "deadline_note": "April (no date given)",
+      "url": "https://www.keio.ac.jp/en/admissions/scholarship/grad/"
+    },
+    {
+      "name": "Keio University Degree Completion Scholarship and donor-designated scholarships",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Degree Completion: up to the tuition amount, renewable · donor-designated: varies, renewable for one year",
+      "covers": "Not found on the web",
+      "eligibility": "Degree Completion: sudden household financial change or long-term poverty (about 100 recipients including Japanese and undergraduate students) · donor-designated: criteria not stated",
+      "special": "After enrollment",
+      "deadline": "",
+      "deadline_note": "Degree Completion late May-June and November; donor-designated April-May",
+      "url": "https://www.keio.ac.jp/en/admissions/scholarship/grad/"
+    },
+    {
+      "name": "Asian Development Bank-Japan Scholarship Program (ADB-JSP) at Keio",
+      "levels": [
+        "ms"
+      ],
+      "amount": "A monthly stipend equal to the Japanese Government Scholarship (no figure on the page)",
+      "covers": "One round-trip air ticket + full remission of tuition and entrance fees; up to 2 years",
+      "eligibility": "Master's only, through IGP; nationals of ADB borrowing member countries (the page does not say whether Thailand qualifies); under 35; outstanding bachelor's record; at least 2 years of full-time work after the degree; not living or working outside the home country at the time of application",
+      "special": "Must agree to return home immediately after the master's and contribute to the country's development; at least one recommendation letter must come from a workplace supervisor; not an option for the PhD",
+      "deadline": "2026-10-31",
+      "deadline_note": "Uses the IGP-Master's Period I deadline (the ADB page gives no date of its own)",
+      "url": "https://www.keio.ac.jp/en/st/admissions-en/scholarships/adb/"
+    },
+    {
+      "name": "Japanese Government (MEXT) Scholarship — Embassy Recommendation (Research Students)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "143,000 yen/month (non-degree) · 144,000 yen/month (master's) · 145,000 yen/month (PhD) per the Kyoto Univ. and Kochi Univ. of Technology pages (2027 round); the Study in Japan page gives no figures",
+      "covers": "Exemption from examination, admission and tuition fees + one round-trip airfare (subject to MEXT conditions)",
+      "eligibility": "Apply through the Japanese embassy/consulate in your country of nationality (for Beam: the Embassy of Japan in Thailand): first screening by documents, written exam and interview, then the embassy recommends to MEXT; recruitment about April-May of the year before entry, first screening about May-July (Study in Japan page); academic record must meet the standard, English/Japanese sufficient for research, and able to communicate with a prospective supervisor (Kochi Univ. of Technology page)",
+      "special": "Keio lists MEXT Embassy Recommendation among scholarships available before admission; MEXT recipients cannot hold the Design the Future Award (people receiving Japanese-government funds are excluded)",
+      "deadline": "",
+      "deadline_note": "The 2027-round deadline for Thailand was not found on any page that could be read (the Embassy of Japan in Thailand site returned HTTP 403); a search result says the 2027 written exam in Thailand was held on 27 June 2026 but the source page was not read; the round matching an October 2029 entry would be announced around April 2029",
+      "url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html"
+    },
+    {
+      "name": "Japanese Government (MEXT) Scholarship — University Recommendation (Keio)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Not found on the web",
+      "covers": "Not found on the web",
+      "eligibility": "Not found on the web",
+      "special": "Keio's page says there are no new applications from AY2027; Kyoto Univ. reports the general University Recommendation is discontinued for 2027 entry",
+      "deadline": "",
+      "deadline_note": "No longer open from AY2027 per Keio's page",
+      "url": "https://www.keio.ac.jp/en/st/admissions-en/scholarships"
+    },
+    {
+      "name": "MEXT Honors Scholarship for Privately-Financed International Students (JASSO)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "48,000 yen/month (JASSO says the amount may change each academic year)",
+      "covers": "12 months (April entry) or 6 months (September/October entry)",
+      "eligibility": "Privately-financed international students with good academic and personal records and financial difficulty, enrolling full-time through pre-arrival admission; research/non-degree students do not count as full-time",
+      "special": "The JASSO page does not say whether doctoral students are included (it says only 'graduate school'); Keio's International Center publishes notices for this scholarship but their details were not read",
+      "deadline": "",
+      "deadline_note": "The JASSO page gives no deadline — apply through the university and ask the school for its timeline",
+      "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/yoyaku_tonichimae.html"
+    },
+    {
+      "name": "JSPS Research Fellowships for Young Scientists (DC1 / DC2)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "200,000-230,000 yen/month + Grant-in-Aid for JSPS Fellows of up to 4.5 million yen",
+      "covers": "DC1: 3 years; DC2: 2 years",
+      "eligibility": "Must be enrolled in a doctoral course in Japan (DC1 = year 1, DC2 = years 2-3); the JSPS page states 'no nationality requirement for DC applicants'",
+      "special": "Keio's pages read do not mention DC; DC holders cannot hold the Design the Future Award at the same time (people receiving Japanese public funds are excluded)",
+      "deadline": "2026-06-03",
+      "deadline_note": "FY2027 round (early April to 3 June 2026, 17:00 JST, from the university to JSPS; university-internal deadlines are earlier); the round matching a PhD entry in October 2029 must be checked in the 2029-2030 announcement",
+      "url": "https://www.jsps.go.jp/english/e-pd/"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Standard)",
+      "levels": [
+        "postdoc"
+      ],
+      "amount": "362,000 yen/month + settling-in allowance of 200,000 yen",
+      "covers": "Round-trip airfare, overseas travel insurance; 12-24 months",
+      "eligibility": "PhD obtained within 6 years before the start date (or expected before it); citizen of a country with diplomatic relations with Japan; not a Japanese citizen or permanent resident; previous Standard or Pathway fellows are excluded",
+      "special": "Needs a host researcher at Keio; the Murata Lab says it takes postdocs who hold a JSPS PD or a JSPS Postdoctoral Fellowship for Overseas Researchers",
+      "deadline": "",
+      "deadline_note": "The page read gives no deadline (it is on a separate Application Schedule page) — there is an Open Call route where the Japanese host applies first, and a route through an overseas nominating authority",
+      "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/"
+    },
+    {
+      "name": "Royal Thai Government Science and Technology Scholarship (NSTDA / OCSC)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Not found on the web (the NSTDA page only says a living allowance is covered)",
+      "covers": "Tuition, living allowance, medical insurance and a return airfare for overseas study; PhD 3-4 years, M.Sc.-PhD 4-5 years, M.Sc. 1-2 years",
+      "eligibility": "Bachelor's or master's holders in announced fields (the site is inconsistent on whether the PhD track takes bachelor's or master's holders)",
+      "special": "Must return to work for a designated Thai government agency, university or research institute, usually for at least the length of the scholarship; breach means repayment with interest; the page does not name specific host universities",
+      "deadline": "",
+      "deadline_note": "Indicative public round: apply Sep-Nov, written exam Dec-Jan, interviews Feb-Mar, results Apr-May (the page says these are approximate and confirmed yearly by OCSC)",
+      "url": "https://stscholar.nstda.or.th/en-scholarships/"
+    }
+  ],
+  "unverified": [
+    "Keio's intern, postdoc, bachelor's and job levels: no official route was read, so none was written (the Murata Lab says it takes postdocs holding JSPS fellowships)",
+    "Minimum TOEFL/IELTS and GRE scores for the IGP master's (the guide gives none) and the doctoral language rule",
+    "Whether Thailand is on the list of ADB borrowing countries for ADB-JSP (Keio's page does not say)",
+    "Keio's JST SPRING, the Design the Future Award appendix (awards that cannot be combined) and Keio's JASSO notice were not opened",
+    "The Embassy of Japan in Thailand pages (MEXT) returned HTTP 403 — Thailand's dates and quota are unconfirmed; the Study in Japan page gives no amounts (the figures come from the Kyoto Univ./Kochi Univ. of Technology pages)",
+    "IGP and scholarship dates for September/October 2029 entry (not yet announced)"
+  ]
+}

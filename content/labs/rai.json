@@ -1,0 +1,62 @@
+{
+  "inst": "rai",
+  "directory": {"title": "RAI Institute - Research and Careers pages", "url": "https://rai-inst.com/research/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "learning-control",
+      "name": "Advanced Learning for Control (RL for dynamic behaviour) / Navigation in Challenging Environments",
+      "pi": "Jessica Hodgins (VP, Research); Marco Hutter (Senior Director, Zurich)",
+      "dept": "RAI Institute (Cambridge MA, Zurich)",
+      "url": "https://rai-inst.com/research/",
+      "fields": ["legged", "rl", "control", "humanoid", "perception"],
+      "fit": "high",
+      "focus": "RAI Institute (Robotics and AI Institute) วิจัย 5 ด้าน: Dexterous Manipulation, Advanced Learning for Control (RL สำหรับงาน long-horizon จากพฤติกรรมพลวัต), Data-Driven AI Models for Physical Robot Interaction, Navigation in Challenging Environments (เซนเซอร์สำหรับหุ่นยนต์ล้อ humanoid และ quadruped) และ Ethics of Robots in Society ผลงานล่าสุดที่หน้าเว็บแสดง: Spot ทำ whole-body manipulation นอกแล็บ และไลบรารี open-source Exploy สำหรับ deploy RL policy",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้า Leadership แสดงผู้นำ 8 คน; ไม่มีรายชื่อสมาชิกทีมวิจัย)",
+      "members_n": null,
+      "intl": "สำนักงาน Cambridge MA (Kendall Square) และ Zurich; Visiting Fellows มาจาก CMU, ETH Zurich, Olin College",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ตำแหน่งงานทั้งหมดเป็น on-site สมัครผ่านระบบ Lever ที่หน้า Careers: มี Internship (Zurich, ~6 เดือน, MS/PhD), Master's Thesis (Zurich 2 หัวข้อ), Applied Scientist, Research Engineer ฯลฯ; ไม่พบโปรแกรม residency บนหน้า careers",
+      "levels": ["intern", "job"],
+      "recent": ["Whole-Body Manipulation Outside the Lab (Spot, 2026-10-27)", "Exploy: open-source library for deploying RL policies (2026-10-07)", "IROS 2026 publication round-up"],
+      "src": [
+        {"title": "RAI Institute research", "url": "https://rai-inst.com/research/"},
+        {"title": "RAI Institute home", "url": "https://rai-inst.com/"},
+        {"title": "RAI Institute leadership", "url": "https://rai-inst.com/leadership/"}
+      ],
+      "unverified": ["หน้าเว็บไม่ได้แยกเป็นแล็บย่อย จึงรวมเป็นหัวข้อวิจัย; หัวหน้าทีมย่อย legged RL ไม่ระบุ", "สมาชิก/ศิษย์เก่า"]
+    },
+    {
+      "id": "zurich-locomotion",
+      "name": "Zurich: Learning-Based Navigation and Locomotion (Applied Scientist role)",
+      "pi": "Marco Hutter (Senior Director, Zurich)",
+      "dept": "RAI Institute Zurich",
+      "url": "https://jobs.lever.co/rai/bc686db9-9b82-42aa-ba65-b086f8a423d4",
+      "fields": ["legged", "rl", "control", "perception"],
+      "fit": "high",
+      "focus": "ทีมที่ Zurich พัฒนาความคล่องตัวและความเป็นอิสระของหุ่นยนต์เคลื่อนที่ด้วยวิธีที่ใช้ simulation เช่น reinforcement learning เสริมด้วย model information; ต้องมีประสบการณ์ sim-to-real กับ legged robot หรือยานพาหนะ dynamic และ hardware จริง",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "ประกาศไม่มีข้อความเรื่องวีซ่า/work permit; ที่ตั้ง Zurich สวิตเซอร์แลนด์",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "สมัครผ่าน Lever: Applied Scientist (MS/PhD หรือเทียบเท่า + R&D 2 ปีขึ้นไป); Internship (MS/PhD ที่มหาวิทยาลัยชั้นนำ ราว 6 เดือน full-time ส่ง CV + motivation letter + transcript); Research Engineer - Robotics",
+      "levels": ["intern", "job"],
+      "recent": ["ประกาศ Applied Scientist, Learning-Based Navigation and Locomotion (Zurich)"],
+      "src": [
+        {"title": "Applied Scientist, Learning-Based Navigation and Locomotion", "url": "https://jobs.lever.co/rai/bc686db9-9b82-42aa-ba65-b086f8a423d4"},
+        {"title": "RAI Institute Internship (Zurich)", "url": "https://jobs.lever.co/rai/c121ffe1-e462-4902-a32f-d4f4aec02bc0"},
+        {"title": "Careers", "url": "https://rai-inst.com/careers/"}
+      ],
+      "unverified": ["ผู้นำทีม locomotion โดยเฉพาะ (Marco Hutter เป็น Senior Director, Zurich ตามหน้า Leadership แต่หน้าไม่ได้บอกว่าเป็นหัวหน้าทีมนี้)", "จำนวนสมาชิก"]
+    }
+  ],
+  "funding": [
+    "ตำแหน่ง intern/งานประจำเป็นงานมีเงินเดือน (จำนวนไม่ระบุในประกาศที่อ่านได้); สวัสดิการ: ประกัน 401(k) ลาคลอด 12 สัปดาห์ ฯลฯ ตามหน้า careers",
+    "Visiting Fellows: เป็นโครงการนักวิจัย/อาจารย์รับเชิญ ไม่มีรายละเอียดคุณสมบัติหรือการสมัครบนหน้าเว็บ"
+  ],
+  "funding_src": [
+    {"title": "Careers", "url": "https://rai-inst.com/careers/"},
+    {"title": "Visiting Fellows", "url": "https://rai-inst.com/about/visiting-fellows-overview/"}
+  ],
+  "notes": "RAI Institute (ก่อตั้งโดย Marc Raibert) มีสำนักงานที่ Cambridge MA (Kendall Square) และ Zurich ตามหน้า Careers; งาน legged/locomotion RL ที่เห็นในประกาศอยู่ที่ Zurich ประกาศเปิดเป็น on-site ทั้ง 24 ตำแหน่ง ไม่พบข้อความ visa sponsorship ในประกาศที่อ่านได้ (ที่ Zurich ผู้ที่ไม่ใช่สัญชาติ EU/EFTA ต้องมี work permit — ข้อนี้ไม่ได้อ่านจากหน้าทางการ) ไม่พบโปรแกรม residency บนหน้าทางการ"
+}

@@ -1,0 +1,221 @@
+{
+  "inst": "postech",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "ป.โท / MS-PhD Integrated ที่ Mechanical Engineering (Nano/Microscale, Biomedical, Future Energy/Mobility), Electrical Engineering, Computer Science and Engineering, Graduate School of Artificial Intelligence (Media AI, Data AI, AI Theory), Advanced Nuclear Engineering (มี 'AI and Robotics Application') ฯลฯ; ภาษาอังกฤษเป็นหลัก",
+      "language": [
+        "ต้องพิสูจน์ภาษาอังกฤษ: TOEFL iBT 79 (PBT 550), IELTS 6.0, TOEIC 750, New TEPS 327 (TEPS เก่า 600)",
+        "หรือใช้ Certificate of English as Medium of Instruction (ตราประทับสถาบัน ยืนยันว่าเรียนทุกวิชาเป็นอังกฤษ)",
+        "ยกเว้น: จบจากมหาวิทยาลัยใน Australia, Canada, Ireland, NZ, UK, South Africa, USA",
+        "รับ TOEFL Home Edition และ MyBest; รหัสสถาบัน ETS 0329; รับสอบสถาบันของ POSTECH เอง",
+        "TOPIK: ไม่กำหนด"
+      ],
+      "academic": [
+        "ปริญญาตรีหรือคาดว่าจะได้ก่อนลงทะเบียน (ต้องได้รับปริญญาก่อนเข้าเรียน)",
+        "หน้าทางการไม่ได้กำหนด GPA ขั้นต่ำ GRE หรืออายุ",
+        "ผู้สมัครและบิดามารดาต้องเป็นพลเมืองต่างชาติ (ผู้ถือสองสัญชาติเกาหลีสมัครช่องทางนานาชาติไม่ได้)"
+      ],
+      "special": [
+        "ต้องเขียน Personal Statement and Research Plan (ฟอร์มกำหนด) + CV",
+        "ประกาศรายชื่ออาจารย์ที่รับนักศึกษา (Available Advisors List) ให้ผู้สมัครเลือกที่ปรึกษา — ไม่ได้ระบุว่าบังคับติดต่ออาจารย์ก่อน",
+        "ภาควิชาประเมินเอกสาร อาจสัมภาษณ์ (ออนไลน์/ออฟไลน์) หรือสอบเขียนแล้วแต่ภาควิชา",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์; ส่ง degree thesis เป็น optional",
+        "ผู้ไม่ได้รับเข้า สมัครภาควิชาเดิมซ้ำในปีการศึกษาเดียวกันไม่ได้ (สมัครภาควิชาอื่นได้)"
+      ],
+      "docs": [
+        "ออนไลน์: ใบสมัคร, Personal Statement+Research Plan, CV, หลักฐานสัญชาติผู้สมัครและบิดามารดา (พาสปอร์ตแนะนำ), จดหมายแนะนำ 2 ฉบับ (ผู้เขียนอีเมลตรงที่ grad-admission@postech.ac.kr ตามฟอร์ม), รายการรางวัล (optional)",
+        "ทางไปรษณีย์: transcript ทุกสถาบัน + ใบปริญญา (ต้อง apostille หรือสถานทูตเกาหลีรับรอง, ห้ามถ่ายสี), ผลสอบอังกฤษหรือ certificate medium of instruction",
+        "ผู้ผ่านต้องส่งฉบับจริงตามเงื่อนไข; ผู้จบจีนต้องมี CHSI"
+      ],
+      "deadlines": [
+        { "label": "รอบ 2 ปี 2026-27 (เข้า Spring 2027): สมัคร 6 ก.ค. – 11 ก.ย. 2026 18:00", "date": "2026-09-11", "note": "ผล 19 พ.ย. 2026; รอบ 1 (เข้า Fall 2026/Spring 2027) สมัคร 24 ก.พ. – 3 เม.ย. 2026. รอบ 2027-28 ยังไม่ประกาศ (รูปแบบปกติ: รอบ 1 ก.พ.–เม.ย., รอบ 2 ก.ค.–ก.ย.)" }
+      ],
+      "fees": "ค่าสมัคร USD 80 หรือ 80,000 KRW (ไม่คืน; ยกเว้นให้ผู้สมัครจากมหาวิทยาลัยคู่ความร่วมมือ). ค่าเล่าเรียน 10,608,000 KRW/ปี (ตามไกด์ Fall 2026/Spring 2027) + matriculation 898,000 KRW ครั้งเดียว; ผู้ได้ TA/RA ได้ครอบคลุมค่าเล่าเรียน ค่าครองชีพและหอพัก. ค่าหอพักโสด 2,246,000 KRW/ปี",
+      "how": "ดูรายชื่ออาจารย์ที่รับนักศึกษา → สมัครออนไลน์ที่ adm-g.postech.ac.kr → ผู้แนะนำส่งจดหมายทางอีเมล → ส่งเอกสารจริงทางไปรษณีย์ → ชำระค่าสมัคร → ภาควิชาประเมิน/สัมภาษณ์ → ประกาศผลทางเว็บ",
+      "src": [
+        { "title": "POSTECH Graduate Admissions Guide for International Students — Fall 2026 & Spring 2027 (PDF)", "url": "https://adm-g.postech.ac.kr/ENG/wp-content/uploads/2026/10/20261029111621_AdHis9PHmk.pdf" },
+        { "title": "POSTECH Graduate Admissions — Instructions", "url": "https://adm-g.postech.ac.kr/ENG/admission/gist/" },
+        { "title": "Notice: Available Advisors List (2026-27 2nd round)", "url": "https://adm-g.postech.ac.kr/ENG/board/notice/notice-view?PID=2016" }
+      ]
+    },
+    "phd": {
+      "programmes": "Ph.D. และ MS-Ph.D. Integrated ใน Mechanical Engineering, Electrical Engineering, Computer Science and Engineering, Graduate School of AI, Convergence ฯลฯ",
+      "language": [
+        "เหมือนป.โท: TOEFL iBT 79 / IELTS 6.0 / TOEIC 750 / New TEPS 327 หรือ certificate medium of instruction",
+        "ยกเว้นผู้จบจาก 7 ประเทศ (Australia, Canada, Ireland, NZ, UK, South Africa, USA)",
+        "TOPIK ไม่กำหนด"
+      ],
+      "academic": [
+        "ปริญญาโทหรือคาดว่าจะได้ก่อนลงทะเบียน",
+        "MS-PhD Integrated: ใช้ป.ตรี; เรียนต่อ PhD หลังผ่าน PhD qualifying exam โดยไม่ต้องรับปริญญาโทก่อน",
+        "หน้าทางการไม่ได้กำหนด GPA ขั้นต่ำ"
+      ],
+      "special": [
+        "Personal Statement + Research Plan บังคับ; มีรายชื่ออาจารย์ที่รับนักศึกษาให้เลือก (ไม่ระบุว่าต้องติดต่อก่อน)",
+        "TA/RA ส่วนใหญ่ 'บังคับ' สำหรับนักศึกษา (แต่ต่างกันตามภาควิชา)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์"
+      ],
+      "docs": [
+        "เหมือนป.โท รวม transcript+ใบปริญญาทุกระดับ และ degree thesis (optional)"
+      ],
+      "deadlines": [
+        { "label": "รอบ 2 ปี 2026-27: ปิด 11 ก.ย. 2026", "date": "2026-09-11", "note": "รอบ 2029 ยังไม่ประกาศ" }
+      ],
+      "fees": "TA/RA รายเดือนปี 2026: PhD รวม 2,200,000 KRW/เดือน (ส่วนค่าเล่าเรียน 884,000 + ค่าครองชีพ 1,316,000); อาจารย์ให้เพิ่มได้. ค่าสมัคร USD 80; ค่าเล่าเรียน 10,608,000 KRW/ปี; ค่า matriculation 898,000 KRW. รับ Settlement Allowance (รวมช่วยค่าตั๋ว) ถ้าไม่ได้อยู่เกาหลี 6 เดือนก่อนรับเข้า",
+      "how": "เหมือนป.โท; ทุนและเงินเดือนผ่านอาจารย์ที่ปรึกษา (TA/RA)",
+      "src": [
+        { "title": "POSTECH Graduate Admissions Guide Fall 2026 & Spring 2027 (PDF)", "url": "https://adm-g.postech.ac.kr/ENG/wp-content/uploads/2026/10/20261029111621_AdHis9PHmk.pdf" },
+        { "title": "POSTECH Graduate Financial Support Policy", "url": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/" }
+      ]
+    },
+    "intern": {
+      "programmes": "POSTECH Summer Program (PSP): โปรแกรมวิจัย STEM เข้มข้น 6 สัปดาห์ (1 เครดิต) ในแล็บอาจารย์ POSTECH; Exchange Track (ผู้ได้รับ nominate จากสถาบันคู่) และ Concurrent Track (สถาบันที่ไม่ใช่คู่ หรือไม่ได้รับ nominate)",
+      "language": [
+        "ไม่กำหนดคะแนน; ต้องมี transcript ภาษาอังกฤษ"
+      ],
+      "academic": [
+        "นักศึกษาป.ตรีและป.โทที่ยังเรียนอยู่ (หน้าทางการไม่ระบุ GPA/ชั้นปี)",
+        "Concurrent Track: ต้องยังลงทะเบียนอยู่ที่สถาบันต้นสังกัด"
+      ],
+      "special": [
+        "อาจารย์แต่ละคนพิจารณาใบสมัครและอาจสัมภาษณ์; IR Office ตรวจคุณสมบัติ 2–3 สัปดาห์",
+        "Beam เรียนป.โทอยู่ที่ Kookmin — เข้า Concurrent Track ได้ถ้า Kookmin ไม่ใช่สถาบันคู่ (ต้องเช็กรายชื่อ partner)"
+      ],
+      "docs": [
+        "ใบรับรองสถานะนักศึกษา (ออกภายใน 6 เดือน), transcript อังกฤษ, จดหมายแนะนำสูงสุด 3 ฉบับ (อาจารย์/นักวิจัย), พาสปอร์ตอายุเหลือ ≥6 เดือนหลังโปรแกรม, CV, cover letter"
+      ],
+      "deadlines": [
+        { "label": "PSP 2026 (ผ่านไปแล้ว): รับสมัครช่วง ธ.ค. – ก.พ.", "date": "", "note": "โปรแกรม 6 ก.ค. – 14 ส.ค. 2026; ผลประกาศเดือน เม.ย.; รอบ 2027 ยังไม่ประกาศ (ค่าโปรแกรม 2027 TBD)" }
+      ],
+      "fees": "Exchange Track: ยกเว้นค่าสมัครและค่าเล่าเรียน/โปรแกรม. Concurrent Track: ค่าสมัคร 100,000 (หน้าเว็บไม่ระบุสกุล น่าจะ KRW) + ค่าโปรแกรม 1,500,000 รวม 1,600,000; ทุกคนที่ได้รับคัดเลือกได้ตั๋วเครื่องบินไป-กลับ และ 'financial support' จาก POSTECH (ไม่ระบุจำนวน)",
+      "how": "ส่งใบสมัครและเอกสารผ่าน IR Portal (Concurrent จ่ายค่าสมัครตอนนี้) → IR Office ตรวจ (2–3 สัปดาห์) → อาจารย์พิจารณา/สัมภาษณ์ → รับผลทางอีเมล",
+      "src": [
+        { "title": "POSTECH Summer Program", "url": "https://ir.postech.ac.kr/ir/in/summer-program.do" }
+      ]
+    },
+    "ug": {
+      "programmes": "ป.ตรีนานาชาติ (เปิดรอบแรกเข้า Fall 2026 ที่ Mueunjae School of Undergraduate Studies — 3 ภาคเรียนแรกยังไม่เลือกสาขา)",
+      "language": [
+        "ไม่ได้อ่านเกณฑ์สมัครของรอบ 2027 Spring; นักศึกษาใหม่ต้องสอบ TPO หรือส่ง TOEFL iBT/IELTS (หลังรับเข้า) เพื่อจัดระดับวิชาอังกฤษ"
+      ],
+      "academic": [
+        "ผู้สมัครและบิดามารดาต้องเป็นพลเมืองต่างชาติ (ตามข่าว/คำอธิบายรอบแรก)"
+      ],
+      "special": [
+        "ผู้ที่ถูกรับเข้าเรียนช่องทางนานาชาติได้ทุนค่าเล่าเรียนเต็มทันที ไม่ต้องสมัครแยก"
+      ],
+      "docs": [
+        "ไม่ได้เปิดไกด์ 'Undergraduate Admissions Guideline_2027 Spring' (หน้าโหลดได้เฉพาะหัวข้อ)"
+      ],
+      "deadlines": [],
+      "fees": "ได้ทุนยกเว้นค่าเล่าเรียนทั้งหมดตั้งแต่ภาคแรก; ต่อเนื่อง 8 ภาคเรียนถ้าผ่านเกณฑ์ (≥12 หน่วยกิตเทอมก่อน และ GPA 3.3 หรืออยู่ที่เปอร์เซ็นไทล์ 87 ของสเกล 3.0/4.3 ตามหน้าทุน) + settlement grant, living allowance, work-study, ทุนภาษาเกาหลี (ไม่มีจำนวนเงิน); Pathfinder Voucher 11,000,000 KRW สำหรับผู้เข้า 2026 ขึ้นไป",
+      "how": "ดู adm-iu.postech.ac.kr (Admissions Guideline และ Admission Calendar) — ติดต่อ postech-iuadmission@postech.ac.kr / +82-54-279-3629",
+      "src": [
+        { "title": "POSTECH Scholarship Information (Undergraduate/Graduate)", "url": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do" },
+        { "title": "POSTECH International Undergraduate Welcome Guide (Fall 2026)", "url": "https://adm-iu.postech.ac.kr/user/comm/menu/ba6492f421eff5cdad5694ac88469538/content/index.do" },
+        { "title": "POSTECH International Admissions Guidelines (2027 Spring)", "url": "https://adm-iu.postech.ac.kr/user/admission/guide/international.do" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "POSTECH Teaching/Research Assistantship (TA/RA)",
+      "levels": ["ms", "phd"],
+      "amount": "2026 ต่อเดือน: ป.โท 1,850,000 KRW (ค่าเล่าเรียน 884,000 + ค่าครองชีพ 966,000); PhD 2,200,000 KRW (884,000 + 1,316,000); อาจารย์ให้เพิ่มได้",
+      "covers": "ค่าครองชีพ ค่าเล่าเรียน และค่าหอ (ตามไกด์) จ่ายทุกวันที่ 25; ทุนในและนอกมหาวิทยาลัยรวมกันได้ ไม่มีเพดาน",
+      "eligibility": "นักศึกษาที่อาจารย์เลือกเป็น TA/RA (ส่วนใหญ่บังคับ ต่างกันตามภาควิชา)",
+      "special": "ปีแรกได้ขั้นต่ำฐาน; จากเทอมสองขึ้นกับผลงาน; อัตราต่างกันตามแล็บ",
+      "deadline": "",
+      "deadline_note": "ไม่มีการสมัครแยก; รับเมื่อรับเข้า/มีอาจารย์ที่ปรึกษา",
+      "url": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/"
+    },
+    {
+      "name": "POSTECH Settlement Allowance for New International Students",
+      "levels": ["ms", "phd"],
+      "amount": "ไม่ระบุจำนวน",
+      "covers": "ค่าตั้งหลักแหล่ง + ช่วยค่าตั๋วเครื่องบิน",
+      "eligibility": "นักศึกษานานาชาติที่ไม่ได้อาศัยในเกาหลี 6 เดือนก่อนรับเข้า (ตรวจจากบันทึกเข้าออก)",
+      "special": "Beam อยู่ในเกาหลีอยู่แล้ว (Kookmin) จึงมักไม่เข้าเกณฑ์ 6 เดือน",
+      "deadline": "",
+      "deadline_note": "พิจารณาตอนรับเข้า",
+      "url": "https://adm-g.postech.ac.kr/ENG/wp-content/uploads/2026/10/20261029111621_AdHis9PHmk.pdf"
+    },
+    {
+      "name": "Global Korea Scholarship (GKS) — University Track / Embassy Track ที่ POSTECH",
+      "levels": ["ms", "phd"],
+      "amount": "ค่าเล่าเรียน 5,000,000 KRW/ปี + เบี้ยเลี้ยงรายเดือน (ไม่ระบุจำนวนในหน้า POSTECH)",
+      "covers": "2 ปี (ป.โท) / 3 ปี (PhD) + ตั๋วเครื่องบิน + ภาษาเกาหลี 1 ปี (ตามหน้า support-policy)",
+      "eligibility": "นักศึกษาต่างชาติที่สมัครผ่าน POSTECH (University Track) หรือสถานทูต (Embassy Track)",
+      "special": "Beam เป็น GKS อยู่แล้ว — หน้าทางการไม่ระบุกฎสำหรับผู้เคยรับ GKS",
+      "deadline": "",
+      "deadline_note": "เปิดรับ ก.พ.–มี.ค. ทุกปี (2026 University Track: 10 ก.พ. – 25 มี.ค. 2026 ตามประกาศ)",
+      "url": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/"
+    },
+    {
+      "name": "K-Global Korea Scholarship (K-GKS) — Gyeongbuk",
+      "levels": ["ms", "phd"],
+      "amount": "ค่าเล่าเรียน 5,000,000 KRW/ปี + เบี้ยเลี้ยง (ไม่ระบุ); ช่วยค่าตั๋ว/ภาษา/รางวัลผลการเรียน",
+      "covers": "2 ปี (ป.โท) / 3 ปี (PhD)",
+      "eligibility": "ป.โท/เอกสายวิทย์-วิศวะ ในจังหวัดคย็องบุก",
+      "special": "ต้องพำนักในคย็องบุก 3 ปีหลังจบ (ภาระผูกพัน)",
+      "deadline": "",
+      "deadline_note": "2026: 25 ก.พ. – 25 มี.ค. 2026",
+      "url": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/"
+    },
+    {
+      "name": "POSCO Global Scholarship (POSCO TJ Park Foundation)",
+      "levels": ["ms", "phd"],
+      "amount": "ค่าเล่าเรียนเต็ม + เบี้ยเลี้ยงรายเดือน (ไม่ระบุจำนวน) + 1,000,000 KRW ค่าตั้งหลักแหล่ง + ประกันสุขภาพ",
+      "covers": "สูงสุด 4 ภาคเรียน (ป.โท) หรือ 6 ภาคเรียน (PhD)",
+      "eligibility": "ผู้สมัครจากประเทศที่มูลนิธิกำหนด (รายชื่อเปลี่ยนได้ — ไม่ได้ตรวจว่ามีไทยหรือไม่)",
+      "special": "สมัครหลังได้รับเข้าเรียนแล้ว โดยส่งอีเมลถึง student-affairs@postech.ac.kr",
+      "deadline": "",
+      "deadline_note": "หลังยืนยันการรับเข้า",
+      "url": "https://adm-g.postech.ac.kr/ENG/wp-content/uploads/2026/10/20261029111621_AdHis9PHmk.pdf"
+    },
+    {
+      "name": "Ruth Satter Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "5,000,000 KRW/ปี (2,500,000 KRW/ภาคเรียน); 3 ทุน/ปี",
+      "covers": "สูงสุด 1 ปี (ป.โท) / 2 ปี (PhD, Integrated)",
+      "eligibility": "นักศึกษาหญิงเอเชียนานาชาติที่เพิ่งได้รับเข้าเรียน",
+      "special": "Beam ไม่เข้าเกณฑ์ (ผู้หญิงเท่านั้น) — ใส่ไว้เพื่อครบถ้วน",
+      "deadline": "",
+      "deadline_note": "ประกาศแยก (ประกาศปี 2024)",
+      "url": "https://adm-g.postech.ac.kr/ENG/wp-content/uploads/2026/10/20261029111621_AdHis9PHmk.pdf"
+    },
+    {
+      "name": "POSTECH Summer Program — flight and financial support",
+      "levels": ["intern"],
+      "amount": "ไม่ระบุจำนวน ('financial support' + ตั๋วไป-กลับ)",
+      "covers": "ตั๋วเครื่องบินไป-กลับให้ผู้ที่ได้รับคัดเลือกทุกคน; Exchange Track ยกเว้นค่าสมัครและค่าโปรแกรม",
+      "eligibility": "นักศึกษาป.ตรี/ป.โทที่ยังเรียนอยู่",
+      "special": "Concurrent Track ต้องจ่ายค่าสมัครและค่าโปรแกรม (รวม 1,600,000 ตามหน้าเว็บ)",
+      "deadline": "",
+      "deadline_note": "รับสมัคร ธ.ค. – ก.พ.",
+      "url": "https://ir.postech.ac.kr/ir/in/summer-program.do"
+    },
+    {
+      "name": "POSTECH Undergraduate Scholarship (นานาชาติ)",
+      "levels": ["ug"],
+      "amount": "ยกเว้นค่าเล่าเรียนเต็ม; Pathfinder Voucher 11,000,000 KRW (ผู้เข้า 2026 ขึ้นไป); settlement grant, living allowance ฯลฯ ไม่ระบุจำนวน",
+      "covers": "ต่อเนื่องสูงสุด 8 ภาคเรียนถ้าผ่านเกณฑ์",
+      "eligibility": "ผู้ถูกรับเข้าช่องทางนานาชาติ (ไม่ใช่ผู้ถือสัญชาติต่างชาติที่เข้าช่องทางในประเทศ)",
+      "special": "ต้องมี ≥12 หน่วยกิตเทอมก่อน และ GPA 3.3 หรืออยู่ที่เปอร์เซ็นไทล์ 87",
+      "deadline": "",
+      "deadline_note": "ไม่ได้อ่านปฏิทินรับสมัครปี 2027",
+      "url": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do"
+    }
+  ],
+  "unverified": [
+    "รอบรับสมัครบัณฑิต POSTECH ปี 2027-28 และปีที่ใกล้เคียง: ยังไม่ประกาศ (ล่าสุด รอบ 2 ปี 2026-27 ปิด 11 ก.ย. 2026; รอบ 1 ปิด 3 เม.ย. 2026)",
+    "ประกาศ 4 ก.ย. 2026 ปรับขั้นตอนสำหรับผู้สมัครจากบางประเทศ (ไม่รวมไทย) — ผลต่อ Beam ไม่มี",
+    "ข้อกำหนดผลงานตีพิมพ์/ติดต่ออาจารย์ล่วงหน้า: หน้าทางการไม่กำหนด; มีเพียงรายชื่อ advisors list (ไฟล์ Excel ที่เปิดไม่ได้)",
+    "ค่าเล่าเรียนจริงที่ผู้รับทุนจ่าย/ได้รับ: ไกด์ระบุ TA/RA ครอบคลุม แต่ไม่ได้ระบุว่าเต็มจำนวนหรือไม่",
+    "ไม่ทราบว่า Kookmin University เป็นสถาบันคู่ (partner) ของ POSTECH หรือไม่ — มีผลต่อการยกเว้นค่าสมัครและ Exchange Track",
+    "ป.ตรี POSTECH: ไม่ได้เปิดไกด์ 2027 Spring (วันที่ คะแนนภาษา เอกสาร ค่าสมัคร); ปฏิทินรับสมัครโหลดมาเป็นปี 2024 ว่างเปล่า; สิทธิ์ทุนอ่านจากหน้า scholarship_information",
+    "POSCO Global Scholarship: ไม่ทราบว่าสัญชาติไทยอยู่ในรายชื่อหรือไม่ (ไกด์ไม่ลิสต์รายชื่อประเทศ)",
+    "Postdoc และงาน research engineer/staff ที่ POSTECH: ไม่พบหน้าทางการ (เว็บกลุ่ม InnoCORE ของ GIST ระบุ POSTECH เป็นสถานที่ทำงานได้ แต่ POSTECH ไม่ใช่ 1 ใน 4 สถาบันหลักของโครงการ)"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+ "inst": "caltech",
+ "city": "Pasadena, CA",
+ "currency": "USD",
+ "monthly": {
+  "rent": {
+   "low": 910,
+   "high": 1765,
+   "note": "2025-26: on-campus 4-bed room (per bed) 10,920/year = 910/month up to on-campus 1-bedroom 21,180/year = 1,765/month, utilities included"
+  },
+  "food": {
+   "low": 742,
+   "high": 742,
+   "note": "8,904/year ÷ 12 = 742"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "The Caltech page states that travel costs are not included in the budget"
+  },
+  "insurance": {
+   "low": 80,
+   "high": 80,
+   "note": "Health/dental/vision 965/year ÷ 12 = 80 (Institute subsidises 90%)"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "Not listed separately; included in personal"
+  },
+  "other": {
+   "low": 916,
+   "high": 916,
+   "note": "personal 9,585/year ÷12 = 799 + books 1,400/year ÷12 = 117"
+  }
+ },
+ "official_total": "Caltech Graduate Office estimate for 2025-26: $31,774–42,034/year (≈2,648–3,503/month ÷12) depending on housing type, excluding travel; PhD stipend 50,000/year from 1 Sep 2026",
+ "official": true,
+ "tax": {
+  "stipend_taxed": true,
+  "salary_deduction_pct": null,
+  "note": "PhD stipends in the US are taxable. The UCLA Finance page says that for degree-seeking F-1 students, the portion for living costs/housing/travel is subject to 14% federal withholding (unless a tax-treaty exemption applies), while tuition/fees/required books are not taxed; if it is pay for being a TA/RA, it is wages (W-2) at progressive rates. The IRS gives a general rate of 30%, reducible to 14% under F-visa conditions. No official page was found on the Thailand-US tax treaty terms for scholarships, so none is stated; no overall deduction % is given because there is no official worked example (salary_deduction_pct = null). The Caltech budget page states directly that stipends are taxable income (Stipends are taxable)."
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "Caltech Graduate Office: Estimated Budget",
+   "url": "https://gradoffice.caltech.edu/financialsupport/budget"
+  },
+  {
+   "title": "UCLA Finance: Scholarships and fellowships paid to nonresident aliens",
+   "url": "https://finance.ucla.edu/tax-records/tax-services/scholarships-fellowships-nonresident-aliens"
+  },
+  {
+   "title": "IRS: Withholding federal income tax on scholarships, fellowships and grants paid to nonresident aliens",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/withholding-federal-income-tax-on-scholarships-fellowships-and-grants-paid-to-nonresident-aliens"
+  }
+ ],
+ "unverified": [
+  "The budget figures are for 2025-26 (no 2026-27 page found)",
+  "The page does not state the number of months, so divided by 12",
+  "No travel costs on the page",
+  "No Caltech tax page on withholding/treaties found"
+ ],
+ "checked": "2026-11-24"
+}

@@ -1,0 +1,65 @@
+{
+ "inst": "eth",
+ "checked": "2026-11-24",
+ "items": [
+  {
+   "level": "ms",
+   "what": "ทุน ETH Excellence Scholarship & Opportunity Programme (ESOP) สำหรับปริญญาโท: จำนวนผู้ได้รับ",
+   "value": "รับทุน 57 คนในปี 2026 (เป้าหมายโครงการ อย่างน้อย 50-60 ทุนต่อปี) · ไม่เผยแพร่จำนวนผู้สมัคร",
+   "year": "2026",
+   "official": true,
+   "note": "ไม่พบจำนวนผู้สมัคร จึงคำนวณอัตราไม่ได้; ทุนมาจากเงินบริจาคทั้งหมด",
+   "src": {
+    "title": "ETH Zurich Foundation: ESOP",
+    "url": "https://ethz-foundation.ch/en/projects/topics/talents/esop/"
+   }
+  },
+  {
+   "level": "phd",
+   "what": "IMPRS-IS (Max Planck Intelligent Systems ร่วม ETH Zurich ผ่าน Max Planck ETH CLS) รอบเข้าปี 2026",
+   "value": "ผู้สมัครยื่นครบ 1,015 คน จาก 77 ประเทศ · เชิญสัมภาษณ์ 213 คน · รับข้อเสนอแล้ว 85+ คน",
+   "year": "2026",
+   "official": true,
+   "note": "CLS เองไม่เผยแพร่ตัวเลข; ตัวเลขนี้เป็นของ IMPRS-IS ซึ่งเป็นช่องทางหลักช่องทางหนึ่งของ MPI-IS",
+   "src": {
+    "title": "IMPRS-IS welcomes 10th generation of doctoral researchers",
+    "url": "https://imprs.is.mpg.de/news/imprs-is-welcomes-10th-generation-of-doctoral-researchers-after-record-setting-recruitment-round"
+   }
+  },
+  {
+   "level": "phd",
+   "what": "ELLIS PhD Program (ใช้ร่วมกับ ETH/EPFL/MPI-IS ได้) ทั้งโครงการ",
+   "value": "ผู้สมัครยื่นครบ 2,111 คน (ลงทะเบียน ~4,500) · รับ 121 คน หรือประมาณ 5.7% ของผู้ยื่นครบ",
+   "year": "2025/26",
+   "official": true,
+   "note": "ร้อยละคำนวณจากตัวเลขสองตัวที่ ELLIS เผยแพร่ ไม่ใช่ตัวเลขที่ ELLIS ระบุเอง",
+   "src": {
+    "title": "ELLIS: Welcoming the 2025/2026 ELLIS PhD Program Cohort",
+    "url": "https://ellis.eu/news/welcoming-the-20252026-ellis-phd-program-cohort-following-record-application-growth"
+   }
+  },
+  {
+   "level": "intern",
+   "what": "ETH Student Summer Research Fellowship (D-INFK): อัตราการรับ",
+   "value": "ไม่เผยแพร่จำนวนผู้สมัครหรือผู้ได้รับ; หน้าโครงการระบุเพียงว่าทำวิจัยสองเดือนช่วงฤดูร้อน",
+   "year": "2026",
+   "official": true,
+   "src": {
+    "title": "ETH Student Summer Research Fellowship",
+    "url": "https://inf.ethz.ch/studies/summer-research-fellowship"
+   }
+  }
+ ],
+ "signals": [
+  "ผลค้นหา (ไม่ได้เปิดอ่านหน้าเต็ม) ระบุว่า ETH ยึดปริญญาตรีเป็นฐานการรับปริญญาโทเสมอ และผ่านเกณฑ์ขั้นต่ำไม่รับประกันที่นั่ง",
+  "ไม่มีสถิติผู้สมัคร/ผู้ได้รับระดับมหาวิทยาลัยหรือหลักสูตร Robotics, Systems and Control ที่เป็นทางการ; เว็บที่พบเป็นการประมาณของบุคคลที่สามและขัดแย้งกันเอง (6% ถึง 56%) จึงไม่นำมาใช้"
+ ],
+ "read": "ประเมินว่าทางที่เป็นไปได้ใน ETH คือ PhD ผ่านโปรแกรมร่วม (CLS/IMPRS-IS/ELLIS) ซึ่งรับราว 6-8% ของผู้ยื่นครบทั่วโลก; ปริญญาโทและฝึกงานไม่มีตัวเลขทางการให้ประเมิน",
+ "unverified": [
+  "อัตรารับปริญญาโท ETH (ภาพรวม/ต่างชาติ/Robotics, Systems and Control): ไม่พบตัวเลขทางการ",
+  "จำนวนผู้สมัคร ESOP",
+  "จำนวนผู้สมัครและผู้ได้รับ Student Summer Research Fellowship",
+  "จำนวนผู้สมัคร/ผู้ได้รับ ETH AI Center / RobotX fellowship (ผลค้นหาพบเพียงว่าเปิด 5-8 ตำแหน่ง PhD ไม่ได้เปิดหน้าเต็ม; ไม่พบ RobotX)",
+  "จำนวนรับต่อปีของ Max Planck ETH CLS โดยเฉพาะ"
+ ]
+}

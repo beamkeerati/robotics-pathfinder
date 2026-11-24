@@ -1,0 +1,92 @@
+{
+  "inst": "cmu",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ms",
+      "what": "MRSD (MS in Robotic Systems Development) – ผู้สมัครเทียบผู้เข้าเรียน คลาส 2025 (Aug 2023 – May 2025)",
+      "value": "สมัคร 209 คน · เข้าเรียน 47 คน",
+      "year": "2023",
+      "official": true,
+      "note": "ตัวเลข 'applied 209' ปรากฏซ้ำทั้งคลาส 2025 และ 2026 บนหน้า อาจเป็นการคัดลอกผิด; ไม่ใช่อัตรารับเข้าเอง (เข้าเรียน ≠ ได้ offer)",
+      "src": {
+        "title": "MRSD Program Statistics",
+        "url": "https://mrsd.ri.cmu.edu/program-statistics/"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "MRSD – คลาส 2024 (Aug 2022 – May 2024)",
+      "value": "สมัคร 333 คน · เข้าเรียน 43 คน",
+      "year": "2022",
+      "official": true,
+      "note": "คลาส 2023: 348/50; คลาส 2022: 401/20; คลาส 2021: 415/46 (หน้าเดียวกัน)",
+      "src": {
+        "title": "MRSD Program Statistics",
+        "url": "https://mrsd.ri.cmu.edu/program-statistics/"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "คะแนนภาษาอังกฤษของผู้ที่ได้รับเข้า SCS graduate programs ส่วนใหญ่ (ไม่ใช่เกณฑ์ขั้นต่ำ)",
+      "value": "TOEFL iBT 105–114 · IELTS 7–8 · Duolingo 130–155",
+      "year": "2026",
+      "official": true,
+      "note": "ใช้กับ SCS ทุกหลักสูตรตามหน้ากลาง ไม่แยก Robotics",
+      "src": {
+        "title": "SCS Graduate Admissions Overview",
+        "url": "https://www.scs.cmu.edu/education/graduate-admissions"
+      }
+    },
+    {
+      "level": "intern",
+      "what": "RISS – จำนวนผู้เข้าร่วมต่อปี (undergraduate เท่านั้น)",
+      "value": "35–45 คนต่อปี (ไม่ระบุจำนวนผู้สมัคร)",
+      "year": "2027",
+      "official": true,
+      "note": "Beam ไม่เข้าเกณฑ์ (เป็นนักศึกษาโท)",
+      "src": {
+        "title": "RISS FAQ",
+        "url": "https://riss.ri.cmu.edu/faq"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "LeCAR Lab – จำนวน PhD ที่เข้าแล็บในแต่ละปี (นับจากปีเข้าเรียนบนหน้า People)",
+      "value": "1–3 คนต่อปี: 2022=1, 2023=3, 2024=2, 2025=2, 2026=1 (รวม 9 คนปัจจุบัน)",
+      "year": "2026",
+      "official": true,
+      "note": "ผมนับเอง จากข้อมูลของแล็บ; ไม่ใช่ตัวเลขผู้สมัคร",
+      "src": {
+        "title": "LeCAR People",
+        "url": "https://lecar-lab.github.io/people"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "LeCAR Lab – ปลายทางของ MS alumni 10 คน (2023–2026)",
+      "value": "PhD ต่อ 8 คน (รวม UC Berkeley 2, UT Austin 2, Tsinghua 1, Georgia Tech 1, UW 1, CMU 1) · industry 2 คน",
+      "year": "2026",
+      "official": true,
+      "note": "นับเองจากหน้า People; เป็นหลักฐานว่า MS ที่ RI ต่อ PhD ได้ ไม่ใช่อัตรารับเข้า",
+      "src": {
+        "title": "LeCAR People",
+        "url": "https://lecar-lab.github.io/people"
+      }
+    }
+  ],
+  "signals": [
+    "หน้า MSR ระบุว่าไม่มีทุนจาก RI และไม่รับรองว่าจะมี RA ('prepared to be self-supported'): MSR แข่งขันทั้งสมัครและหาทุนเอง",
+    "Robomechanics Lab: 'ได้รับอีเมลจำนวนมากและตอบไม่ได้ทุกฉบับ' และ 'มีที่น้อยมากสำหรับนักศึกษาจากมหาวิทยาลัยอื่น'",
+    "LeCAR: ไม่ให้อีเมลก่อนปิดรับสมัคร; visiting undergrad ต่างชาติรับเฉพาะที่อยู่ได้เกิน 6 เดือน",
+    "SCS ไม่ให้ waiver ภาษา และช่วงคะแนนผู้ได้รับเข้าสูง (TOEFL 105–114 / IELTS 7–8)",
+    "RISS ไม่รับนักศึกษา master/PhD และผู้เรียนนอกสหรัฐต้องผ่านเส้นทางพันธมิตร"
+  ],
+  "read": "ประเมิน (ไม่ใช่ข้อเท็จจริง): PhD ที่ CMU RI ได้รับทุนเต็มทุกคน แต่ไม่พบจำนวนผู้สมัคร/อัตรารับของ RI PhD; ช่องทางที่น่าจะสมจริงที่สุดสำหรับ Beam คือผลงานวิจัยจากโทที่ Kookmin + จดหมายแนะนำแข็ง แล้วสมัครรอบ Dec 2028 โดยระบุชื่อ PI; ฝึกงานช่วงเรียนโทต้องใช้การอีเมลแบบ visiting เพราะ RISS ปิดไว้.",
+  "unverified": [
+    "จำนวนผู้สมัคร/ผู้รับ/อัตรารับของ Robotics PhD และ MSR (ไม่พบหน้า RI ที่เผยแพร่)",
+    "สถิติระดับ SCS ของ PhD ทั้งคณะ",
+    "อัตรารับ RISS",
+    "ข้อมูล postdoc และ job ที่ RI"
+  ]
+}

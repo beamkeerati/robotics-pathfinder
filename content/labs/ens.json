@@ -1,0 +1,39 @@
+{
+  "inst": "ens",
+  "directory": {"title": "Département d'informatique de l'ENS – Laboratory (รายชื่อ teams)", "url": "https://www.di.ens.fr/laboratory"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "willow",
+      "name": "WILLOW (Inria / ENS-PSL / CNRS)",
+      "pi": "Justin Carpentier",
+      "dept": "Département d'informatique de l'ENS (joint Inria Paris team)",
+      "url": "https://www.di.ens.fr/willow/",
+      "fields": ["rl", "control", "perception", "manipulation", "other"],
+      "fit": "medium",
+      "focus": "ทีมร่วม Inria Paris–ENS–CNRS ด้าน computer vision, machine learning, robotics, optimization และ control; แกนหลักสามด้านคือ visual recognition/reconstruction, image restoration และ 'learning embodied representations for robotics' (เริ่มสายหุ่นยนต์ปี 2019; Jean Ponce ก่อตั้งทีมปี 2007) หน้าเว็บไม่ได้ระบุรายละเอียดงาน legged locomotion หรือหุ่นยนต์ตัวใด",
+      "members": "faculty/researcher 4 · postdoc 8 · engineer 8 · PhD 15 · intern 3 · visitor 3 · staff 2 · รวม 43 คน (นับจากหน้า Team)",
+      "members_n": 43,
+      "intl": "เว็บเป็นภาษาอังกฤษ; มี visitor 3 คนที่ไม่ได้ระบุสังกัดบนหน้า",
+      "alumni": "รายชื่อ alumni 112 คน (former members 97 · visitors 15) อยู่ในหน้า Team; หน่วยงานที่ปรากฏ เช่น Meta, Google/DeepMind, NYU, CNRS, Carnegie Mellon, Apple, École des Ponts ParisTech (ไม่ได้นับจำนวนต่อแห่ง); alumni สายหุ่นยนต์ เช่น Stéphane Caron (CNRS) และ Elliot Chane-Sane (LAAS-CNRS)",
+      "join": "หน้าทีมระบุว่ากำลังหา postdoc และ engineer สำหรับปัญหาหุ่นยนต์ โดยให้กรอกฟอร์มของทีม; ไม่มีข้อมูลเรื่อง MS/PhD/intern บนหน้าที่อ่านได้ — PhD ต้องผ่านโรงเรียนระดับปริญญาเอกของ PSL และติดต่อ advisor",
+      "levels": ["phd", "postdoc"],
+      "recent": ["ไม่พบข้อมูลบนเว็บ (หน้า Publications ดึงจาก HAL อัตโนมัติ เปิดอ่านรายการไม่ได้)"],
+      "src": [
+        {"title": "WILLOW home", "url": "https://www.di.ens.fr/willow/"},
+        {"title": "WILLOW team page", "url": "https://www.di.ens.fr/willow/team/"},
+        {"title": "DI ENS laboratory (teams list)", "url": "https://www.di.ens.fr/laboratory"},
+        {"title": "DI ENS directory", "url": "https://www.di.ens.fr/directory"}
+      ],
+      "unverified": ["งานวิจัยแนว legged/humanoid/MPC ที่เฉพาะเจาะจง (หน้าเว็บไม่ระบุ)", "paper ล่าสุด", "ช่องทางรับ intern/MS/PhD", "จำนวน alumni ต่อบริษัท"]
+    }
+  ],
+  "funding": [
+    "ENS-PSL International Selection (ทุน DENS + Master, สาขา Sciences รวม Computing science): €1,000 ต่อเดือน นาน 36 เดือน จ่ายเข้าบัญชีธนาคารฝรั่งเศสเท่านั้น ไม่จ่ายช่วง gap year/semester (FAQ ทางการของ ENS-PSL); เป็นทุน ไม่ใช่เงินเดือน; ไม่ต้องมีผลภาษาอังกฤษ/ฝรั่งเศสทางการสำหรับสาขา Sciences",
+    "PhD: ไม่พบตัวเลข contrat doctoral ของ ENS-PSL สาขา informatique บนหน้าทางการที่เปิดอ่านได้ (มีเพียงอัตราขั้นต่ำระดับชาติจากผลค้นหา ยังไม่ยืนยัน)"
+  ],
+  "funding_src": [
+    {"title": "ENS-PSL FAQ about International Selection", "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection/faq-about-international-selection"}
+  ],
+  "notes": "ENS ไม่มี lab หุ่นยนต์ล้วน — งานหุ่นยนต์อยู่ที่ WILLOW (ทีมร่วม Inria) ส่วนทีมอื่นของ DI (Sierra, Argo, Data, Parkas) เป็น learning/optimization/ภาษาโปรแกรมและไม่ได้ระบุสายหุ่นยนต์ จึงไม่ใส่; International Selection เป็นเส้นทางเข้า ENS ระดับ M1 ผ่านแพลตฟอร์ม OnePSL30 (วีซ่าผ่าน Campus France) ไม่ใช่ทางเข้าแล็บโดยตรง ไม่ได้ตรวจกำหนดการรอบปีนี้"
+}

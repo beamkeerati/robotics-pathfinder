@@ -1,0 +1,121 @@
+{
+  "inst": "eth",
+  "directory": {"title": "ETH Zürich IRIS (Institute of Robotics and Intelligent Systems, D-MAVT) and the individual lab websites that were actually opened", "url": "https://www.iris.ethz.ch/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "rsl",
+      "name": "Robotic Systems Lab (RSL)",
+      "pi": "",
+      "dept": "D-MAVT / IRIS (Professur für Robotersysteme)",
+      "url": "https://rsl.ethz.ch/",
+      "fields": ["legged", "control", "rl", "manipulation", "field"],
+      "fit": "high",
+      "focus": "Develops robots with arms and legs (legged robots / legged manipulators) that work in rough and challenging environments. Covers actuation design, control algorithms and optimization for locomotion and manipulation, inspired by humans and animals. Applications include industrial inspection, rescue and digital fabrication; the group's GitHub organization is named leggedrobotics",
+      "members": "Professor 1 · postdoc 6 · PhD 34 · senior scientist 1 · research engineer 15 · others (staff, technicians, interns, academic guests) · total 72 people (counted from the People page)",
+      "members_n": 72,
+      "intl": "Website is in English; no data on the share of international students found on the web",
+      "alumni": "Not found on the web (the lab site only links to the general ETH alumni association)",
+      "join": "The lab's People/Research pages show no direct application channel or open positions (the open positions page that was tried returned 404) — check ETH's job postings or contact the lab directly. Contact: Professur für Robotersysteme, Leonhardstrasse 21, 8092 Zürich",
+      "levels": ["phd", "postdoc"],
+      "recent": ["Towards Intuitive and Task-Oriented Human-Robot Handovers with Legged Manipulators (Andreea Tulbure, news on the lab site)", "Took part in showing 15 AI robots at the euROBIN Final Event (news on the lab site)"],
+      "src": [
+        {"title": "RSL home", "url": "https://rsl.ethz.ch/"},
+        {"title": "RSL people", "url": "https://rsl.ethz.ch/the-lab/people.html"},
+        {"title": "RSL research", "url": "https://rsl.ethz.ch/research.html"}
+      ],
+      "unverified": ["Name of the lab head (the home/Research pages do not name them)", "Specific robot models (the Research page does not list them)", "Alumni destinations", "Open positions / how to apply"]
+    },
+    {
+      "id": "crl",
+      "name": "Computational Robotics Lab (CRL)",
+      "pi": "Stelian Coros",
+      "dept": "Department of Computer Science (D-INFK)",
+      "url": "https://crl.ethz.ch/",
+      "fields": ["planning", "control", "legged", "manipulation", "other"],
+      "fit": "medium",
+      "focus": "Combines simulation, algorithms and data to build the foundations of the next generation of intelligent robots: motion planning, motion control, computational design, learning solution spaces, real-to-sim digital twins, and teaching robots skills from humans",
+      "members": "Professor 1 · senior scientist 1 · postdoc/research associate 3 · PhD 11 · admin 1 · Flink Robotics 2 · total 19 people (counted from the People page)",
+      "members_n": 19,
+      "intl": "Website is in English; no data on the share of international members found",
+      "alumni": "The People page lists 30 former members (PhD 17 · postdoc/research scientist 10 · others 3) but does not say where they work; there is a spin-off, Flink Robotics (2 current members, including Moritz Geilinger, former PhD 2021)",
+      "join": "The site has a student projects page (robotics side: crl-ethz.github.io) and teaching; no PhD openings page found — follow ETH job postings or email the professor",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["No list of recent work found on the home page (there is a publications page but its list was not read)"],
+      "src": [
+        {"title": "CRL home", "url": "https://crl.ethz.ch/"},
+        {"title": "CRL people", "url": "http://crl.ethz.ch/people/index.html"}
+      ],
+      "unverified": ["Specific robots used", "Alumni destinations", "Currently open positions", "Recent work"]
+    },
+    {
+      "id": "las",
+      "name": "Learning & Adaptive Systems Group (LAS)",
+      "pi": "Andreas Krause",
+      "dept": "Institute for Machine Learning, D-INFK",
+      "url": "https://las.inf.ethz.ch/",
+      "fields": ["rl", "control", "other"],
+      "fit": "medium",
+      "focus": "A machine learning group focused on online / active / reinforcement learning and probabilistic modeling for optimization, control and decision-making under uncertainty. It has joint robot learning work (e.g. a CoRL 2026 paper with Abbeel and Sferrazza) but is not a legged robotics lab",
+      "members": "Professor 1 · postdoc 4 · PhD 14 · others 2 · total 21 people (counted from the People page)",
+      "members_n": 21,
+      "intl": "Website is in English; no data on the share of international members found",
+      "alumni": "Not found on the web",
+      "join": "There is an openings page at https://las.inf.ethz.ch/openings (details not yet read)",
+      "levels": ["phd", "postdoc"],
+      "recent": ["Tactile Curiosity Drives Robot Interaction (CoRL 2026, as stated on the home page)"],
+      "src": [
+        {"title": "LAS home", "url": "https://las.inf.ethz.ch/"},
+        {"title": "LAS people", "url": "https://las.inf.ethz.ch/people"}
+      ],
+      "unverified": ["Contents of the openings page", "Alumni destinations", "Whether MS/intern levels are accepted"]
+    },
+    {
+      "id": "srl",
+      "name": "Soft Robotics Lab (SRL)",
+      "pi": "",
+      "dept": "D-MAVT / IRIS",
+      "url": "https://srl.ethz.ch/",
+      "fields": ["soft", "rl", "manipulation"],
+      "fit": "low",
+      "focus": "Soft and Biohybrid Robotics; the example on the home page is a walking robotic hand that learned to use its fingers as legs through machine learning in simulation",
+      "members": "Not found on the web (the members page could not be opened)",
+      "members_n": null,
+      "intl": "Website is in English",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web (the home page has no openings link)",
+      "levels": ["phd"],
+      "recent": ["Walking robotic hand that learned through ML in simulation (home page news)", "Engineering Biohybrid Robots: Performance-Driven Biofabrication and Design (PhD thesis, Aiste Balciunaite, defended 17 Nov 2026)"],
+      "src": [{"title": "SRL home", "url": "https://srl.ethz.ch/"}],
+      "unverified": ["Name of the lab head (the site does not give it; the name Katzschmann appears only in the social links at the bottom of the page)", "Number of members", "alumni", "How to apply"]
+    },
+    {
+      "id": "asl",
+      "name": "Autonomous Systems Lab (ASL)",
+      "pi": "",
+      "dept": "D-MAVT / IRIS",
+      "url": "https://asl.ethz.ch/",
+      "fields": ["field", "perception", "other"],
+      "fit": "low",
+      "focus": "The home page gives little information: from the news there is the spin-off RoBoa (Swiss Technology Award 2024), a multisensor fusion paper award, and a guest researcher's robotics work on aquaculture",
+      "members": "Not found on the web (the People page loads with JavaScript and could not be read)",
+      "members_n": null,
+      "intl": "Website is in English",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web",
+      "levels": [],
+      "recent": ["RoBoa spin-off won the Swiss Technology Award 2024 (news on the lab site)", "Rik Girod best paper award, IEEE MFI 2024"],
+      "src": [{"title": "ASL home", "url": "https://asl.ethz.ch/"}],
+      "unverified": ["Name of the lab head", "Main research topics", "Number of members", "alumni", "How to apply"]
+    }
+  ],
+  "funding": [
+    "ETH ESOP (Excellence Scholarship & Opportunity Programme) for Master's: CHF 12,000 per semester (covers living costs/study) + tuition waiver; from HS27 raised to CHF 13,500 per semester; for the whole programme of 3–4 semesters; about 60 scholarships planned for 2027/28; requires a bachelor's degree in roughly the top 10% and a thesis pre-proposal; applications open 1–30 Nov 2026 (23:59 CET) for an HS27 start; results announced at the end of March",
+    "ETH PhD students are salaried employees (fixed-rate salary): the first year is the starting rate and it steps up in years 2–3, with no further increase from year 4; the official salary page that was read shows no CHF figures (check the 2026 rate table on the HR/Salary page directly)"
+  ],
+  "funding_src": [
+    {"title": "ETH Excellence Scholarship (ESOP)", "url": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html"},
+    {"title": "ETH Salary (doctoral students, postdocs)", "url": "https://ethz.ch/en/the-eth-zurich/working-teaching-and-research/welcome-center/employment-contract-and-salary/salary.html"}
+  ],
+  "notes": "ESOP closes 30 Nov 2026 — very little time left if applying for the HS27 round. Many ETH lab websites do not show member lists or open positions through web-reading tools; open the People/Openings pages yourself again. The best-known group for legged robots is RSL, but the page that was read does not name the lab head."
+}

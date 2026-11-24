@@ -1,0 +1,70 @@
+{
+  "inst": "ucla",
+  "directory": {"title": "UCLA Samueli — Search Faculty (ไม่มีตัวกรอง robotics; ใช้เว็บแล็บและหน้าภาควิชา)", "url": "https://samueli.ucla.edu/search-faculty/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "romela",
+      "name": "RoMeLa — Robotics & Mechanisms Laboratory",
+      "pi": "Dennis Hong",
+      "dept": "Mechanical & Aerospace Engineering (Henry Samueli School of Engineering)",
+      "url": "https://romela.org/",
+      "fields": ["legged", "humanoid", "control", "manipulation", "driving"],
+      "fit": "high",
+      "focus": "หุ่นยนต์ humanoid และการเคลื่อนที่แบบใหม่ ๆ ครอบคลุม locomotion/manipulation, soft actuator, kinematics และ mechanism; หุ่นยนต์หลายขาที่หน้า Robots ระบุ ได้แก่ THOR-RD (humanoid, DARPA Robotics Challenge 2015), PEBL, CHARLI, DARwIn-OP, NABi/BALLU (biped), ALPHRED (quadruped/biped), SiLVIA/HEX/MARS (hexapod), STriDER (tripedal), DROMEUS (ขาสปริงเดี่ยว) และ IMPASS (wheel-leg). เน้น mechanism/hardware มากกว่า RL",
+      "members": "หน้า Personnel: นักศึกษาบัณฑิต 18 (ไม่แยก PhD/MS) · undergraduate 2 · postdoc 0 · รวม 21 รวม Dennis Hong",
+      "members_n": 21,
+      "intl": "ไม่พบข้อมูลบนเว็บ (เว็บเป็นภาษาอังกฤษ; How to Join ระบุว่าห้องรับ visiting scholar 1–2 คนต่อปี ส่วนใหญ่มาจากต่างประเทศ)",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (หน้า Personnel ระบุเพียงชื่อ ระดับปริญญาและปี ไม่ระบุที่ไปต่อ)",
+      "join": "ตามหน้า How to Join: สมัครผ่านขั้นตอนปกติของ graduate school โดยระบุ Dennis Hong เป็น preferred advisor และเขียนชัดว่าต้องการเข้า RoMeLa; แนะนำให้ส่ง CV พร้อมข้อความสั้นทางอีเมลถึงเขา; คุณสมบัติที่ระบุคือ GPA ประมาณ 3.75 ขึ้นไป ผลงานตีพิมพ์ พื้นฐานคณิตศาสตร์ ทักษะ hardware; ตำแหน่งที่มีเงินจำกัดและขึ้นกับโครงการปัจจุบัน; ระบุได้ว่ามีทุนของตัวเองหรือไม่. Visiting scholar: 1–2 คนต่อปี คาดหวังบทความวารสารร่วมกับแล็บ โดยปกติไม่มีเงินสนับสนุน. Postdoc: ตำแหน่งน้อยมากและไม่ประกาศ ให้ติดต่อ Hong โดยตรง",
+      "levels": ["ms", "phd", "postdoc", "intern"],
+      "recent": [
+        "Shen & Hong, OmBURo: A Novel Unicycle Robot with Active Omnidirectional Wheel, ICRA 2020",
+        "Zhang, Shen & Hong, Kinematic Analysis and Design Optimization for a Reduced-DoF Quadruped Robot with Minimal Torque Requirements, UR 2020",
+        "Noh et al., Minimal Degree of Freedom Dual-Arm Manipulation Platform with Coupling Body Joint for Diverse Cooking Tasks, UR 2020"
+      ],
+      "src": [
+        {"title": "RoMeLa home", "url": "https://www.romela.org/"},
+        {"title": "RoMeLa — How to Join", "url": "https://www.romela.org/how-to-join/"},
+        {"title": "RoMeLa — Personnel", "url": "https://romela.org/personnel/"},
+        {"title": "RoMeLa — Robots", "url": "https://romela.org/robots/"},
+        {"title": "RoMeLa — Publications", "url": "https://romela.org/publications/"},
+        {"title": "RoMeLa — Dr. Dennis Hong", "url": "https://romela.org/dr-dennis-hong/"}
+      ],
+      "unverified": ["alumni ที่ไปต่อ", "ผลงานปีหลัง 2020 (หน้า Publications ที่อ่านแสดงถึงปี 2020 เท่านั้น อาจไม่อัปเดต)", "สัดส่วน PhD/MS และจำนวนนักศึกษาต่างชาติ", "หน้า Personnel อาจไม่ทันสมัย"]
+    },
+    {
+      "id": "vail",
+      "name": "Vision and Autonomy Intelligence Lab (VAIL)",
+      "pi": "Bolei Zhou",
+      "dept": "Computer Science",
+      "url": "https://bolei.cs.ucla.edu/",
+      "fields": ["rl", "perception", "driving", "other"],
+      "fit": "low",
+      "focus": "ตามหน้าส่วนตัวของ PI: งานอยู่ที่จุดตัดของ computer vision และ robot learning โดยช่วงนี้เน้น 'efficient and generalizable physical AI'; หน้าที่อ่านไม่ได้กล่าวถึง legged robots หรือ RL โดยตรง",
+      "members": "ไม่พบข้อมูลบนเว็บ (ไม่ได้เปิดเว็บแล็บ VAIL)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าส่วนตัวมีลิงก์เอกสารเรื่อง PTE requests และ prospective students แต่ไม่ได้อ่านเนื้อหา",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [{"title": "Bolei Zhou home page", "url": "https://bolei.cs.ucla.edu/"}],
+      "unverified": ["จำนวนสมาชิก", "alumni", "ผลงานล่าสุด", "นโยบายรับนักศึกษา", "เว็บแล็บ VAIL ไม่ได้เปิด"]
+    }
+  ],
+  "funding": [
+    "UCLA Graduate Division: TA และ GSR (graduate student researcher) เป็นเงินสนับสนุนตามคุณวุฒิ (merit-based) ที่ภาควิชาเป็นผู้ให้ ไม่ต้องสมัครเอง; นักศึกษาต่างชาติมีสิทธิ์ถือ fellowship, traineeship, TA, GSR; เงินช่วยเหลือตามฐานะ (need-based) ให้เฉพาะพลเมือง/ผู้อยู่ถาวรสหรัฐ",
+    "ตำแหน่ง GSR ไม่เกิน 50% time ต้องลงทะเบียน 12 หน่วยกิตต่อเนื่อง และ GPA สะสม 3.0 ขึ้นไป ขณะจ้าง; อัตราเงินเดือนกำหนดปีต่อปีโดย Regents (ไม่ระบุจำนวนเงินในหน้าที่อ่าน)",
+    "นักศึกษาปริญญาเอกขอเงินสนับสนุนเพื่อไปประชุม/วิจัย/พัฒนาวิชาชีพได้สูงสุด USD 1,000 (ใช้ได้ถึงปีที่ 7)",
+    "ค่าเล่าเรียนและค่าธรรมเนียมที่หน้า Tuition ของ Graduate Division ระบุ: ผู้อยู่แคลิฟอร์เนีย USD 23,131 ต่อปี และผู้ไม่ได้อยู่แคลิฟอร์เนีย USD 38,233 ต่อปี (ไม่แยกยอด nonresident supplemental tuition และไม่ระบุปีการศึกษา); fee remission จ่ายโดยภาควิชาผู้จ้าง",
+    "RoMeLa: ตำแหน่งที่มีเงินจำกัดและขึ้นกับโครงการ; visiting scholar โดยปกติไม่มีเงินสนับสนุน"
+  ],
+  "funding_src": [
+    {"title": "UCLA Grad — Funding FAQs", "url": "https://grad.ucla.edu/funding/faqs/"},
+    {"title": "UCLA Grad — Working at UCLA", "url": "https://grad.ucla.edu/funding/working-at-ucla/"},
+    {"title": "UCLA Grad — Tuition", "url": "https://grad.ucla.edu/funding/tuition/"},
+    {"title": "RoMeLa — How to Join", "url": "https://www.romela.org/how-to-join/"}
+  ],
+  "notes": "UCLA ไม่มีหน้ารวมแล็บหุ่นยนต์ที่เปิดอ่านได้; พบแล็บที่ legged ชัดเจนเพียง RoMeLa. เว็บของภาค MAE/ECE ใช้ใบรับรองที่โหลดไม่ได้ในรอบนี้ จึงไม่ได้อ่านรายชื่ออาจารย์/แล็บอื่น (เช่น แล็บควบคุม/mechatronics) นักศึกษาสมัครเข้าภาค (MAE/ECE/CS) ไม่ใช่เข้าแล็บ และสมัครได้ 1 โปรแกรมต่อรอบ. RoMeLa ระบุให้ระบุชื่อ Dennis Hong เป็น preferred advisor ในใบสมัคร และหน้า Publications ที่อ่านหยุดที่ปี 2020"
+}

@@ -1,0 +1,284 @@
+{
+  "inst": "caltech",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "terminal master's รับตรงเฉพาะ Aeronautics, Electrical Engineering และ Space Engineering; ที่เหลือ (รวม ME/MCE, CDS, CS, CMS) รับเฉพาะ PhD และ MS เป็นปริญญาระหว่างทาง ('only in exceptional cases' สำหรับ MCE); สอนภาษาอังกฤษ",
+      "language": [
+        "ไม่มีคะแนนขั้นต่ำ TOEFL/IELTS ('There is no minimum requirement'); ยอมรับ TOEFL, PTE, IELTS, Duolingo (self-report ได้; institution code 4034)",
+        "คะแนนภาษา 'ไม่บังคับ' แต่ผู้ที่ภาษาแม่ไม่ใช่อังกฤษหรือไม่ได้จบสถาบันที่สอนเป็นอังกฤษ 'ควรแสดงความสามารถภาษา'",
+        "ยกเว้นเมื่อเคยเรียนในสหรัฐ ≥ 2 ปี หรือจบจากมหาวิทยาลัยที่สอนหลักเป็นภาษาอังกฤษ",
+        "ผู้รับเข้าที่มี English จำกัดต้องสอบสัมภาษณ์ 1-1 กับอาจารย์ ESL ช่วง orientation และอาจต้องเรียน ESL"
+      ],
+      "academic": [
+        "ต้องจบปริญญาตรีหรือเทียบเท่าก่อนเริ่มเรียน",
+        "ไม่มี GPA ขั้นต่ำ; ผู้สมัครที่สำเร็จส่วนใหญ่มี US GPA ≥ 3.5 และ/หรืออยู่ top 5–10% ของรุ่น",
+        "GRE ตามไฟล์ GSO: Aeronautics 'Recommended', EE 'Recommended', Space Engineering 'Recommended' (MS–PhD)"
+      ],
+      "special": [
+        "Institute โดยทั่วไป 'ไม่ให้ทุน' แก่นักศึกษา master's; ผู้เรียน master's มักจ่ายเองหรือมีผู้สนับสนุน",
+        "สมัครได้เพียง 1 option ต่อรอบ"
+      ],
+      "docs": [
+        "transcript, CV, essays, จดหมายแนะนำ 3 ฉบับ, ผลภาษา/GRE (self-report ได้)"
+      ],
+      "deadlines": [
+        {
+          "label": "Aeronautics / EE / Space Engineering – เข้าเรียน Fall 2027",
+          "date": "2026-12-15",
+          "note": "ตามไฟล์ Application Deadlines 2026-27 (revised 11/20/2024); ผลทั้งหมดประกาศไม่เกิน 1 Apr"
+        }
+      ],
+      "fees": "ไม่พบจำนวนค่าสมัครบนหน้าที่อ่าน (มี fee waiver ในใบสมัคร); tuition ของ master's ไม่พบตัวเลข",
+      "how": "เลือก option → สมัครผ่านระบบ Slate ของ Caltech Graduate Studies → ผลทยอยออกระหว่างหลังปิดรับถึง 1 Apr",
+      "src": [
+        {
+          "title": "Graduate Studies – FAQ for applicants",
+          "url": "https://gradoffice.caltech.edu/admissions/faq-applicants"
+        },
+        {
+          "title": "Graduate Studies – Financial Support",
+          "url": "https://gradoffice.caltech.edu/financialsupport"
+        },
+        {
+          "title": "GRE & English policy (PDF)",
+          "url": "https://gradoffice.caltech.edu/documents/35682/New_Updated_GRE2026.pdf"
+        },
+        {
+          "title": "Application deadlines 2026-27 (PDF)",
+          "url": "https://gradoffice.caltech.edu/documents/35494/UPDATED_Application_Deadlines_2026-27.pdf"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "PhD ใน Mechanical Engineering (ภาควิชา Mechanical and Civil Engineering, ที่ AMBER/Burdick สังกัด) · PhD ใน Control and Dynamical Systems (CDS, ภาควิชา Computing + Mathematical Sciences; Soon-Jo Chung เป็น option rep.) · PhD ใน Computing and Mathematical Sciences / Computer Science · Aeronautics (AE); ทั้งหมดสอนภาษาอังกฤษ ต้องเรียนเต็มเวลาที่ Pasadena",
+      "language": [
+        "ไม่มีคะแนนขั้นต่ำ TOEFL/IELTS ('There is no minimum requirement'); ยอมรับ TOEFL, PTE, IELTS, Duolingo (self-report ได้; institution code 4034)",
+        "คะแนนภาษา 'ไม่บังคับ' แต่ผู้ที่ภาษาแม่ไม่ใช่อังกฤษหรือไม่ได้จบสถาบันที่สอนเป็นอังกฤษ 'ควรแสดงความสามารถภาษา'",
+        "ยกเว้นเมื่อเคยเรียนในสหรัฐ ≥ 2 ปี หรือจบจากมหาวิทยาลัยที่สอนหลักเป็นภาษาอังกฤษ",
+        "ผู้รับเข้าที่มี English จำกัดต้องสอบสัมภาษณ์ 1-1 กับอาจารย์ ESL ช่วง orientation และอาจต้องเรียน ESL"
+      ],
+      "academic": [
+        "รับสมัครผู้จบปริญญาตรีหรือเทียบเท่า (ไม่ต้องมีโท); ผู้ที่มี PhD แล้วไม่รับ PhD ซ้ำ",
+        "GRE: ไฟล์ GSO ระบุ ME / CDS / CMS / AE = 'Recommended'; แต่หน้า MCE ระบุ 'GRE ไม่บังคับ' และ 'self-reported scores will not be considered' และหน้า CMS ระบุ 'GRE ไม่บังคับสำหรับปี 2026-2027' — นโยบายต่างกันตามภาควิชา ให้ถือหน้าภาควิชาเป็นหลัก",
+        "ไม่มี GPA ขั้นต่ำ; ส่วนใหญ่ US GPA ≥ 3.5 และ/หรือ top 5–10%"
+      ],
+      "special": [
+        "คณะกรรมการอาจารย์พิจารณา 'การจับคู่ระหว่างงานวิจัยของผู้สมัครกับอาจารย์'; หน้า GSO ไม่ได้บอกว่าต้องอีเมลอาจารย์ก่อนหรือไม่ (ไม่พบหน้าทางการ/แล็บที่ระบุ)",
+        "มี visit days หรือสัมภาษณ์ออนไลน์สำหรับผู้สมัครที่ถูกคัดเลือกบาง option",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์; essay ต้องเขียนเอง ห้ามใช้ AI สร้างข้อความ มิฉะนั้นอาจถูกปฏิเสธ",
+        "การลงทะเบียน PhD ต้องมีหลักฐาน work authorization ตามหน้า GSO (เว้นแต่ option จัดค่าตอบแทนพิเศษ) — ต้องสอบถาม option เรื่องวีซ่าของต่างชาติ (ประเภทวีซ่า F-1/J-1 ไม่ได้ระบุบนหน้าที่อ่าน)",
+        "สมัครได้ option เดียวต่อรอบ"
+      ],
+      "docs": [
+        "transcript ทุกสถาบัน (unofficial ตอนสมัคร, official เมื่อรับเข้า)",
+        "จดหมายแนะนำ 3 ฉบับ (สูงสุด 3)",
+        "CV/resume",
+        "Statement of Purpose และ essays",
+        "ผลภาษา/GRE (self-report ได้)"
+      ],
+      "deadlines": [
+        {
+          "label": "ME (MCE) – เข้าเรียน Fall 2027",
+          "date": "2026-12-15",
+          "note": "'December 15 of each year for all degree programs in MCE'; ไฟล์ 2026-27 revised 11/20/2024"
+        },
+        {
+          "label": "CDS / CMS / CS – เข้าเรียน Fall 2027",
+          "date": "2026-12-15",
+          "note": "หน้า CMS มีทั้งข้อความ 15 Dec และ 1 Dec ในคนละคำถาม; ไฟล์ GSO ระบุ 15 Dec; สำหรับ Fall 2029 คาดว่ารอบเดียวกันคือ 15 Dec 2028 (ประมาณ)"
+        }
+      ],
+      "fees": "PhD ทุนเต็ม (tuition + fees + stipend $50,000/12 เดือน ตั้งแต่ 1 Sep 2026); ไม่พบจำนวนค่าสมัคร; มี fee waiver ในใบสมัคร; ประกันสุขภาพผู้ติดตามคืนได้ $140/เดือน/คน (อัตราปี 2020)",
+      "how": "เลือก option (MCE-ME หรือ CMS-CDS ฯลฯ) → สมัครผ่าน Slate ก่อน 15 Dec → ผู้สมัครที่ผ่านคัดเลือกอาจถูกเชิญ visit/สัมภาษณ์ → ผลตั้งแต่หลังปิดรับถึง 1 Apr → ตัดสินใจ/ขอวีซ่า",
+      "src": [
+        {
+          "title": "Graduate Studies – Admissions",
+          "url": "https://gradoffice.caltech.edu/admissions"
+        },
+        {
+          "title": "Graduate Studies – Checklist",
+          "url": "https://gradoffice.caltech.edu/admissions/checklist"
+        },
+        {
+          "title": "Graduate Studies – FAQ for applicants",
+          "url": "https://gradoffice.caltech.edu/admissions/faq-applicants"
+        },
+        {
+          "title": "Graduate Studies – Financial Support",
+          "url": "https://gradoffice.caltech.edu/financialsupport"
+        },
+        {
+          "title": "MCE – Graduate Programs",
+          "url": "https://www.mce.caltech.edu/academics/grad"
+        },
+        {
+          "title": "CMS – Graduate Programs",
+          "url": "https://www.cms.caltech.edu/academics/grad"
+        },
+        {
+          "title": "CMS – Control and Dynamical Systems",
+          "url": "https://www.cms.caltech.edu/academics/grad_cds"
+        },
+        {
+          "title": "GRE & English policy (PDF)",
+          "url": "https://gradoffice.caltech.edu/documents/35682/New_Updated_GRE2026.pdf"
+        },
+        {
+          "title": "Application deadlines 2026-27 (PDF)",
+          "url": "https://gradoffice.caltech.edu/documents/35494/UPDATED_Application_Deadlines_2026-27.pdf"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "SURF (Summer Undergraduate Research Fellowships) 10 สัปดาห์ สำหรับ undergraduate ปัจจุบัน รวมนักศึกษาจากสถาบันอื่น (visiting) · visiting grad students ผ่านการเชิญของแล็บ (AMBER ลิสต์ visiting จาก TU Munich, ETH Zürich, TU Delft)",
+      "language": [
+        "SURF: ไม่พบเกณฑ์ภาษา"
+      ],
+      "academic": [
+        "SURF visiting: ต้องเป็น continuing undergraduate ที่ลงทะเบียนในหลักสูตรปริญญาตรี, GPA ≥ 2.5/4.0, เรียนจบ 2 semesters/3 quarters",
+        "นักศึกษาต่างชาติเข้าร่วมที่ campus ได้ (ตำแหน่งที่ JPL เฉพาะ US citizens/permanent residents); ต้องได้รับ F-1 หรือ J-1 หลังได้รับ SURF; นักศึกษาที่อยู่สหรัฐต้องมี CPT/OPT หรือ J-1 Academic Training ก่อนเริ่ม"
+      ],
+      "special": [
+        "ต้องมีอาจารย์ Caltech เป็น mentor 'ก่อนยื่น' และอาจารย์ต้องร่วมจ่ายเงินรางวัล; ไม่ติดต่อไม่ได้",
+        "Beam (นักศึกษาโท) ไม่เข้า 'continuing undergraduate' ตามเกณฑ์ SURF",
+        "visiting grad: ไม่พบโปรแกรมกลางหรือเกณฑ์ทางการ (AMBER มีแต่รายชื่อ visiting ที่ไม่ครบ)"
+      ],
+      "docs": [
+        "SURF: application, research proposal, unofficial transcript (visiting), จดหมายแนะนำ 2 ฉบับ (≥1 จากอาจารย์)"
+      ],
+      "deadlines": [
+        {
+          "label": "SURF 2027 (เริ่ม 15 Jun 2027)",
+          "date": "",
+          "note": "หน้าระบุเพียง 'due on February 22' ไม่ระบุปีชัด; Beam ไม่เข้าเกณฑ์"
+        }
+      ],
+      "fees": "SURF 2027: เงินรางวัล $8,354 สำหรับ 10 สัปดาห์; ผู้รับต้องทำเต็มเวลา ห้ามลงวิชาหรือทำงานอื่น",
+      "how": "SURF: หา mentor ก่อน → สมัคร SFP Online พร้อม proposal. สำหรับ Beam: อีเมลอาจารย์ (เช่น AMBER ผ่านฟอร์ม Contact) เพื่อสอบถาม visiting researcher — ไม่พบขั้นตอนทางการ",
+      "src": [
+        {
+          "title": "SURF at Caltech",
+          "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf"
+        },
+        {
+          "title": "SURF eligibility",
+          "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/eligibility_requirements"
+        },
+        {
+          "title": "SURF application information",
+          "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/application_information"
+        },
+        {
+          "title": "SURF FAQs",
+          "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/faqs"
+        },
+        {
+          "title": "AMBER People (visiting students)",
+          "url": "https://www.bipedalrobotics.com/people"
+        }
+      ]
+    },
+    "postdoc": {
+      "programmes": "postdoc ตามแล็บ: AMBER Lab มี postdoc 8 คน; ARCL (Chung) ไม่ระบุ; ไม่พบโปรแกรม postdoc กลางหรือเงินเดือนบนหน้าที่อ่าน",
+      "language": [],
+      "academic": [
+        "ต้องจบ PhD (ไม่ได้ระบุบนหน้าแล็บ)"
+      ],
+      "special": [
+        "AMBER ไม่มีหน้า Join/openings; ติดต่อผ่านฟอร์ม Contact"
+      ],
+      "docs": [],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูล",
+      "how": "ส่งอีเมล/ฟอร์มถึง PI พร้อม CV และผลงาน (ขั้นตอนไม่ได้ระบุบนเว็บ)",
+      "src": [
+        {
+          "title": "AMBER People",
+          "url": "https://www.bipedalrobotics.com/people"
+        },
+        {
+          "title": "AMBER Contact",
+          "url": "https://www.bipedalrobotics.com/contact.html"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Caltech PhD financial support package (RA / TA / Institute fellowship / external fellowship)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "PhD stipend 12 เดือน: $48,244 (ตั้งแต่ 1 Sep 2025) → $50,000 (ตั้งแต่ 1 Sep 2026)",
+      "covers": "tuition และ mandatory fees ทั้งหมด + stipend ตลอดช่วง PhD (เฉลี่ย 5–6 ปี) เมื่อลงทะเบียนเต็มเวลาและมีความก้าวหน้า",
+      "eligibility": "ผู้ได้รับเข้า PhD ทุกสัญชาติ (หน้า GSO: ผู้ได้รับเข้า >98% ได้รับแพ็กเกจ); ไม่ต้องยื่นขอ financial aid แยก",
+      "special": "ต้องมี work authorization ก่อน matriculate เว้นแต่ option จัดค่าตอบแทนพิเศษ; ต่ออายุรายปีตามความก้าวหน้า; ต้องแจ้ง Dean of Graduate Studies ถ้ามีทุนภายนอก; ทำงานนอกได้ไม่เกิน 8 ชม./สัปดาห์โดยอนุมัติเป็นลายลักษณ์อักษร",
+      "deadline": "2026-12-15",
+      "deadline_note": "ใช้ใบสมัครเข้า option (ME/CDS/CMS/AE = 15 Dec; รอบ Fall 2027)",
+      "url": "https://gradoffice.caltech.edu/financialsupport"
+    },
+    {
+      "name": "Caltech internal named fellowships (ARCS Scholarship · J. Yang and Family Foundation · John and Ursula Kanel Charitable Trust Scholarship · Kaute Foundation Fellowship)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "ไม่ระบุบนหน้าที่อ่าน",
+      "covers": "บางทุนครอบคลุมปีแรกของ graduate study",
+      "eligibility": "มอบตามผลงานโดยแต่ละ division; เงื่อนไขเฉพาะทุน (เช่น ARCS) ไม่ได้อ่าน — ยังไม่ทราบว่าผู้ถือสัญชาติไทยสมัครได้หรือไม่",
+      "special": "ยังไม่ได้ตรวจว่าทุนใดจำกัดเฉพาะพลเมืองสหรัฐ",
+      "deadline": "",
+      "deadline_note": "ไม่มีวันปิดแยก (พิจารณาจากใบสมัคร)",
+      "url": "https://gradoffice.caltech.edu/financialsupport/fellowships_internal"
+    },
+    {
+      "name": "MOE-Taiwan-Caltech Fellowship",
+      "levels": [
+        "phd"
+      ],
+      "amount": "ไม่ระบุ",
+      "covers": "ไม่ได้อ่านรายละเอียด",
+      "eligibility": "ชื่อทุนบ่งชี้ความเกี่ยวข้องกับไต้หวัน; เงื่อนไขไม่ได้อ่าน — ไม่ควรถือว่า Thai citizen สมัครได้",
+      "special": "",
+      "deadline": "",
+      "deadline_note": "—",
+      "url": "https://gradoffice.caltech.edu/financialsupport/fellowships_internal"
+    },
+    {
+      "name": "Parent Support Program",
+      "levels": [
+        "phd",
+        "ms"
+      ],
+      "amount": "เงินเสริมสูงสุด $10,000 ต่อปี",
+      "covers": "เสริม stipend ให้นักศึกษาที่เป็นผู้ปกครอง ตามความจำเป็นทางการเงิน",
+      "eligibility": "นักศึกษา graduate ที่เป็นผู้ปกครองและแสดงความต้องการ; ต้องลงทะเบียน",
+      "special": "เป็นรายได้ที่ต้องเสียภาษี",
+      "deadline": "",
+      "deadline_note": "พิจารณาแบบ rolling",
+      "url": "https://gradoffice.caltech.edu/financialsupport/funding"
+    },
+    {
+      "name": "SURF award (Summer Undergraduate Research Fellowships)",
+      "levels": [
+        "intern"
+      ],
+      "amount": "$8,354 สำหรับ 10 สัปดาห์ (2027)",
+      "covers": "ค่าตอบแทนช่วงฤดูร้อน (ที่พักไม่ได้ระบุ)",
+      "eligibility": "continuing undergraduate เท่านั้น (visiting GPA ≥ 2.5); ต่างชาติได้ที่ campus; ที่ JPL เฉพาะ US citizen/PR",
+      "special": "ต้องมี Caltech mentor ก่อนสมัคร; อาจารย์ร่วมจ่ายเงินรางวัล; Beam ไม่เข้าเกณฑ์",
+      "deadline": "",
+      "deadline_note": "หน้าระบุ 'due on February 22' (ปีไม่ชัด)",
+      "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf"
+    }
+  ],
+  "unverified": [
+    "ค่าสมัครของ Caltech Graduate Studies (ไม่พบจำนวน)",
+    "Tuition/ค่าใช้จ่ายของ terminal master's (ต้องดูหน้า 'financing a graduate education' ซึ่งไม่ได้เปิดอ่าน)",
+    "เงื่อนไขของ internal named fellowships ว่ารับสัญชาติไทยหรือจำกัดเฉพาะพลเมืองสหรัฐ และทุนที่ Thai citizen ถือได้โดยเฉพาะ",
+    "ต้องอีเมลอาจารย์ก่อนสมัครหรือไม่ (ไม่พบหน้าทางการหรือแล็บที่ระบุ)",
+    "ประเภทวีซ่า (F-1/J-1) ของ PhD และกระบวนการ work authorization — หน้า GSO ระบุเพียงว่าต้องมีหลักฐาน",
+    "เกณฑ์ visiting graduate researcher และ job/research staff",
+    "ปีของกำหนด SURF 'February 22'"
+  ]
+}

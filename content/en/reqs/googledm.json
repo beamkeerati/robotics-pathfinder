@@ -1,0 +1,59 @@
+{
+  "inst": "googledm",
+  "checked": "2026-11-24",
+  "levels": {
+    "intern": {
+      "programmes": "Student Researcher Program (Google DeepMind / Google Research): a paid internship for BS, MS and PhD students, working with research/engineering teams, in English, 2026-2027 round",
+      "language": ["The programme page does not state a language score"],
+      "academic": ["Must be enrolled in a Bachelor's, Master's or PhD programme", "Applications are separate by degree level (BS/MS/PhD) and location"],
+      "special": ["12-24 weeks, 5 days/week, in-person at a Google office with the host team", "Considered across Google's AI teams including Google Research", "The programme page says nothing about visas, publications or robotics positions specifically"],
+      "docs": ["Not stated on the pages that could be read"],
+      "deadlines": [],
+      "fees": "",
+      "how": "See the Student Researcher Program page, then apply through the Google Careers site by MS/PhD level and location",
+      "src": [{"title": "Student Researcher Program", "url": "https://deepmind.google/student-researcher-program/"}, {"title": "Google DeepMind Careers", "url": "https://deepmind.google/about/careers/"}]
+    },
+    "phd": {
+      "programmes": "Google PhD Fellowship (PhD fellowship in computer science and related fields, including Robotics under Machine Learning/Machine Perception)",
+      "language": ["Not stated"],
+      "academic": ["Full-time PhD student, not a Google employee or close family member, and not holding an equivalent industry award (government/non-profit awards are allowed)", "The university must be an accredited research institution that awards PhDs in CS or related fields", "East Asia: students who will have finished most of their PhD coursework within the award year and have enough research time left", "Previous PhD Fellowship recipients cannot reapply"],
+      "special": ["Students cannot apply themselves; the university must nominate them; East Asia allows at most 3 nominees per university", "East Asia: 1-year award, USD 10K (stipend, research activities, travel)", "East Asia documents: a cover sheet signed by the department head, a 1-page CV of the advisor, 2-3 recommendation letters, 2 essays of 350 words, transcript", "The web page does not say which countries are in the East Asia zone, so it cannot be confirmed whether students at universities in Korea are eligible; ask phdfellowship@google.com"],
+      "docs": ["See special: East Asia documents"],
+      "deadlines": [{"label": "2026 round (closed)", "date": "2026-04-30", "note": "Opened 2026-03-05, decisions by 2026-08-31, announced by 2026-10-31; next round not yet announced"}],
+      "fees": "East Asia USD 10K for 1 year; Southeast Asia up to 3 years at USD 10K per year; Canada/US up to 2 years at USD 85K per year",
+      "how": "Those doing a PhD in Korea need their department/university to nominate them when the round opens (Mar-Apr), with the university's official representative submitting the application; ask your advisor and the research office in advance",
+      "src": [{"title": "Google PhD Fellowship", "url": "https://research.google/programs-and-events/phd-fellowship/"}]
+    },
+    "job": {
+      "programmes": "Research Scientist, Research Engineer, Software Engineer at Google DeepMind (London, Bay Area, Bangalore, Cambridge US, Montreal, New York City, Paris, Tokyo, Toronto, Zurich)",
+      "language": ["Not stated"],
+      "academic": ["Research Scientists generally hold a PhD (per the careers page)"],
+      "special": ["Interview process: 30-minute recruiter call (possibly with a hiring manager) → 2-3 skills interviews → final with the team lead/leaders → offer", "No text on visa sponsorship found on the pages that could be read"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "",
+      "how": "Search for positions on the Google Careers site (DeepMind company) and apply online; the current robotics position list could not be read with automated tools",
+      "src": [{"title": "Google DeepMind Careers", "url": "https://deepmind.google/about/careers/"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Google PhD Fellowship",
+      "levels": ["phd"],
+      "amount": "East Asia: USD 10K (1 year); Southeast Asia: USD 10K per year (up to 3 years); Canada/US: USD 85K per year (up to 2 years); Europe/Middle East: annual bursary varying by country",
+      "covers": "stipend, research activities, travel (per the East Asia text)",
+      "eligibility": "Full-time PhD student nominated by the university; East Asia requires most coursework to be done",
+      "special": "Cannot apply yourself; the university must nominate (East Asia at most 3 per university); cannot hold an equivalent industry award; it is not stated which zone South Korea is in",
+      "deadline": "2026-04-30",
+      "deadline_note": "The 2026 round is closed (decisions by 2026-08-31); the next year's round is expected around Mar-Apr, not yet announced",
+      "url": "https://research.google/programs-and-events/phd-fellowship/"
+    }
+  ],
+  "unverified": [
+    "The Google Careers page (job list) could not be read, so open robotics positions and specific requirements are unknown",
+    "The google.com/about/careers Student Researcher page shows no details; the deepmind.google page was used instead",
+    "No readable research internship / residency page (e.g. AI Residency) found this round (web search quota ran out before checking)",
+    "Unconfirmed whether South Korea is in the East Asia zone of the Google PhD Fellowship",
+    "No text on visa sponsorship found"
+  ]
+}

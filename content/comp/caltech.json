@@ -1,0 +1,67 @@
+{
+  "inst": "caltech",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "Mechanical and Civil Engineering (MCE) – ใบสมัครเข้าศึกษาต่อและ offer ในปีทั่วไป (ครอบคลุม Applied Mechanics, Civil, Mechanical)",
+      "value": "ใบสมัคร 250–300 ใบ · offer 25–30 ใบ ต่อปีทั่วไป",
+      "year": "ไม่ระบุปี ('in a typical year')",
+      "official": true,
+      "note": "ทุกสัญชาติ; ไม่ใช่เฉพาะ ME; offer ≠ รับเข้าเรียน",
+      "src": {
+        "title": "MCE – Graduate Programs",
+        "url": "https://www.mce.caltech.edu/academics/grad"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "สัดส่วนผู้ได้รับเข้า Caltech ที่ได้รับแพ็กเกจ tuition + stipend",
+      "value": "เฉลี่ย > 98% ของผู้ได้รับ offer ได้รับแพ็กเกจเงินสนับสนุน",
+      "year": "ไม่ระบุปี",
+      "official": true,
+      "note": "ข้อยกเว้นหลักคือ terminal master's",
+      "src": {
+        "title": "Graduate Studies – FAQ for applicants",
+        "url": "https://gradoffice.caltech.edu/admissions/faq-applicants"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "ผลการเรียนของผู้สมัครที่สำเร็จ",
+      "value": "ส่วนใหญ่ US GPA ≥ 3.5 (4.0 scale) และ/หรือ top 5–10% ของรุ่น; ไม่มี GPA ขั้นต่ำ",
+      "year": "2026",
+      "official": true,
+      "note": "อ้างอิง 'most successful applicants'",
+      "src": {
+        "title": "Graduate Studies – FAQ for applicants",
+        "url": "https://gradoffice.caltech.edu/admissions/faq-applicants"
+      }
+    },
+    {
+      "level": "intern",
+      "what": "SURF – สัดส่วนผู้สมัครที่ได้รับรางวัลในอดีต",
+      "value": "> 85% ของผู้สมัครได้ SURF",
+      "year": "ไม่ระบุปี ('in the past')",
+      "official": true,
+      "note": "คำตอบในหัวข้อ FAQ สำหรับ Caltech applicants; นักศึกษาภายนอกหา mentor ยากกว่า และ Beam ไม่เข้าเกณฑ์",
+      "src": {
+        "title": "SURF FAQs",
+        "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/faqs"
+      }
+    }
+  ],
+  "signals": [
+    "GSO: 'Admission to Caltech graduate study is highly competitive'; คณะกรรมการอาจารย์ตรวจทุกส่วนและมองหาการ 'จับคู่ระหว่างอาจารย์กับงานวิจัยของผู้สมัคร'",
+    "PhD ตั้งใจรับน้อย (MCE ~25–30 offers ต่อปีในทุกสาขา) และอยู่ในระบบ option เดียวต่อรอบ",
+    "การลงทะเบียน PhD ต้องมีหลักฐาน work authorization — เป็นด่านสำหรับต่างชาติที่ต้องสอบถามตรงกับ option",
+    "AMBER Lab ไม่มีหน้า Join; SURF ต้องมี mentor ก่อน และแหล่งทางการระบุว่า visiting students 'may have a harder time finding a mentor'",
+    "Terminal master's มีเพียง Aeronautics, EE, Space Engineering และสถาบันไม่ให้ทุน master's โดยทั่วไป"
+  ],
+  "read": "ประเมิน (ไม่ใช่ข้อเท็จจริง): Caltech รับน้อยมากต่อสาขา แต่ผู้รับมีทุนเต็ม; สำหรับ Beam ที่จะมี master's จาก Kookmin และงานวิจัยด้าน legged control การสมัคร ME หรือ CDS (ใกล้ AMBER/Chung) ในรอบ Dec 2028 เป็นการแข่งกับผู้สมัครระดับสูงสุด ควรเตรียมผลงานระดับ ICRA/IROS/CDC และจดหมายแนะนำแข็งแรง; ฝึกงานก่อนหน้านั้นไม่มีโปรแกรมทางการที่เปิดให้ผู้เรียนโท.",
+  "unverified": [
+    "จำนวนผู้สมัครและอัตรารับของ CDS/CMS, ME เฉพาะปี และของนักศึกษาต่างชาติ",
+    "สถิติของ AMBER Lab (จำนวนที่รับต่อปี)",
+    "สถิติ postdoc / job"
+  ]
+}

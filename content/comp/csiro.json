@@ -1,0 +1,26 @@
+{
+  "inst": "csiro",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "intern",
+      "what": "CSIRO Undergraduate Vacation Studentships รอบ 2024/25: จำนวนตำแหน่งที่เสนอ",
+      "value": "มากกว่า 100 ตำแหน่ง (CSIRO เรียกว่า highly sought after)",
+      "year": "2024/25",
+      "official": true,
+      "note": "เปิดหน้า CSIRO เองไม่ได้ (503) ตัวเลขมาจากข้อความสรุปในผลค้นหา ไม่พบจำนวนผู้สมัคร และโปรแกรมนี้สำหรับนักศึกษาปริญญาตรี",
+      "src": {
+        "title": "Undergraduate vacation studentships (CSIRO)",
+        "url": "https://www.csiro.au/en/careers/Scholarships-student-opportunities/Undergraduate-Studentships/Undergraduate-vacation-studentships"
+      }
+    }
+  ],
+  "signals": [
+    "CSIRO เรียกโปรแกรม vacation studentship ว่า highly sought after"
+  ],
+  "read": "โปรแกรม vacation สำหรับ undergraduate จึงไม่ตรงกับสถานะนักศึกษาปริญญาโทของเขา ส่วน postdoc/ตำแหน่งวิจัยต้องดูรายตำแหน่ง ไม่มีตัวเลขการแข่งขัน",
+  "unverified": [
+    "จำนวนผู้สมัครของ vacation studentship และ CERC postdoc",
+    "สิทธิ์ของนักศึกษาต่างชาติ"
+  ]
+}

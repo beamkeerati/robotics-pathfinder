@@ -1,0 +1,86 @@
+{
+  "inst": "usyd",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "Doctor of Philosophy (Engineering) at the Faculty of Engineering — normally 3 to 3.5 years, covering engineering, computer science and project management; robotics is done at the Australian Centre for Robotics (ACFR). There is a Joint PhD (the supervisor must submit a proposal and an individual student agreement is made) and master's by research / MPhil. Taught in English",
+      "language": [
+        "The IELTS requirement for the PhD (Engineering) does not appear in the English Language Proficiency table (Nov 2025 edition) that could be read (the table gives requirements only for other faculties, e.g. Business 7.0/6.5 in every band; for Engineering it lists only some coursework programmes at 7.0 with no band below 6.0) — see unverified",
+        "The application page says the language requirement depends on the course, country and educational background, and there is a tool to check whether a test is needed"
+      ],
+      "academic": [
+        "Must have real research experience (thesis/major project) equivalent to Australian honours, a master by research, or a coursework master's with a dissertation",
+        "PhD: first-class honours bachelor's degree or a master's with high grades and a substantial research component, or an equivalent qualification showing research potential",
+        "University grade guide: honours class I ≈ WAM above 80, class II ≈ WAM 75–80 (equivalents from other universities are set case by case)"
+      ],
+      "special": [
+        "You must find a supervisor before submitting the application (see Sydney Profiles > research projects & activities) — except Law/Business School",
+        "You must prepare a research proposal linked to the supervisor's work",
+        "The official pages set no minimum number of publications",
+        "Apply via the How to apply for postgraduate research page (submit the admission application and attach complete documents through the Sydney Courses system), then submit the RTP scholarship form separately",
+        "You must hold an unconditional offer before the scholarship closing date; for off-shore applicants the final scholarship result comes later than for on-shore in the RP3&4 round"
+      ],
+      "docs": ["Transcripts and degree certificates", "research proposal", "English-language evidence if needed", "RTP/USYDIS application form (submitted separately)", "Confirmed supervisor details"],
+      "deadlines": [
+        {"label": "RTP/USYDIS scholarship (International) — starting Research Period 1 and 2, 2027", "date": "2026-09-11", "note": "Results from 10 Nov 2026; final results 17 Dec 2026"},
+        {"label": "RTP/USYDIS scholarship — starting Research Period 3 and 4, 2027", "date": "2026-12-18", "note": "Results from 26 Feb 2027; off-shore final results 18 May 2027, on-shore 30 Jun 2027"},
+        {"label": "RTP/USYDIS scholarship — starting Research Period 1 and 2, 2028", "date": "2027-09-10", "note": "Results from 16 Nov 2027; use this round as a guide for the round before 2029 (2029 dates not yet announced)"}
+      ],
+      "fees": "RTP Stipend or USYDIS recipients get a Fee Offset / Tuition Fee Scholarship of 100% for up to 14 research periods (RTP includes OSHC) — the full international tuition amount was not found on the pages that could be read. Scholarship holders get a stipend of AUD 44,293/year (2027 rate) (the scholarship page says nothing about tax)",
+      "how": "Find a supervisor at ACFR (or another department) → write a research proposal → submit the admission application and documents through the Sydney Courses system before the scholarship round closes → submit the RTP form separately before the same closing date → receive the unconditional offer + scholarship result",
+      "src": [
+        {"title": "How to apply for postgraduate research", "url": "https://sydney.edu.au/study/applying/how-to-apply/postgraduate-research.html"},
+        {"title": "RTP scholarships – International", "url": "https://sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"},
+        {"title": "Postgraduate engineering research and PhDs", "url": "https://www.sydney.edu.au/engineering/study/postgraduate-research.html"}
+      ]
+    },
+    "ms": {
+      "programmes": "Faculty of Engineering coursework master's degrees that appear in the postgraduate-courses page listing: Master of Engineering (Electrical Engineering, Mechanical Engineering, Software Engineering, Advanced Manufacturing, Biomedical, etc.), Master of Professional Engineering (Aerospace, etc.) and Master of Computer Science / Master of Data Science — no course clearly named robotics/mechatronics in the listing read; the research route is master by research / MPhil",
+      "language": ["Faculty of Engineering coursework programmes in the table: Complex Systems, Project and Program Management, Transport = IELTS overall 7.0 with no band below 6.0; for other programmes see each course page (no figure found)"],
+      "academic": ["Master by research / MPhil: class 1 or 2 honours bachelor's degree or an equivalent qualification showing research experience"],
+      "special": ["Master by research needs a supervisor before applying, as for the PhD"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "Not found on the web — the University of Sydney course pages do not load tuition figures (script-rendered)",
+      "how": "Not Beam's main route (he is doing the master's at Kookmin) — if interested see the course pages at sydney.edu.au/courses",
+      "src": [
+        {"title": "Postgraduate courses — Faculty of Engineering", "url": "https://www.sydney.edu.au/engineering/study/postgraduate-courses.html"},
+        {"title": "English language proficiency tables (Nov 2025)", "url": "https://www.sydney.edu.au/content/dam/corporate/documents/about-us/governance-and-structure/academic-board/ab-standards---guidelines-/english-language-proficiency-tables.pdf"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Australian Government Research Training Program (RTP) Stipend Scholarship — International (University of Sydney)",
+      "levels": ["phd", "ms"],
+      "amount": "AUD 44,293 per year (2027 rate) + relocation allowance + thesis allowance",
+      "covers": "Living costs; stipend holders automatically get the RTP Fee Offset (100% tuition for up to 14 research periods + OSHC)",
+      "eligibility": "International students applying for or enrolled in an HDR at Sydney; awarded competitively; preference goes to those intending to study a PhD who have not previously held a comparable Australian government/university scholarship",
+      "special": "You must submit the admission application with complete documents before the scholarship round closes, then submit the RTP form separately; you must hold an unconditional offer by the closing date",
+      "deadline": "2026-09-11",
+      "deadline_note": "Research Period 1&2 round for 2027 (results 10 Nov 2026); the next round, for RP1&2 2028, closes 10 Sep 2027",
+      "url": "https://sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"
+    },
+    {
+      "name": "University of Sydney International Stipend Scholarship (USYDIS) + University of Sydney Tuition Fee Scholarship",
+      "levels": ["phd", "ms"],
+      "amount": "AUD 44,293 per year (2027 rate) + relocation and thesis allowance",
+      "covers": "Living costs; USYDIS recipients automatically get the Tuition Fee Scholarship covering 100% tuition for up to 14 research periods",
+      "eligibility": "International students applying for or enrolled in an HDR; awarded competitively; the same preference as RTP",
+      "special": "Submitted together with RTP on a single form (same timetable)",
+      "deadline": "2026-09-11",
+      "deadline_note": "RP1&2 round for 2027; see the same timetable as RTP",
+      "url": "https://sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"
+    }
+  ],
+  "unverified": [
+    "IELTS/TOEFL requirement for the Faculty of Engineering PhD and master by research (the Nov 2025 language table has no line for Engineering research degrees; a secondary website says IELTS 6.5 with no band below 6.0 but it is not an official page)",
+    "International tuition for the PhD/master's (no figure found)",
+    "Robotics/mechatronics coursework master's: no clearly named course found, and the course requirements/tuition could not be read",
+    "Summer/vacation research or internship programmes for international students from universities outside Australia at ACFR/Sydney: no official page found (the web search budget ran out before this page was checked)",
+    "Student visa requirements: the University of Sydney visa pages were not read (the application page advises allowing time for visa processing)",
+    "Number of referees and the official document list for the HDR",
+    "Faculty of Engineering scholarships / ACFR project-funded scholarships open to international applicants: no readable page found",
+    "The RTP scholarship round for 2029 entry has not been announced (the timetable covers up to 2028)"
+  ]
+}

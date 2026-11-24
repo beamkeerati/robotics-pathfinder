@@ -1,0 +1,135 @@
+{
+  "inst": "qut",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Master of Robotics and Artificial Intelligence (1.5 years full-time, CRICOS 111159J) and Master of Advanced Robotics and Artificial Intelligence (2 years, CRICOS 114880D, code EN72), both at Gardens Point (Brisbane), taught in English, with a single intake in February; includes industry projects. QUT also has a Master of Philosophy (MPhil, research master's) — QCR says every topic can be done as either a PhD or an MPhil",
+      "language": [
+        "IELTS Academic 6.5 overall and 6.0 in every skill (Listening/Reading/Writing/Speaking) — table for the Master of Robotics and AI",
+        "Equivalents: TOEFL iBT Australia 79 (Listening 16, Reading 16, Writing 19, Speaking 19); PTE Academic 59 (50+ in every skill); Cambridge C1 Advanced 169",
+        "Everyone must meet the requirement before applying, or use another pathway QUT accepts (see each course's English language requirements guide)"
+      ],
+      "academic": [
+        "Master of Advanced Robotics and AI: a 4-year engineering bachelor's in a related field (aerospace, computer & software systems, electrical, electronics, mechatronics etc.) with a GPA of at least 4.00 on QUT's 7-point scale; or a 3-year engineering bachelor's + at least 2 years of professional robotics experience",
+        "Master of Robotics and AI: the admission page uses similar conditions (4 years with GPA 4.00 or 3 years + 2 years' experience) — must be a related engineering field"
+      ],
+      "special": [
+        "It is a coursework master's, so you need no supervisor before applying, and the official page sets no publication requirement",
+        "Applicants from some countries must apply through QUT agents (the research application page lists them: Asia such as Bangladesh, India, Nepal, Pakistan, Myanmar, Mongolia etc.) — Thailand is not on that list; QUT assesses GTE under the simplified student visa framework (text from the HDR how-to-apply page)"
+      ],
+      "docs": ["Academic transcript and degree certificate", "English proof", "The full document list for the robotics course programmes is not given on the pages read"],
+      "deadlines": [],
+      "fees": "Not found on the web — the course's (international) tuition is loaded by a script on the page, so the figures could not be read",
+      "how": "Choose a course from QUT's International > Engineering page → check the course's entry requirements → apply online (Apply now) for the February intake. If you want a purely research route, use the MPhil/PhD route (EOI + supervisor) instead",
+      "src": [
+        {"title": "Master of Robotics and Artificial Intelligence (QUT, international view)", "url": "https://www.qut.edu.au/courses/master-of-robotics-and-artificial-intelligence?international"},
+        {"title": "Master of Advanced Robotics and Artificial Intelligence (QUT, international view)", "url": "https://www.qut.edu.au/courses/master-of-advanced-robotics-and-artificial-intelligence?international"},
+        {"title": "QUT International — Engineering", "url": "https://www.qut.edu.au/study/international/engineering"}
+      ]
+    },
+    "phd": {
+      "programmes": "Doctor of Philosophy (PhD) and Master of Philosophy (MPhil) at the QUT Centre for Robotics — 5 research programs: Physical interaction, Perception and localisation, Visual learning and understanding, Decision and control, Human-robot interaction; taught in English",
+      "language": [
+        "IELTS Academic 6.5 overall and 6.0 in every skill (how-to-apply page table); TOEFL iBT 79 (L16 R16 W21 S18); PTE Academic 58 (50 in every skill); Cambridge 176 (169 in every skill)",
+        "You must meet the English requirement before submitting an EOI; if you cannot reach a test centre because of world events, you can submit an EOI with a document explaining this, but you must pass before a full offer"
+      ],
+      "academic": [
+        "A bachelor's degree with First Class Honours or Second Class Division A (or equivalent), or a master's/professional doctorate (coursework or research)",
+        "For a coursework master's, at least about 25% of the programme must be research, with a GPA of at least 5.0 on QUT's 7-point scale and evidence of research experience/potential",
+        "QUT's 'eligibility check' tool is not suitable for graduates of more than 10 years ago"
+      ],
+      "special": [
+        "You need a supervisor's written acceptance before submitting an EOI (QCR: email the supervisor and ask for support before step 2)",
+        "A research proposal (using the field's template) approved by the supervisor is required; submit the EOI through the online form → if successful you are invited to submit a full application → result within 6–8 weeks (scholarship rounds may take longer)",
+        "The official page sets no number of publications, but QUT's PhD page says 'publishing is encouraged'",
+        "You must study full-time, on campus (internal), to get most scholarships",
+        "Applicants of some nationalities must apply through QUT-approved agents — Thailand is not on the list on the how-to-apply page"
+      ],
+      "docs": ["transcript + degree certificate", "English proof", "research proposal (field template)", "supervisor's supporting statement", "EOI supporting documents per the online form (the number of referees is not stated on the pages read)"],
+      "deadlines": [
+        {"label": "2027 Annual Scholarship Round (QUT) — international applicants", "date": "", "note": "Closes 31 July 11.59pm AEST every year (opens 1 Apr); results by email from 21 Nov; scholarships start between Jan and Jul after the round closes; domestic applicants close 31 Aug"},
+        {"label": "EOI for admission (no central scholarship requested)", "date": "", "note": "Can be submitted all year round"}
+      ],
+      "fees": "International students who receive a QUT stipend scholarship, or a scholarship paid by an external organisation through an agreement with QUT, automatically receive a tuition fee sponsorship (cannot be applied for separately; if another scholarship already offsets tuition, it is not doubled). Without a scholarship, no international tuition figure was found on the pages read. PhD students with an RTP Stipend receive a living allowance of AUD 38,310/year (1 Jan 2027 rate) — see the scholarships section",
+      "how": "Choose a supervisor and topic from QCR's PhD topics page → email to ask for support → write the research proposal together → meet the English requirement → submit the online EOI (tick the scholarship request in the 'financial details' section if you want to enter the annual scholarship round; no separate scholarship form is needed) → full application → offer",
+      "src": [
+        {"title": "How to apply — QUT research degrees", "url": "https://www.qut.edu.au/research/study-with-us/how-to-apply"},
+        {"title": "Doctor of Philosophy (QUT)", "url": "https://www.qut.edu.au/research/study-with-us/phd"},
+        {"title": "PhDs and Masters (QUT Centre for Robotics)", "url": "https://research.qut.edu.au/qcr/engagement/study-with-us/"},
+        {"title": "Applying for a research scholarship (QUT)", "url": "https://www.qut.edu.au/research/study-with-us/scholarships/applying-for-scholarships"}
+      ]
+    },
+    "intern": {
+      "programmes": "QCR accepts short/long-term visitors (sabbatical, industry placement) and is part of the InterAct mobility program; the QUT Vacation Research Experience Scheme (VRES) is open only to current QUT bachelor's students (and some coursework master's students)",
+      "language": ["The official page states no language requirement for visitors"],
+      "academic": ["Visitor: must have an outstanding research record for their career stage, a clear project matching a QCR program, and an affiliation with a matching research organisation", "You must know which QCR researcher you will work with, and intend to submit at least 1 paper to a top journal during the visit"],
+      "special": ["QCR provides a desk, a computer and access to facilities but does not help with travel and accommodation; visitors must give at least 1 seminar", "InterAct: the members listed are KIT, CMU, HKUST, Waseda, NICT, IIT, USC, NAIST, Stanford, Bielefeld — Kookmin is not on the list", "VRES pays a stipend of AUD 2,500 per project of 6–10 weeks (Nov–Feb), but eligibility requires being a QUT student, so it is not open to students from other universities"],
+      "docs": ["An email to the QCR team naming the researcher of interest, start date, duration, project outline and publication goal"],
+      "deadlines": [],
+      "fees": "No fee stated; visitors are responsible for their own travel/accommodation (QCR does not help)",
+      "how": "Contact QCR (Visits, placements and tours page) stating the target researcher, period and project outline — if you are a visiting student during the master's, ask your supervisor at Kookmin to introduce you",
+      "src": [
+        {"title": "Visits, placements and tours (QCR)", "url": "https://research.qut.edu.au/qcr/engagement/visit-exchange-opportunities/"},
+        {"title": "QUT Vacation Research Experience Scheme", "url": "https://www.qut.edu.au/study/research-degrees/qut-vacation-research-experience-scheme"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "QCR has Research Fellow positions (on the Research Staff page) and a Join Us page linking to the list of vacancies and the form 'Work with us: Expressions of Interest'",
+      "language": [],
+      "academic": ["No official criteria found on the pages read — each announcement sets its own"],
+      "special": ["Positions are announced under the Jobs section of the QCR site; there is an EOI form for people who want to join the team"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "Salary not found on the QCR pages",
+      "how": "See the announcements at research.qut.edu.au/qcr (Join Us) or send an EOI to QCR",
+      "src": [
+        {"title": "Join Us (QCR)", "url": "https://research.qut.edu.au/qcr/join-us/"},
+        {"title": "Research Staff (QCR)", "url": "https://research.qut.edu.au/qcr/people/research-staff/"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Research Training Program (RTP) Stipend Scholarship (QUT)",
+      "levels": ["ms", "phd"],
+      "amount": "AUD 38,310 per year (full-time) from 1 Jan 2027 (2026: AUD 37,010), paid fortnightly, indexed annually; thesis allowance AUD 420 (master by research) / 840 (PhD)",
+      "covers": "Living allowance + RTP Fees Offset (tuition); an interstate relocation allowance of AUD 1,520 (for those moving between states within the country)",
+      "eligibility": "Research degree applicants who meet the admission and English requirements at the time of applying and do not hold another living allowance scholarship; the scholarship page says it is open to Australian, Australian/NZ and International applicants",
+      "special": "The number of scholarships per year is not fixed; competition follows each faculty's criteria; most require full-time, on-campus study",
+      "deadline": "",
+      "deadline_note": "2027 round (Annual Scholarship Round): international applicants close 31 July 11.59pm AEST every year; results from 21 Nov; no separate scholarship form needed, select it in the financial details section of the EOI",
+      "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/research-training-program-stipend"
+    },
+    {
+      "name": "QUT Postgraduate Research Award (QUTPRA)",
+      "levels": ["ms", "phd"],
+      "amount": "",
+      "covers": "Only described as a central scholarship supporting students with outstanding research potential (the scholarship's details page could not be read because of Cloudflare)",
+      "eligibility": "No details found",
+      "special": "Awarded in the same annual scholarship round as the RTP",
+      "deadline": "",
+      "deadline_note": "QUT's annual round: international applicants close 31 July every year",
+      "url": "https://www.qut.edu.au/research/study-with-us/scholarships/applying-for-scholarships"
+    },
+    {
+      "name": "Supervisor / grant-provided PhD scholarships (QCR)",
+      "levels": ["phd"],
+      "amount": "Not found on the web (depends on the project)",
+      "covers": "Scholarships tied to a supervisor's project or grant",
+      "eligibility": "Depends on the project announcement; ask the professor you contact",
+      "special": "QCR says it has a list of 'PhD Scholarship opportunities' that is 'somewhat up to date'",
+      "deadline": "",
+      "deadline_note": "No fixed closing date",
+      "url": "https://research.qut.edu.au/qcr/engagement/study-with-us/"
+    }
+  ],
+  "unverified": [
+    "International tuition for the Master of Robotics and AI / Advanced Robotics and AI (figures load via JavaScript and could not be read)",
+    "International PhD/MPhil tuition without a scholarship (the PhD page gives no figure)",
+    "Details of QUTPRA (page blocked by Cloudflare) and the CSIRO Postgraduate Top-Up / Data61 PhD Scholarship at QUT (the qut.edu.au/study/fees-and-scholarships page was blocked, 403)",
+    "Number of referees and the full document list for the PhD",
+    "QUT's QS 2026 ranking was not read from the QS site (403); the figure 226 appears only on secondary sites (soledu.net, IDP)",
+    "Summer/vacation research programmes at QUT for international students from universities outside Australia: none found (VRES is open to QUT students)",
+    "Student visa requirements: only the GTE/simplified student visa framework text on the how-to-apply page was read; the full visa page was not read"
+  ]
+}

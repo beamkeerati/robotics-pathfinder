@@ -1,0 +1,69 @@
+{
+ "inst": "edinburgh",
+ "checked": "2026-11-24",
+ "city": "Edinburgh",
+ "currency": "GBP",
+ "monthly": {
+  "rent": {
+   "low": 752,
+   "high": 1249,
+   "note": "ที่พักและสาธารณูปโภค: £752 (เอกชน) ถึง £1,249 (ที่พักนักศึกษาเอกชน); ค่าเฉลี่ย £978"
+  },
+  "food": {
+   "low": 248,
+   "high": 248,
+   "note": "อาหารและของใช้ (อิงราคา Tesco)"
+  },
+  "transport": {
+   "low": 58,
+   "high": 58,
+   "note": "ตั๋วรถบัสท้องถิ่น (อายุ 22+)"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "phone": {
+   "low": 12,
+   "high": 12,
+   "note": "SIM-only"
+  },
+  "other": {
+   "low": 246,
+   "high": 246,
+   "note": "สังสรรค์ สันทนาการ สุขภาวะ"
+  }
+ },
+ "official_total": "Edinburgh (หน้า postgraduate living costs 2026-27): £1,542 ต่อเดือน (£18,504 ต่อปี) สำหรับนักศึกษาโสด; มหาวิทยาลัยเตือนว่า 'ไม่แนะนำให้ตั้งงบตามตัวเลขนี้'",
+ "official": true,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "ทุนปริญญาเอก UKRI ขั้นต่ำ £21,805 ต่อปี (London weighting £23,805) สำหรับ 1 ต.ค. 2026 ตามหน้า UKRI ซึ่งไม่พูดถึงภาษี; หน้าทุนวิจัยของ University of Bristol ระบุว่า 'Payments are in the form of a stipend, which is not considered taxable income' และ 'Full-time postgraduate research students are not deemed to be employed by the University' (ใช้เป็นหลักฐานว่า stipend ไม่เสียภาษี; เงินที่ได้จากสอนหรือเป็นลูกจ้างแยกต่างหากอาจต้องเสียภาษี — ยังไม่ได้ยืนยันกับหน้า HMRC)"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "UKRI - Get a studentship to fund your doctorate",
+   "url": "https://www.ukri.org/apply-for-funding/studentships-and-doctoral-training/get-a-studentship-to-fund-your-doctorate/"
+  },
+  {
+   "title": "University of Bristol - PhD studentships: terms and conditions",
+   "url": "https://www.bristol.ac.uk/fees-funding/postgraduate/terms-conditions/"
+  },
+  {
+   "title": "GOV.UK - Student visa: money you need (UKVI maintenance)",
+   "url": "https://www.gov.uk/student-visa/money"
+  },
+  {
+   "title": "University of Edinburgh - Postgraduate living costs",
+   "url": "https://study.ed.ac.uk/postgraduate/fees-funding/living-costs"
+  }
+ ],
+ "unverified": [
+  "ประกันสุขภาพ: ไม่มีในตาราง",
+  "ค่าเดินทางเฉพาะรถบัส",
+  "UKVI £1,171 ต่อเดือน (นอกลอนดอน) เป็นเกณฑ์วีซ่า ไม่ใช่งบของ Edinburgh"
+ ]
+}

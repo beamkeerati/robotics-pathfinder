@@ -1,0 +1,85 @@
+{
+ "inst": "tohoku",
+ "checked": "2026-11-24",
+ "city": "Sendai",
+ "currency": "JPY",
+ "monthly": {
+  "rent": {
+   "low": 13000,
+   "high": 60000,
+   "note": "low = หอพักมหาวิทยาลัย 13,000-33,900 เยน (ยังมีค่าบำรุงรักษา); high = ห้องเช่าเอกชน 40,000-60,000 เยน ไม่รวมค่าน้ำไฟ"
+  },
+  "food": {
+   "low": 40000,
+   "high": 60000,
+   "note": "low = 40,000 (หน้า expenses ของ Tohoku); high = 60,000 (หน้า living cost)"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบข้อมูลบนเว็บ (หน้าทางการไม่แยกค่าเดินทาง)"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลข: ต้องสมัคร National Health Insurance (และ National Pension ถ้าอายุ 20 ปีขึ้นไป) และประกันนักศึกษา แต่หน้าไม่ระบุจำนวนเงิน; MEXT ครอบคลุมค่าเล่าเรียนไม่ใช่ประกัน"
+  },
+  "phone": {
+   "low": 10000,
+   "high": 10000,
+   "note": "10,000 เยน (หน้า expenses ของ Tohoku); หน้า living cost ระบุเฉพาะโทรศัพท์บ้าน 2,000 เยน + ค่าใช้"
+  },
+  "other": {
+   "low": 30000,
+   "high": 32000,
+   "note": "รวมค่าสาธารณูปโภคและอื่น ๆ: low = 10,000 + 20,000 (หน้า expenses); high = 12,000 (สาธารณูปโภค หน้า living cost) + 20,000 — เป็นผลบวกของตัวเลขที่หน้าระบุ"
+  }
+ },
+ "official_total": "Tohoku ประเมินค่าใช้จ่ายรายเดือน 80,000-150,000 เยน (หน้า Living cost); หน้า Expenses สรุปหอพักเป็น ~137,650-180,900 เยน รวมค่าเล่าเรียน (คำนวณเอง); ค่าเฉลี่ยทั้งประเทศของ JASSO 105,000 เยน (นักศึกษาต่างชาติที่จ่ายเอง ปี 2023 ไม่รวมค่าเล่าเรียน)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": true,
+  "salary_deduction_pct": null,
+  "note": "LEAP incentive stipend จัดเป็น miscellaneous income ต้องยื่นภาษีเอง (kakutei shinkoku); ไม่พบข้อความทางการเรื่องภาษีของ stipend MEXT และไม่พบอัตราหักเงินเดือนในหน้าทางการ"
+ },
+ "one_off": [
+  {
+   "label": "ค่าสมัครสอบ IMAC-G (ผู้ได้ MEXT ไม่ต้องจ่าย)",
+   "amount": 30000,
+   "currency": "JPY"
+  },
+  {
+   "label": "ค่าแรกเข้า (provisional; President Fellowship ครอบคลุม)",
+   "amount": 282000,
+   "currency": "JPY"
+  }
+ ],
+ "src": [
+  {
+   "title": "Tohoku University: Living cost",
+   "url": "https://sup.bureau.tohoku.ac.jp/en/life-e/cost-e/"
+  },
+  {
+   "title": "Tohoku University: Expenses for international students",
+   "url": "https://sup.bureau.tohoku.ac.jp/en/pre-arrival-e/expenses-e/"
+  },
+  {
+   "title": "Study in Japan: Cost of living",
+   "url": "https://studyinjapan.go.jp/en/life/cost-of-living/"
+  },
+  {
+   "title": "TU-AGS LEAP Program (PDF)",
+   "url": "https://pgd.tohoku.ac.jp/data/r7/LEAP_E20260306.pdf"
+  },
+  {
+   "title": "IMAC-G Application Guidelines 2026 (PDF)",
+   "url": "https://www.imac.mech.tohoku.ac.jp/media/files/admission/admission/2026/IMAC-G/2026_IMAC-G_Int_AdmissionGuideline_251021.pdf"
+  }
+ ],
+ "unverified": [
+  "ค่าเดินทางและค่าประกัน (National Health Insurance) ไม่พบตัวเลข",
+  "ปีของตัวเลขบนหน้า Living cost ไม่ระบุ (ภาพประกอบอัปโหลดราวปี 2021) จึงอาจล้าสมัย; หน้า Expenses ก็ไม่ระบุปี",
+  "เงินมัดจำและค่าเช่าแรกเข้าของที่พัก (ไม่พบในหน้าที่เปิดอ่าน)",
+  "อัตราหักภาษี/ประกันสังคมจากเงินเดือน (ไม่มีหน้าทางการ) — ไม่ใช้ เพราะรายได้ส่วนใหญ่เป็น stipend"
+ ]
+}

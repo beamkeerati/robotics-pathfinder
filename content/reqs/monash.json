@@ -1,0 +1,166 @@
+{
+  "inst": "monash",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Master of Advanced Engineering — Robotics Engineering specialisation (เรียกว่า Master of Advanced Robotics Engineering) แบบ coursework สอนภาษาอังกฤษ, Faculty of Engineering, วิทยาเขต Clayton ออสเตรเลีย; เป็นหลักสูตรจ่ายค่าเล่าเรียนเต็ม ไม่มีสตายเปนด์ (ต่างจากสาย research ระดับ phd)",
+      "language": [
+        "ผู้สมัครต้องผ่านเกณฑ์ภาษาอังกฤษของมหาวิทยาลัย (หน้าหลักสูตรไม่ใส่คะแนนในหน้า)",
+        "หน้า English requirements ที่อ่านได้เป็นของ graduate research: Engineering IELTS รวม 6.5 ทุกทักษะไม่ต่ำกว่า 6.0 — ไม่ยืนยันว่า coursework ใช้ตัวเลขเดียวกัน"
+      ],
+      "academic": [
+        "ปริญญาตรีวิศวกรรม 4 ปี (หรือเทียบเท่า) สาขาที่เกี่ยวข้องกับ specialisation ตามที่คณะอนุมัติ",
+        "เกรดเฉลี่ยอย่างน้อย High Credit (65%)",
+        "เหมาะกับผู้ที่ต้องการต่อด้านหุ่นยนต์/ระบบอัตโนมัติ/AI"
+      ],
+      "special": [
+        "ไม่ต้องหาอาจารย์ที่ปรึกษาก่อนสมัคร (หลักสูตร coursework หน้าไม่ระบุ)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์",
+        "หน้าทางการไม่ระบุว่าต้องใช้ภาษาอื่นนอกจากอังกฤษ"
+      ],
+      "docs": [
+        "หน้าที่อ่านไม่ได้ระบุรายการเอกสารของ coursework (ดู course page ที่ study.monash)"
+      ],
+      "deadlines": [],
+      "fees": "ปี 2027 นักศึกษาต่างชาติ A$59,740 ต่อ 48 credit points (หนึ่งปีเต็มเวลา) (ในประเทศ A$51,840); ค่าสมัครไม่พบ",
+      "how": "ตรวจ entry requirement ที่หน้า course ที่ study.monash → สมัครตามขั้นตอนบนหน้า course (ไม่ได้อ่านขั้นตอนสมัคร coursework) → ชำระค่าเล่าเรียนเอง; ทุน coursework ไม่ได้อ่านหน้าที่เกี่ยวข้อง",
+      "src": [
+        { "title": "Master of Advanced Engineering — Robotics Engineering specialisation", "url": "https://www.monash.edu/engineering/master-advanced-engineering/specialisations/robotics-engineering" }
+      ]
+    },
+    "phd": {
+      "programmes": "PhD และ Master by Research (สายวิจัย) ที่ Faculty of Engineering เช่น Mechanical, Aerospace and Mechatronics Engineering และ Electrical and Computer Systems Engineering, วิทยาเขต Clayton (สอนภาษาอังกฤษ); เป็นสายที่มีสตายเปนด์ต่างจาก coursework",
+      "language": [
+        "ผู้ไม่ได้ใช้ภาษาอังกฤษเป็นภาษาแรกต้องแสดงหลักฐาน: ผลสอบหรือ ปริญญาที่เรียนเป็นอังกฤษล้วน ≥2 ปี ในประเทศ/สถาบันที่ Monash รับรอง",
+        "Engineering/IT/Science: IELTS Academic รวม 6.5 (Reading/Listening/Speaking/Writing ไม่ต่ำกว่า 6.0)",
+        "TOEFL iBT รวม 79 (Reading 13, Listening 12, Speaking 18, Writing 21) ก่อน 21 ม.ค. 2026; ตั้งแต่ 21 ม.ค. 2026 ใช้สเกลใหม่: รวม 4.0 (R 3.5, L 3.0, S 3.5, W 4.5)",
+        "PTE Academic รวม 58 (ทุกทักษะ 50); C1 Advanced 176 (ทุกทักษะ 169)",
+        "ต้องสอบที่ศูนย์สอบ ไม่รับ home-based/online; ผลมีอายุไม่เกิน 2 ปีและต้องยังไม่หมดอายุ ณ วันเริ่มเรียน",
+        "ถ้าคะแนนไม่ถึง: Monash English Program (Standard) สำหรับ Engineering หรือ conditional offer"
+      ],
+      "academic": [
+        "PhD: ปริญญาตรี ≥4 ปี สาขาเกี่ยวข้องที่มีโครงงาน/วิทยานิพนธ์ และเกรดเฉลี่ยเทียบเท่า Honours Second Class Division A (H2A) ขึ้นไป หรือปริญญาโทที่มีงานวิจัย ≥25% ของหนึ่งปี หรือคุณวุฒิ + ประสบการณ์ที่ GRC พิจารณาเทียบเท่า",
+        "หน้า HDR scholarships ของ Engineering ให้ความสำคัญกับผู้ที่เทียบเท่า Monash H1 ขึ้นไป",
+        "Master by Research: เทียบเท่า Honours H2B (65 ขึ้นไป)",
+        "ต้องแสดงงานวิจัย/โครงงานในหลักสูตร (thesis/project) หรือประสบการณ์วิชาชีพที่เกี่ยวข้อง",
+        "ผู้สมัครหรือโครงการอาจถูกตรวจตามกฎหมายคว่ำบาตร/export control/Critical Technology ซึ่งอาจทำให้วันเริ่มเรียนล่าช้า (ปรึกษาอาจารย์)"
+      ],
+      "special": [
+        "ต้องระบุและติดต่ออาจารย์ที่ปรึกษาที่เหมาะสมก่อนยื่นใบสมัคร (Engineering: 'Before you apply, you need to identify and contact a potential supervisor'); แบบฟอร์มบังคับใส่ชื่อ supervisor ที่ต้องการ; การติดต่อไม่รับประกันที่นั่ง",
+        "ต้องส่ง research proposal (คำถามวิจัย วิธีวิจัย ความสัมพันธ์กับงานที่ Monash)",
+        "ผลงานตีพิมพ์ไม่บังคับ แต่ Engineering ขอให้แนบบทความวารสาร/การประชุมที่มี และ Monash คัดทุนจาก 'academic excellence, research outputs and prior research experience'",
+        "ทุน EASE ของ Engineering ต้อง EOI สัมภาษณ์กับอาจารย์ 5 คน ผู้สมัครต่างชาติบางกลุ่มอาจไม่เข้าเกณฑ์ (ดูทุน)",
+        "ไม่ต้องใช้ภาษาอื่น"
+      ],
+      "docs": [
+        "พาสปอร์ต, ทรานสคริปต์รับรองสำเนาทุกวุฒิ, ใบปริญญา, คำอธิบายระบบเกรด",
+        "หลักฐานภาษาอังกฤษ",
+        "research proposal และ Academic CV ไม่เกิน 2 หน้า (รวมผลงานตีพิมพ์/รางวัล)",
+        "ผู้รับรองอย่างน้อย 2 คน (ใส่ชื่อและช่องทางติดต่อ)",
+        "แปลเอกสารที่ไม่ใช่อังกฤษโดยนักแปลที่ได้รับรอง (NAATI ที่ต้องการ)"
+      ],
+      "deadlines": [
+        { "label": "รอบทุน R1 (ต่างชาติ) เข้าเรียน ก.ค.–ธ.ค. 2027", "date": "2027-02-28", "note": "เปิด 1 ก.ย. 2026; ปี 2027 เลื่อนปิดจาก 31 มี.ค. มาเป็น 28 ก.พ." },
+        { "label": "รอบทุน R3 (ต่างชาติ) เข้าเรียน ม.ค.–มิ.ย. ปีถัดไป", "date": "", "note": "เปิด 4 พ.ค. ปิด 31 ส.ค. ตามหน้า Engineering/MGRO แต่หน้า Fees-Offset ระบุว่ารอบ R3 ปี 2026 เลื่อนเป็น 31 ก.ค. — ใช้วันที่ล่าสุดของหน้าทางการเมื่อประกาศ" },
+        { "label": "Admission-only (มีทุนภายนอกหรือโครงการ Industry PhD)", "date": "", "note": "สมัครได้ตลอดปี" }
+      ],
+      "fees": "ค่าเล่าเรียนต่างชาติสายวิจัยต้องได้ทุน Tuition (RTP Fees-Offset ตั้งแต่ A$43,140–63,040 ต่อปี ปี 2027, หรือ MITS) หากไม่ได้ทุนค่าเล่าเรียนต้องชำระเอง (อัตราของสายวิจัยต่างชาติไม่ระบุในหน้าที่อ่าน); ผู้ได้ MGS/RTP Stipend ได้สตายเปนด์ A$41,100 ต่อปี (2027) + relocation A$2,000 จากต่างประเทศ; ค่าสมัครไม่พบ",
+      "how": "ค้นอาจารย์ที่ Find a supervisor / Engineering Projects Directory และอีเมลก่อน (EOI interview) → เตรียม research proposal + CV + ผู้รับรอง → สมัครผ่าน My.App พร้อมสมัครทุนในรอบเดียวกัน (ทุกคนถูกพิจารณาทุนกลางอัตโนมัติ) → คณะ/อาจารย์พิจารณา อาจเรียกสัมภาษณ์; ผลทุนปกติแจ้งใน 6–10 สัปดาห์",
+      "src": [
+        { "title": "Monash Graduate Research — How to apply", "url": "https://www.monash.edu/graduate-research/study/apply" },
+        { "title": "Monash Engineering — How to apply (graduate research)", "url": "https://www.monash.edu/engineering/future-students/graduate-research/how-to-apply" },
+        { "title": "Monash — Academic entry requirements (admission criteria)", "url": "https://www.monash.edu/graduate-research/study/apply/admission-criteria" },
+        { "title": "Monash — English language proficiency requirements for admission", "url": "https://www.monash.edu/graduate-research/study/apply/english-language-proficiency-requirements-for-admission" },
+        { "title": "Monash Engineering — Higher degree by research scholarships", "url": "https://www.monash.edu/engineering/future-students/scholarships/higher-degree-by-research-scholarships" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Monash Graduate Scholarship (MGS)",
+      "levels": ["phd"],
+      "amount": "A$41,100 ต่อปี หรือ A$1,574.71 ต่อ 2 สัปดาห์ (อัตราปี 2027; 2026 คือ A$37,145) + relocation A$2,000 จากต่างประเทศ",
+      "covers": "สตายเปนด์ค่าครองชีพ สำหรับ PhD/Master by Research ที่วิทยาเขตออสเตรเลีย; รองรับทั้งนักศึกษาต่างชาติและในประเทศ; มีทุนค่าเล่าเรียนสำหรับต่างชาติที่แพ็กรวมกับสตายเปนด์ได้",
+      "eligibility": "ใช้เกณฑ์เข้าศึกษาและภาษาอังกฤษของ Monash และผ่านการคัดเลือกแข่งขัน (วัดจาก academic excellence, research outputs, prior research experience); ผู้สมัครไม่ต้องเลือกทุนเอง ถูกพิจารณาทุนที่มีทั้งหมดอัตโนมัติ",
+      "special": "ไม่ได้อ่านเงื่อนไข bond; ต้องสมัครในรอบทุนที่เปิด; ทุนส่วนกลางสำหรับวิทยาเขตออสเตรเลียเท่านั้น (มาเลเซีย/อินโดนีเซียแยก)",
+      "deadline": "2027-02-28",
+      "deadline_note": "รอบ R1 ต่างชาติ เข้าเรียน ก.ค.–ธ.ค. 2027; R3 ปลายปี (ดูกำหนดล่าสุดบนหน้ากลาง)",
+      "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-scholarship-mgs?international=true"
+    },
+    {
+      "name": "Research Training Program (RTP) Stipend",
+      "levels": ["phd"],
+      "amount": "A$41,100 ต่อปี (2027) + relocation A$2,000 จากต่างประเทศ (หน้าอัตรากลางใช้ตัวเลขเดียวกับ MGS)",
+      "covers": "ค่าครองชีพ ที่วิทยาเขตออสเตรเลีย; มีทุนค่าเล่าเรียนสำหรับต่างชาติให้แพ็กกับสตายเปนด์",
+      "eligibility": "เกณฑ์เดียวกับ MGS; เงินทุนจากรัฐบาลออสเตรเลีย รองรับนักศึกษาต่างชาติและในประเทศ ผ่านการคัดเลือกแข่งขัน",
+      "special": "ต้องสมัครพร้อมใบสมัครหลักสูตรใน My.App",
+      "deadline": "2027-02-28",
+      "deadline_note": "รอบ R1 ต่างชาติ (เลื่อนจาก 31 มี.ค.)",
+      "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship"
+    },
+    {
+      "name": "Research Training Program (RTP) Fees-Offset / Monash International Tuition Scholarship (MITS)",
+      "levels": ["phd"],
+      "amount": "RTP Fees-Offset มูลค่า A$43,140–63,040 ต่อปี (2027); MITS ครอบคลุมค่าเล่าเรียนและประกันสุขภาพ OSHC หนึ่งกรมธรรม์ (ตามหน้าอัตรา; ไม่ได้อ่านหน้า MITS เอง)",
+      "covers": "ค่าเล่าเรียนของหลักสูตร + OSHC หนึ่งกรมธรรม์ (เฉพาะนักศึกษาต่างชาติ) ตลอดช่วงทุน",
+      "eligibility": "นักศึกษาต่างชาติได้ Fees-Offset เฉพาะผ่านการคัดเลือกแข่งขัน; ผู้สมัครใหม่ต้องได้รับเชิญ (invitation to apply) จากคณะก่อนเริ่มสมัคร",
+      "special": "คัดจาก academic excellence, research outputs และ prior research experience",
+      "deadline": "",
+      "deadline_note": "ตามรอบทุนกลาง (R1/R3 สำหรับต่างชาติ) — หน้า Fees-Offset ระบุรอบ R3 ปี 2026 ปิด 31 ก.ค.",
+      "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-fees-offset"
+    },
+    {
+      "name": "Ex Animo Scholarship for Engineering (EASE)",
+      "levels": ["phd"],
+      "amount": "A$41,000 ต่อปี (2027, ปรับดัชนีรายปี)",
+      "covers": "สตายเปนด์ PhD ที่ Faculty of Engineering วิทยาเขต Clayton จนกว่าเงินทุนจะหมด",
+      "eligibility": "ต้องเข้าข้อใดข้อหนึ่ง: จบ B.Eng.(Hons) H1 หรือ coursework master ของ Monash Engineering Clayton ด้วย WAM ≥80%, หรือ (เฉพาะผู้สมัครในประเทศ) จบ H1 จากกลุ่ม Go8/มหาวิทยาลัยที่ระบุ; จบวุฒิปี 2023 ขึ้นไป; ต้องเรียนเต็มเวลา on-campus และไม่เคยเรียนหรือได้ทุนวิจัยของ Monash มาก่อน",
+      "special": "ต้องมีหลักฐาน EOI interview กับอาจารย์ 5 คน; ต้องสมัครทุนกลางของ Monash ด้วย; ผู้จบจากมหาวิทยาลัยอื่นนอก Monash/Go8 ที่เป็นผู้สมัครต่างชาติดูเหมือนไม่เข้าเกณฑ์ (ยกเว้นที่ Monash ระบุเพิ่ม)",
+      "deadline": "",
+      "deadline_note": "ใช้รอบทุนกลาง ไม่มีวันที่เฉพาะในหน้า",
+      "url": "https://www.monash.edu/engineering/future-students/scholarships/higher-degree-by-research-scholarships/ex-animo-scholarship-for-engineering-ease"
+    },
+    {
+      "name": "Faculty / department / supervisor-funded scholarships (Monash Engineering)",
+      "levels": ["phd"],
+      "amount": "ไม่ระบุ — ขึ้นกับโครงการและอาจารย์",
+      "covers": "ทุนค่าเล่าเรียน สตายเปนด์ และ top-up จากภาควิชา คณะ เงินวิจัยของอาจารย์ หรือแหล่งยุทธศาสตร์อื่น",
+      "eligibility": "พิจารณาเป็นรายกรณี; ลำดับความสำคัญแก่ผู้ที่มีคุณวุฒิเทียบเท่า Monash H1 ขึ้นไป",
+      "special": "ขึ้นกับโครงการวิจัยและอาจารย์; คณะพิจารณาใบสมัครคุณภาพสูงได้ตลอดปี นอกรอบทุน",
+      "deadline": "",
+      "deadline_note": "ตลอดปี",
+      "url": "https://www.monash.edu/engineering/future-students/scholarships/higher-degree-by-research-scholarships"
+    },
+    {
+      "name": "Co-funded Monash Graduate Scholarship (CF-MGS)",
+      "levels": ["phd"],
+      "amount": "ตามอัตรา MGS (A$41,100 ปี 2027)",
+      "covers": "สตายเปนด์ + ทุนค่าเล่าเรียนจากคณะสำหรับต่างชาติ",
+      "eligibility": "ตามเกณฑ์ MGS",
+      "special": "หน้าทางการระบุว่า 'ขณะนี้ไม่เปิดรับ' (not currently offered)",
+      "deadline": "",
+      "deadline_note": "ไม่เปิดรับ",
+      "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/co-funded-monash-graduate-scholarship-cf-mgs"
+    },
+    {
+      "name": "Monash International Merit Scholarship",
+      "levels": ["ug"],
+      "amount": "A$15,000 ต่อปี (ทุนที่ได้รับตั้งแต่ 2026; ก่อนหน้า A$10,000)",
+      "covers": "จ่ายรายปีจนครบหน่วยกิตขั้นต่ำของหลักสูตรปริญญาตรี",
+      "eligibility": "นักศึกษาต่างชาติที่ได้รับ offer ไม่มีเงื่อนไขเข้า undergraduate เต็มเวลาที่ Monash ออสเตรเลีย; พิจารณาอัตโนมัติ; ต้องรักษาเกรดเฉลี่ยระดับ Distinction (70%)",
+      "special": "ไม่ใช้กับนักศึกษา Monash เดิม/ผู้ย้ายจากมหาวิทยาลัยออสเตรเลียอื่น/โปรแกรม Pathway",
+      "deadline": "",
+      "deadline_note": "ไม่ต้องสมัคร",
+      "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-merit-5770"
+    }
+  ],
+  "unverified": [
+    "ไม่พบหน้า Monash ที่ใช้คำว่า 'MITS' และอธิบายเต็มรูปแบบ: อ่านได้เฉพาะว่าตารางอัตราระบุ 'Monash International Tuition Scholarship — course tuition fees and single OSHC policy' ไม่ทราบเกณฑ์/กำหนดสมัครของ MITS เอง",
+    "ระดับ coursework master's ของ Monash: คะแนนภาษาอังกฤษของ coursework, เอกสาร, กำหนดสมัคร, ค่าสมัคร และทุน coursework ไม่ได้อ่านหน้าที่ระบุ จึงเว้น deadlines ว่าง",
+    "ค่าสมัครของสาย research และเงื่อนไข bond/ประกันสุขภาพรายละเอียดของ MGS/RTP: ไม่พบ",
+    "ทุน Monash เฉพาะนักศึกษาไทยหรืออาเซียน: ไม่พบหน้าทางการ",
+    "ผู้ถือทุนต้องอ่านหน้าเงื่อนไขนโยบาย RTP (policy and procedures) ที่ไม่ได้เปิดอ่าน",
+    "รอบเข้าปี 2029 ยังไม่ประกาศ กำหนดรอบและอัตราที่ใส่เป็นของรอบ 2027",
+    "ระดับ intern/postdoc/job ของ Monash: มี 'Research internships' (สำหรับนักศึกษา HDR เดิม) แต่ไม่ได้เปิดอ่าน จึงไม่ใส่ระดับ"
+  ]
+}

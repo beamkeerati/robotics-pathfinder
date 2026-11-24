@@ -1,0 +1,60 @@
+{
+  "inst": "nvidia",
+  "directory": {"title": "NVIDIA Research - Seattle Robotics Lab / GEAR / Learning and Perception Research lab pages", "url": "https://research.nvidia.com/labs/lpr/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "srl",
+      "name": "Seattle Robotics Lab (SRL)",
+      "pi": "Yashraj Narang (Team Leader)",
+      "dept": "NVIDIA Research",
+      "url": "https://research.nvidia.com/labs/srl/",
+      "fields": ["manipulation", "rl", "control", "planning", "humanoid"],
+      "fit": "medium",
+      "focus": "NVIDIA's robotics research team in Seattle doing both fundamental and applied work covering perception, task and motion planning, control, reinforcement learning, imitation learning, simulation and human-robot interaction. The 2027 intern posting mentions manipulation / loco-manipulation work on robot arms, mobile manipulators, humanoids and dexterous hands (not legged locomotion directly)",
+      "members": "The web page shows a partial list: 1 Team Leader · 1 Faculty Scientist (Tucker Hermans) · about 16 researchers/engineers · 1 technician · 2026 interns from several universities, about 18 people counting only the names shown (the list says it is partial)",
+      "members_n": 18,
+      "intl": "The 2026 interns come from universities around the world (e.g. Toronto, KAIST, TU Darmstadt, Zurich, King's College London), which suggests it takes international students; the posting does not mention visas",
+      "alumni": "Not found on the web (the lab page has an Intern Alumni section but the destinations were not counted)",
+      "join": "Apply for 'Research Intern, Robotics - Summer 2027' through NVIDIA's careers system (Eightfold/Workday); this position says you must be a PhD student with first-author publications at RSS/CoRL/ICRA/NeurIPS etc., at Santa Clara or Seattle; full-time jobs are applied for through the same careers page",
+      "levels": ["intern", "job", "phd"],
+      "recent": ["Work cited in the posting: DeXtreme, Factory, IndustReal, MimicGen (the list of works cited in the 2027 intern posting)", "SHAC, NeRD, cuRobo", "Research Intern, Robotics - Summer 2027 posting"],
+      "src": [
+        {"title": "NVIDIA Seattle Robotics Lab", "url": "https://research.nvidia.com/labs/srl/"},
+        {"title": "PhD Research Intern, Robotics Summer 2027 (job board mirror)", "url": "https://jobs.anitab.org/companies/nvidia/jobs/94475558-research-intern-robotics-summer-2027"}
+      ],
+      "unverified": ["The intern posting was read from a mirror site (anitab), not directly from the careers.nvidia.com page", "No text on visas/work authorization in the pages that could be read", "The member count is a partial list on the web page"]
+    },
+    {
+      "id": "gear",
+      "name": "GEAR (Generalist Embodied Agent Research)",
+      "pi": "Jim Fan, Yuke Zhu",
+      "dept": "NVIDIA Research (Learning and Perception Research group)",
+      "url": "https://research.nvidia.com/labs/gear/",
+      "fields": ["humanoid", "rl", "manipulation", "perception", "legged"],
+      "fit": "medium",
+      "focus": "Building foundation models for embodied agents in both virtual and real worlds. Topics: multimodal foundation models, general-purpose robots (locomotion and dexterous manipulation), foundation agents, simulation/synthetic data. Notable work: GR00T (a foundation model for humanoids), Eureka (reward design with LLMs), Voyager, VIMA, MineDojo",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The lab page lists open positions for researchers/engineers in robotics, foundation models and simulation through NVIDIA's careers site (internships are not mentioned on that page)",
+      "levels": ["job", "intern"],
+      "recent": ["GR00T (humanoid foundation model)", "Eureka: human-level reward design via coding LLMs", "EgoScale: scaling human video to unlock dexterous robot intelligence"],
+      "src": [
+        {"title": "NVIDIA GEAR lab", "url": "https://research.nvidia.com/labs/gear/"},
+        {"title": "NVIDIA Learning and Perception Research (parent group)", "url": "https://research.nvidia.com/labs/lpr/"}
+      ],
+      "unverified": ["Number of members", "A GEAR-specific intern channel", "The team's location is not stated on the lab page"]
+    }
+  ],
+  "funding": [
+    "NVIDIA Graduate Fellowship: up to USD 60,000 per award, paid through the student's university (stipend, tuition, mandatory fees); you must have completed year 1 of the PhD and must do an in-person summer internship at an NVIDIA research office (supported countries: US, Canada, Germany, Sweden, Finland, Switzerland, Israel, Taiwan, Singapore); the 2027-28 round closed on 2026-10-30",
+    "NVIDIA research intern: the Summer 2027 posting at Santa Clara/Seattle pays USD 38-94 per hour (depending on year of study/experience)"
+  ],
+  "funding_src": [
+    {"title": "NVIDIA Opens Applications for 2027-2028 Graduate Fellowships", "url": "https://blogs.nvidia.com/blog/applications-open-graduate-fellowship-awards-2026"},
+    {"title": "NVIDIA Graduate Fellowship page", "url": "https://research.nvidia.com/graduate-fellowships?ncid=em-anno-418307"}
+  ],
+  "notes": "NVIDIA Research's robotics teams are in Seattle (Seattle Robotics Lab) and Santa Clara (per the intern posting). GEAR is in the Learning and Perception Research group (group head Jan Kautz). The 2027 intern posting that could be read says you must be a PhD student, so during the master's the most direct intern route is the MS/PhD-level postings of the Isaac/humanoid team (a 2026 posting seen earlier was open to MS or PhD but is now closed). The name of the Isaac team was not confirmed from official pages this time"
+}

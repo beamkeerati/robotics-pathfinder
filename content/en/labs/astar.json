@@ -1,0 +1,222 @@
+{
+  "inst": "astar",
+  "directory": {
+    "title": "A*STAR ARTC R&D themes (team list) and A*STAR IAIC (formerly I2R)",
+    "url": "https://www.a-star.edu.sg/artc/randd-themes"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "iaic-embodied",
+      "name": "Embodied AI & Robotics (A*STAR IAIC, formerly I2R)",
+      "pi": "",
+      "dept": "A*STAR Institute of Advanced Intelligence and Computing (IAIC; the old IHPC page says it has changed to IAIC)",
+      "url": "https://www.a-star.edu.sg/iaic/capabilities",
+      "fields": [
+        "manipulation",
+        "rl",
+        "perception",
+        "control",
+        "planning"
+      ],
+      "fit": "medium",
+      "focus": "Building robots that reason, learn from large-scale data and generalise, using Robot Foundation Models together with physical self-awareness, dexterous manipulation, tactile/force sensing, compliant control and contact-aware interaction, tested in manufacturing, aviation and maritime work. The web page does not name sub-teams or specific robot models, and no legged locomotion work was found",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "A*STAR is a research institute that takes international trainees/students through various programmes (see funding)",
+      "alumni": "Not found on the web",
+      "join": "The IAIC site has no students/internship page; see jobs at careers.a-star.edu.sg (categories research engineer · scientist · internship · attachment · postdoc). Example posting: Research Engineer, Embodied AI & Robotics, IAIC (requires a bachelor's/master's in CS/AI, Python+PyTorch, interest in human pose/motion); degrees are not awarded by A*STAR, you must go through a partner university or ARAP/SRAP",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "A*STAR IAIC capabilities (Embodied AI & Robotics)",
+          "url": "https://www.a-star.edu.sg/iaic/capabilities"
+        },
+        {
+          "title": "A*STAR IAIC home",
+          "url": "https://www.a-star.edu.sg/iaic"
+        },
+        {
+          "title": "A*STAR careers home",
+          "url": "https://careers.a-star.edu.sg"
+        },
+        {
+          "title": "Job: Research Engineer, Embodied AI & Robotics, IAIC",
+          "url": "https://careers.a-star.edu.sg/job/Research-Engineer,-Embodied-AI-&-Robotics,-IAIC/3212-en_GB/"
+        }
+      ],
+      "unverified": [
+        "Sub-team name, team lead and number of members",
+        "Publications/robots used",
+        "alumni",
+        "A direct internship route for this team"
+      ]
+    },
+    {
+      "id": "artc-asr",
+      "name": "Autonomous Systems and Robotics (ASR) Group, ARTC",
+      "pi": "",
+      "dept": "Advanced Remanufacturing and Technology Centre (ARTC), A*STAR",
+      "url": "https://www.a-star.edu.sg/artc/randd-themes/autonomous-systems-and-robotics-(asr)-group",
+      "fields": [
+        "manipulation",
+        "planning",
+        "hri",
+        "other"
+      ],
+      "fit": "low",
+      "focus": "Robotics for manufacturing in 4 areas: Process Robotisation (process simulation, toolpaths from 3D point clouds, closed-loop), Mobile Manipulation (multi-agent fleet management, omni-directional mobile platform), Robotic Systems (robot cell/line design) and Human-Robot Collaboration (teleoperation, multi-robot arm, learning from demonstration). No legged robot work; ARTC is a public-private partnership with NTU with more than 95 members",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The group page has no student/attachment information and gives no contact person (only a Contact Us link); postings such as Senior Scientist, Autonomous Systems & Robotics, ARTC (learning from demonstration, PhD required) are at careers.a-star.edu.sg; the ARTC page has no internship information",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "ARTC ASR Group",
+          "url": "https://www.a-star.edu.sg/artc/randd-themes/autonomous-systems-and-robotics-(asr)-group"
+        },
+        {
+          "title": "ARTC R&D themes",
+          "url": "https://www.a-star.edu.sg/artc/randd-themes"
+        },
+        {
+          "title": "ARTC home",
+          "url": "https://www.a-star.edu.sg/artc"
+        },
+        {
+          "title": "Job: Senior Scientist, Autonomous Systems & Robotics, ARTC",
+          "url": "https://careers.a-star.edu.sg/job/Senior-Scientist,-Autonomous-Systems-&-Robotics,-ARTC/625-en_GB/"
+        }
+      ],
+      "unverified": [
+        "Group head",
+        "Number of members",
+        "Publications",
+        "alumni",
+        "Route for taking students/trainees",
+        "ARTC internship route (the ARTC page has no information)"
+      ]
+    },
+    {
+      "id": "simtech-armg",
+      "name": "Adaptive Robotics and Mechatronics Group (ARMG), SIMTech",
+      "pi": "",
+      "dept": "A*STAR Singapore Institute of Manufacturing Technology (SIMTech)",
+      "url": "https://www.a-star.edu.sg/simtech/research/armg",
+      "fields": [
+        "manipulation",
+        "control",
+        "soft",
+        "other"
+      ],
+      "fit": "low",
+      "focus": "Robotics/mechatronics for high-mix low-volume manufacturing (welding, assembly, surface finishing, material handling), divided into 3 sub-teams: Industrial Robotics (mobile robots, force-controlled end-effector, robot joint modules, soft robotics), Precision Mechatronics (data-driven control auto-tuning, error compensation), Industrial Automation (smart tools, adaptive grippers); no legged robot work",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The group page has no application information; the SIMTech Students page lists Research Interns (1 month–1 year, for graduate students awaiting AGS results or in joint programmes) and Industry Attachment, applied for by email to SIMTech_RDO_admin@a-star.edu.sg; for jobs see careers.a-star.edu.sg",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "SIMTech ARMG",
+          "url": "https://www.a-star.edu.sg/simtech/research/armg"
+        },
+        {
+          "title": "SIMTech home",
+          "url": "https://www.a-star.edu.sg/simtech"
+        },
+        {
+          "title": "SIMTech students / attachments",
+          "url": "https://www.a-star.edu.sg/simtech/students"
+        }
+      ],
+      "unverified": [
+        "Group head (search results name Dr. Teo Chek Sing as the contact from the robotics teams page, which could not be opened, so it is not entered)",
+        "Number of members",
+        "alumni",
+        "Work",
+        "This page's information may be an old version (search results say the new description differs from this page)"
+      ]
+    },
+    {
+      "id": "simtech-humanoid",
+      "name": "SIMTech humanoid / actuator-centric embodied intelligence group (from a Scientist job posting)",
+      "pi": "",
+      "dept": "A*STAR SIMTech",
+      "url": "https://careers.a-star.edu.sg/job/Scientist-(SRAARM),-SIMTech/858-en_GB/",
+      "fields": [
+        "humanoid",
+        "control",
+        "rl",
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "The job posting describes a multidisciplinary robotics–control–AI–mechatronics group researching humanoids as actuator-centric embodied intelligence: joint-level actuation, compliance, force interaction, learning-based and model-based control; humanoid control and RL are desired skills (BLDC/PMSM motor design, EtherCAT/CAN). No official team page found",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The Scientist posting requires a PhD (Mechanical/Electrical/Control/Mechatronics) with 3-5 years of experience desirable but says fresh graduates are encouraged to apply; apply via careers.a-star.edu.sg",
+      "levels": [
+        "postdoc"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "Job: Scientist (SRAARM), SIMTech",
+          "url": "https://careers.a-star.edu.sg/job/Scientist-(SRAARM),-SIMTech/858-en_GB/"
+        }
+      ],
+      "unverified": [
+        "Official team name and head",
+        "Number of members",
+        "alumni",
+        "Whether the posting is still open",
+        "Work location (the posting does not state it)"
+      ]
+    }
+  ],
+  "funding": [
+    "ARAP (A*STAR Research Attachment Programme): for PhD students of overseas universities, who must be jointly nominated by the home university and an A*STAR researcher; research in Singapore for 1-2 years under a joint supervisor; stipend S$3,600/month, housing S$300/month, air ticket S$1,500 (one-off), settling-in S$1,000, IT S$800, insurance/visa/conference costs; tuition not included; nominations close 1 Jun and 1 Dec; requires Second Class (Upper) or equivalent",
+    "SRAP (Singapore Research Attachment Programme): a research centre in Singapore is matched with an overseas centre, and overseas postgraduate/PhD students are attached for 1-2 years; closes 1 May and 1 Nov; covers stipend, housing, insurance, ticket, settling-in, IT, conference costs, visa (the page gives no figures); tuition not included; you must never have held ARAP",
+    "SINGA (Singapore International Graduate Award) is a PhD scholarship from A*STAR together with Singapore universities (via search results, the official page was not opened directly): up to 4 years, tuition, stipend S$2,700/month rising to S$3,200 after the Qualifying Exam, air ticket up to S$1,500, no bond; the figures must be re-checked before use",
+    "SIPGA (Singapore International Pre-Graduate Award): a 2-6 month attachment for bachelor's students, stipend about S$2,000/month (from the 2023 brochure via search results, the official page was not opened directly)",
+    "A*STAR's own scholarships for international students (AGS etc.): those who are not citizens/PR must serve a 3-year bond with a company in Singapore (AGS); NSS (PhD) has a 4-year bond and non-Singaporeans must take citizenship within the 3rd year of the PhD according to the FAQ page"
+  ],
+  "funding_src": [
+    {
+      "title": "A*STAR ARAP",
+      "url": "https://www.a-star.edu.sg/scholarships/home/international-awards/astar-research-attachment-programme-arap"
+    },
+    {
+      "title": "A*STAR SRAP",
+      "url": "https://www.a-star.edu.sg/scholarships/home/international-awards/singapore-research-attachment-programme"
+    },
+    {
+      "title": "A*STAR International Awards hub",
+      "url": "https://www.a-star.edu.sg/scholarships/home/international-awards"
+    },
+    {
+      "title": "A*STAR Scholarships FAQs",
+      "url": "https://www.a-star.edu.sg/scholarships/home/faqs"
+    }
+  ],
+  "notes": "A*STAR does not award PhDs itself; you must apply through a partner university (NUS/NTU/SUTD/SMU) or take the attachment route (ARAP/SRAP) from your home university. I2R has been renamed A*STAR IAIC (the old /i2r URL no longer works); the official SINGA and SIPGA pages could not be opened this round (404); the International Awards hub page lists only ARAP and SRAP; no A*STAR team doing legged locomotion directly was found in the pages that could be read, so the two teams listed are fit medium/low | Added in round 2: IHPC has changed to IAIC (the ihpc page says so); the A*STAR robotics teams/core-competencies/embodied-AI (htco) pages returned 404 so were not used; no confirmable legged locomotion team found"
+}

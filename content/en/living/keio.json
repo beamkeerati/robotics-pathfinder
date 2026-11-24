@@ -1,0 +1,67 @@
+{
+  "inst": "keio",
+  "checked": "2026-11-24",
+  "city": "Yokohama (Hiyoshi) / Tokyo",
+  "currency": "JPY",
+  "monthly": {
+    "rent": {
+      "low": 60000,
+      "high": 108000,
+      "note": "Low = Keio dormitory near Hiyoshi, 60,000-80,000 yen (Faculty of Economics page); high = upper end of the exchange-student dormitories, 75,000-108,000 yen (International Center page), excluding a one-time 20,000-yen maintenance fee; the International Center page is for exchange students, not graduate students specifically"
+    },
+    "food": {
+      "low": 30000,
+      "high": 60000,
+      "note": "Example breakdown on the International Center page: food 30,000-60,000 yen/month"
+    },
+    "transport": {
+      "low": 8000,
+      "high": null,
+      "note": "Example on the International Center page: transportation 8,000+ yen (a floor with no ceiling)"
+    },
+    "insurance": {
+      "low": 1500,
+      "high": null,
+      "note": "Example on the International Center page: health insurance 1,500+ yen; National Health Insurance is required for stays over 3 months (overseas insurance is not accepted)"
+    },
+    "phone": {
+      "low": 5000,
+      "high": null,
+      "note": "Example on the International Center page: phone 5,000+ yen"
+    },
+    "other": {
+      "low": 22000,
+      "high": null,
+      "note": "Books 7,000 + miscellaneous 15,000 yen (International Center example)"
+    }
+  },
+  "official_total": "Keio's International Center estimates 130,000-180,000 yen/month (utilities, food, clothing, transport, books, miscellaneous; year not stated and Hiyoshi not named) and the Faculty of Economics page says 'at least 130,000 yen/month' in a university-subsidized dormitory",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "The Keio pages read give no tax status for the Design the Future Award or MEXT and no salary deduction rate; no official net-salary example was found"
+  },
+  "one_off": [
+    {
+      "label": "One-time dormitory maintenance fee (paid with the first month's rent, non-refundable)",
+      "amount": 20000,
+      "currency": "JPY"
+    }
+  ],
+  "src": [
+    {
+      "title": "Keio International Center — housing and estimated living costs",
+      "url": "https://www.ic.keio.ac.jp/en/study/exchange/housing.html"
+    },
+    {
+      "title": "Keio Faculty of Economics — inbound exchange (cost of living, housing)",
+      "url": "https://www.keio.ac.jp/en/econ/global/exchange-inbound/"
+    }
+  ],
+  "unverified": [
+    "Both pages target exchange students / the Faculty of Economics, not the Graduate School of Science and Technology, and give no year",
+    "Hiyoshi-specific dormitory rent and current dorm meal prices",
+    "The actual National Health Insurance premium (the page gives only 1,500+) and salary tax/social-security rates"
+  ]
+}

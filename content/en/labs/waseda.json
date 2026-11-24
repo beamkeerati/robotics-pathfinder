@@ -1,0 +1,107 @@
+{
+  "inst": "waseda",
+  "directory": {"title": "Waseda University: Graduate School of Information, Production and Systems (IPS) faculty/lab list and the Humanoid Robotics Institute page of the Comprehensive Research Organization", "url": "https://www.waseda.jp/fsci/gips/en/about/faculty/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "hashimoto",
+      "name": "Hashimoto Laboratory (Mobile Robotics Platform)",
+      "pi": "Kenji Hashimoto",
+      "dept": "Graduate School of Information, Production and Systems (IPS), Waseda University (Kitakyushu campus)",
+      "url": "https://hashimoto-lab.jp/en/",
+      "fields": ["legged", "humanoid", "rl", "planning", "control", "aerial"],
+      "fit": "high",
+      "focus": "Mobile robots: legged (including humanoids), wheeled, flying and hybrid. Covers hardware and software: environment perception from sensors, path planning, whole-body motion generation, behaviour generation with reinforcement learning and foundation models, and sensor-based controller design (the lab calls this Physical AI). Works with robotics companies, local governments and industry partners.",
+      "members": "Professor 1 · PhD 11 · M2 11 · M1 7 · B4 1 · total 31 (counted from the role sections of the Members page; the full list has 35 names). The home page states, as of April 2025: PhD 15 · MS 23 · undergraduate 1",
+      "members_n": 31,
+      "intl": "The site has an English version; the member list includes several foreign names (e.g. Jianan Xie, Zhen Xu) but the site does not state the share of international students",
+      "alumni": "The Members page lists 66 former members (OB/OG) with thesis titles, but does not say where they went",
+      "join": "The site does not describe an application procedure; email the professor (kenji.hashimoto at waseda.jp) via the Access & Contact page, then apply through IPS (General Admission / Recommendation Admission); see the IPS admission page",
+      "levels": ["ms", "phd"],
+      "recent": ["Lab news Jul–Nov 2025: papers at IROS 2025, IEEE CBS 2025, CLAWAR 2025, AANN 2025, IEEE ICMA 2025", "Best Paper Award at AANN 2025 (lab news)", "Journal article in Biomimetics (lab news)"],
+      "src": [
+        {"title": "IPS faculty list", "url": "https://www.waseda.jp/fsci/gips/en/about/faculty/"},
+        {"title": "Hashimoto lab (IPS page)", "url": "https://www.waseda.jp/fsci/gips/other-en/2022/09/01/23419/"},
+        {"title": "Hashimoto lab home", "url": "https://hashimoto-lab.jp/en/"},
+        {"title": "Hashimoto lab members", "url": "https://hashimoto-lab.jp/en/members/"}
+      ],
+      "unverified": ["Where alumni went (industry/PhD)", "Specific legged robot models used", "Currently open positions", "Share of international students"]
+    },
+    {
+      "id": "takanishi",
+      "name": "Humanoid Robotics Institute (Takanishi lab)",
+      "pi": "Atsuo Takanishi",
+      "dept": "School of Creative Science and Engineering, Faculty of Science and Engineering / Comprehensive Research Organization",
+      "url": "https://www.waseda.jp/inst/cro/en/institutes-list/humanoid-robotics-institute",
+      "fields": ["humanoid", "hri", "medical", "other"],
+      "fit": "medium",
+      "focus": "Theme: 'robots for coexistence with humans'. Humanoids in sports, with goals such as basic movements (jumping, running, throwing, lifting) and ways to derive human movement strategies; and medical/welfare, i.e. patient robots for training clinicians. Institute keywords: Robotics, Humanoid, Sports, Healthcare, Disaster response, Teleoperation.",
+      "members": "The institute page lists 1 research director (Takanishi) · 1 advisor (Toshio Fukuda) · 9 researchers (including Sugano, Hashimoto, Iwata, Ishii, Sawada, Uesugi, Fujimoto, Lin Jia-Yeu) · 4 guest/adjunct · total 14 at institute level (not the number of students in the lab)",
+      "members_n": 14,
+      "intl": "Not found on the web",
+      "alumni": "Not found on the web",
+      "join": "The institute page gives a contact email, contact-takanishi at list.waseda.jp (it does not explain how to apply); the professor belongs to the School of Creative Science and Engineering, so apply through the Graduate School of Creative Science and Engineering (English-based AO Admission); see the reqs page",
+      "levels": [],
+      "recent": ["No recent publication list on the pages that could be opened"],
+      "src": [
+        {"title": "Humanoid Robotics Institute (CRO)", "url": "https://www.waseda.jp/inst/cro/en/institutes-list/humanoid-robotics-institute"}
+      ],
+      "unverified": ["humanoid.waseda.ac.jp could not be reached (ECONNREFUSED), so the lab's own members/robots/alumni pages were not read", "Number of students in the lab", "alumni", "Which legged robots are currently in use", "Levels accepted", "Future Robotics Organization: the page that opened lists only 5 institutes (Healthcare Robotics, Human Robot Co-Creation, Disaster Response Robotics, AI and Robotics, Space Exploration Robotics) and names no PIs; that Sugano/Ogata are members is not confirmed from that page"]
+    },
+    {
+      "id": "ogata",
+      "name": "Laboratory for Intelligent Dynamics and Representation (Ogata Lab)",
+      "pi": "Tetsuya Ogata",
+      "dept": "Faculty of Science and Engineering (Graduate School of Fundamental Science and Engineering / Waseda)",
+      "url": "https://ogata-lab.jp/",
+      "fields": ["rl", "manipulation", "hri", "perception"],
+      "fit": "medium",
+      "focus": "Machine intelligence that interacts with dynamic environments, using a constructivist approach with real robots and deep neural networks: imitation learning, integration of language and behaviour, human-robot cooperation, multimodal active sensing; demos include robots folding towels, opening doors and weighing materials.",
+      "members": "Professor 1 · lecturer/visiting associate professor 2 (Hiroki Mori, Ken Funabashi) · researcher 1 · visiting researchers 17 · PhD 4 · MS 16 · undergraduate 16 · secretary 1 · RA 1 · total 59 (counted from the 2026 Members page; the page has no postdoc category)",
+      "members_n": 59,
+      "intl": "The site is in English/Japanese; the home page recommends Research Project A–D for international-course students studying robotics and AI",
+      "alumni": "Not found on the web",
+      "join": "Undergraduates come from the Department of Intermedia Art and Science and the School of Fundamental Science and Engineering; master's/doctoral students are admitted through the graduate school of the same faculty (with partial acceptance shared with the Sugano lab); for postdocs the page points to JSPS fellowship information",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["No publication list on the home page (it links to a publications page that was not read)"],
+      "src": [
+        {"title": "Ogata lab home", "url": "https://ogata-lab.jp/"},
+        {"title": "Ogata lab members (JA)", "url": "https://ogata-lab.jp/ja/member_ja.html"}
+      ],
+      "unverified": ["Where alumni went", "Recent publications", "Exact number of postdocs", "Open positions", "This is not a legged-robot lab as such"]
+    },
+    {
+      "id": "matsumaru",
+      "name": "Bio-Robotics & Human-Mechatronics Lab (Matsumaru Lab)",
+      "pi": "Takafumi Matsumaru",
+      "dept": "Graduate School of Information, Production and Systems (IPS)",
+      "url": "https://www.waseda.jp/fsci/gips/other-en/2024/04/10/26789/",
+      "fields": ["hri", "control", "other"],
+      "fit": "low",
+      "focus": "Interaction between humans and robots/mechatronics (physical and informative HRI), human-synergetic and human-symbiotic robots, robotic sensing and control including machine learning, and measurement and analysis of human movement.",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "Not found on the web",
+      "alumni": "Not found on the web",
+      "join": "The lab page does not describe an application procedure; email the professor (matsumaru at waseda.jp) and apply through the IPS admission page",
+      "levels": ["ms", "phd"],
+      "recent": ["Not found on the web"],
+      "src": [
+        {"title": "Matsumaru lab (IPS page)", "url": "https://www.waseda.jp/fsci/gips/other-en/2024/04/10/26789/"}
+      ],
+      "unverified": ["Number of members", "alumni", "Robots used", "Recent publications", "The lab's own sites (sem-matsumaru.w.waseda.jp, matsumaru.w.waseda.jp) were not opened"]
+    }
+  ],
+  "funding": [
+    "Partial Tuition-Waiver Scholarship for privately financed international students: 50% tuition reduction (the IPS page says the Graduate School selects recipients and no application is needed; the FSE page says 1 year)",
+    "IPS: Reserved Scholarship for Successful International Examinees ¥500,000 per year for up to 2 years, for those admitted by pre-arrival admission; KSRP Scholarship by FAIS ¥50,000 per month for 1 year, for international students in the Kitakyushu Science and Research Park",
+    "Scholarship for Fostering Researchers in Doctoral Programs: ¥500,000 per year for science/engineering/information systems (excludes tuition-exempt students, e.g. government scholars)",
+    "JASSO Honors Scholarship ¥48,000 per month (apply after enrolment through the school's quota); MEXT embassy recommendation (see the reqs page)"
+  ],
+  "funding_src": [
+    {"title": "IPS tuition fees & scholarship", "url": "https://www.waseda.jp/fsci/gips/en/applicants/tuition/"},
+    {"title": "FSE tuition and scholarship", "url": "https://www.waseda.jp/fsci/en/about/tuition/"},
+    {"title": "Scholarship for Fostering Researchers in Doctoral Programs", "url": "https://www.waseda.jp/inst/scholarship/en/doctoral/"}
+  ],
+  "notes": "Waseda has several science/engineering graduate schools (Fundamental / Creative / Advanced Science and Engineering in Tokyo, and IPS in Kitakyushu); professors belong to different ones, so applications go to different places. Many Waseda pages (the Sugano lab, the application-guideline PDFs) returned 403 or could not be reached in this search, so the Sugano lab is not included and English test scores were not read; check each school's Application Guidelines again. The IPS page states the Kitakyushu campus."
+}

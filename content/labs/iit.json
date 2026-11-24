@@ -1,0 +1,185 @@
+{
+  "inst": "iit",
+  "directory": {
+    "title": "IIT research-line sites (DLS, HHCM, AMI) + IIT PhD page",
+    "url": "https://www.iit.it/phd"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "dls",
+      "name": "Dynamic Legged Systems (DLS)",
+      "pi": "Claudio Semini",
+      "dept": "Istituto Italiano di Tecnologia, Genoa (Via Morego 30)",
+      "url": "https://dls.iit.it/",
+      "fields": [
+        "legged",
+        "control",
+        "planning",
+        "perception"
+      ],
+      "fit": "high",
+      "focus": "ออกแบบและควบคุมหุ่นยนต์ขาเดินสำหรับสภาพแวดล้อมไม่เป็นระเบียบ เน้นความเร็วและความแม่นยำ: ตระกูล hydraulic quadruped HyQ (2010), HyQ2Max, MiniHyQ (2015), HyQReal (2019, ทำร่วมกับ MOOG) และ HyQCentaur; locomotion แบบชั้น (reflex, crawl/trot/bound, optimization-based planning), hydraulic force control, state estimation/SLAM และ ROS ซอฟต์แวร์ real-time หน้า Research ไม่ได้เอ่ยถึง RL หรือ MPC โดยตรง",
+      "members": "PI 1 · research technologist 1 · postdoc 4 (+1 ที่ติดป้าย postdoc ในกลุ่ม PhD) · PhD 8 · technician 5 · visiting scientist 2 · guest PhD 1 · admin 4 · รวม 26 คน (นับจากหน้า People)",
+      "members_n": 26,
+      "intl": "เว็บเป็นภาษาอังกฤษ; ชื่อสมาชิกหลากหลายสัญชาติ (นับสัญชาติจริงไม่ได้)",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "PhD: แล็บประกาศรับสมัครราวเดือนพฤษภาคม-มิถุนายน (ปัจจุบันไม่มีตำแหน่งเปิด) ผ่านปริญญาของ University of Genoa; นักศึกษาปริญญาโทและ MSc ที่จบใหม่สมัคร internship/thesis ได้ตลอด โดยส่ง CV ไปที่ claudio.semini@iit.it (ยังไม่มีโปรเจกต์กำหนดไว้)",
+      "levels": [
+        "intern",
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "HyQReal: next-generation hydraulic quadruped, Moog@iit joint lab (เปิดตัว 2016, HyQReal 2019)",
+        "HyQ (2010) developed at the Advanced Robotics Department of IIT",
+        "Hand-Arm platform บน HyQReal (ร่วมกับ HHCM)"
+      ],
+      "src": [
+        {
+          "title": "DLS home",
+          "url": "https://dls.iit.it/"
+        },
+        {
+          "title": "DLS People",
+          "url": "https://dls.iit.it/people"
+        },
+        {
+          "title": "DLS Robots",
+          "url": "https://dls.iit.it/robots"
+        },
+        {
+          "title": "DLS Research",
+          "url": "https://dls.iit.it/research"
+        },
+        {
+          "title": "DLS Openings",
+          "url": "https://dls.iit.it/openings"
+        }
+      ],
+      "unverified": [
+        "ศิษย์เก่า (ไม่พบหน้า alumni)",
+        "รายชื่อบทความล่าสุด (หน้า Research ไม่ระบุ)",
+        "สัดส่วนนักศึกษาต่างชาติ",
+        "ว่าแล็บใช้ RL/MPC อยู่แค่ไหน (ไม่ได้ระบุในหน้าที่อ่าน)"
+      ]
+    },
+    {
+      "id": "hhcm",
+      "name": "Humanoids & Human Centered Mechatronics (HHCM)",
+      "pi": "Nikos Tsagarakis",
+      "dept": "Center for Robotics and Intelligent Systems, IIT",
+      "url": "https://hhcm.iit.it/",
+      "fields": [
+        "humanoid",
+        "legged",
+        "control",
+        "manipulation",
+        "hri"
+      ],
+      "fit": "medium",
+      "focus": "ออกแบบหุ่นยนต์ แอคชูเอเตอร์ (variable impedance) และเซนเซอร์ รวมถึง loco-manipulation planning และ interaction control; แพลตฟอร์ม COMAN, COMAN+, WALK-MAN (DARPA Robotics Challenge) และ CENTAURO (wheeled-legged quadruped พร้อมแขนกล) และอุปกรณ์สวมใส่/teleoperation",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้า people ที่เปิดได้ไม่ระบุตัวเลขทั้งแล็บ)",
+      "members_n": null,
+      "intl": "เว็บเป็นภาษาอังกฤษ; Tsagarakis เป็นผู้ประสานโครงการ EU หลายโครงการ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้า News & Openings ไม่มีตำแหน่งระบุ; PhD ผ่านปริญญาของ University of Genoa (หลักสูตร Bioengineering and Robotics / Robotics and Intelligent Machines) ติดต่อ PI ก่อน",
+      "levels": [
+        "phd"
+      ],
+      "recent": [
+        "CENTAURO hybrid wheeled-legged quadruped (RA-L 2019)",
+        "MIRROR in-orbit three-limbed robot (ICRA 2023)",
+        "HARIA 2022-2026, euROBIN 2022-2026, MAGICIAN 2023-2027 (โครงการ EU)"
+      ],
+      "src": [
+        {
+          "title": "HHCM home",
+          "url": "https://hhcm.iit.it/"
+        },
+        {
+          "title": "HHCM robots",
+          "url": "https://hhcm.iit.it/robots"
+        },
+        {
+          "title": "HHCM projects and tech transfer",
+          "url": "https://hhcm.iit.it/projects-and-tech-transfer"
+        },
+        {
+          "title": "Nikos Tsagarakis IIT profile",
+          "url": "https://www.iit.it/en-US/staff/-/people/nikos-tsagarakis"
+        }
+      ],
+      "unverified": [
+        "จำนวนสมาชิก",
+        "ศิษย์เก่า",
+        "ตำแหน่งว่างปัจจุบัน",
+        "งาน RL/learning-based locomotion"
+      ]
+    },
+    {
+      "id": "ami",
+      "name": "Artificial and Mechanical Intelligence (AMI) — iCub / ergoCub",
+      "pi": "Daniele Pucci",
+      "dept": "Istituto Italiano di Tecnologia, Genoa",
+      "url": "https://opentalk.iit.it/en/moving-humanoid-robots-outside-research-labs-the-evolution-of-the-icub3-avatar-system/",
+      "fields": [
+        "humanoid",
+        "control",
+        "hri"
+      ],
+      "fit": "medium",
+      "focus": "รวม AI กับกลศาสตร์เพื่อพัฒนา iCub รุ่นถัดไป: iCub3 avatar system (ทดสอบที่ Venice 2021, Rimini 2022, ANA Avatar XPRIZE 2022 — อันดับ 1 ในหมวดหุ่นสองขา) และ ergoCub (ร่วมกับ INAIL เพื่อลดความเสี่ยงโรคกล้ามเนื้อกระดูกของคนงาน); ตามผลค้นหายังมี jet-powered flying humanoid iRonCub",
+      "members": "ประมาณ 50 นักวิจัย (ตามข้อความบนหน้า IIT Open Talk ไม่ได้นับรายคน)",
+      "members_n": 50,
+      "intl": "เว็บเป็นภาษาอังกฤษ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "เว็บของแล็บ ami.iit.it เปิดจากเครื่องนี้ไม่ได้ จึงไม่ทราบช่องทางสมัคร; PhD ผ่านปริญญา University of Genoa เช่นเดียวกับแล็บอื่นของ IIT",
+      "levels": [
+        "phd"
+      ],
+      "recent": [
+        "iCub3 avatar system (Science Robotics, ตามหน้า Open Talk)",
+        "ergoCub (โครงการ INAIL-IIT)"
+      ],
+      "src": [
+        {
+          "title": "IIT Open Talk: iCub3 avatar system (AMI)",
+          "url": "https://opentalk.iit.it/en/moving-humanoid-robots-outside-research-labs-the-evolution-of-the-icub3-avatar-system/"
+        }
+      ],
+      "unverified": [
+        "เว็บแล็บ ami.iit.it เปิดไม่ได้ (DNS ล้มเหลว)",
+        "สถานะปัจจุบันของ Pucci: หน้า people ของ IIT ติดป้าย 'Former colleague' และผลค้นหาระบุว่าเขาเป็น CEO ของ Generative Bionics (สตาร์ตอัปแยกจาก IIT) — ต้องยืนยันว่าใครเป็นหัวหน้ากลุ่มตอนนี้",
+        "จำนวนสมาชิกรายคน",
+        "ศิษย์เก่า",
+        "ตำแหน่งว่าง"
+      ]
+    }
+  ],
+  "funding": [
+    "ทุน PhD ของมหาวิทยาลัย Genoa ที่ IIT เป็นผู้ให้ทุน: 19,500 ยูโร/ปี (gross รวมประกันสังคมที่ผู้รับต้องจ่าย) สำหรับตำแหน่ง Bionanotechnology; ธีม IIT ในหลักสูตร Robotics and Intelligent Machines (รอบ Dec 2026) 19,500 ยูโร/ปี; ทุนอื่นในประกาศเดียวกัน 18,500 ยูโร/ปี",
+    "Robotics and Intelligent Machines (DRIM) ระบุงบส่วนตัว 3,300 ยูโร/ปี สำหรับการเดินทางและวิจัย; ประกาศของ UniGe ระบุงบวิจัย 10% ของทุน (20% สำหรับหลักสูตรระหว่างมหาวิทยาลัย) และเพิ่มทุนได้สูงสุด 50% นานสูงสุด 12 เดือนเมื่อไปศึกษาต่างประเทศ",
+    "ฝึกงาน/thesis ที่ DLS: ไม่ระบุค่าตอบแทนบนหน้าเว็บ"
+  ],
+  "funding_src": [
+    {
+      "title": "UniGe PhD notice (42nd cycle, Dec 2026 call)",
+      "url": "https://unige.it/sites/unige.it/files/2026-11/Notice%20of%20competition.pdf"
+    },
+    {
+      "title": "UniGe Annex A (Dec 2026 call)",
+      "url": "https://unige.it/sites/unige.it/files/2026-11/Annex%20A_0.pdf"
+    },
+    {
+      "title": "DRIM admission",
+      "url": "https://drim.i-rim.it/en/admission/"
+    },
+    {
+      "title": "DLS openings",
+      "url": "https://dls.iit.it/openings"
+    }
+  ],
+  "notes": "IIT ไม่มอบปริญญาเอกเอง: นักศึกษา PhD ลงทะเบียนที่มหาวิทยาลัยอิตาลี/ต่างประเทศ (ที่ปรากฏคือ University of Genoa และ The Open University ผ่าน ARC@IIT ซึ่งขณะนี้ไม่มีตำแหน่งว่าง) แล้วทำวิจัยในกลุ่มของ IIT. ประกาศ UniGe ปัจจุบัน (DR 5015 ลงวันที่ 12.11.2026) ปิดรับ 17 ธันวาคม 2026 เที่ยง CET; ในประกาศมีธีม 'Intelligent and safe robotic systems for humanoid and legged robots' (AI4I Foundation) ในหลักสูตร Robotics and Intelligent Machines. ผู้สมัครที่จบปริญญานอกสหภาพยุโรปต้องมี translation + Declaration of Value จากสถานทูตอิตาลี (ส่งภายในกำหนดลงทะเบียนได้). Claim ที่ว่า DLS 'พัฒนา HyQ' ถูกต้อง: หน้า DLS ระบุว่า HyQ พัฒนาที่ Advanced Robotics Department ของ IIT."
+}

@@ -1,0 +1,39 @@
+{
+ "inst": "osaka",
+ "checked": "2026-11-24",
+ "city": "Toyonaka / Suita (Osaka)",
+ "currency": "JPY",
+ "monthly": {
+  "rent": {"low": 40000, "high": 62000, "note": "หอพักของ University of Osaka ที่ Toyonaka (International House A/B Wing): Studio A 40,000 เยน, Studio B 62,000 เยน ต่อเดือน (ค่าไฟ แก๊ส ฯลฯ เพิ่มต่างหาก); ค่า C Wing (หอนักศึกษาต่างชาติ) ไม่พบ; ค่าเฉลี่ยค่าเช่าทั้งประเทศของนักศึกษาต่างชาติทุนส่วนตัว 41,000 เยน (JASSO 2023)"},
+  "food": {"low": null, "high": null, "note": "ไม่พบตัวเลขรายหมวดในหน้าทางการที่อ่านได้"},
+  "transport": {"low": null, "high": null, "note": "ไม่พบตัวเลขรายหมวดในหน้าทางการที่อ่านได้"},
+  "insurance": {"low": null, "high": null, "note": "ไม่พบตัวเลขในหน้าทางการที่อ่านได้"},
+  "phone": {"low": null, "high": null, "note": "ไม่พบตัวเลขรายหมวดในหน้าทางการที่อ่านได้"},
+  "other": {"low": null, "high": null, "note": "ไม่พบตัวเลขรายหมวดในหน้าทางการที่อ่านได้"}
+ },
+ "official_total": "University of Osaka แนะนำให้เตรียมประมาณ 100,000–120,000 เยนต่อเดือนสำหรับค่าครองชีพ (หน้า exchange program); JASSO 2023 ค่าเฉลี่ยทั้งประเทศของนักศึกษาต่างชาติทุนส่วนตัว 105,000 เยนต่อเดือน (ไม่รวมค่าเรียนและวิจัย)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "ไม่พบข้อความทางการเรื่องภาษีของทุน MEXT; มีข้อความเฉพาะว่าเงินสนับสนุนการวิจัย 180,000 เยนต่อเดือนของโครงการ JST doctoral project ของ Osaka ถือเป็น miscellaneous income ที่ต้องเสียภาษีเงินได้/ภาษีท้องถิ่น และมีผลให้สิทธิ์การเป็นผู้อยู่ในอุปการะด้านประกันสังคมถูกยกเลิกและต้องจ่ายเบี้ยเงินบำนาญแห่งชาติ ไม่พบอัตราหักเงินเดือนของนักวิจัย/postdoc"
+ },
+ "one_off": [
+  {"label": "ค่าแรกเข้า Graduate School of Engineering (ผู้ได้ทุน MEXT ได้รับยกเว้น)", "amount": 282000, "currency": "JPY"},
+  {"label": "ค่าสมัคร Graduate School of Engineering (ผู้ได้ทุน MEXT ได้รับยกเว้น)", "amount": 30000, "currency": "JPY"}
+ ],
+ "src": [
+  {"title": "Financial Aid for Student Exchange Programs (University of Osaka)", "url": "https://www.osaka-u.ac.jp/en/international/inbound/exchange_program/finance"},
+  {"title": "Study in Japan — Cost of living (JASSO)", "url": "https://studyinjapan.go.jp/en/life/cost-of-living/"},
+  {"title": "The University of Osaka International House, Toyonaka", "url": "https://www.osaka-u.ac.jp/en/schools/facilities/BandB/azlmhe"},
+  {"title": "GSE Doctoral Programs Conducted in English (Oct 2027) — fees", "url": "https://www.eng.osaka-u.ac.jp/wp-content/uploads/2026/08/2027-10_eng_guideline_DCrev.pdf"},
+  {"title": "Osaka University JST doctoral project guideline FY2026 (Japanese) — tax note", "url": "https://itgp.osaka-u.ac.jp/jisedai/wp-content/uploads/sites/6/2025/12/2026_youkou_rev.pdf"}
+ ],
+ "unverified": [
+  "ค่าอาหาร ค่าเดินทาง ประกันสุขภาพ ค่าโทรศัพท์ และค่าอื่น ๆ รายหมวดสำหรับ Osaka/Toyonaka: ไม่พบหน้าทางการที่ระบุตัวเลข จึงเป็น null",
+  "ค่าเช่า C Wing (หอนักศึกษาต่างชาติ) และหอพักอื่น ๆ ของ Osaka: ไม่ได้อ่านตัวเลข (PDF ข้อมูลหอพักอ่านไม่ได้); ตัวเลข 40,000–62,000 เป็นห้อง Studio ของ A/B Wing ซึ่งเปิดให้นักศึกษา Osaka แต่มีหลายกลุ่มผู้พัก",
+  "ตัวเลขค่าครองชีพภูมิภาค Kinki ของ JASSO: หน้าที่อ่านไม่แสดงค่า Kinki จึงใช้ค่าเฉลี่ยทั้งประเทศ",
+  "อัตราหักภาษี/ประกันสังคมของเงินเดือน postdoc/นักวิจัยที่ Osaka: ไม่พบหน้าทางการ",
+  "ภาษีของทุน MEXT: ไม่ได้อ่านข้อความ"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+  "inst": "tesla",
+  "checked": "2026-11-24",
+  "levels": {
+    "job": {
+      "programmes": "Reinforcement Learning Engineer, Locomotion, Optimus (Palo Alto, CA, full-time, on-site) and Optimus controls/software positions; English",
+      "language": ["The posting does not state a language score"],
+      "academic": ["The RL Locomotion posting does not state an educational qualification"],
+      "special": [
+        "Production-level Python with NumPy and PyTorch",
+        "Robotics fundamentals: geometry, linear algebra, kinematics, dynamics, probability, statistics",
+        "Strong ML/RL knowledge or fundamentals of optimization-based planning and control",
+        "Experience with real robots, especially legged robots with many DoF; sim-to-real or deep understanding of physics",
+        "Preferred: impedance / adaptive / force control or MPC on hardware",
+        "The posting does not ask for published work; no statement on visa/sponsorship/export control in the readable pages",
+        "Posted salary USD 140,000-420,000 per year + stock"
+      ],
+      "docs": ["Not stated in the readable posting"],
+      "deadlines": [{"label": "RL Engineer, Locomotion, Optimus (closed)", "date": "2026-05-15", "note": "Posted 2026-04-16; Tesla postings reopen in rounds"}],
+      "fees": "",
+      "how": "Apply online via tesla.com/careers (you must check the current posting yourself because the official page cannot be opened automatically)",
+      "src": [{"title": "RL Engineer, Locomotion, Optimus (mirror of the Tesla posting)", "url": "https://www.career.com/job/tesla-motors-inc/reinforcement-learning-engineer-locomotion-optimus/j202506260348407025714"}]
+    },
+    "intern": {
+      "programmes": "Tesla Internship: Reinforcement Learning Engineer, Optimus (Palo Alto, CA); there are also internships in Robotics Modeling & Simulation, Physics Engine and Software Controls for Optimus according to search results",
+      "language": ["Not stated"],
+      "academic": ["Pursuing an advanced degree in CS, robotics, ML or a related field with a graduation date between 2025-2026 (per the text of the Summer 2026 posting, mirror version)", "The internship is for currently enrolled students; graduates who are not returning to school should apply for full-time jobs"],
+      "special": [
+        "Experience with end-to-end robot learning via imitation learning or RL; tactile/vision sensing is an advantage",
+        "Minimum 12 weeks full-time on-site; CPT students must check with their school whether they can work 40 hours/week",
+        "The posting does not ask for published work; no sponsorship statement for international students outside the US"
+      ],
+      "docs": ["Not stated"],
+      "deadlines": [{"label": "Internship RL Engineer, Optimus (Summer 2026 per the title, closed)", "date": "2026-07-08", "note": "Posted 2026-06-09 per the mirror page; the mirror text has a start date that conflicts with the round in the title"}],
+      "fees": "Intern pay is not stated in the readable pages",
+      "how": "Apply via tesla.com/careers when an internship round (Summer/Fall) is open",
+      "src": [{"title": "Internship, RL Engineer, Optimus Summer 2026 (mirror)", "url": "https://www.career.com/job/tesla-motors-inc/internship-reinforcement-learning-engineer-optimus-summer-2026/j202602170648286115435"}]
+    }
+  },
+  "scholarships": [],
+  "unverified": [
+    "tesla.com/careers and tesla.com/AI returned 403 every time, so no official page was read; the information comes from a career.com mirror",
+    "No visa sponsorship / export control / citizenship statement found in the readable Optimus postings (this does not mean there is none)",
+    "The Optimus Controls posting (MPC, SLIP) was not opened in full (the mirror page returned 403/404)",
+    "No Tesla scholarship/fellowship found"
+  ]
+}

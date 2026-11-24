@@ -1,0 +1,14 @@
+{
+  "inst": "tudelft",
+  "checked": "2026-11-24",
+  "items": [],
+  "signals": [
+    "MSc Robotics ของ TU Delft มี admission capacity สูงสุด: ผู้ที่เข้าเกณฑ์ถูกพิจารณาจนกว่าที่นั่งเต็ม (ไม่อยู่ในกลุ่ม 11 หลักสูตรที่มีการคัดเลือกประกาศผลปลายมีนาคม) (tudelft.nl/onderwijs/toelating-en-aanmelding/msc-international-diploma/application-procedure)",
+    "ผู้สมัครต่างชาติไม่มี bridging programme ให้ ต้องเข้าเกณฑ์ของหลักสูตรโดยตรง (tudelft.nl หน้า MSc Robotics FAQ)"
+  ],
+  "read": "ไม่มีตัวเลขผู้สมัคร/รับ ประเมินว่าปัจจัยจำกัดคือที่นั่งเต็มตามลำดับ ไม่ใช่การแข่งขันด้วยคะแนน ส่วน PhD ที่ Delft เป็นตำแหน่งรายโครงการ",
+  "unverified": [
+    "จำนวนผู้สมัคร/ที่นั่งจริงของ MSc Robotics",
+    "จำนวนผู้สมัครต่อตำแหน่ง PhD vacancy ของ TU Delft (ไม่พบหน้าที่ระบุ)"
+  ]
+}

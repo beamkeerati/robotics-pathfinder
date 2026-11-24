@@ -1,0 +1,68 @@
+{
+  "inst": "nvidia",
+  "checked": "2026-11-24",
+  "levels": {
+    "intern": {
+      "programmes": "NVIDIA University Recruiting: Intern (BS/MS/PhD/MBA students, year-round, at least 12 weeks), Ignite (years 1-2, 12 weeks in summer); robotics jobs such as Research Intern, Robotics - Summer 2027 (Seattle Robotics Lab), in English",
+      "language": ["The pages read do not state an English score"],
+      "academic": ["Research Intern Robotics Summer 2027: must be a PhD student in robotics, ML, CS, EE/ME or a related field", "A 2026 posting on humanoid loco-manipulation was open to MS or PhD but is now closed (read from a mirror)"],
+      "special": ["The 2027 posting wants first-author publications at RSS, CoRL, ICRA, NeurIPS, ICML, ICLR, CVPR, ECCV", "Expert Python, PyTorch/JAX, ROS2 and simulators such as Isaac Sim, Isaac Lab, Newton, MuJoCo; C++/CUDA/Warp is an advantage", "Location: Santa Clara CA and Seattle WA (2027 posting); pay USD 38-94 per hour", "No text on visas/work authorization in the recruiting page and postings that could be read"],
+      "docs": ["Apply through NVIDIA's careers page (Workday/Eightfold system); the documents needed are not stated on the pages read"],
+      "deadlines": [{"label": "Research Intern, Robotics - Summer 2027 (posted 2026-09-23)", "date": "", "note": "The mirror page shows it was open until at least 2026-09-25; the official page gives no closing date, so check the current status"}],
+      "fees": "Interns receive hourly pay of USD 38-94 per the Summer 2027 posting",
+      "how": "Search for interns via the Apply Now button on the University Recruiting page, which opens NVIDIA's careers site; filter for intern/new college grad and choose a robotics position; during the master's, look for postings that are also open to MS",
+      "src": [
+        {"title": "NVIDIA University Recruiting", "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/"},
+        {"title": "Research Intern, Robotics - Summer 2027 (job board mirror)", "url": "https://jobs.anitab.org/companies/nvidia/jobs/94475558-research-intern-robotics-summer-2027"}
+      ]
+    },
+    "phd": {
+      "programmes": "NVIDIA Graduate Fellowship (a scholarship for PhD students at any university worldwide) and PhD internships at NVIDIA Research",
+      "language": ["The pages read do not state a language score"],
+      "academic": ["You must have completed the first year of the PhD when applying (exceptions require extensive prior research)", "The university must administer the funds", "Research should relate to NVIDIA technologies (robotics is one of the stated fields)"],
+      "special": ["You must do an in-person internship at an NVIDIA research office in the US, Canada, Germany, Sweden, Finland, Switzerland, Israel, Taiwan or Singapore before the fellowship year", "Current/past fellows can reapply while studying full-time", "It is not stated that publications are required, but the evaluators look at student quality, research quality and relevance to NVIDIA", "International PhD students can apply"],
+      "docs": ["Recommendation letters must be submitted by the closing date (the number of letters is not stated on the pages that could be read)"],
+      "deadlines": [{"label": "2027-2028 fellowship round", "date": "2026-10-30", "note": "Opened 2026-09-30, results announced 2027-01-15 (programme page); the next round is expected in the same period of the year but not yet announced"}],
+      "fees": "Fellowship up to USD 60,000 per year, paid through the university (no overhead/indirect deduction allowed)",
+      "how": "You can apply for this fellowship after finishing the first year of the PhD. Someone entering the PhD in autumn 2029 could apply at the earliest in the round around Oct 2030; apply online through NVIDIA Research's Graduate Fellowship page",
+      "src": [
+        {"title": "NVIDIA Graduate Fellowship", "url": "https://research.nvidia.com/graduate-fellowships?ncid=em-anno-418307"},
+        {"title": "NVIDIA blog 2027-2028 fellowships", "url": "https://blogs.nvidia.com/blog/applications-open-graduate-fellowship-awards-2026"}
+      ]
+    },
+    "job": {
+      "programmes": "New College Grad (NCG) and full-time positions such as researcher/engineer in robotics, foundation models, simulation (GEAR page) are in NVIDIA's careers site",
+      "language": ["Not stated"],
+      "academic": ["NCG is for new graduates; research positions usually ask for a PhD (not confirmed from the full-time postings that could be read)"],
+      "special": ["The University Recruiting page has no text on visas/work authorization", "No NVIDIA full-time legged locomotion posting that could be read from official pages was found this time"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "",
+      "how": "Use the intern route as the main pipeline (the recruiting page calls internships the primary pipeline for new college grads), then apply for NCG or full-time positions through the careers site",
+      "src": [
+        {"title": "NVIDIA University Recruiting", "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/"},
+        {"title": "GEAR lab (open positions note)", "url": "https://research.nvidia.com/labs/gear/"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "NVIDIA Graduate Fellowship Program",
+      "levels": ["phd"],
+      "amount": "up to USD 60,000 per award",
+      "covers": "Stipend, tuition and mandatory fees paid through the university; includes a required summer internship at an NVIDIA research office",
+      "eligibility": "Full-time PhD students who have completed the first year, applications accepted worldwide, international students can apply",
+      "special": "You must do an in-person summer internship at an NVIDIA office in a supported country (US, Canada, Germany, Sweden, Finland, Switzerland, Israel, Taiwan, Singapore) before the fellowship year; the page read does not say whether the university must nominate you (but the university must administer the funds)",
+      "deadline": "2026-10-30",
+      "deadline_note": "2027-2028 round (closed); results announced 2027-01-15",
+      "url": "https://research.nvidia.com/graduate-fellowships?ncid=em-anno-418307"
+    }
+  ],
+  "unverified": [
+    "The page research.nvidia.com/graduate-fellowships returned 403 on the first attempt; it could be read via a link with ncid; the page header says the 2027-28 round is closed",
+    "No postings found on nvidia.wd5.myworkdayjobs / careers that could be loaded directly; the anitab mirror was used instead and is treated as unofficial",
+    "No NVIDIA visa sponsorship text found on the pages that could be read",
+    "The name of the Isaac team / the location of the humanoid team outside Seattle was not confirmed from official pages",
+    "The number of recommendation letters and the documents for the Graduate Fellowship were not read from official pages"
+  ]
+}

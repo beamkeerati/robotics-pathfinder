@@ -1,0 +1,57 @@
+{
+ "inst": "iit",
+ "checked": "2026-11-24",
+ "city": "Genoa",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": 250,
+   "high": 350,
+   "note": "Università di Genova: ห้องคู่ 250–300 EUR ต่อคน, ห้องเดี่ยว 300–350 EUR; ทั้งแฟลต 500–700 EUR"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  }
+ },
+ "official_total": "",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "ไม่พบหน้า IIT ที่ระบุจำนวนทุน PhD หรือสถานะ gross/net; ทุน PhD อิตาลีมีเกณฑ์กลางของกระทรวง (ผลค้นหาอ้างว่าขั้นต่ำ 16,243 EUR/ปี gross รวมเงินสมทบที่ผู้รับจ่ายเอง และบางมหาวิทยาลัยปี 2026/27 สูงถึง 18,400–19,000) ยังไม่ได้เปิดหน้าเหล่านั้น"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "Università di Genova - Accommodation",
+   "url": "https://unige.it/en/internazionale/alloggi"
+  }
+ ],
+ "unverified": [
+  "อาหาร เดินทาง ประกัน โทรศัพท์: หน้าที่พักไม่ระบุ (ผลค้นหาเห็นตั๋วรถ EUR 48/เดือน แต่ไม่ได้เปิดหน้าไกด์เต็ม)",
+  "ทุน PhD ของ IIT และการหัก INPS/ภาษี: ไม่พบหน้าทางการ",
+  "ไม่มียอดรวมต่อเดือนจากมหาวิทยาลัย"
+ ]
+}

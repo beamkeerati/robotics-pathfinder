@@ -1,0 +1,76 @@
+{
+ "inst": "monash",
+ "city": "Melbourne (Clayton)",
+ "currency": "AUD",
+ "monthly": {
+  "rent": {
+   "low": 1192,
+   "high": 1950,
+   "note": "Weekly ×13/3: shared room in Clayton 275–380/week (low = 275); on-campus accommodation 350–450/week including utilities (high = 450)"
+  },
+  "food": {
+   "low": 650,
+   "high": 2167,
+   "note": "Monash gives 'groceries and eating out' as 150–500/week; the upper end is eating out often"
+  },
+  "transport": {
+   "low": 108,
+   "high": 217,
+   "note": "25–50/week (Myki card)"
+  },
+  "insurance": {
+   "low": 70,
+   "high": 70,
+   "note": "OSHC single student, 12 months, 838 dollars ÷ 12 = 70 (Allianz price shown by ANU from 1 Jul 2026; used as a stand-in for the country, actual prices differ by provider). Count only if the scholarship does not pay it"
+  },
+  "phone": {
+   "low": 87,
+   "high": 199,
+   "note": "Phone + internet 20–46/week"
+  },
+  "other": {
+   "low": 173,
+   "high": 347,
+   "note": "Utilities (gas, water, electricity) 40–80/week, not included in most shared rooms; no figure for books/recreation (Monash says not included)"
+  }
+ },
+ "official_total": "Monash estimates a single international student needs AUD 30,000–45,000/year (≈2,500–3,750/month ÷12) excluding tuition, textbooks, a car and social life; Home Affairs sets the minimum living funds to show for the visa at 29,710/year (≈2,476/month)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "RTP scholarship at UTS: the official UTS page states a living allowance of 40,500 dollars/year and that it is tax-free; not every university uses the same figure, and no government page confirming the tax rule directly could be loaded. Salary tax is not estimated (salary_deduction_pct = null)"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "Monash: Cost of living (read via search result summary; direct load not possible, HTTP 403)",
+   "url": "https://www.monash.edu/study/why-choose-monash/our-locations/life-in-melbourne/cost-of-living"
+  },
+  {
+   "title": "Monash Accommodation: Private rental (Clayton shared AUD 275-380/week)",
+   "url": "https://monash.edu/accommodation/students/private-rental"
+  },
+  {
+   "title": "ANU: Overseas Student Health Cover - cost (Allianz, from 1 July 2026)",
+   "url": "https://www.anu.edu.au/students/program-administration/fees-payments/overseas-student-health-cover-duration-costs"
+  },
+  {
+   "title": "UTS: Australian Government Research Training Program Stipend (AUD 40,500 tax-free)",
+   "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/australian-government-research-training-program-stipend"
+  },
+  {
+   "title": "Home Affairs: Student visa (subclass 500) - 12-month living cost AUD 29,710 (read via search result summary; direct page load not possible, HTTP 403)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+  }
+ ],
+ "unverified": [
+  "The student visa fee rises from 2,000 to 2,500 dollars from 1 Jul 2026 according to a Study Australia search result summary (direct page could not be loaded, 404), so it is not put in one_off",
+  "Home Affairs' AUD 29,710 is the 'minimum amount that must be shown to apply for the visa', not an actual budget, and was read via a search result summary",
+  "OSHC: unknown whether this university's scholarship pays it",
+  "Rent and other items are the university's estimated ranges (not guaranteed)",
+  "No Monash page could be loaded directly (HTTP 403); the figures come from search result summaries citing Monash pages; should be re-checked",
+  "The year of the Monash figures is unknown"
+ ],
+ "checked": "2026-11-24"
+}

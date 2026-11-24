@@ -1,0 +1,1568 @@
+<!-- v13 (2026-11-24): responsive pass tested at 2560, 1920, 1366, iPad landscape/portrait, 390 and 360 px — fluid root font + column (clamp), rem sizes, map markers scale with it, touch-sized controls under pointer:coarse, 5 compact view tiles on phones, sticky first table column -->
+<!-- v12 (2026-11-24): globe styles A Atlas · B Street · C Night · D Political · E Terrain HD (scripts/build_globe.py -> globe_<style>_{8k,4k}.webp + globe_lines.js); flat styles are unlit, coast/border/graticule are 3D line segments so they stay sharp -->
+<!-- v11 (2026-11-24): globe map style (three.js r128 loaded on demand from cdnjs; globe.webp equirectangular texture; drag to rotate with inertia, slow idle spin, great-circle arcs, logo pins that become dots when zoomed out, shared popup); map style is a 3-way switch แผนที่ / ภูมิประเทศ / ลูกโลก -->
+<!-- v10 (2026-11-24): เงินเหลือเก็บ — MoneySheet on every institute page (income source -> baht per month/year, tax %, editable living costs by budget level, tuition, one-off costs) and a fifth home view comparing net savings across institutes; rates from content/rates.json, editable and remembered per browser -->
+<!-- v9 (2026-11-24): closed rounds are kept as "รอบล่าสุดที่ปิดแล้ว" with a projected next round (nextRound) in funding cards, the funding view, institute sheets and the calendar; funder-direct awards from content/scholarships_manual.json (princess-it.org) -->
+<!-- v8 (2026-11-24): home = one browse area switched by four tiles (สถาบัน cards/compare table · แล็บ · ทุน grouped by deadline/institute/country · เดดไลน์ calendar); FUNDS merges institute awards + thunnaja picks + cross-institution programmes and attaches them to institutes (fundsOf); the old noted-routes section and map diamonds are gone; competitiveness section -->
+<!-- v7 (2026-11-24): renamed Robotics Pathfinder; map = flat street-map style by default (terrain toggle), city labels by zoom, pin click flies in and opens a popup card, pins fade in when the view crosses into pin mode; Fetch queue buttons; requirements + per-institute scholarships; labs; thunnaja scholarships; my-path timeline + deadline cycles -->
+<!-- v3 (2026-11-24): realistic map — Natural Earth II shaded-relief imagery reprojected by scripts/build_earth.py (earth.webp + sharper per-view crops loaded on demand), coast/border/river/lake vectors, country labels by zoom, moving sparks on route arcs, drag-pan, +/− and Ctrl+wheel zoom; UI pass after the KMU site (display face, backdrop glow, staggered grids, card lift, page-in motion, phone tab bar, deadline radar, institute search, prev/next + Esc on sheets); + INSAIT, ENS-PSL, InnoCORE postdoc tracks; track.deadline pill; level-aware funding routes with sources -->
+<!-- v14 (2026-11-24): TH/EN switch (data_en.js + ui dictionary + DOM translator), display currency (original / THB / KRW) with daily rates, Japan region. -->
+<!-- v2 (2026-11-24): rebuilt on the KMU_Korean practice-site pattern — Preact + Signals + htm app shell (vendor.js), content JSON -> scripts/build.py -> data.js / map.js / logos.js, hash navigation (#kr #cn #sea #eu #na zoom the map, #u-<id> opens an institute), six levels (ug · intern · ms · phd · postdoc · job), keyword-driven live lookup (search links + ask-Claude + web-check queue), cloud state in the artifact db (facts · lookups · requests) -->
+<title>Robotics Pathfinder</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a chart table. A sticky instrument bar (level + keyword) drives everything below it: the map, the institute index, and each institute's sheet. */
+:root{
+  --bg:#EDF1F5; --panel:#FBFCFD; --ocean:#D9E4EE; --land:#F7F6F1; --coast:#A9BCCC;
+  --ink:#18222F; --muted:#54687E; --line:#C7D2DD; --chipbg:#FFFFFF; --sunk:#E3E9F0;
+  --won:#0E8A5F; --active:#2B6CAD; --submitted:#A97410; --listed:#64788F; --route:#7A5EA6; --warn:#B4531F;
+  --wonbg:#DDF2E8; --activebg:#DEEBF7; --submittedbg:#F4E8CF; --listedbg:#E6EBF1; --routebg:#EBE4F5; --warnbg:#FBE9DC;
+  --shadow:0 10px 30px rgba(23,38,60,.10); --shadow-s:0 1px 2px rgba(23,38,60,.06),0 2px 8px -2px rgba(23,38,60,.08);
+  --f:'Noto Sans','Noto Sans Thai','Leelawadee UI',system-ui,sans-serif;
+  --r-s:9px; --r-m:14px; --r-l:20px; --ease:cubic-bezier(.22,.9,.3,1); --tr:.18s var(--ease);
+  --fd:'Anuphan','Noto Sans Thai','Noto Sans',system-ui,sans-serif;
+  --shadow-2:0 4px 14px -4px rgba(23,38,60,.14),0 16px 36px -16px rgba(23,38,60,.22);
+  /* the map is a picture of the Earth in both themes; these tune what is drawn over it */
+  --ms-water:#a9d4f0; --ms-land:#f6f4ee; --ms-coast:#7fb4dc; --ms-border:#b9b2cc;
+  --m-ink:#14263a; --m-halo:rgba(255,255,255,.85); --m-coast:rgba(24,58,92,.5); --m-border:rgba(74,52,84,.55); --m-label:rgba(24,40,62,.72); --m-bright:1; --m-sat:1.06;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A111E; --panel:#111B2C; --ocean:#0C1627; --land:#1D2D45; --coast:#3A517A;
+    --ink:#E7EEF9; --muted:#93A7C2; --line:#263A57; --chipbg:#16233A; --sunk:#0D1727;
+    --won:#3DCF97; --active:#6FB4F2; --submitted:#E7B45A; --listed:#8CA0BA; --route:#B59BE0; --warn:#F3A273;
+    --wonbg:#11342A; --activebg:#14293F; --submittedbg:#352A14; --listedbg:#1C2A3E; --routebg:#2A2140; --warnbg:#3A2619;
+    --shadow:0 12px 34px rgba(0,0,0,.45); --shadow-s:0 1px 2px rgba(0,0,0,.35),0 2px 8px -2px rgba(0,0,0,.3); color-scheme:dark;
+    --shadow-2:0 4px 14px -4px rgba(0,0,0,.5),0 16px 36px -16px rgba(0,0,0,.6);
+    --ms-water:#0d1a2c; --ms-land:#222e3f; --ms-coast:#35557c; --ms-border:#4a566b;
+    --m-ink:#EAF2FF; --m-halo:rgba(6,14,26,.88); --m-coast:rgba(170,205,240,.42); --m-border:rgba(226,206,236,.42); --m-label:rgba(226,236,250,.78); --m-bright:.5; --m-sat:.82;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A111E; --panel:#111B2C; --ocean:#0C1627; --land:#1D2D45; --coast:#3A517A;
+  --ink:#E7EEF9; --muted:#93A7C2; --line:#263A57; --chipbg:#16233A; --sunk:#0D1727;
+  --won:#3DCF97; --active:#6FB4F2; --submitted:#E7B45A; --listed:#8CA0BA; --route:#B59BE0; --warn:#F3A273;
+  --wonbg:#11342A; --activebg:#14293F; --submittedbg:#352A14; --listedbg:#1C2A3E; --routebg:#2A2140; --warnbg:#3A2619;
+  --shadow:0 12px 34px rgba(0,0,0,.45); --shadow-s:0 1px 2px rgba(0,0,0,.35),0 2px 8px -2px rgba(0,0,0,.3); color-scheme:dark;
+    --shadow-2:0 4px 14px -4px rgba(0,0,0,.5),0 16px 36px -16px rgba(0,0,0,.6);
+    --ms-water:#0d1a2c; --ms-land:#222e3f; --ms-coast:#35557c; --ms-border:#4a566b;
+    --m-ink:#EAF2FF; --m-halo:rgba(6,14,26,.88); --m-coast:rgba(170,205,240,.42); --m-border:rgba(226,206,236,.42); --m-label:rgba(226,236,250,.78); --m-bright:.5; --m-sat:.82;
+}
+*{box-sizing:border-box}
+/* one fluid scale: 16px on phones and laptops, ~17.5px at 1920, ~20px at 2560 — everything sized in rem follows */
+html{font-size:clamp(16px, calc(10.4px + .37vw), 20.5px)}
+body{margin:0; color:var(--ink); font-family:var(--f); font-size:.97rem; line-height:1.6; background:
+  radial-gradient(1100px 480px at 88% -140px,color-mix(in srgb,var(--active) 11%,transparent),transparent 70%),
+  radial-gradient(900px 520px at -140px 36%,color-mix(in srgb,var(--won) 7%,transparent),transparent 70%), var(--bg); background-attachment:fixed}
+h1,h2,.brand,.stat b{font-family:var(--fd)}
+/* motion: one easing everywhere; pages rise in, grids stagger, cards lift */
+@keyframes pagein{from{opacity:0; transform:translateY(12px)}}
+@keyframes fadein{from{opacity:0}}
+.stagger > *{animation:pagein .42s var(--ease) both; animation-delay:calc(var(--i,0) * 26ms)}
+.hero > *{animation:pagein .5s var(--ease) both} .hero > :nth-child(2){animation-delay:60ms}
+.mappanel{animation:pagein .6s var(--ease) both .08s}
+button.card:hover{transform:translateY(-3px); box-shadow:var(--shadow-2) !important}
+.lk{transition:border-color var(--tr),transform var(--tr),box-shadow var(--tr)} .lk:hover{transform:translateY(-2px); box-shadow:var(--shadow-s)}
+.block{animation:pagein .4s var(--ease) both} .stack > .block:nth-child(2){animation-delay:70ms} .stack > .block:nth-child(3){animation-delay:140ms}
+.logo img{transition:transform .3s var(--ease)} button.card:hover .logo img{transform:scale(1.08)}
+/* deadline radar (the "today" card) */
+.hero-grid{display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:18px 28px; align-items:start}
+@media (max-width:860px){ .hero-grid{grid-template-columns:minmax(0,1fr)} }
+.radar{background:var(--panel); border:1px solid var(--line); border-radius:var(--r-m); padding:13px 15px; box-shadow:var(--shadow-s); min-width:0}
+.radar h2{font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin:0 0 8px; font-family:var(--f); font-weight:600}
+.radar button{display:flex; width:100%; gap:10px; align-items:center; border:0; background:none; padding:6px 0; cursor:pointer; text-align:left; border-top:1px dashed var(--line); min-width:0}
+.radar button:first-of-type{border-top:0}
+.radar .dd{flex:0 0 auto; min-width:58px; text-align:center; font-weight:700; font-variant-numeric:tabular-nums; border-radius:9px; padding:3px 8px; background:var(--warnbg); color:var(--warn); font-size:.8rem}
+.radar .dd.far{background:var(--listedbg); color:var(--listed)}
+.radar .rt{min-width:0; font-size:.84rem; line-height:1.35} .radar .rt span{display:block; font-size:.72rem; color:var(--muted)}
+.radar button:hover .rt b{text-decoration:underline}
+.reqb{display:flex; flex-direction:column; gap:14px}
+.reqb h3{font-size:.74rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin:0 0 5px; font-weight:600}
+.reqb p{margin:0; font-size:.86rem; overflow-wrap:anywhere}
+.reqb .hot{background:var(--warnbg); border-radius:var(--r-s); padding:10px 12px} .reqb .hot h3{color:var(--warn)}
+.cyc{font-size:.74rem; color:var(--muted); line-height:1.5} .cyc b{color:var(--ink); font-weight:600} .cyc i{font-style:normal; opacity:.75}
+.path .pbar{position:relative; display:flex; height:22px; border-radius:7px; overflow:hidden; margin:10px 0 6px; background:var(--sunk)}
+.path .pbar span{display:block; font-size:.66rem; font-weight:600; line-height:22px; padding:0 7px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color:var(--muted)}
+.path .pbar .seg0{background:var(--activebg); color:var(--active)} .path .pbar .seg1{background:var(--wonbg); color:var(--won)}
+.path .pbar i{position:absolute; top:0; bottom:0; width:2px; background:var(--ink); box-shadow:0 0 0 2px color-mix(in srgb,var(--panel) 80%,transparent)}
+.path .pmeta{display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; font-size:.74rem; color:var(--muted)} .path .pmeta b{color:var(--ink)}
+/* view switcher: four tiles that say what is inside and switch the layout below */
+.vtabs{display:grid; grid-template-columns:repeat(auto-fit,minmax(11rem,1fr)); gap:10px; margin:16px 0 0}
+@media (max-width:640px){ .vtabs{grid-template-columns:repeat(2,minmax(0,1fr))} }
+.vtab{text-align:left; background:var(--panel); border:1px solid var(--line); border-radius:var(--r-m); padding:11px 15px; cursor:pointer; min-width:0; transition:border-color var(--tr),box-shadow var(--tr),transform var(--tr),background-color var(--tr)}
+.vtab b{display:block; font-family:var(--fd); font-size:1.4rem; line-height:1.3; font-variant-numeric:tabular-nums}
+.vtab span{display:block; font-size:.76rem; color:var(--muted)} .vtab i{font-style:normal; font-weight:700; color:var(--ink)}
+.vtab:hover{border-color:var(--muted); transform:translateY(-2px); box-shadow:var(--shadow-s)}
+.vtab[aria-pressed="true"]{background:var(--ink); border-color:var(--ink); color:var(--bg)} .vtab[aria-pressed="true"] span{color:color-mix(in srgb,var(--bg) 78%,transparent)} .vtab[aria-pressed="true"] i{color:var(--bg)}
+.viewhead{display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; justify-content:space-between; margin:4px 0 12px}
+.viewhead .n{color:var(--muted); font-size:.78rem}
+.segs{display:inline-flex; gap:2px; padding:3px; border-radius:999px; background:var(--sunk); border:1px solid var(--line)}
+.segs button{border:0; background:none; cursor:pointer; padding:4px 12px; border-radius:999px; font-size:.76rem; font-weight:600; color:var(--muted)}
+.segs.lang button{padding-inline:9px}
+.segs button[aria-pressed="true"]{background:var(--panel); color:var(--ink); box-shadow:var(--shadow-s)}
+.tblwrap{overflow-x:auto; border:1px solid var(--line); border-radius:var(--r-m); background:var(--panel)}
+.tbl{border-collapse:collapse; width:100%; min-width:54rem; font-size:.82rem}
+.tbl th{position:sticky; top:0; text-align:left; font-size:.7rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600; padding:10px 12px; background:var(--sunk); white-space:nowrap}
+.tbl td{padding:9px 12px; border-top:1px solid var(--line); vertical-align:top}
+.tbl tbody tr{cursor:pointer; transition:background-color var(--tr)} .tbl tbody tr:hover{background:var(--sunk)}
+.tbl td.nm{white-space:nowrap} .tbl td .loc{white-space:normal}
+.tbl td.clip{max-width:240px} .tbl td.clip > div{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+.drow{display:grid; grid-template-columns:5.75rem minmax(0,1fr); gap:4px 14px; padding:10px 0; border-top:1px dashed var(--line)}
+.drow:first-child{border-top:0} .drow .dd{align-self:start; text-align:center; font-weight:700; font-variant-numeric:tabular-nums; border-radius:9px; padding:4px 6px; font-size:.8rem; background:var(--listedbg); color:var(--listed)}
+.drow .dd.soon{background:var(--warnbg); color:var(--warn)} .drow .dd small{display:block; font-weight:500; font-size:.66rem}
+.drow h4{margin:0; font-size:.9rem; line-height:1.35} .drow h4 a{color:inherit}
+/* money */
+.num{width:100%; min-width:0; border:1px solid var(--line); border-radius:8px; padding:5px 8px; background:var(--chipbg); color:var(--ink); font:inherit; font-size:.84rem; font-variant-numeric:tabular-nums; text-align:right}
+select.num{text-align:left}
+.erow{display:grid; grid-template-columns:minmax(0,1fr) 6.75rem 6rem; gap:8px; align-items:center; font-size:.84rem; padding:4px 0}
+.erow .b{color:var(--muted); font-variant-numeric:tabular-nums; text-align:right; font-size:.8rem}
+.erow.tot{border-top:1px solid var(--line); margin-top:4px; padding-top:8px; font-weight:700} .erow.tot .b{color:var(--ink)}
+.frow{display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) 5.5rem; gap:8px; align-items:center; margin-top:6px}
+.stat.neg{border-color:var(--warn)} .stat.neg b{color:var(--warn)} .stat.hl b{color:var(--won)}
+.tbl td.r,.tbl th.r{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+.rates{display:grid; grid-template-columns:repeat(auto-fill,minmax(9.4rem,1fr)); gap:8px; margin-top:10px}
+.rates label{display:grid; grid-template-columns:44px minmax(0,1fr); gap:6px; align-items:center; font-size:.78rem; font-weight:600}
+/* index tools */
+.tools{display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center; margin-bottom:12px}
+.find{flex:1 1 220px; min-width:0; border:1px solid var(--line); background:var(--chipbg); border-radius:999px; padding:7px 14px; font:inherit; color:var(--ink)}
+.navrow{display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-top:18px}
+/* labs */
+.labgrid{display:grid; gap:12px; grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr))}
+.lab{background:var(--panel); border:1px solid var(--line); border-radius:var(--r-m); padding:16px; display:flex; flex-direction:column; gap:10px; min-width:0; scroll-margin-top:150px; transition:box-shadow var(--tr),border-color var(--tr)}
+.lab:hover{border-color:var(--muted); box-shadow:var(--shadow-s)}
+.lab.flash{outline:2px solid var(--active); outline-offset:3px}
+.lab h3{margin:0; font-size:1.02rem; line-height:1.3; font-family:var(--fd); overflow-wrap:anywhere}
+.lab h3 a{color:inherit; text-decoration:none} .lab h3 a:hover{text-decoration:underline; color:var(--active)}
+.lab .who{font-size:.78rem; color:var(--muted); overflow-wrap:anywhere}
+.lab .focus{margin:0; font-size:.86rem}
+.lab .kv{font-size:.8rem; grid-template-columns:minmax(74px,auto) minmax(0,1fr)}
+.fchips{display:flex; gap:5px; flex-wrap:wrap; align-items:center}
+.fc{font-size:.68rem; font-weight:600; border-radius:6px; padding:1px 7px; background:var(--sunk); color:var(--muted); white-space:nowrap}
+.lab details summary{cursor:pointer; font-size:.76rem; color:var(--muted)}
+.lab .visit{margin-top:auto; display:flex; gap:8px; flex-wrap:wrap; align-items:center}
+/* tables that scroll sideways keep the name column in view */
+.tbl th:first-child,.tbl td:first-child{position:sticky; left:0; z-index:1; background:var(--panel)} .tbl thead th:first-child{background:var(--sunk); z-index:2}
+.tbl tbody tr:hover td:first-child{background:var(--sunk)}
+/* touch screens: every control is at least a comfortable fingertip tall, and inputs are 16px so iOS does not zoom the page on focus */
+@media (pointer:coarse){
+  .chipb,.tab,.seg button,.segs button,.gstyles button,.mstyle3 button,.btn.sm{min-height:2.35rem; padding-block:.4rem}
+  .btn{min-height:2.6rem} .crumbs button{padding:.55rem 0} .zoom button{width:2.75rem; height:2.6rem}
+  .num,.find,.kw input{min-height:2.5rem; font-size:16px} .mpop-in .x{padding:.6rem .75rem} .radar button{padding:.6rem 0} .vtab{min-height:3.6rem}
+}
+@media (max-width:640px){
+  .vtabs{grid-template-columns:repeat(5,minmax(0,1fr)); gap:6px}
+  .vtab{padding:8px 3px; text-align:center} .vtab b{font-size:1.02rem} .vtab span{font-size:.66rem; line-height:1.25} .vtab em{display:none}
+  .tbl th,.tbl td{padding:7px 8px} .tbl{font-size:.78rem}
+  .sechead h2{font-size:1.12rem} .block{padding:13px} .lab{padding:13px}
+  .cols{gap:10px} .hero-grid{gap:12px}
+}
+@media (min-width:641px) and (max-width:1024px){ .bar .wrap{gap:8px 10px} .kw{flex-basis:200px} }
+.vtab em{font-style:normal}
+/* phone tab bar */
+.tabbar{display:none}
+@media (max-width:640px){
+  .tabbar{display:flex; position:fixed; left:0; right:0; bottom:0; z-index:9; background:color-mix(in srgb,var(--panel) 92%,transparent); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px);
+    border-top:1px solid var(--line); padding:6px max(8px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
+  .tabbar button{flex:1; border:0; background:none; padding:6px 2px; font-size:.72rem; font-weight:600; color:var(--muted); cursor:pointer; border-radius:10px}
+  .tabbar button:active{background:var(--sunk)}
+  footer{padding-bottom:64px}
+}
+body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:10; background:var(--panel)}
+.wrap{max-width:clamp(1180px, 88vw, 1920px); margin-inline:auto; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--active)}
+button{font:inherit; color:inherit}
+h1,h2,h3{text-wrap:balance}
+:focus-visible{outline:2px solid var(--active); outline-offset:2px; border-radius:6px}
+
+/* ---------- instrument bar ---------- */
+.bar{position:sticky; top:env(safe-area-inset-top,0px); z-index:9; background:color-mix(in srgb,var(--panel) 88%,transparent);
+  -webkit-backdrop-filter:blur(12px) saturate(1.4); backdrop-filter:blur(12px) saturate(1.4); border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px; padding-block:10px}
+.brand{background:none; border:0; padding:0; cursor:pointer; font-weight:700; font-size:1.02rem; white-space:nowrap}
+.brand small{display:block; font-weight:500; font-size:.66rem; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); line-height:1.2}
+.seg{display:flex; gap:2px; padding:3px; border-radius:999px; background:var(--sunk); border:1px solid var(--line); overflow-x:auto; max-width:100%}
+.seg button{border:0; background:none; cursor:pointer; padding:5px 12px; border-radius:999px; font-size:.8rem; font-weight:600; color:var(--muted); white-space:nowrap; transition:background-color var(--tr),color var(--tr)}
+.seg button[aria-pressed="true"]{background:var(--ink); color:var(--bg)}
+.kw{flex:1 1 240px; min-width:0; display:flex; align-items:center; gap:8px; background:var(--chipbg); border:1px solid var(--line); border-radius:999px; padding:3px 6px 3px 14px}
+.kw label{font-size:.68rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); white-space:nowrap}
+.kw input{flex:1; min-width:0; border:0; background:none; font:inherit; color:var(--ink); padding:5px 0; outline:none}
+.btn{border:1px solid var(--line); background:var(--chipbg); border-radius:10px; padding:7px 13px; font-size:.82rem; font-weight:600; cursor:pointer; transition:background-color var(--tr),border-color var(--tr),transform var(--tr)}
+.btn:hover:not(:disabled){border-color:var(--muted)}
+.btn:active:not(:disabled){transform:scale(.975)}
+.btn:disabled{opacity:.55; cursor:default}
+.btn.primary{background:var(--ink); color:var(--bg); border-color:var(--ink)}
+.btn.sm{padding:5px 11px; border-radius:999px; font-size:.76rem}
+.kwchips{display:flex; gap:6px; flex-wrap:wrap; padding:0 0 10px}
+.chipb{border:1px solid var(--line); background:var(--chipbg); border-radius:999px; padding:3px 11px; font-size:.74rem; font-weight:600; color:var(--muted); cursor:pointer; transition:background-color var(--tr),color var(--tr),border-color var(--tr)}
+.chipb[aria-pressed="true"]{background:var(--ink); color:var(--bg); border-color:var(--ink)}
+.chipb:hover{border-color:var(--muted)}
+
+/* ---------- hero ---------- */
+header.hero{padding:26px 0 16px}
+.eyebrow{font-size:.7rem; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); margin:0 0 8px}
+h1{font-size:clamp(1.7rem,3.6vw,2.4rem); line-height:1.2; margin:0 0 8px; font-weight:700}
+.sub{color:var(--muted); max-width:68ch; margin:0}
+.sub b{color:var(--ink)}
+
+/* ---------- map ---------- */
+.mappanel{position:relative; border:1px solid var(--line); border-radius:var(--r-l); overflow:hidden; box-shadow:var(--shadow);
+  background:radial-gradient(120% 95% at 50% 42%,#1b3a5e 0%,#0c1a2e 62%,#050b15 100%)}
+#map{display:block; width:100%; height:clamp(420px,64vh,1040px); touch-action:pan-y; cursor:grab; user-select:none; -webkit-user-select:none}
+#map.drag{cursor:grabbing}
+.earth{filter:brightness(var(--m-bright)) saturate(var(--m-sat)); transition:filter .4s var(--ease)}
+.aura{fill:#5fa8e8; opacity:.34}
+.sheet-edge{fill:none; stroke:rgba(190,222,255,.6); stroke-width:1.2; vector-effect:non-scaling-stroke}
+.coast{fill:none; stroke:var(--m-coast); stroke-width:.8; vector-effect:non-scaling-stroke; stroke-linejoin:round}
+.border{fill:none; stroke:var(--m-border); stroke-width:.8; vector-effect:non-scaling-stroke; stroke-dasharray:5 3}
+.river{fill:none; stroke:#5b9bd0; stroke-width:.8; vector-effect:non-scaling-stroke; opacity:.55}
+.lake{fill:none; stroke:var(--m-coast); stroke-width:.6; vector-effect:non-scaling-stroke}
+.grat{fill:none; stroke:rgba(255,255,255,.5); stroke-width:.5; vector-effect:non-scaling-stroke; opacity:.4; stroke-dasharray:1 6; stroke-linecap:round}
+.clabel{font-family:var(--f); font-size:10px; font-weight:600; letter-spacing:.2em; text-transform:uppercase; fill:var(--m-label); text-anchor:middle; pointer-events:none;
+  paint-order:stroke; stroke:var(--m-halo); stroke-width:2.6px; stroke-linejoin:round; stroke-opacity:.7}
+.clabel.big{font-size:12px; letter-spacing:.32em}
+.spark{pointer-events:none} .spark.won{fill:var(--won)} .spark.active{fill:var(--active)} .spark.submitted{fill:var(--submitted)}
+/* "map" style: flat land and water like a street map, terrain only as a faint relief; "terrain" style: the full imagery */
+.water{fill:var(--ms-water)} .landfill{fill:var(--ms-land)}
+.mappanel[data-style="terrain"] .water,.mappanel[data-style="terrain"] .landfill{display:none}
+.mappanel[data-style="map"]{background:var(--ms-water)}
+.mappanel[data-style="map"] .earth{opacity:.34; filter:saturate(.45) brightness(var(--m-bright))}
+.mappanel[data-style="map"] .aura,.mappanel[data-style="map"] .sheet-edge,.mappanel[data-style="map"] .grat{display:none}
+.mappanel[data-style="map"] .coast{stroke:var(--ms-coast); stroke-width:1}
+.mappanel[data-style="map"] .border{stroke:var(--ms-border); stroke-dasharray:none; stroke-width:.9}
+.mappanel[data-style="map"] .lake{fill:var(--ms-water); stroke:var(--ms-coast)}
+.mappanel[data-style="map"] .maphint{color:var(--muted); text-shadow:none}
+.mappanel[data-style="map"] .arc{filter:none}
+.city text{font-family:var(--f); font-size:9.5px; font-weight:500; fill:var(--m-label); paint-order:stroke; stroke:var(--m-halo); stroke-width:2.4px; stroke-linejoin:round; pointer-events:none}
+.city.cap text{font-weight:700} .city circle{fill:var(--m-halo); stroke:var(--m-label); stroke-width:1; vector-effect:non-scaling-stroke}
+@keyframes pinin{from{opacity:0}}
+.pin.sel .ring{stroke-width:4.2} .pin.sel .bg{filter:drop-shadow(0 4px 10px rgba(0,0,0,.55))}
+.mstyle{position:absolute; right:12px; bottom:12px; font-size:.72rem; font-weight:600; padding:6px 12px; border-radius:999px; border:1px solid var(--line); background:color-mix(in srgb,var(--panel) 90%,transparent); backdrop-filter:blur(6px); cursor:pointer}
+/* globe mode */
+.globe{position:relative; height:clamp(420px,64vh,1040px); overflow:hidden; background:radial-gradient(90% 90% at 50% 45%,#12305a 0%,#081427 55%,#02060d 100%)}
+.globe canvas{display:block; width:100%; height:100%; touch-action:none; cursor:grab} .globe canvas.drag{cursor:grabbing}
+.gov{position:absolute; inset:0; pointer-events:none; overflow:hidden}
+.gpin{position:absolute; left:0; top:0; pointer-events:auto; cursor:pointer; display:flex; flex-direction:column; align-items:center; gap:2px; padding:4px; background:none; border:0; will-change:transform}
+.gpin .d{width:2.1rem; height:2.1rem; border-radius:50%; background:#fff; border:2.5px solid var(--listed); display:grid; place-items:center; overflow:hidden; box-shadow:0 2px 7px rgba(0,0,0,.55); font-size:8px; font-weight:700; color:#1a3b6e; transition:width .25s var(--ease),height .25s var(--ease)}
+.gpin img{max-width:74%; max-height:74%; display:block}
+.gpin span{font-size:.64rem; font-weight:700; color:#fff; text-shadow:0 1px 3px #000,0 0 2px #000; white-space:nowrap; letter-spacing:.02em}
+.gpin.won .d{border-color:var(--won)} .gpin.active .d{border-color:var(--active)} .gpin.submitted .d{border-color:var(--submitted)} .gpin.home .d{border-color:#fff} .gpin.none .d{border-style:dashed}
+.gpin.dot .d{width:11px; height:11px; border:2px solid #fff; background:var(--listed)} .gpin.dot.won .d{background:var(--won)} .gpin.dot.active .d{background:var(--active)} .gpin.dot.submitted .d{background:var(--submitted)} .gpin.dot.home .d{background:var(--ink)}
+.gpin.dot img,.gpin.dot span,.gpin.dot i{display:none}
+.gpin.sel .d{box-shadow:0 0 0 4px rgba(255,255,255,.55),0 2px 9px rgba(0,0,0,.6)}
+.gpin:focus-visible{outline:2px solid #fff; outline-offset:2px; border-radius:10px}
+.globe .maphint{color:rgba(226,236,250,.8); text-shadow:0 1px 3px rgba(0,0,0,.6); background:none}
+.globe[data-ink="dark"] .gpin span{color:#14263a; text-shadow:0 0 3px #fff,0 0 2px #fff,0 0 1px #fff}
+.globe[data-ink="dark"] .maphint{color:#3d5068; text-shadow:none}
+.gstyles{position:absolute; left:12px; bottom:12px; display:flex; flex-wrap:wrap; gap:5px; align-items:center; max-width:calc(100% - 300px); padding:6px 8px; border-radius:14px; border:1px solid var(--line); background:color-mix(in srgb,var(--panel) 90%,transparent); backdrop-filter:blur(6px)}
+.gstyles b{font-size:.68rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-right:2px}
+.gstyles button{border:1px solid var(--line); background:var(--chipbg); border-radius:999px; padding:3px 10px; font-size:.72rem; font-weight:600; color:var(--muted); cursor:pointer}
+.gstyles button[aria-pressed="true"]{background:var(--ink); color:var(--bg); border-color:var(--ink)}
+@media (max-width:640px){ .gstyles{position:static; max-width:none; margin:10px 12px 0; } }
+.mstyle3{position:absolute; right:12px; bottom:12px; display:inline-flex; gap:2px; padding:3px; border-radius:999px; border:1px solid var(--line); background:color-mix(in srgb,var(--panel) 90%,transparent); backdrop-filter:blur(6px)}
+.mstyle3 button{border:0; background:none; cursor:pointer; padding:4px 11px; border-radius:999px; font-size:.72rem; font-weight:600; color:var(--muted)}
+.mstyle3 button[aria-pressed="true"]{background:var(--ink); color:var(--bg)}
+@media (max-width:640px){ .globe{height:clamp(340px,56vh,460px)} .mstyle3{position:static; margin:0 12px 12px; display:flex; width:fit-content} }
+/* popup card anchored to the selected pin */
+.mpop{position:absolute; left:0; top:0; z-index:6; width:min(20.6rem,calc(100% - 20px)); transform:translate(-50%,calc(-100% - 14px)) scale(.9); transform-origin:50% 100%; opacity:0; pointer-events:none; transition:opacity .22s var(--ease),transform .3s var(--ease)}
+.mpop.on{opacity:1; transform:translate(-50%,calc(-100% - 14px)) scale(1)}
+.mpop.on .mpop-in{pointer-events:auto}
+.mpop-in{position:relative; background:var(--panel); border:1px solid var(--line); border-radius:var(--r-m); box-shadow:var(--shadow-2); padding:13px 14px; display:flex; flex-direction:column; gap:8px; font-size:.82rem; animation:pagein .3s var(--ease) both}
+.mpop-in::after{content:""; position:absolute; left:50%; bottom:-7px; width:12px; height:12px; background:var(--panel); border-right:1px solid var(--line); border-bottom:1px solid var(--line); transform:translateX(-50%) rotate(45deg)}
+.mpop-in h3{margin:0; font-size:.98rem; line-height:1.25; font-family:var(--fd)}
+.mpop-in .x{position:absolute; right:6px; top:4px; border:0; background:none; font-size:1.1rem; line-height:1; padding:6px 8px; cursor:pointer; color:var(--muted)}
+.mpop-in .kv dd{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+.pin{outline:none} .pin:focus-visible .ring{stroke-width:4.2}
+.maphint{background:color-mix(in srgb,var(--panel) 55%,transparent); padding:2px 8px; border-radius:999px}
+.mpop-in .kv{font-size:.78rem; grid-template-columns:minmax(64px,auto) minmax(0,1fr); gap:3px 10px}
+.zoom{position:absolute; right:12px; top:12px; display:flex; flex-direction:column; border:1px solid var(--line); border-radius:12px; overflow:hidden; box-shadow:var(--shadow-s)}
+.zoom button{width:36px; height:34px; border:0; background:color-mix(in srgb,var(--panel) 90%,transparent); backdrop-filter:blur(6px); cursor:pointer; font-size:1.05rem; font-weight:600; line-height:1; transition:background-color var(--tr)}
+.zoom button + button{border-top:1px solid var(--line)}
+.zoom button:hover{background:var(--panel)}
+.maphint{position:absolute; right:12px; bottom:50px; font-size:.68rem; color:rgba(226,236,250,.75); letter-spacing:.06em; pointer-events:none; text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.arc{fill:none; vector-effect:non-scaling-stroke; stroke-width:2; opacity:.95; stroke-linecap:round; filter:drop-shadow(0 0 3px rgba(255,255,255,.55))}
+.pin{transition:opacity .25s} .pin .bg{filter:drop-shadow(0 2px 4px rgba(0,0,0,.45))}
+.routepin text{stroke:var(--m-halo) !important}
+.arc.won{stroke:var(--won)} .arc.active{stroke:var(--active)} .arc.submitted{stroke:var(--submitted); stroke-dasharray:6 5}
+.leader{stroke:var(--muted); stroke-width:1; stroke-dasharray:3 3; vector-effect:non-scaling-stroke; opacity:.9}
+.anchor-dot{fill:var(--muted)}
+.pin{cursor:pointer}
+.pin .bg{fill:#fff; stroke:var(--line); stroke-width:1; vector-effect:non-scaling-stroke}
+.pin .ring{fill:none; stroke-width:2.4; vector-effect:non-scaling-stroke; stroke:var(--listed)}
+.pin.won .ring{stroke:var(--won)} .pin.active .ring{stroke:var(--active)} .pin.submitted .ring{stroke:var(--submitted)}
+.pin.home .ring{stroke:var(--ink)} .pin.none .ring{stroke-dasharray:3 3}
+.pin .ini{font-size:9px; font-weight:700; fill:#1a3b6e; text-anchor:middle; stroke:none}
+.pin .halo{fill:none; stroke:var(--won); stroke-width:2; vector-effect:non-scaling-stroke; opacity:0; transform-box:fill-box; transform-origin:center}
+.pin.won .halo{animation:pulse 2.6s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.8); opacity:.75} 70%{transform:scale(1.5); opacity:0} 100%{transform:scale(1.5); opacity:0}}
+.pin text.lb,.routepin text{font-family:var(--f); font-size:10.5px; font-weight:700; fill:var(--m-ink); text-anchor:middle; paint-order:stroke; stroke:var(--m-halo); stroke-width:3.2px; stroke-linejoin:round}
+.routepin .dia{fill:var(--routebg); stroke:var(--route); stroke-width:1.6; vector-effect:non-scaling-stroke}
+.routepin text{fill:var(--route)}
+.mchip{cursor:pointer}
+.mchip rect{fill:var(--chipbg); stroke:var(--line); stroke-width:1; vector-effect:non-scaling-stroke}
+.mchip text{font-family:var(--f); font-size:11px; font-weight:600; fill:var(--ink); text-anchor:middle}
+.mchip:hover rect{stroke:var(--muted)}
+.tabs{position:absolute; top:12px; left:12px; display:flex; gap:6px; flex-wrap:wrap; max-width:calc(100% - 24px)}
+.tab{font-size:.72rem; font-weight:600; padding:6px 12px; border-radius:999px; border:1px solid var(--line); background:var(--chipbg); color:var(--muted); cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--ink); color:var(--bg); border-color:var(--ink)}
+.legend{position:absolute; left:12px; bottom:12px; display:flex; gap:12px; flex-wrap:wrap; align-items:center; padding:7px 13px; border-radius:12px; border:1px solid var(--line);
+  background:color-mix(in srgb,var(--panel) 86%,transparent); backdrop-filter:blur(6px); font-size:.73rem; color:var(--muted)}
+.legend i{display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:5px; vertical-align:-1px}
+.legend .dia{border-radius:2px; transform:rotate(45deg) scale(.85)}
+.tip{position:absolute; pointer-events:none; opacity:0; transition:opacity .15s; z-index:5; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:8px 12px; font-size:.8rem; line-height:1.45; box-shadow:var(--shadow); max-width:260px}
+.tip b{display:block} .tip span{color:var(--muted)}
+
+/* ---------- stats ---------- */
+.stats{display:grid; grid-template-columns:repeat(auto-fit,minmax(8.75rem,1fr)); gap:10px; margin:16px 0 0}
+.stat{background:var(--panel); border:1px solid var(--line); border-radius:var(--r-m); padding:11px 15px}
+.stat b{display:block; font-size:1.4rem; font-variant-numeric:tabular-nums; line-height:1.3}
+.stat span{font-size:.75rem; color:var(--muted)}
+.stat.hl{border-color:var(--won)}
+
+/* ---------- sections + cards ---------- */
+section{margin-top:38px}
+.sechead{display:flex; align-items:baseline; gap:8px 14px; flex-wrap:wrap; border-bottom:1px solid var(--line); padding-bottom:10px; margin-bottom:14px}
+.sechead h2{font-size:1.25rem; margin:0}
+.sechead .n{color:var(--muted); font-size:.78rem}
+.filters{display:flex; gap:6px; flex-wrap:wrap; margin-bottom:16px}
+.grouphead{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin:24px 0 10px; font-size:.95rem; font-weight:700}
+.grouphead:first-of-type{margin-top:0}
+.grouphead .gnote{font-size:.74rem; color:var(--muted); font-weight:400}
+.grid{display:grid; gap:12px; grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
+.card{background:var(--panel); border:1px solid var(--line); border-radius:var(--r-m); padding:14px; display:flex; flex-direction:column; gap:8px; min-width:0}
+button.card{text-align:left; cursor:pointer; transition:border-color var(--tr),box-shadow var(--tr),transform var(--tr)}
+button.card:hover{border-color:var(--muted); box-shadow:var(--shadow-s)}
+button.card:active{transform:scale(.99)}
+.card .top{display:flex; gap:12px; align-items:center; min-width:0}
+.logo{flex:0 0 auto; width:2.9rem; height:2.9rem; border-radius:50%; background:#fff; border:1px solid var(--line); display:grid; place-items:center; overflow:hidden; font-size:.62rem; font-weight:700; color:#1a3b6e}
+.logo img{max-width:76%; max-height:76%; object-fit:contain; display:block}
+.logo.big{width:4.25rem; height:4.25rem}
+.card h3{margin:0; font-size:.98rem; line-height:1.3; overflow-wrap:anywhere}
+.loc{font-size:.76rem; color:var(--muted)}
+.cc{font-size:.62rem; font-weight:700; border:1px solid var(--line); border-radius:5px; padding:1px 5px; color:var(--muted); letter-spacing:.06em}
+.pill{display:inline-block; font-size:.72rem; font-weight:600; border-radius:999px; padding:3px 10px; width:fit-content}
+.pill.won{background:var(--wonbg); color:var(--won)} .pill.active{background:var(--activebg); color:var(--active)}
+.pill.submitted{background:var(--submittedbg); color:var(--submitted)} .pill.listed,.pill.home,.pill.closed{background:var(--listedbg); color:var(--listed)}
+.pill.route{background:var(--routebg); color:var(--route)} .pill.warn{background:var(--warnbg); color:var(--warn)}
+.pill.none{background:none; border:1px dashed var(--line); color:var(--muted)}
+.meta{display:flex; gap:4px 14px; flex-wrap:wrap; font-size:.72rem; color:var(--muted); font-variant-numeric:tabular-nums}
+.meta b{color:var(--ink); font-weight:600}
+.note{font-size:.8rem; color:var(--muted); overflow-wrap:anywhere}
+.note b{color:var(--ink)}
+.tags{display:flex; gap:6px; flex-wrap:wrap; margin-top:auto}
+.rcard .top{align-items:baseline; justify-content:space-between}
+
+/* ---------- institute sheet ---------- */
+.crumbs{display:flex; gap:8px; align-items:center; font-size:.8rem; color:var(--muted); padding:18px 0 0}
+.crumbs button{background:none; border:0; padding:0; color:var(--active); cursor:pointer; text-decoration:underline}
+.sheet-head{display:flex; gap:16px; align-items:center; flex-wrap:wrap; padding:14px 0 6px}
+.sheet-head h1{font-size:clamp(1.4rem,3vw,1.9rem); margin:0}
+.sheet-head .txt{flex:1 1 260px; min-width:0}
+.cols{display:grid; gap:14px; grid-template-columns:minmax(0,5fr) minmax(0,6fr); align-items:start; margin-top:14px}
+@media (max-width:860px){ .cols{grid-template-columns:minmax(0,1fr)} }
+.stack{display:flex; flex-direction:column; gap:14px; min-width:0}
+.block{background:var(--panel); border:1px solid var(--line); border-radius:var(--r-m); padding:16px; min-width:0}
+.block h2{font-size:1rem; margin:0 0 4px}
+.block .lead{font-size:.8rem; color:var(--muted); margin:0 0 12px}
+.ev{margin:0; padding:0; list-style:none; font-size:.84rem; display:flex; flex-direction:column; gap:5px}
+.ev li{padding-left:14px; position:relative; overflow-wrap:anywhere}
+.ev li::before{content:"–"; position:absolute; left:0; color:var(--listed)}
+.kv{display:grid; grid-template-columns:minmax(90px,auto) minmax(0,1fr); gap:6px 14px; font-size:.84rem; margin:0}
+.kv dt{color:var(--muted)} .kv dd{margin:0; overflow-wrap:anywhere}
+.links{display:grid; gap:8px; grid-template-columns:repeat(auto-fill,minmax(min(100%,12.5rem),1fr))}
+.lk{display:block; border:1px solid var(--line); border-radius:var(--r-s); padding:9px 12px; text-decoration:none; color:var(--ink); background:var(--chipbg); transition:border-color var(--tr); min-width:0}
+.lk:hover{border-color:var(--active)}
+.lk b{display:block; font-size:.84rem} .lk span{display:block; font-size:.72rem; color:var(--muted); overflow-wrap:anywhere}
+.q{font-size:.76rem; color:var(--muted); background:var(--sunk); border-radius:var(--r-s); padding:7px 10px; margin:0 0 10px; overflow-wrap:anywhere}
+.q b{color:var(--ink)}
+.banner{font-size:.78rem; border-radius:var(--r-s); padding:8px 11px; margin:0 0 12px; background:var(--warnbg); color:var(--warn)}
+.banner.ok{background:var(--wonbg); color:var(--won)}
+.acts{display:flex; gap:8px; flex-wrap:wrap; align-items:center}
+.acts .hint{font-size:.74rem; color:var(--muted)}
+.ans{display:flex; flex-direction:column; gap:12px; margin-top:12px; animation:popin .25s var(--ease) both}
+.ans h3{font-size:.76rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin:0 0 4px; font-weight:600}
+.ans p{margin:0; font-size:.86rem}
+.src{font-size:.76rem; display:flex; flex-direction:column; gap:3px}
+.src a{overflow-wrap:anywhere}
+.spin{display:inline-block; width:12px; height:12px; border:2px solid var(--line); border-top-color:var(--ink); border-radius:50%; animation:spin .8s linear infinite; vertical-align:-2px; margin-right:6px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes popin{from{opacity:0; transform:translateY(8px)}}
+.page{animation:popin .28s var(--ease) both}
+
+footer{margin:52px 0 44px; color:var(--muted); font-size:.78rem; border-top:1px solid var(--line); padding-top:16px}
+@media (prefers-reduced-motion: reduce){ *,*::before,*::after{animation:none !important; transition:none !important; scroll-behavior:auto !important} }
+@media (max-width:640px){ .maphint{display:none} .bar{position:static} .kwchips{flex-wrap:nowrap; overflow-x:auto} .kwchips .chipb{white-space:nowrap} .legend{position:static; margin:10px 12px 12px; background:var(--panel)} .kw label{display:none} #map{height:clamp(320px,52vh,520px)} }
+</style>
+
+<div id="app"></div>
+
+<script src="vendor.js"></script>
+<script>
+/* v14 daily exchange rates: currency-api publishes one npm version per day (2026.11.24); jsDelivr's "/+esm" turns its JSON into a JS
+   module, which the page's script policy allows (plain JSON fetches are blocked). Tries today (UTC), then yesterday, then @latest.
+   When all fail the page keeps the rates saved at build time. */
+window.__RATES = (async () => {
+  const u = v => 'https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@' + v + '/v1/currencies/thb.min.json/+esm';
+  const day = n => { const d = new Date(Date.now() - n * 864e5); return d.getUTCFullYear() + '.' + (d.getUTCMonth() + 1) + '.' + d.getUTCDate(); };
+  for (const v of [day(0), day(1), 'latest']) { try { const m = await import(u(v)); if (m && m.thb) return { date: m.date, thb: m.thb }; } catch (e) {} }
+  return null;
+})();
+</script>
+<script src="data.js"></script>
+<script src="map.js"></script>
+<script src="logos.js"></script>
+<script>
+window.__LANG = (() => { try { return JSON.parse(localStorage.getItem('atlas:lang')) === 'en' ? 'en' : 'th'; } catch (e) { return 'th'; } })();
+const __boot = () => {
+'use strict';
+const { h, render, Component } = preact;
+const { useEffect, useRef, useState } = preactHooks;
+const { signal, computed } = preactSignals;
+const html = htm.bind(h);
+
+const EN = window.__LANG === 'en' && !!window.ATLAS_EN;
+const A = (EN ? window.ATLAS_EN : window.ATLAS) || { institutes: [], routes: [], routepins: [], built: '' };
+const UI = EN ? (A.ui || {}) : null;
+try { document.documentElement.lang = EN ? 'en' : 'th'; } catch (e) {}
+const MAP = window.ATLAS_MAP || null;
+const LOGOS = window.ATLAS_LOGOS || {};
+const INST = A.institutes, BY = {}; INST.forEach(u => { BY[u.id] = u; });
+
+/* ------------------------------------------------------------------ vocabulary: levels, regions, states */
+/* q = the words a search engine needs for this level; ask = what Claude is asked to cover */
+const LEVELS = [
+  { id: 'ug',      th: 'ป.ตรี',   en: 'undergraduate', q: 'undergraduate admission international students', ask: 'bachelor programmes open to international students, admission routes, language requirements, tuition and scholarships' },
+  { id: 'intern',  th: 'ฝึกงาน',  en: 'internship',    q: 'research internship visiting student', ask: 'research internships, visiting-student or summer programmes, how labs take interns, stipend and visa basics' },
+  { id: 'ms',      th: 'ป.โท',    en: "master's",      q: "master's admission international graduate", ask: "master's programmes, admission requirements, language scores, tuition, scholarships and how to approach a lab" },
+  { id: 'phd',     th: 'ป.เอก',   en: 'PhD',           q: 'PhD admission funded position', ask: 'PhD admission, funding and stipend, whether an advisor must agree first, and typical requirements' },
+  { id: 'postdoc', th: 'Postdoc', en: 'postdoc',       q: 'postdoctoral researcher position opening', ask: 'postdoctoral positions, fellowships, how openings are announced and what profile is expected' },
+  { id: 'job',     th: 'งาน',     en: 'job',           q: 'careers job opening engineer researcher', ask: 'research-engineer or staff jobs at the institute and spin-offs or companies around it, and the visa route for a foreign hire' }
+];
+if (EN) { const n = { ug: "Bachelor's", intern: 'Internship', ms: "Master's", phd: 'PhD', postdoc: 'Postdoc', job: 'Jobs' }; LEVELS.forEach(l => { l.th = n[l.id]; }); }
+const LV = {}; LEVELS.forEach(l => { LV[l.id] = l; });
+const REGIONS = [['world', 'โลก'], ['kr', 'เกาหลี'], ['jp', 'ญี่ปุ่น'], ['cn', 'จีน·ฮ่องกง'], ['sea', 'ไทย·สิงคโปร์'], ['eu', 'ยุโรป·รัสเซีย'], ['na', 'สหรัฐฯ'], ['oc', 'ออสเตรเลีย']];
+if (EN) { const n = { world: 'World', kr: 'Korea', jp: 'Japan', cn: 'China·Hong Kong', sea: 'Thailand·Singapore', eu: 'Europe·Russia', na: 'USA', oc: 'Australia' }; REGIONS.forEach(r => { r[1] = n[r[0]] || r[1]; }); }
+const REGION_TH = Object.fromEntries(REGIONS);
+const ST_ORDER = { won: 0, active: 1, submitted: 2, listed: 3, closed: 4, home: 5 };
+const FIELD_TH = { legged: 'Legged', humanoid: 'Humanoid', rl: 'RL', control: 'Control', planning: 'Planning', slam: 'SLAM', manipulation: 'Manipulation', perception: 'Perception',
+  aerial: 'Aerial', soft: 'Soft robot', hri: 'HRI', field: 'Field robotics', driving: 'Autonomous driving', medical: 'Medical', other: 'อื่น ๆ' };
+const FIT_TH = { high: ['ตรงสาย', 'won'], medium: ['ใกล้เคียง', 'active'], low: ['สายข้างเคียง', 'listed'] };
+const labsOf = u => (u.labset && u.labset.labs) || [];
+const ALL_LABS = INST.flatMap(u => labsOf(u).map(l => ({ u, l })));
+const KW_SUGGEST = ['legged robot', 'humanoid', 'optimal control', 'reinforcement learning', 'motion planning', 'SLAM'];
+
+/* ------------------------------------------------------------------ helpers + storage (atlas: keys are per-browser conveniences only) */
+const store = { get(k, d) { try { const v = localStorage.getItem('atlas:' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+                put(k, v) { try { localStorage.setItem('atlas:' + k, JSON.stringify(v)); } catch (e) {} } };
+const enc = encodeURIComponent;
+const root = d => String(d || '').replace(/^www\./, '');
+const kwNorm = s => String(s || '').trim().replace(/\s+/g, ' ').toLowerCase();
+const hash32 = s => { let x = 5381; for (const c of s) x = ((x << 5) + x + c.codePointAt(0)) >>> 0; return x.toString(36); };
+const keyOf = (id, lv, kw) => `${id}__${lv}__${kwNorm(kw) ? hash32(kwNorm(kw)) : 'any'}`;
+const TH_MON = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'];
+const EN_MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], MON = EN ? EN_MON : TH_MON, YR = EN ? 0 : 543;
+const dateTh = t => { const d = new Date(t); return isNaN(d) ? '' : `${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear() + YR}`; };
+const ago = t => { const m = Math.round((Date.now() - t) / 60000); return m < 1 ? 'เมื่อสักครู่' : m < 60 ? `${m} นาทีก่อน` : m < 1440 ? `${Math.round(m / 60)} ชม.ก่อน` : `${Math.round(m / 1440)} วันก่อน`; };
+const THAI = /[\u0E00-\u0E3A\u0E40-\u0E7F]/, UIK = UI ? Object.keys(UI).sort((a, b) => b.length - a.length) : [];
+const tr = s => {
+  if (!UI || !s || !THAI.test(s)) return s;
+  const t = s.trim();
+  if (UI[t] !== undefined) return s.replace(t, () => UI[t]);
+  let o = s;
+  for (const k of UIK) { if (o.includes(k)) { o = o.split(k).join(' ' + UI[k] + ' '); if (!THAI.test(o)) break; } }
+  if (THAI.test(o) && s.length > 48) return s;                    // mostly untranslated data: leave it whole rather than half-translate it
+  return (/^\s/.test(s) ? ' ' : '') + o.replace(/\s+/g, ' ').replace(/ ([.,:;)%/])/g, '$1').replace(/([(/]) /g, '$1').trim() + (/\s$/.test(s) ? ' ' : '');
+};
+const TR_ATTR = ['placeholder', 'aria-label', 'title'];
+const trNode = n => {
+  if (n.nodeType === 3) { const p = n.parentNode && n.parentNode.nodeName; if (p === 'SCRIPT' || p === 'STYLE' || p === 'TEXTAREA') return; const v = tr(n.data); if (v !== n.data) n.data = v; return; }
+  if (n.nodeType !== 1 || n.nodeName === 'SCRIPT' || n.nodeName === 'STYLE') return;
+  TR_ATTR.forEach(a => { const x = n.getAttribute(a); if (x) { const v = tr(x); if (v !== x) n.setAttribute(a, v); } });
+  for (let c = n.firstChild; c; c = c.nextSibling) trNode(c);
+};
+const startTr = () => {
+  if (!UI) return;
+  trNode(document.body);
+  new MutationObserver(list => { list.forEach(m => { if (m.type === 'childList') m.addedNodes.forEach(trNode); else trNode(m.target); }); })
+    .observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: TR_ATTR });
+};
+const setLang = l => { if ((EN ? 'en' : 'th') === l) return; store.put('lang', l); try { location.reload(); } catch (e) {} };
+const daysTo = d => Math.ceil((new Date(d + 'T23:59:59') - Date.now()) / 864e5);
+const dl = t => { if (!t || !t.deadline) return null; const d = daysTo(t.deadline); return d < 0 ? ['closed', `ปิดรับแล้ว ${dateTh(t.deadline)}`] : ['warn', `ปิดรับ ${dateTh(t.deadline)} · อีก ${d} วัน`]; };
+/* the student's own timeline (content/profile.json): every deadline is also read against the graduation date */
+const PROF = A.profile || null, GRAD = PROF && PROF.graduate ? PROF.graduate : null, SCH = Array.isArray(A.scholarships) ? A.scholarships : [];
+const isoOf = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+/* a deadline repeated yearly: the last round that closes before graduation (apply while finishing) and the first one after it — estimates */
+function cycles(ds) {
+  if (!GRAD || !ds) return null; const d = new Date(ds + 'T00:00:00'), g = new Date(GRAD + 'T00:00:00'); if (isNaN(d) || isNaN(g)) return null;
+  const before = new Date(d); before.setFullYear(g.getFullYear()); if (before > g) before.setFullYear(g.getFullYear() - 1);
+  const after = new Date(before); after.setFullYear(before.getFullYear() + 1);
+  return { before: isoOf(before), after: isoOf(after), afterGrad: Math.round((after - g) / 864e5) - 1 };
+}
+const str = v => (v === null || v === undefined) ? '' : String(v);
+const arr = v => Array.isArray(v) ? v : [];
+const safeUrl = u => /^https:\/\//.test(str(u)) ? str(u) : null;
+/* FUNDS = every funding source in one shape: the institute's own awards (content/reqs), the thunnaja picks, and cross-institution programmes.
+   A thunnaja entry that names the same award as an institute entry is folded into it instead of being listed twice. */
+const STOPW = new Set('scholarship scholarships programme program programs the of for and at in a an to university graduate phd doctoral master masters award awards fellowship fellowships scheme international students student new ทุน ปี ป.โท ป.เอก ปริญญาโท ปริญญาเอก'.split(' '));
+const toks = (s, drop) => new Set(String(s || '').toLowerCase().replace(/[()\[\]{}.,:;'"’“”&/\\–—-]/g, ' ').split(/\s+/).filter(w => w.length > 1 && !/^\d+$/.test(w) && !STOPW.has(w) && !(drop && drop.has(w))));
+const sameAward = (a, b, u) => { const drop = toks(`${u.nm} ${u.full}`), A = toks(a, drop), B = toks(b, drop); if (!A.size || !B.size) return false; let k = 0; A.forEach(w => { if (B.has(w)) k++; }); return k / Math.min(A.size, B.size) >= .6; };
+const FUNDS = (() => {
+  const out = [];
+  INST.forEach(u => arr(u.reqs && u.reqs.scholarships).forEach((x, i) => out.push({ id: `${u.id}-s${i}`, name: x.name, org: u.nm, cc: u.cc, levels: x.levels, deadline: x.deadline, dnote: x.deadline_note, amount: x.amount,
+    covers: x.covers, elig: x.eligibility, special: x.special, url: x.url, inst: [u.id], wide: false, from: 'official', money: x.money || null })));
+  SCH.forEach(x => {
+    const hit = x.inst.flatMap(id => out.filter(f => f.inst[0] === id && f.from === 'official' && BY[id] && sameAward(f.name, x.title, BY[id])));
+    if (hit.length) { hit.forEach(f => { if (!f.deadline && x.deadline) f.deadline = x.deadline; if (!f.url && x.link) f.url = x.link; if (!f.amount) f.amount = x.amount; f.also = true; }); return; }
+    out.push({ id: x.id, name: x.title, org: x.org, cc: x.cc, levels: x.levels, deadline: x.deadline, rolling: x.deadline_type === 'rolling', dnote: x.deadline_type === 'varies_by_faculty' ? 'กำหนดปิดรับแล้วแต่คณะ' : '',
+      amount: x.amount, covers: x.cover, elig: [x.ielts && 'IELTS ' + x.ielts, x.toefl && 'TOEFL ' + x.toefl, x.age_max && 'อายุไม่เกิน ' + x.age_max + ' ปี'].filter(Boolean).join(' · '),
+      special: [x.why, x.slots && x.slots !== 'ไม่ระบุจำนวน' ? 'จำนวน ' + x.slots : '', x.fee && 'ค่าสมัคร ' + x.fee].filter(Boolean).join(' · '), url: x.link, inst: x.inst, host: x.host,
+      wide: !x.inst.length && /^มหาวิทยาลัยใน|^มหาวิทยาลัยต่างประเทศ/.test(x.host || ''), scope: x.cc || 'ANY', from: x.src === 'official' ? 'official' : 'thunnaja', open: x.open, money: x.money || null });
+  });
+  arr(A.programmes).forEach((x, i) => out.push({ id: 'prog' + i, name: x.name, org: 'โครงการข้ามสถาบัน', cc: x.cc, levels: arr(x.levels), deadline: x.deadline || '', amount: x.pill, covers: x.note, url: (arr(x.src)[0] || {}).url || '',
+    srcs: arr(x.src), inst: arr(x.inst), wide: !arr(x.inst).length, scope: x.cc || 'ANY', from: x.noted ? 'note' : 'official', prog: true }));
+  return out;
+})();
+const fundApplies = (f, u) => f.inst.includes(u.id) || (f.wide && (f.scope === 'ANY' || (f.scope === 'EU' ? u.region === 'eu' : f.scope === u.cc)));
+const fundsOf = u => FUNDS.filter(f => fundApplies(f, u));
+const fundOpen = f => f.rolling || !f.deadline || daysTo(f.deadline) >= 0;
+const fundPast = f => !f.rolling && !!f.deadline && daysTo(f.deadline) < 0;
+/* a closed round repeated yearly: the next date it would close on (an estimate, said as such wherever it is shown) */
+const nextRound = ds => { const d = new Date(ds + 'T00:00:00'); if (isNaN(d)) return ''; while (d.getTime() + 864e5 < Date.now()) d.setFullYear(d.getFullYear() + 1); return isoOf(d); };
+/* money: THB per unit (content/rates.json, editable in the page), stipend amounts parsed at build time (f.money), living costs (u.living) */
+const RATES0 = (A.rates && A.rates.thb_per) || { THB: 1 };
+const rates = signal(Object.assign({}, RATES0, store.get('rates', {})));
+const rateDate = signal((A.rates && A.rates.date) || ''), rateLive = signal(false);
+Promise.resolve(window.__RATES).then(j => {                      // today's rates; silently keeps the build-time ones when the fetch is blocked
+  if (!j || !j.thb) return; let k = 0;
+  Object.keys(RATES0).forEach(c => { const x = Number(j.thb[c.toLowerCase()]); if (x > 0 && c !== 'THB') { RATES0[c] = 1 / x; k++; } });
+  if (!k) return;
+  rates.value = Object.assign({}, RATES0, store.get('rates', {})); rateDate.value = /^\d{4}-\d\d-\d\d$/.test(j.date) ? dateTh(j.date) : String(j.date || ''); rateLive.value = true;
+}).catch(() => {});
+const rateLabel = () => `${rateDate.value || '—'} · ${rateLive.value ? 'อัปเดตอัตโนมัติทุกวัน' : 'อัตราตอนสร้างหน้า'}`;
+/* display currency: 'orig' = the place's own currency, or THB / KRW. All arithmetic stays in baht; D() converts at the last step. */
+const dcur = signal(store.get('dcur', 'orig'));
+const SYM = { THB: '฿', KRW: '₩', USD: '$', EUR: '€', GBP: '£', JPY: '¥', CNY: 'CN¥', SGD: 'S$', AUD: 'A$', HKD: 'HK$', CAD: 'C$' };
+const tcur = local => { const c = dcur.value === 'orig' ? (local || 'THB') : dcur.value; return rates.value[c] ? c : 'THB'; };
+const D = (v, local) => { if (v === null || v === undefined || isNaN(v)) return '—'; const c = tcur(local), x = v / rates.value[c]; return (x < 0 ? '−' : '') + (SYM[c] || c + ' ') + fmtB(Math.abs(x)); };
+function CurSwitch({ local }) {
+  return html`<span class="segs" role="group" aria-label="สกุลเงินที่แสดง">${[['orig', local ? `ต้นฉบับ (${local})` : 'ต้นฉบับ'], ['THB', '฿ THB'], ['KRW', '₩ KRW']].map(([id, lab]) =>
+    html`<button type="button" aria-pressed=${String(dcur.value === id)} onClick=${() => { dcur.value = id; store.put('dcur', id); }}>${lab}</button>`)}</span>`;
+}
+const budget = signal(store.get('budget', 'mid'));
+const thb = (amt, cur) => (rates.value[cur] && amt !== null && amt !== undefined && !isNaN(amt)) ? amt * rates.value[cur] : null;
+const fmtB = v => (v === null || v === undefined || isNaN(v)) ? '—' : Math.round(v).toLocaleString('en-US');
+const fmtN = v => (v === null || v === undefined || isNaN(v)) ? '—' : (Math.round(v * 100) / 100).toLocaleString('en-US');
+const PER_TH = { month: 'ต่อเดือน', year: 'ต่อปี', semester: 'ต่อภาคเรียน' }, PER_M = { month: 1, year: 12, semester: 6 };
+const CATS = ['rent', 'food', 'transport', 'insurance', 'phone', 'other'], CAT_TH = { rent: 'ที่พัก', food: 'อาหาร', transport: 'เดินทาง', insurance: 'ประกันสุขภาพ', phone: 'โทรศัพท์ / เน็ต', other: 'อื่น ๆ' };
+const catVal = (L, c, mode) => { const x = L && L.monthly[c]; return x ? (mode === 'low' ? x.low : mode === 'high' ? x.high : (x.low + x.high) / 2) : null; };
+const livCount = u => u.living ? CATS.filter(c => u.living.monthly[c]).length : 0;
+const livMonthly = (u, mode) => { if (!u.living) return null; let t = 0, k = 0; CATS.forEach(c => { const v = catVal(u.living, c, mode); if (v !== null) { t += v; k++; } }); return k ? t : null; };
+const incomesOf = (u, lv) => fundsOf(u).filter(f => f.money && rates.value[f.money.cur] && (!lv || !f.levels.length || f.levels.includes(lv))).sort((a, b) => thb(b.money.mo, b.money.cur) - thb(a.money.mo, a.money.cur));
+
+/* ------------------------------------------------------------------ state: signals */
+const level = signal(LV[store.get('level', 'ms')] ? store.get('level', 'ms') : 'ms');
+const kw = signal(store.get('kw', 'legged robot'));
+const route = signal({ view: 'home', id: null });
+const mapView = signal('world');
+const mapSel = signal(null), mapStyle = signal(store.get('mapstyle', 'map'));
+const fRegion = signal('all'), fStatus = signal('all'), fText = signal('');
+const hview = signal(store.get('hview', 'inst')), instLayout = signal(store.get('ilayout', 'cards')), fundGroup = signal('date'), fundAll = signal(false), fundMore = signal(false), dateAll = signal(false), dateMore = signal(false), fundTab = signal('all');
+const setView = v => { hview.value = v; store.put('hview', v); };
+const fField = signal('all'), fFit = signal('all'), labsAll = signal(false), focusLab = signal(null);
+const theme = signal(store.get('theme', null));
+const facts = signal({});                              // db "facts/<id>__<level>": checked on the live web by Claude Code, with sources
+const lookups = signal(store.get('lookups', {}));      // db "lookups/<key>": Claude's answer from the page (model knowledge, not live)
+const requests = signal({});                           // db "requests/<key>": the web-check queue
+const refresh = signal({});                            // db "refresh/<inst>__<scope>": the Fetch queue (inst = an institute id or "all")
+const cloudState = signal('off');                      // off | on | readonly
+const SAMPLE = signal(null);
+const busy = signal({});                               // key -> true while Claude is answering
+const errs = signal({});                               // key -> Thai message
+
+const setLevel = v => { level.value = v; store.put('level', v); };
+const setKw = v => { kw.value = v; store.put('kw', v); };
+const trackOf = (u, lv) => (u.tracks || {})[lv] || null;
+const stOf = (u, lv) => u.kind === 'home' ? 'home' : (trackOf(u, lv) || {}).st || 'none';
+
+function applyTheme() { const t = theme.value; if (t) document.documentElement.setAttribute('data-theme', t); else document.documentElement.removeAttribute('data-theme'); }
+function isDark() { return theme.value ? theme.value === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; }
+function toggleTheme() { theme.value = isDark() ? 'light' : 'dark'; store.put('theme', theme.value); applyTheme(); }
+applyTheme();
+
+/* ------------------------------------------------------------------ routing: plain #names only (#kr … zoom the map, #u-<id> = institute sheet) */
+function parseHash() {
+  fetchOpen.value = false; mapSel.value = null;
+  const id = location.hash.slice(1), m = /^u-([a-z0-9-]+)$/.exec(id);
+  if (m && BY[m[1]]) { route.value = { view: 'inst', id: m[1] }; window.scrollTo(0, 0); return; }
+  route.value = { view: 'home', id: null };
+  mapView.value = MAP && MAP.views[id] ? id : 'world';
+}
+const go = id => { if (location.hash.slice(1) !== id) location.hash = id; else parseHash(); };
+window.addEventListener('hashchange', parseHash);
+
+/* ------------------------------------------------------------------ cloud: artifact db (shared) — the page works without it */
+const cloud = { db: null,
+  async write(col, key, doc) { if (!this.db) return false; try { await this.db.collection(col).doc(key).set(doc); return true; } catch (e) { if (e && (e.code === 'permission_denied' || e.code === 'not_granted')) cloudState.value = 'readonly'; return false; } } };
+(async () => {
+  if (!(window.claude && window.claude.use)) return;
+  window.claude.use('sample').then(s => { SAMPLE.value = s; }).catch(() => {});
+  const db = await window.claude.use('db'); if (!db) return;
+  cloud.db = db; cloudState.value = 'on';
+  const sub = (col, sig, merge) => { try { db.collection(col).limit(500).onSnapshot(snap => { const o = {}; snap.docs.forEach(d => { const v = d.data(); if (v) o[d.id] = v; }); sig.value = merge ? merge(o) : o; }, () => {}); } catch (e) {} };
+  sub('facts', facts);
+  sub('requests', requests);
+  sub('refresh', refresh);
+  sub('lookups', lookups, o => { const loc = lookups.peek(), out = Object.assign({}, loc); for (const k in o) if (!out[k] || (o[k].at || 0) >= (out[k].at || 0)) out[k] = o[k]; return out; });
+})().catch(() => {});
+
+/* ------------------------------------------------------------------ live search links (always real-time: they open the source itself) */
+function linksFor(u, lv, k) {
+  const L = LV[lv], kq = kwNorm(k) ? ' ' + k.trim() : '', dom = root(u.site), g = q => 'https://www.google.com/search?q=' + enc(q);
+  const out = [
+    { t: 'เว็บทางการ', d: dom, url: 'https://' + u.site },
+    { t: 'ค้นในเว็บสถาบัน', d: `site:${dom}${kq} ${L.q}`, url: g(`site:${dom}${kq} ${L.q}`) },
+    { t: 'ข่าว/ประกาศ 1 ปีล่าสุด', d: `"${u.full}"${kq} ${L.en}`, url: g(`"${u.full}"${kq} ${L.q}`) + '&tbs=qdr:y' }
+  ];
+  if (lv !== 'ug') out.push({ t: 'งานวิจัยล่าสุด (Scholar)', d: `"${u.full}"${kq} · 2024+`, url: 'https://scholar.google.com/scholar?as_ylo=2024&q=' + enc(`"${u.full}"${kq}`) });
+  if (lv === 'ug' || lv === 'ms' || lv === 'phd') out.push({ t: 'ทุนสำหรับต่างชาติ', d: `${u.full} scholarship ${L.en}`, url: g(`"${u.full}" scholarship international students ${L.en}`) + '&tbs=qdr:y' });
+  if (lv === 'phd') out.push({ t: 'ตำแหน่ง PhD (FindAPhD)', d: `${k.trim() || u.full}`, url: 'https://www.findaphd.com/phds/?Keywords=' + enc(`${k.trim()} ${u.full}`.trim()) });
+  if (lv === 'job' || lv === 'intern' || lv === 'postdoc') out.push({ t: 'ประกาศรับคน (LinkedIn)', d: `${u.nm}${kq} ${L.en}`, url: 'https://www.linkedin.com/jobs/search/?keywords=' + enc(`${u.full}${kq} ${lv === 'job' ? '' : L.en}`.trim()) });
+  return out;
+}
+
+/* ------------------------------------------------------------------ ask Claude (sample): model knowledge, NOT a web read — the UI says so */
+const ctl = {};
+const ERR_TH = { not_granted: 'ไม่ได้อนุญาตให้ใช้ Claude ในหน้านี้', rate_limited: 'เรียกถี่เกินไป รอสักครู่แล้วลองใหม่', cancelled: 'หยุดแล้ว' };
+async function askClaude(u, lv, k) {
+  const sample = SAMPLE.peek(), key = keyOf(u.id, lv, k); if (!sample || busy.peek()[key]) return;
+  const L = LV[lv], t = trackOf(u, lv), f = facts.peek()[`${u.id}__${lv}`];
+  const known = [u.rank && `QS rank: ${u.rank}`, u.labs && `Labs noted by the student: ${u.labs}`, t && t.ielts && `IELTS (checked): ${t.ielts}`, t && t.fund && `Funding noted: ${t.fund}`,
+    ...(t ? arr(t.ev) : []), f && f.summary && `Verified on the web ${str(f.checked)}: ${str(f.summary)}`].filter(Boolean).join('\n- ');
+  let prompt = `You are helping a Thai robotics engineering graduate (KMUTT; interests: legged and wheeled-biped robots, optimal control, reinforcement learning) research one institution.
+Today is ${new Date().toISOString().slice(0, 10)}. You cannot browse: answer from what you know, and be strict about what you do not know.
+
+Institution: ${u.full} (${u.city}; official site ${u.site})
+Level the student is asking about: ${L.en} — cover: ${L.ask}
+Student's keyword(s): ${k.trim() || '(none — give the general picture for this level)'}
+Facts the page already holds (trust these over your memory):
+- ${known || '(none)'}
+
+Reply with ONE JSON object and nothing else:
+{"summary": "2-3 sentences in Thai: what this institution offers at this level for this keyword",
+ "fit": "high" | "medium" | "low" | "unknown",
+ "items": [{"label": "short Thai label", "value": "Thai detail"}],
+ "labs": [{"name": "lab, group or team", "lead": "PI or lead if you are confident, else empty", "focus": "Thai, what they do that matches the keyword"}],
+ "next": ["concrete next step in Thai"],
+ "unsure": ["Thai: each thing above that may be outdated or that you could not confirm"]}
+Rules: write Thai (keep names, programme titles and technical terms in English). At most 6 items, 5 labs, 4 next, 5 unsure.
+Never invent a URL, a deadline date, a fee, a stipend amount, a score or a person. If you are not confident of a number or a name, leave it out and say so in "unsure".
+If the institution has little at this level for this keyword, say so plainly and set fit to "low".`;
+  if (EN) prompt = prompt.replace(/in Thai|short Thai label|Thai detail|Thai, what|Thai: each/g, m => m.replace('Thai', 'English')).replace('Rules: write Thai (keep names, programme titles and technical terms in English).', 'Rules: write English.');
+  busy.value = Object.assign({}, busy.peek(), { [key]: true }); errs.value = Object.assign({}, errs.peek(), { [key]: '' });
+  ctl[key] = new AbortController();
+  try {
+    const data = await sample.json(prompt, { signal: ctl[key].signal });
+    if (!data || typeof data !== 'object') throw { code: 'bad_answer' };
+    const doc = { inst: u.id, level: lv, kw: k.trim(), at: Date.now(), data };
+    const all = Object.assign({}, lookups.peek(), { [key]: doc }); lookups.value = all; store.put('lookups', all);
+    cloud.write('lookups', key, doc);
+  } catch (e) {
+    errs.value = Object.assign({}, errs.peek(), { [key]: ERR_TH[e && e.code] || 'Claude ตอบไม่สำเร็จ ลองใหม่อีกครั้ง' });
+  } finally { const b = Object.assign({}, busy.peek()); delete b[key]; busy.value = b; }
+}
+async function requestCheck(u, lv, k) {
+  const key = keyOf(u.id, lv, k);
+  const ok = await cloud.write('requests', key, { inst: u.id, level: lv, kw: k.trim(), at: Date.now(), status: 'open' });
+  if (!ok) errs.value = Object.assign({}, errs.peek(), { ['rq:' + key]: 'ส่งคำขอไม่ได้ — เปิดหน้านี้ใน claude.ai ขณะล็อกอินด้วยบัญชีเจ้าของหน้า' });
+}
+
+/* ------------------------------------------------------------------ map engine (imperative SVG; ported from v1) */
+const NS = 'http://www.w3.org/2000/svg';
+function prj(lon, lat) {
+  const l = lon * Math.PI / 180, p = lat * Math.PI / 180, p2 = p * p, p4 = p2 * p2;
+  const x = l * (0.8707 - 0.131979 * p2 + p4 * (-0.013791 + p4 * (0.003971 * p2 - 0.001529 * p4)));
+  const y = p * (1.007226 + p2 * (0.015085 + p4 * (-0.044475 + 0.028874 * p2 - 0.005916 * p4)));
+  return [(x - MAP.pj.xmin) * MAP.pj.S, (MAP.pj.ymax - y) * MAP.pj.S];
+}
+const CLUSTER = { KR: ['KR', 'kr'], CN: ['CN·HK', 'cn'], HK: ['CN·HK', 'cn'], TH: ['TH', 'sea'], SG: ['SG', 'sea'], RU: ['RU', 'eu'] };
+const clusterOf = u => CLUSTER[u.cc] || (u.region === 'eu' ? ['EU', 'eu'] : u.region === 'na' ? ['US·CA', 'na'] : [u.cc, u.region]);
+function makeEngine(svg, panel, tipEl, popEl, onSel) {
+  const el = (n, at) => { const e = document.createElementNS(NS, n); for (const k in at) e.setAttribute(k, at[k]); return e; };
+  const g = id => svg.querySelector('#' + id);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let vb = MAP.views.world.slice(), view = 'world', pins = [], chips = [], rpins = [], sparks = [], anim = null, first = true;
+  const isWorld = () => vb[2] > 1000;           /* zoomed out: country chips; zoomed in: one pin per institute */
+  const applyVB = () => svg.setAttribute('viewBox', vb.join(' '));
+  /* country names, shown by importance as the view narrows */
+  const labels = arr(MAP.labels).map(([nm, x, y, rank]) => { const t = el('text', { class: 'clabel' + (rank <= 2 ? ' big' : '') }); t.textContent = nm; t.style.display = 'none'; g('gLabels').appendChild(t); return { t, x, y, rank }; });
+  const cities = arr(MAP.cities).map(([nm, x, y, rank, cap]) => { const gg = el('g', { class: 'city' + (cap ? ' cap' : '') }), t = el('text', { x: 6, y: 3 }); t.textContent = nm;
+    gg.append(el('circle', { r: cap ? 2.6 : 2 }), t); gg.style.display = 'none'; g('gCities').appendChild(gg); return { g: gg, x, y, rank }; });
+  let sel = null, wasWorld = true;
+  /* sharper terrain crops, fetched the first time the view reaches them */
+  const tiles = arr(MAP.earth && MAP.earth.tiles).map(([file, x, y, w, h]) => ({ file, x, y, w, h, on: false }));
+  const loadTiles = () => { if (vb[2] > 1100) return; tiles.forEach(t => { if (t.on || vb[0] > t.x + t.w || vb[0] + vb[2] < t.x || vb[1] > t.y + t.h || vb[1] + vb[3] < t.y) return;
+    t.on = true; g('gTiles').appendChild(el('image', { class: 'earth', href: t.file, x: t.x, y: t.y, width: t.w, height: t.h, preserveAspectRatio: 'none' })); }); };
+  const scaleK = () => { const r = svg.getBoundingClientRect(); return Math.min(r.width / vb[2], r.height / vb[3]) || 1; };
+  const U = () => (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16) / 16;   /* markers grow with the page's fluid scale */
+  const showTip = (e, a, b) => { tipEl.textContent = ''; const x = document.createElement('b'); x.textContent = a; const y = document.createElement('span'); y.textContent = b; tipEl.append(x, y); tipEl.style.opacity = 1; moveTip(e); };
+  const moveTip = e => { const r = panel.getBoundingClientRect(); let x = e.clientX - r.left + 14, y = e.clientY - r.top + 10; const tw = tipEl.offsetWidth, th = tipEl.offsetHeight;
+    if (x + tw > r.width - 10) x = e.clientX - r.left - tw - 14; if (y + th > r.height - 10) y = e.clientY - r.top - th - 10; tipEl.style.left = x + 'px'; tipEl.style.top = y + 'px'; };
+  const hideTip = () => { tipEl.style.opacity = 0; };
+  const act = (node, fn, a, b) => { node.setAttribute('tabindex', '0'); node.setAttribute('role', 'button'); node.setAttribute('aria-label', a + ' — ' + b);
+    node.addEventListener('pointerenter', e => showTip(e, a, b)); node.addEventListener('pointermove', moveTip); node.addEventListener('pointerleave', hideTip);
+    node.addEventListener('click', () => { hideTip(); fn(); }); node.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } }); };
+
+  function build(lv) {
+    ['gArcs', 'gLeaders', 'gPins', 'gChips'].forEach(id => { g(id).textContent = ''; });
+    pins = []; chips = []; rpins = []; sparks = [];
+    const home = INST.find(u => u.kind === 'home'), hxy = home ? prj(home.lon, home.lat) : null;
+    INST.forEach((u, ui) => {
+      const st = stOf(u, lv), xy = prj(u.lon, u.lat), hot = st === 'won' || st === 'active' || st === 'submitted';
+      if (hot && hxy) { const dx = xy[0] - hxy[0], dy = xy[1] - hxy[1], d = Math.hypot(dx, dy) || 1; let px = -dy / d, py = dx / d; if (py > 0) { px = -px; py = -py; }
+        const dd = `M ${hxy[0].toFixed(1)} ${hxy[1].toFixed(1)} Q ${((hxy[0] + xy[0]) / 2 + px * d * .18).toFixed(1)} ${((hxy[1] + xy[1]) / 2 + py * d * .18).toFixed(1)} ${xy[0].toFixed(1)} ${xy[1].toFixed(1)}`;
+        g('gArcs').appendChild(el('path', { class: 'arc ' + st, d: dd }));
+        if (!reduce) { const sp = el('circle', { class: 'spark ' + st, r: 3 }), mo = el('animateMotion', { dur: (2.6 + (ui % 5) * .35) + 's', repeatCount: 'indefinite', path: dd, begin: (ui % 4) * .4 + 's' });
+          sp.appendChild(mo); g('gArcs').appendChild(sp); sparks.push(sp); } }
+      const r = u.kind === 'home' ? 19 : hot ? 21 : 16, node = el('g', { class: 'pin ' + st });
+      if (st === 'won') node.appendChild(el('circle', { class: 'halo', r: r * 1.35 }));
+      node.appendChild(el('circle', { class: 'bg', r }));
+      if (LOGOS[u.id]) { const s = r * 1.34; node.appendChild(el('image', { href: LOGOS[u.id], x: -s / 2, y: -s / 2, width: s, height: s })); }
+      else { const t = el('text', { class: 'ini', y: 3 }); t.textContent = u.nm.slice(0, 4); node.appendChild(t); }
+      node.appendChild(el('circle', { class: 'ring', r }));
+      const lb = el('text', { class: 'lb', y: r + 13 }); lb.textContent = u.nm; node.appendChild(lb);
+      const leader = el('line', { class: 'leader' }), adot = el('circle', { class: 'anchor-dot' }); g('gLeaders').append(leader, adot);
+      const t = trackOf(u, lv);
+      act(node, () => onSel(u.id), u.full, `${u.city}${u.rank ? ' · QS ' + u.rank : ''} — ${t ? t.pill : u.kind === 'home' ? 'ฐานปัจจุบัน' : 'ยังไม่มีข้อมูล ' + LV[lv].th}`);
+      g('gPins').appendChild(node); pins.push({ u, r, xy, el: node, leader, adot, off: [0, 0] });
+    });
+    arr(A.routepins).forEach(p => { const node = el('g', { class: 'routepin' }), s = 13;
+      node.appendChild(el('rect', { class: 'dia', x: -s / 2, y: -s / 2, width: s, height: s, rx: 2.5, transform: 'rotate(45)' }));
+      const t = el('text', { y: s + 11 }); t.textContent = p.nm; node.appendChild(t);
+      node.addEventListener('pointerenter', e => showTip(e, p.nm, 'เส้นทางทุนที่จดไว้ · รายละเอียดท้ายหน้า')); node.addEventListener('pointermove', moveTip); node.addEventListener('pointerleave', hideTip);
+      g('gPins').appendChild(node); rpins.push({ p, xy: prj(p.lon, p.lat), el: node, off: [0, 0] }); });
+    const cl = {};
+    INST.forEach(u => { const [nm, v] = clusterOf(u); (cl[nm] = cl[nm] || { nm, v, us: [] }).us.push(u); });
+    Object.values(cl).forEach(c => {
+      const lat = c.us.reduce((s, u) => s + u.lat, 0) / c.us.length, lon = c.us.reduce((s, u) => s + u.lon, 0) / c.us.length;
+      const best = c.us.map(u => stOf(u, lv)).filter(s => s === 'won' || s === 'active' || s === 'submitted').sort((a, b) => ST_ORDER[a] - ST_ORDER[b])[0];
+      const node = el('g', { class: 'mchip' }), rect = el('rect', { y: -13, height: 26, rx: 13 }), t = el('text', { y: 4, x: best ? 7 : 0 }); t.textContent = `${c.nm} ×${c.us.length}`;
+      node.append(rect, t); g('gChips').appendChild(node);
+      const w = t.getComputedTextLength() + (best ? 40 : 24); rect.setAttribute('x', -w / 2); rect.setAttribute('width', w);
+      if (best) node.appendChild(el('circle', { r: 4, cx: -w / 2 + 13, cy: 0, fill: `var(--${best})` }));
+      act(node, () => go(c.v), `${c.nm} ×${c.us.length}`, c.us.map(u => u.nm).join(' · ') + ' — คลิกเพื่อซูม');
+      chips.push({ xy: prj(lon, lat), el: node, hw: w / 2, off: [0, 0] });
+    });
+    relax(); layout();
+  }
+  function layout() {
+    const k0 = scaleK(), u = U(), k = k0 / u, world = isWorld(), maxRank = vb[2] > 1500 ? 2 : vb[2] > 700 ? 3 : vb[2] > 320 ? 4 : vb[2] > 140 ? 5 : 9;
+    const busy = (world ? chips : pins).concat(rpins).map(p => [p.xy[0] + p.off[0], p.xy[1] + p.off[1]]);   /* a country name never sits under a marker */
+    labels.forEach(l => { const on = l.rank <= maxRank && l.x > vb[0] && l.x < vb[0] + vb[2] && l.y > vb[1] && l.y < vb[1] + vb[3] &&
+        !busy.some(b => Math.abs(b[0] - l.x) * k < 78 && Math.abs(b[1] - l.y) * k < 30);
+      l.t.style.display = on ? '' : 'none'; if (on) l.t.setAttribute('transform', `translate(${l.x} ${l.y}) scale(${1 / k})`); });
+    sparks.forEach(s => s.setAttribute('r', 3.2 / k));
+    const cRank = vb[2] > 520 ? -1 : vb[2] > 260 ? 1 : vb[2] > 130 ? 2 : vb[2] > 70 ? 3 : 4;
+    cities.forEach(c => { const on = c.rank <= cRank && c.x > vb[0] && c.x < vb[0] + vb[2] && c.y > vb[1] && c.y < vb[1] + vb[3] && !busy.some(b => Math.abs(b[0] - c.x) * k < 70 && Math.abs(b[1] - c.y) * k < 26);
+      c.g.style.display = on ? '' : 'none'; if (on) c.g.setAttribute('transform', `translate(${c.x} ${c.y}) scale(${1 / k})`); });
+    if (wasWorld && !world) pins.forEach((p, i) => { p.el.style.animation = 'none'; void p.el.getBoundingClientRect(); p.el.style.animation = `pinin .5s ${Math.min(i, 30) * 14}ms both`; });
+    wasWorld = world;
+    const sp = sel && !world ? pins.find(p => p.u.id === sel) : null;
+    pins.forEach(p => p.el.classList.toggle('sel', p === sp));
+    if (sp && popEl) { const r = svg.getBoundingClientRect(), pr = panel.getBoundingClientRect(), half = Math.min(165, pr.width / 2 - 10);
+      const sx = (sp.xy[0] + sp.off[0] - vb[0] - vb[2] / 2) * k0 + r.width / 2 + r.left - pr.left, sy = (sp.xy[1] + sp.off[1] - vb[1] - vb[3] / 2) * k0 + r.height / 2 + r.top - pr.top;
+      popEl.style.left = Math.max(half + 10, Math.min(pr.width - half - 10, sx)) + 'px'; popEl.style.top = Math.max(popEl.offsetHeight + 22, sy - sp.r * u) + 'px'; popEl.classList.add('on'); }
+    else if (popEl) popEl.classList.remove('on');
+    pins.forEach(p => { p.el.style.display = world ? 'none' : ''; if (world) { p.leader.style.display = p.adot.style.display = 'none'; return; }
+      const x = p.xy[0] + p.off[0], y = p.xy[1] + p.off[1]; p.el.style.transform = `translate(${x}px, ${y}px) scale(${1 / k})`;
+      const moved = Math.hypot(p.off[0], p.off[1]) * k > p.r + 4; p.leader.style.display = p.adot.style.display = moved ? '' : 'none';
+      if (moved) { p.leader.setAttribute('x1', p.xy[0]); p.leader.setAttribute('y1', p.xy[1]); p.leader.setAttribute('x2', x); p.leader.setAttribute('y2', y);
+        p.adot.setAttribute('cx', p.xy[0]); p.adot.setAttribute('cy', p.xy[1]); p.adot.setAttribute('r', 2.5 / k); } });
+    rpins.forEach(p => { p.el.style.transform = `translate(${p.xy[0] + p.off[0]}px, ${p.xy[1] + p.off[1]}px) scale(${1 / k})`; });
+    chips.forEach(c => { c.el.style.display = world ? '' : 'none'; if (world) c.el.style.transform = `translate(${c.xy[0] + c.off[0]}px, ${c.xy[1] + c.off[1]}px) scale(${1 / k})`; });
+  }
+  function relax() {
+    const k = scaleK() / U(), items = [];
+    if (isWorld()) chips.forEach(c => { c.off = [0, 0]; items.push({ p: c, r: (c.hw + 6) / k }); });
+    else pins.forEach(p => { p.off = [0, 0]; items.push({ p, r: (p.r + 10) / k }); });
+    rpins.forEach(p => { p.off = [0, 0]; items.push({ p, r: 24 / k }); });
+    for (let it = 0; it < 60; it++) { let any = false;
+      for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) { const a = items[i], b = items[j];
+        let dx = b.p.xy[0] + b.p.off[0] - a.p.xy[0] - a.p.off[0], dy = b.p.xy[1] + b.p.off[1] - a.p.xy[1] - a.p.off[1], d = Math.hypot(dx, dy); const min = a.r + b.r;
+        if (d < min) { any = true; if (d < .001) { dx = 1; dy = -.5; d = 1.118; } const push = (min - d) / 2 / d; a.p.off[0] -= dx * push; a.p.off[1] -= dy * push; b.p.off[0] += dx * push; b.p.off[1] += dy * push; } }
+      if (!any) break; }
+  }
+  function setView(name) {
+    if (!MAP.views[name]) name = 'world';
+    const from = vb.slice(), to = MAP.views[name]; view = name;
+    if (anim) cancelAnimationFrame(anim);
+    if (reduce || first) { first = false; vb = to.slice(); applyVB(); relax(); layout(); loadTiles(); return; }
+    flyTo(to, 760);
+  }
+  function flyTo(to, ms) {
+    const from = vb.slice(), t0 = performance.now(), ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    if (anim) cancelAnimationFrame(anim);
+    const frame = now => { const t = Math.min(1, (now - t0) / ms), e = ease(t); vb = from.map((v, i) => v + (to[i] - v) * e); applyVB(); layout(); if (t < 1) anim = requestAnimationFrame(frame); else { relax(); layout(); loadTiles(); } };
+    anim = requestAnimationFrame(frame);
+  }
+  /* free pan + zoom: drag, the +/− buttons, double-click, or Ctrl + wheel (plain wheel keeps scrolling the page) */
+  const clampVB = v => { const W = MAP.w, H = MAP.h, w = Math.max(36, Math.min(W, v[2])), h = w * v[3] / v[2];
+    return [Math.max(-w * .25, Math.min(W - w * .75, v[0])), Math.max(-h * .25, Math.min(H - h * .75, v[1])), w, h]; };
+  function zoom(f, cx, cy, ms) { cx = cx === undefined ? vb[0] + vb[2] / 2 : cx; cy = cy === undefined ? vb[1] + vb[3] / 2 : cy;
+    const to = clampVB([cx - (cx - vb[0]) * f, cy - (cy - vb[1]) * f, vb[2] * f, vb[3] * f]); view = 'free';
+    if (reduce || ms === 0) { vb = to; applyVB(); relax(); layout(); loadTiles(); } else flyTo(to, ms || 320); }
+  const toUser = e => { const r = svg.getBoundingClientRect(), k = scaleK(); return [vb[0] + vb[2] / 2 + (e.clientX - r.left - r.width / 2) / k, vb[1] + vb[3] / 2 + (e.clientY - r.top - r.height / 2) / k]; };
+  /* select an institute: fly to it (zooming in from the world view) and anchor the popup card on its pin */
+  function select(id) { sel = id; const u = id && BY[id]; if (!u) { layout(); return; }
+    const xy = prj(u.lon, u.lat), w = isWorld() ? 150 : Math.min(vb[2], 420), h = w * vb[3] / vb[2]; view = 'free';
+    const to = clampVB([xy[0] - w / 2, xy[1] - h * .84, w, h]); if (reduce) { vb = to; applyVB(); relax(); layout(); loadTiles(); } else flyTo(to, 820); }
+  let drag = null;
+  svg.addEventListener('pointerdown', e => { if (e.button || e.target.closest('.pin,.mchip')) return; drag = { x: e.clientX, y: e.clientY, moved: false }; });
+  svg.addEventListener('pointermove', e => { if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (!drag.moved && Math.hypot(dx, dy) < 4) return;
+    if (!drag.moved) { drag.moved = true; if (anim) cancelAnimationFrame(anim); try { svg.setPointerCapture(e.pointerId); } catch (x) {} svg.classList.add('drag'); view = 'free'; }
+    const k = scaleK(); vb = clampVB([vb[0] - dx / k, vb[1] - dy / k, vb[2], vb[3]]); drag.x = e.clientX; drag.y = e.clientY; applyVB(); layout(); });
+  const endDrag = e => { if (drag && drag.moved) { svg.classList.remove('drag'); relax(); layout(); loadTiles(); } else if (drag && sel && !(e && e.target.closest && e.target.closest('.pin,.mchip'))) onSel(null); drag = null; };
+  svg.addEventListener('pointerup', endDrag); svg.addEventListener('pointercancel', endDrag);
+  svg.addEventListener('dblclick', e => { if (e.target.closest('.pin,.mchip')) return; const [x, y] = toUser(e); zoom(.5, x, y); });
+  svg.addEventListener('wheel', e => { if (!e.ctrlKey && !e.metaKey) return; e.preventDefault(); const [x, y] = toUser(e); zoom(e.deltaY > 0 ? 1.25 : .8, x, y, 0); }, { passive: false });
+  const onResize = () => { relax(); layout(); };
+  addEventListener('resize', onResize);
+  applyVB();
+  return { build, setView, zoom, select, destroy() { removeEventListener('resize', onResize); if (anim) cancelAnimationFrame(anim); } };
+}
+/* ------------------------------------------------------------------ globe: three.js from cdnjs, loaded the first time the globe is opened */
+let threeP = null;
+const loadThree = () => threeP || (threeP = new Promise((res, rej) => { if (window.THREE) { res(window.THREE); return; }
+  const sc = document.createElement('script'); sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+  sc.onload = () => window.THREE ? res(window.THREE) : rej(new Error('three')); sc.onerror = () => { threeP = null; rej(new Error('three')); }; document.head.appendChild(sc); }));
+let linesP = null;
+const loadLines = () => linesP || (linesP = new Promise(res => { if (window.GLOBE_LINES) { res(); return; } const sc = document.createElement('script'); sc.src = 'globe_lines.js'; sc.onload = () => res(); sc.onerror = () => res(); document.head.appendChild(sc); }));
+/* globe looks. lit = shaded like a real ball (terrain); the others are flat map colours. Lines are drawn in 3D, so they stay sharp at any zoom. */
+const LIGHTBG = 'radial-gradient(90% 90% at 50% 45%,#f6f9fc 0%,#e2e9f1 58%,#c8d4e1 100%)', SPACEBG = 'radial-gradient(90% 90% at 50% 45%,#12305a 0%,#081427 55%,#02060d 100%)';
+const GSTYLE = {
+  atlas:     { th: 'A · Atlas',      coast: 0x7890a8, coastO: 1,   border: 0x9aabbc, borderO: .9, grat: 0x8fa5ba, gratO: .32, atm: [.5, .68, .92],  bg: LIGHTBG, ink: 'dark' },
+  street:    { th: 'B · Street',     coast: 0x4f93c8, coastO: 1,   border: 0x8f88a8, borderO: .9, grat: 0x6fb0dc, gratO: .22, atm: [.45, .7, 1],    bg: LIGHTBG, ink: 'dark' },
+  night:     { th: 'C · Night',      coast: 0x55e3f2, coastO: 1,   border: 0x2f86ad, borderO: .9, grat: 0x23486f, gratO: .7,  atm: [.15, .75, 1],   bg: 'radial-gradient(90% 90% at 50% 45%,#0b1c38 0%,#050c1a 55%,#01040a 100%)', ink: 'light' },
+  political: { th: 'D · Political',  coast: 0x55748e, coastO: 1,   border: 0x6d6e80, borderO: .9, grat: 0x7fa4c2, gratO: .28, atm: [.5, .7, .95],   bg: LIGHTBG, ink: 'dark' },
+  terrain:   { th: 'E · Terrain HD', coast: 0x1f3c58, coastO: .7,  border: 0x4b2f55, borderO: .75, grat: 0xffffff, gratO: .16, atm: [.36, .64, 1],  bg: SPACEBG, ink: 'light', lit: true }
+};
+const globeStyle = signal(GSTYLE[store.get('gstyle', 'atlas')] ? store.get('gstyle', 'atlas') : 'atlas');
+const GVIEW = { world: [100, 18, 3.3], kr: [127.8, 36.2, 1.36], jp: [137.5, 36.5, 1.5], cn: [113, 33, 1.72], sea: [102, 8, 1.6], eu: [9, 50, 1.62], na: [-98, 39, 1.9], oc: [141, -30, 1.75] };
+const ll2v = (lon, lat, r) => { const ph = (lon + 180) * Math.PI / 180, la = lat * Math.PI / 180; return [-Math.cos(ph) * Math.cos(la) * r, Math.sin(la) * r, Math.sin(ph) * Math.cos(la) * r]; };
+function makeGlobe(T, host, ov, popEl, onSel) {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, css = k => getComputedStyle(document.documentElement).getPropertyValue(k).trim() || '#888';
+  const renderer = new T.WebGLRenderer({ antialias: true, alpha: true }); renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  if (T.sRGBEncoding) renderer.outputEncoding = T.sRGBEncoding;
+  const cv = renderer.domElement; host.insertBefore(cv, host.firstChild);
+  const scene = new T.Scene(), cam = new T.PerspectiveCamera(32, 1, .1, 60), amb = new T.AmbientLight(0xffffff, .8), sun = new T.DirectionalLight(0xffffff, .62);
+  scene.add(amb); scene.add(cam); cam.add(sun); sun.position.set(-1.3, 1.5, 1.4);
+  const lin = hex => new T.Color(hex).convertSRGBToLinear(), aniso = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+  const flat = new T.MeshBasicMaterial({ color: 0xffffff }), lit = new T.MeshLambertMaterial({ color: 0xffffff });
+  const earth = new T.Mesh(new T.SphereGeometry(1, 128, 96), flat); scene.add(earth);
+  const atmo = new T.ShaderMaterial({ side: T.BackSide, transparent: true, blending: T.AdditiveBlending, depthWrite: false, uniforms: { c: { value: new T.Vector3(.36, .64, 1) }, k: { value: 1 } },
+    vertexShader: 'varying vec3 vN; void main(){ vN = normalize(normalMatrix * normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: 'uniform vec3 c; uniform float k; varying vec3 vN; void main(){ float i = pow(0.74 - dot(vN, vec3(0.0, 0.0, 1.0)), 2.6); gl_FragColor = vec4(c, 1.0) * i * k; }' });
+  scene.add(new T.Mesh(new T.SphereGeometry(1.06, 64, 48), atmo));
+  /* coast, borders and graticule as 3D line segments just above the surface */
+  const seg = (polys, r) => { const a = []; polys.forEach(pl => { for (let i = 0; i + 3 < pl.length; i += 2) { a.push(...ll2v(pl[i] / 100, pl[i + 1] / 100, r), ...ll2v(pl[i + 2] / 100, pl[i + 3] / 100, r)); } });
+    const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(a, 3)); return g; };
+  const GL = window.GLOBE_LINES || { coast: [], border: [] }, gr = [];
+  for (let lo = -180; lo < 180; lo += 30) { const pl = []; for (let la = -84; la <= 84; la += 3) pl.push(lo * 100, la * 100); gr.push(pl); }
+  for (let la = -75; la <= 75; la += 15) { const pl = []; for (let lo = -180; lo <= 180; lo += 3) pl.push(lo * 100, la * 100); gr.push(pl); }
+  const mk = (polys, r) => { const m = new T.LineSegments(seg(polys, r), new T.LineBasicMaterial({ transparent: true })); scene.add(m); return m; };
+  const gratL = mk(gr, 1.0008), borderL = mk(GL.border, 1.0012), coastL = mk(GL.coast, 1.0016);
+  let texReq = 0;
+  function setStyle(id) {
+    const g = GSTYLE[id] || GSTYLE.atlas, key = GSTYLE[id] ? id : 'atlas', req = ++texReq;
+    const big = renderer.capabilities.maxTextureSize >= 8192 && Math.min(window.screen.width, window.screen.height) >= 700;
+    new T.TextureLoader().load(`globe_${key}_${big ? '8k' : '4k'}.webp`, t => { if (dead || req !== texReq) { t.dispose(); return; }
+      if (T.sRGBEncoding) t.encoding = T.sRGBEncoding; t.anisotropy = aniso; const m = g.lit ? lit : flat, old = [flat.map, lit.map]; flat.map = lit.map = null; m.map = t; m.needsUpdate = true; earth.material = m; old.forEach(o => o && o.dispose()); });
+    coastL.material.color.copy(lin(g.coast)); coastL.material.opacity = g.coastO; borderL.material.color.copy(lin(g.border)); borderL.material.opacity = g.borderO;
+    gratL.material.color.copy(lin(g.grat)); gratL.material.opacity = g.gratO; atmo.uniforms.c.value.set(g.atm[0], g.atm[1], g.atm[2]); atmo.uniforms.k.value = g.ink === 'dark' ? .55 : 1;
+    host.style.background = g.bg; host.dataset.ink = g.ink;
+  }
+  const arcs = new T.Group(); scene.add(arcs);
+  let lon = GVIEW.world[0], lat = GVIEW.world[1], dist = GVIEW.world[2], tLon = lon, tLat = lat, tDist = dist, vLon = 0, vLat = 0, sel = null, raf = 0, W = 1, H = 1, idle = 0, dead = false, view = 'world';
+  const pins = INST.map(u => { const b = document.createElement('button'); b.type = 'button'; b.className = 'gpin'; b.title = `${u.full} — ${u.city}`; b.setAttribute('aria-label', u.full);
+    const d = document.createElement('div'); d.className = 'd'; if (LOGOS[u.id]) { const im = document.createElement('img'); im.src = LOGOS[u.id]; im.alt = ''; d.appendChild(im); } else { const i = document.createElement('i'); i.style.fontStyle = 'normal'; i.textContent = u.nm.slice(0, 4); d.appendChild(i); }
+    const sp = document.createElement('span'); sp.textContent = u.nm; b.append(d, sp); b.addEventListener('click', e => { e.stopPropagation(); onSel(u.id); }); ov.appendChild(b);
+    return { u, el: b, v: new T.Vector3(...ll2v(u.lon, u.lat, 1)), x: 0, y: 0, ox: 0, oy: 0, on: false }; });
+  function build(lv) {
+    pins.forEach(p => { p.el.className = 'gpin ' + stOf(p.u, lv); });
+    while (arcs.children.length) { const c = arcs.children.pop(); c.geometry.dispose(); c.material.dispose(); }
+    const home = INST.find(u => u.kind === 'home'); if (!home) return; const a = new T.Vector3(...ll2v(home.lon, home.lat, 1));
+    INST.forEach(u => { const st = stOf(u, lv); if (st !== 'won' && st !== 'active' && st !== 'submitted') return;
+      const b = new T.Vector3(...ll2v(u.lon, u.lat, 1)), ang = a.angleTo(b), pts = [];
+      for (let i = 0; i <= 48; i++) { const t = i / 48; pts.push(a.clone().lerp(b, t).normalize().multiplyScalar(1.004 + .2 * Math.sin(Math.PI * t) * Math.min(1, ang / 1.1))); }
+      arcs.add(new T.Line(new T.BufferGeometry().setFromPoints(pts), new T.LineBasicMaterial({ color: new T.Color(css('--' + st)).convertSRGBToLinear(), transparent: true, opacity: .95 }))); });
+  }
+  const size = () => { W = host.clientWidth || 1; H = host.clientHeight || 1; renderer.setSize(W, H, false); cam.aspect = W / H; cam.updateProjectionMatrix(); };
+  const tmp = new T.Vector3(), camDir = new T.Vector3();
+  function frame() {
+    if (dead) return; raf = requestAnimationFrame(frame);
+    if (!drag) { if (Math.abs(vLon) > .002 || Math.abs(vLat) > .002) { tLon += vLon; tLat += vLat; vLon *= .93; vLat *= .93; }
+      else if (!reduce && !sel && view === 'world' && ++idle > 240) tLon += .035; }
+    tLat = Math.max(-80, Math.min(80, tLat)); const e = reduce ? 1 : .14;
+    lon += (tLon - lon) * e; lat += (tLat - lat) * e; dist += (tDist - dist) * e;
+    cam.position.set(...ll2v(lon, lat, dist)); cam.lookAt(0, 0, 0); camDir.copy(cam.position).normalize();
+    renderer.render(scene, cam);
+    const dots = dist > 2.25, vis = [];
+    pins.forEach(p => { const facing = p.v.dot(camDir); p.on = facing > (1 / dist) + .04;
+      if (!p.on) { if (p.el.style.display !== 'none') p.el.style.display = 'none'; return; }
+      tmp.copy(p.v).project(cam); p.x = (tmp.x + 1) / 2 * W; p.y = (1 - tmp.y) / 2 * H; p.ox = 0; p.oy = 0;
+      if (p.el.style.display === 'none') p.el.style.display = ''; p.el.classList.toggle('dot', dots && p.u.id !== sel); p.el.classList.toggle('sel', p.u.id === sel); if (!dots) vis.push(p); });
+    for (let it = 0; it < 10 && vis.length > 1; it++) { let any = false;                 /* logos never sit on top of each other */
+      for (let i = 0; i < vis.length; i++) for (let j = i + 1; j < vis.length; j++) { const a = vis[i], b = vis[j]; let dx = b.x + b.ox - a.x - a.ox, dy = b.y + b.oy - a.y - a.oy, d = Math.hypot(dx, dy);
+        if (d < 46) { any = true; if (d < .01) { dx = 1; dy = -.4; d = 1.08; } const k = (46 - d) / 2 / d; a.ox -= dx * k; a.oy -= dy * k; b.ox += dx * k; b.oy += dy * k; } }
+      if (!any) break; }
+    pins.forEach(p => { if (p.on) p.el.style.transform = `translate(${(p.x + p.ox).toFixed(1)}px, ${(p.y + p.oy).toFixed(1)}px) translate(-50%, -22px)`; });
+    const sp = sel && pins.find(p => p.u.id === sel && p.on);
+    if (sp && popEl) { const half = Math.min(165, W / 2 - 10); popEl.style.left = Math.max(half + 10, Math.min(W - half - 10, sp.x + sp.ox)) + 'px'; popEl.style.top = Math.max(popEl.offsetHeight + 22, sp.y + sp.oy - 20) + 'px'; popEl.classList.add('on'); }
+    else if (popEl) popEl.classList.remove('on');
+  }
+  /* shortest way round for longitude */
+  const near = (t, from) => { let d = (t - from) % 360; if (d > 180) d -= 360; if (d < -180) d += 360; return from + d; };
+  function setView(name, snap) { const g = GVIEW[name] || GVIEW.world; view = GVIEW[name] ? name : 'world'; tLon = near(g[0], lon); tLat = g[1]; tDist = g[2]; idle = 0; vLon = vLat = 0; if (snap) { lon = tLon; lat = tLat; dist = tDist; } }
+  function select(id) { sel = id; const u = id && BY[id]; idle = 0; if (!u) return; view = 'free'; tLon = near(u.lon, lon); tDist = Math.min(tDist, 1.7); tLat = Math.max(-72, Math.min(72, u.lat + 13 * (tDist - 1)));   /* look a little north of the pin so the card fits above it */ vLon = vLat = 0; }
+  const zoom = f => { tDist = Math.max(1.22, Math.min(4.4, tDist * f)); idle = 0; view = 'free'; };
+  let drag = null;
+  cv.addEventListener('pointerdown', e => { if (e.button) return; drag = { x: e.clientX, y: e.clientY, moved: false }; try { cv.setPointerCapture(e.pointerId); } catch (x) {} });
+  cv.addEventListener('pointermove', e => { if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (!drag.moved && Math.hypot(dx, dy) < 4) return;
+    drag.moved = true; cv.classList.add('drag'); view = 'free'; idle = 0; const k = .26 * (dist - .82); vLon = -dx * k; vLat = dy * k; tLon += vLon; tLat += vLat; lon = tLon; lat = Math.max(-80, Math.min(80, tLat)); drag.x = e.clientX; drag.y = e.clientY; });
+  const up = () => { if (drag && !drag.moved && sel) onSel(null); if (drag && !drag.moved) vLon = vLat = 0; drag = null; cv.classList.remove('drag'); };
+  cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+  cv.addEventListener('dblclick', () => zoom(.7));
+  cv.addEventListener('wheel', e => { if (!e.ctrlKey && !e.metaKey) return; e.preventDefault(); zoom(e.deltaY > 0 ? 1.12 : .89); }, { passive: false });
+  const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(size) : null; if (ro) ro.observe(host); size(); frame();
+  return { build, setView, select, zoom, setStyle, setDark(d) { amb.intensity = d ? .5 : .8; sun.intensity = d ? .5 : .62; },
+    destroy() { dead = true; cancelAnimationFrame(raf); if (ro) ro.disconnect(); pins.forEach(p => p.el.remove()); [flat.map, lit.map].forEach(o => o && o.dispose()); renderer.dispose(); cv.remove(); } };
+}
+const MAP_STYLES = [['map', 'แผนที่'], ['terrain', 'ภูมิประเทศ'], ['globe', 'ลูกโลก']];
+function StyleSwitch() {
+  return html`<div class="mstyle3" role="group" aria-label="รูปแบบแผนที่">${MAP_STYLES.map(([id, lab]) => html`<button type="button" aria-pressed=${String(mapStyle.value === id)} onClick=${() => { mapStyle.value = id; store.put('mapstyle', id); }}>${lab}</button>`)}</div>`;
+}
+function GlobeMap() {
+  const host = useRef(null), ov = useRef(null), pop = useRef(null), eng = useRef(null), [err, setErr] = useState(''), lv = level.value, mv = mapView.value, ms = mapSel.value, dark = isDark(), gs = globeStyle.value;
+  useEffect(() => { let off = false;
+    Promise.all([loadThree(), loadLines()]).then(([T]) => { if (off) return; try { const g = makeGlobe(T, host.current, ov.current, pop.current, id => { mapSel.value = id; }); eng.current = g;
+        g.setStyle(globeStyle.peek()); g.build(level.peek()); g.setView(mapView.peek(), true); g.setDark(isDark()); if (mapSel.peek()) g.select(mapSel.peek()); } catch (e) { setErr('เบราว์เซอร์นี้แสดงลูกโลก 3 มิติไม่ได้ — ใช้แบบแผนที่แทน'); } })
+      .catch(() => setErr('โหลดส่วนลูกโลกไม่สำเร็จ — ตรวจการเชื่อมต่อ หรือใช้แบบแผนที่แทน'));
+    return () => { off = true; if (eng.current) eng.current.destroy(); eng.current = null; }; }, []);
+  useEffect(() => { eng.current && eng.current.build(lv); }, [lv]);
+  useEffect(() => { eng.current && eng.current.setView(mv); }, [mv]);
+  useEffect(() => { eng.current && eng.current.select(ms); }, [ms]);
+  useEffect(() => { eng.current && eng.current.setDark(dark); }, [dark]);
+  useEffect(() => { eng.current && eng.current.setStyle(gs); }, [gs]);
+  return html`<div class="mappanel" data-style="globe"><div class="globe" ref=${host}><div class="gov" ref=${ov}></div>
+      ${err ? html`<p class="note" role="status" style="position:absolute; inset:auto 12px 60px 12px; color:#fff">${err}</p>` : null}</div>
+    <div class="tabs" role="group" aria-label="เลือกภูมิภาค">${REGIONS.filter(([id]) => id === 'world' || INST.some(u => u.region === id)).map(([id, lab]) =>
+      html`<button type="button" class="tab" aria-pressed=${String(mv === id)} onClick=${() => { go(id === 'world' ? '' : id); eng.current && eng.current.setView(id); }}>${lab}</button>`)}</div>
+    <div class="zoom" role="group" aria-label="ซูมลูกโลก"><button type="button" aria-label="ซูมเข้า" onClick=${() => eng.current && eng.current.zoom(.72)}>+</button>
+      <button type="button" aria-label="ซูมออก" onClick=${() => eng.current && eng.current.zoom(1.38)}>−</button>
+      <button type="button" aria-label="กลับมุมมองทั้งโลก" onClick=${() => { mapSel.value = null; go(''); eng.current && eng.current.setView('world'); }}>⟲</button></div>
+    <div class="maphint">ลากเพื่อหมุนโลก · กดหมุดเพื่อดูสรุป · ดับเบิลคลิกเพื่อซูม</div>
+    <div class="gstyles" role="group" aria-label="สไตล์ลูกโลก"><b>สไตล์</b>${Object.keys(GSTYLE).map(id => html`<button type="button" aria-pressed=${String(gs === id)} onClick=${() => { globeStyle.value = id; store.put('gstyle', id); }}>${GSTYLE[id].th}</button>`)}</div>
+    <${StyleSwitch} />
+    <div class="mpop" ref=${pop}><${MapPopup} /></div>
+  </div>`;
+}
+function MapPanel() { return mapStyle.value === 'globe' ? html`<${GlobeMap} key="globe" />` : html`<${FlatMap} key="flat" />`; }
+class MapSvg extends Component {
+  shouldComponentUpdate() { return false; }   /* the engine owns everything inside the svg */
+  render() { const E = MAP.earth; return html`<svg id="map" viewBox=${MAP.views.world.join(' ')} preserveAspectRatio="xMidYMid meet" role="img" aria-label="แผนที่โลกแสดงสถาบันในลิสต์">
+    <defs><clipPath id="clipSheet"><path d=${MAP.outline} /></clipPath><filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="16" /></filter></defs>
+    <path class="aura" d=${MAP.outline} filter="url(#soft)" />
+    <g clip-path="url(#clipSheet)">
+      <path class="water" d=${MAP.outline} /><path class="landfill" d=${MAP.land} />
+      ${E ? html`<image class="earth" href=${E.base[0]} x=${E.base[1]} y=${E.base[2]} width=${E.base[3]} height=${E.base[4]} preserveAspectRatio="none" />` : html`<path d=${MAP.outline} fill="#b9d3ea" /><path d=${MAP.land} fill="#e9e6d8" />`}
+      <g id="gTiles"></g>
+      <path class="grat" d=${MAP.grat} /><path class="river" d=${MAP.rivers} /><path class="lake" d=${MAP.lakes} /><path class="coast" d=${MAP.land} /><path class="border" d=${MAP.borders} />
+    </g>
+    <path class="sheet-edge" d=${MAP.outline} />
+    <g id="gLabels"></g><g id="gCities"></g><g id="gArcs"></g><g id="gLeaders"></g><g id="gPins"></g><g id="gChips"></g></svg>`; }
+}
+function MapPopup() {
+  const u = mapSel.value && BY[mapSel.value]; if (!u) return null;
+  const lv = level.value, t = trackOf(u, lv), r = reqOf(u, lv), labs = labsOf(u), hi = labs.filter(l => l.fit === 'high');
+  const due = (r ? r.deadlines : []).filter(x => x.date && daysTo(x.date) >= 0).sort((a, b) => a.date < b.date ? -1 : 1)[0] || (t && t.deadline && daysTo(t.deadline) >= 0 ? { date: t.deadline, label: t.pill } : null);
+  const ns = fundsOf(u).filter(f => !f.wide).length, row = (k, v) => v ? html`<dt>${k}</dt><dd>${v}</dd>` : null;
+  return html`<div class="mpop-in" key=${u.id + lv}>
+    <button type="button" class="x" aria-label="ปิด" onClick=${() => { mapSel.value = null; }}>×</button>
+    <div style="display:flex; gap:10px; align-items:center; padding-right:22px"><${Logo} u=${u} /><div style="min-width:0"><h3>${u.full}</h3><div class="loc"><span class="cc">${u.cc}</span> ${u.city}</div></div></div>
+    <div class="fchips">${t ? html`<span class=${'pill ' + t.st}>${t.pill}</span>` : html`<span class="pill none">${LV[lv].th}: ยังไม่มีสถานะ</span>`}${due ? html`<span class=${'pill ' + (daysTo(due.date) <= 45 ? 'warn' : 'listed')}>ปิดรับอีก ${daysTo(due.date)} วัน</span>` : null}</div>
+    <dl class="kv">${row('ภาษา', r && r.language[0])}${row('ต้องมี', r && r.special[0])}
+      ${row('แล็บ', labs.length ? `${labs.length} แล็บ${hi.length ? ` · ตรงสาย ${hi.length}` : ''} — ${(hi[0] || labs[0]).name}` : '')}${row('ทุน', ns ? `${ns} ทุนที่ใช้ที่นี่ได้` : '')}${row('เหลือเก็บ', (() => { const f = incomesOf(u, lv)[0], liv = livMonthly(u, budget.value); if (!f || liv === null) return ''; return '฿' + fmtB(thb(f.money.mo, f.money.cur) - thb(liv, u.living.cur)) + ' ต่อเดือน (ประมาณ)'; })())}${row('แข่งขัน', (() => { const c = u.comp && (u.comp.items.find(x => x.level === lv) || u.comp.items[0]); return c ? c.value : ''; })())}${row('อันดับ', u.rank && 'QS26 ' + u.rank)}</dl>
+    <div class="acts"><button type="button" class="btn sm primary" onClick=${() => go('u-' + u.id)}>เปิดรายละเอียดทั้งหมด →</button><a class="btn sm" href=${'https://' + u.site} target="_blank" rel="noopener">เว็บทางการ ↗</a></div>
+  </div>`;
+}
+function FlatMap() {
+  const ref = useRef(null), tip = useRef(null), pop = useRef(null), eng = useRef(null), lv = level.value, mv = mapView.value, ms = mapSel.value;
+  useEffect(() => { if (!MAP) return; eng.current = makeEngine(ref.current.querySelector('svg'), ref.current, tip.current, pop.current, id => { mapSel.value = id; }); return () => eng.current && eng.current.destroy(); }, []);
+  useEffect(() => { eng.current && eng.current.build(lv); }, [lv]);
+  useEffect(() => { eng.current && eng.current.setView(mv); }, [mv]);
+  useEffect(() => { eng.current && eng.current.select(ms); }, [ms]);
+  if (!MAP) return null;
+  return html`<div class="mappanel" data-style=${mapStyle.value} ref=${ref}>
+    <${MapSvg} />
+    <div class="tabs" role="group" aria-label="เลือกภูมิภาค">${REGIONS.filter(([id]) => id === 'world' || INST.some(u => u.region === id)).map(([id, lab]) =>
+      html`<button type="button" class="tab" aria-pressed=${String(mv === id)} onClick=${() => go(id === 'world' ? '' : id)}>${lab}</button>`)}</div>
+    <div class="legend"><span><i style="background:var(--won)"></i>ติด / ได้ทุนแล้ว</span><span><i style="background:var(--active)"></i>ผ่านรอบแรก</span>
+      <span><i style="background:var(--submitted)"></i>ยื่นแล้ว</span><span><i style="background:var(--listed)"></i>ในลิสต์</span></div>
+    <div class="zoom" role="group" aria-label="ซูมแผนที่"><button type="button" aria-label="ซูมเข้า" onClick=${() => eng.current && eng.current.zoom(.6)}>+</button>
+      <button type="button" aria-label="ซูมออก" onClick=${() => eng.current && eng.current.zoom(1.6)}>−</button>
+      <button type="button" aria-label="กลับมุมมองโลก" onClick=${() => { go(''); eng.current && eng.current.setView('world'); }}>⟲</button></div>
+    <div class="maphint">กดหมุดเพื่อดูสรุป · ลากเพื่อเลื่อน · ดับเบิลคลิกเพื่อซูม</div>
+    <${StyleSwitch} />
+    <div class="mpop" ref=${pop}><${MapPopup} /></div>
+    <div class="tip" ref=${tip}></div>
+  </div>`;
+}
+
+/* ------------------------------------------------------------------ shared pieces */
+function Logo({ u, big }) { return html`<span class=${'logo' + (big ? ' big' : '')}>${LOGOS[u.id] ? html`<img src=${LOGOS[u.id]} alt=${'โลโก้ ' + u.full} />` : u.nm.slice(0, 5)}</span>`; }
+function Bar() {
+  const [draft, setDraft] = useState(kw.value);
+  const commit = () => setKw(draft.trim());
+  return html`<div class="bar"><div class="wrap">
+    <button type="button" class="brand" onClick=${() => go('')}>Robotics Pathfinder<small>เส้นทางสายหุ่นยนต์</small></button>
+    <div class="seg" role="group" aria-label="ระดับ">${LEVELS.map(l => html`<button type="button" aria-pressed=${String(level.value === l.id)} onClick=${() => setLevel(l.id)}>${l.th}</button>`)}</div>
+    <form class="kw" onSubmit=${e => { e.preventDefault(); commit(); }}>
+      <label for="kw-input">คีย์เวิร์ด</label>
+      <input id="kw-input" type="text" value=${draft} placeholder="เช่น legged robot, optimal control" autocomplete="off" onInput=${e => setDraft(e.target.value)} onBlur=${commit} />
+      <button class="btn sm primary" type="submit">ใช้</button>
+    </form>
+    <button class="btn sm" type="button" onClick=${toggleTheme} aria-label="สลับธีมสว่าง/มืด">${isDark() ? '☀ สว่าง' : '☾ มืด'}</button>
+    <span class="segs lang" role="group" aria-label="Language"><button type="button" aria-pressed=${String(!EN)} onClick=${() => setLang('th')}>TH</button><button type="button" aria-pressed=${String(EN)} onClick=${() => setLang('en')}>EN</button></span>
+  </div>
+  <div class="wrap"><div class="kwchips">${KW_SUGGEST.map(s => html`<button type="button" class="chipb" aria-pressed=${String(kwNorm(kw.value) === s.toLowerCase())} onClick=${() => { setDraft(s); setKw(s); }}>${s}</button>`)}</div></div></div>`;
+}
+function Tags({ u }) {
+  const lv = level.value, f = facts.value[`${u.id}__${lv}`], lk = lookups.value[keyOf(u.id, lv, kw.value)], rq = requests.value[keyOf(u.id, lv, kw.value)];
+  if (!f && !lk && !(rq && rq.status === 'open')) return null;
+  return html`<div class="tags">${f ? html`<span class="pill won">ตรวจจากเว็บ ${dateTh(str(f.checked))}</span>` : null}${lk ? html`<span class="pill route">Claude ตอบแล้ว</span>` : null}${rq && rq.status === 'open' ? html`<span class="pill warn">รอตรวจเว็บ</span>` : null}</div>`;
+}
+function InstCard({ u, i }) {
+  const lv = level.value, t = trackOf(u, lv), st = stOf(u, lv);
+  return html`<button type="button" class="card" style=${'--i:' + Math.min(i || 0, 14)} id=${'card-' + u.id} onClick=${() => go('u-' + u.id)}>
+    <div class="top"><${Logo} u=${u} /><div style="min-width:0"><h3>${u.full}</h3><div class="loc"><span class="cc">${u.cc}</span> ${u.city}</div></div></div>
+    ${t ? html`<span class=${'pill ' + st}>${t.pill}</span>` : html`<span class="pill none">ยังไม่มีข้อมูล ${LV[lv].th} — กดเพื่อค้น</span>`}
+    ${dl(t) ? html`<span class=${'pill ' + dl(t)[0]}>${dl(t)[1]}</span>` : null}
+    <div class="meta">${u.rank ? html`<span>QS26 <b>${u.rank}</b></span>` : null}${t && t.ielts ? html`<span>IELTS <b>${t.ielts}</b></span>` : null}${t && t.fund ? html`<span>ทุน <b>${t.fund}</b></span>` : null}</div>
+    ${reqOf(u, lv) && reqOf(u, lv).language.length ? html`<div class="note"><b>ภาษา:</b> ${reqOf(u, lv).language[0]}</div>` : null}
+    ${labsOf(u).length ? html`<div class="note"><b>แล็บ ${labsOf(u).length} แห่ง</b>${labsOf(u).some(l => l.fit === 'high') ? ` · ตรงสาย ${labsOf(u).filter(l => l.fit === 'high').length}` : ''} — ${labsOf(u).slice(0, 2).map(l => l.name).join(' · ')}</div>`
+      : u.labs ? html`<div class="note"><b>แล็บเด่น:</b> ${u.labs}</div>` : null}
+    <${Tags} u=${u} />
+  </button>`;
+}
+
+/* ------------------------------------------------------------------ my path, deadline cycles, scholarships */
+function Cycle({ d }) {
+  const c = cycles(d); if (!c) return null;
+  return html`<div class="cyc">รอบสุดท้ายก่อนจบ ≈ <b>${dateTh(c.before)}</b> (อีก ${daysTo(c.before)} วัน) · รอบแรกหลังจบ ≈ <b>${dateTh(c.after)}</b> (${c.afterGrad} วันหลังวันจบ) <i>ประมาณว่าปิดรับวันเดิมทุกปี</i></div>`;
+}
+function MyPath() {
+  if (!PROF || !GRAD) return null;
+  const ph = arr(PROF.phases), t0 = new Date(ph[0].from + 'T00:00:00'), t1 = new Date(GRAD + 'T23:59:59'), now = Date.now();
+  const pct = Math.max(0, Math.min(100, (now - t0) / (t1 - t0) * 100)), left = daysTo(GRAD), cur = ph.find(p => now >= new Date(p.from + 'T00:00:00') && now <= new Date(p.to + 'T23:59:59'));
+  const span = p => (new Date(p.to + 'T23:59:59') - new Date(p.from + 'T00:00:00')) / (t1 - t0) * 100;
+  return html`<div class="radar path"><h2>เส้นทางของฉัน</h2>
+    <button type="button" style="border:0;padding:0" onClick=${() => go('u-' + PROF.current.inst)}><span class="rt"><b>${PROF.current.label}</b><span>${PROF.current.lab || ''}${cur ? ' · ตอนนี้: ' + cur.label : ''}</span></span></button>
+    <div class="pbar" role="img" aria-label=${`ผ่านมาแล้ว ${Math.round(pct)}% ของเส้นทางถึงวันจบ`}>${ph.map((p, i) => html`<span class=${'seg' + i} style=${`width:${span(p)}%`}>${p.label}</span>`)}<i style=${`left:${pct}%`}></i></div>
+    <div class="pmeta"><span>วันนี้ · ผ่านมา ${Math.round(pct)}%</span><span>จบ ${dateTh(GRAD)} · <b>อีก ${left} วัน</b> (≈ ${Math.floor(left / 365)} ปี ${Math.round(left % 365 / 30)} เดือน)</span></div>
+  </div>`;
+}
+function FundDeadline({ f }) {
+  if (f.rolling) return html`<span class="pill active">เปิดรับตลอด</span>`;
+  if (!f.deadline) return f.dnote ? html`<span class="pill none">ไม่มีวันปิดรับตายตัว</span>` : null;
+  const d = daysTo(f.deadline); if (d < 0) { const nx = nextRound(f.deadline); return html`<span class="pill closed">รอบล่าสุดปิด ${dateTh(f.deadline)}</span><span class="pill route">คาดรอบถัดไป ≈ ${dateTh(nx)} · อีก ${daysTo(nx)} วัน</span>`; }
+  return html`<span class=${'pill ' + (d <= 45 ? 'warn' : 'listed')}>ปิดรับ ${dateTh(f.deadline)} · อีก ${d} วัน</span>`;
+}
+const FROM = { official: ['หน้าทางการ', 'won'], thunnaja: ['จากทุนนะจ๊ะ', 'route'], note: ['จดไว้ · ยังไม่ตรวจ', 'none'] };
+function FundCard({ f, i, hideInst }) {
+  const lv = level.value, row = (k, v) => v ? html`<dt>${k}</dt><dd>${v}</dd>` : null, fr = FROM[f.from] || FROM.official;
+  return html`<article class="lab" id=${'fund-' + f.id} style=${'--i:' + Math.min(i || 0, 12) + (f.levels.length && !f.levels.includes(lv) ? ';opacity:.74' : '')}>
+    <div><h3>${safeUrl(f.url) ? html`<a href=${f.url} target="_blank" rel="noopener">${f.name} ↗</a>` : f.name}</h3><div class="who">${f.cc ? html`<span class="cc">${f.cc}</span> ` : null}${f.org}</div></div>
+    <div class="fchips"><${FundDeadline} f=${f} />${f.levels.map(x => LV[x] ? html`<span class=${'pill ' + (x === lv ? 'active' : 'none')}>${LV[x].th}</span>` : null)}
+      <span class=${'pill ' + fr[1]}>${fr[0]}</span>${f.also ? html`<span class="fc">มีในทุนนะจ๊ะด้วย</span>` : null}</div>
+    ${f.deadline ? html`<${Cycle} d=${f.deadline} />` : null}
+    <dl class="kv">${row('จำนวนเงิน', f.amount)}${row(f.prog ? 'รายละเอียด' : 'ครอบคลุม', f.covers)}${row('คุณสมบัติ', f.elig)}${row('เงื่อนไข', f.special)}${row('กำหนดการ', f.dnote)}${row('เปิดรับ', f.open && dateTh(f.open))}
+      ${hideInst ? null : row('ใช้ที่', f.inst.length ? html`<span class="fchips">${f.inst.map(id => BY[id] ? html`<button type="button" class="chipb" onClick=${() => go('u-' + id)}>${BY[id].nm}</button>` : null)}</span>` : (f.host || (f.wide ? (f.scope === 'EU' ? 'สถาบันในยุโรป' : f.scope === 'ANY' ? 'หลายประเทศ' : 'สถาบันในประเทศ ' + f.scope) : '')))}</dl>
+    ${arr(f.srcs).length > 1 ? html`<details><summary>แหล่งที่มา ${f.srcs.length} หน้า</summary><div class="src" style="margin-top:6px">${f.srcs.map(x => safeUrl(x.url) ? html`<a href=${x.url} target="_blank" rel="noopener">${x.title}</a>` : null)}</div></details>` : null}
+  </article>`;
+}
+function FundsSheet({ u }) {
+  const lv = level.value, all = fundsOf(u); if (!all.length) return null;
+  const tab = fundTab.value, shown = all.filter(f => tab === 'all' || (tab === 'level' && f.levels.includes(lv)) || (tab === 'open' && fundOpen(f) && f.deadline))
+    .sort((a, b) => Number(b.levels.includes(lv)) - Number(a.levels.includes(lv)) || Number(a.wide) - Number(b.wide) || (a.deadline || '9') .localeCompare(b.deadline || '9'));
+  const own = shown.filter(f => !f.wide && !fundPast(f)), wide = shown.filter(f => f.wide && !fundPast(f)), past = shown.filter(fundPast).sort((a, b) => nextRound(a.deadline).localeCompare(nextRound(b.deadline)));
+  return html`<section id="sheet-funds" style="margin-top:22px">
+    <div class="sechead"><h2>ทุนที่ใช้ที่นี่ได้</h2><span class="n">${shown.length} จาก ${all.length} ทุน · รวมทุนของสถาบัน ทุนจากทุนนะจ๊ะ และโครงการข้ามสถาบันไว้ที่เดียว</span></div>
+    <div class="filters" role="group" aria-label="กรองทุน">${[['all', 'ทั้งหมด'], ['level', 'เฉพาะ ' + LV[lv].th], ['open', 'มีวันปิดรับที่ยังไม่ถึง']].map(([id, lab]) =>
+      html`<button type="button" class="chipb" aria-pressed=${String(tab === id)} onClick=${() => { fundTab.value = id; }}>${lab}</button>`)}</div>
+    ${own.length ? html`<div class="labgrid">${own.map((f, i) => html`<${FundCard} key=${f.id} f=${f} i=${i} hideInst=${true} />`)}</div>` : null}
+    ${wide.length ? html`<div class="grouphead" style="margin-top:18px">โครงการข้ามสถาบันและทุนระดับประเทศ <span class="gnote">${wide.length} รายการ</span></div>
+      <div class="labgrid">${wide.map((f, i) => html`<${FundCard} key=${f.id} f=${f} i=${i} hideInst=${true} />`)}</div>` : null}
+    ${past.length ? html`<div class="grouphead" style="margin-top:18px">รอบล่าสุดที่ปิดแล้ว — ใช้วางแผนรอบถัดไป <span class="gnote">${past.length} รายการ · วันที่คาดการณ์สมมติว่าปิดรับวันเดิมทุกปี</span></div>
+      <div class="labgrid">${past.map((f, i) => html`<${FundCard} key=${f.id} f=${f} i=${i} hideInst=${true} />`)}</div>` : null}
+    ${!shown.length ? html`<p class="note">ไม่มีทุนตรงตัวกรองนี้ — กด "ทั้งหมด"</p>` : null}
+  </section>`;
+}
+const inRegion = f => fRegion.value === 'all' || f.inst.some(id => BY[id] && BY[id].region === fRegion.value) || (f.wide && (fRegion.value === 'eu' ? f.scope === 'EU' || INST.some(u => u.region === 'eu' && u.cc === f.scope) : INST.some(u => u.region === fRegion.value && u.cc === f.scope)));
+function FundsView() {
+  const lv = level.value, ft = kwNorm(fText.value), g = fundGroup.value;
+  const keep = f => inRegion(f) && (fundAll.value || !f.levels.length || f.levels.includes(lv)) && (!ft || `${f.name} ${f.org} ${f.host || ''} ${f.inst.map(id => BY[id] ? BY[id].nm + ' ' + BY[id].full : '').join(' ')}`.toLowerCase().includes(ft));
+  const past = FUNDS.filter(f => fundPast(f) && keep(f)).sort((a, b) => nextRound(a.deadline).localeCompare(nextRound(b.deadline)));
+  const pool = FUNDS.filter(f => fundOpen(f) && inRegion(f) && (fundAll.value || !f.levels.length || f.levels.includes(lv)) && (!ft || `${f.name} ${f.org} ${f.host || ''} ${f.inst.map(id => BY[id] ? BY[id].nm + ' ' + BY[id].full : '').join(' ')}`.toLowerCase().includes(ft)));
+  const byDate = (a, b) => (a.deadline || '9999').localeCompare(b.deadline || '9999');
+  let groups;
+  if (g === 'date') groups = [['มีวันปิดรับ', pool.filter(f => f.deadline).sort(byDate)], ['เปิดตลอดหรือไม่มีวันตายตัว', pool.filter(f => !f.deadline)]];
+  else if (g === 'inst') { const m = new Map(); pool.forEach(f => (f.inst.length ? f.inst : ['_']).forEach(id => { if (!m.has(id)) m.set(id, []); m.get(id).push(f); }));
+    groups = [...m.entries()].sort((a, b) => (a[0] === '_') - (b[0] === '_') || b[1].length - a[1].length).map(([id, fs]) => [id === '_' ? 'ไม่ผูกกับสถาบันในแผนที่' : BY[id] ? BY[id].full : id, fs.sort(byDate)]); }
+  else { const m = new Map(); pool.forEach(f => { const k = f.cc || 'หลายประเทศ'; if (!m.has(k)) m.set(k, []); m.get(k).push(f); }); groups = [...m.entries()].sort((a, b) => b[1].length - a[1].length).map(([k, fs]) => [k, fs.sort(byDate)]); }
+  groups = groups.filter(x => x[1].length);
+  if (past.length) groups.push(['รอบล่าสุดที่ปิดแล้ว — ใช้วางแผนรอบถัดไป', past]);
+  let left = fundMore.value ? 1e9 : 12;
+  return html`<div>
+    <div class="viewhead"><span class="n">${pool.length} ทุนที่ยังสมัครได้${fundAll.value ? '' : ' สำหรับ ' + LV[lv].th} + ${past.length} รอบที่ปิดแล้ว (เก็บไว้คาดการณ์รอบหน้า) · จากทั้งหมด ${FUNDS.length} รายการ (ทุนของสถาบัน · ทุนนะจ๊ะ · โครงการข้ามสถาบัน)</span>
+      <span class="fchips"><span class="segs" role="group" aria-label="ระดับ"><button type="button" aria-pressed=${String(!fundAll.value)} onClick=${() => { fundAll.value = false; }}>เฉพาะ ${LV[lv].th}</button><button type="button" aria-pressed=${String(fundAll.value)} onClick=${() => { fundAll.value = true; }}>ทุกระดับ</button></span>
+      <span class="segs" role="group" aria-label="จัดกลุ่ม">${[['date', 'ตามเดดไลน์'], ['inst', 'ตามสถาบัน'], ['cc', 'ตามประเทศ']].map(([id, lab]) => html`<button type="button" aria-pressed=${String(g === id)} onClick=${() => { fundGroup.value = id; }}>${lab}</button>`)}</span></span></div>
+    ${groups.length ? groups.map(([lab, fs]) => { if (left <= 0) return null; const cut = fs.slice(0, left); left -= cut.length;
+      return html`<div class="grouphead">${lab} <span class="gnote">${fs.length} ทุน</span></div><div class="labgrid stagger" key=${lab + g + lv + fundAll.value}>${cut.map((f, i) => html`<${FundCard} key=${f.id} f=${f} i=${i} />`)}</div>`; })
+      : html`<p class="note">ไม่มีทุนตรงตัวกรองนี้ — ลอง "ทุกระดับ" หรือเปลี่ยนภูมิภาค</p>`}
+    ${pool.length + past.length > 12 ? html`<div class="acts" style="margin-top:14px"><button type="button" class="btn" onClick=${() => { fundMore.value = !fundMore.value; }}>${fundMore.value ? 'ย่อรายการ' : `แสดงทั้งหมด ${pool.length + past.length} รายการ`}</button></div>` : null}
+  </div>`;
+}
+/* every dated thing in one calendar: application rounds, track deadlines and scholarship deadlines */
+function allDates(lv, every) {
+  const out = [];
+  INST.filter(u => u.kind !== 'home').forEach(u => {
+    LEVELS.forEach(l => { if (!every && l.id !== lv) return; const r = reqOf(u, l.id); if (r) r.deadlines.forEach(x => { if (x.date) out.push({ date: x.date, title: `${u.nm} — ${x.label || 'รับสมัคร'}`, sub: x.note, kind: 'รับสมัคร ' + l.th, inst: [u.id], go: () => { setLevel(l.id); go('u-' + u.id); } }); });
+      const t = trackOf(u, l.id); if (t && t.deadline) out.push({ date: t.deadline, title: `${u.nm} — ${t.pill}`, sub: '', kind: 'รับสมัคร ' + l.th, inst: [u.id], go: () => { setLevel(l.id); go('u-' + u.id); } }); });
+  });
+  FUNDS.forEach(f => { if (f.deadline && (every || !f.levels.length || f.levels.includes(lv))) out.push({ date: f.deadline, title: f.name, sub: f.org, kind: 'ทุน', inst: f.inst, f, url: f.url }); });
+  out.slice().forEach(x => { const d = daysTo(x.date); if (d < 0 && d > -400) out.push(Object.assign({}, x, { date: nextRound(x.date), est: x.date })); });
+  const seen = new Set(); return out.filter(x => { const k = x.date + x.title; if (seen.has(k)) return false; seen.add(k); return daysTo(x.date) >= 0; }).sort((a, b) => a.date.localeCompare(b.date));
+}
+function DatesView() {
+  const lv = level.value, ft = kwNorm(fText.value);
+  const pool = allDates(lv, dateAll.value).filter(x => (fRegion.value === 'all' || x.inst.some(id => BY[id] && BY[id].region === fRegion.value) || (x.f && inRegion(x.f))) && (!ft || `${x.title} ${x.sub}`.toLowerCase().includes(ft)));
+  const cut = dateMore.value ? pool : pool.slice(0, 30), months = [...new Set(cut.map(x => x.date.slice(0, 7)))];
+  return html`<div>
+    <div class="viewhead"><span class="n">${pool.length} กำหนดการข้างหน้า (ประกาศแล้ว ${pool.filter(x => !x.est).length} · คาดการณ์จากรอบก่อน ${pool.filter(x => x.est).length})${dateAll.value ? '' : ' สำหรับ ' + LV[lv].th} · แต่ละรายการบอกรอบที่ตรงกับวันจบของคุณด้วย</span>
+      <span class="segs" role="group" aria-label="ระดับ"><button type="button" aria-pressed=${String(!dateAll.value)} onClick=${() => { dateAll.value = false; }}>เฉพาะ ${LV[lv].th}</button><button type="button" aria-pressed=${String(dateAll.value)} onClick=${() => { dateAll.value = true; }}>ทุกระดับ</button></span></div>
+    ${months.length ? months.map(m => html`<div class="grouphead">${MON[Number(m.slice(5)) - 1]} ${Number(m.slice(0, 4)) + YR} <span class="gnote">${cut.filter(x => x.date.startsWith(m)).length} รายการ</span></div>
+      <div class="block" style="padding:4px 16px">${cut.filter(x => x.date.startsWith(m)).map(x => { const d = daysTo(x.date);
+        return html`<div class="drow"><span class=${'dd' + (d <= 45 ? ' soon' : '')}>${d} วัน<small>${dateTh(x.date)}</small></span>
+          <div style="min-width:0"><h4>${x.go ? html`<a href="#" onClick=${e => { e.preventDefault(); x.go(); }}>${x.title}</a>` : safeUrl(x.url) ? html`<a href=${x.url} target="_blank" rel="noopener">${x.title} ↗</a>` : x.title}</h4>
+            <div class="fchips" style="margin:3px 0"><span class=${'pill ' + (x.kind === 'ทุน' ? 'route' : 'active')}>${x.kind}</span>${x.est ? html`<span class="pill none">คาดการณ์จากรอบที่ปิด ${dateTh(x.est)}</span>` : null}${x.inst.map(id => BY[id] ? html`<button type="button" class="chipb" onClick=${() => go('u-' + id)}>${BY[id].nm}</button>` : null)}${x.sub ? html`<span class="note">${x.sub}</span>` : null}</div>
+            <${Cycle} d=${x.date} /></div></div>`; })}</div>`)
+      : html`<p class="note">ยังไม่มีกำหนดการที่บันทึกไว้สำหรับตัวกรองนี้</p>`}
+    ${pool.length > 30 ? html`<div class="acts" style="margin-top:14px"><button type="button" class="btn" onClick=${() => { dateMore.value = !dateMore.value; }}>${dateMore.value ? 'ย่อรายการ' : `แสดงทั้งหมด ${pool.length} รายการ`}</button></div>` : null}
+  </div>`;
+}
+function InstTable({ us }) {
+  const lv = level.value;
+  return html`<div class="tblwrap"><table class="tbl"><thead><tr><th>สถาบัน</th><th>สถานะ ${LV[lv].th}</th><th>ภาษา</th><th>ต้องมีเป็นพิเศษ</th><th>แล็บ (ตรงสาย)</th><th>ทุน</th><th>ปิดรับถัดไป</th><th>การแข่งขัน</th></tr></thead>
+    <tbody>${us.map(u => { const t = trackOf(u, lv), r = reqOf(u, lv), labs = labsOf(u), fs = fundsOf(u).filter(f => !f.wide), c = u.comp && (u.comp.items.find(x => x.level === lv) || u.comp.items[0]);
+      const due = [...(r ? r.deadlines.map(x => x.date) : []), ...fs.filter(f => f.levels.includes(lv)).map(f => f.deadline)].filter(d => d && daysTo(d) >= 0).sort()[0];
+      return html`<tr onClick=${() => go('u-' + u.id)}><td class="nm"><b>${u.nm}</b><div class="loc"><span class="cc">${u.cc}</span> ${u.city.split(' · ')[0]}</div></td>
+        <td>${t ? html`<span class=${'pill ' + t.st}>${t.pill}</span>` : html`<span class="pill none">—</span>`}</td>
+        <td class="clip"><div>${r && r.language[0] || '—'}</div></td><td class="clip"><div>${r && r.special[0] || '—'}</div></td>
+        <td>${labs.length ? `${labs.length} (${labs.filter(l => l.fit === 'high').length})` : '—'}</td><td>${fs.length || '—'}</td>
+        <td>${due ? html`<span class=${'pill ' + (daysTo(due) <= 45 ? 'warn' : 'listed')}>${daysTo(due)} วัน</span>` : '—'}</td><td class="clip"><div>${c ? c.value : '—'}</div></td></tr>`; })}</tbody></table></div>`;
+}
+
+/* ------------------------------------------------------------------ Fetch: queue a re-check of the official pages (db "refresh/<inst>__<scope>"); Claude Code works the queue */
+const SCOPES = [['deadlines', 'กำหนดปิดรับ + คะแนนภาษา', '15–30k'], ['reqs', 'เกณฑ์ + ทุนทั้งหมด', '40–70k'], ['labs', 'แล็บ', '40–80k'], ['all', 'ทุกอย่าง', '80–150k']];
+const SCOPE_ALL = { deadlines: '0.5–1M', reqs: '1.3–1.8M', labs: '1.2–1.5M', all: '2.5–3M' };
+const fetchOpen = signal(false);
+async function queueRefresh(inst, scope, status) {
+  const key = `${inst}__${scope}`, ok = await cloud.write('refresh', key, { inst, scope, at: Date.now(), status: status || 'open' });
+  errs.value = Object.assign({}, errs.peek(), { ['rf:' + inst]: ok ? '' : 'ส่งคำขอไม่ได้ — เปิดหน้านี้ใน claude.ai ขณะล็อกอินด้วยบัญชีเจ้าของหน้า' });
+}
+function FetchPanel({ inst, title }) {
+  const all = inst === 'all', mine = Object.entries(refresh.value).filter(([k, v]) => v && v.inst === inst && v.status === 'open'), on = cloudState.value === 'on', e = errs.value['rf:' + inst];
+  return html`<div class="block fetchp">
+    <h2>${title}</h2>
+    <p class="lead">หน้านี้อ่านเว็บอื่นเองไม่ได้ ปุ่มนี้จึงส่งคำขอเข้าคิว จากนั้นบอก Claude Code ว่า "ทำคิว fetch" เพื่อให้ไปอ่านหน้าทางการ อัปเดตข้อมูล และเผยแพร่ใหม่ เลือกขอบเขตตามงบโทเค็น</p>
+    <div class="links">${SCOPES.map(([id, lab, cost]) => { const q = refresh.value[`${inst}__${id}`], open = q && q.status === 'open';
+      return html`<button type="button" class="lk" style="text-align:left; cursor:pointer" disabled=${!on || open} onClick=${() => queueRefresh(inst, id)}>
+        <b>${open ? '✓ อยู่ในคิว — ' : ''}${lab}</b><span>ประมาณ ${all ? SCOPE_ALL[id] : cost} โทเค็น${all ? ' (ทั้ง 32 สถาบัน)' : ''}</span></button>`; })}</div>
+    ${mine.length ? html`<div class="acts" style="margin-top:10px">${mine.map(([k, v]) => html`<span class="pill warn">รอทำ: ${(SCOPES.find(s => s[0] === v.scope) || [0, v.scope])[1]} · ${ago(v.at || 0)}</span>
+      <button type="button" class="btn sm" onClick=${() => queueRefresh(inst, v.scope, 'cancelled')}>ยกเลิก</button>`)}</div>` : null}
+    ${!on ? html`<p class="note" style="margin:10px 0 0">${cloudState.value === 'readonly' ? 'บัญชีนี้ดูได้อย่างเดียว' : 'ปุ่มใช้ได้เมื่อเปิดหน้านี้ใน claude.ai ขณะล็อกอิน'}</p>` : null}
+    ${e ? html`<p class="note" role="status" style="margin:10px 0 0">${e}</p>` : null}
+  </div>`;
+}
+function FetchSheet({ u }) {
+  const open = fetchOpen.value, n = Object.values(refresh.value).filter(v => v && v.inst === u.id && v.status === 'open').length;
+  return html`<div style="margin-top:12px"><div class="acts">
+      <button type="button" class="btn primary" aria-expanded=${String(open)} onClick=${() => { fetchOpen.value = !open; }}>⟳ Fetch · อัปเดตข้อมูล ${u.nm}</button>
+      ${n ? html`<span class="pill warn">${n} คำขออยู่ในคิว</span>` : null}
+      <span class="hint">ตรวจล่าสุด: เกณฑ์ ${u.reqs ? dateTh(u.reqs.checked) : '—'} · แล็บ ${u.labset ? dateTh(u.labset.checked) : '—'}</span></div>
+    ${open ? html`<div style="margin-top:10px"><${FetchPanel} inst=${u.id} title=${'อัปเดตข้อมูลของ ' + u.nm} /></div>` : null}</div>`;
+}
+
+/* ------------------------------------------------------------------ requirements + the institute's own scholarships (content/reqs/<id>.json) */
+const reqOf = (u, lv) => (u.reqs && u.reqs.levels && u.reqs.levels[lv]) || null;
+function DeadlineRow({ x }) {
+  const d = x.date ? daysTo(x.date) : null;
+  return html`<div style="min-width:0"><div class="fchips">${x.date ? html`<span class=${'pill ' + (d < 0 ? 'closed' : d <= 45 ? 'warn' : 'listed')}>${d < 0 ? `รอบล่าสุดปิด ${dateTh(x.date)}` : `${dateTh(x.date)} · อีก ${d} วัน`}</span>` : null}${x.date && d < 0 ? html`<span class="pill route">คาดรอบถัดไป ≈ ${dateTh(nextRound(x.date))}</span>` : null}<b style="font-size:.84rem">${x.label}</b></div>
+    ${x.note ? html`<div class="note">${x.note}</div>` : null}${x.date ? html`<${Cycle} d=${x.date} />` : null}</div>`;
+}
+function ReqSheet({ u }) {
+  const lv = level.value, L = LV[lv], r = reqOf(u, lv), R = u.reqs; if (!R) return null;
+  const have = LEVELS.filter(l => R.levels[l.id]), list = (t, xs, cls) => xs && xs.length ? html`<div class=${cls || ''}><h3>${t}</h3><ul class="ev">${xs.map(x => html`<li>${x}</li>`)}</ul></div>` : null;
+  const FO = s => (s.levels.includes(lv) ? 0 : 1), sch = R.scholarships.slice().sort((a, b) => FO(a) - FO(b));
+  return html`<section id="sheet-req" style="margin-top:22px">
+    <div class="sechead"><h2>เกณฑ์รับสมัคร — ${L.th}</h2><span class="n">ตรวจจากหน้าทางการเมื่อ ${dateTh(R.checked)} · ระดับที่มีข้อมูล: ${have.map(l => l.th).join(' · ') || 'ยังไม่มี'}</span></div>
+    ${r ? html`<div class="cols" style="margin-top:0"><div class="block reqb">
+        ${r.programmes ? html`<div><h3>หลักสูตรที่เกี่ยวข้อง</h3><p>${r.programmes}</p></div>` : null}
+        ${list('ภาษา (IELTS / TOEFL / TOPIK / HSK)', r.language)}${list('คุณสมบัติทางวิชาการ', r.academic)}${list('สิ่งที่ต้องมีเป็นพิเศษ', r.special, 'hot')}${list('เอกสาร', r.docs)}
+      </div><div class="block reqb">
+        ${r.deadlines.length ? html`<div><h3>กำหนดการ</h3><div class="stack" style="gap:10px">${r.deadlines.map(x => html`<${DeadlineRow} x=${x} />`)}</div></div>` : null}
+        ${r.fees ? html`<div><h3>ค่าเล่าเรียนและค่าสมัคร</h3><p>${r.fees}</p></div>` : null}${r.how ? html`<div><h3>ขั้นตอนสมัคร</h3><p>${r.how}</p></div>` : null}
+        ${r.src.length ? html`<div><h3>แหล่งที่มา</h3><div class="src">${r.src.map(s => html`<a href=${s.url} target="_blank" rel="noopener">${s.title}</a>`)}</div></div>` : null}
+      </div></div>`
+      : html`<div class="block"><p class="note" style="margin:0 0 10px">ยังไม่มีเกณฑ์ของ ${L.th} ที่ ${u.nm} จากหน้าทางการ${have.length ? ' — ดูระดับที่มีข้อมูล:' : ''}</p>
+        <div class="acts">${have.map(l => html`<button type="button" class="btn sm" onClick=${() => setLevel(l.id)}>${l.th}</button>`)}</div></div>`}
+    ${R.unverified.length ? html`<details style="margin-top:12px"><summary class="note" style="cursor:pointer">ยังไม่ยืนยัน ${R.unverified.length} เรื่อง</summary><ul class="ev" style="margin-top:6px">${R.unverified.map(x => html`<li>${x}</li>`)}</ul></details>` : null}
+  </section>`;
+}
+
+/* ------------------------------------------------------------------ เงินเหลือเก็บ: income in baht minus living costs; every number is editable because parsed text and city averages are only a start */
+function MoneySheet({ u }) {
+  const lv = level.value, L = u.living, opts = incomesOf(u, null), def = opts.find(f => f.levels.includes(lv)) || opts[0], mode = budget.value;
+  const [src, setSrc] = useState(def ? def.id : 'custom');
+  const [inc, setInc] = useState(def ? { amt: def.money.amt, cur: def.money.cur, per: def.money.per } : { amt: 0, cur: L ? L.cur : 'USD', per: 'month' });
+  const [tax, setTax] = useState(0), [over, setOver] = useState({}), [tuition, setTuition] = useState(0);
+  const pick = id => { setSrc(id); const f = opts.find(x => x.id === id); if (f) setInc({ amt: f.money.amt, cur: f.money.cur, per: f.money.per }); };
+  const lcur = L ? L.cur : inc.cur, ev = c => over[c] !== undefined ? over[c] : (catVal(L, c, mode) || 0);
+  const grossMo = thb(inc.amt / PER_M[inc.per], inc.cur), netMo = grossMo === null ? null : grossMo * (1 - (Number(tax) || 0) / 100);
+  const expLocal = CATS.reduce((t, c) => t + (Number(ev(c)) || 0), 0), expMo = (thb(expLocal, lcur) || 0) + (thb(Number(tuition) || 0, lcur) || 0) / 12;
+  const hasInc = Number(inc.amt) > 0, left = (!hasInc || netMo === null) ? null : netMo - expMo, num = v => { const x = parseFloat(String(v).replace(/,/g, '')); return isNaN(x) ? 0 : x; };
+  const R = A.rates || {};
+  return html`<section id="sheet-money" style="margin-top:22px">
+    <div class="sechead"><h2>เงินเหลือเก็บ</h2><span class="n">รายรับแปลงเป็นบาท ลบค่าครองชีพโดยประมาณที่ ${L ? L.city || u.city : u.city} · แก้ทุกช่องได้ · อัตราแลกเปลี่ยน ${rateLabel()}</span><${CurSwitch} local=${lcur} /></div>
+    <div class="stats" style="margin:0 0 14px">
+      <div class="stat"><b>${hasInc ? D(netMo, lcur) : '—'}</b><span>รายรับสุทธิต่อเดือน${Number(tax) ? ` (หัก ${tax}%)` : ''}</span></div>
+      <div class="stat"><b>${D(expMo, lcur)}</b><span>รายจ่ายต่อเดือน${L ? '' : ' (ยังไม่มีข้อมูลเมืองนี้)'}</span></div>
+      <div class=${'stat ' + (left === null ? '' : left >= 0 ? 'hl' : 'neg')}><b>${D(left, lcur)}</b><span>เหลือเก็บต่อเดือน</span></div>
+      <div class=${'stat ' + (left === null ? '' : left >= 0 ? 'hl' : 'neg')}><b>${D(left === null ? null : left * 12, lcur)}</b><span>เหลือเก็บต่อปี</span></div>
+    </div>
+    ${hasInc ? null : html`<p class="note" style="margin:-4px 0 14px">ยังไม่มีรายรับของที่นี่ จึงยังไม่คำนวณเงินเหลือเก็บ — เลือกทุนหรือกรอกจำนวนเงินในช่อง "รายรับ" ด้านล่าง</p>`}
+    <div class="cols" style="margin-top:0"><div class="block reqb">
+      <div><h3>รายรับ</h3>
+        <select class="num" id=${'inc-src-' + u.id} aria-label="แหล่งรายรับ" value=${src} onChange=${e => pick(e.target.value)}>
+          ${opts.map(f => html`<option value=${f.id}>${f.name.slice(0, 60)} — ${fmtN(f.money.amt)} ${f.money.cur} ${PER_TH[f.money.per]}</option>`)}<option value="custom">กำหนดเอง</option></select>
+        <div class="frow"><input class="num" id=${'inc-amt-' + u.id} inputmode="decimal" aria-label="จำนวนเงิน" value=${inc.amt} onInput=${e => { setSrc('custom'); setInc(Object.assign({}, inc, { amt: num(e.target.value) })); }} />
+          <select class="num" aria-label="ช่วงเวลา" value=${inc.per} onChange=${e => setInc(Object.assign({}, inc, { per: e.target.value }))}>${Object.keys(PER_TH).map(k => html`<option value=${k}>${PER_TH[k]}</option>`)}</select>
+          <select class="num" aria-label="สกุลเงิน" value=${inc.cur} onChange=${e => setInc(Object.assign({}, inc, { cur: e.target.value }))}>${Object.keys(rates.value).sort().map(k => html`<option value=${k}>${k}</option>`)}</select></div>
+        <div class="erow" style="grid-template-columns:minmax(0,1fr) 80px 20px; margin-top:6px"><span>หักภาษีและประกันสังคม (ถ้าเป็นเงินเดือน)</span><input class="num" id=${'inc-tax-' + u.id} inputmode="decimal" aria-label="เปอร์เซ็นต์ที่หัก" value=${tax} onInput=${e => setTax(num(e.target.value))} /><span>%</span></div>
+        ${L && L.tax.pct !== null ? html`<div class="acts" style="margin-top:4px"><button type="button" class="btn sm" onClick=${() => setTax(L.tax.pct)}>ใช้ ${L.tax.pct}% ตามหน้าทางการ</button></div>` : null}
+        ${L && L.tax.note ? html`<p class="note" style="margin-top:6px">${L.tax.note}</p>` : null}
+        <p style="margin-top:8px">= <b>${D(grossMo, lcur)}</b> ต่อเดือน · <b>${D(grossMo === null ? null : grossMo * 12, lcur)}</b> ต่อปี (ก่อนหัก) · อัตรา 1 ${inc.cur} = ฿${fmtN(rates.value[inc.cur])}</p></div>
+      ${opts.length ? html`<div><h3>รายรับทั้งหมดที่พบของ ${u.nm}</h3>
+        <div class="tblwrap"><table class="tbl" style="min-width:0"><thead><tr><th>ทุน / ตำแหน่ง</th><th class="r">ต้นฉบับ</th><th class="r">ต่อเดือน</th><th class="r">ต่อปี</th></tr></thead><tbody>
+          ${opts.map(f => { const m = thb(f.money.mo, f.money.cur); return html`<tr onClick=${() => pick(f.id)} style=${f.id === src ? 'background:var(--sunk)' : ''}><td><b>${f.name}</b><div class="loc">${f.levels.map(x => LV[x] ? LV[x].th : '').filter(Boolean).join(' · ')}</div></td>
+            <td class="r">${fmtN(f.money.amt)} ${f.money.cur}<div class="loc">${PER_TH[f.money.per]}</div></td><td class="r">${D(m, lcur)}</td><td class="r">${D(m * 12, lcur)}</td></tr>`; })}</tbody></table></div>
+        <p class="note" style="margin-top:6px">ตัวเลขอ่านจากข้อความของทุนโดยอัตโนมัติ — ทุนที่เป็นส่วนลดค่าเรียนหรือไม่ระบุจำนวนเงินจะไม่อยู่ในตารางนี้ ดูข้อความเต็มที่ส่วน "ทุนที่ใช้ที่นี่ได้"</p></div>`
+        : html`<p class="note">ยังไม่พบทุนหรือเงินเดือนที่ระบุจำนวนเงินของ ${u.nm} — เลือก "กำหนดเอง" แล้วกรอกจำนวนเงินได้</p>`}
+    </div><div class="block reqb">
+      <div><h3>รายจ่ายต่อเดือน (${lcur})</h3>
+        <span class="segs" role="group" aria-label="ระดับการใช้จ่าย">${[['low', 'ประหยัด'], ['mid', 'กลาง'], ['high', 'สบาย']].map(([id, lab]) => html`<button type="button" aria-pressed=${String(mode === id)} onClick=${() => { budget.value = id; store.put('budget', id); setOver({}); }}>${lab}</button>`)}</span>
+        <div style="margin-top:8px">${CATS.map(c => html`<div class="erow"><span>${CAT_TH[c]}${L && L.monthly[c] && L.monthly[c].note ? html`<div class="loc">${L.monthly[c].note}</div>` : null}</span>
+          <input class="num" id=${'exp-' + c + '-' + u.id} inputmode="decimal" aria-label=${CAT_TH[c]} value=${Math.round(ev(c))} onInput=${e => setOver(Object.assign({}, over, { [c]: num(e.target.value) }))} /><span class="b">${D(thb(Number(ev(c)) || 0, lcur), lcur)}</span></div>`)}
+          <div class="erow"><span>ค่าเล่าเรียนต่อปี<div class="loc">ใส่เมื่อทุนไม่ครอบคลุมค่าเรียน</div></span><input class="num" id=${'exp-tuition-' + u.id} inputmode="decimal" aria-label="ค่าเล่าเรียนต่อปี" value=${tuition} onInput=${e => setTuition(num(e.target.value))} /><span class="b">${D(thb(Number(tuition) || 0, lcur), lcur)}</span></div>
+          <div class="erow tot"><span>รวมต่อเดือน</span><span class="b">${fmtN(expLocal + (Number(tuition) || 0) / 12)} ${lcur}</span><span class="b">${D(expMo, lcur)}</span></div></div></div>
+      ${L && livCount(u) < CATS.length ? html`<div class="hot"><h3>ข้อมูลค่าครองชีพไม่ครบ</h3><p>หน้าทางการให้ตัวเลขเพียง ${livCount(u)} จาก ${CATS.length} หมวด — หมวดที่ไม่มีข้อมูลตั้งไว้เป็น 0 ทำให้ "เหลือเก็บ" สูงเกินจริง กรอกตัวเลขที่ขาดเองเพื่อให้ผลใกล้จริงขึ้น</p></div>` : null}
+      ${L ? html`${L.official_total ? html`<div><h3>${L.official ? 'ตัวเลขประเมินทางการ' : 'ตัวเลขประเมิน (ไม่ใช่ทางการ)'}</h3><p>${L.official_total}</p></div>` : null}
+        ${L.one_off.length ? html`<div><h3>ค่าใช้จ่ายครั้งเดียว</h3><ul class="ev">${L.one_off.map(o => html`<li>${o.label}: ${fmtN(o.amount)} ${o.cur} ≈ ${D(thb(o.amount, o.cur), lcur)}</li>`)}</ul></div>` : null}
+        ${L.src.length ? html`<div><h3>แหล่งที่มาของค่าครองชีพ</h3><div class="src">${L.src.map(x => html`<a href=${x.url} target="_blank" rel="noopener">${x.title}</a>`)}</div></div>` : null}`
+        : html`<p class="note">ยังไม่มีค่าครองชีพของเมืองนี้จากหน้าทางการ — กรอกตัวเลขเองในช่องด้านบนได้</p>`}
+    </div></div>
+  </section>`;
+}
+function MoneyView() {
+  const lv = level.value, mode = budget.value, ft = kwNorm(fText.value), R = A.rates || {};
+  const rows = INST.filter(u => u.kind !== 'home' && (fRegion.value === 'all' || u.region === fRegion.value) && (!ft || `${u.nm} ${u.full} ${u.city}`.toLowerCase().includes(ft))).map(u => {
+    const f = incomesOf(u, lv)[0], liv = livMonthly(u, mode), incT = f ? thb(f.money.mo, f.money.cur) : null, livT = liv !== null ? thb(liv, u.living.cur) : null;
+    return { u, f, incT, livT, loc: (u.living && u.living.cur) || (f && f.money.cur) || 'THB', net: incT !== null && livT !== null ? incT - livT : null }; })
+    .sort((a, b) => (b.net === null ? -1e12 : b.net) - (a.net === null ? -1e12 : a.net) || (b.incT || 0) - (a.incT || 0));
+  const used = [...new Set(INST.flatMap(u => [u.living && u.living.cur, ...fundsOf(u).map(f => f.money && f.money.cur)]).filter(c => c && c !== 'THB' && RATES0[c]))].sort();
+  return html`<div>
+    <div class="viewhead"><span class="n">${rows.filter(r => r.net !== null).length} จาก ${rows.length} แห่งคำนวณได้ครบ · ใช้ทุนที่จ่ายสูงสุดของ ${LV[lv].th} ที่ระบุจำนวนเงิน · ยังไม่หักภาษี (เปิดหน้าสถาบันเพื่อปรับละเอียด) · อัตราแลกเปลี่ยน ${rateLabel()}</span>
+      <${CurSwitch} />
+      <span class="segs" role="group" aria-label="ระดับการใช้จ่าย">${[['low', 'ประหยัด'], ['mid', 'กลาง'], ['high', 'สบาย']].map(([id, lab]) => html`<button type="button" aria-pressed=${String(mode === id)} onClick=${() => { budget.value = id; store.put('budget', id); }}>${lab}</button>`)}</span></div>
+    <div class="tblwrap"><table class="tbl"><thead><tr><th>สถาบัน</th><th>รายรับที่ใช้คำนวณ</th><th class="r">รายรับ/เดือน</th><th class="r">ค่าครองชีพ/เดือน</th><th class="r">เหลือเก็บ/เดือน</th><th class="r">เหลือเก็บ/ปี</th></tr></thead>
+      <tbody>${rows.map(({ u, f, incT, livT, net, loc }) => html`<tr onClick=${() => { focusLab.value = null; go('u-' + u.id); }}><td class="nm"><b>${u.nm}</b><div class="loc"><span class="cc">${u.cc}</span> ${u.city.split(' · ')[0]}</div></td>
+        <td class="clip"><div>${f ? html`${f.name}<div class="loc">${fmtN(f.money.amt)} ${f.money.cur} ${PER_TH[f.money.per]}</div>` : html`<span class="note">ไม่พบจำนวนเงินของ ${LV[lv].th}</span>`}</div></td>
+        <td class="r">${D(incT, loc)}</td><td class="r">${D(livT, loc)}${livT !== null && livCount(u) < CATS.length ? html`<div class="loc">มีข้อมูล ${livCount(u)}/${CATS.length} หมวด</div>` : null}</td>
+        <td class="r">${net === null ? '—' : html`<span class=${'pill ' + (net >= 0 ? 'won' : 'warn')}>${D(net, loc)}</span>`}</td><td class="r"><b>${D(net === null ? null : net * 12, loc)}</b></td></tr>`)}</tbody></table></div>
+    <details class="block" style="margin-top:14px"><summary style="cursor:pointer; font-weight:700">อัตราแลกเปลี่ยนที่ใช้ (แก้ได้)</summary>
+      <p class="lead" style="margin:8px 0 0">บาทต่อ 1 หน่วย · ${rateLabel()}${rateLive.value ? html` จาก <a href="https://github.com/fawazahmed0/exchange-api" target="_blank" rel="noopener">currency-api</a>` : R.source && safeUrl(R.source.url) ? html` จาก <a href=${R.source.url} target="_blank" rel="noopener">${R.source.title}</a>` : ''} · ค่าที่แก้จะจำไว้ในเบราว์เซอร์นี้</p>
+      <div class="rates">${used.map(c => html`<label>${c}<input class="num" id=${'rate-' + c} inputmode="decimal" value=${rates.value[c]} onInput=${e => { const v = parseFloat(e.target.value); if (v > 0) { rates.value = Object.assign({}, rates.value, { [c]: v }); const d = {}; Object.keys(rates.value).forEach(k => { if (rates.value[k] !== RATES0[k]) d[k] = rates.value[k]; }); store.put('rates', d); } }} /></label>`)}</div>
+      <div class="acts" style="margin-top:10px"><button type="button" class="btn sm" onClick=${() => { rates.value = Object.assign({}, RATES0); store.put('rates', {}); }}>คืนค่าอัตราเดิม</button></div></details>
+  </div>`;
+}
+
+/* ------------------------------------------------------------------ how competitive (content/comp/<id>.json): published numbers first, then signals, then our reading */
+function CompSheet({ u }) {
+  const C = u.comp; if (!C || !(C.items.length || C.signals.length || C.read)) return null;
+  const lv = level.value, items = C.items.slice().sort((a, b) => Number(b.level === lv) - Number(a.level === lv));
+  return html`<section id="sheet-comp" style="margin-top:22px">
+    <div class="sechead"><h2>แข่งขันยากแค่ไหน</h2><span class="n">${items.length} ตัวเลขที่มีแหล่งอ้างอิง · ตรวจเมื่อ ${dateTh(C.checked)} · ตัวเลขของ ${LV[lv].th} ขึ้นก่อน</span></div>
+    <div class="cols" style="margin-top:0"><div class="block reqb">
+      ${items.length ? html`<div class="stack" style="gap:12px">${items.map(x => html`<div style=${x.level && x.level !== lv ? 'opacity:.72' : ''}>
+        <div class="fchips">${x.level && LV[x.level] ? html`<span class=${'pill ' + (x.level === lv ? 'active' : 'none')}>${LV[x.level].th}</span>` : null}
+          <span class=${'pill ' + (x.official ? 'won' : 'warn')}>${x.official ? 'ตัวเลขทางการ' : 'ไม่ใช่ตัวเลขทางการ'}</span>${x.year ? html`<span class="fc">${x.year}</span>` : null}</div>
+        <p style="margin-top:4px"><b>${x.value}</b></p><div class="note">${x.what}${x.note ? ' — ' + x.note : ''}</div>
+        <div class="src"><a href=${x.src.url} target="_blank" rel="noopener">${x.src.title}</a></div></div>`)}</div>`
+        : html`<p class="note" style="margin:0">ไม่พบตัวเลขอัตราการรับที่เผยแพร่สำหรับ ${u.nm}</p>`}
+    </div><div class="block reqb">
+      ${C.read ? html`<div class="hot"><h3>การประเมิน (ความเห็น ไม่ใช่ข้อเท็จจริง)</h3><p>${C.read}</p></div>` : null}
+      ${C.signals.length ? html`<div><h3>สัญญาณจากหน้าทางการและหน้าแล็บ</h3><ul class="ev">${C.signals.map(x => html`<li>${x}</li>`)}</ul></div>` : null}
+      ${C.unverified.length ? html`<details><summary class="note" style="cursor:pointer">หาไม่พบ ${C.unverified.length} เรื่อง</summary><ul class="ev" style="margin-top:6px">${C.unverified.map(x => html`<li>${x}</li>`)}</ul></details>` : null}
+    </div></div>
+  </section>`;
+}
+
+/* ------------------------------------------------------------------ labs (content/labs/<id>.json, researched from each lab's own site) */
+function LabCard({ u, l, full, i }) {
+  const fit = FIT_TH[l.fit] || FIT_TH.low, lv = level.value;
+  const row = (k, v) => v ? html`<dt>${k}</dt><dd>${v}</dd>` : null;
+  return html`<article class="lab" id=${full ? 'lab-' + l.id : undefined} style=${'--i:' + Math.min(i || 0, 12)}>
+    <div><h3>${l.url ? html`<a href=${l.url} target="_blank" rel="noopener">${l.name} ↗</a>` : l.name}</h3>
+      <div class="who">${!full ? html`<b>${u.nm}</b> · ` : null}${l.pi || 'ไม่ระบุหัวหน้าแล็บ'}${l.dept ? ' · ' + l.dept : ''}</div></div>
+    <div class="fchips"><span class=${'pill ' + fit[1]}>${fit[0]}</span>${l.fields.map(f => html`<span class="fc">${FIELD_TH[f] || f}</span>`)}</div>
+    ${l.focus ? html`<p class="focus">${l.focus}</p>` : null}
+    <dl class="kv">
+      ${row('สมาชิก', l.members)}${row('ศิษย์เก่าไปไหน', l.alumni)}
+      ${full ? row('วิธีเข้าแล็บ', l.join) : null}${full ? row('นานาชาติ', l.intl) : null}
+      ${l.levels.length ? html`<dt>ระดับที่รับ</dt><dd><span class="fchips">${l.levels.map(x => html`<span class=${'pill ' + (x === lv ? 'active' : 'none')}>${LV[x].th}</span>`)}</span></dd>` : null}
+    </dl>
+    ${full && l.recent.length ? html`<div><div class="who">งานล่าสุด</div><ul class="ev">${l.recent.map(r => html`<li>${r}</li>`)}</ul></div>` : null}
+    ${full && l.unverified.length ? html`<details><summary>ยังไม่ยืนยัน ${l.unverified.length} เรื่อง</summary><ul class="ev" style="margin-top:6px">${l.unverified.map(r => html`<li>${r}</li>`)}</ul></details>` : null}
+    ${full && l.src.length ? html`<details><summary>แหล่งที่มา ${l.src.length} หน้า</summary><div class="src" style="margin-top:6px">${l.src.map(s => html`<a href=${s.url} target="_blank" rel="noopener">${s.title}</a>`)}</div></details>` : null}
+    <div class="visit">${l.url ? html`<a class="btn sm" href=${l.url} target="_blank" rel="noopener">เว็บแล็บ ↗</a>` : null}
+      ${!full ? html`<button type="button" class="btn sm" onClick=${() => { focusLab.value = l.id; go('u-' + u.id); }}>รายละเอียด + วิธีเข้า</button>` : null}</div>
+  </article>`;
+}
+function LabFilters({ pool }) {
+  const fields = Object.keys(FIELD_TH).filter(f => pool.some(x => x.l.fields.includes(f)));
+  return html`<div class="filters" role="group" aria-label="กรองความตรงสาย">${[['all', 'ทุกระดับความตรง'], ['high', 'ตรงสาย'], ['medium', 'ใกล้เคียง'], ['low', 'สายข้างเคียง']].map(([id, lab]) =>
+      html`<button type="button" class="chipb" aria-pressed=${String(fFit.value === id)} onClick=${() => { fFit.value = id; }}>${lab}</button>`)}</div>
+    <div class="filters" role="group" aria-label="กรองสาขา"><button type="button" class="chipb" aria-pressed=${String(fField.value === 'all')} onClick=${() => { fField.value = 'all'; }}>ทุกสาขา</button>
+      ${fields.map(f => html`<button type="button" class="chipb" aria-pressed=${String(fField.value === f)} onClick=${() => { fField.value = f; }}>${FIELD_TH[f]}</button>`)}</div>`;
+}
+const labPass = x => (fFit.value === 'all' || x.l.fit === fFit.value) && (fField.value === 'all' || x.l.fields.includes(fField.value));
+function LabsHome() {
+  const ft = kwNorm(fText.value), pool = ALL_LABS.filter(x => fRegion.value === 'all' || x.u.region === fRegion.value);
+  const FO = { high: 0, medium: 1, low: 2 };
+  const shown = pool.filter(labPass).filter(x => !ft || `${x.l.name} ${x.l.pi} ${x.l.focus} ${x.u.nm} ${x.u.full}`.toLowerCase().includes(ft)).sort((a, b) => FO[a.l.fit] - FO[b.l.fit]);
+  const cut = labsAll.value ? shown : shown.slice(0, 9);
+  return html`<section style="margin-top:0">
+    <div class="viewhead"><span class="n">${ALL_LABS.length ? `${shown.length} จาก ${ALL_LABS.length} แล็บ ใน ${new Set(ALL_LABS.map(x => x.u.id)).size} สถาบัน · เรียงจากตรงสาย legged / RL / control ก่อน` : 'ยังไม่มีข้อมูลแล็บ'}</span></div>
+    ${ALL_LABS.length ? html`<${LabFilters} pool=${pool} />
+      ${cut.length ? html`<div class="labgrid stagger" key=${fFit.value + fField.value + fRegion.value + labsAll.value}>${cut.map((x, i) => html`<${LabCard} key=${x.u.id + x.l.id} u=${x.u} l=${x.l} i=${i} />`)}</div>` : html`<p class="note">ไม่มีแล็บตรงตัวกรองนี้</p>`}
+      ${shown.length > 9 ? html`<div class="acts" style="margin-top:14px"><button type="button" class="btn" onClick=${() => { labsAll.value = !labsAll.value; }}>${labsAll.value ? 'ย่อรายการ' : `แสดงทั้งหมด ${shown.length} แล็บ`}</button></div>` : null}`
+      : html`<p class="note">ข้อมูลแล็บจะขึ้นที่นี่หลังรวบรวมจากเว็บของแต่ละแล็บ</p>`}
+  </section>`;
+}
+function LabsSheet({ u }) {
+  const ls = u.labset; if (!ls || !ls.labs.length) return null;
+  const pool = ls.labs.map(l => ({ u, l })), shown = pool.filter(labPass);
+  useEffect(() => { const id = focusLab.peek(); if (!id) return; focusLab.value = null; const e = document.getElementById('lab-' + id); if (!e) return;
+    setTimeout(() => { e.scrollIntoView({ behavior: 'smooth', block: 'start' }); e.classList.add('flash'); setTimeout(() => e.classList.remove('flash'), 1800); }, 120); }, []);
+  return html`<section id="sheet-labs" style="margin-top:26px">
+    <div class="sechead"><h2>แล็บที่เกี่ยวข้อง</h2><span class="n">${shown.length} จาก ${ls.labs.length} แล็บ · ตรวจจากเว็บของแล็บเมื่อ ${dateTh(ls.checked)}
+      ${ls.directory.url ? html` · <a href=${ls.directory.url} target="_blank" rel="noopener">รายชื่อแล็บทั้งหมดของสถาบัน ↗</a>` : null}</span></div>
+    <${LabFilters} pool=${pool} />
+    ${shown.length ? html`<div class="labgrid">${shown.map((x, i) => html`<${LabCard} key=${x.l.id} u=${u} l=${x.l} full=${true} i=${i} />`)}</div>` : html`<p class="note">ไม่มีแล็บตรงตัวกรองนี้ — กด "ทุกสาขา" เพื่อดูทั้งหมด</p>`}
+  </section>`;
+}
+
+/* ------------------------------------------------------------------ home */
+const STATUS_F = [['all', 'ทั้งหมด'], ['applied', 'ยื่นแล้ว / ได้ผล'], ['listed', 'ในลิสต์'], ['none', 'ยังไม่มีข้อมูลระดับนี้'], ['live', 'มีผลค้นแล้ว']];
+function Home() {
+  const lv = level.value, L = LV[lv], k = kw.value, others = INST.filter(u => u.kind !== 'home');
+  const sts = others.map(u => stOf(u, lv)), n = s => sts.filter(x => x === s).length;
+  const withData = sts.filter(s => s !== 'none').length, nFacts = others.filter(u => facts.value[`${u.id}__${lv}`]).length;
+  const nLk = others.filter(u => lookups.value[keyOf(u.id, lv, k)]).length, nRq = Object.values(requests.value).filter(r => r && r.status === 'open').length;
+  const ft = kwNorm(fText.value);
+  const pass = u => (!ft || `${u.nm} ${u.full} ${u.city} ${u.cc} ${u.labs || ''}`.toLowerCase().includes(ft)) && (fRegion.value === 'all' || u.region === fRegion.value) && (() => { const s = stOf(u, lv), f = fStatus.value;
+    return f === 'all' || (f === 'applied' && (s === 'won' || s === 'active' || s === 'submitted')) || (f === 'listed' && s === 'listed') || (f === 'none' && s === 'none') ||
+      (f === 'live' && (facts.value[`${u.id}__${lv}`] || lookups.value[keyOf(u.id, lv, k)])); })();
+  const shown = others.filter(pass).sort((a, b) => (ST_ORDER[stOf(a, lv)] ?? 9) - (ST_ORDER[stOf(b, lv)] ?? 9));
+  const groups = REGIONS.slice(1).map(([id, lab]) => [lab, shown.filter(u => u.region === id)]).filter(g => g[1].length);
+  const routes = arr(A.routes).slice().sort((a, b) => Number(arr(b.levels).includes(lv)) - Number(arr(a.levels).includes(lv)));
+  /* deadline radar: every dated track on any level, soonest first */
+  const dues = []; others.forEach(u => Object.entries(u.tracks || {}).forEach(([l, t]) => { if (t.deadline && daysTo(t.deadline) >= 0) dues.push({ u, l, t, d: daysTo(t.deadline) }); }));
+  dues.sort((a, b) => a.d - b.d || (a.l === lv ? -1 : b.l === lv ? 1 : 0));
+  for (let i = dues.length - 1; i > 0; i--) if (dues.slice(0, i).some(x => x.u === dues[i].u && x.t.deadline === dues[i].t.deadline)) dues.splice(i, 1);   /* one row per institute and date */
+  const radar = dues.map(x => ({ d: x.d, date: x.t.deadline, a: x.u.nm, b: LV[x.l].th, sub: x.t.pill, on: x.l === lv, go: () => { setLevel(x.l); go('u-' + x.u.id); } }))
+    .concat(others.flatMap(u => { const r = reqOf(u, lv); return r ? r.deadlines.filter(x => x.date && daysTo(x.date) >= 0).map(x => ({ d: daysTo(x.date), date: x.date, a: u.nm, b: L.th, sub: x.label, on: true, go: () => go('u-' + u.id) })) : []; }))
+    .concat(FUNDS.filter(f => f.deadline && daysTo(f.deadline) >= 0).map(f => ({ d: daysTo(f.deadline), date: f.deadline, a: f.name, b: 'ทุน', sub: f.org, on: !f.levels.length || f.levels.includes(lv),
+      go: () => { if (f.inst.length === 1) go('u-' + f.inst[0]); else { setView('funds'); fundMore.value = true; setTimeout(() => { const e = document.getElementById('fund-' + f.id); if (e) { e.scrollIntoView({ behavior: 'smooth', block: 'center' }); e.classList.add('flash'); setTimeout(() => e.classList.remove('flash'), 1800); } }, 150); } } })))
+    .sort((a, b) => Number(b.on) - Number(a.on) - Number(a.on) || a.d - b.d).slice(0, 5).sort((a, b) => a.d - b.d);
+  return html`<div class="page">
+    <header class="wrap" style="padding-block:26px 16px"><div class="hero hero-grid">
+      <div><p class="eyebrow">Robotics Pathfinder · ${L.en}</p>
+      <h1>เส้นทางสายหุ่นยนต์ — ${L.th}</h1>
+      <p class="sub">จากฐาน <b>KMUTT กรุงเทพฯ</b> · ${others.length} สถาบันใน ${new Set(others.map(u => u.cc)).size} ประเทศ/เขต · มีข้อมูลที่ตรวจแล้วสำหรับ <b>${L.th} ${withData} แห่ง</b>
+      ${k.trim() ? html` · คีย์เวิร์ดตอนนี้ <b>${k.trim()}</b>` : null}. แล็บ ทุน เกณฑ์รับสมัคร และเดดไลน์ของทุกที่อยู่ในที่เดียว — เลือกระดับที่แถบบน แล้วกดหมุดบนแผนที่หรือการ์ดสถาบัน</p></div>
+      <div class="stack" style="gap:12px"><${MyPath} />
+      <div class="radar"><h2>ใกล้ปิดรับ — ${L.th} ก่อน</h2>
+        ${radar.length ? radar.map(x => { const c = cycles(x.date); return html`<button type="button" onClick=${x.go}>
+          <span class=${'dd' + (x.d > 45 ? ' far' : '')}>${x.d} วัน</span><span class="rt"><b>${x.a}</b> · ${x.b}<span>${dateTh(x.date)} · ${x.sub}${c ? ` · รอบก่อนจบ ≈ ${dateTh(c.before)}` : ''}</span></span></button>`; })
+          : html`<p class="note" style="margin:0">ยังไม่มีกำหนดปิดรับที่บันทึกไว้ — เมื่อตรวจเว็บทางการแล้วพบวันปิดรับ จะขึ้นที่นี่พร้อมนับถอยหลัง</p>`}
+      </div></div>
+    </div></header>
+    <div class="wrap">
+      <${MapPanel} />
+    </div>
+    <main class="wrap" id="browse" style="scroll-margin-top:150px">
+      <div class="vtabs" role="group" aria-label="เลือกมุมมอง">
+        ${[['inst', others.length, 'สถาบัน', html`ติด/เลือกแล้ว <i>${n('won')}</i> · ในลิสต์ <i>${n('listed')}</i>`],
+           ['labs', ALL_LABS.length, 'แล็บ', html`ตรงสาย legged / RL / control <i>${ALL_LABS.filter(x => x.l.fit === 'high').length}</i>`],
+           ['funds', FUNDS.filter(fundOpen).length, 'ทุน', html`ของ ${L.th} <i>${FUNDS.filter(f => fundOpen(f) && f.levels.includes(lv)).length}</i> · ข้ามสถาบัน <i>${FUNDS.filter(f => f.wide).length}</i>`],
+           ['dates', allDates(lv, false).length, 'เดดไลน์', html`ภายใน 45 วัน <i>${allDates(lv, false).filter(x => daysTo(x.date) <= 45).length}</i>`],
+           ['money', others.filter(u => incomesOf(u, lv).length && u.living).length, 'เงินเหลือเก็บ', html`รายรับเป็นบาท ลบค่าครองชีพ`]].map(([id, num, lab, sub]) =>
+          html`<button type="button" class="vtab" aria-pressed=${String(hview.value === id)} onClick=${() => setView(id)}><b>${num}</b><span><i>${lab}</i><em> · ${sub}</em></span></button>`)}
+      </div>
+      <section style="margin-top:22px">
+        <div class="tools"><input class="find" id="find-input" type="search" placeholder="ค้นชื่อสถาบัน แล็บ ทุน หรือเมือง" value=${fText.value} onInput=${e => { fText.value = e.target.value; }} aria-label="ค้นหา" /></div>
+        <div class="filters" role="group" aria-label="กรองภูมิภาค"><button type="button" class="chipb" aria-pressed=${String(fRegion.value === 'all')} onClick=${() => { fRegion.value = 'all'; }}>ทุกภูมิภาค</button>
+          ${REGIONS.slice(1).filter(([id]) => others.some(u => u.region === id)).map(([id, lab]) => html`<button type="button" class="chipb" aria-pressed=${String(fRegion.value === id)} onClick=${() => { fRegion.value = id; }}>${lab}</button>`)}</div>
+        <div key=${hview.value} class="page">
+        ${hview.value === 'inst' ? html`
+          <div class="viewhead"><div class="filters" style="margin:0" role="group" aria-label="กรองสถานะ">${STATUS_F.map(([id, lab]) => html`<button type="button" class="chipb" aria-pressed=${String(fStatus.value === id)} onClick=${() => { fStatus.value = id; }}>${lab}</button>`)}</div>
+            <span class="fchips"><span class="n">${shown.length} จาก ${others.length} แห่ง</span><span class="segs" role="group" aria-label="รูปแบบการแสดงผล">${[['cards', 'การ์ด'], ['table', 'ตารางเทียบ']].map(([id, lab]) =>
+              html`<button type="button" aria-pressed=${String(instLayout.value === id)} onClick=${() => { instLayout.value = id; store.put('ilayout', id); }}>${lab}</button>`)}</span></span></div>
+          ${!shown.length ? html`<p class="note">ไม่มีสถาบันตรงตัวกรองนี้ — ลองเปลี่ยนตัวกรองหรือระดับ</p>`
+            : instLayout.value === 'table' ? html`<${InstTable} us=${shown} />`
+            : groups.map(([lab, us]) => html`<div class="grouphead">${lab} <span class="gnote">${us.length} แห่ง</span></div><div class="grid stagger" key=${lab + lv + fStatus.value + fRegion.value}>${us.map((u, i) => html`<${InstCard} key=${u.id} u=${u} i=${i} />`)}</div>`)}`
+        : hview.value === 'labs' ? html`<${LabsHome} />`
+        : hview.value === 'funds' ? html`<${FundsView} />`
+        : hview.value === 'money' ? html`<${MoneyView} />`
+        : html`<${DatesView} />`}
+        </div>
+      </section>
+      <div style="margin-top:34px; border-top:1px solid var(--line); padding-top:16px"><div class="acts">
+        <button type="button" class="btn" aria-expanded=${String(fetchOpen.value)} onClick=${() => { fetchOpen.value = !fetchOpen.value; }}>⟳ Fetch ทั้งหมด · อัปเดตข้อมูลทุกสถาบัน</button>
+        ${Object.values(refresh.value).filter(v => v && v.status === 'open').length ? html`<span class="pill warn">${Object.values(refresh.value).filter(v => v && v.status === 'open').length} คำขออยู่ในคิว</span>` : null}
+        <span class="hint">ข้อมูลชุดนี้สร้างเมื่อ ${dateTh(A.built)} · หรือกด Fetch ในหน้าของแต่ละสถาบันเพื่ออัปเดตเฉพาะแห่ง</span></div>
+        ${fetchOpen.value ? html`<div style="margin-top:10px"><${FetchPanel} inst="all" title="อัปเดตข้อมูลทุกสถาบัน" /></div>` : null}</div>
+    </main>
+    <footer class="wrap"><p>ข้อมูลตั้งต้น (ป.โท) รวบรวมจากหลักฐานในโฟลเดอร์ Master และโน้ตเขียนมือ · อันดับ = QS World University Rankings 2026 (KAIST ใช้ QS25) · เกณฑ์ IELTS ฝั่งเกาหลีตรวจจากไกด์รับสมัครทางการรอบ 2026–2027
+      · ผล "Claude ตอบ" มาจากความรู้ของโมเดล ไม่ใช่การอ่านเว็บสด ให้ยืนยันกับลิงก์ทางการทุกครั้ง · ข้อมูลแล็บรวบรวมจากเว็บของแต่ละแล็บ · รายการทุนคัดจากทุนนะจ๊ะ (thunnaja.com) ให้ยืนยันกับหน้าทางการของทุนก่อนสมัคร · ภาพแผนที่จาก Natural Earth · โลโก้เป็นเครื่องหมายการค้าของแต่ละสถาบัน ใช้เพื่ออ้างอิงส่วนตัวเท่านั้น · ข้อมูลชุดนี้สร้างเมื่อ ${dateTh(A.built)}</p></footer>
+  </div>`;
+}
+
+/* ------------------------------------------------------------------ institute sheet */
+function Verified({ u }) {
+  const lv = level.value, t = trackOf(u, lv), f = facts.value[`${u.id}__${lv}`], L = LV[lv];
+  return html`<div class="block"><h2>ข้อมูลที่ตรวจแล้ว — ${L.th}</h2>
+    <p class="lead">จากหลักฐานในโฟลเดอร์ของคุณและจากการตรวจเว็บทางการ พร้อมแหล่งที่มา</p>
+    ${!t && !f ? html`<p class="note">ยังไม่มีข้อมูล ${L.th} ที่ตรวจแล้วของ ${u.nm}. ใช้ลิงก์ค้นสดด้านขวา ถาม Claude หรือส่งคำขอให้ตรวจจากเว็บจริง</p>` : null}
+    ${t ? html`<div class="acts" style="margin-bottom:10px"><span class=${'pill ' + t.st}>${t.pill}</span>${dl(t) ? html`<span class=${'pill ' + dl(t)[0]}>${dl(t)[1]}</span>` : null}</div>
+      ${t.deadline ? html`<${Cycle} d=${t.deadline} />` : null}
+      <dl class="kv">${t.ielts ? html`<dt>IELTS</dt><dd>${t.ielts}</dd>` : null}${t.fund ? html`<dt>ทุน</dt><dd>${t.fund}</dd>` : null}</dl>
+      ${arr(t.ev).length ? html`<ul class="ev" style="margin-top:10px">${arr(t.ev).map(e => html`<li>${e}</li>`)}</ul>` : null}
+      ${arr(t.src).length ? html`<div class="src" style="margin-top:10px">${arr(t.src).map(s => safeUrl(s.url) ? html`<a href=${safeUrl(s.url)} target="_blank" rel="noopener">${str(s.title) || s.url}</a>` : null)}</div>` : null}` : null}
+    ${f ? html`<div class="ans"><div class="banner ok">ตรวจจากเว็บจริงเมื่อ ${dateTh(str(f.checked))}${f.kw ? ` · คีย์เวิร์ด "${str(f.kw)}"` : ''}</div>
+      ${f.summary ? html`<p>${str(f.summary)}</p>` : null}
+      ${arr(f.items).length ? html`<dl class="kv">${arr(f.items).map(i => html`<dt>${str(i.label)}</dt><dd>${str(i.value)}</dd>`)}</dl>` : null}
+      ${arr(f.src).length ? html`<div><h3>แหล่งที่มา</h3><div class="src">${arr(f.src).map(s => safeUrl(s.url) ? html`<a href=${safeUrl(s.url)} target="_blank" rel="noopener">${str(s.title) || str(s.url)}</a>` : null)}</div></div>` : null}</div>` : null}
+  </div>`;
+}
+function Answer({ doc }) {
+  const d = doc.data || {}, FIT = { high: ['ตรงมาก', 'won'], medium: ['ตรงพอสมควร', 'active'], low: ['ตรงน้อย', 'listed'], unknown: ['ยังบอกไม่ได้', 'none'] }[str(d.fit)] || null;
+  return html`<div class="ans">
+    <div class="banner">คำตอบจากความรู้ของ Claude (${ago(doc.at || 0)}) — ไม่ได้อ่านเว็บสด ตัวเลข กำหนดส่ง และชื่อบุคคลอาจเก่า ให้ยืนยันกับลิงก์ทางการ</div>
+    ${FIT ? html`<span class=${'pill ' + FIT[1]}>ความตรงกับคีย์เวิร์ด: ${FIT[0]}</span>` : null}
+    ${d.summary ? html`<p>${str(d.summary)}</p>` : null}
+    ${arr(d.items).length ? html`<dl class="kv">${arr(d.items).slice(0, 8).map(i => html`<dt>${str(i && i.label)}</dt><dd>${str(i && i.value)}</dd>`)}</dl>` : null}
+    ${arr(d.labs).length ? html`<div><h3>แล็บ / ทีมที่เกี่ยวข้อง</h3><ul class="ev">${arr(d.labs).slice(0, 6).map(l => html`<li><b>${str(l && l.name)}</b>${l && l.lead ? ` (${str(l.lead)})` : ''}${l && l.focus ? ' — ' + str(l.focus) : ''}</li>`)}</ul></div>` : null}
+    ${arr(d.next).length ? html`<div><h3>ขั้นต่อไป</h3><ul class="ev">${arr(d.next).slice(0, 5).map(x => html`<li>${str(x)}</li>`)}</ul></div>` : null}
+    ${arr(d.unsure).length ? html`<div><h3>สิ่งที่ Claude ไม่แน่ใจ</h3><ul class="ev">${arr(d.unsure).slice(0, 6).map(x => html`<li>${str(x)}</li>`)}</ul></div>` : null}
+  </div>`;
+}
+function Live({ u }) {
+  const lv = level.value, k = kw.value, L = LV[lv], key = keyOf(u.id, lv, k), doc = lookups.value[key], rq = requests.value[key], isBusy = !!busy.value[key];
+  const e1 = errs.value[key], e2 = errs.value['rq:' + key], can = !!SAMPLE.value;
+  return html`<div class="stack">
+    <div class="block"><h2>ค้นสด</h2>
+      <p class="lead">ลิงก์เหล่านี้เปิดแหล่งข้อมูลจริงในแท็บใหม่ จึงเป็นข้อมูลล่าสุดเสมอ</p>
+      <p class="q">กำลังค้น <b>${u.nm}</b> · <b>${L.th}</b> · คีย์เวิร์ด <b>${k.trim() || '(ไม่ระบุ)'}</b></p>
+      <div class="links">${linksFor(u, lv, k).map(l => html`<a class="lk" href=${l.url} target="_blank" rel="noopener"><b>${l.t}</b><span>${l.d}</span></a>`)}</div>
+    </div>
+    <div class="block"><h2>ถาม Claude</h2>
+      <p class="lead">สรุปภาพรวมของ ${u.nm} สำหรับ ${L.th}${k.trim() ? ` × ${k.trim()}` : ''} เป็นภาษาไทย คำตอบเก็บไว้ให้เปิดดูซ้ำได้</p>
+      <div class="acts">
+        ${can ? html`<button class="btn primary" type="button" disabled=${isBusy} onClick=${() => askClaude(u, lv, k)}>${isBusy ? html`<span class="spin"></span>Claude กำลังคิด…` : doc ? 'ถามใหม่' : 'ถาม Claude'}</button>` : null}
+        ${isBusy ? html`<button class="btn" type="button" onClick=${() => { if (ctl[key]) ctl[key].abort(); }}>หยุด</button><span class="hint">ปกติใช้ 5–60 วินาที</span>` : null}
+        ${!can ? html`<span class="hint">ปุ่มถาม Claude ใช้ได้เมื่อเปิดหน้านี้ใน claude.ai</span>` : null}
+      </div>
+      ${e1 ? html`<p class="note" role="status" style="margin:10px 0 0">${e1}</p>` : null}
+      ${doc ? html`<${Answer} doc=${doc} />` : null}
+    </div>
+    <div class="block"><h2>ขอให้ตรวจจากเว็บจริง</h2>
+      <p class="lead">ส่งคำขอเข้าคิว แล้ว Claude Code จะอ่านเว็บทางการ สรุปพร้อมลิงก์แหล่งที่มา และเขียนผลกลับมาที่ช่อง "ข้อมูลที่ตรวจแล้ว" ในหน้านี้</p>
+      <div class="acts">
+        ${rq && rq.status === 'open' ? html`<span class="pill warn">อยู่ในคิวตั้งแต่ ${ago(rq.at || 0)}</span>` : html`<button class="btn" type="button" disabled=${cloudState.value !== 'on'} onClick=${() => requestCheck(u, lv, k)}>ส่งคำขอตรวจ</button>`}
+        ${rq && rq.status === 'done' ? html`<span class="pill won">ตรวจแล้ว</span>` : null}
+        ${cloudState.value !== 'on' ? html`<span class="hint">${cloudState.value === 'readonly' ? 'บัญชีนี้ดูได้อย่างเดียว' : 'ใช้ได้เมื่อเปิดใน claude.ai ขณะล็อกอิน'}</span>` : null}
+      </div>
+      ${e2 ? html`<p class="note" role="status" style="margin:10px 0 0">${e2}</p>` : null}
+    </div>
+  </div>`;
+}
+function Sheet() {
+  const u = BY[route.value.id]; if (!u) return null;
+  const lv = level.value, others = LEVELS.filter(l => l.id !== lv && trackOf(u, l.id));
+  return html`<div class="page wrap">
+    <nav class="crumbs" aria-label="เส้นทาง"><button type="button" onClick=${() => go(MAP && MAP.views[u.region] ? u.region : '')}>← ${REGION_TH[u.region] || 'แผนที่'}</button><span aria-hidden="true">›</span><b>${u.nm}</b></nav>
+    <div class="sheet-head"><${Logo} u=${u} big=${true} />
+      <div class="txt"><h1>${u.full}</h1><div class="loc"><span class="cc">${u.cc}</span> ${u.city}${u.rank ? ` · QS26 ${u.rank}` : ''} · <a href=${'https://' + u.site} target="_blank" rel="noopener">${root(u.site)}</a></div></div>
+    </div>
+    <${FetchSheet} u=${u} />
+    <${ReqSheet} u=${u} />
+    <${FundsSheet} u=${u} />
+    <${MoneySheet} key=${u.id + level.value} u=${u} />
+    <${CompSheet} u=${u} />
+    <${LabsSheet} u=${u} />
+    <div class="cols" style="margin-top:26px">
+      <div class="stack">
+        <${Verified} u=${u} />
+        ${u.labset && (u.labset.funding.length || u.labset.notes) ? html`<div class="block"><h2>ทุนและเส้นทางเข้า</h2><p class="lead">ทุนที่ใช้ได้กับนักศึกษาต่างชาติที่สถาบันนี้ ตามหน้าทางการ</p>
+          ${u.labset.funding.length ? html`<ul class="ev">${u.labset.funding.map(x => html`<li>${x}</li>`)}</ul>` : null}
+          ${u.labset.notes ? html`<p class="note" style="margin:10px 0 0">${u.labset.notes}</p>` : null}
+          ${u.labset.funding_src.length ? html`<div class="src" style="margin-top:10px">${u.labset.funding_src.map(s => html`<a href=${s.url} target="_blank" rel="noopener">${s.title}</a>`)}</div>` : null}</div>` : null}
+        ${u.labs && !labsOf(u).length ? html`<div class="block"><h2>แล็บเด่นที่จดไว้</h2><p class="lead">ใช้ได้กับทุกระดับ — แล็บเดียวกันรับทั้งนักศึกษา ฝึกงาน และ postdoc</p><p class="note" style="color:var(--ink)">${u.labs}</p></div>` : null}
+        ${others.length ? html`<div class="block"><h2>ระดับอื่นที่มีข้อมูล</h2><div class="acts">${others.map(l => html`<button type="button" class="btn sm" onClick=${() => setLevel(l.id)}>${l.th} — ${trackOf(u, l.id).pill}</button>`)}</div></div>` : null}
+      </div>
+      <div class="stack"><div class="block"><h2>ค้นเพิ่ม</h2><p class="lead" style="margin:0">รายละเอียดแล็บ ทุน และวิธีเข้าอยู่ในหน้านี้แล้ว — เครื่องมือด้านล่างไว้ใช้เมื่ออยากค้นคีย์เวิร์ดอื่นหรือเช็กประกาศล่าสุด</p></div><${Live} u=${u} /></div>
+    </div>
+    ${(() => { const sib = INST.filter(x => x.kind !== 'home' && x.region === u.region), i = sib.indexOf(u), pv = sib[(i - 1 + sib.length) % sib.length], nx = sib[(i + 1) % sib.length];
+      return sib.length > 1 ? html`<div class="navrow"><button type="button" class="btn" onClick=${() => go('u-' + pv.id)}>← ${pv.nm}</button><button type="button" class="btn" onClick=${() => go('u-' + nx.id)}>${nx.nm} →</button></div>` : null; })()}
+    <footer><p>ผล "ถาม Claude" เป็นความรู้ของโมเดล ไม่ใช่การอ่านเว็บสด · ส่วน "ข้อมูลที่ตรวจแล้ว" มาจากหลักฐานของคุณและการตรวจเว็บทางการพร้อมลิงก์</p></footer>
+  </div>`;
+}
+function TabBar() {
+  const home = route.value.view !== 'inst';
+  const to = v => { setView(v); const jump = () => { const e = document.getElementById('browse'); if (e) e.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; if (home) jump(); else { go(''); setTimeout(jump, 90); } };
+  return html`<nav class="tabbar" aria-label="เมนูหลัก"><button type="button" onClick=${() => { if (home) window.scrollTo({ top: 0, behavior: 'smooth' }); else go(''); }}>แผนที่</button>
+    ${[['inst', 'สถาบัน'], ['funds', 'ทุน'], ['dates', 'เดดไลน์'], ['money', 'เงิน']].map(([id, lab]) => html`<button type="button" style=${home && hview.value === id ? 'color:var(--ink)' : ''} onClick=${() => to(id)}>${lab}</button>`)}</nav>`;
+}
+addEventListener('keydown', e => { if (e.key === 'Escape' && route.peek().view === 'inst' && !/INPUT|TEXTAREA/.test((e.target || {}).tagName || '')) { const u = BY[route.peek().id]; go(MAP && MAP.views[u.region] ? u.region : ''); } });
+function App() { return html`<${Bar} />${route.value.view === 'inst' ? html`<${Sheet} key=${route.value.id} />` : html`<${Home} />`}<${TabBar} />`; }
+
+parseHash();
+render(html`<${App} />`, document.getElementById('app'));
+startTr();
+};
+/* v14 language: English content lives in data_en.js (window.ATLAS_EN, same shape + ui dictionary) and is fetched only when English is chosen */
+if (window.__LANG === 'en' && !window.ATLAS_EN) { const sc = document.createElement('script'); sc.src = 'data_en.js'; sc.onload = __boot; sc.onerror = __boot; document.head.appendChild(sc); } else __boot();
+</script>

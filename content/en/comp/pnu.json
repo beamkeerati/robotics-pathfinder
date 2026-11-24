@@ -1,0 +1,49 @@
+{
+  "inst": "pnu",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ms",
+      "what": "GKS-G scholarship quota (master's/PhD, all fields), 2025, whole programme across all countries",
+      "value": "1,820 scholarships in total: Embassy Track 720 + University Track 1,100 (within the University Track: General 150 · R-GKS 465 · and other categories)",
+      "year": "2025",
+      "official": true,
+      "note": "This is a quota, not the number of applicants, so an acceptance rate cannot be calculated. The table in the guide was extracted from a PDF with mixed-up columns; check against the original file",
+      "src": {
+        "title": "2025 GKS-G Application Guidelines (English) - NIIED, program quota tables",
+        "url": "https://oia.ugm.ac.id/wp-content/uploads/sites/326/2025/03/2025-GKS-G-Application-Guidelines-English.pdf"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "GKS-G quota for Thailand, 2025 (applies to master's and PhD), by track",
+      "value": "Embassy Track: Thailand 15 scholarships · University Track: Thailand General 6 + R-GKS 11 = 17 scholarships",
+      "year": "2025",
+      "official": true,
+      "note": "This is the yearly quota for all of Thailand, not for this university specifically ",
+      "src": {
+        "title": "2025 GKS-G Application Guidelines (English) - NIIED, program quota tables",
+        "url": "https://oia.ugm.ac.id/wp-content/uploads/sites/326/2025/03/2025-GKS-G-Application-Guidelines-English.pdf"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "Application/enrolment ratio of the whole General Graduate School of Pusan National University (master's and PhD combined, all fields, all nationalities, counting only within the admission quota), 2025, from the 대학알리미 system",
+      "value": "Ratio 1.18 to 1 (applicants 2,740 · enrolled 1,916 · quota 2,321); 2024: 1.22, 2023: 1.48",
+      "year": "2025",
+      "official": false,
+      "note": "Published by the site 김박사넷 (phdkim.net), which compiles public 대학알리미 data and warns that it may contain errors. Not a figure for international students only or for robotics. The quota is not filled",
+      "src": {
+        "title": "General Graduate School, Pusan National University - 국내대학원 정보 - 김박사넷",
+        "url": "https://phdkim.net/gradinfo/school/6"
+      }
+    }
+  ],
+  "signals": [],
+  "read": "The author's assessment is that PNU is the easiest to get into in this group by school-level statistics (the quota is not filled), but you must look at the lab and lab-level funding.",
+  "unverified": [
+    "Actual numbers of GKS-G applicants and awardees per year/university/field (not found on the NIIED pages searched)",
+    "Applicant/acceptance statistics for master's-PhD for international students only or for robotics/mechanical fields",
+    "Number of students each lab's professor takes per year (not found on the lab pages searched)"
+  ]
+}

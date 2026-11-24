@@ -1,0 +1,225 @@
+{
+  "inst": "tuda",
+  "directory": {
+    "title": "TU Darmstadt Dept. of Computer Science — Intelligent Autonomous Systems (members, alumni) and university news",
+    "url": "https://www.ias.informatik.tu-darmstadt.de/Team/Members"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "ias",
+      "name": "Intelligent Autonomous Systems Group (IAS)",
+      "pi": "Jan Peters",
+      "dept": "Department of Computer Science, TU Darmstadt",
+      "url": "https://www.ias.informatik.tu-darmstadt.de/",
+      "fields": [
+        "rl",
+        "control",
+        "legged",
+        "humanoid",
+        "manipulation"
+      ],
+      "fit": "high",
+      "focus": "Bringing advanced motor skills to robots through machine learning + control: RL, imitation learning, motor primitives, policy search, model learning. Platforms: humanoid TALOS ('HAINER'), quadruped Unitree A1, Unitree Go2, MAB Silver Badger, air hockey/juggling robots; runs a Humanoid Robotics seminar (RL for humanoid locomotion)",
+      "members": "professors 3 (including 2 visiting) · 2 other group leaders · postdoc 3 · staff 3 · PhD and students 27 · 38 in total (counted from the Members page; excluding the 5-person Telekinesis group)",
+      "members_n": 38,
+      "intl": "The website and work are in English; members and alumni come from many nationalities judging from names",
+      "alumni": "The Alumni page counts 59 people: universities 29 · companies 25 · research institutes (DFKI, INRIA, DLR) 4 · not stated 1; companies named: Bosch Center for AI 5 · Amazon/Amazon Robotics 3 · Google 3 + Google DeepMind 1 · Sony AI 2 · Meta AI 2 · Honda Research Institute 2 · Volkswagen AI 2 · Boston Dynamics 1; example professors: Marc Deisenroth (UCL), Jens Kober (TU Delft), Gerhard Neumann (KIT), Georgia Chalvatzaki (TU Darmstadt)",
+      "join": "The home page says the group opens PhD/postdoc positions from time to time and regularly takes bachelor's/master's theses (the OpenPositions page could not be opened when checked); example PhD posting (MSCA, closing 1 Oct 2025): apply through IAS's online portal, email not accepted, send CV, transcript, research statement, work/master's thesis, 3 referees; for thesis questions contact Jan Peters",
+      "levels": [
+        "intern",
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Laboratory for Humanoid Robotics opened Feb 2025 with TALOS",
+        "Humanoid Robotics Seminar — Reinforcement Learning for Humanoid Locomotion (2023 seminar topic, from search results)"
+      ],
+      "src": [
+        {
+          "title": "IAS home",
+          "url": "https://www.ias.informatik.tu-darmstadt.de/"
+        },
+        {
+          "title": "IAS members",
+          "url": "https://www.ias.informatik.tu-darmstadt.de/Team/Members"
+        },
+        {
+          "title": "IAS alumni",
+          "url": "https://www.ias.informatik.tu-darmstadt.de/Team/Alumni"
+        },
+        {
+          "title": "PhD posting example (Explora/MSCA)",
+          "url": "https://www.ias.informatik.tu-darmstadt.de/Jobs/ExploraProject"
+        }
+      ],
+      "unverified": [
+        "positions currently open (the OpenPositions and Positions pages return 404)",
+        "connection with hessian.AI (the hessian.ai page could not be opened)",
+        "individual recent publications"
+      ]
+    },
+    {
+      "id": "humanoid-lab",
+      "name": "Laboratory for Humanoid Robotics (TALOS 'Hainer')",
+      "pi": "Oleg Arenz",
+      "dept": "IAS, Department of Computer Science (together with the groups of von Stryk, Chalvatzaki, Kersting, Findeisen, Seyfarth, Rothkopf)",
+      "url": "https://www.tu-darmstadt.de/universitaet/aktuelles_meldungen/news_archive/news_details_en_496896.en.jsp",
+      "fields": [
+        "humanoid",
+        "control",
+        "rl"
+      ],
+      "fit": "medium",
+      "focus": "Inter-departmental lab opened Feb 2025 with the humanoid TALOS (PAL Robotics; 1.75 m, 95 kg, torque control, walks on uneven ground and climbs stairs) studying the link between hardware motor control and AI/high-level reasoning; purchase price about EUR 1.8 million, shared between TU Darmstadt and the DFG; upgrades for agility/dynamics are being prepared",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Under IAS — use IAS's application channels; no separate positions page",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "TALOS humanoid arrival, Feb 2025"
+      ],
+      "src": [
+        {
+          "title": "TU Darmstadt news — TALOS humanoid lab",
+          "url": "https://www.tu-darmstadt.de/universitaet/aktuelles_meldungen/news_archive/news_details_en_496896.en.jsp"
+        }
+      ],
+      "unverified": [
+        "number of members",
+        "the lab's own website",
+        "alumni"
+      ]
+    },
+    {
+      "id": "sim",
+      "name": "Simulation, Systems Optimization and Robotics Group (SIM)",
+      "pi": "Oskar von Stryk",
+      "dept": "Department of Computer Science, TU Darmstadt",
+      "url": "https://www.informatik.tu-darmstadt.de/sim/forschung_sim/robotergalerie_sim/index.en.jsp",
+      "fields": [
+        "humanoid",
+        "legged",
+        "control",
+        "planning"
+      ],
+      "fit": "medium",
+      "focus": "The robot gallery page shows the history of the group's legged/humanoid robots (Johnny 05, BioBiped, Lara, Daisy, humanoid soccer robots, four-legged), but currently lists only Tiago++ as a robot still in use; von Stryk's name appears in the TALOS news as a partner group",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "SIM robot gallery",
+          "url": "https://www.informatik.tu-darmstadt.de/sim/forschung_sim/robotergalerie_sim/index.en.jsp"
+        }
+      ],
+      "unverified": [
+        "the group head on this page (the name comes from the TALOS news)",
+        "whether legged/humanoid work is still active",
+        "members, alumni, how to apply"
+      ]
+    },
+    {
+      "id": "pearl",
+      "name": "PEARL Lab / iROSA — Robot Learning of Mobile Manipulation for Assistive Robotics",
+      "pi": "Georgia Chalvatzaki",
+      "dept": "Department of Computer Science (FG-PEARL)",
+      "url": "https://www.ias.informatik.tu-darmstadt.de/Team/GeorgiaChalvatzaki",
+      "fields": [
+        "manipulation",
+        "rl",
+        "hri",
+        "planning",
+        "perception"
+      ],
+      "fit": "low",
+      "focus": "Robot learning for mobile manipulation for assistive robots: perception, deep RL, human-robot interaction; a full professor, with a group website irosalab.com (not yet opened)",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The profile page links to the group's Jobs/Open positions/Apply, but the content has not been read",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "Georgia Chalvatzaki profile (IAS site)",
+          "url": "https://www.ias.informatik.tu-darmstadt.de/Team/GeorgiaChalvatzaki"
+        }
+      ],
+      "unverified": [
+        "members/alumni",
+        "open positions"
+      ]
+    },
+    {
+      "id": "lauflabor",
+      "name": "Locomotion Laboratory (Lauflabor)",
+      "pi": "André Seyfarth",
+      "dept": "Institute of Sport Science, TU Darmstadt",
+      "url": "https://www.sport.tu-darmstadt.de/institut_ifs/fachgebiete_ifs/lauflabor/index.en.jsp",
+      "fields": [
+        "legged",
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "The web page could only be read as a menu (Members, Projects, Publications, Facilities, Partners) — no description of the research; from search results, the lab studies the biomechanics of legged locomotion with conceptual models (e.g. SLIP), experiments, and robots/exoskeletons together with the SIM group",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Not found on the web",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "Lauflabor home",
+          "url": "https://www.sport.tu-darmstadt.de/institut_ifs/fachgebiete_ifs/lauflabor/index.en.jsp"
+        }
+      ],
+      "unverified": [
+        "the lab head (the name Seyfarth comes from search results and the TALOS news, not this page)",
+        "current research",
+        "members",
+        "how to apply"
+      ]
+    }
+  ],
+  "funding": [
+    "PhD positions in IAS are employment jobs: the example posting (MSCA Doctoral Network, closing 1 Oct 2025) states a 'German E13 salary', 36-month contract, full-time or longer — no percentage stated; MSCA condition: must not have lived in Germany for more than 6 months in the last 3 years",
+    "Semester fee (not tuition) WS 2026/27 = EUR 402.68 (352.68 + administration fee 50) for enrolled students"
+  ],
+  "funding_src": [
+    {
+      "title": "PhD posting example (IAS)",
+      "url": "https://www.ias.informatik.tu-darmstadt.de/Jobs/ExploraProject"
+    },
+    {
+      "title": "Semester fee TU Darmstadt",
+      "url": "https://www.tu-darmstadt.de/studieren/studieren_von_a_bis_z/artikel_details_de_en_286144.en.jsp"
+    }
+  ],
+  "notes": "The best-fitting base for RL + legged/humanoid work in Germany is IAS (Jan Peters) — it has three quadrupeds and the humanoid TALOS; applying for a PhD, per the example posting, is only through the group's portal. The master's in Autonomous Systems and Robotics is taught in German (some courses in English)"
+}

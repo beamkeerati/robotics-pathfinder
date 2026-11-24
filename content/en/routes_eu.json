@@ -1,0 +1,400 @@
+{
+ "checked": "2026-11-24",
+ "routes": [
+  {
+   "nm": "ETH RobotX PhD & Postdoc Fellowships",
+   "cc": "CH",
+   "levels": [
+    "phd",
+    "postdoc"
+   ],
+   "pill": "Closes 27 Nov 2026",
+   "deadline": "2026-11-27",
+   "note": "ETH Zurich's RobotX Research Center is offering PhD positions (100% full-time employment paid at ETH's PhD salary scale with social benefits; no figure given) and postdoc positions (1-year contract, normally renewable). One application through the portal; you can choose up to 3 RobotX professors. A master's must be completed by Aug 2027, and research using real hardware counts as an advantage. The official page does not restrict nationality. The research topics listed match our work: Robotic Locomotion and Manipulation (including legged robots), Reinforcement Learning and Machine Learning, Motion Planning and Control, Humanoid Robotics (the page does not name labs). This round is useful only to see the format. The round for 2029 entry will probably be announced around autumn 2028 (not announced yet), and it is the most direct-fit channel.",
+   "src": [
+    {
+     "title": "RobotX PhD Fellowship 2027 (ETH Zurich jobs)",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_zBtPwWHnM0fumyTFso"
+    },
+    {
+     "title": "RobotX Postdoctoral Fellowship (ETH Zurich jobs)",
+     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_58u057ys6BxuEciK5P"
+    }
+   ]
+  },
+  {
+   "nm": "ELLIS PhD Program",
+   "cc": "EU",
+   "levels": [
+    "phd"
+   ],
+   "pill": "The 2027 round closes 31 Oct every year",
+   "deadline": "2026-10-31",
+   "note": "ELLIS is a meta-programme: it does not employ students and does not award the PhD itself. You apply once through a central portal to advisers at more than 50–100 institutions across Europe. The portal opens around 1 Oct and closes 31 Oct (2027 entry round). You need a co-adviser in another European country for at least 6 months. The FAQ says there is no nationality restriction and does not say a master's is required (bachelor's is the minimum, but some institutions set their own rules). Salary is not set centrally and depends on the adviser. The application round page lists Robotics, Human Robot Interaction and Reinforcement Learning & Control as research topics. 2–3 recommendation letters are required. The round for 2029 entry will probably open around Oct 2028.",
+   "src": [
+    {
+     "title": "ELLIS PhD Program: Call for Applications 2026",
+     "url": "https://ellis.eu/news/ellis-phd-program-call-for-applications-2026"
+    },
+    {
+     "title": "Guidelines for the PhD Admission Process",
+     "url": "https://ellis.eu/research/phd-postdoc/guidelines-phd-admission-process"
+    },
+    {
+     "title": "PhD & Postdoc Program FAQ",
+     "url": "https://ellis.eu/research/phd-postdoc/phd-postdoc-faq"
+    }
+   ]
+  },
+  {
+   "nm": "ELLIS Postdoc (nomination)",
+   "cc": "EU",
+   "levels": [
+    "postdoc"
+   ],
+   "pill": "Must be nominated; no central round",
+   "deadline": "",
+   "note": "ELLIS has no central application round for postdocs. Currently it accepts only nominations by an ELLIS Fellow / Scholar / Unit Faculty member who already works with the applicant, in both academic and industry tracks. The FAQ page does not state funding or detailed conditions (these are on the guidelines-phd-postdoc-nominations page). In practice, build relationships with ELLIS-affiliated professors during the master's/PhD. Postdoc positions announced by member institutions themselves can be found on ELLIS's Jobs page.",
+   "src": [
+    {
+     "title": "PhD & Postdoc Program FAQ",
+     "url": "https://ellis.eu/research/phd-postdoc/phd-postdoc-faq"
+    },
+    {
+     "title": "ELLIS PhD & Postdoc Program",
+     "url": "http://ellis.eu/research/phd-postdoc"
+    }
+   ]
+  },
+  {
+   "nm": "IMPRS-IS (Max Planck / Stuttgart / Tübingen)",
+   "cc": "DE",
+   "levels": [
+    "phd"
+   ],
+   "pill": "Closes 15 Nov every year",
+   "deadline": "2026-11-15",
+   "note": "The International Max Planck Research School for Intelligent Systems of MPI-IS, together with the University of Stuttgart and Tübingen, accepts applications once a year (the 2027 entry round closed on 15 Nov 2026; successful candidates can start from Feb 2027). Selected candidates are funded through an employment contract under Max Planck and university rules (no figure given). You must hold or be about to finish a master's in Engineering, CS, Control Theory, etc. Apply once centrally through the portal with a CV, transcripts, a 2-page motivation letter and 3 referees. The previous round's announcement listed Robotics and Human-Robot Interaction, Control Systems and Optimization, and Soft Robotics. For legged-robot work, check the faculty list yourself.",
+   "src": [
+    {
+     "title": "IMPRS-IS application page",
+     "url": "https://imprs.is.mpg.de/application"
+    },
+    {
+     "title": "Funded PhD Positions at IMPRS-IS (call text, 2025 round)",
+     "url": "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/2025-September/043516.html"
+    }
+   ]
+  },
+  {
+   "nm": "MP-AIX (Max Planck AI Network)",
+   "cc": "DE",
+   "levels": [
+    "phd"
+   ],
+   "pill": "Same application as ELLIS, 31 Oct",
+   "deadline": "2026-10-31",
+   "note": "The Max Planck Artificial Intelligence Network co-funds new PhD positions at the MPI for Intelligent Systems (Tübingen) and the MPI for Dynamics of Complex Technical Systems (Magdeburg). Applications go through the same portal as ELLIS (one application can select both MP-AIX and ELLIS) with a 2-page motivation letter, CV and bachelor's/master's transcripts plus referees. The official page does not state salary, nationality or robotics topics. People who already work in the adviser's group cannot receive an MP-AIX scholarship. The 2027 entry round has closed.",
+   "src": [
+    {
+     "title": "MP-AIX PhD Call 2026",
+     "url": "https://ai.mpg.de/phd-call-2026"
+    },
+    {
+     "title": "MP-AIX How to join as PhD",
+     "url": "https://ai.mpg.de/how-to-join-phd"
+    }
+   ]
+  },
+  {
+   "nm": "Max Planck ETH Center for Learning Systems (CLS)",
+   "cc": "CH",
+   "levels": [
+    "phd"
+   ],
+   "pill": "Next round Sep–Oct 2027",
+   "deadline": "",
+   "note": "The joint PhD programme of ETH Zurich and Max Planck (Stuttgart/Tübingen etc.) has 2 advisers, spends 12 months with the co-adviser, and awards the ETH degree. Applicants must hold or be about to finish a master's (a bachelor's alone is not enough). No English test result is required. Required: a motivation letter, CV, transcripts and 2–3 recommendation letters. Applicants who pass the first round must submit a 2–5 minute research video. Apply through the online portal only. The 2027 round has closed; the next is Fall 2027 (start in 2028). The official page does not state salary and does not name robotics directly, but the MPI-IS Stuttgart partner works on robotics.",
+   "src": [
+    {
+     "title": "Max Planck ETH Center for Learning Systems",
+     "url": "https://learning-systems.org"
+    },
+    {
+     "title": "CLS How to apply",
+     "url": "https://learning-systems.org/apply"
+    }
+   ]
+  },
+  {
+   "nm": "MSCA Doctoral Networks",
+   "cc": "EU",
+   "levels": [
+    "phd"
+   ],
+   "pill": "Apply per position; see EURAXESS",
+   "deadline": "",
+   "note": "EU-funded networks recruit doctoral researchers themselves through internationally published job announcements, including on EURAXESS (the announcement must state the starting salary). No nationality restriction, but you must not yet hold a doctorate, and the mobility rule is that you must not have resided/worked/studied in the host organisation's country for more than 12 months in the 36 months before the hiring date (having lived in Korea does not matter if going to Europe). The EU pays salary and a mobility allowance. Each network is applied to separately; there is no central round. A search found no confirmable network currently recruiting in legged robots/RL/control. HERON is not an MSCA Doctoral Network but Greece's robotics centre of excellence (Hellenic Robotics Center, a Horizon Europe CSA grant coordinated by Athena Research Centre together with IIT and KIT, 2025–2030). Treat it as a reference network, not an application channel.",
+   "src": [
+    {
+     "title": "MSCA Doctoral Networks",
+     "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks"
+    },
+    {
+     "title": "MSCA Doctoral Networks 2026 call",
+     "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-doctoral-networks-2026"
+    },
+    {
+     "title": "CORDIS: HERON (Hellenic Robotics Center)",
+     "url": "https://cordis.europa.eu/project/id/101136568"
+    }
+   ]
+  },
+  {
+   "nm": "MSCA Postdoctoral Fellowships",
+   "cc": "EU",
+   "levels": [
+    "postdoc"
+   ],
+   "pill": "European PF accepts all nationalities",
+   "deadline": "",
+   "note": "The 1–2 year postdoc fellowship in Europe (European PF) is open to all nationalities, while the Global PF is limited to citizens/permanent residents of the EU or associated countries. You must already hold a PhD and have no more than 8 years of post-PhD research experience. The mobility rule is that you must not have been in the host country for more than 12 months in the 36 months before the deadline. The applicant writes the proposal together with the host organisation, and the organisation submits it (find a host through networks or EURAXESS hosting offers). The EU pays living and mobility allowances. The description page gives the 2026 call code HORIZON-MSCA-2026-PF-01-01 but does not state the closing date.",
+   "src": [
+    {
+     "title": "MSCA Postdoctoral Fellowships",
+     "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships"
+    }
+   ]
+  },
+  {
+   "nm": "ETH AI Center Doctoral & Postdoc Fellowships",
+   "cc": "CH",
+   "levels": [
+    "phd",
+    "postdoc"
+   ],
+   "pill": "The 2027 round closes 27 Oct 2026",
+   "deadline": "2026-10-27",
+   "note": "A fellowship giving a 100% full-time contract at the ETH salary scale (the programme can fund up to 50%, with the rest from the host lab). The PhD is for people who have finished or are about to finish a master's in CS, physics, engineering or applied mathematics. Postdocs must have the PhD by Jun 2027 at the latest (2-year contract). The FAQ states no nationality restriction and no need to contact a professor first. Apply online; selected candidates go to a symposium with interviews with professors. The FAQ page does not mention robotics, but it is a broader way into ETH than RobotX. The next round is expected around Sep–Oct next year (not announced yet).",
+   "src": [
+    {
+     "title": "ETH AI Center Fellowship FAQs",
+     "url": "https://ai.ethz.ch/research/phd-and-postdoc-programs/fellowship-faqs.html"
+    },
+    {
+     "title": "ETH AI Center Post-Doc Fellowship 2027",
+     "url": "https://jobs.ethz.ch/job/view/12137"
+    }
+   ]
+  },
+  {
+   "nm": "EPFL Robotics, Control & Intelligent Systems (EDRS)",
+   "cc": "CH",
+   "levels": [
+    "phd"
+   ],
+   "pill": "Closes 15 Apr and 15 Dec",
+   "deadline": "",
+   "note": "EPFL's doctoral school in robotics, control and intelligent systems accepts applications twice a year (15 Apr and 15 Dec). You do not need an adviser in advance, but after acceptance you have 1 year to find a professor who will hire you, and full enrolment depends on a definite topic, professor and funding. When a lab takes you in, it is a salaried employment contract (the page gives no figure). Documents: a passport copy, 3 recommendation letters, degree certificate and grades, a statement of purpose and a CV. The page does not state nationality or a minimum grade requirement. Directly in the robotics/control field.",
+   "src": [
+    {
+     "title": "EDRS How to apply",
+     "url": "https://www.epfl.ch/education/phd/edrs-robotics-control-and-intelligent-systems/edrs-how-to-apply/"
+    },
+    {
+     "title": "EPFL PhD admission criteria and application",
+     "url": "https://www.epfl.ch/education/admission/admission-2/phd-admission-criteria-and-application/"
+    }
+   ]
+  },
+  {
+   "nm": "ISTA PhD Programme (Austria)",
+   "cc": "AT",
+   "levels": [
+    "phd"
+   ],
+   "pill": "Closes 8 Jan 2027",
+   "deadline": "2027-01-08",
+   "note": "The Institute of Science and Technology Austria accepts PhD students starting 15 Sep 2027. Taught in English, with no application fee and no tuition fee. Students receive an internationally competitive salary with social insurance (the page gives no figure). Applicants who are still studying for a bachelor's/master's can apply. The programme starts with rotations through several research groups before choosing an adviser at the end of the first year. Apply through a single portal with a CV, statement of purpose, transcripts and 3 referees. The page does not name a robotics group; you must choose a CS/Physics group yourself.",
+   "src": [
+    {
+     "title": "ISTA PhD Application and Admissions",
+     "url": "https://phd.pages.ista.ac.at/phd-application-admission/"
+    },
+    {
+     "title": "ISTA Graduate School at a glance",
+     "url": "https://phd.pages.ista.ac.at/at-a-glance/"
+    }
+   ]
+  },
+  {
+   "nm": "DAAD Doctoral Programmes in Germany",
+   "cc": "DE",
+   "levels": [
+    "phd"
+   ],
+   "pill": "€1,400/month for up to 4 years",
+   "deadline": "",
+   "note": "Full-programme PhD scholarship in Germany: €1,400/month plus a €460/year research allowance, initially for up to 3 years, extendable to a 4th year. You must hold a master's (latest degree no more than 6 years old) and either have confirmation from a professor in Germany that they will supervise you or be admitted to a structured programme first. You must apply from your country of residence, which must be on DAAD's country list (check whether Thailand/Korea are on the list), and you must have lived in Germany no more than 15 months as of the deadline. Apply through the DAAD portal, which opens on 1 Jun every year (the page does not state the 2027 closing date). A salary-only scholarship, not a robotics programme.",
+   "src": [
+    {
+     "title": "DAAD Doctoral Programmes in Germany",
+     "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57135739"
+    }
+   ]
+  },
+  {
+   "nm": "DAAD Thailand: Research Grants / GROW / Cotutelle",
+   "cc": "DE",
+   "levels": [
+    "phd",
+    "postdoc"
+   ],
+   "pill": "Short research stays of 2–12 months",
+   "deadline": "",
+   "note": "The DAAD Thailand office lists scholarships for Thais at PhD/postdoc level: Research Grants in Germany (PhD students at institutions outside Germany for 2–12 months; postdocs up to 4 years after graduating for 2–6 months), GROW (short research stays of 2–6 months) and Cotutelle (two-country PhD, 7–24 months of research in Germany). Suitable once you are already a PhD student or postdoc. The DAAD Thailand page does not state closing dates; ask at info@daad-thailand.org.",
+   "src": [
+    {
+     "title": "DAAD Scholarships for Thailand 2027/2028",
+     "url": "https://www.daad-thailand.org/en/find-funding/scholarships-for-thailand/"
+    }
+   ]
+  },
+  {
+   "nm": "Robotics Institute Germany (RIG) Doctoral School",
+   "cc": "DE",
+   "levels": [
+    "phd"
+   ],
+   "pill": "No central application channel found yet",
+   "deadline": "",
+   "note": "RIG is a network of German robotics centres (coordinated by TUM). The official page describes the RIG Doctoral School as a new doctoral programme in AI-enabled robotic systems. Its content revolves around perception, thinking and action, with emphasis on embodied AI, advanced manipulation and soft robotics. That page does not state how to apply, eligibility, funding or closing date, and RIG's education lead is Prof. Jan Peters (TU Darmstadt). So for now it is not a confirmable central application channel. Follow the RIG website or apply directly for PhD positions at member labs.",
+   "src": [
+    {
+     "title": "RIG Education and Training",
+     "url": "https://robotics-institute-germany.de/project/education-and-training/"
+    }
+   ]
+  },
+  {
+   "nm": "WASP (Sweden) Affiliated PhD",
+   "cc": "SE",
+   "levels": [
+    "phd"
+   ],
+   "pill": "The professor submits; closes 28 Oct",
+   "deadline": "2026-10-28",
+   "note": "The Wallenberg AI, Autonomous Systems and Software Program does not accept direct student applications. Applicants must first get a PhD position at Chalmers, KTH, Linköping, Lund, Umeå, Uppsala (or Örebro/Luleå), and then the adviser submits them to WASP (latest round: 20 positions, closing 28 Oct 2026, for students who have studied for no more than 1 year). The university pays the salary; WASP provides courses/activities. The autonomous systems/control PhD positions advertised in 2026 have all closed; as of today only postdocs in other fields remain. So it is better used as a channel after getting a position than as an application route.",
+   "src": [
+    {
+     "title": "Affiliated WASP PhD student positions",
+     "url": "https://wasp-sweden.org/calls/affiliated-wasp-phd-student-positions-5/"
+    },
+    {
+     "title": "WASP Positions",
+     "url": "https://wasp-sweden.org/positions/"
+    }
+   ]
+  },
+  {
+   "nm": "Pioneer Centre for AI (Denmark) / DARA",
+   "cc": "DK",
+   "levels": [
+    "phd"
+   ],
+   "pill": "Apply per position / DARA, 2 rounds",
+   "deadline": "",
+   "note": "Denmark's AI centre (AAU, DTU, AU, KU, ITU). PhD positions in Denmark are full-time 12-month salaried jobs (the page gives no figure). Apply to each advertised position at aicentre.dk/jobs. There is also the DARA stipend (full salary, tuition and travel/equipment), where you propose a project together with a professor in Denmark; you must agree with the professor at least 1 month before the deadline. Two rounds a year (see daracademy.dk for dates). The official page does not mention robotics.",
+   "src": [
+    {
+     "title": "Pioneer Centre for AI PhD fellowships",
+     "url": "https://www.aicentre.dk/phd-fellowships"
+    }
+   ]
+  },
+  {
+   "nm": "DRIM: Italian National PhD in Robotics",
+   "cc": "IT",
+   "levels": [
+    "phd"
+   ],
+   "pill": "Round 2 closes 17 Dec 2026",
+   "deadline": "2026-12-17",
+   "note": "A national PhD in robotics and intelligent machines (I-RIM), run by the University of Genoa. Round 2 of 2026/27 closes 17 Dec 2026 at 12:00 CET. Themes include Autonomous Systems, Hostile and unstructured environments, Mobility, etc. Apply through the Genoa portal with a CV, research plan, transcripts and 1–3 referees. Choose up to 3 topics. Only those who pass the minimum score are interviewed. The page states €3,300/year for travel and research (not a salary); the living stipend and nationality/degree eligibility must be checked in the announcement on the Genoa website.",
+   "src": [
+    {
+     "title": "DRIM Admission",
+     "url": "https://drim.i-rim.it/en/admission/"
+    }
+   ]
+  },
+  {
+   "nm": "Italian National PhD in AI (PhD-AI.it)",
+   "cc": "IT",
+   "levels": [
+    "phd"
+   ],
+   "pill": "5 programmes, announced separately each year",
+   "deadline": "",
+   "note": "The national PhD in AI consists of 5 joint programmes (health, industry, agri-environment, public sector, society), each announcing its own recruitment. For academic year 2026/27 all programmes have closed, and the AI for industry programme (Politecnico di Torino) is not recruiting this year. The official page does not mention foreign applicants, the funding amount or a robotics programme specifically (robotics appears only in the industry/biorobotics context). Less relevant than DRIM.",
+   "src": [
+    {
+     "title": "PhD-AI.it National PhD in Artificial Intelligence",
+     "url": "https://phd-ai.it"
+    }
+   ]
+  },
+  {
+   "nm": "ANITI / CNRS Toulouse (per-offer PhD)",
+   "cc": "FR",
+   "levels": [
+    "phd",
+    "postdoc"
+   ],
+   "pill": "No central round; apply per position",
+   "deadline": "",
+   "note": "ANITI (Toulouse) announces PhD positions one project at a time, with no central application round. Positions seen as of today include a PhD with Airbus and LAAS-CNRS on decision-making (closest to control/decision; closed 30 Jun 2026) and other AI work unrelated to robotics. Each announcement is for 3 years. The page does not state salary or nationality criteria. Follow the offres-de-theses page, which currently has no confirmable legged-robot position.",
+   "src": [
+    {
+     "title": "ANITI PhD offers",
+     "url": "https://aniti.univ-toulouse.fr/en/offres-de-theses-3/"
+    }
+   ]
+  },
+  {
+   "nm": "UK EPSRC CDTs (Oxford AIMS, RAINZ)",
+   "cc": "GB",
+   "levels": [
+    "phd"
+   ],
+   "pill": "International funding; check each one",
+   "deadline": "",
+   "note": "UK CDTs in robotics confirmable on the pages read: Oxford AIMS (Autonomous Intelligent Machines & Systems), which says the CDT has scholarships for both home and international students but gives no amount or deadline, and RAINZ (Robotics and AI for Net Zero, Manchester, Glasgow, Oxford, 4 years, focused on lifecycle asset management of infrastructure), whose main page mentions supplementary funding for home students only and does not state international eligibility. Check the conditions each year before applying. RAINZ topics are far from legged robots.",
+   "src": [
+    {
+     "title": "Oxford AIMS EPSRC studentships",
+     "url": "https://aims.robots.ox.ac.uk/study/epsrc-studentships"
+    },
+    {
+     "title": "RAINZ CDT",
+     "url": "https://www.rainz-cdt.ac.uk/"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  "Inria: the inria.fr site is blocked by an anti-bot system and the job announcement pages could not be opened, so PhD/postdoc rounds, salary and eligibility of foreign applicants were not confirmed (not added as an entry).",
+  "Netherlands (4TU / NWO / ELLIS unit): only individual TU Delft robotics PhD announcements were found, and they have closed; no confirmable central programme was found, so it was not added as an entry. Spain (IRI / ELLIS unit): official pages could not be searched.",
+  "Aalto / FCAI (AI-DOC in Finland): aalto.fi returned 403 and fcai.fi could be read only as a menu, so recruitment rounds, salary and conditions were not confirmed. Not added as an entry.",
+  "MSCA Doctoral Networks: a search found no network recruiting in legged robots/RL/control that can be confirmed from official pages today (the EURAXESS page returned 403, so announcements could not be searched directly; search it yourself with the words legged, locomotion, doctoral network).",
+  "MSCA Postdoctoral Fellowships: the 2026 closing date (a web search result says 9 Sep 2026) did not appear on the official pages that could be opened, so the deadline field was left blank, and the date of the 2027 round is not known.",
+  "DAAD Doctoral Programmes: the page does not state the 2027 round's closing date, and it must be checked whether Thailand or South Korea is on the list of eligible countries (he resides in Korea during his studies). The daad.de/en page was refused (404), so it was read through the DAAD scholarship database www2.daad.de.",
+  "Actual salaries of ETH RobotX/AI Center, EPFL, IMPRS-IS, ISTA and MP-AIX: the official pages give no figures, so no amounts were entered.",
+  "ELLIS Postdoc: the guidelines-phd-postdoc-nominations page (nomination conditions) could not be opened.",
+  "IMPRS-IS: the site imprs.is.mpg.de could be opened only on the /application page, and is.mpg.de blocks bots; the relationship with the programme's MP-AIX is not known. For MP-AIX, the page does not state nationality, salary or robotics.",
+  "RIG Doctoral School: no application page, eligibility or funding found.",
+  "UK CDT: the closing date, living stipend amount or international eligibility for 2027 entry were not found on the pages that could be opened (Oxford AIMS says only that international scholarships exist), and other CDTs, such as Edinburgh CDT-RAS, which the search page says has closed, were not checked.",
+  "ANITI/CNRS: the salary and nationality criteria of current announcements are not known, and CNRS announcements (emploi.cnrs.fr) were not checked.",
+  "All the application rounds that have closed (ELLIS, IMPRS-IS, ETH AI Center, WASP, CLS) are for 2027 entry. The round for 2029 entry has not been announced; use them only as a forecast pattern of once a year around Oct–Nov."
+ ]
+}

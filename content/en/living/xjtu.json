@@ -1,0 +1,61 @@
+{
+  "inst": "xjtu",
+  "checked": "2026-11-24",
+  "city": "Xi'an",
+  "currency": "CNY",
+  "monthly": {
+    "rent": {
+      "low": 500,
+      "high": 1583,
+      "note": "Xingqing dormitory fee table 2024-25 per year: 4-person room 6,000 (÷12=500), double room 11,000 (917), single room 19,000 (1,583); the 2027 master's programme page gives a range of 8,000-19,000/year and says dormitories are arranged by the university"
+    },
+    "food": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "transport": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "insurance": {
+      "low": 67,
+      "high": 67,
+      "note": "Compulsory insurance 800 yuan/year (2022-23 document) ÷12"
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "other": {
+      "low": null,
+      "high": null,
+      "note": ""
+    }
+  },
+  "official_total": "",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "No official page found on tax for the relevant scholarship money/salary"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "XJTU International Education 2024-2025 (fee schedule)",
+      "url": "https://sie.xjtu.edu.cn/en/2024all_en.pdf"
+    },
+    {
+      "title": "XJTU International Postgraduate Programs 2027",
+      "url": "https://sie.xjtu.edu.cn/en/info/1224/3281.htm"
+    }
+  ],
+  "unverified": [
+    "No official food/transport/phone costs for Xi'an found",
+    "The dormitory figures come from content summarised from search results (PDF); re-check against the original",
+    "The insurance of 800 yuan/year is from 2022-23"
+  ]
+}

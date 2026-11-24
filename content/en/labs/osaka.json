@@ -1,0 +1,135 @@
+{
+  "inst": "osaka",
+  "directory": {"title": "Systems Science and Applied Informatics, Graduate School of Engineering Science, The University of Osaka — People (robotics faculty list) and each lab's own website as actually opened", "url": "https://www.grad.sys.es.osaka-u.ac.jp/people-%E6%95%99%E5%93%A1%E4%B8%80%E8%A6%A7/?mobile=1"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "aoi",
+      "name": "Neuromechanics Group (Aoi Laboratory)",
+      "pi": "Shinya Aoi",
+      "dept": "Division of Bioengineering, Department of Systems Innovation, Graduate School of Engineering Science",
+      "url": "https://mechbiosys.me.es.osaka-u.ac.jp/",
+      "fields": ["legged", "control", "other"],
+      "fit": "high",
+      "focus": "Studies animal locomotion with neuro-musculoskeletal models and dynamical systems (e.g. gait transitions, bifurcation, interlimb coordination), then applies the findings to legged robots. Robots appearing in its publications are multi-legged myriapod (centipede-like), quadruped, biped and hexapod robots. A notable example is a six-segment robot that adjusts joint flexibility to turn by exploiting instability (Soft Robotics 2023). The approach is bio-inspired / dynamics-based rather than RL.",
+      "members": "Professor 1 · visiting professors 2 · associate professor 1 · visiting associate professor 1 · assistant professor 1 · specially appointed researchers 3 · administrative staff 1 · M2 4 · M1 7 · B4 8 · status not stated 2 · total 31 (counted from the 2026 Members page; there is no PhD student heading)",
+      "members_n": 31,
+      "intl": "Has an English version of the site (index_e.html). Two names on the list look like international students but the page does not state their status, so the share of international students is not confirmed.",
+      "alumni": "Not found on the web (the Members page links to member lists for 2022–2025 but does not say where they went)",
+      "join": "The Access page gives Prof. Aoi's email (aoi.shinya.es[at]osaka-u.ac.jp) and says nothing about accepting students, so you must email the professor yourself. For international applicants, the Graduate School of Engineering Science requires contacting the Admissions Assistance Desk (AAD) and waiting for approval before contacting the professor (Graduate Admissions page).",
+      "levels": ["ms"],
+      "recent": ["Aoi & Adachi, myriapod robot that turns by adjusting joint flexibility (Soft Robotics 2023)", "Work on gait transitions and locomotion of animals (cheetahs, horses, Japanese macaques) and legged robots, per Prof. Aoi's publication list"],
+      "src": [
+        {"title": "Neuromechanics Group home", "url": "https://mechbiosys.me.es.osaka-u.ac.jp/"},
+        {"title": "Members (2026)", "url": "https://mechbiosys.me.es.osaka-u.ac.jp/members.html"},
+        {"title": "Access / contact", "url": "https://mechbiosys.me.es.osaka-u.ac.jp/access.html"},
+        {"title": "Shinya Aoi publications", "url": "https://mechbiosys.me.es.osaka-u.ac.jp/members/shinya_aoi_e.html"},
+        {"title": "Osaka research news: Robot centipedes go for a walk", "url": "https://resou.osaka-u.ac.jp/en/research/2023/20230529_1"}
+      ],
+      "unverified": ["Alumni destinations", "Number of PhD students (the Members page has no PhD heading — not confirmed that the lab regularly takes PhD students)", "Openings / policy on accepting international students", "Status of the 2 members with no heading"]
+    },
+    {
+      "id": "ishikawa",
+      "name": "Ishikawa Laboratory (Masato Ishikawa / Yoichi Masuda) — locomotion control",
+      "pi": "Masato Ishikawa",
+      "dept": "Department of Mechanical Engineering, Graduate School of Engineering",
+      "url": "https://resou.osaka-u.ac.jp/en/research/2021/20210423_1",
+      "fields": ["legged", "control", "other"],
+      "fit": "high",
+      "focus": "Control of locomotion in animals and legged robots. The team of Prof. Ishikawa and Asst. Prof. Yoichi Masuda built a torque-controllable quadruped platform (back-drivable legs) to reproduce the reflex circuits of walking cats, and found that a reciprocal excitatory reflex between extensors produces stable walking (Frontiers in Neurorobotics 2021). This is neuro-inspired control, not RL.",
+      "members": "Not found on the web (no website of its own found)",
+      "members_n": null,
+      "intl": "Not found on the web. The Graduate School of Engineering has an International Program of Mechanical Engineering taught entirely in English.",
+      "alumni": "Not found on the web",
+      "join": "No lab page found. Under the Graduate School of Engineering rules, international applicants must consult the prospective supervisor and obtain permission before applying (the supervisor's name goes on the application form), and the Admissions Assistance Desk helps liaise with supervisors. The GSE lab list is at https://www.eng.osaka-u.ac.jp/department/?post_type=en",
+      "levels": ["ms", "phd"],
+      "recent": ["Tanikawa, Masuda, Ishikawa: A reciprocal excitatory reflex between extensors reproduces the prolongation of stance phase in walking cats: analysis on a robotic platform (Frontiers in Neurorobotics 2021)"],
+      "src": [
+        {"title": "Osaka research news: Discovering candidate for reflex network of walking cats", "url": "https://resou.osaka-u.ac.jp/en/research/2021/20210423_1"},
+        {"title": "GSE Master's programmes in English (Oct 2027) — supervisor permission required", "url": "https://www.eng.osaka-u.ac.jp/wp-content/uploads/2026/08/2027-10_eng_guideline2_MC.pdf"}
+      ],
+      "unverified": ["Lab's own website", "Number of members", "Alumni destinations", "Recent work after 2021 read from an official page", "Whether the professor accepts international students in the English programme (must ask the professor)"]
+    },
+    {
+      "id": "harada",
+      "name": "Harada Laboratory (Robotic Manipulation Group)",
+      "pi": "Kensuke Harada",
+      "dept": "Department of Systems Innovation, Graduate School of Engineering Science",
+      "url": "https://www.roboticmanipulation.org/",
+      "fields": ["manipulation", "planning", "perception", "other"],
+      "fit": "low",
+      "focus": "Studies the dexterity of human hands and arms and builds robot systems that reproduce it: robotic manipulation, human motion analysis, motion planning, machine learning, new sensors/actuators and industrial applications (e.g. robotic disassembly, vision-language-model replanning, robotic leaf sampling for plants). Not a legged-robot lab.",
+      "members": "Staff 13 (professor 1 · associate professor 1 · specially appointed lecturer 1 · assistant professors 2 · specially appointed assistant professors 2 · specially appointed researchers 3 · secretaries 2 · technical assistant 1) · students 44 (D3 9 · D2 7 · D1 3 · M2 9 · M1 8 · B4 8) · total 57 (counted from the Members page)",
+      "members_n": 57,
+      "intl": "Site is in English. Lab news mentions awards for students/researchers with international names and an award for international Chinese students; no clear share is stated.",
+      "alumni": "Not found on the web (there are Alumni 2024- and 2017–2023 pages but their details were not read)",
+      "join": "The home page links a Contact page (/english/contact/) but its content was not read. International applicants to the Graduate School of Engineering Science must contact AAD first and then the professor (the process takes at least 3 weeks, per the Graduate Admissions page).",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["Shell-Type Soft Jig for Holding Objects during Disassembly (ICRA 2026)", "Replanning Human-Robot Collaborative Tasks with Vision-Language Models via Semantic and Physical Dual-Correction (Advanced Robotics 2026)", "Industrial-Grade Robust Robot Vision for Screw Detection and Removal under Uneven Conditions (Advanced Robotics 2026)"],
+      "src": [
+        {"title": "Harada Lab home", "url": "https://www.roboticmanipulation.org/"},
+        {"title": "Harada Lab members", "url": "https://www.roboticmanipulation.org/members/"},
+        {"title": "Takuya Kiyokawa (Harada Lab) — publications", "url": "https://takuya-ki.github.io/"},
+        {"title": "Faculty list (Systems Science and Applied Informatics)", "url": "https://www.grad.sys.es.osaka-u.ac.jp/people-%E6%95%99%E5%93%A1%E4%B8%80%E8%A6%A7/?mobile=1"}
+      ],
+      "unverified": ["Alumni destinations", "Content of the Contact page / how to apply", "Share of international students"]
+    },
+    {
+      "id": "tadakuma",
+      "name": "Robot Mechanisms Lab. G. (Tadakuma Laboratory)",
+      "pi": "Kenjiro Tadakuma",
+      "dept": "Robot Mechanisms Group, Department of Systems Innovation, Graduate School of Engineering Science",
+      "url": "https://sites.google.com/pumech.sys.es.osaka-u.ac.jp/index/home",
+      "fields": ["soft", "field", "other"],
+      "fit": "low",
+      "focus": "Designs 'extreme mechanism' robot mechanisms, such as omnidirectional drive (the spherical Omni-Ball wheel), a track mechanism that switches between soft and rigid, flexible grippers, and soft mechanisms / pneumatic actuators for rescue robots and disaster sites (Prof. Watanabe). It concerns mechanisms and mobile bases, not legged robots.",
+      "members": "Not found on the web (there are Member and Former Members pages but their contents could not be read)",
+      "members_n": null,
+      "intl": "Not found on the web",
+      "alumni": "Not found on the web (there is a Former Members page but the names were not read)",
+      "join": "The home page has no application procedure. It gives contact emails for Prof. Tadakuma (kenjiro.tadakuma [at] pumech.sys.es.osaka-u.ac.jp) and Assoc. Prof. Watanabe (watanabe.masahiro.es [at] osaka-u.ac.jp); rooms 532–536, 5th floor, Engineering Science Building D, Toyonaka campus.",
+      "levels": ["ms", "phd"],
+      "recent": ["Omni-Ball (spherical omnidirectional drive wheel)", "Track mechanism that switches between soft and rigid (履帯柔剛切り替え機構)"],
+      "src": [
+        {"title": "Robot Mechanisms Lab home", "url": "https://sites.google.com/pumech.sys.es.osaka-u.ac.jp/index/home"},
+        {"title": "Faculty list (Systems Science and Applied Informatics)", "url": "https://www.grad.sys.es.osaka-u.ac.jp/people-%E6%95%99%E5%93%A1%E4%B8%80%E8%A6%A7/?mobile=1"}
+      ],
+      "unverified": ["Number of members", "alumni", "Recent publications", "Levels actually accepted (ms/phd listed because the lab sits in the Graduate School of Engineering Science)"]
+    },
+    {
+      "id": "ishiguro",
+      "name": "Intelligent Robotics Laboratory (Ishiguro Lab) / SISReC Intelligent Robotics Group",
+      "pi": "Hiroshi Ishiguro",
+      "dept": "Department of Systems Innovation, Graduate School of Engineering Science · Symbiotic Intelligent Systems Research Center (SISReC)",
+      "url": "https://eng.irl.sys.es.osaka-u.ac.jp/",
+      "fields": ["hri", "other"],
+      "fit": "low",
+      "focus": "Human-interactive robots (androids / human-robot interaction): a sensor-network system that tracks people and recognises their behaviour, and robots that communicate non-verbally. Projects listed include ERICA, Geminoid, CommU, ibuki, HUMA, Telenoid, Hugvie, Brain Machine Interface, Reinforcement Learning and Robot Performing Arts. The faculty list includes Kazuki Miyazawa (physical AI, symbol emergence, humanoids), but the website does not mention legged robots.",
+      "members": "Not found on the web (the home page links staff/students pages but gives no count; the SISReC page lists 24 names for the Intelligent Robotics group, which includes faculty from other labs)",
+      "members_n": null,
+      "intl": "Site is in English. The lab says applicants with backgrounds in informatics, control, materials or biology can take the entrance exam, and that the programme is taught in English. Lab tours are in Japanese but questions can be asked in English.",
+      "alumni": "Not found on the web (there is an alumni page but the names were not read)",
+      "join": "The lab holds hybrid (on-site/Zoom) tours for interested students. The next one is 20 Jan 2027, 16:00–17:30, with applications closing 10 Jan 2027. International applicants should check the graduate admissions page and the university's AAD. Contact: secretary[at]irl.sys.es.osaka-u.ac.jp or +81-6-6850-6360.",
+      "levels": ["ms", "phd"],
+      "recent": ["ERICA / Geminoid / CommU android and communication robots (project list on the lab site)", "Prof. Ishiguro received the Ichimura Prize in Science (May 2024, news on the lab site)"],
+      "src": [
+        {"title": "Intelligent Robotics Laboratory home", "url": "https://eng.irl.sys.es.osaka-u.ac.jp/"},
+        {"title": "SISReC Intelligent Robotics Group", "url": "https://sisrec.otri.osaka-u.ac.jp/en/?p=109"},
+        {"title": "SISReC home", "url": "https://sisrec.otri.osaka-u.ac.jp/en"},
+        {"title": "Faculty list (Systems Science and Applied Informatics)", "url": "https://www.grad.sys.es.osaka-u.ac.jp/people-%E6%95%99%E5%93%A1%E4%B8%80%E8%A6%A7/?mobile=1"}
+      ],
+      "unverified": ["Member count of Ishiguro Lab specifically", "Alumni destinations", "Whether any humanoid walks on legs (the site does not say)", "The latest news on the home page is from 2024"]
+    }
+  ],
+  "funding": [
+    "MEXT Scholarship (Special Programme: Special Training Program for Robotics Engineers, Graduate School of Engineering Science, entry Oct 2026): master's 147,000 yen per month, PhD 148,000 yen per month + exemption from exam/admission/tuition fees + return airfare; 4 master's and 4 PhD places in total across three departments; the latest round closed 14 Nov 2025 and the web page says the school is applying to continue the programme for Oct 2027 entry",
+    "Tuition Fee Exemption for International Honors Students: full tuition exemption (535,800 yen per year per the official page, fiscal 2025) for privately financed international students who do very well in the graduate entrance examination, for the standard length of the programme",
+    "Osaka University JST doctoral project (Next-generation challenging researchers): 180,000 yen per month + 480,000 yen per year research funds in fiscal 2026, but from fiscal 2027 international students will no longer receive the 180,000 yen stipend (research funds only), per the university's announcement"
+  ],
+  "funding_src": [
+    {"title": "MEXT Robotics special programme guideline 2026 (Graduate School of Engineering Science)", "url": "https://www.es.osaka-u.ac.jp/en/admission-aid/mext-granted/images/Robotics_2026.pdf"},
+    {"title": "Tuition Fee Exemption for International Honors Students", "url": "https://www.osaka-u.ac.jp/en/international/inbound/Scholarships/tokutai"},
+    {"title": "Osaka University JST doctoral project guideline FY2026 (Japanese)", "url": "https://itgp.osaka-u.ac.jp/jisedai/wp-content/uploads/sites/6/2025/12/2026_youkou_rev.pdf"}
+  ],
+  "notes": "No lab at The University of Osaka was found whose main line is RL or legged locomotion directly; the closest are Aoi Lab (bio-inspired legged robots + dynamics) and Ishikawa Lab (quadruped control). Prof. Koh Hosoda, formerly at Osaka, is reported by a third-party source to have moved to Kyoto University in 2023, so he is not included. International applicants to the Graduate School of Engineering Science must go through the Admissions Assistance Desk (AAD) before contacting a professor; the Graduate School of Engineering requires the professor's permission before applying."
+}

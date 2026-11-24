@@ -1,0 +1,28 @@
+{
+  "inst": "sjtu",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "Number of PhD students SJTU admits university-wide (all fields, all nationalities); not an acceptance rate",
+      "value": "About 3,500 in 2024 · about 4,000 in 2025 · about 5,000 planned for 2026 (about 4,000 on the main campus)",
+      "year": "2024-2026",
+      "official": false,
+      "note": "Sohu/狐度 article (author 布丁, 4 Nov 2025) citing university data; the final size depends on the Ministry of Education's plan; no applicant numbers",
+      "src": {
+        "title": "上海交大一年招5000名博士，可能加剧学历贬值",
+        "url": "https://www.sohu.com/a/950486953_665455"
+      }
+    }
+  ],
+  "signals": [
+    "SJTU keeps expanding PhD intake (3,500 → 4,000 → ~5,000 according to media reports), which means more places but does not mean less competition",
+    "No free dormitory, and housing is limited (per content/labs/sjtu.json)"
+  ],
+  "read": "Assessed as: SJTU's PhD intake is expanding, so admission is probably feasible if you have funding (CSC or a professor's funding), but with no applicant numbers the real difficulty cannot be judged",
+  "unverified": [
+    "Applicants versus admitted for international PhD students",
+    "SJTU's CSC quota and scholarship success rate",
+    "Statistics specific to the School of Mechanical Engineering / Global College"
+  ]
+}

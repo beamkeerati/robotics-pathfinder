@@ -1,0 +1,83 @@
+{
+  "inst": "usyd",
+  "directory": {"title": "Australian Centre for Robotics (ACFR), University of Sydney — Research centres and institutes", "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics.html"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "acfr-control",
+      "name": "ACFR — Planning, dynamics and control",
+      "pi": "Ian Manchester (ACFR Director)",
+      "dept": "Australian Centre for Robotics, Faculty of Engineering, University of Sydney",
+      "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics/planning--dynamics-and-control.html",
+      "fields": ["control", "planning", "rl", "legged"],
+      "fit": "medium",
+      "focus": "อัลกอริทึม motion planning และ control เพื่อให้หุ่นยนต์ทำงานในสภาพแวดล้อมท้าทาย ครอบคลุมหุ่นยนต์ล้อและขา (wheeled and legged ground robots) โดรน เรือ รวมทั้งแขนกลและมือ; ใช้ system identification และ machine learning ให้หุ่นยนต์เรียนรู้ทำนายอนาคตจากประสบการณ์ โปรเจกต์ที่ระบุบนหน้า: Robust learning of dynamical systems (ทำให้โมเดลที่เรียนรู้จากข้อมูลน่าเชื่อถือและปลอดภัย) Prof Manchester สนใจ control/estimation/identification ของระบบ nonlinear",
+      "members": "ACFR ทั้งศูนย์: นักวิชาการ 10 · research fellows/associates 8 · ผู้บริหาร 2 · ช่างเทคนิค 1 (นับจากหน้าศูนย์ ไม่รวมนักศึกษา); ไม่พบจำนวนเฉพาะกลุ่มนี้",
+      "members_n": 21,
+      "intl": "เว็บเป็นภาษาอังกฤษ ไม่พบข้อมูลสัดส่วนนักศึกษาต่างชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ต้องหา supervisor ให้ได้ก่อนยื่นใบสมัคร HDR ของ University of Sydney (ดูหน้า Sydney Profiles > research projects & activities ของอาจารย์) ศูนย์ ACFR ไม่มีหน้ารับสมัครของตัวเอง",
+      "levels": ["ms", "phd"],
+      "recent": ["Robust learning of dynamical systems (โปรเจกต์ ACFR)", "ARIAM Hub — ARC Research Hub in Intelligent Robotic Systems for Asset Management (Manchester เป็นผู้ก่อตั้งร่วม)"],
+      "src": [
+        {"title": "Planning, dynamics and control (ACFR)", "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics/planning--dynamics-and-control.html"},
+        {"title": "ACFR centre page", "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics.html"},
+        {"title": "Ian Manchester profile", "url": "https://profiles.sydney.edu.au/ian.manchester"}
+      ],
+      "unverified": ["หุ่นยนต์ขาเดินจริงที่ ACFR ใช้ (ไม่พบชื่อแพลตฟอร์ม/คนที่ทำ legged locomotion)", "จำนวนนักศึกษา PhD", "ศิษย์เก่าไปไหน", "paper ล่าสุดพร้อม venue"]
+    },
+    {
+      "id": "acfr-mapping",
+      "name": "ACFR — Mapping and scene understanding / Sensing and perception",
+      "pi": "",
+      "dept": "Australian Centre for Robotics, Faculty of Engineering, University of Sydney",
+      "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics/mapping-and-scene-understanding.html",
+      "fields": ["slam", "perception"],
+      "fit": "low",
+      "focus": "เทคนิคพื้นฐานสำหรับสร้างแผนที่ 3 มิติและเข้าใจสภาพแวดล้อมที่เปลี่ยนแปลง; กลุ่ม Sensing and perception เน้นวิธีที่เครื่องจักรรับรู้และเข้าใจโลกเพื่อให้ได้ autonomy รุ่นถัดไป",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "เช่นเดียวกับ ACFR: ต้องมี supervisor ก่อนสมัคร HDR",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [
+        {"title": "Mapping and scene understanding (ACFR)", "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics/mapping-and-scene-understanding.html"},
+        {"title": "Sensing and perception (ACFR)", "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics/sensing-and-perception.html"}
+      ],
+      "unverified": ["หัวหน้ากลุ่มและสมาชิก", "ผลงานล่าสุด"]
+    },
+    {
+      "id": "acfr-field",
+      "name": "ACFR — Robotic systems (agriculture, marine, transport, defence, forestry)",
+      "pi": "",
+      "dept": "Australian Centre for Robotics, Faculty of Engineering, University of Sydney",
+      "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics/agriculture-and-the-environment.html",
+      "fields": ["field", "aerial", "perception"],
+      "fit": "low",
+      "focus": "ระบบหุ่นยนต์ภาคสนามที่ใช้จริง: ยานไร้คนขับทางอากาศ/ภาคพื้นสำหรับการเกษตรและวัชพืช, sensor fusion ประเมินป่าไม้, ระบบขนส่งอัจฉริยะในเมือง, AUV ทางทะเล, งานด้านความมั่นคงและการป้องกัน (perception, path planning) — ศูนย์ ACFR เดิมชื่อ Australian Centre for Field Robotics",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "เช่นเดียวกับ ACFR: หา supervisor ก่อน",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [
+        {"title": "Agriculture and the environment (ACFR)", "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics/agriculture-and-the-environment.html"},
+        {"title": "ACFR centre page", "url": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics.html"}
+      ],
+      "unverified": ["หัวหน้าและสมาชิกแต่ละกลุ่ม", "ศิษย์เก่า", "ผลงานล่าสุด"]
+    }
+  ],
+  "funding": [
+    "Australian Government RTP Stipend Scholarship (international): AUD 44,293 ต่อปี (อัตรา 2027) + relocation และ thesis allowance + RTP Fee Offset (ค่าเล่าเรียน 100% ได้ถึง 14 research periods และ OSHC); มอบให้โดยการแข่งขัน",
+    "University of Sydney International Stipend Scholarship (USYDIS): AUD 44,293 ต่อปี (อัตรา 2027) + Tuition Fee Scholarship 100% ถึง 14 research periods — ผู้ได้ USYDIS จะได้ทุนค่าเล่าเรียนอัตโนมัติ",
+    "ผู้สมัคร PhD และคนที่ยังไม่เคยได้ทุนรัฐบาล/มหาวิทยาลัยออสเตรเลียระดับเดียวกันได้รับความสำคัญก่อน (preference ตามหน้าทุน)"
+  ],
+  "funding_src": [
+    {"title": "RTP scholarships – International (University of Sydney)", "url": "https://sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"}
+  ],
+  "notes": "ACFR เก่งด้าน field robotics, perception/SLAM และ control theory; หน้าเว็บทางการไม่ระบุกลุ่มที่ทำ legged locomotion/RL locomotion โดยตรง (หน้า Planning, dynamics and control พูดถึง 'wheeled and legged ground robots' เพียงบรรทัดเดียว). หน้าทางการระบุว่าต้อง secure supervisor ก่อนยื่นใบสมัคร HDR และมีการทำ research proposal."
+}

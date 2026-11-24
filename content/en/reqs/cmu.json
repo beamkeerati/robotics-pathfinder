@@ -1,0 +1,275 @@
+{
+  "inst": "cmu",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "MS in Robotics (MSR) 24 months, research + thesis focus · MS in Robotic Systems Development (MRSD) 21 months, systems development/business focus · MS in Computer Vision (MSCV) 16 months; taught in English; in Pittsburgh",
+      "language": [
+        "Those who will use an F-1 or J-1 visa and whose native language is not English must submit a TOEFL (recommended) / IELTS / Duolingo score",
+        "SCS gives no English waiver, even if you studied at an English-taught university; a Medium-of-Instruction certificate cannot substitute",
+        "Scores must be no older than 2 years (for those without a US bachelor's; the 2027 round = tests taken after 1 Sep 2024)",
+        "Score range of most admitted students: TOEFL iBT 105–114 · IELTS 7–8 · Duolingo 130–155 (the page states no fixed minimum score)",
+        "TOEFL code 4256 dept 78; IELTS sent by e-delivery"
+      ],
+      "academic": [
+        "A bachelor's in any field, but with a foundation in maths (calculus, linear algebra, numerical analysis, probability) · CS (programming, data structures, algorithms) · physics/engineering (mechanics, dynamics, E&M, optics)",
+        "MSR: GRE not required (if submitted it will be read); MRSD: General GRE 'REQUIRED' per the MRSD page; GRE scores older than 5 years are not accepted",
+        "MRSD: 1–3 years of experience in industry/government/labs 'PREFERRED'"
+      ],
+      "special": [
+        "MSR has no RI funding: you must be self-supporting; an RA from a professor is occasional and not guaranteed; MSR students must find their own advisor by the end of October",
+        "Finishing the MSR does not give automatic admission to the PhD; you must apply to the PhD again through the normal process",
+        "No spring/summer intake and no conditional offers; no additional documents are accepted after the deadline; results are mostly announced in late February",
+        "The official page sets no publication requirement"
+      ],
+      "docs": [
+        "Transcript (unofficial when applying), resume/CV, statement of purpose 1–2 pages",
+        "MRSD: 3 recommendation letters (the number for MSR was not read from the RI page)",
+        "Pay the application fee (an application without the fee is not processed)"
+      ],
+      "deadlines": [
+        {
+          "label": "MSR / MRSD – entering Fall 2027 (early, reduced application fee)",
+          "date": "2026-11-18",
+          "note": "3 p.m. EST; early deadline, not early decision"
+        },
+        {
+          "label": "MSR / MRSD – entering Fall 2027 (final)",
+          "date": "2026-12-09",
+          "note": "3 p.m. EST; portal opened 9 Sep 2026"
+        }
+      ],
+      "fees": "Application fee $100 per programme ($80 if submitted before 18 Nov 2026); tuition 2026-27: SCS master's $62,200/year ($31,100/semester) per SFS; MRSD $67,000 + fees (no tuition charged during the summer internship); the RI MSR page (2022) says MSR uses the same rate as the SCS PhD ($52,000/year per SFS), so the true MSR figure cannot be confirmed",
+      "how": "Research the faculty you are interested in → apply online through the SCS/RI graduate portal (choose Robotics MS) → submit transcript, CV, SOP, language result and letters before 9 Dec → results in late Feb. International students who need an I-20/DS-2019 must show proof of first-year funds",
+      "src": [
+        {
+          "title": "MSR – How To Apply",
+          "url": "https://www.ri.cmu.edu/education/academic-programs/master-of-science-robotics/how-to-apply/"
+        },
+        {
+          "title": "MSR – Tuition and Funding",
+          "url": "https://www.ri.cmu.edu/education/academic-programs/master-of-science-robotics/tuition-and-funding/"
+        },
+        {
+          "title": "MSR FAQ",
+          "url": "https://www.ri.cmu.edu/education/academic-programs/master-of-science-robotics/faq/"
+        },
+        {
+          "title": "MRSD – Apply",
+          "url": "https://mrsd.ri.cmu.edu/apply/"
+        },
+        {
+          "title": "MRSD – Tuition",
+          "url": "https://mrsd.ri.cmu.edu/tuition-information/"
+        },
+        {
+          "title": "SCS Graduate Admissions Overview",
+          "url": "https://www.scs.cmu.edu/education/graduate-admissions"
+        },
+        {
+          "title": "SFS 2026-27 SCS tuition",
+          "url": "https://www.cmu.edu/sfs/tuition/graduate/scs.html"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral Program in Robotics (PhD) of the Robotics Institute, 5–6 years (coursework, qualifiers, research, dissertation); fall intake only; robotics researchers also take PhD students through ECE / MechE (LeCAR and Robomechanics state this); taught in English, must be in Pittsburgh",
+      "language": [
+        "Those who will use an F-1 or J-1 visa and whose native language is not English must submit a TOEFL (recommended) / IELTS / Duolingo score",
+        "SCS gives no English waiver, even if you studied at an English-taught university; a Medium-of-Instruction certificate cannot substitute",
+        "Scores must be no older than 2 years (for those without a US bachelor's; the 2027 round = tests taken after 1 Sep 2024)",
+        "Score range of most admitted students: TOEFL iBT 105–114 · IELTS 7–8 · Duolingo 130–155 (the page states no fixed minimum score)",
+        "TOEFL code 4256 dept 78; IELTS sent by e-delivery"
+      ],
+      "academic": [
+        "GRE not required (RI: 'GRE scores are optional')",
+        "The RI page states only the maths/CS/physics foundation above and does not say a master's is required; (CMU's CS Department page, a different department, says a master's is not required)",
+        "No minimum GPA or age criterion found on the RI page"
+      ],
+      "special": [
+        "The RI page does not require an advisor before applying; the labs read (LeCAR, Pathak, Robomechanics) say to 'write the professor's name in the application' and hardly allow emails before applying (LeCAR: do not email before the application closes; Robomechanics: does not meet applicants before admission)",
+        "The official page sets no publication requirement; SOP 1–2 pages, must be specific; SCS advises using AI only in a limited way",
+        "No spring admission; all programmes must study on campus (no remote PhD per the CS Dept page)",
+        "No information found on a bond or service obligation"
+      ],
+      "docs": [
+        "Transcripts from every institution (unofficial when applying, official on admission)",
+        "CV/resume, statement of purpose 1–2 pages",
+        "3 recommendation letters, at least 2 from professors/recent employers (per the CS Dept page; the general SCS PhD may be similar but the RI page is not confirmed)",
+        "English test result"
+      ],
+      "deadlines": [
+        {
+          "label": "SCS PhD – entering Fall 2027 (early, reduced application fee)",
+          "date": "2026-11-18",
+          "note": "3 p.m. EST"
+        },
+        {
+          "label": "SCS PhD – entering Fall 2027 (final)",
+          "date": "2026-12-09",
+          "note": "3 p.m. EST; for Fall 2029 the same round is expected to be early Nov–early Dec 2028 (estimated from this round, not an announcement)"
+        }
+      ],
+      "fees": "Admitted PhD students receive a Graduate Fellowship covering tuition (SCS PhD set at $52,000/year in 2026-27), activity fees and a stipend; the RI page does not state the stipend amount; application fee $100 ($80 before the early deadline); a fee waiver can be requested in the application",
+      "how": "Choose faculty in your field → apply online through the SCS graduate portal, choosing Robotics PhD (you can apply to at most 3 doctoral programmes) → submit documents and language result before the deadline → results usually Feb–Mar; no separate financial aid request is needed",
+      "src": [
+        {
+          "title": "RI PhD – How To Apply",
+          "url": "https://www.ri.cmu.edu/education/academic-programs/doctoral-robotics-program/how-to-apply"
+        },
+        {
+          "title": "SCS Graduate Admissions Overview",
+          "url": "https://www.scs.cmu.edu/education/graduate-admissions"
+        },
+        {
+          "title": "CSD Doctoral Admissions (CS department – for comparison)",
+          "url": "https://csd.cmu.edu/academics/doctoral/admissions"
+        },
+        {
+          "title": "RI academic programs overview",
+          "url": "https://www.ri.cmu.edu/education/"
+        },
+        {
+          "title": "SFS 2026-27 SCS tuition",
+          "url": "https://www.cmu.edu/sfs/tuition/graduate/scs.html"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "RISS (Robotics Institute Summer Scholars) – 10 weeks in Pittsburgh for undergraduates; other routes: visiting student / visiting scholar by lab invitation (e.g. LeCAR had a visiting MS in 2025)",
+      "language": [
+        "The RISS page states no language scores"
+      ],
+      "academic": [
+        "RISS: must be a current undergraduate; master's/PhD/professional students, dual bachelor's–master's students during the master's, post-baccalaureate and gap-year students are not eligible",
+        "Must have completed at least 2 full-time semesters and have at least 1 semester remaining after the programme",
+        "International: must study full-time at an institution located in the US and be eligible for CPT; students outside the US can apply only through RISS's partner routes"
+      ],
+      "special": [
+        "Beam will be a master's student in Korea during this period, so he does not meet the RISS criteria per the FAQ page",
+        "The alternative is to email labs directly: LeCAR takes visiting MS/postdocs, send a CV/transcript/research experience/whether you need funding; international visiting undergrads must stay > 6 months; Robomechanics takes very few people from outside CMU",
+        "The RISS page does not state the J-1 visa type (it says only that CMU has an immigration adviser)",
+        "35–45 participants per year; housing must be found yourself, there is no CMU dormitory"
+      ],
+      "docs": [
+        "RISS: resume ≤ 2 pages, English transcript, 1–3 recommendation letters from advisers, statement of purpose ≤ 2 pages"
+      ],
+      "deadlines": [
+        {
+          "label": "RISS summer 2027 (1 Jun – 6 Aug 2027)",
+          "date": "2027-01-20",
+          "note": "3 p.m. ET; most results before 1 Apr — Beam does not meet the criteria"
+        }
+      ],
+      "fees": "No tuition; participants receive a scholarship per the offer letter (the page does not state the amount); not hourly pay",
+      "how": "RISS: apply online 1 Nov – 20 Jan. For Beam: email professors of interest (LeCAR / Robomechanics / Pathak), reading each lab's Join page first",
+      "src": [
+        {
+          "title": "RISS FAQ",
+          "url": "https://riss.ri.cmu.edu/faq"
+        },
+        {
+          "title": "RISS Apply",
+          "url": "https://riss.ri.cmu.edu/apply/"
+        },
+        {
+          "title": "LeCAR Join",
+          "url": "https://lecar-lab.github.io/join"
+        },
+        {
+          "title": "Robomechanics – How to Join",
+          "url": "https://www.cmu.edu/me/robomechanicslab/contact.html"
+        }
+      ]
+    },
+    "postdoc": {
+      "programmes": "Postdoc positions by lab (no central programme found): LeCAR is advertising a robot learning postdoc; Robomechanics has no open position at the moment",
+      "language": [],
+      "academic": [
+        "Must have completed a PhD (nothing more stated on the lab pages)"
+      ],
+      "special": [
+        "LeCAR/Robomechanics: email the professor directly; LeCAR asks for a CV/transcript/research experience/whether you need funding"
+      ],
+      "docs": [
+        "CV and documents as the professor requests"
+      ],
+      "deadlines": [],
+      "fees": "No postdoc salary information found on the pages read",
+      "how": "Email the professor with a CV; check postdoc postings on the lab's Join page",
+      "src": [
+        {
+          "title": "LeCAR Join",
+          "url": "https://lecar-lab.github.io/join"
+        },
+        {
+          "title": "Robomechanics – How to Join",
+          "url": "https://www.cmu.edu/me/robomechanicslab/contact.html"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "RI Robotics PhD Graduate Fellowship",
+      "levels": [
+        "phd"
+      ],
+      "amount": "Amount not stated on the RI page",
+      "covers": "Tuition, activity fees and a stipend every academic year until graduation; dependency allowance of 10% of the base stipend per eligible dependant",
+      "eligibility": "Admitted Robotics PhD students (the CS Dept page says the basic funding is the same for domestic and international students)",
+      "special": "Renewed while in good standing; no separate financial aid application is needed",
+      "deadline": "2026-12-09",
+      "deadline_note": "Uses the PhD application (the Fall 2027 round closes 9 Dec 2026)",
+      "url": "https://www.ri.cmu.edu/education/academic-programs/doctoral-robotics-program/how-to-apply"
+    },
+    {
+      "name": "RI supplemental stipend for external funding",
+      "levels": [
+        "phd"
+      ],
+      "amount": "Not stated",
+      "covers": "A supplement to the stipend for students who secure a fellowship or foreign government scholarship from outside CMU",
+      "eligibility": "PhD students with external funding (which funding a Thai citizen can apply for must be checked yourself)",
+      "special": "Advised to apply to CMU's Fellowship Resource Advising Center",
+      "deadline": "",
+      "deadline_note": "No single closing date; depends on each external funder",
+      "url": "https://www.ri.cmu.edu/education/academic-programs/doctoral-robotics-program/how-to-apply"
+    },
+    {
+      "name": "RISS scholarship (Robotics Institute Summer Scholars)",
+      "levels": [
+        "intern"
+      ],
+      "amount": "Not stated (in the offer letter)",
+      "covers": "Participation in the 10-week programme (1 Jun – 6 Aug 2027); housing found yourself",
+      "eligibility": "Current undergraduates only; master's/PhD students are not eligible",
+      "special": "Not wages; international students must study in the US and be eligible for CPT, or use a partner route",
+      "deadline": "2027-01-20",
+      "deadline_note": "Summer 2027 round (closes 3 p.m. ET)",
+      "url": "https://riss.ri.cmu.edu/faq"
+    },
+    {
+      "name": "MSR / MRSD – no funding from RI",
+      "levels": [
+        "ms"
+      ],
+      "amount": "—",
+      "covers": "RI has no scholarship/fellowship for MSR; an RA is occasional and not guaranteed",
+      "eligibility": "—",
+      "special": "Must be self-supporting",
+      "deadline": "",
+      "deadline_note": "—",
+      "url": "https://www.ri.cmu.edu/education/academic-programs/master-of-science-robotics/tuition-and-funding/"
+    }
+  ],
+  "unverified": [
+    "The stipend amount for the Robotics PhD (the How To Apply page does not state it; the handbook PDF could not be opened with the tools)",
+    "The number of recommendation letters and GRE conditions for MSR/PhD directly from the RI page (the RI page points to the SCS Admissions page)",
+    "Thai government scholarships or scholarships Thai citizens can hold at CMU (no official page found stating this) and scholarships only for US citizens",
+    "RISS visa type (the page does not state J-1/F-1)",
+    "RI job / research staff routes (the job application page was not opened)",
+    "Undergraduate (BS in Robotics) criteria for international students",
+    "The exact MSR application fee and tuition for 2027-28"
+  ]
+}

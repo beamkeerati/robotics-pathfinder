@@ -1,0 +1,52 @@
+{
+  "inst": "bostondynamics",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "job",
+      "what": "จำนวนตำแหน่งที่เปิดบน Workday ของ Boston Dynamics ณ วันที่ตรวจ (ทุกสาย: วิศวกรรม ธุรกิจ ช่าง)",
+      "value": "86 ตำแหน่ง (ส่วนใหญ่ Waltham MA)",
+      "year": "2026",
+      "official": true,
+      "note": "นับจาก JSON API ของ job board; ไม่มีชื่อตำแหน่ง legged locomotion/controls โดยตรง มีเพียง ML/RL ของ Spot และ controls reliability ของ Atlas",
+      "src": {
+        "title": "Boston Dynamics Workday job board (JSON API ของหน้า careers: 86 ตำแหน่งที่เปิด ณ 2026-11-24)",
+        "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
+      }
+    },
+    {
+      "level": "job",
+      "what": "แผนจ้างงานใหม่ของ Boston Dynamics ในพื้นที่ Greater Boston จากการขยายอาคาร 1601 Trapelo Road",
+      "value": "1,250 ตำแหน่งงานใหม่ภายใน 2033",
+      "year": "2026",
+      "official": true,
+      "note": "ประกาศเมื่อ 2026-06-24",
+      "src": {
+        "title": "Boston Dynamics expands Massachusetts footprint (2026-06-24)",
+        "url": "https://bostondynamics.com/news/boston-dynamics-expands-massachusetts-footprint-with-new-323000-square-foot-facility-in-waltham/"
+      }
+    },
+    {
+      "level": "intern",
+      "what": "ค่าตอบแทน Atlas VLA Research Intern (ตำแหน่ง PhD-level intern)",
+      "value": "$30-70 ต่อชั่วโมง",
+      "year": "2026",
+      "official": true,
+      "note": "ไม่ใช่ตัวเลขความยาก แต่บอกระดับตำแหน่ง",
+      "src": {
+        "title": "Boston Dynamics Workday job board (JSON API ของหน้า careers: 86 ตำแหน่งที่เปิด ณ 2026-11-24)",
+        "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
+      }
+    }
+  ],
+  "signals": [
+    "Staff Research Roboticist (ML/RL สำหรับ Spot) ต้อง MS/PhD และประสบการณ์ deploy บนหุ่นยนต์จริง ค่าจ้าง $180,000-220,000 บ่งว่าเป็นระดับผู้มีประสบการณ์",
+    "Atlas VLA Research Intern ต้องการ PhD (ที่ต้องการ) หรือ ป.โท สายวิจัยเข้มข้น",
+    "ไม่พบข้อความ visa sponsorship บนหน้าทางการ ซึ่งเพิ่มความไม่แน่นอนสำหรับผู้สมัครชาวไทย"
+  ],
+  "read": "ประเมินว่า Boston Dynamics สมจริงเฉพาะหลังจบ ป.โท 2029 ถ้ามีผลงาน legged RL sim-to-real ที่เห็นชัด (เปเปอร์ ICRA/IROS/CoRL หรือโค้ด/วิดีโอ) ส่วน internship ระหว่างเรียนเป็นไปได้ในสาย ML/RL แต่ต้องแก้เรื่องสิทธิ์ทำงานในสหรัฐก่อน (การประเมิน ไม่ใช่ข้อเท็จจริง)",
+  "unverified": [
+    "ไม่พบอัตราการรับหรือจำนวนผู้สมัครของ Boston Dynamics หรือของ Global Tech Talent Recruitment",
+    "ไม่พบจำนวน intern ต่อปี"
+  ]
+}

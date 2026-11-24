@@ -1,0 +1,276 @@
+{
+ "inst": "tohoku",
+ "directory": {
+  "title": "Tohoku University Graduate School of Engineering — Robotics laboratory list (Division of Mechanical Engineering) and each lab's own site that was actually read",
+  "url": "https://www.mech.tohoku.ac.jp/en/news/laboratory-key/robotics"
+ },
+ "checked": "2026-11-24",
+ "labs": [
+  {
+   "id": "neurorobotics",
+   "name": "Neuro-Robotics Lab (Hayashibe-Owaki Lab)",
+   "pi": "Mitsuhiro Hayashibe",
+   "dept": "Department of Robotics, Graduate School of Engineering (also affiliated with the Graduate School of Biomedical Engineering)",
+   "url": "https://neuro.mech.tohoku.ac.jp",
+   "fields": [
+    "legged",
+    "rl",
+    "humanoid",
+    "control",
+    "manipulation",
+    "hri"
+   ],
+   "fit": "high",
+   "focus": "Neuroscience x Robotics x Biosignal Processing x AI: robot learning/RL for quadrupeds and musculoskeletal robots (reflex module), humanoids in the Moonshot \"Humanoid AI\" project, and bimanual manipulation with tactile sensing; Dai Owaki (Associate Professor) co-leads the lab and works on legged locomotion",
+   "members": "faculty 4 · postdoc/fellow 1 (JSPS PD) · secretary 1 · PhD 8 · MS 13 · bachelor's 9 · research students 4 · total 40 (counted from the lab home page; about 8 more are due to join in 2027)",
+   "members_n": 40,
+   "intl": "Site is bilingual (Japanese/English); the lab says it is part of IMAC (English-taught engineering programme) and takes students from other universities",
+   "alumni": "Lab graduates page: Honda 5 (3 at Honda Robotics) · Sony 3 · SoftBank, IBM, Rakuten, Panasonic, Accenture, Cisco, Indeed (counts not given) · postdoc at AIST 1 and ATR 1; the page does not say where most graduates went",
+   "join": "Email Prof. Hayashibe before applying to the entrance exam (address is on the lab site); the lab says it recruits widely including from other universities and takes exchange / research students; international route is IMAC-G (October entry) or the regular exam; postdocs: the lab hosts JSPS PD / RPD fellows (with a Tohoku salary supplement) and may have project-funded specially appointed positions",
+   "levels": [
+    "intern",
+    "ms",
+    "phd",
+    "postdoc"
+   ],
+   "recent": [
+    "TRAIN: Terrain-Aware Interactive Navigation for Quadruped Robots via Reinforcement Learning (IEEE T-ASE, accepted)",
+    "Purely Mechanical Muscle Length Feedback Enables Embodied Reflexive Control in Musculoskeletal Robots (Advanced Intelligent Systems, 2026, accepted)",
+    "Joint-level RL for musculoskeletal locomotion (Kutsuzawa, Koseki, Owaki, Hayashibe; IROS 2025)"
+   ],
+   "src": [
+    {
+     "title": "Neuro-Robotics Lab home",
+     "url": "https://neuro.mech.tohoku.ac.jp"
+    },
+    {
+     "title": "Neuro-Robotics Lab publications",
+     "url": "https://neuro.mech.tohoku.ac.jp/publications"
+    },
+    {
+     "title": "Neuro-Robotics Lab graduates",
+     "url": "https://neuro.mech.tohoku.ac.jp/graduates/"
+    },
+    {
+     "title": "Neuro-Robotics Lab admission note",
+     "url": "https://neuro.mech.tohoku.ac.jp/%e9%99%a2%e8%a9%a62019/"
+    }
+   ],
+   "unverified": [
+    "Specific robot platform names (not stated on the site)",
+    "Individual member list (counted from the summary on the home page; the members page was not opened)",
+    "Whether this lab is a supervisor option within IMAC-G (the IMAC-G guideline lists Robotics as a department but no individual labs)"
+   ]
+  },
+  {
+   "id": "ishiguro",
+   "name": "Ishiguro Lab (Research Institute of Electrical Communication, RIEC)",
+   "pi": "Akio Ishiguro",
+   "dept": "Research Institute of Electrical Communication (RIEC), Tohoku University",
+   "url": "https://www.cmplx.riec.tohoku.ac.jp/",
+   "fields": [
+    "legged",
+    "control",
+    "soft",
+    "other"
+   ],
+   "fit": "high",
+   "focus": "Studies how animals move using models, simulation and robots: decentralized control (CPG + reflex) of walking/crawling robots such as Oscillex 3 (a quadruped that shifts walk-trot-gallop on its own), Oscilloid (biped), Oscipede (multi-legged), MUSHIBOT (hexapod), HAUBOT (snake), MIMIBOT (earthworm); the site does not mention RL",
+   "members": "professor 1 · assistant professors 3 · PhD 2 · MS 8 · bachelor's 2 · secretary 1 · total 17 (counted from the Member page); 61 alumni are listed",
+   "members_n": 17,
+   "intl": "Site is in English; there are international master's students (e.g. a special research student) and several alumni with non-Japanese names; the Contact page says it welcomes regular students, exchange students and others",
+   "alumni": "The Alumni page lists 61 names without destinations (destinations not found)",
+   "join": "The Contact page invites enquiries as a regular student, exchange student or other, but gives no email, process or deadlines (only the RIEC address, rooms 456-457); the graduate school through which degree students enrol is not stated",
+   "levels": [
+    "intern",
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "Spontaneous gait transitions of a quadruped robot (Oscillex 3) from walking to trotting to galloping (Owaki & Ishiguro, Scientific Reports, 2017)"
+   ],
+   "src": [
+    {
+     "title": "Ishiguro Lab home",
+     "url": "https://www.cmplx.riec.tohoku.ac.jp/"
+    },
+    {
+     "title": "Ishiguro Lab members and alumni",
+     "url": "https://www.cmplx.riec.tohoku.ac.jp/member/"
+    },
+    {
+     "title": "Ishiguro Lab projects",
+     "url": "https://www.cmplx.riec.tohoku.ac.jp/projects/"
+    },
+    {
+     "title": "Ishiguro Lab contact",
+     "url": "https://www.cmplx.riec.tohoku.ac.jp/contact/"
+    },
+    {
+     "title": "Tohoku University press release: quadruped robot",
+     "url": "https://www.tohoku.ac.jp/en/press/quadruped_robot.html"
+    }
+   ],
+   "unverified": [
+    "Recent publications (the Publications page loads but shows no entries)",
+    "Alumni destinations",
+    "Graduate school in which the lab's degree students enrol, and a contact email"
+   ]
+  },
+  {
+   "id": "hirata",
+   "name": "Smart Robotics Design Lab (Hirata-Ravankar Lab)",
+   "pi": "Hirata",
+   "dept": "Department of Robotics, Graduate School of Engineering",
+   "url": "https://srd.mech.tohoku.ac.jp/lab-overview-2/",
+   "fields": [
+    "planning",
+    "hri",
+    "manipulation",
+    "field",
+    "other"
+   ],
+   "fit": "medium",
+   "focus": "\"AI Robotics for Building the Future Society\": assistive robots for the elderly and disabled, multi-robot wide-area exploration, social robotics, robots handling flexible materials for clothing manufacturing, next-generation 3D printing; not a legged-robot lab",
+   "members": "61 in total: staff 13 · PhD 13 · MS 20 · bachelor's 10 · research students 5 (as summarised on the lab overview page)",
+   "members_n": 61,
+   "intl": "The lab page says members include Japanese and international students from control, mechanical and computer-science backgrounds",
+   "alumni": "Not found on the web",
+   "join": "The overview page does not describe an application process; contact email contact@srd.mech.tohoku.ac.jp and phone +81-22-795-6942; graduate students belong to the Department of Robotics",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [],
+   "src": [
+    {
+     "title": "Smart Robotics Design Lab overview",
+     "url": "https://srd.mech.tohoku.ac.jp/lab-overview-2/"
+    },
+    {
+     "title": "Tohoku Mechanical Engineering: Robotics lab list (page 1)",
+     "url": "https://www.mech.tohoku.ac.jp/en/news/laboratory-key/robotics"
+    }
+   ],
+   "unverified": [
+    "Given name of the lab head (the overview page says only 'Hirata Laboratory', so only the surname is given in pi)",
+    "Alumni destinations",
+    "Recent papers / projects",
+    "Specific robot platform names"
+   ]
+  },
+  {
+   "id": "yamazaki",
+   "name": "Tohoku Robotic Systems Lab (Yamazaki-Bezerra Lab)",
+   "pi": "Kimitoshi Yamazaki",
+   "dept": "Department of Robotics, Graduate School of Engineering",
+   "url": "https://www.rs.mech.tohoku.ac.jp/",
+   "fields": [
+    "manipulation",
+    "planning",
+    "perception",
+    "other"
+   ],
+   "fit": "low",
+   "focus": "Established April 2025: manipulation planning/learning for deformable objects, motion learning/planning for mobile manipulators, autonomous assistive robots, connected robotics and edge AI; has a robot experiment room and a hardware building area",
+   "members": "faculty 2 · PhD 4 · MS 8 · bachelor's 3 · other 3 (admin 1, research students 2) · total 20 (counted from the Members page)",
+   "members_n": 20,
+   "intl": "Site is in English and Japanese; the Join Us page says exchange students are hosted through COLABS and EJUST, and several PhD students have non-Japanese names",
+   "alumni": "Not found on the web",
+   "join": "Email the lab first (subject starting with [Applicant], attach CV and transcript) and do not email individual faculty because those are not answered; currently only doctoral-level applicants are accepted as degree-seeking students, while exchange applications (COLABS, EJUST) are open at any level; postdocs and visiting scholars are also accepted",
+   "levels": [
+    "intern",
+    "phd",
+    "postdoc"
+   ],
+   "recent": [
+    "Real-time manipulability optimization and whole-arm obstacle avoidance (Wu, Bezerra, Yamazaki; Frontiers in Robotics and AI, 2026)",
+    "Language-guided mobile manipulation (IEEE SSRR 2026, accepted)"
+   ],
+   "src": [
+    {
+     "title": "Tohoku Robotic Systems Lab home",
+     "url": "https://www.rs.mech.tohoku.ac.jp/"
+    },
+    {
+     "title": "Tohoku Robotic Systems Lab about",
+     "url": "https://www.rs.mech.tohoku.ac.jp/about"
+    },
+    {
+     "title": "Tohoku Robotic Systems Lab members",
+     "url": "https://www.rs.mech.tohoku.ac.jp/members"
+    },
+    {
+     "title": "Tohoku Robotic Systems Lab join us",
+     "url": "https://www.rs.mech.tohoku.ac.jp/join-us"
+    }
+   ],
+   "unverified": [
+    "Alumni (the lab was founded in 2025)",
+    "Specific robot platform names"
+   ]
+  },
+  {
+   "id": "yoshida",
+   "name": "Space Robotics Laboratory (Yoshida Lab)",
+   "pi": "Kazuya Yoshida",
+   "dept": "Department of Aerospace Engineering, Graduate School of Engineering",
+   "url": "https://astro.mech.tohoku.ac.jp/e",
+   "fields": [
+    "field",
+    "control",
+    "slam",
+    "other"
+   ],
+   "fit": "low",
+   "focus": "Space robotics: dynamics/control of free-flying space robots (ETS-VII), asteroid sampling, lunar/planetary rovers (mobility on loose soil, traction control), small satellites (SPRITE-SAT, DIWATA-1), mapping/localization and teleoperation for rescue",
+   "members": "faculty 4 (professor 1, associate professors 2, assistant professor 1); student count not found",
+   "members_n": null,
+   "intl": "English site; the DIWATA-1 project was developed with the Philippines (the page looks dated)",
+   "alumni": "Not found on the web",
+   "join": "Not found on the web",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [],
+   "src": [
+    {
+     "title": "Space Robotics Lab home",
+     "url": "https://astro.mech.tohoku.ac.jp/e"
+    }
+   ],
+   "unverified": [
+    "Number of students",
+    "Alumni destinations",
+    "How to join",
+    "Recent work (the page mostly refers to events up to 2016)"
+   ]
+  }
+ ],
+ "funding": [
+  "MEXT Scholarship (Embassy Recommendation): stipend in Sendai of JPY 145,000 (research student) · 146,000 (master's) · 147,000 (PhD) per month, plus waiver of application, entrance and tuition fees and round-trip travel (Global Learning Center page)",
+  "TU-AGS LEAP (PhD, from April 2026): incentive stipend of JPY 1,272,000/year (Standard Track) or 2,400,000/year (DP-Track) for eligible doctoral students of any nationality; tuition waiver for international students only in the DP-Track",
+  "President Fellowship (FGL): covers entrance and tuition fees for up to 4 years (IMAC / AMC pages)",
+  "RA (doctoral) / TA (master's): paid positions exist, details announced after enrolment (IMAC-G guideline)"
+ ],
+ "funding_src": [
+  {
+   "title": "Scholarships for International Students (Global Learning Center)",
+   "url": "https://www.insc.tohoku.ac.jp/english/scholarship-for-international-students/"
+  },
+  {
+   "title": "TU-AGS LEAP Program (PDF)",
+   "url": "https://pgd.tohoku.ac.jp/data/r7/LEAP_E20260306.pdf"
+  },
+  {
+   "title": "IMAC Scholarships",
+   "url": "https://www.imac.mech.tohoku.ac.jp/scholarships"
+  },
+  {
+   "title": "FGL / AMC support",
+   "url": "https://web.tohoku.ac.jp/amc/support.html"
+  }
+ ],
+ "notes": "Tadakuma (soft / variable-stiffness robots) used to be at Tohoku, but search results say he moved to Osaka University in April 2024, so he is not listed as a Tohoku lab. The closest legged/RL labs are the Neuro-Robotics Lab (Hayashibe-Owaki) and the Ishiguro Lab (RIEC). The English-taught route is IMAC-G (a Future Global Leadership programme): a letter of acceptance from the expected supervisor is needed before applying, and Robotics is one of the department choices"
+}

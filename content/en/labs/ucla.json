@@ -1,0 +1,70 @@
+{
+  "inst": "ucla",
+  "directory": {"title": "UCLA Samueli — Search Faculty (no robotics filter; lab websites and department pages were used)", "url": "https://samueli.ucla.edu/search-faculty/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "romela",
+      "name": "RoMeLa — Robotics & Mechanisms Laboratory",
+      "pi": "Dennis Hong",
+      "dept": "Mechanical & Aerospace Engineering (Henry Samueli School of Engineering)",
+      "url": "https://romela.org/",
+      "fields": ["legged", "humanoid", "control", "manipulation", "driving"],
+      "fit": "high",
+      "focus": "Humanoid robots and novel forms of locomotion, covering locomotion/manipulation, soft actuators, kinematics and mechanisms; the legged robots named on the Robots page are THOR-RD (humanoid, DARPA Robotics Challenge 2015), PEBL, CHARLI, DARwIn-OP, NABi/BALLU (biped), ALPHRED (quadruped/biped), SiLVIA/HEX/MARS (hexapod), STriDER (tripedal), DROMEUS (single spring leg) and IMPASS (wheel-leg). More focus on mechanism/hardware than on RL",
+      "members": "Personnel page: graduate students 18 (PhD/MS not separated) · undergraduates 2 · postdocs 0 · 21 in total including Dennis Hong",
+      "members_n": 21,
+      "intl": "Not found on the web (the website is in English; How to Join says the lab takes 1–2 visiting scholars per year, mostly from abroad)",
+      "alumni": "Not found on the web (the Personnel page gives only names, degree and year, not where they went next)",
+      "join": "Per the How to Join page: apply through the normal graduate school process, naming Dennis Hong as preferred advisor and stating clearly that you want to join RoMeLa; it is recommended to email him a CV with a short message; the qualifications named are a GPA of about 3.75 or higher, published papers, a mathematics background and hardware skills; funded positions are limited and depend on current projects; you can state whether you have your own funding. Visiting scholar: 1–2 per year, joint journal paper with the lab expected, usually no funding. Postdoc: very few positions and not advertised; contact Hong directly",
+      "levels": ["ms", "phd", "postdoc", "intern"],
+      "recent": [
+        "Shen & Hong, OmBURo: A Novel Unicycle Robot with Active Omnidirectional Wheel, ICRA 2020",
+        "Zhang, Shen & Hong, Kinematic Analysis and Design Optimization for a Reduced-DoF Quadruped Robot with Minimal Torque Requirements, UR 2020",
+        "Noh et al., Minimal Degree of Freedom Dual-Arm Manipulation Platform with Coupling Body Joint for Diverse Cooking Tasks, UR 2020"
+      ],
+      "src": [
+        {"title": "RoMeLa home", "url": "https://www.romela.org/"},
+        {"title": "RoMeLa — How to Join", "url": "https://www.romela.org/how-to-join/"},
+        {"title": "RoMeLa — Personnel", "url": "https://romela.org/personnel/"},
+        {"title": "RoMeLa — Robots", "url": "https://romela.org/robots/"},
+        {"title": "RoMeLa — Publications", "url": "https://romela.org/publications/"},
+        {"title": "RoMeLa — Dr. Dennis Hong", "url": "https://romela.org/dr-dennis-hong/"}
+      ],
+      "unverified": ["Where alumni went next", "Work after 2020 (the Publications page that was read shows only up to 2020 and may not be updated)", "PhD/MS ratio and number of international students", "The Personnel page may be out of date"]
+    },
+    {
+      "id": "vail",
+      "name": "Vision and Autonomy Intelligence Lab (VAIL)",
+      "pi": "Bolei Zhou",
+      "dept": "Computer Science",
+      "url": "https://bolei.cs.ucla.edu/",
+      "fields": ["rl", "perception", "driving", "other"],
+      "fit": "low",
+      "focus": "According to the PI's personal page: work at the intersection of computer vision and robot learning, currently focused on 'efficient and generalizable physical AI'; the page that was read does not mention legged robots or RL directly",
+      "members": "Not found on the web (the VAIL lab website was not opened)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The personal page has links to documents on PTE requests and prospective students, but their content was not read",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [{"title": "Bolei Zhou home page", "url": "https://bolei.cs.ucla.edu/"}],
+      "unverified": ["Number of members", "alumni", "Latest work", "Student admission policy", "The VAIL lab website was not opened"]
+    }
+  ],
+  "funding": [
+    "UCLA Graduate Division: TA and GSR (graduate student researcher) positions are merit-based support given by the department, with no separate application; international students are eligible to hold fellowships, traineeships, TA and GSR; need-based aid is given only to US citizens/permanent residents",
+    "A GSR position is at most 50% time, requires continuous enrolment in 12 units and a cumulative GPA of 3.0 or higher while employed; pay rates are set year by year by the Regents (the amount is not stated on the page that was read)",
+    "PhD students can request support to attend conferences/do research/professional development of up to USD 1,000 (available until year 7)",
+    "Tuition and fees stated on the Graduate Division Tuition page: California residents USD 23,131 per year and non-residents of California USD 38,233 per year (the nonresident supplemental tuition is not itemised and the academic year is not stated); fee remission is paid by the employing department",
+    "RoMeLa: funded positions are limited and depend on projects; visiting scholars usually receive no funding"
+  ],
+  "funding_src": [
+    {"title": "UCLA Grad — Funding FAQs", "url": "https://grad.ucla.edu/funding/faqs/"},
+    {"title": "UCLA Grad — Working at UCLA", "url": "https://grad.ucla.edu/funding/working-at-ucla/"},
+    {"title": "UCLA Grad — Tuition", "url": "https://grad.ucla.edu/funding/tuition/"},
+    {"title": "RoMeLa — How to Join", "url": "https://www.romela.org/how-to-join/"}
+  ],
+  "notes": "UCLA has no directory page of robotics labs that could be opened; the only clearly legged lab found is RoMeLa. The MAE/ECE department websites use a certificate that could not be loaded this time, so the other faculty/lab lists (e.g. control/mechatronics labs) were not read. Students apply to a department (MAE/ECE/CS), not to a lab, and can apply to 1 programme per cycle. RoMeLa says to name Dennis Hong as preferred advisor in the application, and the Publications page that was read stops at 2020"
+}

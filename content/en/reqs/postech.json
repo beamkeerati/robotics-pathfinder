@@ -1,0 +1,221 @@
+{
+  "inst": "postech",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Master's / MS-PhD Integrated in Mechanical Engineering (Nano/Microscale, Biomedical, Future Energy/Mobility), Electrical Engineering, Computer Science and Engineering, Graduate School of Artificial Intelligence (Media AI, Data AI, AI Theory), Advanced Nuclear Engineering (has 'AI and Robotics Application') etc.; mainly in English",
+      "language": [
+        "Must prove English: TOEFL iBT 79 (PBT 550), IELTS 6.0, TOEIC 750, New TEPS 327 (old TEPS 600)",
+        "or use a Certificate of English as Medium of Instruction (institutional stamp confirming all courses were in English)",
+        "Exempt: graduates of universities in Australia, Canada, Ireland, NZ, UK, South Africa, USA",
+        "TOEFL Home Edition and MyBest are accepted; ETS institution code 0329; POSTECH's own institutional test is accepted",
+        "TOPIK: not required"
+      ],
+      "academic": [
+        "A bachelor's degree or expected before registration (the degree must be conferred before enrolment)",
+        "The official page sets no minimum GPA, GRE or age",
+        "The applicant and parents must be foreign nationals (Korean dual nationals cannot apply through the international track)"
+      ],
+      "special": [
+        "Must write a Personal Statement and Research Plan (prescribed form) + CV",
+        "A list of professors accepting students (Available Advisors List) is announced for applicants to choose an adviser — it is not stated that contacting a professor first is mandatory",
+        "The department evaluates documents and may hold an interview (online/offline) or written exam depending on the department",
+        "The official page sets no requirement for published papers; submitting a degree thesis is optional",
+        "Rejected applicants cannot reapply to the same department in the same academic year (they can apply to other departments)"
+      ],
+      "docs": [
+        "Online: application, Personal Statement+Research Plan, CV, proof of nationality of the applicant and parents (passport recommended), 2 recommendation letters (the writer emails them directly to grad-admission@postech.ac.kr per the form), list of awards (optional)",
+        "By post: transcripts from every institution + degree certificate (apostille or Korean embassy certification required, no colour copies), English test result or medium-of-instruction certificate",
+        "Admitted applicants must send the originals as required; graduates from China need CHSI"
+      ],
+      "deadlines": [
+        { "label": "Round 2 of 2026-27 (entry Spring 2027): apply 6 Jul – 11 Sep 2026 18:00", "date": "2026-09-11", "note": "Results 19 Nov 2026; Round 1 (entry Fall 2026/Spring 2027) applications 24 Feb – 3 Apr 2026. The 2027-28 rounds are not announced yet (usual pattern: Round 1 Feb–Apr, Round 2 Jul–Sep)" }
+      ],
+      "fees": "Application fee USD 80 or KRW 80,000 (non-refundable; waived for applicants from partner universities). Tuition KRW 10,608,000/year (per the Fall 2026/Spring 2027 guide) + a one-time matriculation fee of KRW 898,000; TA/RA holders have tuition, living allowance and dormitory covered. Single dormitory KRW 2,246,000/year",
+      "how": "See the list of professors accepting students → apply online at adm-g.postech.ac.kr → recommenders send letters by email → send original documents by post → pay the application fee → the department evaluates/interviews → results announced on the website",
+      "src": [
+        { "title": "POSTECH Graduate Admissions Guide for International Students — Fall 2026 & Spring 2027 (PDF)", "url": "https://adm-g.postech.ac.kr/ENG/wp-content/uploads/2026/10/20261029111621_AdHis9PHmk.pdf" },
+        { "title": "POSTECH Graduate Admissions — Instructions", "url": "https://adm-g.postech.ac.kr/ENG/admission/gist/" },
+        { "title": "Notice: Available Advisors List (2026-27 2nd round)", "url": "https://adm-g.postech.ac.kr/ENG/board/notice/notice-view?PID=2016" }
+      ]
+    },
+    "phd": {
+      "programmes": "Ph.D. and MS-Ph.D. Integrated in Mechanical Engineering, Electrical Engineering, Computer Science and Engineering, Graduate School of AI, Convergence etc.",
+      "language": [
+        "Same as the master's: TOEFL iBT 79 / IELTS 6.0 / TOEIC 750 / New TEPS 327 or a medium-of-instruction certificate",
+        "Exempt: graduates of the 7 countries (Australia, Canada, Ireland, NZ, UK, South Africa, USA)",
+        "TOPIK not required"
+      ],
+      "academic": [
+        "A master's degree or expected before registration",
+        "MS-PhD Integrated: uses the bachelor's; continue to the PhD after passing the PhD qualifying exam without having to receive a master's degree first",
+        "The official page sets no minimum GPA"
+      ],
+      "special": [
+        "Personal Statement + Research Plan are mandatory; a list of professors accepting students is available to choose from (not stated that you must contact them first)",
+        "TA/RA is mostly 'mandatory' for students (but differs by department)",
+        "The official page sets no requirement for published papers"
+      ],
+      "docs": [
+        "Same as the master's, including transcripts + degree certificates of every level and a degree thesis (optional)"
+      ],
+      "deadlines": [
+        { "label": "Round 2 of 2026-27: closed 11 Sep 2026", "date": "2026-09-11", "note": "The 2029 round is not announced yet" }
+      ],
+      "fees": "Monthly TA/RA in 2026: PhD total KRW 2,200,000/month (tuition part 884,000 + living allowance 1,316,000); the professor can add to it. Application fee USD 80; tuition KRW 10,608,000/year; matriculation fee KRW 898,000. Receives a Settlement Allowance (including help with the air ticket) if not living in Korea 6 months before admission",
+      "how": "Same as the master's; scholarship and salary go through the adviser (TA/RA)",
+      "src": [
+        { "title": "POSTECH Graduate Admissions Guide Fall 2026 & Spring 2027 (PDF)", "url": "https://adm-g.postech.ac.kr/ENG/wp-content/uploads/2026/10/20261029111621_AdHis9PHmk.pdf" },
+        { "title": "POSTECH Graduate Financial Support Policy", "url": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/" }
+      ]
+    },
+    "intern": {
+      "programmes": "POSTECH Summer Program (PSP): an intensive 6-week STEM research programme (1 credit) in POSTECH professors' labs; Exchange Track (nominated by partner institutions) and Concurrent Track (non-partner institutions, or not nominated)",
+      "language": [
+        "No score required; an English transcript is needed"
+      ],
+      "academic": [
+        "Currently enrolled bachelor's and master's students (the official page gives no GPA/year of study)",
+        "Concurrent Track: must still be enrolled at the home institution"
+      ],
+      "special": [
+        "Each professor reviews applications and may interview; the IR Office checks eligibility in 2–3 weeks",
+        "Beam is studying for a master's at Kookmin — can enter the Concurrent Track if Kookmin is not a partner institution (check the partner list)"
+      ],
+      "docs": [
+        "Certificate of enrolment (issued within 6 months), English transcript, up to 3 recommendation letters (professors/researchers), passport valid ≥6 months after the programme, CV, cover letter"
+      ],
+      "deadlines": [
+        { "label": "PSP 2026 (already passed): applications Dec – Feb", "date": "", "note": "Programme 6 Jul – 14 Aug 2026; results announced in April; the 2027 round is not announced yet (2027 programme fee TBD)" }
+      ],
+      "fees": "Exchange Track: application fee and tuition/programme fee waived. Concurrent Track: application fee 100,000 (the web page gives no currency, probably KRW) + programme fee 1,500,000, total 1,600,000; everyone selected gets a round-trip air ticket and 'financial support' from POSTECH (amount not stated)",
+      "how": "Submit the application and documents through the IR Portal (Concurrent Track pays the application fee now) → IR Office checks (2–3 weeks) → the professor reviews/interviews → results by email",
+      "src": [
+        { "title": "POSTECH Summer Program", "url": "https://ir.postech.ac.kr/ir/in/summer-program.do" }
+      ]
+    },
+    "ug": {
+      "programmes": "International bachelor's (first round opened for Fall 2026 at the Mueunjae School of Undergraduate Studies — no major chosen for the first 3 semesters)",
+      "language": [
+        "The application criteria for the 2027 Spring round were not read; new students must take the TPO or submit TOEFL iBT/IELTS (after admission) to be placed in English courses"
+      ],
+      "academic": [
+        "The applicant and parents must be foreign nationals (per the news/description of the first round)"
+      ],
+      "special": [
+        "Those admitted through the international channel receive a full tuition scholarship immediately, with no separate application"
+      ],
+      "docs": [
+        "The 'Undergraduate Admissions Guideline_2027 Spring' was not opened (the page loaded only the headings)"
+      ],
+      "deadlines": [],
+      "fees": "Receives a full tuition waiver from the first semester; continues for 8 semesters if criteria are met (≥12 credits in the previous term and GPA 3.3 or at the 87th percentile on the 3.0/4.3 scale, per the scholarship page) + settlement grant, living allowance, work-study, Korean language scholarship (no amounts); Pathfinder Voucher KRW 11,000,000 for those entering from 2026",
+      "how": "See adm-iu.postech.ac.kr (Admissions Guideline and Admission Calendar) — contact postech-iuadmission@postech.ac.kr / +82-54-279-3629",
+      "src": [
+        { "title": "POSTECH Scholarship Information (Undergraduate/Graduate)", "url": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do" },
+        { "title": "POSTECH International Undergraduate Welcome Guide (Fall 2026)", "url": "https://adm-iu.postech.ac.kr/user/comm/menu/ba6492f421eff5cdad5694ac88469538/content/index.do" },
+        { "title": "POSTECH International Admissions Guidelines (2027 Spring)", "url": "https://adm-iu.postech.ac.kr/user/admission/guide/international.do" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "POSTECH Teaching/Research Assistantship (TA/RA)",
+      "levels": ["ms", "phd"],
+      "amount": "2026 per month: master's KRW 1,850,000 (tuition 884,000 + living allowance 966,000); PhD KRW 2,200,000 (884,000 + 1,316,000); the professor can add to it",
+      "covers": "Living allowance, tuition and dormitory (per the guide), paid on the 25th; scholarships from inside and outside the university can be combined, with no ceiling",
+      "eligibility": "Students whom the professor chooses as TA/RA (mostly mandatory, differs by department)",
+      "special": "In the first year you get the minimum base; from the second semester it depends on performance; rates differ by lab",
+      "deadline": "",
+      "deadline_note": "No separate application; received on admission/when you have an adviser",
+      "url": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/"
+    },
+    {
+      "name": "POSTECH Settlement Allowance for New International Students",
+      "levels": ["ms", "phd"],
+      "amount": "Amount not stated",
+      "covers": "Settling-in allowance + help with the air ticket",
+      "eligibility": "International students who did not live in Korea for 6 months before admission (checked from entry/exit records)",
+      "special": "Beam already lives in Korea (Kookmin), so he usually does not meet the 6-month criterion",
+      "deadline": "",
+      "deadline_note": "Considered at admission",
+      "url": "https://adm-g.postech.ac.kr/ENG/wp-content/uploads/2026/10/20261029111621_AdHis9PHmk.pdf"
+    },
+    {
+      "name": "Global Korea Scholarship (GKS) — University Track / Embassy Track at POSTECH",
+      "levels": ["ms", "phd"],
+      "amount": "Tuition KRW 5,000,000/year + monthly allowance (amount not stated on the POSTECH page)",
+      "covers": "2 years (master's) / 3 years (PhD) + air ticket + 1 year of Korean language (per the support-policy page)",
+      "eligibility": "International students applying through POSTECH (University Track) or the embassy (Embassy Track)",
+      "special": "Beam is already a GKS recipient — the official page states no rule for previous GKS recipients",
+      "deadline": "",
+      "deadline_note": "Open Feb–Mar every year (2026 University Track: 10 Feb – 25 Mar 2026 per the announcement)",
+      "url": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/"
+    },
+    {
+      "name": "K-Global Korea Scholarship (K-GKS) — Gyeongbuk",
+      "levels": ["ms", "phd"],
+      "amount": "Tuition KRW 5,000,000/year + allowance (not stated); help with air ticket/language/academic performance award",
+      "covers": "2 years (master's) / 3 years (PhD)",
+      "eligibility": "Master's/PhD in science-engineering in Gyeongbuk province",
+      "special": "Must reside in Gyeongbuk for 3 years after graduating (obligation)",
+      "deadline": "",
+      "deadline_note": "2026: 25 Feb – 25 Mar 2026",
+      "url": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/"
+    },
+    {
+      "name": "POSCO Global Scholarship (POSCO TJ Park Foundation)",
+      "levels": ["ms", "phd"],
+      "amount": "Full tuition + monthly allowance (amount not stated) + KRW 1,000,000 settlement allowance + health insurance",
+      "covers": "Up to 4 semesters (master's) or 6 semesters (PhD)",
+      "eligibility": "Applicants from countries the foundation designates (the list can change — not checked whether Thailand is included)",
+      "special": "Apply after being admitted, by emailing student-affairs@postech.ac.kr",
+      "deadline": "",
+      "deadline_note": "After confirmation of admission",
+      "url": "https://adm-g.postech.ac.kr/ENG/wp-content/uploads/2026/10/20261029111621_AdHis9PHmk.pdf"
+    },
+    {
+      "name": "Ruth Satter Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "KRW 5,000,000/year (KRW 2,500,000/semester); 3 awards/year",
+      "covers": "Up to 1 year (master's) / 2 years (PhD, Integrated)",
+      "eligibility": "Newly admitted international Asian women students",
+      "special": "Beam does not qualify (women only) — included for completeness",
+      "deadline": "",
+      "deadline_note": "Announced separately (2024 announcement)",
+      "url": "https://adm-g.postech.ac.kr/ENG/wp-content/uploads/2026/10/20261029111621_AdHis9PHmk.pdf"
+    },
+    {
+      "name": "POSTECH Summer Program — flight and financial support",
+      "levels": ["intern"],
+      "amount": "Amount not stated ('financial support' + round-trip ticket)",
+      "covers": "Round-trip air ticket for everyone selected; Exchange Track has the application fee and programme fee waived",
+      "eligibility": "Currently enrolled bachelor's/master's students",
+      "special": "Concurrent Track must pay the application fee and programme fee (total 1,600,000 per the web page)",
+      "deadline": "",
+      "deadline_note": "Applications Dec – Feb",
+      "url": "https://ir.postech.ac.kr/ir/in/summer-program.do"
+    },
+    {
+      "name": "POSTECH Undergraduate Scholarship (international)",
+      "levels": ["ug"],
+      "amount": "Full tuition waiver; Pathfinder Voucher KRW 11,000,000 (for those entering from 2026); settlement grant, living allowance etc. with no amounts stated",
+      "covers": "Continues for up to 8 semesters if criteria are met",
+      "eligibility": "Those admitted through the international channel (not foreign nationals admitted through the domestic channel)",
+      "special": "Must have ≥12 credits in the previous term and GPA 3.3 or be at the 87th percentile",
+      "deadline": "",
+      "deadline_note": "The 2027 application calendar was not read",
+      "url": "https://postech.ac.kr/eng/admission-aid/scholarship_information.do"
+    }
+  ],
+  "unverified": [
+    "POSTECH graduate application rounds for 2027-28 and nearby years: not announced yet (latest: Round 2 of 2026-27 closed 11 Sep 2026; Round 1 closed 3 Apr 2026)",
+    "An announcement of 4 Sep 2026 adjusted the procedure for applicants from certain countries (not including Thailand) — no effect on Beam",
+    "Requirements for published papers/contacting professors in advance: the official page sets none; there is only an advisors list (an Excel file that could not be opened)",
+    "Actual tuition paid by/awarded to scholarship holders: the guide says TA/RA covers it but does not say whether in full",
+    "Unknown whether Kookmin University is a partner institution of POSTECH — this affects the application fee waiver and the Exchange Track",
+    "POSTECH bachelor's: the 2027 Spring guide was not opened (dates, language scores, documents, application fee); the application calendar loaded as an empty 2024 one; scholarship eligibility was read from the scholarship_information page",
+    "POSCO Global Scholarship: unknown whether Thai nationality is on the list (the guide does not list countries)",
+    "Postdoc and research engineer/staff jobs at POSTECH: no official page found (the GIST InnoCORE group website lists POSTECH as a possible workplace, but POSTECH is not one of the programme's 4 core institutes)"
+  ]
+}

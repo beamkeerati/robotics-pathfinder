@@ -1,0 +1,70 @@
+{
+ "inst": "ucl",
+ "checked": "2026-11-24",
+ "city": "London",
+ "currency": "GBP",
+ "monthly": {
+  "rent": {
+   "low": 1000,
+   "high": 1700,
+   "note": "Including utilities (Mastersportal, not a UCL site)"
+  },
+  "food": {
+   "low": 200,
+   "high": 350,
+   "note": "Groceries"
+  },
+  "transport": {
+   "low": 100,
+   "high": 200,
+   "note": "In London"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "other": {
+   "low": 170,
+   "high": 380,
+   "note": "Summed by us: entertainment 50–200 + eating out once a week 80–100 + gym 40–80"
+  }
+ },
+ "official_total": "",
+ "official": false,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "UKRI minimum doctoral stipend is £21,805 per year (London weighting £23,805) for 1 Oct 2026 according to the UKRI page, which does not mention tax; the University of Bristol research funding page states 'Payments are in the form of a stipend, which is not considered taxable income' and 'Full-time postgraduate research students are not deemed to be employed by the University' (used as evidence that the stipend is not taxed; money earned from teaching or as an employee is separate and may be taxed — not yet confirmed against an HMRC page)"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "UKRI - Get a studentship to fund your doctorate",
+   "url": "https://www.ukri.org/apply-for-funding/studentships-and-doctoral-training/get-a-studentship-to-fund-your-doctorate/"
+  },
+  {
+   "title": "University of Bristol - PhD studentships: terms and conditions",
+   "url": "https://www.bristol.ac.uk/fees-funding/postgraduate/terms-conditions/"
+  },
+  {
+   "title": "GOV.UK - Student visa: money you need (UKVI maintenance)",
+   "url": "https://www.gov.uk/student-visa/money"
+  },
+  {
+   "title": "Mastersportal - Costs of living in London for international students (not UCL)",
+   "url": "https://www.mastersportal.com/articles/3437/london-living-costs-international-students.html"
+  }
+ ],
+ "unverified": [
+  "Every UCL page tried returned 403, so these figures come from Mastersportal (not official): 'at least about £1,500 per month'",
+  "Search results say UCL estimates living costs at about £20,000 per postgraduate programme, but this was not opened",
+  "UKVI London £1,529 per month (GOV.UK) is the visa threshold, not a UCL budget",
+  "Insurance, phone: none"
+ ]
+}

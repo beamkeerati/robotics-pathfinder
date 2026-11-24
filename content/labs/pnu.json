@@ -1,0 +1,73 @@
+{
+  "inst": "pnu",
+  "directory": {"title": "ARAI Lab members page (ไม่สามารถเปิดหน้ารายชื่อ lab ของ PNU School of Mechanical Engineering ได้ เพราะ certificate ของเว็บ me.pusan.ac.kr ใช้ไม่ได้)", "url": "https://sites.google.com/view/arai-lab/members"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "arai",
+      "name": "Autonomous Robotics and Artificial Intelligence Laboratory (ARAI Lab)",
+      "pi": "Seung-Joon Yi",
+      "dept": "Department of Electrical Engineering",
+      "url": "https://sites.google.com/view/arai-lab",
+      "fields": ["legged", "humanoid", "manipulation", "planning", "rl"],
+      "fit": "medium",
+      "focus": "หุ่นยนต์บริการอัตโนมัติและ AI: ออกแบบกลไก, task/motion/path planning, machine learning และ language model สำหรับ HRI; หุ่นยนต์ที่เผยแพร่ได้แก่ PADWQ (quadruped ราคาถูก 3D-print ข้อต่อ quasi-direct drive ควบคุมแรงบิด 1 kHz, open source), ANUBIS (teleoperation แขนถอดได้, Humanoids 2025), LUCIO (home service ชนะ RoboCup@Home 2023), Delivery Bot แบบ balancing; PI ชนะ RoboCup humanoid / @Home หลายครั้งและเป็นผู้เชี่ยวชาญ AI ของ K-Humanoid Alliance",
+      "members": "ศาสตราจารย์ 1 · PhD 5 · MS 2 · ป.ตรี 9 · รวม 17 คนรวม PI (นับจากหน้า Members)",
+      "members_n": 17,
+      "intl": "ไม่พบข้อมูลบนเว็บ; เว็บเป็นภาษาอังกฤษ",
+      "alumni": "15 คน: Hyundai (Motors 3 · Rotem 2) · Kia 1 · HD Hyundai Marine Solution 1 · Yujin Robot 1 · LG Display 1 · Korea Zinc 1 · KIST 1 · OMRON Sinic X (โตเกียว) 1 · Korea University MS 1 · ตั้ง startup 1 · อยู่นิวซีแลนด์ 1 (ไม่มีรายการเข้า PhD ต่างประเทศชัดเจน)",
+      "join": "เว็บไม่มีหน้า recruiting; ห้อง 906 IT Building PNU; อีเมล PI seungjoon.yi@pusan.ac.kr (จากหน้าโปรไฟล์ที่เห็นในผลค้นหา) ควรติดต่อก่อนสมัครผ่านภาควิชา EE",
+      "levels": ["ms", "phd"],
+      "recent": ["ANUBIS: compact compliant humanoid mobile-manipulation / teleoperation system, IEEE-RAS Humanoids 2025", "PADWQ: PNU Adaptive Dynamic Walking Quadruped, Applied Sciences 2021", "Tidyboy team 1st place RoboCup@Home Incheon, ก.ค. 2026"],
+      "src": [{"title": "Lab home", "url": "https://sites.google.com/view/arai-lab"}, {"title": "Members", "url": "https://sites.google.com/view/arai-lab/members"}, {"title": "Robots", "url": "https://sites.google.com/view/arai-lab/robots"}, {"title": "News", "url": "https://sites.google.com/view/arai-lab/news"}],
+      "unverified": ["การรับนักศึกษาต่างชาติและ openings", "ว่า lab ทำ legged locomotion ต่อเนื่องหรือไม่ (PADWQ เป็นงานปี 2021, ข่าวล่าสุดเน้น RoboCup@Home / humanoid manipulation)", "ชื่อ PI ในหน้าข่าวสะกดว่า Seung-Joon Lee (ความไม่สอดคล้องของเว็บ) แต่ใช้ Yi ตามหน้า Members"]
+    },
+    {
+      "id": "pnuirl",
+      "name": "Interactive Robotics Laboratory (IRL)",
+      "pi": "",
+      "dept": "School of Mechanical Engineering",
+      "url": "https://sites.google.com/view/pnuirl/",
+      "fields": ["control", "manipulation", "soft", "medical"],
+      "fit": "low",
+      "focus": "หุ่นยนต์ที่โต้ตอบทางกายภาพอย่างปลอดภัย: กลไกและ actuation, soft/compliant structure, dynamic modeling, contact force estimation, force/impedance control, optimal/adaptive control และแนวทาง mechanics-control co-design / Physical AI; งานประยุกต์อุตสาหกรรม การแพทย์ wearable",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ",
+      "levels": [],
+      "recent": [],
+      "src": [{"title": "Lab home", "url": "https://sites.google.com/view/pnuirl/"}],
+      "unverified": ["ชื่อ PI", "สมาชิก", "alumni", "join", "ไม่ใช่งาน legged"]
+    },
+    {
+      "id": "hri",
+      "name": "HRI Lab (Human-Robot Interaction Lab)",
+      "pi": "Prof. Yang (mjyang@pusan.ac.kr)",
+      "dept": "School of Mechanical Engineering",
+      "url": "https://hripnu.github.io/",
+      "fields": ["hri", "perception", "medical"],
+      "fit": "low",
+      "focus": "robotic skin และ tactile sensor, physical human-robot interaction ทั้งตัวด้วย tactile AI, และ bio-signal (EMG) interface สำหรับฟื้นฟู; lab เปิดมีนาคม 2026 (ตามผลค้นหา)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ส่ง CV ไปที่ mjyang@pusan.ac.kr",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [{"title": "Lab home", "url": "https://hripnu.github.io/"}],
+      "unverified": ["ชื่อเต็มของ PI", "สมาชิก", "alumni", "ไม่ใช่งาน legged"]
+    }
+  ],
+  "funding": [
+    "ไม่ได้อ่านหน้าทุนทางการของ PNU สำเร็จ (ไฟล์ PDF ของ PNU ถูกล็อกรหัสผ่านและเว็บ me.pusan.ac.kr ติดปัญหา certificate)",
+    "จากผลค้นหาเท่านั้น (ยังไม่ยืนยัน): GKS university track ปี 2026 ของ PNU เปิดรับ 9 ก.พ. - 31 มี.ค. 2026 ต้องอายุต่ำกว่า 40 ปี และ GKS ทุกคนต้องได้ TOPIK ระดับ 3 ก่อนเริ่มสาขา; PNU เป็นมหาวิทยาลัยที่รับ GKS มากสุดในประเทศ (22 คนในปี 2026 ตามผลค้นหา)",
+    "จากผลค้นหา: GKS ครอบคลุมค่าเล่าเรียน, ภาษา 1 ปี, ตั๋วเครื่องบิน และเบี้ยเลี้ยงรายเดือน (ปี 2025 หลักสูตรปริญญา 1,000,000 วอน/เดือน; ยังไม่ยืนยันตัวเลข 2026)",
+    "จากผลค้นหา: ทุนของ GSIS (คณะนานาชาติ) ลด 50% ของค่าเล่าเรียนเทอมแรก และ 50% ต่อมาหาก GPA 3.7 ขึ้นไป; เป็นเอกสารเฉพาะโปรแกรม ไม่ใช่ทุนสายวิศวกรรม",
+    "ไม่พบหน้าทางการที่ระบุทุน tuition waiver + stipend สำหรับนักศึกษาต่างชาติสายวิศวกรรมแบบ IST; stipend มาจาก lab / โครงการวิจัยของอาจารย์"
+  ],
+  "funding_src": [],
+  "notes": "PNU เป็นมหาวิทยาลัยแห่งชาติ ไม่ใช่สถาบัน IST จึงไม่มีทุน full waiver + stipend อัตโนมัติ ต้องพึ่ง GKS หรือเงิน lab ผลค้นหาระบุว่าภาควิชา Mechanical Engineering มี Reinforcement Learning-Driven Robotics Lab (Prof. Jong-Hyeok Park; โปรไฟล์ที่เจอระบุ RL algorithms, legged locomotion ของ quadruped/humanoid) แต่เปิดหน้า me.pusan.ac.kr ไม่ได้และไม่พบเว็บ lab จึงไม่ได้ใส่เป็น lab ในไฟล์นี้ — ควรตรวจเองที่ https://me.pusan.ac.kr (ผลค้นหายังไม่ยืนยันว่าโปรไฟล์นั้นเป็นคนเดียวกับหัวหน้า lab) ไม่ได้สำรวจ lab อื่นในคณะวิศวกรรม (Intelligent Robot Lab ของ Jang Myung Lee เว็บ robotics.ee.pusan.ac.kr เชื่อมต่อไม่ได้, Measurement & Control Lab ของ Min Cheol Lee ที่กล่าวถึงการควบคุม humanoid)"
+}

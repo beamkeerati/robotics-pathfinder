@@ -1,0 +1,53 @@
+{
+  "inst": "nagoya",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "จำนวนที่ว่างรับ (number of available places) ของปริญญาเอก Graduate School of Engineering ภาควิชา Mechanical Systems Engineering รอบสอบปกติเข้า เม.ย. 2025",
+      "value": "14 คน (Micro-Nano Mechanical Science and Engineering 8 · Aerospace Engineering 8 · Electrical Engineering 9 · Information and Communication Engineering 8)",
+      "year": "2025",
+      "official": true,
+      "note": "เป็นจำนวนที่ว่างรับทุกสัญชาติ ไม่ใช่จำนวนผู้สมัครหรืออัตราการรับ",
+      "src": {
+        "title": "Guidelines for Admission to Doctoral Program, April 2025 Entrance (PDF)",
+        "url": "https://www.engg.nagoya-u.ac.jp/prospective/doc/dc/3.pdf"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "ทุน THERS (JST SPRING ของ Nagoya) รอบ AY2027 รอบที่ 1: จำนวนที่รับ",
+      "value": "ประมาณ 70 คน (เฉพาะสัญชาติญี่ปุ่นและกลุ่ม Category 1)",
+      "year": "2027",
+      "official": true,
+      "note": "ไม่มีที่ว่างสำหรับนักศึกษาต่างชาติวีซ่านักเรียน; ไม่พบจำนวนผู้สมัคร",
+      "src": {
+        "title": "THERS MNS Program application guidelines 2027 (PDF)",
+        "url": "https://dec.nagoya-u.ac.jp/phd-mns/wp/wp-content/uploads/2026/02/e02.ApplicationGuidelines_2027-1-1.pdf"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "G30 Automotive Engineering Graduate Program (ป.โท) ปีการศึกษา 2027: จำนวนที่รับ",
+      "value": "'Limited' ทั้ง Mechanical Systems Engineering และ Electrical Engineering (ไม่ระบุตัวเลข); มีรอบเดียว",
+      "year": "2027",
+      "official": true,
+      "note": "ไม่พบสถิติผู้สมัคร/ผู้รับเข้าของ ป.โท G30; ตาราง Admission rate ที่พบเป็นของระดับ ป.ตรี จึงไม่นำมาใส่",
+      "src": {
+        "title": "G30 Automotive Engineering Graduate Program — admission requirements (PDF)",
+        "url": "https://admissions.g30.nagoya-u.ac.jp/wp-content/uploads/2026/10/01_AY2027_G30_MAutoE_AdmissionRequirement.pdf"
+      }
+    }
+  ],
+  "signals": [
+    "G30 ป.โทต้องติดต่ออาจารย์ก่อนสมัครและแนบอีเมลโต้ตอบเป็นเอกสารบังคับ — การไม่มีอาจารย์รับเป็นจุดคัดออกจริง",
+    "ป.เอกสาย robotics ใน Graduate School of Engineering ไม่มีโปรแกรม G30 — ต้องผ่านการสอบของภาควิชา (ข้อเขียน/ปากเปล่า)",
+    "ทุน SPRING (THERS) ของ Nagoya รอบ AY2027 ปิดสำหรับนักศึกษาต่างชาติวีซ่านักเรียน"
+  ],
+  "read": "(ประเมิน ไม่ใช่ข้อเท็จจริง) ไม่พบตัวเลขอัตราการรับของ Nagoya ในระดับที่ใช้ได้; อุปสรรคจริงน่าจะเป็นการหาอาจารย์ที่รับและทุน (MEXT หรือ JSPS DC) มากกว่าตัวเลขรับเข้า — และแล็บ locomotion โดยตรงยังไม่ชัดที่ Nagoya",
+  "unverified": [
+    "จำนวนผู้สมัคร/ผู้รับเข้าของ ป.โทและ ป.เอก Graduate School of Engineering",
+    "สถิติ research student, intern และ postdoc",
+    "จำนวนผู้สมัคร/ผู้ได้ MEXT ของ Nagoya และของไทย (หน้าสถานทูตเปิดไม่ได้)"
+  ]
+}

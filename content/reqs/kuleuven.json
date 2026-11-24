@@ -1,0 +1,161 @@
+{
+  "inst": "kuleuven",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Master of Mechanical Engineering, Master of Electrical Engineering (คณะ Engineering Science), Master of Artificial Intelligence (ภาควิชา CS) สอนเป็นภาษาอังกฤษ; ไม่มีหลักสูตรชื่อ Robotics ในรายการของคณะ",
+      "language": [
+        "คณะ Engineering Science: IELTS รวม 7 และไม่มีส่วนใดต่ำกว่า 6.5",
+        "TOEFL iBT สอบก่อน 21 ม.ค. 2026: รวม 94 และแต่ละส่วนไม่ต่ำกว่า 22; สอบตั้งแต่ 21 ม.ค. 2026 (สเกลใหม่): รวม 5 และแต่ละส่วนไม่ต่ำกว่า 4.5",
+        "Cambridge English Exam (CAE) 185 และแต่ละส่วนไม่ต่ำกว่า 176",
+        "ยกเว้นถ้าจบปริญญา/มัธยมจาก AU, แคนาดา (ส่วนที่พูดอังกฤษ), IE, NZ, UK, US และทรานสคริปต์ยืนยันว่าเรียนเป็นอังกฤษทั้งหมด",
+        "ถ้าผลสอบยังไม่ออก ใบจองสอบพอให้เริ่มดำเนินการได้"
+      ],
+      "academic": [
+        "ปริญญาตรีที่ตรงกับหลักสูตร (ดูแท็บ Admission requirements ของแต่ละโปรแกรมใน programme guide ซึ่งไม่ได้อ่านรายละเอียด)",
+        "Mechanical Engineering (หน้าภาควิชา MECH): GRE บังคับตั้งแต่ปีการศึกษา 2022-23 'ไม่มีข้อยกเว้น' ไม่มีเกณฑ์คะแนนที่เผยแพร่",
+        "AI master: หน้าสมัครไม่ระบุ GRE/ระดับภาษา/พื้นฐานปริญญาตรี (ต้องดู admission criteria)",
+        "Admissions คัดกรองก่อน (การเรียนเดิม ผลสอบภาษาและ GRE GPA) แล้ว programme director ตัดสิน"
+      ],
+      "special": [
+        "ไม่ต้องมีอาจารย์ตอบรับก่อนสมัคร ป.โท",
+        "จดหมายแนะนำเป็นทางเลือก (หน้า MECH)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ ใบสมัครผ่านระบบออนไลน์เท่านั้น (เอกสารที่ส่งตรงถึงภาควิชาไม่ถูกตรวจ)",
+        "ทุนยกเว้นค่าเล่าเรียน (Faculty of Engineering Science fee waiver) พิจารณาอัตโนมัติสำหรับ non-EEA ทุกคน ไม่ต้องสมัคร"
+      ],
+      "docs": [
+        "ทรานสคริปต์ ปริญญา ผลภาษา และ GRE (MECH)",
+        "ผู้สมัครไม่มีวุฒิจาก Flemish ใช้เครื่องมือสมัครออนไลน์สำหรับนักศึกษาต่างชาติ",
+        "ไฟล์ที่สมัครถูกลบหลังคณะกรรมการตัดสิน (GDPR)"
+      ],
+      "deadlines": [
+        { "label": "ปีการศึกษา 2027-28: non-EEA สมัครหลักสูตรภาษาอังกฤษ", "date": "2027-03-01", "note": "ปิดเด็ดขาด; EEA/non-EEA ที่อยู่เบลเยียม 1 มิ.ย. 2027; ultimate 22 ก.ย. 2027" }
+      ],
+      "fees": "ค่าเล่าเรียน non-EEA 2026-27: € 9,493.92 ต่อปี (AI master ที่ 60 หน่วยกิต; หน้าอื่นระบุ 9,493.90); อัตราลด €5,613.12 ถ้าไม่เคยทำงานและลงทะเบียนภายใน 2 ปีหลังจบปริญญา; คณะ Engineering Science ลดค่าเล่าเรียนเหลือ €3,252.72 ต่อปี (2026-27) ให้ผู้ได้ fee waiver; ค่าสมัครไม่พบในหน้าที่อ่าน",
+      "how": "เลือกโปรแกรม ตรวจแท็บ Admission requirements สอบ IELTS/TOEFL และ GRE (ถ้าโปรแกรมต้องการ) แล้วสมัครผ่าน KU Leuven online application ก่อน 1 มี.ค. 2027; ถ้าต้องการทุน Master Mind/ASEAN ให้ส่ง Candidacy Form และลงทะเบียนทุนก่อน 15 ม.ค. 2027",
+      "src": [
+        { "title": "Prerequisites for degree-seeking students (Engineering Science)", "url": "https://eng.kuleuven.be/en/study/prospective-students/degree-seeking-students/prerequisites-for-degree-seeking-students" },
+        { "title": "Application procedure for international students (MECH)", "url": "https://www.mech.kuleuven.be/en/education-mech/international-students-1/application-procedure-for-international-students" },
+        { "title": "Master of Artificial Intelligence: application", "url": "https://wms.cs.kuleuven.be/cs/studeren/master-artificial-intelligence/application" }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral Programme in Engineering Science (Arenberg Doctoral School) ภาษาอังกฤษ",
+      "language": [
+        "ต้องมีภาษาอังกฤษดีพอทำวิจัย; หน้ากลางไม่ระบุคะแนนบังคับ",
+        "ตัวอย่างระดับคณะ: Institute of Philosophy ใช้ TOEFL 100 หรือ IELTS 7.0 (ไม่มีส่วนต่ำกว่า 6.0) (ไม่ใช่ข้อกำหนดของคณะวิศวะ)"
+      ],
+      "academic": [
+        "ปริญญาโทที่เกี่ยวข้อง (หรือเทียบเท่าต่างประเทศ) ด้วยระดับอย่างน้อย 'distinction' หรือมีผลงานตีพิมพ์/ผลงานออกแบบคุณภาพสูง หรือผ่านการสอบ predoctoral ด้วย distinction",
+        "ไม่มี GRE/GPA ตัวเลขที่ระบุในหน้า"
+      ],
+      "special": [
+        "สมัครได้เฉพาะเมื่อมี KU Leuven supervisor เป็นผู้เริ่มขั้นตอน (ระบบส่งลิงก์ส่วนตัวให้ผู้สมัคร)",
+        "สมัครตำแหน่งว่างบน KU Leuven jobsite (มีเงินทุนผ่านอาจารย์แล้ว) หรือเขียนถึงอาจารย์โดยตรงด้วยข้อเสนอเอง",
+        "ไม่มีกำหนดปิดรับทั่วไป (อาจารย์/โครงการอาจมีเอง)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ (ผลงานตีพิมพ์ใช้เป็นหนึ่งทางเข้าแทนปริญญาโทถ้าไม่มี distinction)"
+      ],
+      "docs": [
+        "ปริญญา ทรานสคริปต์ จดหมายแรงจูงใจ CV และข้อเสนอวิทยานิพนธ์หรือคำอธิบายตำแหน่งงาน (ตามผลค้นหา; ไม่ได้อ่านหน้า requested documents)"
+      ],
+      "deadlines": [],
+      "fees": "ตำแหน่งบน jobsite มีเงินทุนผ่านอาจารย์ผู้ดูแล; ทุน FWO PhD fellowship ผลค้นหาระบุอย่างน้อย €2,600 ต่อเดือนสุทธิ (ปี 2026; call 2027 ผลค้นหาว่า €2,700) ไม่ได้เปิดอ่านหน้า FWO (certificate ผิดพลาด) จึงไม่ยืนยัน",
+      "how": "ค้นหาตำแหน่ง PhD ที่เปิดใน KU Leuven jobsite หรือเขียนถึงอาจารย์โดยตรงเพื่อให้อาจารย์เริ่มคำขอ; ผู้สมัครกรอกฟอร์มผ่านลิงก์ส่วนตัวและแนบเอกสารตามที่ระบุ",
+      "src": [
+        { "title": "Application instructions for doctoral programmes", "url": "https://www.kuleuven.be/english/apply/application-instructions/instructions-doctoral" },
+        { "title": "Doctoral Programme in Engineering Science: admission requirements", "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_50046649/toelatingsvoorwaarden" }
+      ]
+    },
+    "intern": {
+      "programmes": "Research internship / Visiting Scholar กับกลุ่มวิจัย (ทำวิจัยกับ KU Leuven professor)",
+      "language": ["ไม่ระบุคะแนนภาษาในหน้าที่อ่าน"],
+      "academic": [
+        "Research Internship (ฐานข้อมูลกลาง): นักศึกษาปริญญาตรี/โท/เอกที่มีผลการเรียนดี ต้องสังกัดมหาวิทยาลัยพันธมิตรและมหาวิทยาลัยบ้านเกิดสนับสนุน",
+        "หน้าที่อ่านไม่ได้ระบุว่ามหาวิทยาลัยไทยเป็นพันธมิตรหรือไม่; ถ้าไม่ใช่ ให้ไปแบบอิสระเป็น Visiting Scholar",
+        "Visiting Scholar: ไม่ได้ระบุคุณสมบัติด้านวุฒิ; พำนักได้สูงสุด 90 วัน ไม่ต่อได้"
+      ],
+      "special": [
+        "ต้องได้รับข้อตกลงจาก KU Leuven supervisor ก่อน: อาจารย์เป็นผู้เริ่มสมัครให้ ผู้สมัครกรอกเองไม่ได้",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์",
+        "ยื่นใบสมัคร internship อย่างน้อย 5 เดือนก่อนเริ่ม (ตามผลค้นหา)"
+      ],
+      "docs": ["เอกสารตามหน้า requested documents ส่งให้อาจารย์ผู้ดูแล; ได้รับ invitation letter และเอกสารประกันการเดินทางสำหรับ non-EEA"],
+      "deadlines": [],
+      "fees": "Visiting Scholar มีค่าลงทะเบียน (ผลค้นหา/หน้า internship ระบุ €100); ผู้ที่ผ่านฐานข้อมูล internship ได้ยกเว้นค่าเล่าเรียน; หน้านี้ไม่ได้ระบุเงินเบี้ยเลี้ยง",
+      "how": "ติดต่อ professor ที่ KU Leuven ตกลงโครงการ แล้วให้อาจารย์เริ่มลงทะเบียน Visiting Scholar; รับ invitation letter แล้วขอวีซ่าและจัดที่พัก (ไม่มีกำหนดปิดรับทั่วไป)",
+      "src": [
+        { "title": "Are you eligible for a research internship", "url": "https://www.kuleuven.be/global/going-abroad/incomingstudentmobility/researchinternships/eligibility" },
+        { "title": "Application instructions for visiting scholars", "url": "https://www.kuleuven.be/english/apply/application-instructions/application-instructions-visiting-scholars" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Master Mind Scholarship (2027-28, ข้อมูลเบื้องต้น)",
+      "levels": ["ms"],
+      "amount": "€10,750 เหมาไปตลอดหลักสูตร",
+      "covers": "หนึ่งปีสำหรับ master 60 ECTS หรือสองปีสำหรับ 120 ECTS; เปิด 3 ทุน; ทุกสัญชาติ",
+      "eligibility": "GPA สูงและศักยภาพทางวิชาการ; ปริญญาเดิมจากสถาบันนอก Flanders; ต้องพิสูจน์ภาษาอังกฤษ (ยกเว้นเรียนอังกฤษใน AU/CA/IE/NZ/UK/US)",
+      "special": "ยื่นพร้อมใบสมัครโปรแกรม + Candidacy Form + ลงทะเบียนทุนออนไลน์; รวมพิจารณา Inspiring the Outstanding และ ASEAN อัตโนมัติ; ห้ามรับทุนเต็มจำนวนอื่นจาก KU Leuven/รัฐบาลเบลเยียม/EC; ผู้ได้เลือกชื่อต้องส่งวิดีโอ 1 นาที; หน้าไม่ระบุผลงานตีพิมพ์",
+      "deadline": "2027-01-15",
+      "deadline_note": "23:59 CET; แจ้ง nominee 10 มี.ค.; วิดีโอ 16 มี.ค.; ผลปลาย มี.ค. 2027",
+      "url": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship"
+    },
+    {
+      "name": "KU Leuven ASEAN Scholarship",
+      "levels": ["ms"],
+      "amount": "ยกเว้นค่าเล่าเรียนทั้งหมด (จ่ายเฉพาะค่าธรรมเนียม €140 ต่อปี) + €4,000 allowance ตลอดหลักสูตร",
+      "covers": "1 ทุนต่อปี; 1 ปี (60 ECTS) หรือ 2 ปี (120 ECTS)",
+      "eligibility": "สัญชาติบรูไน กัมพูชา ติมอร์ตะวันออก อินโดนีเซีย ลาว มาเลเซีย เมียนมา ฟิลิปปินส์ สิงคโปร์ ไทย เวียดนาม และต้อง 'พำนักอยู่ในประเทศเหล่านี้ตอนสมัคร' (ผู้สมัครอยู่เกาหลี ให้ตรวจสอบกับ KU Leuven); GPA สูง; ภาษาอังกฤษ",
+      "special": "ห้ามรวมกับทุนเต็มจำนวนอื่นของ KU Leuven/รัฐบาลเบลเยียม/EC; ใช้ใบสมัครเดียวกับ Master Mind (nominee ต้องเข้ารอบ Master Mind); วิดีโอ 1 นาที; หน้าไม่ระบุผลงานตีพิมพ์",
+      "deadline": "2027-01-15",
+      "deadline_note": "23:59 CET สำหรับปีการศึกษา 2027-28; แจ้ง nominee 10 มี.ค. 2027",
+      "url": "https://www.kuleuven.be/scholarships/year/2027-2028/ku-leuven-asean-scholarship"
+    },
+    {
+      "name": "Inspiring the Outstanding Scholarship",
+      "levels": ["ms"],
+      "amount": "€13,200 ต่อปีการศึกษา สูงสุด 2 ปี + ยกเว้นค่าเล่าเรียน (จ่าย admin ~€140 ต่อปี)",
+      "covers": "1 ปีสำหรับ master 60 ECTS หรือ 2 ปีสำหรับ 120 ECTS ทุกสัญชาติ",
+      "eligibility": "GPA และผลงานวิชาการสูง; ปริญญาเดิมจากสถาบันนอก Flanders; ภาษาอังกฤษ (ยกเว้นตามประเทศที่เรียนภาษาอังกฤษ)",
+      "special": "สมัครแยกไม่ได้ ใช้ใบสมัคร Master Mind; ห้ามรวมกับทุนเต็มจำนวนอื่นของ KU Leuven/รัฐบาลเบลเยียม/EC; หน้าไม่ระบุผลงานตีพิมพ์",
+      "deadline": "2027-01-15",
+      "deadline_note": "23:59 CET สำหรับ 2027-28; ผลปลาย มี.ค.",
+      "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship"
+    },
+    {
+      "name": "Science@Leuven Scholarship",
+      "levels": ["ms"],
+      "amount": "€12,000 ต่อปีการศึกษา สูงสุด 2 ปี + ลดค่าเล่าเรียนเหลือ €3,252.72 (2026-27) สำหรับ non-EEA",
+      "covers": "ปีที่ 2 ต่อเมื่อผลปีแรกดี",
+      "eligibility": "ปริญญาตรีจากมหาวิทยาลัยนอกเบลเยียม ผลเทียบ KU Leuven Distinction; ไม่เคยเรียน/ทำงาน KU Leuven; ยังไม่มีปริญญาโท/เอก",
+      "special": "ครอบคลุมเฉพาะ Astronomy, Biology, Biophysics/Biochemistry/Biotechnology, Chemistry, Mathematics, Physics, Statistics and Data Science, Sustainable Development (ไม่รวมวิศวกรรมหรือ AI จึงใช้ไม่ได้กับ Mechanical/Electrical/AI); ต้องเป็น ambassador ของโปรแกรม; จดหมายอ้างอิง 2 ฉบับ",
+      "deadline": "2027-02-15",
+      "deadline_note": "เปิด 1 ต.ค. 2026; ผลต้นเดือน พ.ค. 2027",
+      "url": "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship"
+    },
+    {
+      "name": "Faculty of Engineering Science Fee Waiver",
+      "levels": ["ms"],
+      "amount": "ลดค่าเล่าเรียนเหลือ €3,252.72 ต่อปี (2026-27)",
+      "covers": "ลดค่าเล่าเรียน non-EEA บางส่วน",
+      "eligibility": "พิจารณาอัตโนมัติสำหรับนักศึกษา non-EEA ทุกคนตามผลการเรียน (จำนวนจำกัด)",
+      "special": "ไม่ต้องสมัคร (หน้า MECH ระบุว่าแจ้งผลทางอีเมลปลาย พ.ค.); ไม่รวมเป็นทุนครองชีพ",
+      "deadline": "",
+      "deadline_note": "ไม่มีวันสมัคร (พิจารณาอัตโนมัติ)",
+      "url": "https://www.mech.kuleuven.be/en/education-mech/international-students-1/application-procedure-for-international-students"
+    }
+  ],
+  "unverified": [
+    "GRE สำหรับ Master of Electrical Engineering และ Mechanical Engineering ปัจจุบัน: หน้า MECH ระบุว่าบังคับตั้งแต่ปี 2022-23 แต่ไม่ได้ยืนยันรอบ 2027-28 กับ programme guide",
+    "ข้อกำหนดพื้นฐานปริญญาตรี/ภาษา/ GRE ของ Master of AI: หน้าสมัครไม่ระบุ (ลิงก์ไป admission criteria ซึ่งไม่ได้อ่าน)",
+    "ค่าสมัครปริญญาโท KU Leuven: ไม่พบในหน้าที่อ่าน",
+    "ASEAN Scholarship ข้อกำหนด 'พำนักในประเทศอาเซียนตอนสมัคร': ผู้สมัครกำลังอยู่เกาหลีใต้ จึงอาจไม่ผ่าน ต้องสอบถาม KU Leuven; รายชื่อโปรแกรมที่มีสิทธิ์ (eligible programmes) ไม่ได้อ่าน",
+    "IRO / Global Minds PhD scholarship (KU Leuven Global): อ่านหน้าแล้วไม่พบรายชื่อประเทศที่มีสิทธิ์หรือจำนวนเงิน; ผลค้นหาว่ามุ่งประเทศ OECD DAC กลุ่มรายได้ต่ำ/ปานกลางค่อนต่ำ และต้องมี co-promoter ในประเทศบ้านเกิด จึงอาจไม่รวมไทย; กำหนดผลค้นหา 4 ก.พ. 2027",
+    "FWO PhD fellowship: หน้า fwo.be โหลดไม่สำเร็จ (certificate error) ตัวเลข €2,600/€2,700 จากผลค้นหาเท่านั้น",
+    "Postdoctoral Mandate (PDM) และ MSCA ที่ KU Leuven: หน้า research.kuleuven.be/gedocumenteerd/en/41522 ตอบ HTTP 500 จึงไม่ได้ใส่ระดับ postdoc; ข้อมูลจากผลค้นหาเท่านั้น",
+    "หน้า eng.kuleuven.be ไม่ระบุวันปิดรับ non-EEA และเอกสาร (ใช้หน้า MECH)",
+    "ผลงานตีพิมพ์/ความเห็นอาจารย์สำหรับ PhD ของคณะ Engineering Science: หน้า onderwijsaanbod ไม่ระบุภาษาอังกฤษ อาจารย์ที่ปรึกษา หรือทุน",
+    "Erasmus Mundus ที่ KU Leuven: ไม่ได้ค้นหา"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "inst": "mit",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "จำนวนใบสมัคร graduate ทุกโปรแกรมของ MIT (รวม master's, PhD, professional)",
+      "value": "ราว 40,000 ใบสมัครในปี 2024 ('just over 40,000')",
+      "year": "2024",
+      "official": true,
+      "note": "รวมทุกโปรแกรมและทุกสัญชาติ ไม่แยก EECS/MechE/AeroAstro",
+      "src": {
+        "title": "OGE – About MIT",
+        "url": "https://oge.mit.edu/graduate-admissions/about-mit/"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "จำนวนนักศึกษา graduate ที่เข้าใหม่ต่อปีและที่ลงทะเบียนอยู่",
+      "value": "~2,000 คนเข้าโปรแกรม graduate ต่อปี · ~7,344 คนลงทะเบียนอยู่",
+      "year": "2026",
+      "official": true,
+      "note": "หน้าไม่ได้ระบุอัตรารับ; ตัวเลขทั้งสองเป็นของทุกโปรแกรม (ผมไม่คำนวณอัตรารับเอง)",
+      "src": {
+        "title": "OGE – About MIT",
+        "url": "https://oge.mit.edu/graduate-admissions/about-mit/"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "EECS – จำนวนนักศึกษา PhD ทั้งหมดในภาควิชา",
+      "value": "ประมาณ 700 คน (largest department in School of Engineering)",
+      "year": "2026",
+      "official": true,
+      "note": "ไม่ใช่จำนวนรับต่อปี",
+      "src": {
+        "title": "EECS – Admission Process",
+        "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/"
+      }
+    },
+    {
+      "level": "intern",
+      "what": "MSRP 2027 – เกณฑ์ GPA ของผู้เข้าร่วมทั่วไป",
+      "value": "GPA ≥ 3.5 'typical among admitted participants'; รับเฉพาะ undergrad ที่เรียนในสหรัฐ",
+      "year": "2027",
+      "official": true,
+      "note": "Beam ไม่เข้าเกณฑ์; ไม่เผยแพร่จำนวนผู้สมัคร",
+      "src": {
+        "title": "MSRP – FAQ",
+        "url": "https://oge.mit.edu/msrp/frequently-asked-questions/"
+      }
+    }
+  ],
+  "signals": [
+    "EECS FAQ: 'Admission is extremely competitive' และไม่รับเอกสารเพิ่มเติม (รางวัล บทความ จดหมายเกิน) เพราะใบสมัครมีจำนวนมาก",
+    "AeroAstro: 'จะไม่รับนักศึกษามากกว่าที่อาจารย์รับเป็นที่ปรึกษาได้' แม้ประวัติยอดเยี่ยม — การรับเข้าขึ้นกับที่ว่างของอาจารย์",
+    "Robot Locomotion Group, Biomimetics และ REx Lab ให้ติดต่อ 'หลังรับเข้า' เท่านั้น; EECS ห้ามอาจารย์คุยเรื่องทุน/ที่ปรึกษากับผู้ยังไม่ได้รับเข้า",
+    "ไม่มี terminal master's ใน EECS ผู้ที่จะเข้า EECS ต้องแข่งขันเข้า PhD โดยตรง",
+    "MIT เองระบุว่าเงินช่วยเหลือสำหรับต่างชาติอาจจำกัดและ RA/TA อาจไม่พอค่าใช้จ่ายใน Boston"
+  ],
+  "read": "ประเมิน (ไม่ใช่ข้อเท็จจริง): MIT เป็นหนึ่งในที่ที่แข่งขันสูงสุดและไม่พบสถิติอัตรารับของ EECS/MechE/AeroAstro; สำหรับ Beam ที่จะจบโทจาก Kookmin สมัครได้ในรอบ Dec 2028 ซึ่งต้องพึ่งผลงานวิจัย (ICRA/IROS/RA-L) และจดหมายแนะนำเป็นหลัก ฝึกงานช่วงเรียนโทแทบต้องอาศัยการเชิญจากอาจารย์เพราะ MSRP ปิดไว้.",
+  "unverified": [
+    "สถิติผู้สมัคร/ผู้รับ/ผู้ลงทะเบียนรายภาควิชา (EECS, MechE, AeroAstro)",
+    "อัตรารับ PhD เฉพาะนักศึกษาต่างชาติ",
+    "จำนวน visiting student ต่อปี",
+    "สถิติ postdoc / job"
+  ]
+}

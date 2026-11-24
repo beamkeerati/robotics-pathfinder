@@ -1,0 +1,322 @@
+{
+  "inst": "sciencetokyo",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "International Graduate Program (IGP) ของ Institute of Science Tokyo สอนเป็นภาษาอังกฤษ ไม่ต้องใช้ภาษาญี่ปุ่น: IGP(A) Theme Focused หลักสูตร 'Super-smart society (IPSSS)' ของ School of Engineering ครอบคลุม Mechanical, Systems and Control, Electrical and Electronic, Information and Communications, Industrial Engineering (ปริญญาโท+เอกแบบ integrated M+D 3–5 ปี, เข้าเรียน Fall) และ IGP(C) ปริญญาโทของ 18 ภาควิชา (เข้า Spring/Fall)",
+      "language": [
+        "ตั้งแต่รอบเข้า Spring 2025 IGP ไม่ต้องยื่นคะแนนสอบภาษาอังกฤษ มหาวิทยาลัยประเมินภาษาอังกฤษจากสัมภาษณ์/ข้อสอบ แต่ทุนบางทุนหรืออาจารย์ที่ออก consent letter อาจขอคะแนน (IGP FAQ)",
+        "ทุน MEXT (ผ่าน IGP(A)) ต้องมีภาษาอังกฤษระดับ CEFR B2 ขึ้นไปหรือเทียบเท่า",
+        "ทุน ADB-JSP ต้องยื่นคะแนน TOEFL iBT / TOEIC L&R / IELTS Academic (อายุผลสอบไม่เกิน 2 ปี) หรือใบรับรองว่าเรียนเป็นภาษาอังกฤษ",
+        "JASSO Honors Scholarship ต้องมี JLPT N1/N2 หรือ EJU > 200 หรือภาษาอังกฤษเกิน B2 (เช่น IELTS > 5.5, TOEFL iBT > 72)"
+      ],
+      "academic": [
+        "หน้า IGP(A)/IGP(C) ไม่ระบุเกรดขั้นต่ำและไม่ระบุคุณสมบัติโดยละเอียด (ต้องดู Application Guide PDF ซึ่งอ่านไม่ได้) และมีแบบฟอร์ม 'Application for Individual Assessment of Admission Eligibility' สำหรับผู้ที่ไม่เข้าเกณฑ์มาตรฐาน",
+        "ทุน MEXT (University Recommendation): GPA ขั้นต่ำ 2.30 จาก 3.00 ในปริญญาล่าสุด, อายุไม่เกิน 34 ปี ณ 1 เม.ย. ของปีแรกที่รับทุน",
+        "ไม่พบข้อกำหนด GRE บนหน้าที่อ่านได้"
+      ],
+      "special": [
+        "ต้องได้ consent letter จากอาจารย์ที่ปรึกษาก่อนสมัคร (ส่งให้ Admissions Division ภายในกำหนด แล้วจึงได้ URL/token ของระบบสมัคร); อาจารย์ต้องอยู่ในรายชื่อ IGP faculty ของภาควิชา; ค้นอาจารย์ได้จากฐานข้อมูลนักวิจัยของสถาบัน (STRDB)",
+        "ต้องส่งแบบฟอร์ม Field of Study and Study Program และ Evaluation sheet with Recommendation",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์",
+        "ไม่ต้องรู้ภาษาญี่ปุ่น มีคลาสภาษาญี่ปุ่นให้เป็นประจำ"
+      ],
+      "docs": [
+        "Application Guide (PDF ล่าสุด) — อ่านไม่ได้ในรอบนี้จึงไม่ได้ลิสต์เอกสารครบ",
+        "Field of Study and Study Program form",
+        "Evaluation sheet with Recommendation",
+        "Application for Individual Assessment of Admission Eligibility (ถ้าจำเป็น)",
+        "Consent letter จากอาจารย์",
+        "ตอนเข้าเรียนต้องมี graduation certificate และ transcript ภาษาอังกฤษ"
+      ],
+      "deadlines": [
+        {"label": "IGP(A) เข้า Fall 2027 (รอบล่าสุด)", "date": "2026-11-22", "note": "ส่ง consent letter ภายใน 2026-11-15; ประกาศผล 2027-03-03; ปิดรับไปแล้ว"},
+        {"label": "IGP(C) เข้า Spring 2027 (รอบล่าสุด)", "date": "2026-10-11", "note": "ส่ง consent letter ภายใน 2026-10-04; ประกาศผล 2026-12-03; รอบถัดไปของ IGP(C) เปิดเดือน ม.ค. 2027"}
+      ],
+      "fees": "ค่าสมัคร JPY 30,000 · ค่าแรกเข้า JPY 282,000 · ค่าเล่าเรียน JPY 635,400 ต่อปี (หน้าเก่าของ Tokyo Tech เตือนว่าอาจเปลี่ยน; หน้า IGP ไม่ระบุค่าสมัคร) นักศึกษาต่างชาติที่ออกค่าใช้จ่ายเองขอเลื่อนชำระได้ และขอยกเว้นค่าเล่าเรียนได้ยกเว้นภาคแรก ผู้ได้ทุน MEXT ได้รับยกเว้น",
+      "how": "หาอาจารย์จากฐานข้อมูลนักวิจัย ติดต่อขอ consent letter → ส่ง consent letter ให้ Admissions Division เพื่อรับ URL/token → กรอกใบสมัครออนไลน์และชำระผ่าน e-shiharai.net → ประกาศผลทางอีเมล หลังรับเข้า มหาวิทยาลัยยื่น COE ให้ (ใช้เวลาราว 6–8 สัปดาห์)",
+      "src": [
+        {"title": "International Graduate Program (A) — Theme Focused", "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/igp/igp-a"},
+        {"title": "International Graduate Program (C) — Spring/Fall intake", "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c"},
+        {"title": "IGP FAQ", "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-faq.html"},
+        {"title": "Tuition and fees (Prospective students)", "url": "https://www.titech.ac.jp/english/student-support/prospective-students/tutiton"},
+        {"title": "Preparations for IGP students (privately funded)", "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/preparations-igp-privately"}
+      ]
+    },
+    "phd": {
+      "programmes": "ปริญญาเอกสาขา Mechanical / Systems and Control / Electrical ฯลฯ ของ School of Engineering สอนเป็นภาษาอังกฤษผ่าน IGP: IGP(B) Early Application (สำหรับผู้ที่ขอทุนจากรัฐบาลหรือองค์กรในประเทศตนเอง สมัครก่อนเข้าปริญญาเอก เข้า Fall) และ IGP(C) (ปริญญาโท 2 ปีต่อเอก 3 ปี; ตัวเลือกปริญญาเอกขึ้นกับภาควิชา) ส่วน IGP(A) แบบ integrated ผู้ที่จบปริญญาโทแล้วสมัครเฉพาะปริญญาเอกไม่ได้",
+      "language": [
+        "IGP ไม่ต้องยื่นคะแนนภาษาอังกฤษตั้งแต่ Spring 2025 แต่ทุนหรืออาจารย์อาจขอ; หน้า IGP(B) ก็ไม่ระบุคะแนนภาษาอังกฤษ",
+        "ไม่ต้องใช้ภาษาญี่ปุ่น เพราะการสอนและสัมมนาเป็นภาษาอังกฤษ"
+      ],
+      "academic": [
+        "ต้องจบหรือมีคุณสมบัติเทียบเท่าปริญญาโท (ภาควิชากำหนดว่าจะย่นระยะเรียนได้หรือไม่); หน้าอ่านได้ไม่ระบุเกรดขั้นต่ำ",
+        "IGP(B) ต้องมีหลักฐานยืนยันการรับเข้า (consent letter) เพื่อใช้ขอทุนจากหน่วยงานในประเทศตนเอง ทุนที่เคยใช้คือ CSC, LPDP (อินโดนีเซีย), DIKTI",
+        "ไม่พบข้อกำหนด GRE"
+      ],
+      "special": [
+        "ต้องได้ consent letter จากอาจารย์ก่อนสมัคร (IGP(B) ปิด consent 2026-10-04 สำหรับรอบ Fall 2027)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ — ประเมินจาก Application Guide ซึ่งอ่านไม่ได้",
+        "เส้นทางที่ตรงกับแผนของนักศึกษา (เข้า PhD Fall 2029): IGP(B) รอบสิงหาคม–ตุลาคมของปี 2028 หากมีทุนจากรัฐบาลของตน หรือ IGP(C) รอบ Fall ซึ่งตารางของ JASSO ระบุช่วงเลือกทุนในใบสมัครราว กลางม.ค.–กลางเม.ย. (อนุมานจากรูปแบบของปีนี้)"
+      ],
+      "docs": [
+        "Application Guide ของ IGP(B)/IGP(C) (อ่านไม่ได้ในรอบนี้)",
+        "Field of Study and Study Program form",
+        "Evaluation sheet with Recommendation",
+        "Application for Individual Assessment of Admission Eligibility",
+        "Consent letter จากอาจารย์"
+      ],
+      "deadlines": [
+        {"label": "IGP(B) Early เข้า Fall 2027 (รอบล่าสุด)", "date": "2026-10-11", "note": "ส่ง consent letter ภายใน 2026-10-04; ปิดรับแล้ว; รอบถัดไปเปิดเดือน ส.ค. 2027; ประกาศผลปลายเดือน ม.ค. 2027"},
+        {"label": "IGP(C) เข้า Spring 2027 (รอบล่าสุด)", "date": "2026-10-11", "note": "รอบถัดไปเปิดเดือน ม.ค. 2027"}
+      ],
+      "fees": "ค่าสมัคร JPY 30,000 · ค่าแรกเข้า JPY 282,000 · ค่าเล่าเรียน JPY 635,400 ต่อปี (หน้าเก่าของ Tokyo Tech) นักศึกษาปริญญาเอกที่ได้ทุนอย่าง Support Program for Doctoral Students ได้ 180,000 เยนต่อเดือน ไม่พบหน้าที่ระบุว่านักศึกษาเอกเป็นลูกจ้างได้เงินเดือน",
+      "how": "หาอาจารย์ในสาขาและขอ consent letter → ถ้าจะขอทุนรัฐบาลของตนให้สมัคร IGP(B) Early; ถ้าไม่ใช่ให้สมัคร IGP(C) → ส่งเอกสารผ่านระบบออนไลน์ → หลังรับเข้าต้องขอ COE และวีซ่านักเรียน",
+      "src": [
+        {"title": "International Graduate Program (B) Early", "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-b-early.html"},
+        {"title": "IGP(B) new application procedure (Fall 2027)", "url": "https://www.isct.ac.jp/en/news/kp813ony34oc"},
+        {"title": "IGP FAQ", "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-faq.html"},
+        {"title": "Tuition and fees (Prospective students)", "url": "https://www.titech.ac.jp/english/student-support/prospective-students/tutiton"}
+      ]
+    },
+    "intern": {
+      "programmes": "(1) International Visiting Student (non-degree exchange, 1–12 เดือน, ทำวิจัยในแล็บของอาจารย์, ไม่ลงเรียน) สำหรับนักศึกษาปี 2 ขึ้นไปและปริญญาโทจากมหาวิทยาลัยที่ไม่ใช่คู่สัญญา; (2) Graduate Research Student (non-degree, ต้องมี consent ของอาจารย์, ไม่การันตีเข้าบัณฑิตวิทยาลัย) ไม่พบโครงการ 'internship' ที่เป็นทางการชื่อเฉพาะ",
+      "language": [
+        "Visiting Student ต้องมีหลักฐานภาษาอังกฤษ (TOEFL, TOEIC, IELTS, Duolingo English Test หรือเทียบเท่า); เจ้าของภาษาได้รับยกเว้น",
+        "Research Student: หน้าไม่ระบุข้อกำหนดภาษา"
+      ],
+      "academic": [
+        "Visiting Student: นักศึกษาปริญญาตรีปี 2 ขึ้นไปหรือบัณฑิตศึกษา",
+        "Research Student: เปิดกว้างต่อนักศึกษาเอกชน/ผู้ที่จะสมัครบัณฑิตวิทยาลัย และไม่การันตีเข้าเรียน"
+      ],
+      "special": [
+        "ต้องหาอาจารย์ (professor / associate professor / lecturer) ที่ยอมรับเองและแนบหลักฐานอีเมล ติดต่อทีละคน",
+        "Visiting Student ไม่มีทุน (รวม JASSO Student Exchange Support) และไม่ยกเว้นค่าเล่าเรียน",
+        "ที่พักในหอไม่การันตี ควรมีแผนสำรอง"
+      ],
+      "docs": [
+        "Visiting Student: transcript ภาษาอังกฤษ, จดหมายแนะนำจากอาจารย์ที่ปรึกษาต้นสังกัด, หลักฐานสถานะนักศึกษา, COE form, สำเนาพาสปอร์ต, คะแนนภาษา, รูปถ่าย, consent ของอาจารย์ผู้รับ",
+        "Research Student: consent letter, graduation certificate, transcript, หลักฐานชำระค่าสมัคร, ใบสมัครบัตรนักศึกษา, รูปถ่ายดิจิทัล, เอกสาร COE"
+      ],
+      "deadlines": [
+        {"label": "Visiting Student — ทุกเดือน", "date": "", "note": "วันที่ 10 ของเดือนที่ห่างจากเดือนเริ่มเรียนเกิน 3 เดือน (เช่น เริ่ม 1 ก.ย. ปิด 10 พ.ค.)"},
+        {"label": "Graduate Research Student เข้า April 2027 (รอบล่าสุด)", "date": "2026-11-15", "note": "รับสมัคร 1–15 พ.ย. 2026; รอบ Fall รับต้นถึงกลางเดือน พ.ค.; ประกาศผลปลาย ม.ค."}
+      ],
+      "fees": "Visiting Student: ค่าเล่าเรียน JPY 29,700 ต่อเดือน + ค่าแรกเข้า JPY 84,600 + ค่าสมัคร JPY 9,800 (ไม่คืน) · Research Student: ค่าสมัคร JPY 9,800 + แรกเข้า JPY 84,600 + ค่าเล่าเรียน JPY 178,200 ต่อ 6 เดือน",
+      "how": "ติดต่อฝ่าย international ของมหาวิทยาลัยต้นสังกัดและหาอาจารย์ที่รับ → ชำระค่าสมัครด้วยบัตรเครดิต → ขอ login ระบบสมัครจาก inbound@adm.isct.ac.jp แล้วส่งเอกสาร → Science Tokyo ยื่น COE ให้ แล้วผู้สมัครขอวีซ่าเอง",
+      "src": [
+        {"title": "International Visiting Students (non-degree)", "url": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/non-degree/visiting"},
+        {"title": "Graduate Research Students (Prospective students)", "url": "https://www.titech.ac.jp/english/prospective-students/international/research-students"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "Science Tokyo เป็นสถาบันเจ้าภาพให้ผู้ได้ทุน JSPS Postdoctoral Fellowships for Research in Japan (Standard / Short-term PA สำหรับ ASEAN) โดยนักวิจัยต้องมีอาจารย์ host ที่มีสิทธิ์ขอทุน KAKENHI",
+      "language": [
+        "หน้า JSPS ไม่ระบุคะแนนภาษา"
+      ],
+      "academic": [
+        "Standard: ได้ปริญญาเอกภายใน 6 ปีก่อนวันเริ่มทุน (หรือคาดว่าจะได้ก่อนเริ่ม), สัญชาติของประเทศที่มีความสัมพันธ์ทางการทูตกับญี่ปุ่น, ชาวญี่ปุ่นและผู้มี permanent residency ไม่มีสิทธิ์",
+        "Short-term PA: พลเมืองหรือผู้อยู่ถาวรของประเทศ ASEAN (รวมไทย) ได้ปริญญาเอกนอกญี่ปุ่นภายใน 6 ปี หรือกำลังเรียนปริญญาเอกนอกญี่ปุ่นและคาดว่าจะจบภายใน 2 ปีหลังเริ่มวิจัยในญี่ปุ่น"
+      ],
+      "special": [
+        "ต้องมี host researcher ที่ตกลงรับ (ผู้ host ยื่นได้ไม่เกิน 3 คน)",
+        "Short-term PA ใช้ระบบ nominating authority (ASEAN = JSPS Bangkok Office ผ่าน AUN) ไม่มี open call",
+        "ไม่พบหน้าประกาศตำแหน่ง postdoc ของ Science Tokyo ที่เกี่ยวกับหุ่นยนต์และอ่านได้"
+      ],
+      "docs": [
+        "เอกสารตามรอบของ JSPS (ไม่ได้อ่าน application guideline ฉบับเต็ม)"
+      ],
+      "deadlines": [
+        {"label": "JSPS Standard (Open Call)", "date": "", "note": "หน้าที่อ่านได้ไม่ระบุวันที่ ดูตารางรอบสมัครของ JSPS"}
+      ],
+      "fees": "ไม่มีค่าสมัครในหน้าที่อ่าน; Standard ได้ค่าครองชีพ JPY 362,000 ต่อเดือน + settling-in JPY 200,000 (ดูในรายการทุน)",
+      "how": "ติดต่ออาจารย์ที่ Science Tokyo ให้เป็น host → host/สถาบันยื่นผ่านระบบ JSPS (Standard) หรือยื่นผ่าน JSPS Bangkok Office (Short-term PA)",
+      "src": [
+        {"title": "JSPS Postdoctoral Fellowships for Research in Japan (Standard)", "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/index.html"},
+        {"title": "JSPS Short-term Program (PA) for ASEAN and Africa", "url": "https://www.jsps.go.jp/english/e-fellow/e-asean-africa-s/index.html"}
+      ]
+    },
+    "ug": {
+      "programmes": "Global Scientists and Engineers Program (GSEP) ปริญญาตรีสาขา Transdisciplinary Science and Engineering สอนเป็นภาษาอังกฤษทั้งหมด เข้าเรียน April",
+      "language": [
+        "ไม่มีคะแนนขั้นต่ำ แต่ต้องยื่น TOEFL iBT (รวม Home Edition), TOEIC L&R หรือ IELTS Academic อายุผลสอบไม่เกิน 2 ปี; ไม่รับ TOEIC-IP, TOEFL-ITP, TOEIC S&W, IELTS online",
+        "พลเมืองออสเตรเลีย แคนาดา ไอร์แลนด์ นิวซีแลนด์ อังกฤษ สหรัฐฯ อาจได้รับยกเว้น"
+      ],
+      "academic": [
+        "หน้าที่อ่านได้ไม่ระบุเกณฑ์ละเอียด (ดู application guide); บางกลุ่มต้องขอ 'Individual Assessment of Admission Eligibility' ก่อน"
+      ],
+      "special": [
+        "มีการสอบสัมภาษณ์และข้อสอบข้อเขียนรอบสอง (ออนไลน์เป็นหลัก)"
+      ],
+      "docs": [
+        "ดู GSEP application guide (ไม่ได้อ่าน)"
+      ],
+      "deadlines": [
+        {"label": "GSEP เข้า April 2027 (รอบล่าสุด)", "date": "2026-08-21", "note": "รับสมัคร 12–21 ส.ค. 2026; ประกาศผล 13 พ.ย. 2026"}
+      ],
+      "fees": "ค่าสมัคร JPY 17,000 · ค่าแรกเข้า JPY 282,000 · ค่าเล่าเรียน JPY 635,400 ต่อปี",
+      "how": "ยื่นใบสมัครออนไลน์ผ่าน admissions.isct.ac.jp ภายในช่วงรับสมัคร → คัดกรองเอกสาร → สัมภาษณ์/ข้อสอบรอบสอง → ประกาศผล",
+      "src": [
+        {"title": "The Global Scientists and Engineers Program (GSEP)", "url": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep"}
+      ]
+    },
+    "job": {
+      "programmes": "ตำแหน่งอาจารย์ (assistant professor) แบบ fixed-term ของภาควิชาต่าง ๆ ประกาศผ่านเว็บ job posting ของ Science Tokyo ตัวอย่างที่อ่านได้คือ Assistant Professor ภาควิชา Electrical and Electronic Engineering (ไม่ใช่หุ่นยนต์โดยตรง)",
+      "language": [
+        "ประกาศที่อ่านได้ไม่ระบุคะแนนภาษา"
+      ],
+      "academic": [
+        "ต้องมี PhD หรือใกล้จบ PhD"
+      ],
+      "special": [
+        "เลือกจากงานวิจัยและศักยภาพในอนาคต; ต้องมีเอกสารเช่น accomplishment statement (รวมจำนวน citation และ h-index), research statement 2 หน้า, teaching statement 1 หน้า, ผู้รับรอง 2 คน",
+        "ค่าเดินทางสัมภาษณ์ในสถานที่ไม่ได้รับการชดเชย",
+        "สัญญา fixed-term สูงสุด 5 ปี ต่อได้อีก 5 ปี"
+      ],
+      "docs": [
+        "CV ตามแบบ, accomplishment statement, ผลงานตีพิมพ์สำคัญไม่เกิน 3 ชิ้น, ทุนวิจัยที่ได้รับ, research statement, teaching statement, community engagement record, ผู้รับรอง 2 คน, ไฟล์ Excel ข้อมูลผู้สมัคร"
+      ],
+      "deadlines": [
+        {"label": "Assistant Professor (EEE) เริ่ม 2027-04-01 (ตัวอย่างล่าสุดที่อ่านได้)", "date": "2026-10-30", "note": "ส่งผ่าน Box folder ไม่รับอีเมล"}
+      ],
+      "fees": "ตัวอย่างเงินเดือนผู้จบเอกใหม่เริ่มเดือนเมษายน: ปีแรก JPY 5,920,000 ต่อปี; ปีถัดไป ต่ำสุด 5,970,000 / มาตรฐาน 6,650,000 / สูงสุด 7,910,000 (รวมโบนัส ตามที่ประกาศ ยกตัวอย่างตามกฎของสถาบัน ไม่ใช่ตำแหน่งนี้โดยตรง)",
+      "how": "ติดตามประกาศในหน้า job posting ของ Science Tokyo แล้วส่งเอกสารตามที่ประกาศระบุ",
+      "src": [
+        {"title": "Job posting: Assistant Professor, Dept. of Electrical and Electronic Engineering (Apr 2026)", "url": "https://www.jinjika.jim.titech.ac.jp/jobposting/koubo20260413-eng_en.pdf"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Japanese Government (MEXT) Scholarship — Embassy Recommendation (Research Students)",
+      "levels": ["ms", "phd"],
+      "amount": "JPY 146,000 (non-degree research student) / 147,000 (ป.โท) / 148,000 (ป.เอก) ต่อเดือน",
+      "covers": "ยกเว้นค่าสมัคร ค่าแรกเข้า ค่าเล่าเรียน; ตั๋วเครื่องบินชั้นประหยัดไป-กลับสนามบิน Narita/Haneda; ผู้รับทุนซื้อประกันเดินทางเอง; ระยะเรียนตามหลักสูตร (research student สูงสุด 2 ปี + ภาษาญี่ปุ่นก่อน 6 เดือนถ้าจำเป็น)",
+      "eligibility": "สมัครผ่านสถานเอกอัครราชทูตญี่ปุ่นในประเทศตน (ไทย: Embassy of Japan in Thailand) อายุไม่เกิน 34 ปี ณ 1 เม.ย. ของปีแรกที่รับทุน; สมัครสาขาที่จบมาหรือสาขาที่เกี่ยวข้อง; คัดเลือกด้วยเอกสาร ข้อสอบข้อเขียนและสัมภาษณ์",
+      "special": "สถานทูตแค่เสนอชื่อ MEXT เป็นผู้ตัดสินสุดท้าย; ผู้ผ่านรอบแรกต้องขอ Letter of Acceptance จากอาจารย์ Science Tokyo (รอบ 2027: ขอภายใน 2026-09-01 อาจารย์ออกภายใน 2026-09-24); ปกติเข้าเป็น non-degree research student ก่อน; ไม่ใช้ร่วมกับทุนที่ห้ามรับซ้อน",
+      "deadline": "",
+      "deadline_note": "รอบ 2027 ปิดแล้ว; MEXT ระบุว่าสถานทูตรับสมัครราวเดือนเม.ย.–พ.ค. ของปีก่อนเข้าเรียน (สำหรับ PhD ที่เข้า 2029-2030 คือ เม.ย.–พ.ค. 2029); ไม่ได้เปิดหน้าประกาศของสถานทูตไทยซึ่งตอบ 403 จึงไม่ทราบวันที่แน่ชัดของไทย",
+      "url": "https://www.titech.ac.jp/english/graduate_school/international/research_students/mext_scholarship"
+    },
+    {
+      "name": "MEXT Scholarship — University Recommendation (Priority scheme, IGP(A))",
+      "levels": ["ms"],
+      "amount": "สูงสุด JPY 148,000 ต่อเดือน (147,000 ป.โท / 148,000 ป.เอก)",
+      "covers": "ยกเว้นค่าแรกเข้าและค่าเล่าเรียน; คืนค่าสมัครถ้าได้รับการจัดสรรให้ Science Tokyo; MEXT ให้ตั๋วเครื่องบินตามเงื่อนไข; ช่วงแรก 2 ปี ต่อได้ถ้าเรียนเอกต่อและ GPA ปริญญาโท 2.50 ขึ้นไป",
+      "eligibility": "สมัครพร้อม IGP(A); GPA ล่าสุด 2.30/3.00 ขึ้นไป; อายุไม่เกิน 34 ปี; ภาษาอังกฤษ CEFR B2 ขึ้นไป; เข้าญี่ปุ่นด้วยวีซ่านักเรียนใหม่; ผู้ได้ MEXT มาก่อนมีข้อยกเว้นจำกัด",
+      "special": "สกีม General ถูกระงับตั้งแต่ปี 2026 เหลือแต่ Priority; เฉพาะบางหลักสูตรของ IGP(A) มีโควตา และผู้ได้รับเสนอชื่ออย่างน้อย 75% ต้องมาจากประเทศที่ MEXT กำหนด; ต้องรักษา GPA 2.30 ทุกปี; ผู้จบปริญญาโทแล้วสมัคร IGP(A) เฉพาะปริญญาเอกไม่ได้",
+      "deadline": "2026-11-22",
+      "deadline_note": "รอบ IGP(A) เข้า Fall 2027 (ปิดแล้ว); ผล MEXT ประกาศ ก.ค.–ส.ค.; ปกติรับสมัครกลางเดือนก.ย.–ปลายเดือนพ.ย. ของปีก่อนเข้าเรียน",
+      "url": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/scholarships/mext-university-general"
+    },
+    {
+      "name": "Monbukagakusho Honors Scholarship for Privately-Financed International Students (JASSO)",
+      "levels": ["ms", "phd", "ug"],
+      "amount": "JPY 48,000 ต่อเดือน (ทั้งปริญญาตรีและบัณฑิตศึกษา ปีการศึกษา 2025–2026; เปลี่ยนได้ทุกปี)",
+      "covers": "เฉพาะเงินรายเดือน ไม่ยกเว้นค่าเล่าเรียน; intake เมษายน 12 เดือน, intake ก.ย./ต.ค. 6 เดือน",
+      "eligibility": "ต้องเข้าญี่ปุ่นด้วยสถานะ Student; เงินจากแหล่งส่วนตัวเฉลี่ยไม่เกิน 90,000 เยนต่อเดือน; ผู้สนับสนุนในญี่ปุ่นรายได้ไม่เกิน 5,000,000 เยนต่อปี; ภาษา JLPT N1/N2 หรือ EJU > 200 หรืออังกฤษเกิน B2 (TOEFL iBT > 72, IELTS > 5.5, TOEIC > 785); ห้ามรับทุนที่ห้ามรับซ้อน",
+      "special": "จองก่อนเข้าประเทศได้ (pre-arrival) สำหรับผู้ผ่าน GSEP/IGP โดยเลือกทุนในใบสมัครออนไลน์; IGP(A) เลือกกลางก.ย.–ต้นธ.ค., IGP(C) Fall เลือกกลางม.ค.–กลางเม.ย.; ช่องทางหลังเข้าเรียนต้องรอ JASSO เชิญและช่วงหลังมานี้หายาก",
+      "deadline": "",
+      "deadline_note": "ขึ้นกับรอบ: IGP(A) เลือกทุนในใบสมัครกลางก.ย.–ต้นธ.ค.; IGP(C) Fall กลางม.ค.–กลางเม.ย. (ตารางโดยประมาณ)",
+      "url": "https://www.titech.ac.jp/english/student-support/prospective-students/scholarships/jasso"
+    },
+    {
+      "name": "Science Tokyo Support Program for Doctoral Students (successor of JST SPRING, Science and Engineering)",
+      "levels": ["phd"],
+      "amount": "JPY 2,160,000 ต่อปี (JPY 180,000 ต่อเดือน) + ค่าวิจัย JPY 300,000 ต่อปี",
+      "covers": "เงินเทียบเท่าค่าครองชีพและค่าวิจัยสำหรับนักศึกษาเอกที่ได้รับเลือก; Off-Campus Study Plus (ค่าเดินทางเมื่อไปวิจัยนอกสถาบัน) เฉพาะผู้ที่ได้รับเลือก",
+      "eligibility": "นักศึกษาปริญญาเอกสาย Science and Engineering ของ Science Tokyo; หน้าประกาศไม่ระบุเกณฑ์ละเอียดและไม่ระบุสัญชาติ; ผู้ได้ SPRING เดิมและผู้ได้ advance offer เดือนเมษายน 2026 ย้ายเข้าอัตโนมัติ",
+      "special": "ใช้ซ้อนกับ Science Tokyo BOOST ไม่ได้; ผู้ได้รับไม่มีสิทธิ์ Tsubame; ปี FY2027 วางแผนสนับสนุนระดับเดียวกัน ส่วนตั้งแต่ FY2028 เป็นกรอบใหม่ 'Visionary Initiatives' ยังไม่ชัด; หน้าที่อ่านได้ไม่ระบุว่าต่างชาติสมัครได้หรือไม่",
+      "deadline": "",
+      "deadline_note": "หน้าประกาศบอกว่าจะเผยแพร่ Application Information ของผู้เข้าเรียนเมษายน 2026 ในเดือนมีนาคม; ไม่พบวันปิดรับที่ชัดเจน",
+      "url": "https://www.spring-boost.i.isct.ac.jp/en/topics/135427/"
+    },
+    {
+      "name": "Tokyo Tech Tsubame Scholarship for Doctoral Students",
+      "levels": ["phd"],
+      "amount": "Standard JPY 480,000 ต่อปี; Special JPY 635,400 ต่อปี (ผู้เรียนปี 2–3 ที่ผลงานเด่น ประมาณ 20%)",
+      "covers": "จ่ายภาคเรียนละครั้ง (ปลายส.ค. และปลายม.ค.) ตลอดหลักสูตรมาตรฐาน 3 ปี",
+      "eligibility": "นักศึกษาปริญญาเอกสาย science/engineering ที่เข้าตั้งแต่เมษายน 2018; ไม่มีสิทธิ์ถ้าได้ทุนที่ห้ามรับซ้อน (JSPS, MEXT, ทุนรัฐบาลต่างประเทศ, BOOST), มีรายได้จากการทำงานประจำ หรือเรียนเกินระยะมาตรฐาน; รอบ Fall 2026 นักศึกษาป.โทปี 2 ที่จะเข้าเอก เม.ย. 2027 ก็สมัครได้",
+      "special": "ต้องส่งรายงานผลงานประจำปีผ่านระบบ Kyomu Web; ต้องมี Research Plan 1 หน้าและสมุดบัญชีญี่ปุ่น; อาจารย์ที่ปรึกษาต้องอนุมัติ",
+      "deadline": "2026-11-20",
+      "deadline_note": "รอบ Fall 2026 (นักศึกษายื่น 9–20 พ.ย. 2026 อาจารย์อนุมัติถึง 25 พ.ย.) ปิดแล้ว",
+      "url": "https://www.titech.ac.jp/english/student-support/students/tuition/tsubame-scholarship"
+    },
+    {
+      "name": "JSPS Research Fellowship for Young Scientists — DC1 / DC2",
+      "levels": ["phd"],
+      "amount": "JPY 200,000–230,000 ต่อเดือน (ตามที่หน้า JSPS ระบุเป็นช่วง)",
+      "covers": "DC1 3 ปี, DC2 2 ปี; หน้าที่อ่านไม่ระบุค่าวิจัย (KAKENHI) และค่าเดินทาง",
+      "eligibility": "ไม่จำกัดสัญชาติสำหรับ DC แต่ต้องเรียนปริญญาเอกในญี่ปุ่นอยู่ ณ เวลาที่รับทุน (DC1: ปีแรกของเอก, DC2: ปีที่ 2–3); PD/RPD ต้องเป็นพลเมืองญี่ปุ่นหรือผู้อยู่ถาวร",
+      "special": "ผู้ได้ DC ไม่มีสิทธิ์ Tsubame; ต้องหาที่เรียน/อาจารย์ที่ปรึกษาก่อนสมัคร; รายละเอียดวันรับอยู่ใน application guideline ซึ่งไม่ได้อ่าน",
+      "deadline": "",
+      "deadline_note": "ตารางคัดเลือกอยู่ที่ https://www.jsps.go.jp/j-pd/pd_nittei.html (ไม่ได้เปิดอ่าน)",
+      "url": "https://www.jsps.go.jp/english/e-pd/index.html"
+    },
+    {
+      "name": "JSPS Postdoctoral Fellowships for Research in Japan (Standard Program)",
+      "levels": ["postdoc"],
+      "amount": "JPY 362,000 ต่อเดือน + settling-in allowance JPY 200,000",
+      "covers": "12–24 เดือน; ตั๋วเครื่องบินและ settling-in ไม่ให้ผู้ที่อาศัยในญี่ปุ่นอยู่แล้วก่อนเริ่มทุน",
+      "eligibility": "ได้ปริญญาเอกภายใน 6 ปีก่อนเริ่มทุน (หรือคาดว่าจะได้ก่อนเริ่ม); สัญชาติของประเทศที่มีความสัมพันธ์ทางการทูตกับญี่ปุ่น; ผู้ host เป็นนักวิจัยเต็มเวลาที่ขอ KAKENHI ได้",
+      "special": "ผู้ที่เคยได้ Standard หรือ Pathway แล้วสมัครไม่ได้; host ยื่นได้สูงสุด 3 คน",
+      "deadline": "",
+      "deadline_note": "หน้าอ่านได้ไม่ระบุวัน ดูตาราง Open Call ของ JSPS",
+      "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/index.html"
+    },
+    {
+      "name": "JSPS Short-term Postdoctoral Fellowships (PA) for ASEAN and Africa",
+      "levels": ["phd", "postdoc"],
+      "amount": "JPY 362,000 ต่อเดือน (ผู้ที่มี PhD ก่อนเริ่ม) หรือ JPY 200,000 (ยังไม่มี PhD) + settling-in JPY 200,000 (ทุน 3 เดือนขึ้นไป) + ค่าวิจัยสูงสุด JPY 70,000 ต่อเดือน (ผ่าน host)",
+      "covers": "1–12 เดือน; ตั๋วไป-กลับ 1 ใบ; ประกันเดินทางต่างประเทศ",
+      "eligibility": "พลเมืองหรือผู้อยู่ถาวรของประเทศ ASEAN (รวมไทย); ได้ PhD นอกญี่ปุ่นภายใน 6 ปี หรือกำลังเรียนเอกนอกญี่ปุ่นและจะจบภายใน 2 ปีหลังเริ่มวิจัยในญี่ปุ่น; ห้ามเคยได้ทุน JSPS postdoc ประเภทเหล่านี้",
+      "special": "เสนอชื่อผ่าน overseas nominating authority เท่านั้น (ASEAN = JSPS Bangkok Office ผ่าน AUN); ไม่มี open call; ต้องมี host ที่ Science Tokyo",
+      "deadline": "",
+      "deadline_note": "ขึ้นกับ nominating authority; หน้าไม่ระบุวัน",
+      "url": "https://www.jsps.go.jp/english/e-fellow/e-asean-africa-s/index.html"
+    },
+    {
+      "name": "ADB-Japan Scholarship Program (ADB-JSP) at Science Tokyo",
+      "levels": ["ms"],
+      "amount": "JPY 147,000 ต่อเดือน + ค่าหนังสือ JPY 100,000 ต่อปี + ค่า thesis JPY 116,250 ต่อปี + ค่าตั้งตัว JPY 30,000 ครั้งเดียว",
+      "covers": "ADB จ่ายค่าสมัคร ค่าแรกเข้า ค่าเล่าเรียน ตั๋วเครื่องบินไป-กลับ และประกันสุขภาพ; 1 ปี ต่อได้เป็น 2 ปี",
+      "eligibility": "พลเมืองประเทศสมาชิกผู้กู้ของ ADB (หน้าไม่ลิสต์ประเทศ จึงยืนยันไม่ได้ว่าไทยมีสิทธิ์); มีประสบการณ์ทำงานเต็มเวลาหลังจบปริญญาอย่างน้อย 2 ปี; ให้ความสำคัญกับผู้มีความจำเป็นทางการเงิน",
+      "special": "สำหรับ IGP(C) ปริญญาโท เข้า September เท่านั้น (ไม่รับ April); ต้องมี consent ของอาจารย์, research proposal 1 หน้า และคะแนนภาษาอังกฤษ; ไม่พบข้อกำหนด bond ในหน้าของ Science Tokyo",
+      "deadline": "",
+      "deadline_note": "รับสมัครกลางเดือนม.ค.–กลางเดือนเม.ย. ผลรับเข้ากลางก.ค.; ไม่ได้ระบุปีที่ชัด",
+      "url": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/scholarships/adb-jsp"
+    },
+    {
+      "name": "Science Tokyo tuition postponement / exemption for privately funded international graduate students",
+      "levels": ["ms", "phd"],
+      "amount": "ยกเว้นค่าเล่าเรียน (ไม่ระบุจำนวนที่ยกเว้นในหน้านี้)",
+      "covers": "เลื่อนชำระค่าแรกเข้าและค่าเล่าเรียนได้; ขอยกเว้นค่าเล่าเรียนได้ยกเว้นภาคเรียนแรก",
+      "eligibility": "นักศึกษาต่างชาติระดับบัณฑิตศึกษาที่ออกค่าใช้จ่ายเอง",
+      "special": "ภาคแรกมีสิทธิ์แค่เลื่อนชำระ; ค่าที่ชำระแล้วไม่คืน",
+      "deadline": "",
+      "deadline_note": "ไม่ระบุวันในหน้าที่อ่าน",
+      "url": "https://www.titech.ac.jp/english/student-support/prospective-students/tutiton"
+    },
+    {
+      "name": "MEXT Scholarship for GSEP (University Recommendation, undergraduate)",
+      "levels": ["ug"],
+      "amount": "JPY 120,000 ต่อเดือน",
+      "covers": "ยกเว้นค่าแรกเข้าและค่าเล่าเรียน ตลอด 4 ปี",
+      "eligibility": "ผู้สมัคร GSEP ที่ได้รับเสนอชื่อ (8 คน); ต้องรักษา GPA 2.3 ขึ้นไป",
+      "special": "ผู้ที่สมัครทุน MEXT รูปแบบอื่นต้องสละสิทธิ์ GSEP candidacy",
+      "deadline": "2026-08-21",
+      "deadline_note": "รอบ April 2027 (ปิดแล้ว)",
+      "url": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep"
+    }
+  ],
+  "unverified": [
+    "Application Guide PDF ของ IGP(A)/(B)/(C) — ไม่ได้อ่าน จึงไม่ทราบเกณฑ์เกรดขั้นต่ำ รายการเอกสารครบ และค่าสมัครของ IGP",
+    "ประกาศ MEXT 2027 ของ Embassy of Japan in Thailand (th.emb-japan.go.jp ตอบ 403) — ไม่ทราบวันปิดรับและโควตาของไทย",
+    "Science Tokyo BOOST (ทุนปริญญาเอกด้านปัญญาประดิษฐ์) — พบเพียงว่ามีและห้ามรับซ้อนกับ Support Program ไม่ได้อ่านหน้ารายละเอียด",
+    "Amgen Scholars / โครงการ research internship ระยะสั้นแบบเฉพาะชื่อ ที่ Science Tokyo — ไม่พบ มีแต่ International Visiting Student แบบเสียค่าเล่าเรียน",
+    "ทุนฝั่งไทย (เช่น OCSC/ก.พ., JICA SDGs Global Leader สำหรับข้าราชการ) ที่ใช้กับ Science Tokyo — ไม่พบหน้าที่เปิดอ่านได้",
+    "ประกาศตำแหน่ง postdoc ของแล็บหุ่นยนต์ที่ Science Tokyo และพอร์ทัลสมัครงาน (jinji2.jim.titech.ac.jp) — ใบรับรองเว็บใช้ไม่ได้ จึงไม่ได้อ่าน",
+    "ที่นักศึกษาปริญญาเอกต่างชาติของ Science Tokyo ได้เงินเดือนจากการเป็น RA/TA หรือไม่ — ไม่พบ",
+    "ข้อกำหนดผลงานตีพิมพ์/GRE สำหรับปริญญาเอก — หน้าที่อ่านได้ไม่ระบุ"
+  ]
+}

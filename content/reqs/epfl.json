@@ -1,0 +1,200 @@
+{
+  "inst": "epfl",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "MSc Robotics (สอนภาษาอังกฤษ มีบางวิชาเลือกเป็นฝรั่งเศส); มี MSc Computer Science, Electrical and Electronic Engineering, Mechanical Engineering ให้เลือกเทียบ",
+      "language": [
+        "MSc Robotics: หน้าโปรแกรมและหน้าสมัครไม่ระบุคะแนน IELTS/TOEFL บังคับ; หน้าสมัครระบุว่า TOEFL หรือ GRE 'welcome but not compulsory'",
+        "ผลค้นหาจากหน้า EPFL ระบุว่า Language Centre แนะนำระดับ C1 สำหรับหลักสูตรอังกฤษ แต่ไม่ได้กำหนดคะแนนรวมทั้งมหาวิทยาลัย"
+      ],
+      "academic": [
+        "ปริญญาตรี CS, Electrical/Electronic Engineering, Mechanical Engineering หรือสหวิทยาการที่เกี่ยวข้อง ต้องมีผลการเรียนดีเยี่ยม; ต้องเก่งอย่างน้อย 2 ใน 3 ด้าน (CS, EE, ME)",
+        "อาจต้องเรียนหน่วยกิตเพิ่มเพื่อเติมช่องว่าง; ผู้ถือปริญญาโทสาขาเดียวกันสมัครไม่ได้; สมัครได้เพียง 1 หลักสูตรต่อปี",
+        "ไม่มี GPA ขั้นต่ำทั่วไป (มีเฉพาะผู้จบ HES/FHS สวิส ≥5.00) การรับเข้า 'แข่งขันสูง'"
+      ],
+      "special": [
+        "ไม่ต้องมีอาจารย์ตอบรับก่อนสมัคร",
+        "ต้องส่ง statement of purpose ไม่เกิน 1,000 คำ; ผลงานตีพิมพ์/portfolio เป็นทางเลือก (หน้าไม่บังคับ)",
+        "ต้องมีผู้รับรองวิชาการ 3 คน (ระบบรับจดหมายอย่างน้อย 2 ฉบับจึงประมวลผล)",
+        "สอนเป็นอังกฤษ มีเพียงบางวิชาเลือกเป็นฝรั่งเศส"
+      ],
+      "docs": [
+        "CV, ทรานสคริปต์ทุกมหาวิทยาลัย, สำเนาวุฒิ (ถ้ามี), passport",
+        "Statement of purpose ≤1,000 คำ; ผู้รับรอง 3 คน (อัปโหลดจดหมายเองภายใน 1 สัปดาห์หลังปิดรับ)",
+        "เอกสารที่ไม่ใช่ EN/FR/DE/IT ต้องมีคำแปลที่รับรอง (legalized)",
+        "หลักฐานวุฒิที่ใช้รับเข้าส่งภายใน 30 ก.ย."
+      ],
+      "deadlines": [
+        { "label": "รอบ Fall (รอบที่ 1 ของฤดูสมัคร; หน้าเขียนเฉพาะวัน/เดือน ไม่ระบุปี)", "date": "", "note": "กลาง พ.ย. ถึง 15 ธ.ค.; ผลประกาศปลาย มี.ค." },
+        { "label": "รอบที่ 2", "date": "", "note": "16 ธ.ค. ถึง 31 มี.ค.; ผลกลาง มิ.ย.; ผู้ต้องใช้วีซ่าแนะนำให้ใช้รอบ ธ.ค." }
+      ],
+      "fees": "ค่าสมัคร CHF 150 สำหรับผู้จบปริญญาตรีต่างประเทศ (ไม่คืน); ค่าเล่าเรียน CHF 730/ภาคเรียน (ใบแจ้งหนี้รวม CHF 780) แต่นักศึกษาต่างชาติที่ย้ายมาเรียนตั้งแต่ Fall 2025 เสีย CHF 2,190/ภาคเรียน (ใบแจ้งหนี้ CHF 2,240)",
+      "how": "สมัครออนไลน์ (ฝรั่งเศสหรืออังกฤษ) ผ่านระบบรับสมัครปริญญาโท EPFL ภายใน 15 ธ.ค. เพื่อให้ผลทันกระบวนการวีซ่า ชำระค่าสมัครด้วยบัตร/PayPal/Twint แล้วให้ผู้รับรองอัปโหลดจดหมายภายใน 1 สัปดาห์",
+      "src": [
+        { "title": "Robotics MSc", "url": "https://www.epfl.ch/education/master/programs/robotics/" },
+        { "title": "Master admission", "url": "https://www.epfl.ch/education/admission/master-admission/" },
+        { "title": "Master online application", "url": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/" },
+        { "title": "Master admission criteria", "url": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/" },
+        { "title": "Tuition fee and other fees", "url": "https://www.epfl.ch/education/studies/en/rules-and-procedures/study-taxes/tuition-fee-other-fees/" }
+      ]
+    },
+    "phd": {
+      "programmes": "EDRS Robotics, Control and Intelligent Systems (หลัก), EDIC Computer and Communication Sciences, EDMT Microsystems and Microelectronics (ไม่ได้อ่านหน้า) ภาษาอังกฤษ",
+      "language": [
+        "EDIC: ต้องส่งผลภาษาอังกฤษถ้าไม่ใช่เจ้าของภาษา/จบหลักสูตรภาษาอังกฤษ: TOEFL iBT 100, IELTS Academic 7.0, Cambridge C1 Advanced เกรด B, C2 เกรด C, TOEIC L&R 850, Michigan ECPE 840 (รหัส ETS 3253)",
+        "ระดับ EPFL Doctoral School: ไม่บังคับ GRE/TOEFL/IELTS ทั่วไป แต่แนะนำ TOEFL/GRE สำหรับผู้ที่ภาษาแม่ไม่ใช่อังกฤษ/ฝรั่งเศส; GRE ของ EDIC ไม่บังคับและไม่มีผลลบ",
+        "EDRS: หน้า how-to-apply ไม่ระบุข้อกำหนดภาษา"
+      ],
+      "academic": [
+        "ปกติต้องมีปริญญาโทสาขาที่เกี่ยวข้อง (ปริญญาตรี 4-5 ปีสมัครได้แต่ต้องอธิบาย) และต้องมีวุฒิก่อนมาถึง EPFL",
+        "EDIC: ต้องมีพื้นฐานเข้มข้นด้าน CS/EE/คณิต/ฟิสิกส์ (ปริญญา 4-5 ปี)",
+        "ไม่มี GPA ขั้นต่ำที่ระบุ; EDIC ให้รายงาน GPA ตามทรานสคริปต์"
+      ],
+      "special": [
+        "EDRS: ควรดูเว็บแล็บและระบุอาจารย์ที่ปรึกษาที่สนใจก่อนสมัคร; ถ้าได้รับเข้าโปรแกรมมีเวลา 1 ปีหาอาจารย์ที่รับเป็น PhD จ้างงานจริง (ไม่ต้องมีอาจารย์ตอบรับก่อนสมัคร)",
+        "EDIC: ไม่ต้องติดต่ออาจารย์ก่อน เพราะรับเข้าแบบส่วนกลาง; แล็บที่สนใจอาจติดต่อสัมภาษณ์ได้; ต้องผ่านทุน IC School fellowship หรือแล็บจ้างตรง",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ (EDIC ให้ใส่ใน CV ถ้ามี)",
+        "การรับเข้าถาวรต้องผ่าน candidacy exam ภายใน 9–12 เดือนหลังลงทะเบียน (EDRS)"
+      ],
+      "docs": [
+        "จดหมายแนะนำ 3 ฉบับ (ต้องมาถึงก่อนวันปิดรับ ไม่เช่นนั้นเลื่อนไปรอบถัดไป)",
+        "Statement of purpose 1–2 หน้า (EDIC) / CV อังกฤษ / ทรานสคริปต์ทั้งหมด / สำเนาวุฒิ / passport",
+        "ผลภาษา (EDIC) และ GRE ไม่บังคับ"
+      ],
+      "deadlines": [
+        { "label": "EDRS (หน้าไม่ระบุปี; มี 2 รอบต่อปี)", "date": "", "note": "15 เม.ย. และ 15 ธ.ค." },
+        { "label": "EDIC (รอบหลักสำหรับเข้า ก.ย. ถัดไป; 55 fellowships ปี 2027)", "date": "", "note": "1 ธ.ค. 23:59 CET และรอบที่ 2 15 เม.ย." }
+      ],
+      "fees": "ไม่มีค่าสมัคร; นักศึกษา PhD เป็นพนักงานของ EPFL: เงินเดือนเริ่มต้นปีแรก CHF 55,225 ต่อปี (ขั้นต่ำ มีผลตั้งแต่ 1 ม.ค. 2026) ตามหน้า Doctoral Students' Salary",
+      "how": "ศึกษาแล็บใน EDRS แล้วสมัครผ่านฟอร์มของโปรแกรมก่อน 15 ธ.ค. หรือ 15 เม.ย. พร้อมจดหมายแนะนำ 3 ฉบับ; หากผ่านต้องหาอาจารย์ที่ปรึกษาที่จะจ้างภายใน 1 ปี ผลตัดสินราว 6 สัปดาห์",
+      "src": [
+        { "title": "EDRS How to apply", "url": "https://www.epfl.ch/education/phd/edrs-robotics-control-and-intelligent-systems/edrs-how-to-apply/" },
+        { "title": "EDIC How to apply", "url": "https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-how-to-apply/" },
+        { "title": "PhD application FAQs", "url": "https://www.epfl.ch/education/admission/admission-2/phd-admission-criteria-and-application/applications-faqs/" },
+        { "title": "PhD application deadlines", "url": "https://www.epfl.ch/education/admission/admission-2/phd-admission-criteria-and-application/application-deadlines/" },
+        { "title": "Doctoral Students' Salary", "url": "https://www.epfl.ch/education/phd/doctoral-studies-structure/doctoral-students-salary/" }
+      ]
+    },
+    "intern": {
+      "programmes": "Summer@EPFL (CS/EE/Telecom), E3 EPFL Excellence in Engineering, Excellence Research Internship Program (ERIP)",
+      "language": ["ไม่ระบุคะแนนภาษาในหน้าที่อ่าน"],
+      "academic": [
+        "Summer@EPFL: นักศึกษา BSc/MSc ในสาขา CS, Computer Engineering, Telecom หรือ EE; ต้องเรียนปริญญาตรีอย่างน้อยปี 2; นักศึกษา PhD ไม่มีสิทธิ์",
+        "E3: นักศึกษาปริญญาตรี/โทสาขาวิศวกรรม/วิทย์/เทคโนโลยี เรียนจบปี 2 แล้ว",
+        "ERIP: เฉพาะ top 10% จากมหาวิทยาลัยพันธมิตรในอเมริกาเหนือและสิงคโปร์ที่สถาบันบ้านเกิดเสนอชื่อ (มหาวิทยาลัยไทยไม่อยู่ในรายชื่อที่อ่านได้)"
+      ],
+      "special": [
+        "ไม่ต้องมีอาจารย์ยืนยันก่อน: Summer@EPFL และ E3 จับคู่กับแล็บให้; ERIP เลือกแล็บ 3 แห่ง และแล็บอาจสัมภาษณ์ (การจัดวางไม่การันตี)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์",
+        "ต้องอยู่ในสถานะนักศึกษาตลอดช่วงฝึกงาน",
+        "ระยะเวลา: Summer@EPFL 2–3 เดือน; E3 8–12 สัปดาห์"
+      ],
+      "docs": [
+        "ERIP: CV, จดหมายแรงจูงใจ ≤800 คำ, ทรานสคริปต์ทางการ, ผู้รับรอง 2 คน, passport, เลือกแล็บ 3 แห่ง"
+      ],
+      "deadlines": [
+        { "label": "Summer@EPFL (ปีถัดไป)", "date": "2026-11-29", "note": "วันอาทิตย์ใกล้ 1 ธ.ค.; ผลก่อน 25 ม.ค." },
+        { "label": "E3 ฤดูร้อน 2027", "date": "2026-11-01", "note": "ปิดรับแล้ว" },
+        { "label": "ERIP ฤดูร้อน 2027", "date": "2026-11-30", "note": "จดหมายอ้างอิงภายใน 6 ธ.ค.; shortlist ปลาย ธ.ค." }
+      ],
+      "fees": "Summer@EPFL: CHF 1,800 ต่อเดือน (สัดส่วนตามระยะเวลา) + ค่าเดินทางคืนตามจริง; ERIP ตามผลค้นหา: CHF 1,800 ต่อเดือน สูงสุด 3 เดือน (ไม่ได้อ่านจำนวนเงินจากหน้า eligibility); E3: มี living allowance รายเดือน ไม่ระบุจำนวนในหน้าที่อ่าน",
+      "how": "Summer@EPFL: สมัครผ่านหน้า apply ก่อนวันอาทิตย์ใกล้ 1 ธ.ค. ผลก่อน 25 ม.ค.; E3: สมัครผ่านพอร์ทัลก่อน 1 พ.ย. (ปิดแล้วสำหรับ 2027); ถ้ามหาวิทยาลัยไม่ใช่พันธมิตร ERIP ให้ใช้โปรแกรมอื่น",
+      "src": [
+        { "title": "Summer@EPFL", "url": "https://summer.epfl.ch/" },
+        { "title": "Apply to the E3 EPFL Excellence in Engineering Program 2027", "url": "https://actu.epfl.ch/news/apply-to-the-e3-epfl-excellence-in-engineering-p-6/" },
+        { "title": "Research internship: eligibility and application", "url": "https://www.epfl.ch/education/international/en/coming-to-epfl/research-internships/eligibility-and-application/" }
+      ]
+    },
+    "postdoc": {
+      "programmes": "MSCA Postdoctoral Fellowships (European Fellowships) ที่ EPFL ผ่านแล็บ host",
+      "language": ["ไม่ระบุ"],
+      "academic": [
+        "ต้องได้ PhD มาไม่เกิน 8 ปี",
+        "ไม่เคยอาศัยหรือทำงานในสวิสเกิน 12 เดือนใน 3 ปีก่อนปิดรับ",
+        "โครงการ 12–24 เดือน"
+      ],
+      "special": [
+        "ต้องมีแล็บ EPFL เป็น host และร่วมเขียนข้อเสนอ; EPFL เข้าร่วมเฉพาะ European Fellowships (ไม่รับ Global Fellowships)",
+        "หน้าไม่ได้ระบุเรื่องผลงานตีพิมพ์ (MSCA ประเมินจาก track record ตามเกณฑ์ EU)"
+      ],
+      "docs": ["ข้อเสนอโครงการตามแม่แบบ MSCA; toolkit ของ EPFL ช่วยเตรียม"],
+      "deadlines": [
+        { "label": "MSCA PF call ล่าสุดที่เผยแพร่ (2025)", "date": "2025-09-10", "note": "17:00 CET; รอบ 2026 อ้างอิงผลค้นหาว่า 9 ก.ย. 2026 (ไม่ได้ยืนยันจากหน้าทางการ)" }
+      ],
+      "fees": "เงินสนับสนุนครอบคลุมเงินเดือนและกิจกรรมโครงการ (จำนวนตาม MSCA ไม่ได้ระบุในหน้า)",
+      "how": "ติดต่อ PI ที่ EPFL เพื่อเป็น host แล้วยื่นข้อเสนอผ่านพอร์ทัล EU ก่อนกำหนดกลาง ก.ย.; หน้า EPFL ไม่ได้อธิบายขั้นตอนภายใน",
+      "src": [
+        { "title": "MSCA Postdoctoral Fellowships - European Fellowships (EPFL)", "url": "https://memento.epfl.ch/event/msca-postdoctoral-fellowships-european-fellowships/" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "EPFL Master Excellence Fellowships",
+      "levels": ["ms"],
+      "amount": "CHF 10,000 ต่อภาคเรียน",
+      "covers": "พร้อมที่พักที่การันตี สูงสุด 4 ภาคเรียน (ตามผลค้นหา; หน้าหลักระบุ CHF 10,000/ภาคเรียนและที่พัก)",
+      "eligibility": "ผลการเรียนดีเยี่ยมและโดดเด่นนอกห้องเรียน (กีฬา ศิลปะ กิจกรรมสังคม ผู้ประกอบการ); ผู้สมัครปริญญาโท EPFL ทุกคนมีสิทธิ์ ยกเว้นผู้ที่มีปริญญาโทแล้ว",
+      "special": "ต้องสมัครโปรแกรมในรอบแรกและทำเครื่องหมายขอทุน; ต่อปีที่ 2 ต้องได้ ≥50 ECTS และเฉลี่ย ≥5.0/6; คะแนน TOEFL/GRE ไม่มีผลต่อการประเมินทุน; จดหมายแนะนำภายใน 1 สัปดาห์หลังปิดรับ; หน้าไม่ได้ระบุผลงานตีพิมพ์",
+      "deadline": "",
+      "deadline_note": "15 ธ.ค. (ไม่ระบุปี) สมัครและชำระค่าสมัครให้เสร็จ; ผู้สมัครหลัง 15 ธ.ค. ได้รับการพิจารณารับเข้าแต่ไม่มีสิทธิ์ทุน",
+      "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/"
+    },
+    {
+      "name": "Summer@EPFL Fellowship",
+      "levels": ["intern"],
+      "amount": "CHF 1,800 ต่อเดือน",
+      "covers": "2–3 เดือนช่วง พ.ค.–ก.ย. พร้อมคืนค่าเดินทาง (รถไฟชั้น 2 หรือเครื่องบินประหยัด)",
+      "eligibility": "นักศึกษา BSc/BTech/MSc/MTech สาขา CS, Computer Engineering, Telecom, EE; ปริญญาตรีปี 2 ขึ้นไป; ผลการเรียนดีเยี่ยม",
+      "special": "ไม่ต้องมีอาจารย์ตกลงก่อน (จับคู่ให้); PhD ไม่มีสิทธิ์; หน้าไม่ได้ระบุผลงานตีพิมพ์",
+      "deadline": "2026-11-29",
+      "deadline_note": "วันอาทิตย์ใกล้ 1 ธ.ค.; ประกาศผลก่อน 25 ม.ค.",
+      "url": "https://summer.epfl.ch/"
+    },
+    {
+      "name": "E3 EPFL Excellence in Engineering Program",
+      "levels": ["intern"],
+      "amount": "living allowance รายเดือน (ไม่ระบุจำนวนในหน้า)",
+      "covers": "ฝึกวิจัยฤดูร้อน 8–12 สัปดาห์ คืนค่าเดินทางเมื่อขอ",
+      "eligibility": "นักศึกษาปริญญาตรี/โทด้านวิศวกรรม วิทยาศาสตร์ เทคโนโลยี ที่เรียนจบปริญญาตรีปี 2 แล้ว",
+      "special": "จับคู่แล็บให้ตามความสนใจ; หน้าไม่ได้ระบุผลงานตีพิมพ์",
+      "deadline": "2026-11-01",
+      "deadline_note": "รอบฤดูร้อน 2027 ปิดรับแล้ว",
+      "url": "https://actu.epfl.ch/news/apply-to-the-e3-epfl-excellence-in-engineering-p-6/"
+    },
+    {
+      "name": "EPFL Excellence Research Internship Program (ERIP)",
+      "levels": ["intern"],
+      "amount": "Excellence scholarship (หน้าไม่ระบุจำนวน; ผลค้นหา CHF 1,800/เดือน)",
+      "covers": "ฝึกวิจัยสูงสุด 3 เดือน",
+      "eligibility": "top 10% จากมหาวิทยาลัยพันธมิตรในอเมริกาเหนือและสิงคโปร์เท่านั้น ต้องผ่านการเสนอชื่อจาก international office",
+      "special": "เลือกแล็บ 3 แห่ง; การจัดวางไม่การันตี; มหาวิทยาลัยไทยไม่พบในรายการ จึงน่าจะไม่มีสิทธิ์",
+      "deadline": "2026-11-30",
+      "deadline_note": "รอบฤดูร้อน 2027; จดหมายอ้างอิง 6 ธ.ค.",
+      "url": "https://www.epfl.ch/education/international/en/coming-to-epfl/research-internships/eligibility-and-application/"
+    },
+    {
+      "name": "EDIC IC School Fellowship",
+      "levels": ["phd"],
+      "amount": "ไม่ระบุจำนวนในหน้า (เงินเดือนทั่วไป EPFL ปีแรกเริ่มต้น CHF 55,225/ปี)",
+      "covers": "ทุนปีแรกให้ผู้สมัครอันดับต้นของ EDIC (55 ทุนสำหรับปี 2027) จากนั้นแล็บจ้างต่อ",
+      "eligibility": "ผ่านการรับเข้า EDIC; ไม่ต้องสมัครแยก",
+      "special": "ไม่ผูกกับอาจารย์ในปีแรก; แล็บจ้างหลังภาคเรียนแรก; ไม่ได้กำหนดผลงานตีพิมพ์",
+      "deadline": "",
+      "deadline_note": "1 ธ.ค. 23:59 CET รอบหลัก",
+      "url": "https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/edic-computer-and-communication-sciences/edic-how-to-apply/"
+    }
+  ],
+  "unverified": [
+    "EDMT (Microsystems and Microelectronics) และการรับเข้า EDRS: ไม่ได้อ่านหน้า EDMT; EDRS หน้า how-to-apply ไม่ระบุภาษา GRE เงินเดือน",
+    "ข้อกำหนดภาษาอังกฤษสำหรับ MSc Robotics: ไม่พบคะแนนบังคับที่ EPFL (ผลค้นหาระบุว่าแต่ละโปรแกรมต่างกัน) และไม่ได้อ่านหน้า 'Further information about admission criteria'",
+    "ปีของวันปิดรับสมัคร ป.โท / PhD (15 ธ.ค., 15 เม.ย.): หน้าทางการไม่ระบุปี จึงปล่อย date ว่าง",
+    "EPFL Excellence Fellowship ปริญญาโท: หน้าหลักระบุ CHF 10,000/ภาคเรียนและที่พัก; จำนวนภาคเรียนสูงสุด 4 มาจากผลค้นหา (ไม่ได้อ่านหน้า FAQ)",
+    "ERIP เป็น CHF 1,800/เดือน และ ERIP deadline 30 พ.ย. 2026: หน้า eligibility ระบุ deadline แต่ไม่ระบุจำนวนเงิน",
+    "รายชื่อมหาวิทยาลัยพันธมิตร ERIP ตัวเต็ม (มีมหาวิทยาลัยไทยหรือไม่): ไม่ได้อ่านรายชื่อทั้งหมด",
+    "Marie Skłodowska-Curie ที่ EPFL ปี 2026/27 และ EPFL postdoc fellowships อื่น (EPFLeaders4impact): หน้า 2025 เท่านั้น; ผลค้นหาระบุกำหนด 9 ก.ย. 2026 ไม่ได้ยืนยัน",
+    "ค่าลงทะเบียน (ค่า enrollment) ของนักศึกษา PhD: หน้าเงินเดือนไม่ระบุ",
+    "ตารางเงินเดือน PhD ปีที่ 2-4 ของ EPFL: หน้าระบุเพียงอัตราเริ่มต้น"
+  ]
+}

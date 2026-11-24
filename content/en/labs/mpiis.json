@@ -1,0 +1,103 @@
+{
+  "inst": "mpiis",
+  "directory": {"title": "Max Planck Institute for Intelligent Systems (mpg.de institute page, Stuttgart) + IMPRS-IS faculty list in the 2025 recruitment ad", "url": "https://www.mpg.de/154324/intelligent-systems-stuttgart"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "iams-legged",
+      "name": "Legged Robotic Systems (Institute for Adaptive Mechanical Systems, University of Stuttgart)",
+      "pi": "C. David Remy",
+      "dept": "Institute for Adaptive Mechanical Systems (IAMS), University of Stuttgart",
+      "url": "https://www.iams.uni-stuttgart.de/research/Legged_Robotic_Systems/",
+      "fields": ["legged", "control", "soft"],
+      "fit": "high",
+      "focus": "Prof. Remy's group works at the intersection of biomechanics, robotics and nonlinear dynamics: building and controlling robots that exploit their own mechanical structure and dynamics, covering legged robots, soft robots and assistive devices. The main topic is energy-optimal locomotion (choosing gaits by speed, designing energy-efficient legs); the website videos show a quadruped robot walking on a treadmill and crossing obstacles",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "The website is in English; Remy is on the IMPRS-IS faculty list (2025 recruitment ad), where the working language is entirely English",
+      "alumni": "Not found on the web",
+      "join": "International applicants enter through the IMPRS-IS programme (apply via the central portal, then choose Remy as the preferred supervisor); the degree is awarded by the University of Stuttgart/Tübingen; the group website does not announce open positions",
+      "levels": ["phd"],
+      "recent": ["Understanding Energy Optimal Locomotion in Legged (Robotic) Systems (main research topic on the group page)", "Moonwalker: DIY passive dynamic walker (project on the group page)"],
+      "src": [
+        {"title": "Legged Robotic Systems (IAMS, Uni Stuttgart)", "url": "https://www.iams.uni-stuttgart.de/research/Legged_Robotic_Systems/"},
+        {"title": "Energy optimal locomotion page", "url": "https://www.iams.uni-stuttgart.de/research/Legged_Robotic_Systems/energy_optimal/"},
+        {"title": "IMPRS-IS 2025 recruitment ad (faculty list)", "url": "https://www.isa.uni-stuttgart.de/dokumente/IMPRS-IS_2025_Recruitment_Ad.pdf"}
+      ],
+      "unverified": ["Number of members", "Alumni", "Current open positions", "Names of the robots used (the website does not give model names)"]
+    },
+    {
+      "id": "martius-al",
+      "name": "Autonomous Learning (Distributed Intelligence), University of Tübingen",
+      "pi": "Georg Martius",
+      "dept": "Department of Computer Science, University of Tübingen (formerly the Autonomous Learning Group at MPI-IS 2017-2024)",
+      "url": "https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/distributed-intelligence/home",
+      "fields": ["rl", "control", "manipulation"],
+      "fit": "medium",
+      "focus": "Developmental learning of robot body control with intrinsic motivation, model-based RL (iCEM, risk-averse planning), model-free RL, representation learning and haptic sensing (Insight sensor). The website does not directly mention legged robots, so it is classed as related robot learning",
+      "members": "Not found on the web (the home page names only the group leader)",
+      "members_n": null,
+      "intl": "The website is in English; Martius is on the IMPRS-IS faculty list (2025 ad)",
+      "alumni": "Not found on the web",
+      "join": "Apply for a PhD through IMPRS-IS and choose Martius as supervisor; the group website has an Open Positions page but its content was not read",
+      "levels": ["phd"],
+      "recent": ["ERC Consolidator Grant (REAL-RL) model-based RL for general-purpose robots (per search results; the grant page was not opened directly)"],
+      "src": [
+        {"title": "Distributed Intelligence / Autonomous Learning (Uni Tübingen)", "url": "https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/distributed-intelligence/home"},
+        {"title": "IMPRS-IS 2025 recruitment ad (faculty list)", "url": "https://www.isa.uni-stuttgart.de/dokumente/IMPRS-IS_2025_Recruitment_Ad.pdf"}
+      ],
+      "unverified": ["Number of members", "Alumni", "Legged locomotion work (not found on the website)", "Details of the ERC grant (from search results only)"]
+    },
+    {
+      "id": "hi",
+      "name": "Department of Haptic Intelligence (MPI-IS Stuttgart)",
+      "pi": "Katherine J. Kuchenbecker",
+      "dept": "Max Planck Institute for Intelligent Systems, Stuttgart",
+      "url": "https://www.mpg.de/154324/intelligent-systems-stuttgart",
+      "fields": ["manipulation", "hri", "perception"],
+      "fit": "low",
+      "focus": "Kuchenbecker's department (haptics, robots with force-sensitive tactile skin, and human-robot interaction); per search results she is the Spokesperson of IMPRS-IS; not directly in the legged field",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "PhD through IMPRS-IS; the department website (is.mpg.de/hi) blocks bots, so the jobs page was not read",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [{"title": "MPI-IS Stuttgart (mpg.de) directors page", "url": "https://www.mpg.de/154324/intelligent-systems-stuttgart"}],
+      "unverified": ["The department website cannot be opened (bot check)", "Number of members", "Alumni", "Latest work", "Spokesperson role (from search results only)"]
+    },
+    {
+      "id": "rm",
+      "name": "Department of Robotic Materials (MPI-IS Stuttgart)",
+      "pi": "Christoph Keplinger",
+      "dept": "Max Planck Institute for Intelligent Systems, Stuttgart",
+      "url": "https://www.mpg.de/154324/intelligent-systems-stuttgart",
+      "fields": ["soft", "other"],
+      "fit": "low",
+      "focus": "Keplinger's department on robotic materials: artificial muscles, soft robotics, and actuators/sensors integrated into materials (per the institute page at mpg.de); not in legged locomotion",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "PhD through IMPRS-IS (Keplinger is on the faculty list)",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [
+        {"title": "MPI-IS Stuttgart (mpg.de)", "url": "https://www.mpg.de/154324/intelligent-systems-stuttgart"},
+        {"title": "IMPRS-IS 2025 recruitment ad (faculty list)", "url": "https://www.isa.uni-stuttgart.de/dokumente/IMPRS-IS_2025_Recruitment_Ad.pdf"}
+      ],
+      "unverified": ["The department website cannot be opened (bot check)", "Number of members", "Alumni", "Latest work"]
+    }
+  ],
+  "funding": [
+    "IMPRS-IS: an employment contract for the first three years, salary at least 75% of TVöD/TV-L E13 per the current FAQ page; renewable — figures may differ under the rules of Max Planck/the affiliated university",
+    "Max Planck ETH Center for Learning Systems (CLS): full doctoral fellowship (the website does not state the amount), requiring a 12-month exchange at ETH Zurich or Max Planck"
+  ],
+  "funding_src": [
+    {"title": "IMPRS-IS FAQ", "url": "https://imprs.is.mpg.de/faqs"},
+    {"title": "IMPRS-IS application page", "url": "https://imprs.is.mpg.de/application"},
+    {"title": "CLS doctoral programme - apply", "url": "https://learning-systems.org/apply"}
+  ],
+  "notes": "MPI-IS does not award doctorates itself — the degree is awarded by the University of Stuttgart or the University of Tübingen through IMPRS-IS. The Dynamic Locomotion group (Alexander Badri-Spröwitz, the Solo quadruped) was at MPI-IS in 2016-2023 and then moved to KU Leuven (he has been Associate Professor there since 1 Sep 2022), so it is not listed as a lab of this institute; Prof. C. David Remy is at the University of Stuttgart (IAMS), not MPI-IS, but is IMPRS-IS faculty. The is.mpg.de websites mostly sit behind a bot check, so MPI-IS group pages could not be read and group information is limited."
+}

@@ -1,0 +1,130 @@
+{
+  "inst": "xjtu",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "ป.โทนานาชาติของ XJTU (ไกด์ปี 2026 ที่อ่านได้; ไกด์ 2027 ยังไม่เจอหน้าหลัก) ประมาณ 80 สาขา สอนทั้งจีนและอังกฤษ ระยะเรียน 2–3 ปี; สาย robotics/ควบคุม/ไฟฟ้า/CS ให้เช็ครายการหลักสูตรรายคณะ (รายชื่อแยกตามคณะอยู่ในหน้าไกด์ ไม่ได้ไล่อ่านรายคณะ)",
+      "language": [
+        "หลักสูตรอังกฤษ: IELTS 6.0 ขึ้นไป, TOEFL 80 ขึ้นไป หรือ Duolingo 110 ขึ้นไป (ใบรับรองอื่นต้องได้รับอนุมัติ)",
+        "หลักสูตรจีน: HSK 4 คะแนน ≥180 (ยกเว้นผู้จบหลักสูตรสอนจีนจากมหาวิทยาลัยจีน)",
+        "XJTU อาจให้เรียนภาษาจีน 1 ปีก่อน และต้องผ่าน HSK 4 จึงเข้าเรียนสาขาหลักได้",
+        "ภาษาจีนไม่บังคับสำหรับหลักสูตรอังกฤษส่วนใหญ่ (ยกเว้น Clinical Medicine ต้องมีใบรับรองภาษาจีน)"
+      ],
+      "academic": [
+        "ปริญญาตรี อายุต่ำกว่า 35 ปี",
+        "ถือ passport ธรรมดา ไม่ใช่สัญชาติจีน สุขภาพดี",
+        "ห้ามถือทุนอื่นพร้อมกัน",
+        "ไม่ระบุ GPA ขั้นต่ำ"
+      ],
+      "special": [
+        "จดหมายแนะนำ 2 ฉบับจาก ศ./รศ. ถ้ามี provisional acceptance จากอาจารย์ XJTU ใช้เป็นหนึ่งในสองฉบับได้",
+        "บางหลักสูตรบังคับ Potential Supervisor letter (ดูในรายการหลักสูตรออนไลน์)",
+        "ต้องมี study plan ≥1,000 คำ; ผลงานวิจัยเป็นทางเลือก",
+        "การคัดเลือกพิจารณาเอกสาร อาจมีสัมภาษณ์หรือสอบ"
+      ],
+      "docs": [
+        "แบบฟอร์ม CSC (เฉพาะผู้สมัครทุน CSC) + แบบฟอร์ม XJTU ที่ระบบสร้างให้",
+        "ผลตรวจร่างกายต่างชาติ + ผลเลือด (อายุ 6 เดือน)",
+        "ใบรับรองไม่มีประวัติอาชญากรรม",
+        "วุฒิฉบับจริง + สำเนารับรอง, transcript ฉบับจริงรับรอง",
+        "จดหมายแนะนำ 2 ฉบับ, study plan, ผลภาษา",
+        "passport อายุเกิน มี.ค. 2027"
+      ],
+      "deadlines": [
+        {"label": "ผู้สมัครทุน (ไกด์ปี 2026 ที่อ่านได้)", "date": "2026-03-31", "note": "ไกด์ 2027 ยังไม่เจอวันที่ ให้ตรวจระบบ"},
+        {"label": "self-funded (ไกด์ปี 2026)", "date": "2026-05-15", "note": ""}
+      ],
+      "fees": "ค่าสมัคร RMB 500 (self-funded) หรือ RMB 800 (สมัครทุน) จ่ายหลังผ่านการคัดกรองเบื้องต้น. ค่าเล่าเรียนปี 2026: ป.โท สอนอังกฤษ สาย วิทย์/วิศวะ RMB 39,000/ปี, สอนจีน 34,000/ปี; ที่พัก RMB 8,000–19,000/ปี",
+      "how": "ค้นรายการหลักสูตรและอาจารย์ → ลงทะเบียนและสมัครที่ isso.xjtu.edu.cn/recruit → จ่ายค่าสมัครเมื่อได้ Payment Notice → ตอบอีเมล/สัมภาษณ์ออนไลน์ → รับ Admission Notice และ JW201/202 ต้องเข้าจีนด้วยวีซ่า X",
+      "src": [
+        {"title": "XJTU International Postgraduate Programs 2026 Admission Guide", "url": "https://sie.xjtu.edu.cn/en/info/1224/2948.htm"},
+        {"title": "XJTU Application Procedure (2027 guide)", "url": "https://sie.xjtu.edu.cn/en/Application_Guide/Application_Procedur.htm"}
+      ]
+    },
+    "phd": {
+      "programmes": "PhD ของ XJTU เกือบทุกคณะ (วิศวะ วิทยาศาสตร์ ฯลฯ) ระยะ 3–4 ปี (หน้า PhD ปี 2025 ระบุ 3–6 ปี); ส่วนใหญ่มีหลักสูตรอังกฤษ บางหลักสูตรจีนอย่างเดียว",
+      "language": [
+        "หลักสูตรอังกฤษ: IELTS 6.0 / TOEFL 80 / Duolingo 110",
+        "หลักสูตรจีน: HSK 4 คะแนน ≥180 (ยกเว้นผู้จบปริญญาหลักสูตรสอนจีน)"
+      ],
+      "academic": [
+        "ปริญญาโท อายุต่ำกว่า 40 ปี",
+        "ห้ามถือทุนอื่นพร้อมกัน; ไม่ระบุ GPA"
+      ],
+      "special": [
+        "ทุกหลักสูตร PhD ต้องมี supervisor acceptance letter ยกเว้น Business Administration (School of Management) และ Applied Economics (School of Economics and Finance)",
+        "ต้องใช้แม่แบบ study plan ของ XJTU ≥1,500 คำ",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ (ระบุเป็นทางเลือก: publications/awards)",
+        "จดหมายแนะนำ 2 ฉบับจาก ศ./รศ."
+      ],
+      "docs": [
+        "วุฒิสูงสุดฉบับจริง + transcript ตั้งแต่ ป.ตรี ถึง ป.โท รับรองสำเนา",
+        "จดหมายแนะนำ 2 ฉบับ, study plan, ผลภาษา",
+        "ผลตรวจร่างกาย อายุ 6 เดือน, ใบรับรองไม่มีประวัติอาชญากรรม",
+        "ฟอร์ม CSC (ถ้าสมัคร CSC Type B)"
+      ],
+      "deadlines": [
+        {"label": "PhD เข้าเรียนปี 2025 (หน้า PhD ที่ยังเป็นปี 2025)", "date": "2025-04-15", "note": "สมัครออนไลน์ 1 พ.ย. 2024 – 15 เม.ย. 2025; ไกด์ปี 2026 ผู้สมัครทุน 31 มี.ค. 2026, self-funded 15 พ.ค. 2026"}
+      ],
+      "fees": "ค่าสมัคร RMB 500 (self-funded)/800 (สมัครทุน). ค่าเล่าเรียนปี 2026: PhD อังกฤษ สายวิทย์/วิศวะ RMB 44,000/ปี, จีน 40,000/ปี. หน้าที่อ่านไม่ได้ระบุว่า PhD มีเงินเดือน",
+      "how": "ติดต่ออาจารย์เพื่อขอ acceptance letter → สมัครที่ isso.xjtu.edu.cn/recruit พร้อม study plan → จ่ายค่าสมัคร → ตอบรับ Admission Notice; ถ้าใช้ CSC Type B สมัครบน campuschina.org ก่อน (agency 10698)",
+      "src": [
+        {"title": "XJTU International Postgraduate Programs 2026 Admission Guide", "url": "https://sie.xjtu.edu.cn/en/info/1224/2948.htm"},
+        {"title": "XJTU Doctoral Program (2025 intake)", "url": "https://sie.xjtu.edu.cn/en/info/1225/2538.htm"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Chinese Government Scholarship (CSC) Type B ผ่าน XJTU",
+      "levels": ["ms", "phd"],
+      "amount": "ไม่ระบุจำนวนในหน้า XJTU",
+      "covers": "ยกเว้นค่าเล่าเรียน หอพักในมหาวิทยาลัยฟรี เบี้ยเลี้ยงรายเดือน ประกันสุขภาพ",
+      "eligibility": "ป.โท <35, PhD <40; สมัครบน campuschina.org Program Type B, Agency No. 10698 แล้วสมัคร XJTU",
+      "special": "ห้ามถือทุนอื่น; หน้าไม่พูดถึงการสมัครซ้ำหรือกฎหนึ่งการเสนอชื่อ",
+      "deadline": "2026-02-28",
+      "deadline_note": "ประกาศ CSC 'High-level Graduate Program' รอบปีการศึกษา 2026-2027 ปิด 28 ก.พ. 2026; รอบ 2027 ยังไม่ประกาศ",
+      "url": "https://sie.xjtu.edu.cn/en/info/1020/2966.htm"
+    },
+    {
+      "name": "XJTU International Postgraduate Freshman Scholarship (2027)",
+      "levels": ["ms", "phd"],
+      "amount": "ยกเว้นค่าเล่าเรียน: Highest Honor 100%, First 75%, Second 50%, Third 25%, Merit 10% (ไม่มีเงินสดในหน้า)",
+      "covers": "เฉพาะปีแรกของการเรียน",
+      "eligibility": "นักศึกษาต่างชาติที่สมัคร ป.โท/ป.เอก XJTU มีผลการเรียนและคุณธรรมโดดเด่น",
+      "special": "สมัครผ่านระบบ XJTU; ระดับทุนจัดสรรตามอันดับรวมของแต่ละปี",
+      "deadline": "",
+      "deadline_note": "หน้า 2027 (เผยแพร่ 28 ต.ค. 2026) ไม่ระบุวันปิด",
+      "url": "https://sie.xjtu.edu.cn/en/SCHOLARSHIPS1/XJTU_International_Postgraduate_Freshman_Scholar.htm"
+    },
+    {
+      "name": "Xi'an City 'Belt and Road' International Student Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "ไม่ระบุจำนวน",
+      "covers": "ใช้กับปีแรก",
+      "eligibility": "สมัครผ่านระบบ XJTU (ตามไกด์ ป.โท/ป.เอก 2026)",
+      "special": "ห้ามถือทุนอื่นพร้อมกัน",
+      "deadline": "2026-03-31",
+      "deadline_note": "ตามกำหนดผู้สมัครทุนในไกด์ 2026; ปี 2027 ยังไม่ประกาศ",
+      "url": "https://sie.xjtu.edu.cn/en/info/1224/2948.htm"
+    },
+    {
+      "name": "Chinese Government Scholarship Type A (สถานทูต) สำหรับ XJTU",
+      "levels": ["ms", "phd"],
+      "amount": "ไม่ระบุในหน้า XJTU",
+      "covers": "ตามเกณฑ์ CSC",
+      "eligibility": "ต้องสมัครผ่านหน่วยงานในประเทศตนเอง ระบุ XJTU เป็นอันดับแรก (ตามหน้า ป.ตรี ของ XJTU)",
+      "special": "ไม่พบกฎทางการเรื่องสมัครซ้ำ",
+      "deadline": "",
+      "deadline_note": "ตามประกาศของสถานทูต/หน่วยงานแต่ละประเทศ",
+      "url": "https://sie.xjtu.edu.cn/en/info/1119/2539.htm"
+    }
+  ],
+  "unverified": [
+    "ไกด์ ป.โท/ป.เอก ปี 2027 ของ XJTU ไม่พบหน้าหลัก (อ่านได้เฉพาะไกด์ปี 2026 และหน้า PhD ปี 2025) ตัวเลขทุกค่าเป็นปี 2026; วันปิดรับปี 2027 ไม่ทราบ",
+    "ไม่พบจำนวนเงิน stipend CSC, Xi'an Belt and Road และจำนวนทุน Shaanxi (Sanqin เป็นรางวัลครั้งเดียวสำหรับ ป.ตรีเท่านั้น หน้าเดียวที่เจอ) สำหรับ ป.โท/เอก",
+    "ไม่พบกฎของ XJTU เรื่องสมัคร CSC ซ้ำหลังไม่ได้ทุน หรือกฎหนึ่ง nomination (หน้าระบุแค่ห้ามถือทุนอื่น)",
+    "ไม่พบเกณฑ์ผลงานตีพิมพ์ PhD, GPA ขั้นต่ำ, ข้อมูล intern/postdoc/job",
+    "ไม่ได้อ่านรายชื่อหลักสูตรรายคณะ (robotics/ควบคุม) และ PDF 2026phdmaster2.pdf อ่านเป็นข้อความไม่ได้"
+  ]
+}

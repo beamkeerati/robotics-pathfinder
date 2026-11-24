@@ -1,0 +1,84 @@
+{
+  "inst": "anu",
+  "directory": {"title": "ANU School of Engineering — Research clusters and groups; ANU School of Computing — Robotics group", "url": "https://eng.anu.edu.au/research"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "anu-str",
+      "name": "Systems Theory and Robotics Group (STR)",
+      "pi": "Robert Mahony",
+      "dept": "School of Engineering, ANU College of Systems and Society (Mechatronics cluster)",
+      "url": "https://eng.anu.edu.au/people/robert-mahony",
+      "fields": ["control", "aerial", "slam", "perception"],
+      "fit": "medium",
+      "focus": "Nonlinear systems theory and control applied to robotics and computer vision: nonlinear attitude/state estimation (Mahony filter), quadrotor control that is the drone-industry standard, geometric optimisation, visual state estimation, asynchronous event-camera processing and new inertial navigation — Mahony is FAA, FTSE, FIEEE; suits someone who wants a control/estimation foundation rather than legged locomotion",
+      "members": "Not found on the web (the profile page has no student list; the Mechatronics page links to the list for the whole cluster, which was not counted)",
+      "members_n": null,
+      "intl": "The site is in English; no share of international students found",
+      "alumni": "Not found on the web",
+      "join": "You need a supervisor's support first (the School of Engineering says it does not admit without a supervisor): email with CV and a short research proposal → if the supervisor is interested they reply → submit the formal application",
+      "levels": ["ms", "phd"],
+      "recent": ["Mahony was elected an ATSE Fellow in 2025 for pioneering work in aerial robotics and state estimation", "Mahony filter (attitude estimation filter)", "Asynchronous algorithms for event-camera data"],
+      "src": [
+        {"title": "Robert Mahony (ANU School of Engineering)", "url": "https://eng.anu.edu.au/people/robert-mahony"},
+        {"title": "Aerial robotics pioneer joins ATSE Fellowship", "url": "https://systems.anu.edu.au/news/2025/09/24/aerial-robotics-pioneer-joins-prestigious-atse-fellowship"},
+        {"title": "Mechatronics cluster (ANU Engineering)", "url": "https://eng.anu.edu.au/research/clusters/mechatronics"}
+      ],
+      "unverified": ["number of members and alumni", "latest yearly publications with venues", "whether there is any legged robotics work (none found)"]
+    },
+    {
+      "id": "anu-robotics-comp",
+      "name": "Robotics Group, ANU School of Computing",
+      "pi": "Hanna Kurniawati",
+      "dept": "School of Computing, ANU College of Systems and Society",
+      "url": "https://comp.anu.edu.au/research/groups/robotics/",
+      "fields": ["planning", "rl", "manipulation", "hri"],
+      "fit": "medium",
+      "focus": "Sequential decision-making for robots: motion planning, task and motion planning (TAMP), manipulation planning, multi-robot planning, planning under uncertainty (partially observable), motion planning with safety constraints, Bayesian Reinforcement Learning and integrated planning and learning; applied to asset maintenance and helicopter emergency medical services. Hanna Kurniawati is the SmartSat CRC Chair in System Autonomy; Rahul Shome (Senior Lecturer) focuses on planning for collaborative automation and received the King-Sun Fu Memorial Best Paper Honourable Mention at ICRA 2025",
+      "members": "2 principal researchers (Kurniawati, Shome) · 3 PhD students of Shome per his profile page (Arkapravo Nandi, Hao Lu, Subhransu Bhattacharjee) — not the total",
+      "members_n": null,
+      "intl": "The site is in English; the Join us page says it is recruiting several PhD students, research engineers/assistants and postdocs",
+      "alumni": "Not found on the web",
+      "join": "The Join Robotics page says the planning group is recruiting several PhD students, Research Engineers/Assistants and Postdocs in planning/decision-making; contact robotics.comp.cecc at anu.edu.au or the faculty's email (Rahul Shome says there are PhD and research positions on collaborative automation); PhD stipend of at least AUD 34K per year, tax-free (old figure on the Join page — the 2027 RTP rate is AUD 40,475)",
+      "levels": ["phd", "postdoc", "ms"],
+      "recent": ["Shome et al., IEEE Transactions on Robotics — received the King-Sun Fu Memorial Best Paper Award Honourable Mention at ICRA 2025", "Project: Algorithms in Robotics for Task and Motion Planning (diffusion policies in TAMP, HRI in task-level reasoning)", "Tappy — research platform for autonomous decision-making (group news)"],
+      "src": [
+        {"title": "Robotics group (ANU School of Computing)", "url": "https://comp.anu.edu.au/research/groups/robotics/"},
+        {"title": "Join Robotics (ANU School of Computing)", "url": "https://comp.anu.edu.au/join/robotics/"},
+        {"title": "Rahul Shome (ANU School of Computing)", "url": "https://comp.anu.edu.au/people/rahul-shome"}
+      ],
+      "unverified": ["total number of group members", "alumni", "venue details of papers other than the ICRA 2025 award", "no legged locomotion work found"]
+    },
+    {
+      "id": "anu-ciicada",
+      "name": "CIICADA Lab (Control, Information, Intelligence, Communications, Automation, Decision, and Autonomy)",
+      "pi": "",
+      "dept": "School of Engineering, ANU College of Systems and Society (inter-cluster lab)",
+      "url": "https://eng.anu.edu.au/research/groups/CIICADA-lab",
+      "fields": ["control", "planning", "other"],
+      "fit": "low",
+      "focus": "A cross-cluster lab on control, optimisation, game theory, systems and control theory, autonomy, quantum systems and complex networks; covers applications in robotics, telecommunications, energy and defence — focused on theory/mathematical foundations, not legged robotics",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Contact a supervisor listed on the School of Engineering People page (filter by the Mechatronics cluster), following the ANU PhD process",
+      "levels": ["phd"],
+      "recent": [],
+      "src": [{"title": "CIICADA Lab", "url": "https://eng.anu.edu.au/research/groups/CIICADA-lab"}],
+      "unverified": ["lab head", "number of members", "publications"]
+    }
+  ],
+  "funding": [
+    "ANU Australian Government RTP Stipend Scholarship: AUD 40,475 per year (full-time rate, 2027) paid fortnightly for 3.5 years (PhD); international students with an RTP receive OSHC reimbursement under the RTP Fee Offset",
+    "ANU University Research Scholarship (URS): AUD 40,475 per year (2027 rate) for 3.5 years (PhD) / 1.5 years (MPhil); requires First Class Honours (H1) or equivalent; includes travel/relocation to Canberra, a thesis allowance and a dependent child allowance",
+    "No separate application needed — tick 'Australia: ANU – Other Scholarship' on the HDR application to be considered for all scholarships",
+    "The Robotics group page (School of Computing) says the PhD stipend is at least AUD 34K per year tax-free — an older figure than the 2027 rate"
+  ],
+  "funding_src": [
+    {"title": "Research Degree Scholarships (ANU Research)", "url": "https://research.anu.edu.au/postgraduate-research-candidates/research-degree-scholarships"},
+    {"title": "ANU University Research Scholarships", "url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-university-research-scholarships"},
+    {"title": "Australian Government RTP Stipend (ANU)", "url": "https://study.anu.edu.au/scholarships/find-scholarship/australian-government-research-training-program-rtp-stipend"}
+  ],
+  "notes": "No legged locomotion/RL locomotion group was found on ANU's official web pages. The closest groups are planning/RL (School of Computing) and nonlinear control/estimation (Mahony). The university has been restructured into the ANU College of Systems and Society (School of Engineering + School of Computing); scholarships depend on first getting a supervisor (School of Engineering: 'cannot be accepted … without the support of an ANU Engineering researcher')"
+}

@@ -1,0 +1,284 @@
+{
+  "inst": "caltech",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Terminal master's admits directly only in Aeronautics, Electrical Engineering and Space Engineering; the rest (including ME/MCE, CDS, CS, CMS) admit PhD only and the MS is an intermediate degree ('only in exceptional cases' for MCE); taught in English",
+      "language": [
+        "No minimum TOEFL/IELTS score ('There is no minimum requirement'); accepts TOEFL, PTE, IELTS, Duolingo (self-report allowed; institution code 4034)",
+        "Language scores are 'not required', but applicants whose native language is not English or who did not graduate from an institution taught in English 'should demonstrate language ability'",
+        "Exempt if you studied in the US for ≥ 2 years or graduated from a university taught mainly in English",
+        "Admitted students with limited English must take a 1-on-1 interview with an ESL instructor during orientation and may need to take ESL"
+      ],
+      "academic": [
+        "Must hold a bachelor's degree or equivalent before starting",
+        "No minimum GPA; most successful applicants have a US GPA ≥ 3.5 and/or are in the top 5–10% of their class",
+        "GRE per the GSO file: Aeronautics 'Recommended', EE 'Recommended', Space Engineering 'Recommended' (MS–PhD)"
+      ],
+      "special": [
+        "The Institute generally 'does not give funding' to master's students; master's students usually pay themselves or have a sponsor",
+        "You may apply to only 1 option per round"
+      ],
+      "docs": [
+        "Transcript, CV, essays, 3 recommendation letters, language/GRE results (self-report allowed)"
+      ],
+      "deadlines": [
+        {
+          "label": "Aeronautics / EE / Space Engineering – entry Fall 2027",
+          "date": "2026-12-15",
+          "note": "Per the Application Deadlines 2026-27 file (revised 11/20/2024); all results announced by 1 Apr"
+        }
+      ],
+      "fees": "Application fee amount not found on the pages read (fee waiver available in the application); master's tuition figure not found",
+      "how": "Choose an option → apply through the Caltech Graduate Studies Slate system → results come out on a rolling basis between the deadline and 1 Apr",
+      "src": [
+        {
+          "title": "Graduate Studies – FAQ for applicants",
+          "url": "https://gradoffice.caltech.edu/admissions/faq-applicants"
+        },
+        {
+          "title": "Graduate Studies – Financial Support",
+          "url": "https://gradoffice.caltech.edu/financialsupport"
+        },
+        {
+          "title": "GRE & English policy (PDF)",
+          "url": "https://gradoffice.caltech.edu/documents/35682/New_Updated_GRE2026.pdf"
+        },
+        {
+          "title": "Application deadlines 2026-27 (PDF)",
+          "url": "https://gradoffice.caltech.edu/documents/35494/UPDATED_Application_Deadlines_2026-27.pdf"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "PhD in Mechanical Engineering (Mechanical and Civil Engineering department, where AMBER/Burdick belong) · PhD in Control and Dynamical Systems (CDS, Computing + Mathematical Sciences department; Soon-Jo Chung is the option rep.) · PhD in Computing and Mathematical Sciences / Computer Science · Aeronautics (AE); all taught in English, full-time study in Pasadena required",
+      "language": [
+        "No minimum TOEFL/IELTS score ('There is no minimum requirement'); accepts TOEFL, PTE, IELTS, Duolingo (self-report allowed; institution code 4034)",
+        "Language scores are 'not required', but applicants whose native language is not English or who did not graduate from an institution taught in English 'should demonstrate language ability'",
+        "Exempt if you studied in the US for ≥ 2 years or graduated from a university taught mainly in English",
+        "Admitted students with limited English must take a 1-on-1 interview with an ESL instructor during orientation and may need to take ESL"
+      ],
+      "academic": [
+        "Admits bachelor's or equivalent graduates (no master's needed); people who already hold a PhD are not admitted to a second PhD",
+        "GRE: the GSO file says ME / CDS / CMS / AE = 'Recommended'; but the MCE page says 'GRE not required' and 'self-reported scores will not be considered', and the CMS page says 'GRE not required for 2026-2027' — policy differs by department, so treat the department page as the main source",
+        "No minimum GPA; most have a US GPA ≥ 3.5 and/or are in the top 5–10%"
+      ],
+      "special": [
+        "Faculty committees consider the 'match between the applicant's research and the professor'; the GSO page does not say whether you must email professors first (no official page/lab page stating this was found)",
+        "Some options hold visit days or online interviews for shortlisted applicants",
+        "The official pages set no publication requirement; essays must be written yourself, no AI-generated text, or you may be rejected",
+        "PhD registration requires evidence of work authorization per the GSO page (unless the option arranges special compensation) — international students must ask the option about visas (the F-1/J-1 visa type is not stated on the pages read)",
+        "You may apply to only one option per round"
+      ],
+      "docs": [
+        "Transcripts from every institution (unofficial at application, official when admitted)",
+        "3 recommendation letters (maximum 3)",
+        "CV/resume",
+        "Statement of Purpose and essays",
+        "Language/GRE results (self-report allowed)"
+      ],
+      "deadlines": [
+        {
+          "label": "ME (MCE) – entry Fall 2027",
+          "date": "2026-12-15",
+          "note": "'December 15 of each year for all degree programs in MCE'; 2026-27 file revised 11/20/2024"
+        },
+        {
+          "label": "CDS / CMS / CS – entry Fall 2027",
+          "date": "2026-12-15",
+          "note": "The CMS page has both 15 Dec and 1 Dec in different questions; the GSO file says 15 Dec; for Fall 2029 the same round is expected to be 15 Dec 2028 (estimate)"
+        }
+      ],
+      "fees": "PhD fully funded (tuition + fees + stipend $50,000/12 months from 1 Sep 2026); application fee amount not found; fee waiver available in the application; dependents' health insurance reimbursed $140/month/person (2020 rate)",
+      "how": "Choose an option (MCE-ME or CMS-CDS, etc.) → apply via Slate before 15 Dec → shortlisted applicants may be invited to visit/interview → results from after the deadline until 1 Apr → decide/apply for a visa",
+      "src": [
+        {
+          "title": "Graduate Studies – Admissions",
+          "url": "https://gradoffice.caltech.edu/admissions"
+        },
+        {
+          "title": "Graduate Studies – Checklist",
+          "url": "https://gradoffice.caltech.edu/admissions/checklist"
+        },
+        {
+          "title": "Graduate Studies – FAQ for applicants",
+          "url": "https://gradoffice.caltech.edu/admissions/faq-applicants"
+        },
+        {
+          "title": "Graduate Studies – Financial Support",
+          "url": "https://gradoffice.caltech.edu/financialsupport"
+        },
+        {
+          "title": "MCE – Graduate Programs",
+          "url": "https://www.mce.caltech.edu/academics/grad"
+        },
+        {
+          "title": "CMS – Graduate Programs",
+          "url": "https://www.cms.caltech.edu/academics/grad"
+        },
+        {
+          "title": "CMS – Control and Dynamical Systems",
+          "url": "https://www.cms.caltech.edu/academics/grad_cds"
+        },
+        {
+          "title": "GRE & English policy (PDF)",
+          "url": "https://gradoffice.caltech.edu/documents/35682/New_Updated_GRE2026.pdf"
+        },
+        {
+          "title": "Application deadlines 2026-27 (PDF)",
+          "url": "https://gradoffice.caltech.edu/documents/35494/UPDATED_Application_Deadlines_2026-27.pdf"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "SURF (Summer Undergraduate Research Fellowships), 10 weeks, for current undergraduates including students from other institutions (visiting) · visiting grad students by lab invitation (AMBER lists visitors from TU Munich, ETH Zürich, TU Delft)",
+      "language": [
+        "SURF: no language requirement found"
+      ],
+      "academic": [
+        "SURF visiting: must be a continuing undergraduate enrolled in a bachelor's programme, GPA ≥ 2.5/4.0, having completed 2 semesters/3 quarters",
+        "International students may take part on campus (JPL positions only for US citizens/permanent residents); must obtain F-1 or J-1 after receiving SURF; students already in the US must have CPT/OPT or J-1 Academic Training before starting"
+      ],
+      "special": [
+        "You must have a Caltech professor as mentor 'before applying' and the professor must co-fund the award; you cannot proceed without contact",
+        "Beam (a master's student) does not count as a 'continuing undergraduate' under the SURF criteria",
+        "Visiting grad: no central programme or official criteria found (AMBER has only an incomplete list of visitors)"
+      ],
+      "docs": [
+        "SURF: application, research proposal, unofficial transcript (visiting), 2 recommendation letters (≥1 from a professor)"
+      ],
+      "deadlines": [
+        {
+          "label": "SURF 2027 (starts 15 Jun 2027)",
+          "date": "",
+          "note": "The page says only 'due on February 22' without a clear year; Beam does not meet the criteria"
+        }
+      ],
+      "fees": "SURF 2027: award $8,354 for 10 weeks; recipients must work full-time and may not take courses or other jobs",
+      "how": "SURF: find a mentor first → apply via SFP Online with a proposal. For Beam: email professors (e.g. AMBER via the Contact form) to ask about visiting researcher — no official procedure found",
+      "src": [
+        {
+          "title": "SURF at Caltech",
+          "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf"
+        },
+        {
+          "title": "SURF eligibility",
+          "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/eligibility_requirements"
+        },
+        {
+          "title": "SURF application information",
+          "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/application_information"
+        },
+        {
+          "title": "SURF FAQs",
+          "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/faqs"
+        },
+        {
+          "title": "AMBER People (visiting students)",
+          "url": "https://www.bipedalrobotics.com/people"
+        }
+      ]
+    },
+    "postdoc": {
+      "programmes": "Postdocs by lab: AMBER Lab has 8 postdocs; ARCL (Chung) not stated; no central postdoc programme or salary found on the pages read",
+      "language": [],
+      "academic": [
+        "Must hold a PhD (not stated on the lab pages)"
+      ],
+      "special": [
+        "AMBER has no Join/openings page; contact via the Contact form"
+      ],
+      "docs": [],
+      "deadlines": [],
+      "fees": "No information found",
+      "how": "Send an email/form to the PI with a CV and publications (procedure not stated on the web)",
+      "src": [
+        {
+          "title": "AMBER People",
+          "url": "https://www.bipedalrobotics.com/people"
+        },
+        {
+          "title": "AMBER Contact",
+          "url": "https://www.bipedalrobotics.com/contact.html"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Caltech PhD financial support package (RA / TA / Institute fellowship / external fellowship)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "PhD stipend for 12 months: $48,244 (from 1 Sep 2025) → $50,000 (from 1 Sep 2026)",
+      "covers": "All tuition and mandatory fees + stipend throughout the PhD (average 5–6 years) as long as enrolled full-time and making progress",
+      "eligibility": "Admitted PhD students of all nationalities (GSO page: >98% of admitted students receive a package); no separate financial aid application needed",
+      "special": "Work authorization is required before matriculating unless the option arranges special compensation; renewed annually based on progress; must inform the Dean of Graduate Studies if you hold external funding; outside work up to 8 hours/week only with written approval",
+      "deadline": "2026-12-15",
+      "deadline_note": "Uses the option application (ME/CDS/CMS/AE = 15 Dec; Fall 2027 round)",
+      "url": "https://gradoffice.caltech.edu/financialsupport"
+    },
+    {
+      "name": "Caltech internal named fellowships (ARCS Scholarship · J. Yang and Family Foundation · John and Ursula Kanel Charitable Trust Scholarship · Kaute Foundation Fellowship)",
+      "levels": [
+        "phd"
+      ],
+      "amount": "Not stated on the pages read",
+      "covers": "Some awards cover the first year of graduate study",
+      "eligibility": "Awarded on merit by each division; award-specific conditions (e.g. ARCS) not read — not yet known whether Thai citizens can apply",
+      "special": "Not yet checked which awards are limited to US citizens",
+      "deadline": "",
+      "deadline_note": "No separate deadline (considered from the application)",
+      "url": "https://gradoffice.caltech.edu/financialsupport/fellowships_internal"
+    },
+    {
+      "name": "MOE-Taiwan-Caltech Fellowship",
+      "levels": [
+        "phd"
+      ],
+      "amount": "Not stated",
+      "covers": "Details not read",
+      "eligibility": "The name suggests a Taiwan connection; conditions not read — do not assume a Thai citizen can apply",
+      "special": "",
+      "deadline": "",
+      "deadline_note": "—",
+      "url": "https://gradoffice.caltech.edu/financialsupport/fellowships_internal"
+    },
+    {
+      "name": "Parent Support Program",
+      "levels": [
+        "phd",
+        "ms"
+      ],
+      "amount": "Supplement up to $10,000 per year",
+      "covers": "Supplements the stipend for students who are parents, based on financial need",
+      "eligibility": "Graduate students who are parents and show need; must be registered",
+      "special": "It is taxable income",
+      "deadline": "",
+      "deadline_note": "Considered on a rolling basis",
+      "url": "https://gradoffice.caltech.edu/financialsupport/funding"
+    },
+    {
+      "name": "SURF award (Summer Undergraduate Research Fellowships)",
+      "levels": [
+        "intern"
+      ],
+      "amount": "$8,354 for 10 weeks (2027)",
+      "covers": "Summer stipend (housing not stated)",
+      "eligibility": "Continuing undergraduates only (visiting GPA ≥ 2.5); international students may take part on campus; at JPL only US citizens/PR",
+      "special": "Must have a Caltech mentor before applying; the professor co-funds the award; Beam does not meet the criteria",
+      "deadline": "",
+      "deadline_note": "The page says 'due on February 22' (year unclear)",
+      "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf"
+    }
+  ],
+  "unverified": [
+    "Caltech Graduate Studies application fee (amount not found)",
+    "Tuition/costs of the terminal master's (see the 'financing a graduate education' page, which was not opened)",
+    "Whether the internal named fellowships accept Thai nationality or are limited to US citizens, and which awards a Thai citizen can specifically hold",
+    "Whether you must email professors before applying (no official or lab page found stating this)",
+    "PhD visa type (F-1/J-1) and the work authorization process — the GSO page says only that evidence is required",
+    "Criteria for visiting graduate researchers and for job/research staff",
+    "Year of the SURF deadline 'February 22'"
+  ]
+}

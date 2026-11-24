@@ -1,0 +1,27 @@
+{
+  "inst": "ntu",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "Nanyang President's Graduate Scholarship (NPGS) access conditions (NIE page)",
+      "value": "Nomination only · must hold Honours (Highest Distinction) or equivalent · 1-year award, renewable up to 4 years · number of awards and number of applicants not stated",
+      "year": "AY2027-28",
+      "official": true,
+      "note": "Not applicant statistics, but it shows that a nominator is required",
+      "src": {
+        "title": "Nanyang President's Graduate Scholarship — NTU",
+        "url": "https://www.ntu.edu.sg/admissions/graduate/scholarships/npgs"
+      }
+    }
+  ],
+  "signals": [
+    "NPGS calls itself competitive and prestigious and interviews those who reach the final round"
+  ],
+  "read": "Assessed as NPGS being highly competitive and requiring a nominator, so treat it as a supplementary option, not the main route",
+  "unverified": [
+    "Number of NPGS awards per year (an aggregator site says 'up to 30' but that page was not opened)",
+    "Number of applicants and the admission rate for NTU PhD",
+    "SINGA/AISG statistics at NTU"
+  ]
+}

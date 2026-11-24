@@ -1,0 +1,39 @@
+{
+ "inst": "mpiis",
+ "checked": "2026-11-24",
+ "items": [
+  {
+   "level": "phd",
+   "what": "IMPRS-IS (Max Planck Intelligent Systems, Tübingen/Stuttgart with ETH Zurich) 2026 intake",
+   "value": "1,015 complete applicants from 77 countries · 213 invited to interview · 85+ offers made (more than 93% of decided offers accepted)",
+   "year": "2026",
+   "official": true,
+   "note": "About 8% of complete applicants received offers (own calculation; the figure of 85 is not final); covers all Intelligent Systems fields, not only robotics",
+   "src": {
+    "title": "IMPRS-IS welcomes 10th generation of doctoral researchers",
+    "url": "https://imprs.is.mpg.de/news/imprs-is-welcomes-10th-generation-of-doctoral-researchers-after-record-setting-recruitment-round"
+   }
+  },
+  {
+   "level": "phd",
+   "what": "ELLIS PhD Program (MPI-IS is one of the channels), whole programme",
+   "value": "2,111 complete applicants · 121 admitted, or about 5.7%",
+   "year": "2025/26",
+   "official": true,
+   "note": "2024/25 round: ~3,200 registered, 90 admitted",
+   "src": {
+    "title": "ELLIS: Welcoming the 2025/2026 ELLIS PhD Program Cohort",
+    "url": "https://ellis.eu/news/welcoming-the-20252026-ellis-phd-program-cohort-following-record-application-growth"
+   }
+  }
+ ],
+ "signals": [
+  "The IMPRS-IS news says the 2026 round had the highest number of applicants on record (record-setting)"
+ ],
+ "read": "Assessment: IMPRS-IS admits about 8% of complete applicants and applications grow every year, making it a serious target that requires published work and strong recommendation letters",
+ "unverified": [
+  "IMPRS-IS rate for previous rounds (search results turned up a figure of 797 applicants, but it was not opened and the year is unknown)",
+  "Number admitted by Max Planck ETH CLS",
+  "Number of applicants and internship places at MPI-IS"
+ ]
+}

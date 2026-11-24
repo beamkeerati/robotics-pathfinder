@@ -1,0 +1,100 @@
+{
+  "inst": "uts",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "PhD และ Master's by Research (MRes) ที่ Faculty of Engineering and IT (FEIT) — หุ่นยนต์ทำที่ UTS Robotics Institute; มีเส้นทางพิเศษ Industry PhD, Entrepreneurial PhD, Global PhD; สอนเป็นภาษาอังกฤษ",
+      "language": [
+        "งานวิจัยสาขา Engineering/IT/Science/Design: IELTS (academic/online/OSR) overall 6.5 และ Writing 6.0 (ตารางหน้า English language requirements แสดงเฉพาะคอลัมน์ Overall และ Writing)",
+        "เทียบเท่า: TOEFL iBT 79 (Writing 21), PTE Academic 58–64 (Writing 50), Cambridge C1A/C2P 176–184 (Writing 169)",
+        "ผลสอบมีอายุ 2 ปีก่อนยื่น; ใบสมัครที่ไม่ผ่านเกณฑ์ภาษาจะถูกปิดไม่พิจารณา (ใช้ Medium of Instruction ได้ ยกเว้นคุณวุฒิจากอินเดีย บังกลาเทศ เนปาล ปากีสถาน)"
+      ],
+      "academic": [
+        "PhD: ปริญญา Master by Research หรือปริญญาตรีเกียรตินิยมอันดับ 1 หรืออันดับ 2 division 1 หรือคุณวุฒิเทียบเท่า/สูงกว่า หรือประสบการณ์/คุณวุฒิอื่นที่แสดงศักยภาพวิจัย",
+        "Master's by Research: ปริญญาตรีหรือเทียบเท่า พร้อมหลักฐานความสามารถทำวิจัย"
+      ],
+      "special": [
+        "ต้องมี research proposal และข้อตกลงการ supervise (หรือการอนุมัติจากคณะ) จึงสมัครได้",
+        "FEIT: ถ้าจะขอทุนแข่งขันของ UTS ต้องผ่าน pre-approval ก่อน — ส่งอีเมลถึง supervisor พร้อม transcript, CV และสรุปหัวข้อ 500 คำ แล้ว supervisor ยื่น EOI เข้าสู่ School เพื่อให้คณะอนุมัติ จึงจะยื่นใบสมัครเต็มในรอบทุนได้",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ขั้นต่ำ",
+        "ผลการพิจารณาใบสมัคร ~12 สัปดาห์; ผู้สมัครต่างชาติต้องศึกษาขั้นตอนวีซ่านักเรียนออสเตรเลียที่ UTS ลิงก์ไว้ (ไม่ได้อ่านรายละเอียด)"
+      ],
+      "docs": ["transcript และปริญญาที่รับรองสำเนาถูกต้อง (UTS จะไม่ตามเอกสารที่ขาดหรือรับรองไม่ถูกต้อง)", "CV", "research proposal", "หลักฐานภาษาอังกฤษ", "หลักฐานการสนับสนุนจาก supervisor และหลักฐานการเงิน/ทุนยืนยัน", "จำนวน referee ไม่ระบุในหน้าที่อ่าน"],
+      "deadlines": [
+        {"label": "ทุนแข่งขัน UTS (International) — Research Session 2 ปี 2027 (เริ่ม ก.ค.–พ.ย. 2027)", "date": "2026-10-07", "note": "FEIT EOI 3–21 ส.ค. 2026; ผลตั้งแต่ 2 ธ.ค. 2026"},
+        {"label": "ทุนแข่งขัน UTS (International) — Research Session 1 ปี 2028 (เริ่ม ม.ค.–พ.ค. 2028)", "date": "2027-06-02", "note": "ผลตั้งแต่ 26 ก.ค. 2027; วันเปิดรับยังไม่ประกาศ"},
+        {"label": "ทุนแข่งขัน UTS (International) — Research Session 2 ปี 2028", "date": "2027-10-06", "note": "ผลตั้งแต่ 6 ธ.ค. 2027"}
+      ],
+      "fees": "นักศึกษาต่างชาติต้องจ่ายค่าเล่าเรียน (คิดตามวันที่ลงทะเบียนต่อ session ครึ่งหนึ่งของอัตรารายปี) เว้นแต่ได้ IRTP หรือ UTS International Research Scholarship (IRS) ที่จ่ายแทน; ตัวเลขค่าเล่าเรียนไม่พบในหน้าที่อ่าน. ค่าครองชีพทุนแข่งขันฐาน AUD 40,500/ปี (ตั้งแต่ 1 ม.ค. 2027). ไม่พบค่าสมัคร",
+      "how": "เลือก supervisor ที่ UTS Robotics Institute → ผ่าน pre-approval ของ FEIT (supervisor ยื่น EOI) → เตรียม research proposal → ยื่นใบสมัครผ่านพอร์ทัล UTS (ติ๊กขอทุนแข่งขัน) ก่อนวันปิดรอบทุน; พอร์ทัลถูกปิดชั่วคราว 2 พ.ย. 2026 และจะเปิดฟอร์มใหม่กลาง–ปลาย ม.ค. 2027",
+      "src": [
+        {"title": "Apply for a Master's by Research or PhD (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/masters-by-research-phd"},
+        {"title": "Application closing dates (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/masters-by-research-phd/application-closing-dates"},
+        {"title": "Eligibility criteria for research degrees (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/masters-by-research-phd/eligibility-criteria"},
+        {"title": "English language requirements (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/eligibility/english-language-requirements"},
+        {"title": "Pre-application process (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/masters-by-research-phd/pre-application-process"},
+        {"title": "Research student fees (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/fees-costs/research-student-fees"}
+      ]
+    },
+    "ms": {
+      "programmes": "Master's by Research (MRes) ที่ FEIT (สายวิจัย) ข้างต้น; ปริญญาโท coursework สาย robotics/mechatronics ของ UTS — ไม่ได้อ่านหน้าหลักสูตร",
+      "language": ["MRes สาขาวิศวกรรม: IELTS overall 6.5 / Writing 6.0 (ตารางเดียวกับ PhD)"],
+      "academic": ["ปริญญาตรีหรือเทียบเท่า พร้อมหลักฐานความสามารถวิจัย"],
+      "special": ["เหมือน PhD: ต้องมี supervisor และ research proposal"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูลบนเว็บ",
+      "how": "ขั้นตอนเดียวกับ PhD (ผ่าน pre-approval FEIT แล้วยื่นใบสมัคร)",
+      "src": [
+        {"title": "Eligibility criteria for research degrees (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/masters-by-research-phd/eligibility-criteria"},
+        {"title": "English language requirements (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/eligibility/english-language-requirements"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Australian Government Research Training Program (RTP) Stipend — UTS",
+      "levels": ["phd", "ms"],
+      "amount": "ฐานค่าครองชีพ UTS AUD 40,500 ต่อปี ตั้งแต่ 1 ม.ค. 2027",
+      "covers": "ค่าครองชีพ; นักศึกษาต่างชาติจะมีค่าเล่าเรียนครอบคลุมเมื่อได้ IRTP/IRS (หน้าไม่ลงรายละเอียดต่อทุน)",
+      "eligibility": "ผู้สมัคร PhD/MRes ที่ระบุในใบสมัครว่าต้องการเข้ารอบทุนแข่งขัน; ประเมินตามผลการเรียน ผลงานวิจัย ความสอดคล้องกับลำดับความสำคัญของคณะ และคุณภาพ proposal",
+      "special": "ผ่าน pre-approval ของ FEIT ก่อน; ใบสมัครหลังวันปิดจะพิจารณาเฉพาะการรับเข้า (ไม่รวมทุน)",
+      "deadline": "2027-06-02",
+      "deadline_note": "รอบ Research Session 1 ปี 2028 (ต่างชาติ); รอบ RS2 ปี 2027 ปิด 7 ต.ค. 2026 แล้ว",
+      "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/how-to-fund-your-phd-or-masters-by-research"
+    },
+    {
+      "name": "UTS International Research Scholarships (IRS) / UTS President's Scholarship",
+      "levels": ["phd", "ms"],
+      "amount": "ไม่พบข้อมูลบนเว็บ (ใช้ฐาน AUD 40,500 ต่อปีของ UTS ตั้งแต่ 2027 เป็นอัตราอ้างอิงของทุนแข่งขัน)",
+      "covers": "IRS ครอบคลุมค่าเล่าเรียนของนักศึกษาต่างชาติตามหน้าค่าธรรมเนียม; รายละเอียดอื่นไม่พบ",
+      "eligibility": "ประเมินแข่งขันตามเกณฑ์เดียวกับทุนแข่งขันอื่นของ UTS",
+      "special": "",
+      "deadline": "2027-06-02",
+      "deadline_note": "ตามรอบทุนแข่งขันต่างชาติ RS1 ปี 2028",
+      "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/how-to-fund-your-phd-or-masters-by-research"
+    },
+    {
+      "name": "Data61 PhD Scholarships (ลิสต์เป็นทุนภายนอกบนหน้าทุนของ UTS)",
+      "levels": ["phd"],
+      "amount": "ไม่พบข้อมูลบนเว็บ",
+      "covers": "ไม่พบข้อมูลบนเว็บ",
+      "eligibility": "ไม่พบข้อมูลบนเว็บ — ต้องสมัครตรงกับองค์กรผู้ให้ทุน (ไม่ผ่าน UTS)",
+      "special": "ตรวจสัญชาติที่ผู้ให้ทุนระบุ (ทุน CSIRO ที่อ่านได้ในไฟล์ csiro จำกัดเฉพาะ domestic)",
+      "deadline": "",
+      "deadline_note": "ไม่พบ",
+      "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/how-to-fund-your-phd-or-masters-by-research"
+    }
+  ],
+  "unverified": [
+    "ค่าเล่าเรียน PhD/MRes ต่างชาติรายปี (หน้าให้เครื่องมือค้นหา ไม่ใช่ตัวเลข)",
+    "คอลัมน์ Listening/Reading/Speaking ของเกณฑ์ IELTS สาขา Engineering (ตารางที่อ่านแสดงเฉพาะ Overall และ Writing)",
+    "ปริญญาโท coursework สาย robotics/mechatronics ของ UTS และค่าเล่าเรียน/เกณฑ์เข้า (ไม่ได้อ่านหน้าหลักสูตร; ไม่ใช่เส้นทางหลักของผู้ใช้)",
+    "โปรแกรม summer/vacation research หรือ internship สำหรับนักศึกษาต่างชาติที่ UTS RI: ไม่พบหน้าทางการ (หน้า RI ไม่ระบุ และงบค้นหาเว็บหมด)",
+    "จำนวนผู้ให้ข้อเสนอแนะและเอกสารเต็มของใบสมัคร (ลิงก์ Gathering forms and documentation ไม่ได้เปิดอ่าน)",
+    "รายละเอียดวีซ่านักเรียน (หน้า UTS ลิงก์ไว้ ไม่ได้อ่าน)",
+    "รอบทุนสำหรับ entry ปี 2029 ยังไม่ประกาศ (ตารางครอบคลุมถึงปี 2028)",
+    "ทุน Data61 PhD, Korea Foundation และทุนภายนอกอื่น: อ่านเพียงชื่อบนหน้า UTS ไม่ได้เปิดรายละเอียด",
+    "ไม่มี postdoc/job ที่อ่านเส้นทางทางการได้ — ไม่ได้ใส่ระดับนี้"
+  ]
+}

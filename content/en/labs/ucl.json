@@ -1,0 +1,53 @@
+{
+  "inst": "ucl",
+  "directory": {"title": "UCL Humanoid Robotics Lab and Robot Perception and Learning Lab (UCL Computer Science)", "url": "https://ucl-humanoid.github.io"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "humanoid",
+      "name": "UCL Humanoid Robotics Lab",
+      "pi": "Chengxu Zhou",
+      "dept": "Department of Computer Science",
+      "url": "https://ucl-humanoid.github.io",
+      "fields": ["humanoid", "legged", "rl", "control"],
+      "fit": "high",
+      "focus": "Humanoid and legged robots: whole-body control, teleoperation, embodied AI, locomotion, loco-manipulation and expressive movement; reinforcement learning is one of the methods used; no platform stated on the home page",
+      "members": "Not found on the web (the home page links to a people page that was not opened)",
+      "members_n": null,
+      "intl": "Website is in English",
+      "alumni": "Not found on the web",
+      "join": "The home page has a 'join us' link but states no positions; you must apply for the MPhil/PhD in Computer Science and name a supervisor who is accepting students (not confirmed from UCL pages, which could not be opened)",
+      "levels": ["phd", "postdoc"],
+      "recent": ["Learning to Adapt through Bio-Inspired Gait Strategies for Versatile Quadruped Locomotion, Nature Machine Intelligence 2025 (Humphreys, Zhou)", "Gait-Conditioned Reinforcement Learning with Multi-Phase Curriculum for Humanoid Locomotion, IEEE-RAS Humanoids 2025 (Peng, Bao, Zhou)"],
+      "src": [{"title": "UCL Humanoid Robotics Lab home", "url": "https://ucl-humanoid.github.io"}],
+      "unverified": ["Number of members", "alumni", "Robot platforms", "How to join according to the join us page"]
+    },
+    {
+      "id": "rpl",
+      "name": "Robot Perception and Learning Lab (RPL)",
+      "pi": "Dimitrios Kanoulas",
+      "dept": "Department of Computer Science",
+      "url": "https://rpl-as-ucl.github.io/people",
+      "fields": ["legged", "planning", "perception", "manipulation", "rl"],
+      "fit": "medium",
+      "focus": "Perception and learning for mobile robot navigation, articulated manipulation and legged locomotion; legged projects include path planning (including in the wild), cheetah locomotion with inverse RL, adversarial attacks on legged robots and quadruped motion planning on difficult terrain",
+      "members": "24 people: academic 1 · research fellow/assistant 6 · PhD 15 · visiting student 2",
+      "members_n": 24,
+      "intl": "Has international visiting PhD students; website in English",
+      "alumni": "This page links to a separate alumni page that was not opened, so no destination information was found",
+      "join": "The page has an Openings section but states no positions; contact d.kanoulas@ucl.ac.uk (as the People page states)",
+      "levels": ["ms", "phd", "intern"],
+      "recent": ["GPU sampling-based controllers for legged locomotion, ICRA 2024 (search result)", "Diffusion-based path planner for legged robots, SII 2024 (search result)"],
+      "src": [{"title": "RPL people", "url": "https://rpl-as-ucl.github.io/people"}],
+      "unverified": ["alumni", "List of recent work from the lab's own page (obtained from search results)"]
+    }
+  ],
+  "funding": [
+    "UCL Research Excellence Scholarship (UCL-RES): 40 full scholarships for applicants from all countries, MPhil/PhD and EngD only, covering tuition (Home or Overseas) + stipend (2025/26 = GBP 22,780; 2026/27 to be announced); the 2026/27 round has closed (according to search results from UCL pages that could not be opened directly)",
+    "UCL EPSRC (UELA) studentships: give an enhanced stipend (expected GBP 23,466 in 2026/27) and UCL covers the international tuition difference (search results)"
+  ],
+  "funding_src": [
+    {"title": "RPL people page", "url": "https://rpl-as-ucl.github.io/people"}
+  ],
+  "notes": "ucl.ac.uk pages returned 403 to the web-reading tool, so information on scholarships and conditions comes from search results and must be re-checked. You must first find a supervisor who is accepting students (UCL takes MPhil/PhD only when a suitable supervisor exists, according to the UCL Interaction Centre page in search results)"
+}

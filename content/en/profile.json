@@ -1,0 +1,21 @@
+{
+ "current": {
+  "inst": "kookmin",
+  "label": "Master's at Kookmin University · GKS-G scholarship",
+  "lab": "RC Lab (Prof. Baek-Kyu Cho)"
+ },
+ "phases": [
+  {
+   "from": "2026-09-01",
+   "to": "2027-08-31",
+   "label": "Korean language study"
+  },
+  {
+   "from": "2027-09-01",
+   "to": "2029-08-31",
+   "label": "Master's"
+  }
+ ],
+ "graduate": "2029-08-31",
+ "note": "Graduation date estimated from the GKS schedule: 1 year of language + 2 years of master's"
+}

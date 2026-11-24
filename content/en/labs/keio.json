@@ -1,0 +1,207 @@
+{
+  "inst": "keio",
+  "directory": {
+    "title": "Keio Graduate School of Science and Technology — PhD programme page (points applicants to the Staff Profile directory); labs below found through Keio faculty/lab pages",
+    "url": "https://www.keio.ac.jp/en/st/admissions-en/phd_program"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "murata",
+      "name": "Murata Lab (Cognitive Robotics / Robot Learning)",
+      "pi": "Shingo Murata",
+      "dept": "Department of Electronics and Electrical Engineering, Faculty of Science and Technology",
+      "url": "https://murata-lab.jp/?lang=en",
+      "fields": [
+        "humanoid",
+        "manipulation",
+        "hri",
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "Cognitive robotics, robot learning and computational psychiatry built on predictive processing / the free-energy principle; builds computational models and tests them on real robots; the lab has mobile manipulators, manipulators, humanoids and mobile robots (image filenames suggest Stretch3, FR3, Rakuda-2 and TurtleBot3 — an inference from filenames)",
+      "members": "PI 1 · PhD 3 (D4 1, D1 2) · MS 8 (M2 5, M1 3) · undergraduates B4 5 · 17 people in total (counted from the People page on 2026-11-24)",
+      "members_n": 17,
+      "intl": "The site is in English and Japanese; the lab takes Double Degree students from European partners and several alumni came through JEMARO / Double Degree / short-term exchange; the working language is not stated",
+      "alumni": "25 people (Sep 2022-Sep 2026), but the page gives no employers or onward institutions",
+      "join": "The lab page says it recruits undergraduates, graduate students and postdocs; graduate students come from the Electronics and Electrical Engineering curriculum and Double Degree; postdocs must hold a JSPS PD or JSPS Postdoctoral Fellowship for Overseas Researchers; contact recruit@murata-lab.jp; an IGP application requires the advisor's permission first",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Paper accepted to SII 2027 (announced 2026-10-31 on the lab page; title not read)"
+      ],
+      "src": [
+        {
+          "title": "Murata Lab home",
+          "url": "https://murata-lab.jp/?lang=en"
+        },
+        {
+          "title": "Murata Lab people and alumni",
+          "url": "https://murata-lab.jp/people/?lang=en"
+        },
+        {
+          "title": "Keio faculty profile — Shingo Murata",
+          "url": "https://www.keio.ac.jp/en/faculty/k_100015324/"
+        }
+      ],
+      "unverified": [
+        "A recent publication list (the page has only one accepted-paper news item)",
+        "Alumni destinations",
+        "Whether the lab does legged locomotion (the pages do not say)"
+      ]
+    },
+    {
+      "id": "nozaki",
+      "name": "Nozaki Lab — Real-Haptics / Motion Control (Center for Embodied Intelligence and Robotics)",
+      "pi": "Takahiro Nozaki",
+      "dept": "Department of System Design Engineering, Faculty of Science and Technology",
+      "url": "https://www.keio.ac.jp/en/org/kgri/research-centers/2026/A26-27/",
+      "fields": [
+        "control",
+        "manipulation",
+        "other"
+      ],
+      "fit": "low",
+      "focus": "Real-Haptics (robots sensing contact force without conventional touch sensors, inherited from Prof. Kouhei Ohnishi), joint-motor motion control, power electronics and the dual-arm 'General Purpose Arm (GPA)'; the Center for Embodied Intelligence and Robotics (KGRI, July 2026-March 2031) lists Nozaki, Prof. Toshiyuki Murakami (Motion Control) and Prof. Komei Sugiura (AI) as PIs",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "No lab recruiting page was found; use the IGP route (contact the advisor first), with contact details in Keio's Staff Profile",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "General Purpose Arm (GPA) dual-arm robot with Real-Haptics (2017 Keio press release, via the Keio interview page)"
+      ],
+      "src": [
+        {
+          "title": "Center for Embodied Intelligence and Robotics (KGRI 2026)",
+          "url": "https://www.keio.ac.jp/en/org/kgri/research-centers/2026/A26-27/"
+        },
+        {
+          "title": "Keio interview — Takahiro Nozaki",
+          "url": "https://www.keio.ac.jp/en/st/research/kyurizukai/28_nozaki-1"
+        }
+      ],
+      "unverified": [
+        "The lab's own website, members and alumni",
+        "Legged-locomotion work (not found on the pages read)",
+        "His rank (Assistant vs Associate Professor; two pages differ)"
+      ]
+    },
+    {
+      "id": "ishigami",
+      "name": "Ishigami Lab — Space Robotics Group (SRG)",
+      "pi": "Genya Ishigami",
+      "dept": "Department of Mechanical Engineering, Faculty of Science and Technology",
+      "url": "https://www.srg.mech.keio.ac.jp/en/",
+      "fields": [
+        "field",
+        "planning",
+        "perception"
+      ],
+      "fit": "low",
+      "focus": "Research on mobility systems for planetary exploration rovers and field robots: terramechanics, autonomous mobility, robot dynamics, machine learning; wheeled robots 'Cuatro' and 'Ashtava' (solar-powered); not legged robots",
+      "members": "Professor 1 · researchers 2 · PhD 3 · MS 13 · undergraduates B4 8 · 27 people in total (FY2026, counted from the Member page on 2026-11-24)",
+      "members_n": 27,
+      "intl": "The site is in English; some members have non-Japanese names (for example Buche, Galeti, Godefroy, Groux) — an observation from names, not stated on the site",
+      "alumni": "97 entries (about 94 people; master's 82 · PhD 4 · bachelor's 5 · interns 5 · Project Asst. Prof. 1; 2015-2026), but the page gives no destinations",
+      "join": "The lab's home page has no recruiting information; use the IGP route (contact the advisor first)",
+      "levels": [
+        "intern",
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "Lunar/planetary rover demonstrations at JAXA/ISAS open houses (lab news)",
+        "Presentations at ISTS and ICRA (lab news)"
+      ],
+      "src": [
+        {
+          "title": "SRG home",
+          "url": "https://www.srg.mech.keio.ac.jp/en/"
+        },
+        {
+          "title": "SRG members and alumni",
+          "url": "https://www.srg.mech.keio.ac.jp/en/member/"
+        }
+      ],
+      "unverified": [
+        "Recent papers read from the Publications page",
+        "Alumni destinations"
+      ]
+    },
+    {
+      "id": "sola",
+      "name": "SoLa (Soft Lab), Tung Laboratory",
+      "pi": "Tung D. Ta",
+      "dept": "Keio University SFC (Shonan Fujisawa Campus)",
+      "url": "https://slg.sfc.keio.ac.jp/",
+      "fields": [
+        "soft",
+        "manipulation",
+        "other"
+      ],
+      "fit": "low",
+      "focus": "Digital fabrication, soft robotics and learning-based robotics (data-driven/foundation-model, vision-language-action), including fabrication-aware mechanisms for locomotion and manipulation; recent projects include PhysRes-MPC, Probe-to-Grasp, MobiDock and GraspMAS",
+      "members": "Faculty/researchers 2 · MS 1 · undergraduates 7 · 10 people in total (counted from the Members page on 2026-11-24)",
+      "members_n": 10,
+      "intl": "The site is in English; several members appear to be international or visiting students according to the list",
+      "alumni": "1 person (an intern, UTokyo)",
+      "join": "The pages read have no recruiting information; the lab is at SFC, which belongs to a different graduate school from the Graduate School of Science and Technology (SFC's application route was not checked)",
+      "levels": [
+        "intern",
+        "ms"
+      ],
+      "recent": [
+        "PhysRes-MPC (listed project)",
+        "Probe-to-Grasp (listed project)",
+        "MobiDock (listed project)"
+      ],
+      "src": [
+        {
+          "title": "SoLa home",
+          "url": "https://slg.sfc.keio.ac.jp/"
+        },
+        {
+          "title": "SoLa members",
+          "url": "https://slg.sfc.keio.ac.jp/members"
+        }
+      ],
+      "unverified": [
+        "The application route for international students into an SFC lab",
+        "Venues and years of the listed projects"
+      ]
+    }
+  ],
+  "funding": [
+    "Keio 'Design the Future' Award: full academic fees and expenses + 200,000 yen/month + a one-time relocation grant of 150,000 yen; up to 2 years (master's) or 3 years (PhD); the AY2027 round closed at Science and Technology on 2026-10-16",
+    "Keio Graduate School Scholarship 500,000 yen/year (about 60 recipients) and the Yamaoka Kenichi Memorial Scholarship 500,000 yen/year for privately-financed international students of Asian nationality (about 40 including undergraduates) — after enrollment",
+    "MEXT Embassy Recommendation (Keio takes recipients); Keio's MEXT University Recommendation has no new applications from AY2027",
+    "ADB-JSP (master's only, through IGP; must return home after the degree)"
+  ],
+  "funding_src": [
+    {
+      "title": "Keio — graduate scholarships",
+      "url": "https://www.keio.ac.jp/en/admissions/scholarship/grad/"
+    },
+    {
+      "title": "Keio — Science and Technology scholarships (pre-admission)",
+      "url": "https://www.keio.ac.jp/en/st/admissions-en/scholarships"
+    },
+    {
+      "title": "Keio 'Design the Future' Award",
+      "url": "https://www.ic.keio.ac.jp/en/life/scholarship/dfaward.html"
+    },
+    {
+      "title": "Keio — ADB-JSP",
+      "url": "https://www.keio.ac.jp/en/st/admissions-en/scholarships/adb/"
+    }
+  ],
+  "notes": "No lab with legged locomotion/RL as its main line was found at Keio on the pages read — the closest is the Murata Lab (robot learning, humanoid/mobile manipulators); the others are haptics/motion control, field robotics and soft robotics; the IGP requires contacting an advisor and getting permission before applying, and the email exchange is attached to the application"
+}

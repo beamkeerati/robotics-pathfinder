@@ -1,0 +1,160 @@
+{
+  "inst": "zju",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "ZJU international master's 2027, mostly taught in Chinese, some taught in English, 2–3 years; separate Chinese/English catalogs (PDF) — the list of robotics/control programmes was not read",
+      "language": [
+        "English-taught programmes (graduate FAQ): IELTS 6.5, TOEFL iBT 90, Duolingo 120 or a certificate that the previous university taught in English; native English speakers exempt",
+        "Chinese-taught programmes: HSK 5 ≥180 or a certificate of Chinese-medium study (some colleges higher)",
+        "The 2027 guide refers to the document 'Language Proficiency Requirements for International Applicants' + the catalog (the figures above come from an FAQ with no year)"
+      ],
+      "academic": [
+        "Bachelor's degree, under 35 years old (flexible if substantial experience)",
+        "Non-Chinese nationality with an ordinary passport; good record, good health; must be 'friendly toward China'",
+        "No minimum GPA stated"
+      ],
+      "special": [
+        "A Provisional Acceptance Form can be requested from a professor in advance (contacting is encouraged); mandatory for some colleges, see the catalog",
+        "A personal statement of ~1,500 words + research proposal are required",
+        "There is a video interview organised by the college",
+        "Publications: can be submitted if you have any; no minimum"
+      ],
+      "docs": [
+        "Passport valid until ≥1 Mar 2028",
+        "Original degree certificate (CSCSE report at registration), bachelor's transcript",
+        "Language results, personal statement ~1,500 words",
+        "2 recommendation letters (professor/associate professor) with signature, phone, email",
+        "Commitments for ZJU International Student Application (signed)",
+        "Supervisor Provisional Acceptance Form (if required)"
+      ],
+      "deadlines": [
+        {"label": "General application, for Sep 2027 entry", "date": "2027-02-28", "note": "Some programmes close 31 May 2027"},
+        {"label": "CSC Type B (via ZJU)", "date": "2026-12-31", "note": "agency number 10335"},
+        {"label": "Zhejiang Government Scholarship", "date": "2027-02-28", "note": ""}
+      ],
+      "fees": "Application fee RMB 800 (non-refundable; CSC Type A applicants do not pay, per the bachelor's page). Master's tuition is not stated in the 2027 guide (older guides: about RMB 28,800/year for engineering and +8,000 if taught in English, unconfirmed); insurance RMB 800/year",
+      "how": "Find a professor from the ZJU homepage and ask for an acceptance form → apply online in the International Student system → pay RMB 800 → attend the video interview → results released in rounds → download the admission notice (no paper copy). All scholarships must be selected in a single application",
+      "src": [
+        {"title": "Application Guide for Graduate Programs 2027 (ZJU)", "url": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm"},
+        {"title": "ZJU Graduate FAQ", "url": "https://iczu.zju.edu.cn/admissionsen/95547/list.htm"}
+      ]
+    },
+    "phd": {
+      "programmes": "ZJU PhD 2027, 3–4 years, taught in Chinese or English (catalog PDFs by language + a separate supervisor database file)",
+      "language": [
+        "English-taught programmes: IELTS 6.5, TOEFL iBT 90, Duolingo 120 or a certificate of the language of instruction (from the FAQ)",
+        "Chinese-taught programmes: HSK 5 ≥180",
+        "Check each programme's catalog for more"
+      ],
+      "academic": [
+        "Master's degree, under 40 years old (flexible if highly experienced and capable)",
+        "Must have a good record, good health, 'friendly toward China'",
+        "Applicants still studying can submit a certificate, but must hold the degree at registration"
+      ],
+      "special": [
+        "Contact a professor in advance to obtain the Form for Provisional Acceptance; the catalog states which programmes make the upload mandatory",
+        "Personal statement ~1,500 words including a research proposal",
+        "Publications can be submitted if you have any; no minimum (as stated on the page)",
+        "Video interview by the college"
+      ],
+      "docs": [
+        "Passport valid until ≥1 Mar 2028",
+        "Original master's certificate, bachelor's and master's transcripts",
+        "Language results, personal statement ~1,500 words",
+        "2 recommendation letters",
+        "Publications (if any), signed Commitments, supervisor form (if required)"
+      ],
+      "deadlines": [
+        {"label": "General PhD, for Sep 2027 entry", "date": "2027-02-28", "note": "Some programmes close 31 May 2027"},
+        {"label": "CSC Type B", "date": "2026-12-31", "note": ""}
+      ],
+      "fees": "Application fee RMB 800, non-refundable. PhD tuition not found; the guide page does not state it",
+      "how": "Find a professor from the supervisor database and request provisional acceptance → apply online + pay RMB 800 → video interview → receive the admission notice; select all scholarships in a single application",
+      "src": [
+        {"title": "PhD Admission Guide 2027 (ZJU)", "url": "https://iczu.zju.edu.cn/admissionsen/95468/list.htm"}
+      ]
+    },
+    "intern": {
+      "programmes": "University-wide Exchange Student (1–2 semesters) for students from ZJU's partner universities (bachelor's/graduate/Chinese language)",
+      "language": [
+        "English: IELTS 6.5, TOEFL iBT 88 or CEFR B2 (or a letter of certification from the home university; the same page has a contradictory line saying no certificate is needed)",
+        "Chinese: generally HSK 5 >180"
+      ],
+      "academic": ["Must be a full-time student at a partner university and be nominated"],
+      "special": ["Not a channel for research with a professor specifically; must go through the home university's coordinator"],
+      "docs": ["Passport valid more than 6 months after the end of the programme", "Latest English transcript", "Language results"],
+      "deadlines": [{"label": "Fall/Winter 2026-2027", "date": "", "note": "The page gives no date (through the home university's coordinator)"}],
+      "fees": "No application fee; tuition is paid at the home university; living costs ~RMB 2,000/month (excluding accommodation), accommodation ~RMB 1,500/month",
+      "how": "The home university's coordinator nominates online → the student applies in the system → download the admission notice; contact zjuexchange@zju.edu.cn",
+      "src": [
+        {"title": "Exchange Student Program (ZJU)", "url": "https://www.zju.edu.cn/english/19598/list.htm"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Chinese Government Scholarship — Chinese University Program (CSC Type B)",
+      "levels": ["ms", "phd"],
+      "amount": "Amount not stated ('according to the relevant standards')",
+      "covers": "Tuition waiver, free accommodation or housing allowance, living allowance, full health insurance",
+      "eligibility": "Meets ZJU's application criteria; master's age <35, PhD <40; apply through CSC (agency 10335) and then apply to ZJU; selection looks at research ability, grades, language and the video interview",
+      "special": "Cannot change institution/field/duration from the admission letter; if the CSC application is revised, a new form must be sent to the admissions email; no rule on one nomination/reapplication found; the ZJU guide states all scholarships must be selected in a single application",
+      "deadline": "2026-12-31",
+      "deadline_note": "The application fee must be paid before the deadline or the application is not counted; pre-admission announced Mar–Apr, scholarship results late Jul/early Aug 2027",
+      "url": "https://iczu.zju.edu.cn/admissionsen/2026/1110/c95571a3225398/page.htm"
+    },
+    {
+      "name": "Chinese Government Scholarship — Bilateral Program (CSC Type A)",
+      "levels": ["ms", "phd"],
+      "amount": "Not stated (see campuschina.org)",
+      "covers": "Not stated on the ZJU page",
+      "eligibility": "Apply through your country's embassy/agency, listing ZJU first; ZJU does not accept CSC applications directly",
+      "special": "After applying in the ZJU system, email to request a Pre-admission Notice (the example page is for bachelor's); Type A applicants do not pay the application fee per the bachelor's page",
+      "deadline": "",
+      "deadline_note": "Depends on the country's agency (generally Jan–early Apr)",
+      "url": "https://iczu.zju.edu.cn/admissionsen/2022/0530/c95568a3225030/page.htm"
+    },
+    {
+      "name": "Zhejiang Government Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "Not stated on the page (a secondary source says RMB 30,000 for new ZIBS master's students, unconfirmed)",
+      "covers": "Not stated on the page read",
+      "eligibility": "All applicants according to the 2027 guide table",
+      "special": "All scholarships must be selected in a single application; fill in the separate scholarship form and upload it with the documents",
+      "deadline": "2027-02-28",
+      "deadline_note": "Entry Sep 2027",
+      "url": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm"
+    },
+    {
+      "name": "China-ASEAN Marine Scholarship (Ocean College)",
+      "levels": ["ms", "phd"],
+      "amount": "Not stated",
+      "covers": "Not stated",
+      "eligibility": "Ocean College master's/PhD programmes",
+      "special": "Ocean College only",
+      "deadline": "2027-05-31",
+      "deadline_note": "Entry Sep 2027",
+      "url": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm"
+    },
+    {
+      "name": "ZJE Hai Scholarship / College of Optical Science and Engineering Scholarship / ZIBS Scholarship / Hai Scholarship / 'China Studies Program' Ph.D. in China Fellowship",
+      "levels": ["ms", "phd"],
+      "amount": "Not stated",
+      "covers": "Not stated",
+      "eligibility": "Only the named programmes: ZJE (PhD), Optical Science and Engineering (PhD), ZIBS (master's), China Studies Center (English master's), Ph.D. in China fellowship (humanities/social sciences)",
+      "special": "Not related to robotics except ZJE/Optical, which may be close; all ZJE/Optical/Fellowship close 28 Feb 2027, ZIBS/Hai close 31 May 2027",
+      "deadline": "2027-02-28",
+      "deadline_note": "Some scholarships close 31 May 2027",
+      "url": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm"
+    }
+  ],
+  "unverified": [
+    "The figures IELTS 6.5/TOEFL 90/Duolingo 120/HSK5 180 come from an FAQ with no year; the 2027 edition of the document 'Language Proficiency Requirements for International Applicants' was not read directly",
+    "2027 master's/PhD tuition not found (the Fees & Bank page has no figures); RMB 28,800 (+8,000 if taught in English) comes from the 2022/2025 guides via search results, and the RMB 30,000 for the Zhejiang Government Scholarship is also an unconfirmed secondary source",
+    "CSC stipend amount and the conditions of the Zhejiang Government Scholarship at master's/PhD level, and whether it is restricted to Chinese-taught programmes — unconfirmed (the bachelor's page says restricted to Chinese-taught programmes)",
+    "No ZJU rule found on reapplying for CSC after an unsuccessful attempt, or on one nomination, other than selecting scholarships in a single application",
+    "Per-programme catalog PDFs (robotics/control, language of instruction, whether the supervisor form is mandatory) and the supervisor database (.rar) were not opened; no postdoc/job information found",
+    "ZJU's 2025 master's/PhD guide pages redirected to a login page, so only the 2027 guide pages were used"
+  ]
+}

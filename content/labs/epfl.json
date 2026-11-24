@@ -1,0 +1,108 @@
+{
+  "inst": "epfl",
+  "directory": {"title": "หน้า lab ของ EPFL (epfl.ch/labs/...) ที่เปิดอ่านจริง — ไม่พบหน้า directory รวมที่เปิดได้", "url": "https://www.epfl.ch/labs/biorob/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "biorob",
+      "name": "Biorobotics Laboratory (BioRob)",
+      "pi": "Auke Ijspeert",
+      "dept": "EPFL School of Engineering (STI)",
+      "url": "https://www.epfl.ch/labs/biorob/",
+      "fields": ["legged", "humanoid", "control", "rl", "soft"],
+      "fit": "high",
+      "focus": "ศึกษาการควบคุม locomotion, sensorimotor coordination และ learning ทั้งในสัตว์และหุ่นยนต์ ใช้ neuromechanical simulation, coupled nonlinear oscillators (CPG) กับหุ่นยนต์ amphibious / legged / reconfigurable, humanoid control และ exoskeleton; หุ่นยนต์ตัวอย่าง Cheetah-cub (quadruped แบบ compliant) และ Salamandra robotica",
+      "members": "ศาสตราจารย์ 1 · postdoc 7 (รวม visiting 1) · collab. scientifique 2 · PhD 11 · เลขา 1 · ช่างเทคนิค 1 · รวม 23 คน (นับจากหน้า People)",
+      "members_n": 23,
+      "intl": "เว็บและภาษาทำงานเป็นภาษาอังกฤษ; ไม่พบข้อมูลสัดส่วนต่างชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ (ไม่มีหน้า alumni)",
+      "join": "PhD: ต้องสมัครโปรแกรมปริญญาเอกของ EPFL (เช่นสาขา robotics) ให้ได้รับเข้าก่อน (กำหนดโดยทั่วไป 15 เม.ย. และ 15 ธ.ค. ตามหน้า openings ของ lab) แล้วอีเมลถึง Prof. Ijspeert พร้อม motivation letter และสำเนาใบสมัคร; ตำแหน่งที่ประกาศอยู่ตอนนี้คือ postdoc/PhD ด้าน neuromechanics ของการเดินมนุษย์ด้วยหุ่นยนต์ humanoid (เริ่ม ก.ย. 2026 ส่วน postdoc ปิดรับแล้ว ส่วน PhD รับจนกว่าจะเต็ม); ไม่พบรายการ internship/master project บนหน้า openings (มีหน้า teaching/student projects แยก)",
+      "levels": ["phd", "postdoc"],
+      "recent": ["Cheetah-cub quadruped (หุ่นยนต์เด่นบนหน้าแรก)", "Salamandra robotica (หุ่นยนต์ amphibious)"],
+      "src": [
+        {"title": "BioRob home", "url": "https://www.epfl.ch/labs/biorob/"},
+        {"title": "BioRob people", "url": "https://www.epfl.ch/labs/biorob/people/"},
+        {"title": "BioRob openings", "url": "https://www.epfl.ch/labs/biorob/openings/"}
+      ],
+      "unverified": ["alumni ปลายทาง", "รายการผลงานล่าสุด (ไม่ได้อ่านหน้า publications)", "ช่องทาง internship / master project"]
+    },
+    {
+      "id": "lasa",
+      "name": "Learning Algorithms and Systems Laboratory (LASA)",
+      "pi": "Aude Billard",
+      "dept": "EPFL School of Engineering (STI)",
+      "url": "https://www.epfl.ch/labs/lasa/",
+      "fields": ["manipulation", "humanoid", "control", "hri"],
+      "fit": "medium",
+      "focus": "พัฒนาวิธีให้มนุษย์สอนทักษะ dexterous แก่หุ่นยนต์ ให้เคลื่อนที่นุ่มนวลและปรับตัวต่อสิ่งกีดขวาง/แรงรบกวนได้ทันที: จับวัตถุที่กำลังลอย, robust manipulation, deformable objects, dual-arm, humanoid control, shared control และ safety; ตำราของ lab: Learning for Adaptive and Reactive Robot Control (MIT Press)",
+      "members": "ศาสตราจารย์ 1 · doctoral assistant 5 · scientific assistant 5 · scientist 3 · อื่น ๆ 5 · รวม 19 คน (นับจากหน้า People)",
+      "members_n": 19,
+      "intl": "เว็บเป็นภาษาอังกฤษ; ไม่พบข้อมูลสัดส่วนต่างชาติ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้า Jobs ระบุว่าตำแหน่งเต็มแล้วและขณะนี้ไม่รับสมัคร; มีหน้า Prospective Students และ Student Projects แยก (ยังไม่ได้อ่าน)",
+      "levels": ["phd", "postdoc"],
+      "recent": ["Learning for Adaptive and Reactive Robot Control (MIT Press, ตำรา)"],
+      "src": [
+        {"title": "LASA home", "url": "https://www.epfl.ch/labs/lasa/"},
+        {"title": "LASA people", "url": "https://www.epfl.ch/labs/lasa/people/"},
+        {"title": "LASA jobs", "url": "https://www.epfl.ch/labs/lasa/jobs/"}
+      ],
+      "unverified": ["ชื่อหัวหน้า lab ระบุเป็นนัย (หน้าแรกกล่าวถึง Prof. Aude Billard แต่ไม่เขียนว่าเป็น head ของ LASA)", "alumni", "ผลงานล่าสุดรายชิ้น"]
+    },
+    {
+      "id": "lis",
+      "name": "Laboratory of Intelligent Systems (LIS)",
+      "pi": "Dario Floreano",
+      "dept": "EPFL School of Engineering (STI)",
+      "url": "https://www.epfl.ch/labs/lis/",
+      "fields": ["aerial", "soft", "other"],
+      "fit": "low",
+      "focus": "AI และหุ่นยนต์ที่ผสานชีววิทยากับวิศวกรรม: aerial robotics (โดรนแบบ nature-inspired บินในที่แคบและเป็นฝูง), wearable robotics แบบนุ่ม และ soft robotics",
+      "members": "ศาสตราจารย์ 1 · doctoral assistant 10 · postdoc 2 · sciencepreneur 4 · อื่น ๆ 6 · รวม 23 คน (นับจากหน้า People)",
+      "members_n": 23,
+      "intl": "เว็บเป็นภาษาอังกฤษ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "มีหน้า open positions ที่ https://www.epfl.ch/labs/lis/open-positions/ (ยังไม่ได้อ่านรายละเอียด)",
+      "levels": ["phd", "postdoc"],
+      "recent": ["ไม่พบรายการผลงานบนหน้าแรกที่อ่าน"],
+      "src": [
+        {"title": "LIS home", "url": "https://www.epfl.ch/labs/lis/"},
+        {"title": "LIS people", "url": "https://www.epfl.ch/labs/lis/people/"}
+      ],
+      "unverified": ["alumni", "เนื้อหาหน้า open positions", "ผลงานล่าสุด"]
+    },
+    {
+      "id": "create",
+      "name": "CREATE Lab",
+      "pi": "",
+      "dept": "EPFL School of Engineering (STI)",
+      "url": "https://www.epfl.ch/labs/create/",
+      "fields": ["manipulation", "soft", "other"],
+      "fit": "low",
+      "focus": "พัฒนาเครื่องมือ fabrication และ computational design เพื่อสร้างหุ่นยนต์ที่มีความสามารถใหม่ และใช้หุ่นยนต์ทำการทดลองกายภาพขนาดใหญ่ / data-driven design; ตัวอย่างคือ gripper เก็บมะเขือเทศที่ออกแบบด้วย ChatGPT-3 และราสป์เบอร์รีซิลิโคนสำหรับฝึกหุ่นยนต์เก็บผลไม้",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้า team แสดงเฉพาะอดีตสมาชิก 49 คน: master thesis 21, intern 13, E3 fellow 8, PhD 2 ฯลฯ)",
+      "members_n": null,
+      "intl": "เว็บเป็นภาษาอังกฤษ; มีนักศึกษา intern / master thesis / E3 fellow จำนวนมากในอดีต (ไม่ทราบสัญชาติ)",
+      "alumni": "หน้า Team Members แสดงอดีตสมาชิก 49 คนตามบทบาท แต่ไม่ระบุปลายทาง",
+      "join": "มีหน้า openings ที่ https://www.epfl.ch/labs/create/create-lab/openings/ (ยังไม่ได้อ่าน); อดีตสมาชิกจำนวนมากเป็น master thesis และ intern จึงน่าจะรับ ms/intern แต่ต้องตรวจเพิ่ม",
+      "levels": ["intern", "ms", "phd"],
+      "recent": ["Tomato-harvesting gripper designed with ChatGPT-3 (2023 ข่าว)", "Silicone raspberry for training harvesting robots (2022 ข่าว)"],
+      "src": [
+        {"title": "CREATE Lab home", "url": "https://www.epfl.ch/labs/create/"},
+        {"title": "CREATE Lab team", "url": "https://www.epfl.ch/labs/create/create-lab/team-members/"}
+      ],
+      "unverified": ["ชื่อหัวหน้า lab", "สมาชิกปัจจุบัน", "alumni ปลายทาง", "เนื้อหาหน้า openings"]
+    }
+  ],
+  "funding": [
+    "EPFL Master Excellence Fellowship: CHF 10,000 ต่อภาคเรียน เปิดให้นักศึกษาที่เริ่ม Master (รวมผู้ที่เรียนปริญญาตรีที่อื่น); ต่อปีที่ 2 ต้องได้ ≥50 ECTS และเกรดเฉลี่ย ≥5.0/6; ต้องติ๊กช่อง fellowship ในใบสมัคร Master และส่งภายในรอบแรก: 15 ธ.ค. (ผ่าน IS-Academia) — สมัครหลังนั้นพิจารณารับเข้าได้แต่ไม่มีสิทธิ์ fellowship",
+    "ค่าเล่าเรียน Master ตั้งแต่ภาคเรียนฤดูใบไม้ร่วง 2025: ชาวต่างชาติที่ย้ายมาเรียนในสวิตเซอร์แลนด์จ่าย CHF 2,190 ต่อภาคเรียน (เดิม CHF 730; ชาวสวิสยังจ่าย CHF 730)",
+    "นักศึกษา PhD ที่ EPFL เป็น doctoral assistant รับเงินเดือน: เริ่มต้น CHF 55,225 ต่อปี (ก่อนหัก, ใช้ตั้งแต่ 1 ม.ค. 2026); ต้องได้รับเข้าโปรแกรมปริญญาเอกก่อนจึงจะถูกจ้างได้; ผู้ได้ทุนภายนอกจะได้ top-up ให้เท่าอัตรามาตรฐานตามเป้าหมายของ EPFL"
+  ],
+  "funding_src": [
+    {"title": "EPFL Master excellence fellowships", "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/"},
+    {"title": "EPFL tuition fee and other fees", "url": "https://www.epfl.ch/education/studies/en/rules-and-procedures/study-taxes/tuition-fee-other-fees/"},
+    {"title": "EPFL doctoral students' salary", "url": "https://www.epfl.ch/education/phd/doctoral-studies-structure/doctoral-students-salary/"}
+  ],
+  "notes": "กำหนดสมัคร Master + fellowship รอบแรกคือ 15 ธ.ค. (ผ่าน IS-Academia) — ใกล้มาก. สำหรับ PhD ต้องผ่านโปรแกรมปริญญาเอกก่อน แล้วค่อยติดต่อ PI (หน้า BioRob ระบุกำหนดโดยทั่วไป 15 เม.ย. / 15 ธ.ค.). แลปขา/humanoid ที่ชัดที่สุดที่พบคือ BioRob (Ijspeert); ไม่ได้ตรวจแลป EPFL อื่น ๆ ทั้งหมด."
+}

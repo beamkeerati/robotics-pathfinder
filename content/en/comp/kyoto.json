@@ -1,0 +1,65 @@
+{
+  "inst": "kyoto",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "Number of places in the Systems Science Course PhD (Informatics), April 2027 intake (exam Aug 2026), including international students and working professionals",
+      "value": "7 places (57 across the whole Informatics PhD) · the guidelines do not publish the number of applicants",
+      "year": "2027",
+      "official": true,
+      "note": "This is a quota, not an acceptance rate; the total includes a small number of places for international students and working professionals",
+      "src": {"title": "Informatics: Guidelines for Admission to the Doctoral Program (April 2027)", "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/doctor-2027-4-en.pdf"}
+    },
+    {
+      "level": "phd",
+      "what": "Number of students enrolled in the Systems Science Course PhD of Informatics (total / of whom international students)",
+      "value": "2023: 14 enrolled (5 international) · 2022: 6 (3 international) · 2021: 5 (0 international)",
+      "year": "2021-2023",
+      "official": true,
+      "note": "The school's statistics page shows enrolled students, not applicants, so an acceptance rate cannot be computed; the international figure is a subset of the total",
+      "src": {"title": "Graduate School of Informatics: admission data", "url": "https://www.i.kyoto-u.ac.jp/admission/data/"}
+    },
+    {
+      "level": "ms",
+      "what": "Number of places in the Systems Science Course master's (Informatics), April 2027 intake",
+      "value": "28 places (the number of applicants is not published)",
+      "year": "2027",
+      "official": true,
+      "note": "Quota for the April 2027 round according to the guidelines; not an acceptance rate",
+      "src": {"title": "Informatics: Guidelines for Admission to the Master's Program (April 2027)", "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/master-2027-4-en.pdf"}
+    },
+    {
+      "level": "ms",
+      "what": "Number of students enrolled in the Systems Science Course master's of Informatics (total / international)",
+      "value": "2023: 33 (13 international) · 2022: 29 (7 international) · 2021: 38 (14 international)",
+      "year": "2021-2023",
+      "official": true,
+      "note": "These are enrolments, not applicants",
+      "src": {"title": "Graduate School of Informatics: admission data", "url": "https://www.i.kyoto-u.ac.jp/admission/data/"}
+    },
+    {
+      "level": "intern",
+      "what": "Kyoto University Amgen Scholars Program 2027 (undergraduates in Asia only)",
+      "value": "About 10 participants (the number of applicants is not published)",
+      "year": "2027",
+      "official": true,
+      "note": "Master's and PhD students are not eligible, so it cannot be compared directly with Beam's situation",
+      "src": {"title": "Kyoto University Amgen Scholars Program", "url": "https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars/"}
+    }
+  ],
+  "signals": [
+    "The Graduate School of Engineering research-student page says admission is 'competitive due to limited space' and that applicants who graduated outside Japan must first be checked by the Admissions Assistance Office",
+    "The HRI lab (Kanda) accepts MEXT students only through embassy recommendation and does not respond to MEXT university-recommendation requests; it does not accept research students who only want to prepare for the entrance exam",
+    "The Morimoto Lab (Learning Machines) accepts lab visits at any time and irregularly recruits OA/RA students; the People page shows 4 PhD and 6 MS students",
+    "Kyoto states that MEXT university recommendation (General Program) will not recruit entrants of 2027, so the main MEXT route is through the embassy",
+    "Informatics PhD Systems Science is decided by a 200-point written exam + 200-point oral exam within the quota of each research group (no English requirement)"
+  ],
+  "read": "Assessment by the author: there are no acceptance-rate figures for a PhD at Kyoto, but only 7 Systems Science places a year and 5-14 actual enrolments a year suggest each group takes few; a professor (e.g. Morimoto) must agree to take you and you need funding (embassy MEXT, SPRING, JSPS DC), so you should probably start contacting at least a year before applying; during the master's, an internship at Kyoto is realistic only as a short-term/research student that a professor agrees to host, because almost no programme is open to Thai master's students.",
+  "unverified": [
+    "Number of applicants and acceptance rates for master's/PhD in every Informatics and Engineering course (Mechanical/Aeronautics groups)",
+    "Number of MEXT embassy-recommended students choosing Kyoto and the number of applicants from Thailand",
+    "Acceptance rates of JSPS DC1/DC2 and the number of DoGS SPRING awards",
+    "Number of students each lab (Morimoto, Senda/Aoi, Hosoda) takes per year and the number of emails it receives"
+  ]
+}

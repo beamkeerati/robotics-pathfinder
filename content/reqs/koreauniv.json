@@ -1,0 +1,122 @@
+{
+  "inst": "koreauniv",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Graduate School (Seoul / Sejong campus) — Master's, Doctoral และ Integrated Master's-Doctoral ในสาขาวิศวกรรม/วิทยาการคอมพิวเตอร์ (ชื่อภาควิชาและสาขาไม่ได้ระบุในไกด์ ดูที่ graduate2.korea.ac.kr > Academics > Department & Majors). Sejong campus: Department of Electronics and Information Engineering ต้องมีจดหมายแนะนำ. สอนเกาหลีหรืออังกฤษขึ้นกับภาควิชา",
+      "language": [
+        "ภาษาเกาหลี: TOPIK / TOPIK IBT 3 ขึ้นไป",
+        "ภาษาอังกฤษ (เลือกอย่างใดอย่างหนึ่ง): TOEFL iBT 71 (3.5 ตามสเกลใหม่ ตั้งแต่ 21 ม.ค. 2026; ไม่รับ My Best Scores) / Academic IELTS 5.5 (ไม่รับ IELTS Indicator) / New TEPS 326 / CEFR B2",
+        "ยกเว้นภาษาอังกฤษ: เจ้าของภาษา (ประเทศในรายการ — ไทยไม่อยู่), จบ ตรี/โท/เอกในประเทศพูดอังกฤษหรือในเกาหลี หรือหลักสูตรอังกฤษ 100%, หรือภาควิชารับรองว่ามีความสามารถภาษา",
+        "Economics ต้องยื่นทั้ง TOPIK และ อังกฤษ; Business Admin บางสาขาบังคับอังกฤษ; ไม่เกี่ยวกับวิศวะ"
+      ],
+      "academic": [
+        "จบปริญญาตรีก่อน 28 ก.พ. 2027 (รอบ Spring 2027); สัญชาติ: ผู้สมัครและบิดามารดาไม่ถือสัญชาติเกาหลี",
+        "ไกด์ไม่ระบุ GPA ขั้นต่ำ แต่ทุนต้องมี GPA 4.0/4.5 (ทุน A) หรือ 3.5/4.5 (ทุน B, C)",
+        "ผู้ต่างชาติทั่วไปต้องจบการศึกษาระดับ 1-12 + ปริญญา ซึ่งเทียบเท่าระบบเกาหลีในต่างประเทศ"
+      ],
+      "special": [
+        "ประเมินจากเอกสาร 100%; ภาควิชาอาจนัดสัมภาษณ์/ทดสอบทักษะเฉพาะ (สัมภาษณ์เดือนพฤศจิกายน)",
+        "ไม่บังคับติดต่ออาจารย์ก่อนในภาควิชาวิศวะที่อ่าน; เฉพาะภาควิชาของคณะแพทย์/ชีวการแพทย์ต้องได้รับอนุญาตจากอาจารย์ที่ปรึกษา (ไม่ใช่วิศวะ)",
+        "จดหมายแนะนำ 1 ฉบับจากอาจารย์ที่ปรึกษามหาวิทยาลัยเดิมทางอีเมลมหาวิทยาลัย: บังคับเฉพาะภาควิชาที่กำหนด (รวม Sejong Electronics and Information Engineering) นอกนั้นให้ยื่นได้",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์; ต้องส่ง Study plan และ CV (ไม่รับ self-introduction แทน)"
+      ],
+      "docs": [
+        "ใบสมัครออนไลน์ + Information release form + จดหมายแนะนำ (ถ้าภาควิชาบังคับ)",
+        "ใบปริญญาตรีและ transcript พร้อม Apostille/Consular authentication (ต้นฉบับ ออกไม่เกิน 3 เดือน)",
+        "Study plan, CV, ผลภาษา (TOPIK/TOEFL/IELTS/TEPS/CEFR)",
+        "เอกสารสัญชาติ/ครอบครัว, สำเนาพาสปอร์ต, หลักฐานเงินฝาก ≥ KRW 20,000,000 (Seoul) / 16,000,000 (Sejong) หรือหนังสือรับรองการเงินจากอาจารย์ KU"
+      ],
+      "deadlines": [
+        {"label": "รอบ Spring 2027 — สมัครออนไลน์ปิด", "date": "2026-09-10", "note": "1–10 ก.ย. 2026 17:00; ส่งเอกสารถึง 16 ก.ย. 2026 17:00; ประกาศผล 10 ธ.ค. 2026; ลงทะเบียน ม.ค. 2027"},
+        {"label": "รอบ Fall", "date": "", "note": "ไม่พบไกด์ Fall 2027 บนหน้าที่โหลด; แพตเทิร์น Fall ของ KU ไม่ได้ระบุในไกด์ที่อ่าน"}
+      ],
+      "fees": "ค่าสมัคร KRW 120,000 + ค่าธรรมเนียม 7,000 = KRW 127,000. ปีการศึกษา 2026 สาขา Engineering and Art ต่อภาค: ค่าแรกเข้า 1,142,000 + ค่าเทอม 7,392,000 + ค่านักศึกษา (ไม่บังคับ) 37,500 = KRW 8,571,500 (ป.โทและป.เอกเท่ากัน)",
+      "how": "สมัครออนไลน์ที่ graduate2.korea.ac.kr ชำระค่าสมัคร แล้วส่งเอกสารทางไปรษณีย์ถึง Graduate School Admission Team (Room 126B, Graduate School Library) ผลประกาศบนเว็บ ผู้ผ่านส่งต้นฉบับพร้อม Apostille ภายใน 24 ธ.ค. 2026 ชำระค่าเทอมเดือนมกราคมและรับ CoA",
+      "src": [
+        {"title": "Korea University Graduate School Admission for International Students", "url": "https://graduate2.korea.ac.kr"},
+        {"title": "Korea University Graduate School — GKS page", "url": "https://graduate2.korea.ac.kr/scholarship/gkscholarships.html"}
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral และ Integrated Master's-Doctoral (Seoul/Sejong) ในภาควิชาวิศวกรรม/คอมพิวเตอร์; ดูรายชื่อภาควิชาบน graduate2.korea.ac.kr",
+      "language": [
+        "เหมือน ป.โท: TOPIK 3 หรือ TOEFL iBT 71 / IELTS 5.5 / TEPS 326 / CEFR B2; หรือเงื่อนไขยกเว้นที่ภาควิชารับรอง",
+        "ถ้ายื่นขอทุนของ KU ต้องส่งต้นฉบับผลภาษาอังกฤษเสมอ แม้เป็นเจ้าของภาษา"
+      ],
+      "academic": [
+        "ต้องจบหรือคาดว่าจะจบปริญญาโทก่อน 28 ก.พ. ของปีรับ (รอบ Spring 2027 ระบุก่อน 28 ก.พ. 2027); Beam จะจบ ส.ค. 2029 จึงเหมาะกับรอบ Fall 2029",
+        "ส่ง transcript และใบปริญญาตรีและโท พร้อม Apostille"
+      ],
+      "special": [
+        "ประเมินจากเอกสาร (Study plan, CV) และอาจมีสัมภาษณ์/ทดสอบ; หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์",
+        "ไกด์ไม่บังคับให้ติดต่ออาจารย์ก่อนสมัครสำหรับวิศวะ แต่จดหมายแนะนำบังคับในภาควิชาที่กำหนด",
+        "ไกด์ที่อ่านไม่ได้ระบุเงินเดือนนักศึกษาเอกหรือทุนห้องปฏิบัติการ"
+      ],
+      "docs": [
+        "เหมือน ป.โท + ใบปริญญาโท (คาดว่าจะจบ) และ transcript โท; ผู้จบจากสถาบันที่ไม่ใช่เกาหลีต้องรับรอง Apostille"
+      ],
+      "deadlines": [
+        {"label": "ไกด์ล่าสุด (Spring 2027) — ปิดสมัครออนไลน์", "date": "2026-09-10", "note": "รอบ Fall 2029 ยังไม่ประกาศ"}
+      ],
+      "fees": "ค่าสมัคร KRW 127,000 (รวมค่าธรรมเนียม). ค่าเรียน Doctoral Engineering ต่อภาค KRW 8,571,500 (รวมค่าแรกเข้า) ตามอัตราปี 2026",
+      "how": "สมัครออนไลน์ที่ graduate2.korea.ac.kr พร้อมเอกสารทางไปรษณีย์ รอผล แล้วชำระค่าเรียนและรับ CoA; ควรเตรียมทุนจากห้องแล็บล่วงหน้า",
+      "src": [
+        {"title": "Korea University Graduate School Admission for International Students", "url": "https://graduate2.korea.ac.kr"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "KU Global Leader Scholarship (Scholarship A)",
+      "levels": ["ms", "phd"],
+      "amount": "ลด 100% ของค่าแรกเข้าและค่าเทอม + เงินช่วยค่าครองชีพ KRW 2,000,000 โอนเข้าบัญชีพอร์ทัล KU",
+      "covers": "เทอมแรกเท่านั้น; ต้องสมัครและได้รับเลือกใหม่ทุกเทอม",
+      "eligibility": "GPA ≥4.0/4.5 (หรือ 3.83/4.3, 3.57/4.0, 90/100); และ TOEFL iBT 90 (5.0 ตามสเกลใหม่) หรือ IELTS Academic 7.0 หรือ TEPS 386 หรือ TOPIK 6; และต้องได้รับการเสนอชื่อโดยภาควิชาและอนุมัติจากคณบดี Graduate School",
+      "special": "ต้องครบทั้งสามเกณฑ์; อาจได้รับทุนอื่นแทนตามการเสนอชื่อ; ไม่เปิดให้ Business Analytics",
+      "deadline": "2026-09-10",
+      "deadline_note": "ยื่นพร้อมใบสมัครรอบ Spring 2027 (ต้องยื่นต้นฉบับผลภาษาอังกฤษ)",
+      "url": "https://graduate2.korea.ac.kr"
+    },
+    {
+      "name": "KU Natural Sciences and Engineering Scholarship (Scholarship C)",
+      "levels": ["ms", "phd"],
+      "amount": "ลด 65% ของค่าเทอม (ไม่รวมค่าแรกเข้า); เงินช่วยค่าครองชีพ KRW 2,000,000 ในไกด์ผูกกับทุน A (ไม่ระบุว่าทุน C ได้ด้วย)",
+      "covers": "เทอมแรกเท่านั้น",
+      "eligibility": "GPA ≥3.5/4.5 (3.36/4.3, 3.14/4.0, 85/100); และ TOEFL iBT 82 (4.5) หรือ IELTS 6.0 หรือ TEPS 337 หรือ TOPIK 4; และภาควิชาเสนอชื่อ + คณบดีอนุมัติ",
+      "special": "ต้องยื่นต้นฉบับผลภาษาอังกฤษ; ผลการประเมินพร้อมการคัดเอกสาร อาจได้ทุนต่างจากที่สมัคร หรือไม่ได้เลย",
+      "deadline": "2026-09-10",
+      "deadline_note": "ยื่นพร้อมใบสมัครรอบ Spring 2027",
+      "url": "https://graduate2.korea.ac.kr"
+    },
+    {
+      "name": "KU Humanities and Social Sciences Scholarship (Scholarship B)",
+      "levels": ["ms", "phd"],
+      "amount": "ลด 60% ของค่าเทอม (ไม่รวมค่าแรกเข้า)",
+      "covers": "เทอมแรก",
+      "eligibility": "เกณฑ์เดียวกับทุน C (GPA ≥3.5/4.5 และภาษา) — สายมนุษย์-สังคมเท่านั้น",
+      "special": "ไม่เกี่ยวกับสาขาหุ่นยนต์",
+      "deadline": "2026-09-10",
+      "deadline_note": "รอบ Spring 2027",
+      "url": "https://graduate2.korea.ac.kr"
+    },
+    {
+      "name": "Global Korea Scholarship (GKS) ที่ Korea University",
+      "levels": ["ms", "phd"],
+      "amount": "ตามคู่มือ GKS-G ของ NIIED; หน้า KU ระบุโบนัส KRW 100,000/เดือน สำหรับผู้ถือ TOPIK 5 หรือ 6",
+      "covers": "ตามคู่มือ GKS-G (ภาษา 1 ปี + ปริญญา 2 ปี สำหรับโท / 3 ปี สำหรับเอก)",
+      "eligibility": "อายุต่ำกว่า 40 ปี, GPA ≥80%, ผู้ถือทุน GKS ที่เคยลาออกหรือยกเลิกแล้วสมัครซ้ำต้องได้คะแนนสูงกว่า (หน้า KU ระบุ ≥90%)",
+      "special": "ย้ายมหาวิทยาลัยไม่ได้; หน้า KU เป็นข้อมูลรอบ 2026",
+      "deadline": "",
+      "deadline_note": "ดูรอบ GKS ของ NIIED ใน kookmin.json",
+      "url": "https://graduate2.korea.ac.kr/scholarship/gkscholarships.html"
+    }
+  ],
+  "unverified": [
+    "ชื่อภาควิชา/สาขาวิศวกรรมและหุ่นยนต์ที่ KU และภาษาสอนของแต่ละภาควิชา — ไกด์ไม่ระบุ ต้องดูบน graduate2.korea.ac.kr/Department & Majors",
+    "ไกด์ Fall 2027 และตารางรอบสมัคร Fall (วันปิดรับ) — ไม่พบบนหน้าที่โหลด",
+    "ไม่พบเงินเดือนห้องปฏิบัติการ/BK21/ทุน GRA ของ KU ในไกด์ และไม่พบเส้นทาง intern / postdoc / job / ug",
+    "หน้า KU GKS ระบุเกณฑ์ 'former GKS scholars reapplying ต้อง ≥90%' ซึ่งขัดกับคู่มือ NIIED 2026 ที่ห้ามผู้เคยเรียนปริญญาด้วย GKS สมัครซ้ำ — ควรถาม NIIED",
+    "ไม่ชัดเจนว่าเงินช่วยค่าครองชีพ KRW 2,000,000 มีเฉพาะทุน A หรือทุนทุกประเภท (ข้อความ PDF ปรากฏเป็นหมายเหตุใต้ตารางประโยชน์)"
+  ]
+}

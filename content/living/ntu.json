@@ -1,0 +1,61 @@
+{
+  "inst": "ntu",
+  "checked": "2026-11-24",
+  "city": "Singapore",
+  "currency": "SGD",
+  "monthly": {
+    "rent": {
+      "low": 400,
+      "high": 600,
+      "note": "NTU NIE: หอบัณฑิตในมหาวิทยาลัย S$400-600/เดือน (Computing: S$420-540) ตัวเลขประเมินจากนักศึกษา; นอกมหาวิทยาลัยแพงกว่าและที่หอจำกัด"
+    },
+    "food": {
+      "low": 450,
+      "high": 630,
+      "note": "NTU NIE: ค่าอาหาร S$450-630/เดือน"
+    },
+    "transport": {
+      "low": 150,
+      "high": 250,
+      "note": "NTU: เดินทางในสิงคโปร์ S$150-250"
+    },
+    "insurance": {
+      "low": null,
+      "high": null,
+      "note": "ไม่ระบุในหน้า NTU"
+    },
+    "phone": {
+      "low": 50,
+      "high": 50,
+      "note": "NTU: S$50 ขึ้นไปตามแพ็กเกจ"
+    },
+    "other": {
+      "low": 230,
+      "high": 330,
+      "note": "NTU: ค่าใช้จ่ายส่วนตัว S$230-330"
+    }
+  },
+  "official_total": "NTU ประเมิน S$1,300-1,600 ต่อเดือน (NIE) และ S$1,200-1,500 (Computing MSc); ตัวเลขรายหมวดของ NIE รวมกันได้ S$1,280-1,810",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "ไม่พบหน้าทางการเรื่องภาษี/CPF ของทุนหรือเงินเดือนนักวิจัยต่างชาติ"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "NTU NIE - International students (monthly expenses)",
+      "url": "https://www.ntu.edu.sg/nie/admissions/graduate-education/international-students"
+    },
+    {
+      "title": "NTU Computing MSc - International students (monthly expenses)",
+      "url": "https://www.ntu.edu.sg/computing/admissions/graduate-programmes/master-of-science-programmes/international-students"
+    }
+  ],
+  "unverified": [
+    "ไม่พบค่าประกันสุขภาพ",
+    "หน้า NUS Graduate Studies (nusgs.nus.edu.sg/cost-of-living) เปิดอ่านไม่ได้ จึงไม่ใช้ตัวเลข NUS",
+    "ตัวเลข NTU เป็นค่าประเมินจากข้อมูลนักศึกษา ไม่ระบุปี"
+  ]
+}

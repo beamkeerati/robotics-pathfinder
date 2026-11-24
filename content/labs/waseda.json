@@ -1,0 +1,107 @@
+{
+  "inst": "waseda",
+  "directory": {"title": "Waseda University: Graduate School of Information, Production and Systems (IPS) รายชื่อคณาจารย์/แล็บ และหน้า Humanoid Robotics Institute ของ Comprehensive Research Organization", "url": "https://www.waseda.jp/fsci/gips/en/about/faculty/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "hashimoto",
+      "name": "Hashimoto Laboratory (Mobile Robotics Platform)",
+      "pi": "Kenji Hashimoto",
+      "dept": "Graduate School of Information, Production and Systems (IPS), Waseda University (วิทยาเขต Kitakyushu)",
+      "url": "https://hashimoto-lab.jp/en/",
+      "fields": ["legged", "humanoid", "rl", "planning", "control", "aerial"],
+      "fit": "high",
+      "focus": "หุ่นยนต์เคลื่อนที่ทั้งแบบมีขา (รวม humanoid) แบบล้อ แบบบิน และแบบผสม ครอบคลุมทั้งฮาร์ดแวร์และซอฟต์แวร์: การรับรู้สภาพแวดล้อมจากเซนเซอร์ การวางเส้นทาง whole-body motion generation การสร้างพฤติกรรมด้วย reinforcement learning และ foundation models และการออกแบบตัวควบคุมจากเซนเซอร์ (หน้าแล็บเรียกว่า Physical AI) ทำงานร่วมกับบริษัทหุ่นยนต์ เทศบาล และพันธมิตรอุตสาหกรรม",
+      "members": "ศาสตราจารย์ 1 · PhD 11 · M2 11 · M1 7 · B4 1 · รวม 31 คน (นับจากหมวดบนหน้า Members; รายชื่อรวมมี 35 ชื่อ) — หน้าแรกระบุ ณ เม.ย. 2025: PhD 15 · MS 23 · ป.ตรี 1",
+      "members_n": 31,
+      "intl": "เว็บมีเวอร์ชันภาษาอังกฤษ; รายชื่อสมาชิกมีชื่อต่างชาติหลายคน (เช่น Jianan Xie, Zhen Xu) แต่เว็บไม่ได้ระบุสัดส่วนนักศึกษาต่างชาติ",
+      "alumni": "หน้า Members แสดงอดีตสมาชิก 66 คน (OB/OG) พร้อมชื่อวิทยานิพนธ์ แต่ไม่ระบุว่าไปทำงานที่ไหน",
+      "join": "เว็บไม่อธิบายขั้นตอนสมัคร; ติดต่ออีเมลศาสตราจารย์ (kenji.hashimoto at waseda.jp) ผ่านหน้า Access & Contact แล้วสมัครผ่าน IPS (General Admission / Recommendation Admission) ดูหน้ารับสมัครของ IPS",
+      "levels": ["ms", "phd"],
+      "recent": ["ข่าวเว็บแล็บ ก.ค.–พ.ย. 2025: เปเปอร์ที่ IROS 2025, IEEE CBS 2025, CLAWAR 2025, AANN 2025, IEEE ICMA 2025", "Best Paper Award ที่ AANN 2025 (ข่าวบนเว็บแล็บ)", "บทความวารสาร Biomimetics (ข่าวบนเว็บแล็บ)"],
+      "src": [
+        {"title": "IPS faculty list", "url": "https://www.waseda.jp/fsci/gips/en/about/faculty/"},
+        {"title": "Hashimoto lab (IPS page)", "url": "https://www.waseda.jp/fsci/gips/other-en/2022/09/01/23419/"},
+        {"title": "Hashimoto lab home", "url": "https://hashimoto-lab.jp/en/"},
+        {"title": "Hashimoto lab members", "url": "https://hashimoto-lab.jp/en/members/"}
+      ],
+      "unverified": ["alumni ปลายทางงาน/PhD", "หุ่นยนต์ขารุ่นเฉพาะที่ใช้", "ตำแหน่งว่างที่เปิดอยู่", "สัดส่วนนักศึกษาต่างชาติ"]
+    },
+    {
+      "id": "takanishi",
+      "name": "Humanoid Robotics Institute (Takanishi lab)",
+      "pi": "Atsuo Takanishi",
+      "dept": "School of Creative Science and Engineering, Faculty of Science and Engineering / Comprehensive Research Organization",
+      "url": "https://www.waseda.jp/inst/cro/en/institutes-list/humanoid-robotics-institute",
+      "fields": ["humanoid", "hri", "medical", "other"],
+      "fit": "medium",
+      "focus": "ธีม 'หุ่นยนต์เพื่อการอยู่ร่วมกับมนุษย์': humanoid ในกีฬา เป้าหมายเคลื่อนไหวพื้นฐาน เช่น กระโดด วิ่ง ขว้าง ยก และวิธีหากลยุทธ์การเคลื่อนไหวของมนุษย์ กับ medical/welfare ที่เป็นหุ่นยนต์ผู้ป่วยสำหรับฝึกแพทย์; keywords ของสถาบัน: Robotics, Humanoid, Sports, Healthcare, Disaster response, Teleoperation",
+      "members": "หน้าสถาบันระบุ research director 1 (Takanishi) · advisor 1 (Toshio Fukuda) · researchers 9 (รวม Sugano, Hashimoto, Iwata, Ishii, Sawada, Uesugi, Fujimoto, Lin Jia-Yeu) · guest/adjunct 4 · รวม 14 คนในระดับสถาบัน (ไม่ใช่จำนวนนักศึกษาในแล็บ)",
+      "members_n": 14,
+      "intl": "ไม่พบข้อมูลบนเว็บ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าสถาบันให้อีเมลติดต่อ contact-takanishi at list.waseda.jp (ไม่ได้อธิบายวิธีสมัคร); ศาสตราจารย์สังกัด School of Creative Science and Engineering จึงต้องสมัครผ่าน Graduate School of Creative Science and Engineering (AO Admission ภาคภาษาอังกฤษ) ดูหน้า reqs",
+      "levels": [],
+      "recent": ["ไม่พบรายชื่อผลงานล่าสุดบนหน้าที่เปิดอ่านได้"],
+      "src": [
+        {"title": "Humanoid Robotics Institute (CRO)", "url": "https://www.waseda.jp/inst/cro/en/institutes-list/humanoid-robotics-institute"}
+      ],
+      "unverified": ["เว็บ humanoid.waseda.ac.jp เชื่อมต่อไม่ได้ (ECONNREFUSED) จึงไม่ได้อ่านหน้า members/robots/alumni ของแล็บเอง", "จำนวนนักศึกษาในแล็บ", "alumni", "หุ่นยนต์ขารุ่นเฉพาะที่ใช้อยู่ปัจจุบัน", "ระดับที่รับ", "ชื่อ Future Robotics Organization: หน้า fro ที่เปิดได้ระบุเพียง 5 institutes (Healthcare Robotics, Human Robot Co-Creation, Disaster Response Robotics, AI and Robotics, Space Exploration Robotics) ไม่ได้ระบุรายชื่อ PI; Sugano/Ogata ไม่ยืนยันว่าเป็นสมาชิกจากหน้านั้น"]
+    },
+    {
+      "id": "ogata",
+      "name": "Laboratory for Intelligent Dynamics and Representation (Ogata Lab)",
+      "pi": "Tetsuya Ogata",
+      "dept": "Faculty of Science and Engineering (Graduate School of Fundamental Science and Engineering / Waseda)",
+      "url": "https://ogata-lab.jp/",
+      "fields": ["rl", "manipulation", "hri", "perception"],
+      "fit": "medium",
+      "focus": "ปัญญาประดิษฐ์ที่ปฏิสัมพันธ์กับสภาพแวดล้อมแบบไดนามิก ใช้แนวทาง constructivist กับหุ่นยนต์จริงและ deep neural network: imitation learning, การรวมภาษากับพฤติกรรม, human-robot cooperation, multimodal active sensing; มีเดโมหุ่นยนต์พับผ้า เปิดประตู ชั่งวัสดุ",
+      "members": "ศาสตราจารย์ 1 · อาจารย์/ผู้ช่วยศาสตราจารย์พิเศษ 2 (Hiroki Mori, Ken Funabashi) · นักวิจัย 1 · visiting researchers 17 · PhD 4 · MS 16 · ป.ตรี 16 · เลขา 1 · RA 1 · รวม 59 คน (นับจากหน้า Members ปี 2026; หน้าไม่แบ่ง postdoc)",
+      "members_n": 59,
+      "intl": "เว็บเป็นภาษาอังกฤษ/ญี่ปุ่น; หน้าแรกแนะนำ Research Project A–D สำหรับนักศึกษา international course ที่เรียนหุ่นยนต์และ AI",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ป.ตรีรับจาก Department of Intermedia Art and Science และ School of Fundamental Science and Engineering; ป.โท/เอกรับผ่าน graduate school ในคณะเดียวกัน (มีรับบางส่วนร่วมกับแล็บ Sugano); postdoc ให้ดูข้อมูลทุน JSPS",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["ไม่พบรายชื่อผลงานบนหน้าแรก (มีลิงก์ไปหน้า publications ที่ไม่ได้อ่าน)"],
+      "src": [
+        {"title": "Ogata lab home", "url": "https://ogata-lab.jp/"},
+        {"title": "Ogata lab members (JA)", "url": "https://ogata-lab.jp/ja/member_ja.html"}
+      ],
+      "unverified": ["alumni ปลายทาง", "ผลงานตีพิมพ์ล่าสุด", "จำนวน postdoc ที่แน่นอน", "ตำแหน่งว่าง", "นี่ไม่ใช่แล็บหุ่นยนต์ขาโดยตรง"]
+    },
+    {
+      "id": "matsumaru",
+      "name": "Bio-Robotics & Human-Mechatronics Lab (Matsumaru Lab)",
+      "pi": "Takafumi Matsumaru",
+      "dept": "Graduate School of Information, Production and Systems (IPS)",
+      "url": "https://www.waseda.jp/fsci/gips/other-en/2024/04/10/26789/",
+      "fields": ["hri", "control", "other"],
+      "fit": "low",
+      "focus": "ปฏิสัมพันธ์ระหว่างมนุษย์กับหุ่นยนต์/เมคคาทรอนิกส์ (physical และ informative HRI), หุ่นยนต์ที่อยู่ร่วมกับมนุษย์ (human-synergetic / human-symbiotic robots), robotic sensing และ control รวม machine learning, การวัดและวิเคราะห์การเคลื่อนไหวของมนุษย์",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "ไม่พบข้อมูลบนเว็บ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าแล็บไม่อธิบายขั้นตอนสมัคร; ติดต่ออีเมลศาสตราจารย์ (matsumaru at waseda.jp) และสมัครผ่านหน้ารับสมัครของ IPS",
+      "levels": ["ms", "phd"],
+      "recent": ["ไม่พบข้อมูลบนเว็บ"],
+      "src": [
+        {"title": "Matsumaru lab (IPS page)", "url": "https://www.waseda.jp/fsci/gips/other-en/2024/04/10/26789/"}
+      ],
+      "unverified": ["จำนวนสมาชิก", "alumni", "หุ่นยนต์ที่ใช้", "ผลงานล่าสุด", "เว็บแล็บของตัวเอง (sem-matsumaru.w.waseda.jp, matsumaru.w.waseda.jp) ไม่ได้เปิดอ่าน"]
+    }
+  ],
+  "funding": [
+    "Partial Tuition-Waiver Scholarship สำหรับนักศึกษาต่างชาติที่จ่ายเอง: ลดค่าเล่าเรียน 50% (หน้า IPS ระบุว่า Graduate School เป็นผู้คัดเลือก ไม่ต้องสมัคร; หน้า FSE ระบุ 1 ปี)",
+    "IPS: Reserved Scholarship for Successful International Examinees ¥500,000 ต่อปี สูงสุด 2 ปี สำหรับผู้สอบเข้าแบบ pre-arrival; KSRP Scholarship by FAIS ¥50,000 ต่อเดือน 1 ปี สำหรับนักศึกษาต่างชาติใน Kitakyushu Science and Research Park",
+    "Scholarship for Fostering Researchers in Doctoral Programs: ¥500,000 ต่อปี สำหรับกลุ่มวิทยาศาสตร์/วิศวกรรม/ระบบสารสนเทศ (ไม่รวมคนที่ได้รับยกเว้นค่าเล่าเรียน เช่น ทุนรัฐบาล)",
+    "JASSO Honors Scholarship ¥48,000 ต่อเดือน (สมัครหลังเข้าเรียน ผ่านโควตาของ school); MEXT embassy recommendation (ดูหน้า reqs)"
+  ],
+  "funding_src": [
+    {"title": "IPS tuition fees & scholarship", "url": "https://www.waseda.jp/fsci/gips/en/applicants/tuition/"},
+    {"title": "FSE tuition and scholarship", "url": "https://www.waseda.jp/fsci/en/about/tuition/"},
+    {"title": "Scholarship for Fostering Researchers in Doctoral Programs", "url": "https://www.waseda.jp/inst/scholarship/en/doctoral/"}
+  ],
+  "notes": "Waseda มีหลาย graduate school ในกลุ่มวิทย์/วิศวะ (Fundamental / Creative / Advanced Science and Engineering ที่โตเกียว และ IPS ที่ Kitakyushu) ศาสตราจารย์คนละสังกัดจึงสมัครคนละที่; เว็บ Waseda จำนวนมาก (Sugano lab, PDF แนวทางสมัคร) ตอบ 403/เชื่อมต่อไม่ได้ในการค้นครั้งนี้ จึงไม่ได้ใส่ Sugano lab และไม่ได้อ่านคะแนนภาษาอังกฤษ — ตรวจเองอีกครั้งจากหน้า Application Guidelines ของแต่ละ school. หน้า IPS ระบุวิทยาเขต Kitakyushu."
+}

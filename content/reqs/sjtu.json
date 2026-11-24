@@ -1,0 +1,169 @@
+{
+  "inst": "sjtu",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "ป.โทนานาชาติของ SJTU (ไกด์ 2027) มีทั้งหลักสูตรสอนภาษาจีนและสอนอังกฤษล้วน ระยะเรียน 2–3 ปี; สาย robotics/กล: School of Mechanical Engineering, School of Computer Science, School of Electronic Information and Electrical Engineering (รายชื่อหลักสูตรจริงอยู่ใน 2027 International Graduate Program Catalog) · Global College (ex-UM-SJTU Joint Institute) เปิด ป.โท/ป.เอกสอนอังกฤษ: Control Science and Engineering, Electronic Science and Technology, Information and Communication Engineering, Mechanical Engineering, Mechanics, Power Engineering and Engineering Thermophysics, Electronic Information (ป.โท 2.5 ปี)",
+      "language": [
+        "หลักสูตรอังกฤษ (ตามเอกสาร Language Requirements เวอร์ชัน Dec 2018 ที่ยังขึ้นบนเว็บบัณฑิตวิทยาลัย): IELTS Academic 6.0 (ไม่มี subtest ต่ำกว่า 5.5) หรือ TOEFL 85 (Writing 22, Reading/Listening/Speaking 20) อายุผลสอบ 2 ปี",
+        "ไกด์ 2027 ไม่ได้ใส่ตัวเลขเอง แต่ชี้ไปที่เอกสาร 'Language Requirements for SJTU International Graduate Programs' (บางคณะ/ปีใช้เกณฑ์สูงกว่า เช่น IELTS 6.5 / TOEFL 90 — ยังไม่ยืนยันสำหรับปี 2027)",
+        "ยกเว้นผลสอบอังกฤษถ้าจบ ม.ปลาย/มหาวิทยาลัยในประเทศพูดอังกฤษ สอนและสอบเป็นอังกฤษ จบไม่เกิน 2 ปีก่อนเปิดเรียน",
+        "หลักสูตรจีน: HSK 5 รวม 200 (subtest ≥60) หรือ HSK 6 รวม 180 (subtest ≥60) อายุผล 5 ปี; หลักสูตรสายวิทย์-วิศวะภาษาจีนส่วนใหญ่ยังต้องมีภาษาอังกฤษตามเกณฑ์ด้านบนด้วย",
+        "Global College: ทุกคนต้องผ่าน HSK 4 ก่อนจบ (เกณฑ์สำเร็จการศึกษา ไม่ใช่เกณฑ์สมัคร ตามหน้ารับ ป.ตรี ปี 2027 ของ GC)"
+      ],
+      "academic": [
+        "ต้องมีปริญญาตรีหรือเทียบเท่า (นักศึกษาปีสุดท้ายสมัครได้ด้วยใบรับรองคาดว่าจะจบ แต่ต้องมีวุฒิก่อนลงทะเบียน)",
+        "ถือหนังสือเดินทางต่างชาติธรรมดา (ไม่ใช่สัญชาติจีน); ไม่มีประวัติอาชญากรรม/วินัยร้ายแรง ตรวจร่างกายผ่าน",
+        "อายุสำหรับทุน: ป.โท ไม่เกิน 35 ปี",
+        "หน้าทางการไม่ได้ระบุเกรดขั้นต่ำ; ต้องแนบรายงานรับรองวุฒิ CSCSE (วุฒิต่างประเทศ)"
+      ],
+      "special": [
+        "บางคณะบังคับ Letter of Intent for Supervision จากอาจารย์ SJTU ก่อนสมัคร: ป.โท 16 คณะ รวม Mechanical Engineering และ Computer Science (ไกด์ 2027)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์สำหรับ ป.โท",
+        "ต้องมี personal statement และ study/research plan; ไกด์ไม่ได้ระบุสัมภาษณ์/ข้อสอบ"
+      ],
+      "docs": [
+        "วุฒิปริญญาตรี + รายงานตรวจสอบวุฒิ CSCSE (ส่งภายหลังได้ถ้ายังไม่จบ)",
+        "transcript ฉบับเต็ม (ถ้าไม่มี GPA ต้องมีหนังสือรับรอง GPA)",
+        "ผลภาษา (ดูด้านบน)",
+        "passport (หน้าข้อมูล) อายุเหลือ ≥12 เดือนนับจากวันเปิดเรียน",
+        "รูปถ่าย JPG <200 KB ขั้นต่ำ 295×413 px",
+        "จดหมายแนะนำ 2 ฉบับ จาก รศ. ขึ้นไป หรือผู้เชี่ยวชาญอุตสาหกรรมอาวุโส",
+        "personal statement + research plan; สแกนสีเท่านั้น เอกสารภาษาอื่นต้องมีคำแปลรับรอง"
+      ],
+      "deadlines": [
+        {"label": "เปิดระบบรับสมัคร ไกด์ 2027", "date": "2026-11-05", "note": ""},
+        {"label": "ทุน CGS ผ่านมหาวิทยาลัย (Type B) รอบที่ 1", "date": "2026-12-15", "note": ""},
+        {"label": "ทุน CGS ผ่านมหาวิทยาลัย รอบสุดท้าย", "date": "2027-02-15", "note": ""},
+        {"label": "ทุน Shanghai Government / SJTU Scholarship", "date": "2027-03-31", "note": ""},
+        {"label": "ผู้สมัครทุนตนเอง (self-funded) เข้าเรียน ก.ย. 2027", "date": "2027-05-31", "note": ""}
+      ],
+      "fees": "ค่าสมัคร RMB 800 (ไม่คืน). ค่าเล่าเรียน: ไกด์ 2027 ไม่ระบุตัวเลข (ดูใน 2027 Catalog). Global College แจ้ง ป.โท RMB 100,000/ปี. ตัวเลขทั่วไปปี 2025 ~RMB 28,900/ปี (ป.โท) ยังไม่ยืนยันจากหน้าทางการปี 2027. ที่พักมหาวิทยาลัย RMB 80–160/วัน (GC) ไม่รับประกันห้อง",
+      "how": "ติดต่ออาจารย์เพื่อขอ Letter of Intent (ถ้าคณะบังคับ) → สมัครออนไลน์ที่ apply.sjtu.edu.cn พร้อมเลือก 'Apply for Scholarship through SJTU' ถ้าต้องการทุน → จ่ายค่าสมัคร RMB 800 → รอผลในระบบ (ไม่มีจดหมายแยก) ถ้าได้ทุน CGS Type B ต้องกรอกบน CSC ด้วย agency number 10248",
+      "src": [
+        {"title": "2027 International Graduate Admissions Guide (SJTU)", "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268"},
+        {"title": "Language Requirements: SJTU International Graduate Programs", "url": "https://en.gs.sjtu.edu.cn/info/1016/1529.htm"},
+        {"title": "SJTU Global College Graduate Programs", "url": "https://gc.sjtu.edu.cn/?p=69963"},
+        {"title": "SJTU Global College Tuition Fees and Scholarships", "url": "https://gc.sjtu.edu.cn/?p=70340"}
+      ]
+    },
+    "phd": {
+      "programmes": "ป.เอกนานาชาติ SJTU สอนจีนหรืออังกฤษล้วน ปกติ 4 ปี; สาย robotics/กล/CS/ไฟฟ้า ที่ School of Mechanical Engineering, School of Computer Science และคณะอื่น; Global College เปิด PhD สอนอังกฤษ (Control Science and Engineering, Mechanical Engineering, Electronic Information ฯลฯ) 4 ปี. บางคณะรับผู้จบ ป.ตรีเข้า PhD ตรง",
+      "language": [
+        "หลักสูตรอังกฤษ: IELTS 6.0 (subtest ≥5.5) หรือ TOEFL 85 (เอกสารเวอร์ชัน Dec 2018) — ไกด์ 2027 ชี้ไปเอกสารแยกโดยไม่ลงตัวเลข จึงควรเช็คเอกสารปี 2027",
+        "ยกเว้นถ้าเรียนจบในประเทศพูดอังกฤษและสอนเป็นอังกฤษ จบไม่เกิน 2 ปี",
+        "หลักสูตรจีน: HSK 5 รวม 200 หรือ HSK 6 รวม 180 (subtest ≥60)"
+      ],
+      "academic": [
+        "ต้องมีปริญญาโทหรือเทียบเท่า (บางคณะรับ ป.ตรีสมัคร PhD ตรง)",
+        "อายุสำหรับทุน: PhD ไม่เกิน 40 ปี",
+        "ไม่มีเกณฑ์เกรดขั้นต่ำบนหน้าทางการ"
+      ],
+      "special": [
+        "ต้องมี Letter of Intent for Supervision จากอาจารย์ SJTU ก่อนสมัคร ใน 25 คณะ/สถาบัน รวม Mechanical Engineering และ Computer Science (ไกด์ 2027)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์; ต้องส่ง personal statement, research plan และสรุปประสบการณ์วิจัยสั้นๆ",
+        "ไม่ระบุสัมภาษณ์หรือข้อสอบในไกด์"
+      ],
+      "docs": [
+        "วุฒิ ป.โท และ ป.ตรี + รายงานรับรอง CSCSE",
+        "transcript ป.โทและ ป.ตรี (+ หนังสือรับรอง GPA ถ้าไม่มี)",
+        "จดหมายแนะนำ 2 ฉบับ (รศ. ขึ้นไป หรืออาวุโสในอุตสาหกรรม)",
+        "personal statement + research plan + research experience",
+        "Letter of Intent for Supervision (ถ้าคณะบังคับ)",
+        "ผลภาษา, passport อายุ ≥12 เดือน, รูปถ่าย"
+      ],
+      "deadlines": [
+        {"label": "ทุน CGS ผ่านมหาวิทยาลัย รอบที่ 1 (ไกด์ 2027)", "date": "2026-12-15", "note": ""},
+        {"label": "ทุน CGS รอบสุดท้าย", "date": "2027-02-15", "note": ""},
+        {"label": "ทุน Shanghai Government / SJTU", "date": "2027-03-31", "note": ""},
+        {"label": "self-funded เข้า ก.ย. 2027", "date": "2027-05-31", "note": "รอบรับปี 2029 ยังไม่ประกาศ คาดว่ารูปแบบคล้ายกัน"}
+      ],
+      "fees": "ค่าสมัคร RMB 800. ค่าเล่าเรียนไม่ระบุในไกด์ 2027; Global College แจ้ง PhD RMB 90,000/ปี; ตัวเลขทั่วไปปี 2025 ~RMB 45,500/ปี ยังไม่ยืนยันปี 2027. นักศึกษาที่ได้ทุน SJTU/Government ได้ stipend รายเดือน + ยกเว้นค่าเล่าเรียน (ไม่ใช่เงินเดือนโดยอัตโนมัติ)",
+      "how": "หาอาจารย์และขอ Letter of Intent → สมัครออนไลน์ apply.sjtu.edu.cn → จ่ายค่าสมัคร → ผลประกาศในระบบ ทุนเลือกช่องทางเดียว: ผ่านมหาวิทยาลัย หรือผ่านสถานทูต/กงสุลจีน ห้ามทั้งสองทาง",
+      "src": [
+        {"title": "2027 International Graduate Admissions Guide (SJTU)", "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/271"},
+        {"title": "SJTU Global College Graduate Programs", "url": "https://gc.sjtu.edu.cn/?p=69963"}
+      ]
+    },
+    "intern": {
+      "programmes": "Non-degree: Visiting Student Program (research topic-based) — ผู้สมัครเป็นนักศึกษาที่ต่างประเทศ ต้องมีอาจารย์ SJTU เสนอชื่อ; Semester Exchange (ต้องผ่านการ nominate จากมหาวิทยาลัยแม่ที่เป็น partner); SJTU Summer Research Internship (เน้น ป.ตรีที่เรียนจบ ≥1 ปี)",
+      "language": ["หน้าทางการไม่ระบุคะแนนภาษา (ไม่ได้อ่านเอกสาร Visiting Student Clarification)"],
+      "academic": ["ต้องเป็นนักศึกษาที่มหาวิทยาลัยในต่างประเทศ", "Summer Research Internship ไม่เปิดให้ชาวจีน"],
+      "special": ["Visiting Student: ตกลงหัวข้อกับอาจารย์ → อาจารย์ nominate ผ่านผู้ประสานงานคณะ → นักศึกษากรอกใบสมัครออนไลน์ → ได้ admission notice และ JW202/DQ ขอวีซ่านักเรียน"],
+      "docs": ["ไม่ระบุในหน้าที่อ่าน (ดู Visiting Student Program Clarification)"],
+      "deadlines": [
+        {"label": "Summer Research Internship ปี 2026 (ปี 2027 ยังไม่ประกาศ)", "date": "", "note": "หน้าบุคคลที่สามระบุปี 2026 ปิด 30 พ.ค.; ยังไม่ได้อ่านเว็บ SJTU ตรง"}
+      ],
+      "fees": "หน้า SJTU ไม่ระบุค่าธรรมเนียมของ Visiting Student; ค่าสมัคร Summer Research Internship RMB 400 ตามหน้ามหาวิทยาลัยพันธมิตร (ไม่ใช่หน้า SJTU)",
+      "how": "ติดต่ออาจารย์ที่สนใจเพื่อตกลงหัวข้อ แล้วให้อาจารย์ nominate ผ่านผู้ประสานงานคณะ ก่อนสมัครออนไลน์",
+      "src": [
+        {"title": "SJTU Non-degree Programs", "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/non-degree-programs/"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Chinese Government Scholarship (CGS) Type A (Bilateral, ผ่านสถานทูต/กงสุลจีน)",
+      "levels": ["ms", "phd"],
+      "amount": "SJTU ไม่ระบุตัวเลข ให้ดูเกณฑ์ที่ CSC",
+      "covers": "เนื้อหาทุนเป็นไปตามเว็บ CSC; SJTU ให้เงินช่วยค่าที่พักตามระดับทุน (ไม่มีหอฟรี)",
+      "eligibility": "ไกด์ SJTU แนะนำ Type A; ต้องติดต่อสถานทูตจีนโดยตรง; อายุ ป.โท ≤35, PhD ≤40",
+      "special": "เลือกช่องทางเดียว: ผ่านมหาวิทยาลัยหรือผ่านสถานทูต ห้ามซ้ำ; ห้ามถือทุนอื่นพร้อมกัน; หน้า SJTU ไม่ได้พูดถึงการสมัครซ้ำ",
+      "deadline": "",
+      "deadline_note": "สถานทูตมักเปิด พ.ย.–เม.ย. ตามแต่ละประเทศ (ไม่มีวันตายตัวบน SJTU)",
+      "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/60"
+    },
+    {
+      "name": "Chinese Government Scholarship (CGS) Type B (Chinese University Program, ผ่าน SJTU)",
+      "levels": ["ms", "phd"],
+      "amount": "ไม่ระบุจำนวนบนหน้า SJTU",
+      "covers": "ตามเกณฑ์ CSC; ที่พักเป็น allowance ตามระดับทุน",
+      "eligibility": "ต้องได้ pre-admission notice เป็นบวกจาก SJTU; กรอก CSC ด้วย agency number 10248; อายุ ป.โท ≤35, PhD ≤40",
+      "special": "ผู้ที่ไม่ได้รับเสนอชื่อ CGS จะถูกพิจารณา Shanghai Government/SJTU Scholarship อัตโนมัติ; ผลประกาศในระบบเท่านั้น; ทุนมีรีวิวประจำปีและมักไม่ขยายเวลา",
+      "deadline": "2027-02-15",
+      "deadline_note": "รอบที่ 1 ปิด 15 ธ.ค. 2026 รอบสุดท้าย 15 ก.พ. 2027 (เข้าเรียน ก.ย. 2027)",
+      "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/271"
+    },
+    {
+      "name": "Shanghai Government Scholarship (SGS)",
+      "levels": ["ms", "phd"],
+      "amount": "ไกด์ SJTU ปี 2027 ไม่ระบุตัวเลข (หน้าเว็บ Shanghai ที่ไม่ลงวันที่ ระบุอ้างอิง ป.โท 3,000 / PhD 3,500 RMB ต่อเดือน ยังไม่ยืนยัน)",
+      "covers": "ตามระดับทุน: ค่าเล่าเรียนทั้งหมดหรือบางส่วน ประกัน และเงินช่วยที่พัก",
+      "eligibility": "ผู้สมัครที่ยังไม่ได้รับเสนอ CGS ผ่านมหาวิทยาลัยจะถูกพิจารณาอัตโนมัติ; อายุ ป.โท ≤35, PhD ≤40; ห้ามรับทุนอื่น",
+      "special": "ต้องสมัครผ่านทั้ง Study in Shanghai และ Study@SJTU (ตามหน้า SJTU TDLI) ; มีรีวิวประจำปี",
+      "deadline": "2027-03-31",
+      "deadline_note": "เข้าเรียน ก.ย. 2027",
+      "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/271"
+    },
+    {
+      "name": "SJTU Scholarship / SJTU Tuition Waiver Scholarship / School Scholarships (ป.โท) และ SJTU Fellowship / Honorary Scholarship (PhD)",
+      "levels": ["ms", "phd"],
+      "amount": "ป.โท/PhD: stipend รายเดือน (ไม่ระบุจำนวนบนหน้า); Tuition Waiver: เฉพาะค่าเล่าเรียนมาตรฐาน",
+      "covers": "ค่าเล่าเรียน (ทั้งหมดหรือบางส่วน), ประกันสุขภาพกลุ่ม, เงินช่วยที่พักบางส่วน",
+      "eligibility": "ต้องได้รับ admission; ห้ามถือทุนอื่น; อายุ ป.โท ≤35, PhD ≤40",
+      "special": "บางคณะมีทุนของคณะเอง ดูที่คณะ; ติดต่อ gs.admission@sjtu.edu.cn",
+      "deadline": "2027-03-31",
+      "deadline_note": "เข้าเรียน ก.ย. 2027",
+      "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/62"
+    },
+    {
+      "name": "KLA Scholarship (Global College / JI)",
+      "levels": ["ms", "phd"],
+      "amount": "RMB 8,000 (ครั้งเดียว ตามที่หน้าระบุ)",
+      "covers": "เงินรางวัลจาก KLA Corporation (Shanghai)",
+      "eligibility": "นักศึกษา ป.โท/ป.เอก SJTU Global College",
+      "special": "เปิดรับสมัครทุกภาคฤดูใบไม้ผลิและฤดูร้อน",
+      "deadline": "",
+      "deadline_note": "ไม่มีวันตายตัว; รับเป็นรอบต่อภาคการศึกษา",
+      "url": "https://gc.sjtu.edu.cn/?p=74245"
+    }
+  ],
+  "unverified": [
+    "เอกสาร 'Language Requirements for SJTU International Graduate Programs' ฉบับ 2027 อ่านไม่ได้ (ลิงก์ PDF บน isc.sjtu.edu.cn ให้ 404) ตัวเลข IELTS 6.0/TOEFL 85 มาจากฉบับ Dec 2018 บนเว็บบัณฑิตวิทยาลัย; Global College ปี 2026 หน้าอื่นระบุ IELTS 6.0 / TOEFL 90 สำหรับ ป.ตรี",
+    "ค่าเล่าเรียนมาตรฐาน ป.โท/ป.เอก ปี 2027 (2027 Catalog) และจำนวน stipend ของ SGS/SJTU Scholarship อ่านไม่ได้; ตัวเลข ~28,900 / 45,500 RMB และ 3,000/3,500 มาจากแหล่งรองหรือปีเก่า",
+    "ไม่พบกฎทางการเรื่องการสมัคร CSC ซ้ำหลังปฏิเสธในปีก่อน (หน้า SJTU พูดแค่ห้ามสมัครสองช่องทางในรอบเดียวกัน)",
+    "ไม่พบเกณฑ์ผลงานตีพิมพ์ PhD, เกรดขั้นต่ำ, ข้อมูล postdoc และช่องทางสมัครงาน research engineer ของ SJTU",
+    "ไม่พบทุน Shanghai ที่นอกเหนือ SGS; ไม่ได้ตรวจหน้าคณะ Mechanical/CS ทีละหน้า",
+    "รายละเอียด Summer Research Internship ปี 2027 และเอกสาร Visiting Student Clarification ไม่ได้อ่าน"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "inst": "cambridge",
+  "checked": "2026-11-24",
+  "items": [
+    {"level": "phd", "what": "EPSRC Doctoral Landscape Awards (DTP) of the Department of Engineering: number of new students funded per year", "value": "Up to 10 per year (mostly Home; a limited number of international students)", "year": "2025/26", "official": true, "note": "This is a cap on DTP funding only, not an admission rate", "src": {"title": "Dept of Engineering – funding opportunities", "url": "https://www.eng.cam.ac.uk/postgraduates/funding-opportunities-applicants"}},
+    {"level": "phd", "what": "Number of supervisors in the Information Engineering Division who state they are taking research students for 2027-28", "value": "About 32", "year": "2027", "official": true, "note": "Measures the Division's supervisor capacity, not the number of places", "src": {"title": "Division F graduate studies", "url": "https://divf.eng.cam.ac.uk/graduate-studies/"}}
+  ],
+  "signals": [
+    "PhD applications that do not name a Cambridge supervisor will not be considered; supervisors can take only a limited number of students, which delays decisions",
+    "Cambridge Trust states 'Funding is highly competitive'; if you hear nothing by the end of July, assume you did not get funding",
+    "EPSRC DTP/CDT places are 'mostly Home' and international places are 'limited/very few' and may not cover full tuition",
+    "MPhil is almost never offered without a supervisor arranged in advance, because many supervisors do not take MPhil students",
+    "The IELTS required is higher than Bristol's (7.0 L/W/S and R 6.5)"
+  ],
+  "read": "Assessment: a PhD at Cambridge in legged robotics (BIRL, Iida) needs a supervisor to accept you first and needs you to win competitive funding (Gates/Cambridge Trust), because EPSRC funding is almost never given to international students. It is very hard for Beam in 2029, but not out of reach with robotics-level publications from the master's at Kookmin; visiting BIRL during the master's is a route that is open (contact them directly)",
+  "unverified": ["Acceptance rate / number of applicants for the Engineering PhD", "Number of applicants and success rate for Gates Cambridge (the our-impact page would not open, 404)", "Number of Cambridge Trust awards per year", "Number of Thai applicants / awardees"]
+}

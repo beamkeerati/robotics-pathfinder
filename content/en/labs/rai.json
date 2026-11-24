@@ -1,0 +1,62 @@
+{
+  "inst": "rai",
+  "directory": {"title": "RAI Institute - Research and Careers pages", "url": "https://rai-inst.com/research/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "learning-control",
+      "name": "Advanced Learning for Control (RL for dynamic behaviour) / Navigation in Challenging Environments",
+      "pi": "Jessica Hodgins (VP, Research); Marco Hutter (Senior Director, Zurich)",
+      "dept": "RAI Institute (Cambridge MA, Zurich)",
+      "url": "https://rai-inst.com/research/",
+      "fields": ["legged", "rl", "control", "humanoid", "perception"],
+      "fit": "high",
+      "focus": "The RAI Institute (Robotics and AI Institute) researches 5 areas: Dexterous Manipulation, Advanced Learning for Control (RL for long-horizon tasks from dynamic behaviours), Data-Driven AI Models for Physical Robot Interaction, Navigation in Challenging Environments (sensors for wheeled, humanoid and quadruped robots) and Ethics of Robots in Society. Recent work shown on the website: Spot doing whole-body manipulation outside the lab and the open-source library Exploy for deploying RL policies",
+      "members": "Not found on the web (the Leadership page shows 8 leaders; there is no list of research team members)",
+      "members_n": null,
+      "intl": "Offices in Cambridge MA (Kendall Square) and Zurich; Visiting Fellows come from CMU, ETH Zurich, Olin College",
+      "alumni": "Not found on the web",
+      "join": "All positions are on-site and applied for through the Lever system on the Careers page: there are an Internship (Zurich, ~6 months, MS/PhD), Master's Thesis (Zurich, 2 topics), Applied Scientist, Research Engineer etc.; no residency programme found on the careers page",
+      "levels": ["intern", "job"],
+      "recent": ["Whole-Body Manipulation Outside the Lab (Spot, 2026-10-27)", "Exploy: open-source library for deploying RL policies (2026-10-07)", "IROS 2026 publication round-up"],
+      "src": [
+        {"title": "RAI Institute research", "url": "https://rai-inst.com/research/"},
+        {"title": "RAI Institute home", "url": "https://rai-inst.com/"},
+        {"title": "RAI Institute leadership", "url": "https://rai-inst.com/leadership/"}
+      ],
+      "unverified": ["The website is not divided into sub-labs, so this is combined as research topics; the head of the legged RL sub-team is not named", "Members/alumni"]
+    },
+    {
+      "id": "zurich-locomotion",
+      "name": "Zurich: Learning-Based Navigation and Locomotion (Applied Scientist role)",
+      "pi": "Marco Hutter (Senior Director, Zurich)",
+      "dept": "RAI Institute Zurich",
+      "url": "https://jobs.lever.co/rai/bc686db9-9b82-42aa-ba65-b086f8a423d4",
+      "fields": ["legged", "rl", "control", "perception"],
+      "fit": "high",
+      "focus": "The Zurich team develops the agility and autonomy of mobile robots using simulation-based methods such as reinforcement learning supplemented with model information; requires sim-to-real experience with legged robots or dynamic vehicles and real hardware",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "The posting has no text on visa/work permit; located in Zurich, Switzerland",
+      "alumni": "Not found on the web",
+      "join": "Apply through Lever: Applied Scientist (MS/PhD or equivalent + 2 or more years of R&D); Internship (MS/PhD at a top university, about 6 months full-time, send CV + motivation letter + transcript); Research Engineer - Robotics",
+      "levels": ["intern", "job"],
+      "recent": ["Posting for Applied Scientist, Learning-Based Navigation and Locomotion (Zurich)"],
+      "src": [
+        {"title": "Applied Scientist, Learning-Based Navigation and Locomotion", "url": "https://jobs.lever.co/rai/bc686db9-9b82-42aa-ba65-b086f8a423d4"},
+        {"title": "RAI Institute Internship (Zurich)", "url": "https://jobs.lever.co/rai/c121ffe1-e462-4902-a32f-d4f4aec02bc0"},
+        {"title": "Careers", "url": "https://rai-inst.com/careers/"}
+      ],
+      "unverified": ["The leader of the locomotion team specifically (Marco Hutter is Senior Director, Zurich per the Leadership page, but the page does not say he heads this team)", "Number of members"]
+    }
+  ],
+  "funding": [
+    "Intern/full-time positions are paid jobs (the amount is not stated in the postings that could be read); benefits: insurance, 401(k), 12 weeks of parental leave etc. per the careers page",
+    "Visiting Fellows: a programme of visiting researchers/professors, with no details on qualifications or application on the website"
+  ],
+  "funding_src": [
+    {"title": "Careers", "url": "https://rai-inst.com/careers/"},
+    {"title": "Visiting Fellows", "url": "https://rai-inst.com/about/visiting-fellows-overview/"}
+  ],
+  "notes": "The RAI Institute (founded by Marc Raibert) has offices in Cambridge MA (Kendall Square) and Zurich per the Careers page; the legged/locomotion RL work seen in postings is in Zurich. All 24 postings are on-site, and no visa sponsorship text was found in the postings that could be read (in Zurich, those who are not EU/EFTA nationals need a work permit — this was not read from an official page). No residency programme found on the official pages"
+}

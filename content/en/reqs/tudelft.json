@@ -1,0 +1,63 @@
+{
+  "inst": "tudelft",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "MSc Robotics (24 months) at TU Delft, taught in English. International applicants should have a background in Python, linear algebra, statistics, control theory, mechatronics and rigid body dynamics, and must explain this in the motivation letter with course codes and grades",
+      "language": ["IELTS Academic overall 7.0 and not below 6.5 in every skill (MSc admission requirements page)", "TOEFL iBT: certificates after 21 Jan 2026 overall 5 and 4.5 per skill; before that, 100 overall and 22 per skill; MyBest not accepted", "Cambridge C1 Advanced/C2 Proficiency overall 185", "Results must be no more than 2 years old on the day of application"],
+      "academic": ["A bachelor's degree comparable to a Dutch research university; you can apply while still studying but must graduate before the start of the academic year", "CGPA of at least 75% of the maximum (no rounding) unless there are country-specific rules", "Dutch direct-entry routes: Mechanical Engineering, Aerospace Engineering; foreign degrees use the non-Dutch BSc route"],
+      "special": ["An IELTS/TOEFL verification number is required", "Documents must be searchable PDFs, including the transcript", "Requirement for published papers: none (the page does not state one)"],
+      "docs": ["A motivation letter comparing the foundation courses with the courses you took (with course codes and grades)", "Transcript and degree as PDF", "For the full documents see the Required Documents page (not opened)"],
+      "deadlines": [],
+      "fees": "Non-EU tuition (institutional fee): a secondary-source search result states EUR 25,633 per year, with the year not confirmed and not confirmed from a TU Delft page; statutory fee for EU/EEA 2026-27 EUR 2,694 (a general Dutch figure, not TU Delft's)",
+      "how": "Check that your bachelor's gives direct entry, then apply online through TU Delft's portal with language scores, transcript and motivation letter per the MSc Robotics admission page; for the closing date see the Dates & Deadlines page (not read)",
+      "src": [
+        {"title": "MSc Robotics admission and application", "url": "https://tudelft.nl/onderwijs/opleidingen/masters/robotics/msc-robotics/admission-and-application"},
+        {"title": "MSc admission requirements (international diploma)", "url": "https://tudelft.nl/onderwijs/toelating-en-aanmelding/msc-international-diploma/admission-requirements"}
+      ]
+    },
+    "phd": {
+      "programmes": "PhD in the Cognitive Robotics department (Faculty of Mechanical Engineering) is employment by TU Delft through position-by-position postings. Those accepted register with the TU Delft Graduate School (Doctoral Education Programme); teaching and work are in English",
+      "language": ["Must be able to use English at the Graduate School's level (the exact score was not read from an official page)"],
+      "academic": ["Most postings ask for a master's degree (MSc) in a related field, or close to completing it (per the 2026 postings in search results)"],
+      "special": ["There is no separate 'admission application': a PhD position must be open and you apply through the online apply button (postings say email applications are not considered)", "The official pages that could be read set no requirement for published papers"],
+      "docs": ["CV, motivation/cover letter, copies of bachelor's and master's degrees and transcripts; some postings ask for an MSc thesis or abstract (per the 2026 postings in search results)"],
+      "deadlines": [],
+      "fees": "Those who take a position are salaried employees and pay no tuition: 2026 postings state EUR 3,059 (year 1) to EUR 3,881 (year 4) gross per month based on 38 hours + 8% holiday allowance + 8.3% year-end bonus (search results; the posting pages that could be opened have expired); some faculties EUR 3,204-4,051",
+      "how": "Follow PhD postings on careers.tudelft.nl (the latest robotics posting that could be read is closed) or email a section head to ask about positions, then apply through the posting's online button",
+      "src": [{"title": "CoR research areas", "url": "https://www.tudelft.nl/en/3me/cor/research"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Justus & Louise van Effen Excellence Scholarships",
+      "levels": ["ms"],
+      "amount": "Secondary-source search results conflict (full tuition + living allowance, or about EUR 30,000 per year for non-EU)",
+      "covers": "A 2-year MSc scholarship at TU Delft; exact scope not confirmed",
+      "eligibility": "Must have (conditional) admission to a regular 2-year MSc programme; current BSc students and those who have already started an MSc at TU Delft are not eligible; at least 16 awards per year (2 per faculty)",
+      "special": "The number of reference letters conflicts (1 or 2); the official TU Delft page returns 404, not confirmed",
+      "deadline": "2026-12-01",
+      "deadline_note": "For 2027 entry per a secondary source (23:59 CET); results by the end of Mar 2027; not confirmed from an official page",
+      "url": "https://www.tudelft.nl/en/education/practical-matters/scholarships/justus-louise-van-effen-excellence-scholarships/"
+    },
+    {
+      "name": "TU Delft PhD position (salaried employment)",
+      "levels": ["phd"],
+      "amount": "EUR 3,059-3,881 gross per month (years 1-4) per the 2026 postings",
+      "covers": "Full salary under an employment contract + holiday allowance and year-end bonus; no tuition",
+      "eligibility": "A related MSc; all nationalities can apply per the postings",
+      "special": "A position must be open; not confirmed from a TU Delft page that is still open",
+      "deadline": "",
+      "deadline_note": "Per each posting",
+      "url": "https://www.tudelft.nl/en/3me/cor/research"
+    }
+  ],
+  "unverified": [
+    "Closing date of MSc Robotics for non-EU (the Dates & Deadlines page was not opened)",
+    "Non-EU tuition for 2026-27 and 2027-28 from an official TU Delft page",
+    "TU Delft's van Effen page returns 404 -- the dates, amounts and conditions come from secondary sources",
+    "English scores for the PhD and the Graduate School's central documents",
+    "No open PhD posting on legged locomotion as of 2026-11-24 was found",
+    "TU Delft internship/postdoc/job levels were not checked"
+  ]
+}

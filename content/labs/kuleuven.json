@@ -1,0 +1,86 @@
+{
+  "inst": "kuleuven",
+  "directory": {"title": "KU Leuven Robotics Research Group (Dept. of Mechanical Engineering, division RAM) และ KU Leuven who's who ของ RAM", "url": "https://www.mech.kuleuven.be/en/pma/research/robotics"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "legged",
+      "name": "Legged robotics (BirdBot) — Robotics Research Group",
+      "pi": "Alexander Badri-Spröwitz",
+      "dept": "Dept. of Mechanical Engineering, division RAM (Robotics, Automation and Mechatronics)",
+      "url": "https://www.mech.kuleuven.be/en/pma/research/robotics/research/legged-robotics",
+      "fields": ["legged", "control", "other"],
+      "fit": "high",
+      "focus": "หุ่นยนต์ขาแบบ bio-inspired ที่เน้นความประหยัดพลังงานและ control ที่เรียบง่าย: BirdBot ได้แรงบันดาลใจจากนกวิ่ง ใช้ spring clutch ที่ทำงานเมื่อเท้าสัมผัสพื้น กล้ามเนื้อแบบ cable/pulley และ tendon ข้ามหลายข้อต่อ ใช้มอเตอร์เพียง 2 ตัวต่อขา (สะโพก, เข่า) ผลงานลง Science Robotics; กลุ่มย้ายมาจาก Max Planck Institute for Intelligent Systems (Dynamic Locomotion Group, 2016–2023) ซึ่งทำ Cheetah-cub ด้วย",
+      "members": "ใช้ตัวเลขของ Robotics Research Group ทั้งกลุ่ม: ศาสตราจารย์/senior 9 · postdoc 5 · PhD 23 · รวม 37 คน (นับจากหน้า People); ไม่พบจำนวนสมาชิกเฉพาะทีมขา",
+      "members_n": 37,
+      "intl": "เว็บเป็นภาษาอังกฤษ; รายชื่อสมาชิกมีชื่อหลากหลายชาติ (ประเมินจากชื่อ ไม่ยืนยัน)",
+      "alumni": "หน้า People ของกลุ่มรวม ระบุอดีตสมาชิก 88 รายการ แต่ไม่ระบุปลายทาง",
+      "join": "ไม่พบหน้า openings ของทีมขาโดยเฉพาะ; หน้า RAM ลิงก์ไปหน้า Vacancies ของภาควิชา (https://www.mech.kuleuven.be/en/vacancies) — ควรอีเมลถึง Badri-Spröwitz ก่อน และสมัคร PhD ผ่านกระบวนการของ KU Leuven",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["BirdBot — Science Robotics (ตามที่หน้า legged robotics ลิงก์ไว้; ไม่ได้เปิดอ่านบทความ)", "โครงการ Legged robot locomotion on natural soft terrain; Design of the next generation BirdBot leg (จากรายการโครงการบน who's who)"],
+      "src": [
+        {"title": "Legged robotics (KU Leuven)", "url": "https://www.mech.kuleuven.be/en/pma/research/robotics/research/legged-robotics"},
+        {"title": "Robotics group people", "url": "https://www.mech.kuleuven.be/en/pma/research/robotics/people"},
+        {"title": "RAM who's who", "url": "https://www.kuleuven.be/wieiswie/en/unit/global/55376231"}
+      ],
+      "unverified": ["จำนวนสมาชิกเฉพาะทีมขา", "alumni ปลายทาง", "ตำแหน่งว่างปัจจุบัน", "ไม่ได้เปิดเว็บใหม่ของกลุ่มที่ Max Planck ลิงก์ไว้ (เปิดไม่ได้)"]
+    },
+    {
+      "id": "robotics-group",
+      "name": "Robotics Research Group (RAM)",
+      "pi": "Herman Bruyninckx",
+      "dept": "Dept. of Mechanical Engineering, division RAM",
+      "url": "https://www.mech.kuleuven.be/en/pma/research/robotics",
+      "fields": ["control", "manipulation", "planning", "hri", "medical"],
+      "fit": "medium",
+      "focus": "กลุ่มหุ่นยนต์ที่ทำวิจัยในยุโรปมาตั้งแต่กลางทศวรรษ 1970: service robots (mobile manipulation, shared control, learning control), medical robotics, industrial robot assistants, active sensing; ผู้ริเริ่มโอเพนซอร์ส Orocos, KDL, iTaSC; เป็น core lab ของ Flanders Make; Renaud Detry (robot learning, space robotics) และ Wilm Decré, Benjamin Gorissen สังกัดกลุ่มเดียวกัน",
+      "members": "ศาสตราจารย์/senior 9 · postdoc 5 · PhD 23 · รวม 37 คน (นับจากหน้า People)",
+      "members_n": 37,
+      "intl": "เว็บเป็นภาษาอังกฤษ; ไม่พบข้อมูลสัดส่วนต่างชาติ",
+      "alumni": "ระบุอดีตสมาชิก 88 รายการ ไม่ระบุปลายทาง; กลุ่มมี spin-off หลายบริษัท (ตามหน้าแรก)",
+      "join": "ดูหน้า Vacancies ของภาควิชา; สมัครผ่านกระบวนการของ KU Leuven และติดต่ออาจารย์ที่ตรงสาย",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["โครงการ AUTOCRAFT, LEARNOPTRA, SITANAV, SBO WORK_DRIVE (Flanders Make/VLAIO)", "KU Leuven project Hybrid fabrication (2024–2028)"],
+      "src": [
+        {"title": "Robotics Research Group", "url": "https://www.mech.kuleuven.be/en/pma/research/robotics"},
+        {"title": "Robotics group people", "url": "https://www.mech.kuleuven.be/en/pma/research/robotics/people"},
+        {"title": "RAM division page", "url": "https://www.mech.kuleuven.be/en/ram"}
+      ],
+      "unverified": ["alumni ปลายทาง", "ตำแหน่งว่างปัจจุบัน", "ผลงานตีพิมพ์ล่าสุดของกลุ่มโดยรวม"]
+    },
+    {
+      "id": "meco",
+      "name": "MECO Research Team (Modelling, Estimation, Control & Optimization)",
+      "pi": "Jan Swevers / Wilm Decré",
+      "dept": "Dept. of Mechanical Engineering, division RAM",
+      "url": "https://www.mech.kuleuven.be/en/pma/research/meco/home",
+      "fields": ["control", "planning", "other"],
+      "fit": "medium",
+      "focus": "modeling, estimation, identification, analysis และ optimal control ของการเคลื่อนที่/ระบบ mechatronic เช่นเครื่องจักร ผสมทฤษฎีกับการทดลองบนชุดทดลองจริงและอุตสาหกรรม; เป็นสมาชิก Flanders Make; หน้าเว็บไม่ได้ระบุหุ่นยนต์ขา",
+      "members": "ศาสตราจารย์/senior 3 · postdoc 7 · doctoral 11 · research fellow 2 · รวม 23 คนปัจจุบัน (นับจากหน้า People; ยังมีอดีตสมาชิก 51)",
+      "members_n": 23,
+      "intl": "เว็บเป็นภาษาอังกฤษ",
+      "alumni": "หน้า People ระบุอดีตสมาชิก 51 คน แต่ไม่ระบุปลายทาง",
+      "join": "หน้า MECO ไม่แสดงตำแหน่งว่าง; ดู Vacancies ของภาควิชา",
+      "levels": ["phd", "postdoc"],
+      "recent": ["Agile and Reliable Navigation (motion planning, Swevers co-promotor)", "AUTOCRAFT (Decré, Aertbeliën; movement primitives)"],
+      "src": [
+        {"title": "MECO home", "url": "https://www.mech.kuleuven.be/en/pma/research/meco/home"},
+        {"title": "MECO people", "url": "https://www.mech.kuleuven.be/en/pma/research/meco/people"}
+      ],
+      "unverified": ["หุ่นยนต์/แพลตฟอร์มที่ใช้", "alumni ปลายทาง", "ตำแหน่งว่างปัจจุบัน"]
+    }
+  ],
+  "funding": [
+    "Master Mind Scholarship (KU Leuven): €10,750 ครอบคลุมตลอดหลักสูตร (1 ปีสำหรับ 60 ECTS / 2 ปีสำหรับ 120 ECTS); เปิดรับ 3 ทุน ทุกสัญชาติ; ต้องเกรดสูงและจบปริญญาจากสถาบันนอก Flanders; เปิด 15 ต.ค. 2026 ปิด 15 ม.ค. 2027 23:59 CET (ข้อมูลเบื้องต้น ยืนยันภายใน ม.ค. 2027); หน้าไม่ยืนยันว่าสาขาวิศวกรรมอยู่ในรายการโปรแกรมที่มีสิทธิ์ ต้องดูรายการโปรแกรมแยก",
+    "Science@Leuven Scholarship: เบี้ยเลี้ยง €12,000 ต่อปีการศึกษา สูงสุด 2 ปีติดกัน + ลดค่าเล่าเรียนบางส่วน (นักศึกษานอก EEA จ่าย €3,252.72 ในปี 2026-2027); ผู้สมัครต้องผลการเรียนระดับ Distinction ขึ้นไป; เปิดรับ 1 ต.ค. 2026 – 15 ก.พ. 2027; รายการโปรแกรมที่มีสิทธิ์มี 10 หลักสูตรของ Faculty of Science (ตัวอย่างเช่น Geography, Geology, Sustainable Development) ไม่ใช่หลักสูตรหุ่นยนต์ของ Engineering",
+    "ไม่พบเงินเดือน PhD ของ KU Leuven และอัตราค่าเล่าเรียนปกติของนักศึกษานอก EEA บนหน้าที่เปิดอ่านได้ (หน้ากฎค่าเล่าเรียนชี้ไปหน้าอัตราปัจจุบันแยก)"
+  ],
+  "funding_src": [
+    {"title": "KU Leuven Master Mind Scholarship 2027-2028", "url": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship"},
+    {"title": "KU Leuven Science@Leuven Scholarship 2027-2028", "url": "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship"},
+    {"title": "KU Leuven tuition fee regulations", "url": "https://www.kuleuven.be/english/education/student/fees/regulation"}
+  ],
+  "notes": "กลุ่ม legged ของ Badri-Spröwitz ย้ายจาก Max Planck (Stuttgart) มา KU Leuven (ตามหน้า MPI-IS ที่ระบุว่าย้ายแล้ว); หน้าเว็บของกลุ่มบน KU Leuven คือหน้า Legged robotics ภายใต้ Robotics Research Group. หน้าที่ KU Leuven เป็นตัวเลือก legged ที่เล็กกว่า ETH/EPFL แต่มีรายชื่อสมาชิกและหน้า research ชัดเจน."
+}

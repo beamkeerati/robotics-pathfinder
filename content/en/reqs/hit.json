@@ -1,0 +1,117 @@
+{
+  "inst": "hit",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "HIT international master's, 2–3 years (mostly 3 years; School of Management/Business School/Instrumentation 2 years; Faculty of Computing 2.5 years), taught in Chinese or English; at least 20 students are needed to open an English-taught programme; the list of majors (e.g. control/robotics) is in the major list downloadable from the page (not read)",
+      "language": [
+        "English-taught programmes: IELTS 6.0 or above (no band below 5.5) or TOEFL iBT 80 or above, or equivalent",
+        "Exempt for native English speakers, or those with a medium-of-instruction certificate from an English-taught university",
+        "Chinese-taught programmes: HSK 4 score ≥210 (valid 2 years) or a certificate that the language of instruction was Chinese",
+        "HSK is not required for English-taught programmes"
+      ],
+      "academic": [
+        "Bachelor's degree, under 35 years old (HIT Scholarship applicants must be under 30)",
+        "Not a Chinese national, per MOE announcement No.12 (2020); good health",
+        "No minimum GPA stated"
+      ],
+      "special": [
+        "A supervisor acceptance letter is optional, but the page encourages contacting professors in advance (find professors via homepage.hit.edu.cn)",
+        "A study plan of ≥1,500 words is required",
+        "The official page sets no publications; research achievements are listed as optional"
+      ],
+      "docs": [
+        "passport (valid beyond Sep 2027), degree certificate, full transcript",
+        "language result, study plan ≥1,500 words",
+        "2 recommendation letters (professor/associate professor)",
+        "Foreigner physical examination result (valid 6 months), no-criminal-record certificate (within 6 months)",
+        "Online upload only; paper documents not accepted"
+      ],
+      "deadlines": [
+        {"label": "CSC scholarship (Type B), 2027 intake", "date": "2027-02-20", "note": "Opens 1 Nov 2026"},
+        {"label": "HIT International Students Scholarship", "date": "2027-04-20", "note": "Opens 1 Nov 2026"},
+        {"label": "self-funded", "date": "2027-05-31", "note": "Opens 1 Nov 2026"}
+      ],
+      "fees": "Master's tuition: Chinese-taught RMB 28,000/year, English-taught RMB 34,000/year; insurance RMB 1,000; accommodation RMB 800–1,000/month/bed. Application fee RMB 500 (self-funded) / RMB 600 (scholarship applicants), non-refundable.",
+      "how": "Find a professor at homepage.hit.edu.cn and ask for an acceptance letter (if you want one) → apply online at apply.hit.edu.cn, choose the programme type, upload documents, pay the application fee → you can apply to only one scholarship programme",
+      "src": [
+        {"title": "HIT Master (studyathit)", "url": "https://studyathit.hit.edu.cn/18359/list.htm"},
+        {"title": "HIT Chinese Government Scholarship (2027 intake)", "url": "https://studyathit.hit.edu.cn/18366/list.htm"}
+      ]
+    },
+    "phd": {
+      "programmes": "HIT PhD, 4 years, taught in Chinese or English (uses the 2027 PhD major list downloadable from the page — not read)",
+      "language": [
+        "English-taught programmes: IELTS 6.0 (no band below 5.5) or TOEFL iBT 80 or equivalent; exempt for native speakers/those with a medium-of-instruction certificate",
+        "Chinese-taught programmes: HSK 4 ≥210 (valid 2 years)",
+        "HSK is not required for English-taught programmes"
+      ],
+      "academic": [
+        "Master's degree, under 40 years old (HIT Scholarship applicants under 35)",
+        "No minimum GPA stated"
+      ],
+      "special": [
+        "A supervisor acceptance letter is optional, but contacting one first is encouraged",
+        "The official page sets no publications (research achievements are optional)",
+        "study plan ≥1,500 words; 2 recommendation letters"
+      ],
+      "docs": [
+        "passport, bachelor's/master's degree certificates, transcripts for every level",
+        "language result, study plan ≥1,500 words, 2 recommendation letters",
+        "Physical examination result + no-criminal-record certificate"
+      ],
+      "deadlines": [
+        {"label": "CSC scholarship, 2027 intake", "date": "2027-02-20", "note": ""},
+        {"label": "HIT International Students Scholarship", "date": "2027-04-20", "note": ""},
+        {"label": "self-funded", "date": "2027-05-31", "note": ""}
+      ],
+      "fees": "PhD tuition: Chinese-taught RMB 36,000/year, English-taught RMB 42,000/year; insurance RMB 1,000/year. Application fee RMB 500/600. With CSC you receive an allowance of RMB 3,500/month (not an employment salary)",
+      "how": "Contact a professor → apply at apply.hit.edu.cn → pay the application fee; you can choose only one scholarship programme",
+      "src": [
+        {"title": "HIT PhD (studyathit)", "url": "https://studyathit.hit.edu.cn/18360/list.htm"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Chinese Government Scholarship (CSC) Type B — HIT",
+      "levels": ["ms", "phd"],
+      "amount": "Master's RMB 3,000/month; PhD RMB 3,500/month (not paid before arriving at the university)",
+      "covers": "Tuition, on-campus dormitory, health insurance RMB 800/year and an allowance",
+      "eligibility": "Master's under 35, PhD under 40 per the scholarship page; 2027 intake",
+      "special": "You can apply for only one scholarship; if you apply to more than one, the admission is cancelled; no rule found on re-applying for CSC",
+      "deadline": "2027-02-20",
+      "deadline_note": "Opens 1 Nov 2026; enrolment Sep 2027",
+      "url": "https://studyathit.hit.edu.cn/18366/list.htm"
+    },
+    {
+      "name": "Chinese Government Scholarship (CSC) Type A — HIT",
+      "levels": ["ms", "phd"],
+      "amount": "Master's/PhD RMB 3,000–3,500/month (per the PhD/Master page)",
+      "covers": "Tuition, accommodation, insurance, allowance",
+      "eligibility": "Depends on the announcement from your own country's nominating body",
+      "special": "Apply through the embassy channel; dates follow the embassy",
+      "deadline": "",
+      "deadline_note": "Per the Chinese embassy/consulate",
+      "url": "https://studyathit.hit.edu.cn/18360/list.htm"
+    },
+    {
+      "name": "HIT International Students Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "Tuition waiver: Elite 100%, First 50%, Second 30%, Third 20% (no allowance on the page)",
+      "covers": "Tuition reduction (reviewed every July)",
+      "eligibility": "Master's under 30, PhD under 35; good academic record; IELTS 6.0/TOEFL 80 or HSK4 ≥210",
+      "special": "Cannot apply to several scholarship programmes; assessed every year, and those who fail may lose eligibility the next year",
+      "deadline": "2027-04-20",
+      "deadline_note": "1 Nov 2026 – 20 Apr 2027",
+      "url": "https://studyathit.hit.edu.cn/18367/list.htm"
+    }
+  ],
+  "unverified": [
+    "Heilongjiang Provincial Government Scholarship: no official HIT page found, so not entered",
+    "The 2027 major list (list of master's/PhD majors) and the supervisor letter template are attached files and were not read, so it is not confirmed that there is a robotics/control major taught in English",
+    "No official rule found on re-applying for CSC after not getting it (the user applied unsuccessfully in 2026), and no page mentions a one-nomination rule other than the ban on applying to several scholarships",
+    "No HIT publication criteria, intern/visiting, postdoc or job information found; the master's/PhD application fee was read from the studyathit page (500/600), not a page that says 2027 specifically",
+    "The 2025 HIT scholarship page (en.hit.edu.cn) says IELTS 6/TOEFL 80 or 78 and a deposit of ≥CNY 30,000, which is the 2025 round and conflicts with the 2027 page — not used"
+  ]
+}

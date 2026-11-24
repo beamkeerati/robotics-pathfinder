@@ -1,0 +1,151 @@
+{
+  "inst": "tuda",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "M.Sc. Autonomous Systems and Robotics (Fachbereich Informatik) — ภาษาที่สอน: เยอรมัน (บางวิชาเป็นอังกฤษ); โทภาคอังกฤษของ TU Darmstadt ใช้เกณฑ์ IELTS 7.0",
+      "language": [
+        "หลักสูตรสอนเยอรมัน: ส่วนมาก DSH-2; ใช้ TestDaF TDN 14–15, Goethe B2 หรือ telc B2 เป็นสิทธิ์สอบ DSH; Goethe C1/C2 หรือ TestDaF TDN 16 ได้รับการยกเว้นการสอบ",
+        "หลักสูตรสอนอังกฤษ: IELTS 7.0, TOEFL iBT 95, PTE Academic 76 หรือหนังสือรับรองว่าสอนเป็นอังกฤษ; โทกลุ่ม Mechanics/Mathematics/Particle Accelerator ใช้เกณฑ์ต่ำกว่า (เช่น IELTS 5.5)"
+      ],
+      "academic": [
+        "ต้องจบ B.Sc. Informatik ของ TU Darmstadt หรือเทียบเท่า + เงื่อนไขเข้าเรียนเพิ่ม (เอกสารตรวจสมรรถนะ — ไม่ได้สรุปในหน้า)",
+        "ถ้าเข้าเงื่อนไขไม่มีการจำกัดจำนวน (no numerical restriction)"
+      ],
+      "special": [
+        "ต้องอ่านและเขียนวรรณกรรมวิชาการเป็นภาษาเยอรมัน (หน้าหลักสูตร)",
+        "ตรวจสถานะคุณวุฒิใน anabin; มหาวิทยาลัยยืนยันสิทธิ์หลังได้รับเอกสารทางไปรษณีย์",
+        "ผู้สมัครจีน/เวียดนาม/อินเดียต้องมี APS"
+      ],
+      "docs": [
+        "สมัครออนไลน์ผ่าน TUCaN แล้วส่งเอกสารกระดาษไปที่ International Admission ของ TU Darmstadt (ไม่ครบจะไม่สมบูรณ์)",
+        "ต้นฉบับพร้อมคำแปลรับรองโดยสถานทูต/กงสุลเยอรมันหรือนักแปลสาบาน; ไม่ต้อง notarise"
+      ],
+      "deadlines": [],
+      "fees": "ไม่พบค่าเล่าเรียน (tuition) บนหน้าที่อ่าน; ค่าธรรมเนียมภาคเรียน WS 2026/27 = EUR 402.68 (352.68 + 50 ค่าบริหาร) ต่อภาคเรียน; ค่าสมัครไม่ระบุ",
+      "how": "ตรวจ anabin และเกณฑ์วิชาของหลักสูตร → สมัครผ่าน TUCaN (เปิดตั้งแต่ 1 ก.ย. 2026 สำหรับภาคฤดูร้อน 2027) → ส่งเอกสารทางไปรษณีย์ → รอผลจาก International Admission. หมายเหตุ: ต้องมีภาษาเยอรมันระดับสูง",
+      "src": [
+        {
+          "title": "Autonomous Systems and Robotics M.Sc. — programme page",
+          "url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/studiengang_181440.en.jsp"
+        },
+        {
+          "title": "International applicants — TU Darmstadt",
+          "url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/internationale_studierende/index.en.jsp"
+        },
+        {
+          "title": "Semester fee",
+          "url": "https://www.tu-darmstadt.de/studieren/studieren_von_a_bis_z/artikel_details_de_en_286144.en.jsp"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "Promotion ที่ Fachbereich Informatik (ผ่าน IAS ฯลฯ) — ภาษาทำงานในแล็บ IAS ไม่ระบุในหน้า (ประกาศตัวอย่างเป็นอังกฤษ)",
+      "language": [
+        "หน้ารับเข้าเอกของ TU Darmstadt ที่อ่านไม่กำหนดคะแนนภาษา; ประกาศ IAS ไม่ระบุภาษา"
+      ],
+      "academic": [
+        "ต้องมีปริญญาโทหรือเทียบเท่าจากต่างประเทศตามระเบียบ Promotionsordnung §7 และข้อกำหนดของแต่ละภาควิชา — หน้าไม่ระบุเกรดขั้นต่ำ",
+        "ประกาศ PhD ของ IAS: โท CS/Robotics/EE/AI, พื้นฐาน ML/RL/deep learning, ประสบการณ์หุ่นยนต์ (Python, ROS, C++)"
+      ],
+      "special": [
+        "ผลค้นหาจากหน้า TU Darmstadt: ต้องมีหนังสือยืนยันการเป็น supervisor เป็นลายลักษณ์อักษรก่อน แล้วสมัครกับภาควิชาเพื่อรับเข้าเป็น doctoral candidate (ระเบียบ §7(1)) และลงทะเบียนผ่าน TUCaN; ผู้สมัครต่างชาติส่งเอกสารถึง International Admission ซึ่งออก 'letter of conditional admission' (ยังไม่ใช่การรับเข้าจริง) — ยังไม่ได้เปิดหน้าเหล่านี้เอง",
+        "ประกาศ IAS ตัวอย่าง: ต้องสมัครผ่านพอร์ทัล ไม่รับอีเมล; ขอ 'early publications or MSc thesis if possible' (ไม่บังคับผลงานตีพิมพ์)"
+      ],
+      "docs": [
+        "CV + transcripts",
+        "research statement",
+        "ผลงานตีพิมพ์/วิทยานิพนธ์โท (ถ้ามี)",
+        "ผู้รับรอง 3 คน (ตามประกาศ IAS)"
+      ],
+      "deadlines": [
+        {
+          "label": "ประกาศ PhD IAS ตัวอย่าง (MSCA) — รอบล่าสุดที่อ่านได้",
+          "date": "2025-10-01",
+          "note": "ปิดแล้ว; ใช้เป็นตัวอย่างรูปแบบเท่านั้น"
+        }
+      ],
+      "fees": "ตำแหน่ง PhD แบบจ้างงาน: ตัวอย่างระบุ 'German E13 salary' สัญญา 36 เดือน (ไม่ระบุเปอร์เซ็นต์/จำนวนเงิน); ไม่พบค่าเล่าเรียนเอกบนหน้าที่อ่าน; ค่าธรรมเนียมภาคเรียน ~EUR 402.68 หากลงทะเบียนเป็นนักศึกษา",
+      "how": "ติดตามประกาศของ IAS/แล็บ (ตามตัวอย่าง: สมัครผ่านพอร์ทัล ไม่ใช่อีเมล) หรือแนะนำตัวหาอาจารย์ → ได้ supervisor confirmation → สมัครรับเข้าผ่าน TUCaN + International Admission.",
+      "src": [
+        {
+          "title": "Qualifications for admission to a doctorate",
+          "url": "https://www.tu-darmstadt.de/forschen/wissenschaftlicher_nachwuchs_tu/promotionsinteressierte_tu/artikel_details_de_en_169856.en.jsp"
+        },
+        {
+          "title": "PhD posting example — IAS",
+          "url": "https://www.ias.informatik.tu-darmstadt.de/Jobs/ExploraProject"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "DAAD Research Grants in Germany (ทุนวิจัยระยะสั้นสำหรับนักศึกษาเอก/postdoc ที่ลงทะเบียนนอกเยอรมนี)",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "amount": "EUR 1,400 ต่อเดือน + เบี้ยประกันสุขภาพ/อุบัติเหตุ/ความรับผิดส่วนบุคคล; ถ้าทุนเกิน 6 เดือนมี research allowance EUR 460 และขอ travel allowance ได้",
+      "covers": "นักศึกษาเอก 2–12 เดือน, postdoc 2–6 เดือน; การรับทุนต้องเริ่มในปี 2027 และต่ออายุไม่ได้",
+      "eligibility": "ต้องทำปริญญาเอกอยู่ที่มหาวิทยาลัย/สถาบันนอกเยอรมนี (ทำเอกทั้งหมดในเยอรมนีไม่ได้) และเริ่มเอกมาไม่เกิน 3 ปี ณ วันปิดรับ; ต้องมีหลักฐานการรับเข้า/ลงทะเบียนเอก; ต้องอยู่ในเยอรมนีไม่เกิน 15 เดือน ณ วันปิดรับ; หน้าทางการไม่ระบุสัญชาติที่ถูกจำกัด; ภาษาเป็นเกณฑ์คัดเลือกไม่มีคะแนนขั้นต่ำ",
+      "special": "ใช้ได้เมื่อ Beam เป็นนักศึกษาเอกที่อื่น (เช่น เอกที่เกาหลีหลังปี 2029) แล้วมาวิจัยระยะสั้นที่เยอรมนี — ไม่ใช่ทุนเอกเต็มหลักสูตร และใช้ไม่ได้ระหว่างโท",
+      "deadline": "",
+      "deadline_note": "หน้าทางการไม่ระบุวันที่ — ประกาศอัปเดตทุกปีช่วงไตรมาส 2 และมักตรงช่วงเดียวกับปีก่อน; พอร์ทัลเปิดอย่างน้อย 6 สัปดาห์ก่อนปิดรับ",
+      "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=57742121"
+    },
+    {
+      "name": "DAAD Development-Related Postgraduate Courses (EPOS)",
+      "levels": [
+        "ms"
+      ],
+      "amount": "ไม่ระบุในหน้าที่อ่าน",
+      "covers": "ทุนรายบุคคลสำหรับหลักสูตรโทที่เกี่ยวกับการพัฒนาในมหาวิทยาลัยเยอรมันที่คัดเลือก (งบจาก BMZ); รายละเอียดสิ่งที่ครอบคลุมไม่ระบุในหน้าที่อ่าน",
+      "eligibility": "ผู้เชี่ยวชาญ/ผู้บริหารจากประเทศกำลังพัฒนาหรือเศรษฐกิจเกิดใหม่ตามรายชื่อประเทศ (PDF) — ยังไม่ได้เปิดอ่านรายชื่อว่ามีไทยหรือไม่; แต่ละหลักสูตรมีเงื่อนไขเพิ่ม",
+      "special": "หน้าทางการไม่ได้ระบุหลักสูตรหุ่นยนต์ — ต้องเช็ก PDF รายชื่อหลักสูตร 2027/28; Beam จะเรียนโทที่เกาหลีอยู่แล้ว จึงไม่น่าเกี่ยวข้อง",
+      "deadline": "",
+      "deadline_note": "ประกาศรอบปัจจุบันอยู่ในฐานข้อมูลทุน DAAD ไม่ระบุวันที่ในหน้านี้",
+      "url": "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/"
+    },
+    {
+      "name": "Deutschlandstipendium",
+      "levels": [
+        "ug",
+        "ms"
+      ],
+      "amount": "ไม่ระบุในหน้าที่อ่าน",
+      "covers": "ทุนสำหรับนักศึกษาที่มีผลการเรียนดีในมหาวิทยาลัยรัฐ/ที่รัฐรับรองในเยอรมนี",
+      "eligibility": "นักศึกษาปีแรกขึ้นไปทุกสัญชาติสมัครผ่านมหาวิทยาลัยของตนได้ตามหน้าทางการ — ต้องเป็นนักศึกษาที่นั่นอยู่แล้ว (ไม่ใช่ทุนที่ใช้สมัครเข้าเรียน)",
+      "special": "สมัครโดยตรงกับมหาวิทยาลัยหลังลงทะเบียนเรียน; ไม่ใช่ทุนสำหรับเข้ามาจากต่างประเทศ",
+      "deadline": "",
+      "deadline_note": "แต่ละมหาวิทยาลัยกำหนดเอง",
+      "url": "https://www.deutschlandstipendium.de/deutschlandstipendium/en/"
+    },
+    {
+      "name": "DAAD RISE Worldwide / RISE Germany",
+      "levels": [
+        "intern"
+      ],
+      "amount": "ไม่ระบุในหน้าที่อ่าน",
+      "covers": "ฝึกวิจัยฤดูร้อนไม่เกิน 3 เดือน",
+      "eligibility": "RISE Worldwide = นักศึกษาปริญญาตรีสัญชาติเยอรมันที่ไปฝึกต่างประเทศ; RISE Germany (ตามข่าว KIT) = นักศึกษาปริญญาตรีจากอเมริกาเหนือ ไอร์แลนด์ สหราชอาณาจักร — นักศึกษาไทยไม่เข้าเกณฑ์",
+      "special": "ไม่ใช่ทางเลือกของ Beam; ไม่พบหน้า DAAD WISE ที่ยืนยันได้",
+      "deadline": "",
+      "deadline_note": "ไม่เกี่ยวข้อง",
+      "url": "https://www.daad.de/rise/?p=1112"
+    }
+  ],
+  "unverified": [
+    "ทุน DAAD Research Grants สำหรับปริญญาเอกเต็มหลักสูตรในเยอรมนี (ไม่ใช่แบบระยะสั้น) — ไม่ได้เปิดหน้าทางการ มีแต่ผลค้นหา (รายงาน EUR 1,300–1,400/เดือน) จึงไม่ใส่เป็นข้อมูลยืนยัน",
+    "DAAD WISE (Working Internships in Science and Engineering) — ค้นแล้วไม่พบหน้าที่ยืนยันได้",
+    "รายชื่อประเทศ EPOS (PDF) — ไม่ได้อ่านว่าไทยอยู่ในรายชื่อหรือไม่",
+    "จำนวนเงินของ Deutschlandstipendium — หน้าที่อ่านไม่ระบุ",
+    "กำหนดรับสมัครโท ASR (เว็บรองให้วันที่ขัดกัน; หน้าทางการลิงก์ไปหน้ากำหนดการ)",
+    "ค่าเล่าเรียนผู้เรียนนอก EU (หน้าทางการที่อ่านไม่กล่าวถึง)",
+    "โปรแกรมฝึกวิจัย/visiting student ของ TU Darmstadt — ไม่ได้เปิดหน้าที่ยืนยัน",
+    "ข้อมูล hessian.AI (เว็บเปิดไม่ได้)",
+    "เกณฑ์เกรดขั้นต่ำสำหรับเอก และขั้นตอน anabin สำหรับเอก",
+    "ภาษาที่ใช้และเปอร์เซ็นต์ TV-L ของตำแหน่งเอกใน IAS"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "inst": "stanford",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "PhD ที่เกี่ยวกับหุ่นยนต์: Mechanical Engineering, Computer Science, Electrical Engineering, Aeronautics and Astronautics (กลุ่ม Dynamics, Guidance, Control, and Autonomy) — สอนเป็นภาษาอังกฤษ; สมัครได้ 1 โปรแกรมต่อปี รับเฉพาะภาค Autumn (CS) ",
+      "language": [
+        "ขั้นต่ำเพื่อพิจารณารับ (Graduate Admissions): TOEFL iBT 90 (สอบก่อน 21 ม.ค. 2026) หรือ 4.5 (สอบตั้งแต่ 21 ม.ค. 2026 ตามสเกลใหม่) หรือ IELTS Academic 7; แต่ละโปรแกรมอาจตั้งสูงกว่า",
+        "ต่ำกว่า TOEFL 109 (เก่า) / 5.5 (ใหม่) / IELTS 8 ต้องสอบ English Placement Test หลังเข้าเรียน ไม่มีข้อยกเว้น",
+        "คะแนนอายุ 2 ปี; ETS institution code 4704; IELTS ส่งผ่าน e-delivery ไปที่ 'Stanford University Graduate'",
+        "ยกเว้นการส่งคะแนนถ้า: ภาษาแรกเป็นอังกฤษ / จบปริญญาจากมหาวิทยาลัยสอนอังกฤษทั้งหมด / มีประสบการณ์ทำงานหรือเรียนเป็นภาษาอังกฤษเต็มเวลาต่อเนื่อง 2 ปีขึ้นไปในช่วง 10 ปีล่าสุด"
+      ],
+      "academic": [
+        "ME: ต้องมี BS ด้านวิศวกรรม ฟิสิกส์ หรือวิทยาศาสตร์เทียบเท่า (หรือกำลังจะจบ); ผู้ถือหรือกำลังเรียน MS ให้สมัคร PhD ตรง",
+        "AA: ต้องมีปริญญาตรีเทียบเท่า U.S. bachelor's; ไม่ต้องมี MS",
+        "CS: ไม่ต้องจบ CS แต่ต้องมีพื้นฐานเชิงปริมาณ; MS กับ PhD เป็นคนละโปรแกรม MS ไม่ได้นำไป PhD อัตโนมัติ ให้สมัคร PhD ตรง",
+        "GRE: ME ไม่รับและไม่พิจารณา (ถึงรอบ ม.ค. 2027); CS 'ไม่ต้องและไม่พิจารณา'; EE 'ไม่ต้อง'; หน้า AA ไม่กล่าวถึง GRE",
+        "EE: ไม่กำหนด GPA ขั้นต่ำ"
+      ],
+      "special": [
+        "ไม่ต้องติดต่อ advisor ก่อนสมัคร: ภาค ME ไม่ให้คำปรึกษาผู้สมัครรายบุคคล ให้ถามที่ Mechanical@stanford.edu และในแบบฟอร์มเสริมเลือกอาจารย์ ME ได้ถึง 3 คนที่งานตรงกับความสนใจ; CS ระบุว่านักศึกษาใช้ 'ไม่กี่เดือนแรก' ทำความรู้จักอาจารย์ก่อนเลือก advisor",
+        "AA: คณะกรรมการอาจสัมภาษณ์ผู้สมัครบางคน; Statement of Purpose ไม่เกิน 2 หน้า ระบุงานวิจัยที่เสนอและอาจารย์ที่เหมาะ",
+        "ผลงานตีพิมพ์: CS ให้ใส่รายการ publications และเว็บไซต์ในแบบฟอร์ม; หน้า ME/AA ไม่ได้กำหนดผลงานตีพิมพ์",
+        "หน้า ME ไม่ได้อธิบายเรื่องพันธะหลังจบ"
+      ],
+      "docs": [
+        "Statement of Purpose (ไม่เกิน 2 หน้า single-spaced), CV/resume, PhD Supplementary Information form (ME: 5 prompts)",
+        "Letter of recommendation 3 ฉบับ (อย่างน้อย 1 ฉบับ academic, ที่ ME/AA/CS แนะนำ academic อย่างน้อย 2) ส่งออนไลน์ ไม่รับ Interfolio",
+        "Transcript (unofficial) จากทุกสถาบันที่เรียนเกิน 1 ปี",
+        "คะแนน TOEFL/IELTS ถ้าไม่ได้รับยกเว้น"
+      ],
+      "deadlines": [
+        {"label": "Autumn 2027 — ME", "date": "2026-12-01", "note": "ผ่านแล้ว; ME ประกาศผลกลางถึงปลายเดือน มี.ค."},
+        {"label": "Autumn 2027 — AA", "date": "2026-12-01", "note": "ประกาศผลเริ่ม ก.พ."},
+        {"label": "Autumn 2027 — CS", "date": "2026-12-08", "note": "เปิดรับ 15 ก.ย. 2026; หน้าไม่ระบุปีชัดเจน คาดว่าเป็น Autumn 2027; ผลคาดว่า ก.พ. 2027"}
+      ],
+      "fees": "ค่าสมัคร USD 125 (CS และ AA); AA มีโปรแกรมยกเว้นค่าสมัคร. ME ระบุว่ามีค่าสมัครแต่หน้าไม่แจ้งจำนวน. ค่าเล่าเรียนไม่ระบุในหน้าที่อ่าน เพราะ PhD ได้รับเงินสนับสนุน: ภาค ME ระบุ 'All PhD students are fully funded'; ใน School of Engineering อย่างน้อยเท่า RA 20 ชม./สัปดาห์ + ค่าเล่าเรียนที่ต้องลงทะเบียน (ไม่ระบุจำนวนเงิน)",
+      "how": "ผู้สมัครในปี 2029 ควรเลือกภาคที่ตรงกับแล็บเป้าหมาย (ME/CS/EE/AA) → ยื่นใบสมัครออนไลน์ของ Stanford Graduate Admissions ก่อนเส้นตาย ธ.ค. → ส่ง LOR 3 ฉบับ → ภาคตรวจและแจ้งผลช่วง ก.พ.–มี.ค. กำหนดการปี 2029 ยังไม่ประกาศ ใช้รอบ Autumn 2027 เป็นตัวอย่าง",
+      "src": [
+        {"title": "ME — PhD Admissions", "url": "https://me.stanford.edu/academics-admissions/graduate-programs/doctoral-program/phd-admissions"},
+        {"title": "ME — Admissions FAQ", "url": "https://me.stanford.edu/admissions/admissions-frequently-asked-questions"},
+        {"title": "AA — PhD Admissions", "url": "https://aa.stanford.edu/academics-admissions/graduate-admissions/phd-admissions"},
+        {"title": "CS — PhD FAQ", "url": "https://www.cs.stanford.edu/admissions/phd-admissions-frequently-asked-questions"},
+        {"title": "CS — Application checklists", "url": "https://www.cs.stanford.edu/admissions/graduate-application-checklists"},
+        {"title": "CS — Application deadlines", "url": "https://www.cs.stanford.edu/admissions-graduate-application-deadlines"},
+        {"title": "EE — Application instructions", "url": "https://ee.stanford.edu/admissions/eligibility"},
+        {"title": "Graduate Admissions — Test scores", "url": "https://gradadmissions.stanford.edu/apply/test-scores"}
+      ]
+    },
+    "ms": {
+      "programmes": "MS in Mechanical Engineering (และ MS ภาคอื่น) — ภาษาอังกฤษ; ผู้ที่มี MS ด้าน ME หรือสาขาใกล้เคียงอยู่แล้วไม่มีสิทธิ์สมัคร MS ME",
+      "language": ["ใช้เกณฑ์ภาษาอังกฤษของ Graduate Admissions เหมือนกัน: TOEFL iBT 90/4.5 หรือ IELTS 7 ขั้นต่ำ"],
+      "academic": ["สมัครได้เพียง 1 โปรแกรมต่อปี; GRE ไม่รับ (ME ถึง ม.ค. 2027)", "ผู้ไม่ได้รับเข้า PhD จะถูกพิจารณา MS อัตโนมัติ แต่ ME ระบุว่าเกิดขึ้น 'very rare'"],
+      "special": ["MS ส่วนใหญ่ self-funded; assistantship สำหรับ MS ปีแรกหายากและไม่มีฐานข้อมูลกลาง ต้องติดต่ออาจารย์เอง", "MS ทำออนไลน์ทั้งหมดไม่ได้"],
+      "docs": ["ใบสมัครออนไลน์ + ค่าสมัคร, LOR 3 ฉบับ, transcript (unofficial), คะแนนภาษา"],
+      "deadlines": [{"label": "Autumn 2027 — ME MS", "date": "2026-12-01", "note": "ผ่านแล้ว"}],
+      "fees": "ค่าเล่าเรียน MS ไม่พบในหน้าที่อ่าน (ไม่พบข้อมูลบนเว็บ); ค่าสมัคร USD 125 ยืนยันจากหน้า CS/AA เท่านั้น",
+      "how": "สมัครออนไลน์ผ่าน Stanford Graduate Admissions ภายใต้ภาค ME; นักศึกษา GKS ที่จะจบ MS ปี 2029 ไม่จำเป็นต้องใช้ระดับนี้",
+      "src": [{"title": "ME — Admissions FAQ", "url": "https://me.stanford.edu/admissions/admissions-frequently-asked-questions"}]
+    },
+    "intern": {
+      "programmes": "Visiting Student Researcher (VSR): นักศึกษาปริญญาบัณฑิตศึกษาที่ลงทะเบียนอยู่มหาวิทยาลัยอื่น มาวิจัยกับอาจารย์ Stanford โดยไม่ลงทะเบียนเรียน",
+      "language": ["VSR ต่างชาติต้องแสดงคะแนนภาษาอังกฤษให้พอสำหรับวีซ่า (จากผลค้นหาของภาควิชาหนึ่ง; หน้า CEAS ที่อ่านไม่ได้กำหนด)"],
+      "academic": ["ต้องกำลังเรียนปริญญาบัณฑิตศึกษาอยู่มหาวิทยาลัยอื่น (policy กลาง)", "อาจารย์ Stanford คนใดก็ได้เป็นผู้รับรอง พร้อมลายเซ็น department chair"],
+      "special": ["ต้องมีอาจารย์ Stanford เป็น sponsor ก่อน: หน้า CEAS ระบุต้องมีความสัมพันธ์ที่ชัดเจนกับอาจารย์ และต้องทำงานอิสระมาก (นี่คือกฎของ CEAS ไม่ใช่ของ School of Engineering)", "VSR รับ RA/TA หรือทุน/stipend ของมหาวิทยาลัยไม่ได้; ภาคอาจจ่ายเงินจาก unrestricted funds หรือจ้างรายชั่วโมงได้", "ระยะเวลา 1–12 เดือน ต่อได้ 1–3 เดือนด้วยอนุมัติ; ต่ำกว่า 31 วันไม่ต้องเป็น VSR"],
+      "docs": ["DS-2019 จาก Bechtel International Center เพื่อวีซ่า J-1", "หลักฐานเงินทุนที่ภาคเก็บไว้"],
+      "deadlines": [],
+      "fees": "VSR จ่ายค่าธรรมเนียมรายเดือน (ตั้งปีต่อปี ไม่พบตัวเลขในหน้าที่อ่าน) + ค่า Campus Health Service + ประกัน Cardinal Care (หรือเทียบเท่า); หลักฐานการเงินขั้นต่ำ USD 2,500/เดือน (CEAS แนะนำ USD 4,000); Stanford ไม่จ่ายเงินให้ VSR",
+      "how": "ติดต่ออาจารย์ที่จะเป็น sponsor → ภาคและ chair อนุมัติ → ขอ DS-2019 → จ่ายค่าธรรมเนียมเมื่อมาถึง; เริ่มล่วงหน้าอย่างน้อยหลายเดือน (CEAS บอกว่าวีซ่าอาจใช้นานถึง 6 เดือน)",
+      "src": [
+        {"title": "DoResearch — Visiting Student Researchers", "url": "https://doresearch.stanford.edu/policies/research-policy-handbook/non-faculty-research-appointments/visiting-student-researchers"},
+        {"title": "CEAS — Becoming a Visiting Student Researcher", "url": "https://ceas.stanford.edu/opportunities/becoming-visiting-student-researcher"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "ตำแหน่ง postdoc ที่ Stanford",
+      "language": [],
+      "academic": ["ต้องมี PhD (ไม่พบข้อกำหนดละเอียดในหน้าที่อ่าน)"],
+      "special": ["'Appointments are initiated by faculty sponsors via departmental administrators' — ต้องมีอาจารย์เป็นผู้ริเริ่มการจ้าง ไม่มีรอบสมัครกลาง", "postdoc ขอทุนจากหน่วยงานรัฐบาล/มูลนิธิ/สถาบัน/Stanford เองได้"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "ไม่พบ stipend ขั้นต่ำในหน้าที่อ่าน",
+      "how": "ติดต่ออาจารย์โดยตรงหรือดูรายการตำแหน่งว่างที่ Office of Postdoctoral Affairs",
+      "src": [{"title": "Stanford Postdoctoral Affairs", "url": "https://postdocs.stanford.edu/"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Knight-Hennessy Scholars (KHS)",
+      "levels": ["phd", "ms"],
+      "amount": "stipend ค่าครองชีพและค่าเรียน (จำนวนเงินไม่ระบุในหน้า FAQ)",
+      "covers": "ค่าเล่าเรียนสูงสุด 3 ปี ตามความยาวหลักสูตร + stipend ค่าครองชีพและการศึกษา + ค่าเดินทางไป-กลับ Stanford ปีละ 1 ครั้ง + โปรแกรม King Global Leadership",
+      "eligibility": "พลเมืองประเทศใดก็ได้; ต้องจบปริญญาตรีใบแรกภายใน 7 ปี (Autumn 2027 = ปี 2020 ขึ้นไป; ผู้ถือปริญญาโทแล้วยังสมัครได้ถ้าตรงเงื่อนไขนี้); ต้องได้รับเข้าทั้งโปรแกรม Stanford และ KHS; ต้องสมัครแยกจากภาควิชา; Stanford ยังไม่รับใบสมัครจากผู้อยู่ในอิหร่าน",
+      "special": "ไม่ระบุพันธะ; รับสูงสุด ~100 คนต่อปีจาก 7 school (ปี 2025 รับ 82 คน 46% ถือพาสปอร์ตนอกสหรัฐ)",
+      "deadline": "2026-10-06",
+      "deadline_note": "รอบ Autumn 2027 ปิด 6 ต.ค. 2026 13:00 PT (ตามหน้า AA); เปิด 1 มิ.ย. 2026. สำหรับ PhD ปี 2029 ต้องสมัครรอบ ต.ค. 2028; ข้อควรระวัง: นับ 7 ปีจากปริญญาตรีใบแรก (2026) จึงยังเข้าเกณฑ์",
+      "url": "https://knight-hennessy.stanford.edu/admission/faqs-frequently-asked-questions"
+    },
+    {
+      "name": "School of Engineering PhD funding (RA/TA/fellowship)",
+      "levels": ["phd"],
+      "amount": "ไม่ระบุจำนวนเงิน; อย่างน้อยเทียบเท่า RA 20 ชม./สัปดาห์ + ค่าเล่าเรียนที่ต้องลงทะเบียน",
+      "covers": "ค่าเล่าเรียน + เงินเดือนตามมาตรฐานภาควิชา ผ่าน fellowship, research/teaching assistantship หรือ training grant ตราบที่อยู่ในสถานะดี",
+      "eligibility": "นักศึกษา PhD ใน School of Engineering ทุกคน (หน้า AA); ME ระบุ 'All PhD students are fully funded'",
+      "special": "ภาค ME ระบุให้หาทุนภายนอก เช่น NSF Graduate Fellowship Program (ซึ่งตามความรู้ทั่วไปจำกัดผู้ถือสัญชาติ/ถิ่นที่อยู่สหรัฐ — หน้า ME ไม่ได้ระบุ ควรตรวจซ้ำ)",
+      "deadline": "",
+      "deadline_note": "ไม่ต้องสมัครแยก: พิจารณาพร้อมใบสมัครภาค",
+      "url": "https://aa.stanford.edu/academics-admissions/graduate-admissions/phd-admissions"
+    }
+  ],
+  "unverified": [
+    "ค่าเล่าเรียน MS ปีละเท่าใด และ stipend PhD เป็นตัวเลข (หน้าที่อ่านไม่ระบุจำนวน)",
+    "ค่าสมัครของ ME/EE (หน้าไม่แจ้งจำนวน — USD 125 ยืนยันเฉพาะ CS และ AA)",
+    "โปรแกรมวิจัยช่วงฤดูร้อน (summer research) สำหรับนักศึกษาที่เรียนอยู่ต่างประเทศ — ไม่พบหน้าทางการที่เปิดให้",
+    "เงื่อนไข/เงินเดือน postdoc และ undergraduate admission — ไม่ได้ตรวจ",
+    "ข้อมูลการสมัครปี 2029 (ใช้รอบ Autumn 2027 แทน)",
+    "TOEFL ขั้นต่ำ 90 vs 4.5 มาจากสเกลใหม่หลัง 21 ม.ค. 2026 (หน้าภาค ME เตือนให้ตรวจ); หน้า GSB ระบุตัวเลขต่างจากหน้ากลาง (ไม่ใช่ของวิศวะ)",
+    "ทุนสำหรับผู้ถือสัญชาติไทยโดยเฉพาะ (เช่น ทุนรัฐบาลไทย) — ไม่ได้ค้นในรอบนี้",
+    "ยังไม่ได้เปิดดูหน้า PhD Financial Assistance และ Funding ของภาค EE/CS"
+  ]
+}

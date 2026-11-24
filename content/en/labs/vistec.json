@@ -1,0 +1,52 @@
+{
+  "inst": "vistec",
+  "directory": {"title": "VISTEC School of IST (main page + 5 research groups including Robotics)", "url": "https://vistec.ac.th/information-science-and-technology"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "brain",
+      "name": "Bio-inspired Robotics & Neural Engineering (BRAIN) Lab",
+      "pi": "Poramate Manoonpong (head of the bio-inspired robotics group); Theerawit Wilaiprasitporn (neural engineering)",
+      "dept": "School of Information Science and Technology (IST), VISTEC",
+      "url": "https://brain.vistec.ac.th",
+      "fields": ["legged", "control", "soft", "field", "other"],
+      "fit": "high",
+      "focus": "Builds legged robots inspired by animals (stick insect, dung beetle, gecko, millipede, hexapod MORF), with a focus on adaptive neural motor control, decentralized control and real-world learning for legged robots (e.g. Hebbian plastic neural network with zero-shot sim-to-real on 18-DOF and 16-DOF robots). The site also mentions a pipe-crawling inchworm robot and quadruped work. The second strand is neural engineering / BCI",
+      "members": "PI 2 · postdoc 3 · research engineer 4 · PhD 6 · MS 8 · admin/project staff 2 · 25 people in total (counted from the People page)",
+      "members_n": 25,
+      "intl": "The website is in English; no page states the share of international students or the working language directly.",
+      "alumni": "The People page lists 27 alumni (mostly research engineers about 16 · postdoc about 5 · PhD 2 · MS 1 · internship 2) but does not say where they work or study now",
+      "join": "The lab website has no direct application page; contact via the ARIA/Bio-inspired Robotics coordinator (Ms. Chanadda Pornpattananikom) or email Prof. Manoonpong; apply for study through VISTEC's central admission system (admission.vistec.ac.th, 2027 round open 1 Oct 2026 to 15 Feb 2027 per the IST page). There is an Education page describing VISTEC's internship/Co-op programme, but no details on the lab taking interns",
+      "levels": ["intern", "ms", "phd", "postdoc"],
+      "recent": [
+        "Chuthong, Büscher, Gorb, Manoonpong: decentralized neural control that lets a legged robot keep walking after losing a leg (Advanced Intelligent Systems 2025)",
+        "Leung et al.: Hebbian plastic neural networks, zero-shot sim-to-real locomotion on an 18-DOF dung beetle robot and a 16-DOF gecko robot (arXiv:2503.12406, 2025)",
+        "Homchanthanakul & Manoonpong: proactive body joint adaptation for multi-segment robots on uneven terrain (IEEE RA-L 2023)"
+      ],
+      "src": [
+        {"title": "BRAIN VISTEC home", "url": "https://brain.vistec.ac.th"},
+        {"title": "Lab members", "url": "https://brain.vistec.ac.th/people/"},
+        {"title": "Bio-inspired robotics research", "url": "https://brain.vistec.ac.th/research/bio-inspired-robotics/"},
+        {"title": "Education", "url": "https://brain.vistec.ac.th/education/"},
+        {"title": "Contact", "url": "https://brain.vistec.ac.th/contact/"},
+        {"title": "VISTEC IST school page", "url": "https://vistec.ac.th/information-science-and-technology"}
+      ],
+      "unverified": [
+        "Where alumni go next (the People page does not say)",
+        "The lab's own channel and conditions for taking international students/interns directly (no Join page found)",
+        "Latest publications list from the Publications page (the page does not show a list; the Research page was used instead)",
+        "Use of RL/MPC on real quadrupeds: the website mentions quadruped robots but gives no method details"
+      ]
+    }
+  ],
+  "funding": [
+    "VISTEC Scholarship (PTT and Sponsors) is the default scholarship for MS students: covers tuition and research costs, plus a stipend of 15,000-20,000 baht/month (the page does not separate the MS rate), funding for international conferences, and no bond after graduation",
+    "PhD: the VISTEC (PTT and Sponsors) scholarship as the default + the Srimedhi scholarship (outstanding grades/English with a clear plan for overseas research) + the VISTEC-RGJ PhD scholarship (must pass both the VISTEC and RGJ committees); stipend 15,000-20,000 baht/month; every PhD student may do research training at a leading overseas lab for up to 1 year; no bond",
+    "The scholarship page does not state eligibility for international applicants or the exact tuition coverage (phone +66 33-014-444 per the page)"
+  ],
+  "funding_src": [
+    {"title": "VISTEC Scholarship and Support", "url": "https://www.vistec.ac.th/education/scholarship-and-support"},
+    {"title": "VISTEC IST school page (admissions 2027 dates)", "url": "https://vistec.ac.th/information-science-and-technology"}
+  ],
+  "notes": "VISTEC is in Wangchan Valley, Rayong. The 2027 round is open from 1 Oct 2026 to 15 Feb 2027 (Open House 30 Jan 2027) per the IST page. IST has 5 research groups (Scalable Data Systems, Computer Vision, Networking, Robotics, Brain-Computer Interfaces). The only legged-robot lab found is the BRAIN Lab (there is also an ARIA centre, per the search results); its work is bio-inspired neural control rather than industrial-style RL/MPC for legged robots. Scholarship figures come from the official page; other sites claiming totals of several million baht should not be trusted"
+}

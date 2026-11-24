@@ -1,0 +1,26 @@
+{
+  "inst": "csiro",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "intern",
+      "what": "CSIRO Undergraduate Vacation Studentships 2024/25 round: number of positions offered",
+      "value": "More than 100 positions (CSIRO calls it highly sought after)",
+      "year": "2024/25",
+      "official": true,
+      "note": "The CSIRO page itself could not be opened (503); the figure comes from the summary text in search results; number of applicants not found, and this programme is for bachelor's students",
+      "src": {
+        "title": "Undergraduate vacation studentships (CSIRO)",
+        "url": "https://www.csiro.au/en/careers/Scholarships-student-opportunities/Undergraduate-Studentships/Undergraduate-vacation-studentships"
+      }
+    }
+  ],
+  "signals": [
+    "CSIRO calls the vacation studentship programme highly sought after"
+  ],
+  "read": "The vacation programme is for undergraduates, so it does not match his status as a master's student; for postdoc/research positions you must look at each posting, and there are no competition figures.",
+  "unverified": [
+    "Number of applicants for the vacation studentship and the CERC postdoc",
+    "Eligibility of international students"
+  ]
+}

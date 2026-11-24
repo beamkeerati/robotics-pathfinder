@@ -1,0 +1,57 @@
+{
+ "inst": "tudelft",
+ "checked": "2026-11-24",
+ "city": "Delft",
+ "currency": "EUR",
+ "monthly": {
+  "rent": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "insurance": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  }
+ },
+ "official_total": "TU Delft (หน้าในผลค้นหา): 'โดยปกตินักศึกษาใช้ประมาณ 800–1,100 EUR ต่อเดือน รวมที่พักและประกัน' — อ่านจากผลค้นหา หน้าตรงเปิดไม่ได้ (404)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "ตัวอย่างทางการของ TU Delft สำหรับ postdoc (ไม่ใช่ PhD) scale 10.0, เดือน ก.ย. 2023: gross 3,226 EUR/เดือน (38,712/ปี); หักเงินสมทบบำนาญ 176.88 + ทุพพลภาพ 2.08 + ภาษีเงินได้ 521.58; net รวม 2,588.46 EUR/เดือน (หลังบวกเบี้ยเล็กน้อย) — ยังไม่มีเลขปริญญาเอก และหน้าแนะนำให้ถาม HR เพื่อคำนวณตัวจริง. ผลค้นหาแสดงประกาศ PhD ปี 2026 ของ TU Delft ที่ 3,059–3,881 EUR gross/เดือน (ปี 1–4) พร้อมเบี้ยวันหยุด 8% แต่ไม่ได้เปิดอ่านประกาศ"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "TU Delft - Cost of living (international employees; postdoc example)",
+   "url": "https://tudelft.nl/over-tu-delft/werken-bij-tu-delft/nederland-tu-delft/support-for-international-employees/on-arrival/finances/cost-of-living"
+  }
+ ],
+ "unverified": [
+  "หน้า monthly-living-costs ของ TU Delft ตอบ 404 จึงไม่มีตัวเลขแยกหมวด (ยอด 800–1,100 มาจากข้อความในผลค้นหา)",
+  "เงินเดือน PhD net ของ TU Delft: ไม่มีตัวอย่างทางการ (ตัวอย่างเป็นของ postdoc ปี 2023 พร้อมครอบครัว)",
+  "การลดหย่อนภาษี 30% สำหรับผู้มีทักษะต่างชาติ: ไฟล์ PDF ของ TU Delft อ่านไม่ได้ ไม่ได้ยืนยัน"
+ ]
+}

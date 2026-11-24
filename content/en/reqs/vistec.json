@@ -1,0 +1,120 @@
+{
+  "inst": "vistec",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Master of Engineering Program in Information Science and Technology (International Program) at the School of Information Science and Technology (IST) — the official page does not name a robotics or AI track directly and does not state the language of instruction (the name says 'International Program'); elsewhere: School of Energy Science and Engineering, Molecular Science and Engineering, Biomolecular Science and Engineering",
+      "language": [
+        "An official English test result (TOEFL, IELTS or CU-TEP) is 'generally required for all applicants' per the Admission 2027 page",
+        "The official pages that could be read set no minimum score; if you do not have a result yet, contact admission@vistec.ac.th",
+        "The Admission page states no language exemption (a certificate of the language of instruction: search results say it is accepted, but the FAQ page was not opened)"
+      ],
+      "academic": [
+        "School of IST: bachelor's or master's (or in the final year) in Physics, Mathematics, Computer, B.Eng./M.Eng. Computer, Mechanical, Electrical or a related IT/ICT field",
+        "The official page does not state a minimum GPA or maximum age",
+        "Applicants not taught in English must submit a test result like every applicant (no separate rule for Thai/international)"
+      ],
+      "special": [
+        "The Admission page does not mention finding a supervisor before applying or supervisor matching (not stated as mandatory)",
+        "Publications/awards/portfolio are optional supporting documents",
+        "A written exam and interview are held on 27 Feb 2027 (list announced 22 Feb)",
+        "VISTEC scholarship holders have no obligation after graduating, per the Scholarship and Support page"
+      ],
+      "docs": [
+        "CV, transcript",
+        "Statement of purpose and recommendation letters (can be sent later, but no later than the interview date)",
+        "TOEFL/IELTS/CU-TEP result",
+        "Optional: publications, awards, portfolio",
+        "The number of recommendation letters is not stated on the pages read"
+      ],
+      "deadlines": [
+        { "label": "Admission 2027 (opens 1 Oct 2026)", "date": "2027-02-15", "note": "Interview notification 22 Feb 2027; exam + interview 27 Feb 2027; results announced 31 Mar 2027" }
+      ],
+      "fees": "VISTEC scholarship holders get a full scholarship (tuition, research costs, on-campus dormitory) with a salary of THB 15,000–20,000; tuition rates and the application fee were not found on the pages read",
+      "how": "Apply online at admission.vistec.ac.th between 1 Oct and 15 Feb, choosing a School → submit documents and language result → written exam/interview 27 Feb → results 31 Mar. Contact admission@vistec.ac.th",
+      "src": [
+        { "title": "VISTEC Admission 2027", "url": "https://www.vistec.ac.th/admission" },
+        { "title": "VISTEC Education — Admission", "url": "https://vistec.ac.th/education/admission" },
+        { "title": "VISTEC Academic Programs", "url": "https://vistec.ac.th/education/academic-programs" },
+        { "title": "VISTEC Scholarship and Support", "url": "https://www.vistec.ac.th/education/scholarship-and-support" }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctor of Philosophy Program in Information Science and Technology (International Program) at the School of IST; VISTEC's other schools have PhDs in energy, materials and molecular biology — the official pages list no named robotics programme",
+      "language": [
+        "A TOEFL, IELTS or CU-TEP result is 'generally required for all applicants'",
+        "No minimum score is stated on the official pages that could be read",
+        "If you do not have a result yet, contact admission@vistec.ac.th before the application closes"
+      ],
+      "academic": [
+        "Those who have completed or are about to complete a master's (or the final year of a bachelor's) in IST fields, as at the ms level",
+        "The Admission page does not separate PhD and master's conditions and does not state GPA / publications / age",
+        "The Srimedhi scholarship is selected on outstanding grades, English communication skills and research goals abroad"
+      ],
+      "special": [
+        "The Admission page does not state that you need a supervisor's agreement before applying",
+        "Publications are optional documents (stated as optional)",
+        "All applicants must take the written exam and interview on 27 Feb 2027",
+        "PhD students can do research training at an overseas laboratory for up to 1 year; the VISTEC-RGJ scholarship must pass selection by both VISTEC and RGJ"
+      ],
+      "docs": [
+        "CV, transcript, TOEFL/IELTS/CU-TEP result",
+        "Statement of purpose and recommendation letters (can be sent later but no later than the interview date)",
+        "Optional: publications, awards, portfolio"
+      ],
+      "deadlines": [
+        { "label": "Admission 2027", "date": "2027-02-15", "note": "Interview/exam 27 Feb 2027; results 31 Mar 2027" }
+      ],
+      "fees": "Full scholarship for PhD and Master students (salary THB 15,000–20,000, tuition, research costs, on-campus dormitory, weekly shuttle to Bangkok) per the Scholarship and Support page; this is not employment as staff",
+      "how": "Apply at admission.vistec.ac.th between 1 Oct and 15 Feb (round for the following year) → submit documents + language result → exam/interview → results; the 2029 intake has not been announced",
+      "src": [
+        { "title": "VISTEC Admission 2027", "url": "https://www.vistec.ac.th/admission" },
+        { "title": "VISTEC Scholarship and Support", "url": "https://www.vistec.ac.th/education/scholarship-and-support" },
+        { "title": "VISTEC Academic Programs", "url": "https://vistec.ac.th/education/academic-programs" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "VISTEC scholarship by PTT and Sponsors",
+      "levels": ["ms", "phd"],
+      "amount": "Salary THB 15,000–20,000 per month (the overall range for VISTEC scholarships per the Scholarship page; not broken down per scholarship)",
+      "covers": "Full scholarship: supports tuition and research costs, travel to international conferences, an on-campus dormitory throughout the studies, and a weekly shuttle to Bangkok",
+      "eligibility": "The standard scholarship for all VISTEC PhD and Master students; open to Thai and international students; other detailed criteria are not stated",
+      "special": "No obligation after graduating per the official page; publications are not mentioned",
+      "deadline": "2027-02-15",
+      "deadline_note": "Received together with admission under the Admission 2027 round; no separate application (the page states no separate procedure)",
+      "url": "https://www.vistec.ac.th/education/scholarship-and-support"
+    },
+    {
+      "name": "Srimedhi scholarship (VISTEC)",
+      "levels": ["phd"],
+      "amount": "Not stated separately on the page (overall range THB 15,000–20,000 per month)",
+      "covers": "Scholarship for PhD students only; duration not stated",
+      "eligibility": "Outstanding grades, English communication skills, and a clear objective for research abroad",
+      "special": "No obligation after graduating per the official page",
+      "deadline": "",
+      "deadline_note": "No separate deadline stated",
+      "url": "https://www.vistec.ac.th/education/scholarship-and-support"
+    },
+    {
+      "name": "VISTEC-RGJ PhD scholarship",
+      "levels": ["phd"],
+      "amount": "Not stated on the page",
+      "covers": "Not stated on the page",
+      "eligibility": "Must pass selection by both the VISTEC and RGJ committees",
+      "special": "For PhD applicants only; no obligation after graduating per the official page",
+      "deadline": "",
+      "deadline_note": "Not stated",
+      "url": "https://www.vistec.ac.th/education/scholarship-and-support"
+    }
+  ],
+  "unverified": [
+    "VISTEC's minimum English score: the Admission 2027 page does not state it; search results cite a 2023 PDF (TOEFL iBT 80 / ITP 550 / IELTS 6.0 / CU-TEP 80) but it could not be opened (admission.vistec.ac.th returned ECONNREFUSED), so it is not used as an official figure",
+    "VISTEC's FAQ (language-of-instruction certificate in place of a test result, evaluation criteria) could not be opened; known only from search results",
+    "Applicant age (a scholarship aggregator site claims 22–35 / 25–40) is not confirmed by an official page",
+    "Annual tuition, application fee, number of recommendation letters, language of instruction of the IST International Program, and salary by scholarship: not found",
+    "Contacting professors before applying: the Admission page does not mention it, so it is not stated whether it is required",
+    "VISTEC intern/postdoc/job levels: there is only a 2-month undergraduate internship for Thai bachelor's students, so no intern level is entered; the job/postdoc application pages were not opened"
+  ]
+}

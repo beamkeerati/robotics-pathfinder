@@ -1,0 +1,75 @@
+{
+ "inst": "epfl",
+ "checked": "2026-11-24",
+ "city": "Lausanne",
+ "currency": "CHF",
+ "monthly": {
+  "rent": {
+   "low": 900,
+   "high": 900,
+   "note": "Housing CHF 900/month (EPFL budget table for international students)"
+  },
+  "food": {
+   "low": 600,
+   "high": 600,
+   "note": ""
+  },
+  "transport": {
+   "low": 60,
+   "high": 60,
+   "note": ""
+  },
+  "insurance": {
+   "low": 113,
+   "high": 120,
+   "note": "Health insurance for non-EU students at least CHF 113–120/month (EPFL table); EPFL employees normally contribute through their salary"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "other": {
+   "low": 427,
+   "high": 427,
+   "note": "Summed by us: supplies 100 + residence tax 37 + personal liability insurance 10 + radio/TV fee 30 + other 250 per the EPFL table"
+  }
+ },
+ "official_total": "EPFL: you must budget about CHF 29,000 per year for living costs (excluding tuition); the table for 'Foreigners' totals CHF 2,107 per month (CHF 25,219 per year) excluding tuition; another EPFL page says about CHF 30,000 per year",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "EPFL doctoral assistants are employees: starting salary CHF 55,225 gross per year (including a 13th month, effective 2026-01-01), year 2 = 56,225, year 3 = 57,225, years 4–6 = 58,225 (EPFL's table). The official page states only gross, with no net figure, social-insurance/tax deduction rate or worked example, and says to ask the People Experience team"
+ },
+ "one_off": [
+  {
+   "label": "Application fee (foreign qualifications), one-off",
+   "amount": 150,
+   "currency": "CHF"
+  }
+ ],
+ "src": [
+  {
+   "title": "EPFL - Financing your studies (cost of living table)",
+   "url": "https://www.epfl.ch/education/studies/en/financing-study/cost-of-living/"
+  },
+  {
+   "title": "EPFL - Manage your budget",
+   "url": "https://www.epfl.ch/education/studies/en/preparation-epfl/manage-budget"
+  },
+  {
+   "title": "EPFL - Doctoral Students' salary",
+   "url": "https://epfl.ch/education/phd/doctoral-studies-structure/doctoral-students-salary"
+  },
+  {
+   "title": "EPFL - Salaries of Other Staff Categories (doctoral scale)",
+   "url": "https://www.epfl.ch/campus/services/people-experience/?p=1327"
+  }
+ ],
+ "unverified": [
+  "Net salary and Swiss withholding (source) tax rates not found on EPFL pages",
+  "The budget table does not separate the phone cost (included in other expenses)",
+  "The table does not state a year"
+ ]
+}

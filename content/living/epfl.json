@@ -1,0 +1,75 @@
+{
+ "inst": "epfl",
+ "checked": "2026-11-24",
+ "city": "Lausanne",
+ "currency": "CHF",
+ "monthly": {
+  "rent": {
+   "low": 900,
+   "high": 900,
+   "note": "Housing CHF 900/เดือน (ตารางงบ EPFL สำหรับนักศึกษาต่างชาติ)"
+  },
+  "food": {
+   "low": 600,
+   "high": 600,
+   "note": ""
+  },
+  "transport": {
+   "low": 60,
+   "high": 60,
+   "note": ""
+  },
+  "insurance": {
+   "low": 113,
+   "high": 120,
+   "note": "ประกันสุขภาพนักศึกษานอก EU อย่างน้อย CHF 113–120/เดือน (ตาราง EPFL); ถ้าเป็นลูกจ้าง EPFL ปกติสมทบผ่านเงินเดือน"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่พบตัวเลขในหน้าทางการที่เปิดอ่านได้"
+  },
+  "other": {
+   "low": 427,
+   "high": 427,
+   "note": "รวมเอง: supplies 100 + residence tax 37 + personal liability insurance 10 + radio/TV fee 30 + other 250 ตามตาราง EPFL"
+  }
+ },
+ "official_total": "EPFL: ต้องเตรียมประมาณ CHF 29,000 ต่อปีสำหรับค่าครองชีพ (ไม่รวมค่าเรียน); ตารางสำหรับ 'Foreigners' รวม CHF 2,107 ต่อเดือน (CHF 25,219 ต่อปี) ไม่รวมค่าเรียน; อีกหน้าของ EPFL บอกประมาณ CHF 30,000 ต่อปี",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "EPFL doctoral assistant เป็นลูกจ้าง: เงินเดือนเริ่มต้น CHF 55,225 gross ต่อปี (รวมเดือนที่ 13, มีผล 2026-01-01) ปีที่ 2 = 56,225, ปีที่ 3 = 57,225, ปีที่ 4–6 = 58,225 (ตารางของ EPFL). หน้าทางการระบุแค่ gross ไม่มีตัวเลข net, อัตราหักประกันสังคม/ภาษี หรือตัวอย่างคำนวณ และให้ถามทีม People Experience"
+ },
+ "one_off": [
+  {
+   "label": "ค่าสมัคร (ใบรับรองจากต่างประเทศ) ครั้งเดียว",
+   "amount": 150,
+   "currency": "CHF"
+  }
+ ],
+ "src": [
+  {
+   "title": "EPFL - Financing your studies (cost of living table)",
+   "url": "https://www.epfl.ch/education/studies/en/financing-study/cost-of-living/"
+  },
+  {
+   "title": "EPFL - Manage your budget",
+   "url": "https://www.epfl.ch/education/studies/en/preparation-epfl/manage-budget"
+  },
+  {
+   "title": "EPFL - Doctoral Students' salary",
+   "url": "https://epfl.ch/education/phd/doctoral-studies-structure/doctoral-students-salary"
+  },
+  {
+   "title": "EPFL - Salaries of Other Staff Categories (doctoral scale)",
+   "url": "https://www.epfl.ch/campus/services/people-experience/?p=1327"
+  }
+ ],
+ "unverified": [
+  "เงินเดือนสุทธิและอัตราหักภาษีที่แหล่ง (source tax) ของสวิส ไม่พบในหน้า EPFL",
+  "ตารางงบไม่แยกค่าโทรศัพท์ (รวมอยู่ใน other expenses)",
+  "ตารางนี้ไม่ระบุปี"
+ ]
+}

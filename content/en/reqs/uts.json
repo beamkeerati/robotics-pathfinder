@@ -1,0 +1,100 @@
+{
+  "inst": "uts",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "PhD and Master's by Research (MRes) at the Faculty of Engineering and IT (FEIT) — robotics is done at the UTS Robotics Institute; there are special routes: Industry PhD, Entrepreneurial PhD, Global PhD; taught in English",
+      "language": [
+        "Research in Engineering/IT/Science/Design: IELTS (academic/online/OSR) overall 6.5 and Writing 6.0 (the table on the English language requirements page shows only the Overall and Writing columns)",
+        "Equivalents: TOEFL iBT 79 (Writing 21), PTE Academic 58–64 (Writing 50), Cambridge C1A/C2P 176–184 (Writing 169)",
+        "Test results are valid for 2 years before applying; applications that do not meet the language requirement are closed without consideration (Medium of Instruction can be used, except for qualifications from India, Bangladesh, Nepal, Pakistan)"
+      ],
+      "academic": [
+        "PhD: a Master by Research degree, or a bachelor's with first-class honours or 2nd-class honours division 1, or an equivalent/higher qualification, or other experience/qualifications showing research potential",
+        "Master's by Research: a bachelor's degree or equivalent with evidence of research ability"
+      ],
+      "special": [
+        "You must have a research proposal and a supervision agreement (or faculty approval) before you can apply",
+        "FEIT: to apply for UTS competitive scholarships you must pass pre-approval first — email the supervisor with transcript, CV and a 500-word topic summary, then the supervisor submits an EOI to the School for faculty approval, after which you can submit the full application in the scholarship round",
+        "The official page does not set a minimum number of publications",
+        "Application results take ~12 weeks; international applicants must study the Australian student visa process that UTS links to (details not read)"
+      ],
+      "docs": ["Certified copies of transcripts and degrees (UTS will not chase missing or incorrectly certified documents)", "CV", "research proposal", "Proof of English", "Evidence of support from a supervisor and proof of finances/confirmed funding", "The number of referees is not stated on the pages read"],
+      "deadlines": [
+        {"label": "UTS competitive scholarship (International) — Research Session 2, 2027 (starts Jul–Nov 2027)", "date": "2026-10-07", "note": "FEIT EOI 3–21 Aug 2026; results from 2 Dec 2026"},
+        {"label": "UTS competitive scholarship (International) — Research Session 1, 2028 (starts Jan–May 2028)", "date": "2027-06-02", "note": "Results from 26 Jul 2027; opening date not yet announced"},
+        {"label": "UTS competitive scholarship (International) — Research Session 2, 2028", "date": "2027-10-06", "note": "Results from 6 Dec 2027"}
+      ],
+      "fees": "International students must pay tuition (charged by enrolment date per session at half the annual rate) unless they receive an IRTP or UTS International Research Scholarship (IRS) that pays it instead; the tuition figure was not found on the pages read. Living allowance for the base competitive scholarship AUD 40,500/year (from 1 Jan 2027). No application fee found",
+      "how": "Choose a supervisor at the UTS Robotics Institute → pass FEIT pre-approval (the supervisor submits an EOI) → prepare the research proposal → submit the application through the UTS portal (tick the request for a competitive scholarship) before the scholarship round closing date; the portal was temporarily closed on 2 Nov 2026 and will reopen with a new form in mid–late Jan 2027",
+      "src": [
+        {"title": "Apply for a Master's by Research or PhD (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/masters-by-research-phd"},
+        {"title": "Application closing dates (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/masters-by-research-phd/application-closing-dates"},
+        {"title": "Eligibility criteria for research degrees (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/masters-by-research-phd/eligibility-criteria"},
+        {"title": "English language requirements (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/eligibility/english-language-requirements"},
+        {"title": "Pre-application process (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/masters-by-research-phd/pre-application-process"},
+        {"title": "Research student fees (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/fees-costs/research-student-fees"}
+      ]
+    },
+    "ms": {
+      "programmes": "Master's by Research (MRes) at FEIT (the research track) above; UTS coursework master's in robotics/mechatronics — the programme pages were not read",
+      "language": ["MRes in engineering: IELTS overall 6.5 / Writing 6.0 (same table as the PhD)"],
+      "academic": ["A bachelor's degree or equivalent with evidence of research ability"],
+      "special": ["Same as the PhD: you must have a supervisor and a research proposal"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "Not found on the web",
+      "how": "Same steps as the PhD (pass FEIT pre-approval, then submit the application)",
+      "src": [
+        {"title": "Eligibility criteria for research degrees (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/masters-by-research-phd/eligibility-criteria"},
+        {"title": "English language requirements (UTS)", "url": "https://www.uts.edu.au/for-students/admissions-entry/eligibility/english-language-requirements"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Australian Government Research Training Program (RTP) Stipend — UTS",
+      "levels": ["phd", "ms"],
+      "amount": "UTS living-cost base AUD 40,500 per year from 1 Jan 2027",
+      "covers": "Living allowance; international students will have tuition covered when they receive an IRTP/IRS (the page does not detail this per scholarship)",
+      "eligibility": "PhD/MRes applicants who state in the application that they want to enter the competitive scholarship round; assessed on academic results, research output, fit with the faculty's priorities and proposal quality",
+      "special": "Pass FEIT pre-approval first; applications after the closing date are considered for admission only (not scholarships)",
+      "deadline": "2027-06-02",
+      "deadline_note": "Research Session 1, 2028 round (international); the RS2 2027 round closed 7 Oct 2026",
+      "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/how-to-fund-your-phd-or-masters-by-research"
+    },
+    {
+      "name": "UTS International Research Scholarships (IRS) / UTS President's Scholarship",
+      "levels": ["phd", "ms"],
+      "amount": "Not found on the web (UTS's base of AUD 40,500 per year from 2027 is used as the reference rate for competitive scholarships)",
+      "covers": "IRS covers tuition for international students according to the fees page; no other details found",
+      "eligibility": "Assessed competitively on the same criteria as other UTS competitive scholarships",
+      "special": "",
+      "deadline": "2027-06-02",
+      "deadline_note": "Follows the international competitive scholarship round RS1 2028",
+      "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/how-to-fund-your-phd-or-masters-by-research"
+    },
+    {
+      "name": "Data61 PhD Scholarships (listed as an external scholarship on the UTS scholarship page)",
+      "levels": ["phd"],
+      "amount": "Not found on the web",
+      "covers": "Not found on the web",
+      "eligibility": "Not found on the web — you must apply directly to the funding organisation (not through UTS)",
+      "special": "Check the nationality conditions the funder states (the CSIRO scholarships that could be read in the csiro file are limited to domestic students)",
+      "deadline": "",
+      "deadline_note": "Not found",
+      "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/how-to-fund-your-phd-or-masters-by-research"
+    }
+  ],
+  "unverified": [
+    "Annual international PhD/MRes tuition (the page gives a search tool, not figures)",
+    "The Listening/Reading/Speaking columns of the IELTS requirement for engineering (the table read shows only Overall and Writing)",
+    "UTS coursework master's in robotics/mechatronics and its tuition/entry criteria (programme pages not read; not the user's main route)",
+    "Summer/vacation research or internship programmes for international students at UTS RI: no official page found (the RI page does not state any, and the web-search budget ran out)",
+    "The number of referees and the full application documents (the Gathering forms and documentation link was not opened)",
+    "Student visa details (UTS page links to them, not read)",
+    "Scholarship rounds for entry in 2029 are not yet announced (the table covers up to 2028)",
+    "Data61 PhD, Korea Foundation and other external scholarships: only the names on the UTS page were read, details not opened",
+    "No postdoc/job official route could be read — this level is not included"
+  ]
+}

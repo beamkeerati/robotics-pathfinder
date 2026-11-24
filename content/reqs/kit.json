@@ -1,0 +1,206 @@
+{
+  "inst": "kit",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "M.Sc. Mechatronics and Information Technology (สอนอังกฤษ เปิดใหม่ฤดูร้อน 2025); M.Sc. Computer Science (มีสายสอนอังกฤษ — จากผลค้นหา ยังไม่ได้เปิดหน้าหลักสูตรเอง); หน้าคณะ Informatics แสดงว่ามีโปรไฟล์ Robotik ในปริญญาโท",
+      "language": [
+        "Mechatronics & IT: อังกฤษระดับ CEFR B2 สำหรับทุกสัญชาติ: TOEFL iBT 90 หรือ IELTS 6.5 (ไม่มี section ต่ำกว่า 5.5) หรือ Cambridge C1/C2/B2, UNIcert II, PTE Academic, TOEIC หรือปริญญาที่สอนเป็นอังกฤษทั้งหมด",
+        "ถ้ายังไม่มีใบรับรอง ณ วันปิดรับ รับเข้าแบบมีเงื่อนไขได้ ต้องส่งก่อนวันลงทะเบียน",
+        "หลักสูตรสอนเยอรมัน: German B1 ตอนสมัคร + DSH-2/TestDaF 4x4/Goethe C2/telc C1 Hochschule ตอนลงทะเบียน"
+      ],
+      "academic": [
+        "ปริญญาตรี Mechatronics/IT หรือสาขาใกล้เคียง ≥ 3 ปี และ ≥ 180 ECTS",
+        "วิชาขั้นต่ำ: 6 CP ไฟฟ้า/IT, 6 CP กลศาสตร์/เทอร์โม, 21 CP คณิตศาสตร์ขั้นสูง, 6 CP control (ยกเว้นได้ด้วย GATE)",
+        "จบนอกยุโรป/ภาคี Lisbon: ต้องมี GATE หรือ GRE ≥ 151 Verbal, 164 Quantitative, 4 Analytical Writing"
+      ],
+      "special": [
+        "หน้าทางการไม่ได้ให้หาอาจารย์ก่อนสมัครโท; ผู้สมัครจากจีน/เวียดนาม/อินเดียต้องมี APS (ไทยไม่อยู่ในรายการ)",
+        "บางหลักสูตรขอ motivation letter/recommendation/ใบรับรองฝึกงาน"
+      ],
+      "docs": [
+        "ใบปริญญาตรีพร้อมคำแปลทางการ (หรือใบรับรองการเรียนที่คาดว่าจะจบ)",
+        "transcript + diploma supplement",
+        "module handbook / คำอธิบายรายวิชาบังคับ",
+        "หลักฐานภาษา",
+        "อัปโหลดเป็น PDF ผ่านพอร์ทัลออนไลน์ของ KIT (International Students Office)"
+      ],
+      "deadlines": [
+        {
+          "label": "ภาคฤดูร้อน 2027 (non-EU, หลักสูตร Mechatronics & IT)",
+          "date": "2027-01-15",
+          "note": "พอร์ทัลเปิด 1 ธ.ค. 2026; ภาคฤดูหนาว (WS) สำหรับ non-EU ปิด 15 กรกฎาคม"
+        }
+      ],
+      "fees": "ผู้เรียนนอก EU: ค่าเล่าเรียน EUR 1,500 ต่อภาคเรียน สำหรับโทแบบ consecutive (ตามหน้า International Students Office; ใช้ตั้งแต่ WS 2017/18); ค่าสมัครไม่ระบุในหน้าที่อ่าน; ไม่พบการกล่าวถึง uni-assist/anabin ในหน้าของ KIT (KIT ใช้พอร์ทัลของตนเอง)",
+      "how": "เลือกหลักสูตรและตรวจเกณฑ์วิชาขั้นต่ำ → เตรียมเอกสารและคะแนนภาษา → สมัครผ่านพอร์ทัลออนไลน์ KIT ก่อน 15 ม.ค. (ภาคฤดูร้อน) หรือ 15 ก.ค. (ภาคฤดูหนาว) สำหรับ non-EU.",
+      "src": [
+        {
+          "title": "Application for a Master's degree course (KIT IStO)",
+          "url": "https://www.intl.kit.edu/istudies/9074.php"
+        },
+        {
+          "title": "M.Sc. Mechatronics and Information Technology",
+          "url": "https://www.sle.kit.edu/english/vorstudium/master-mechatronics-information-technology.php"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctorate ที่ KIT ลงทะเบียนผ่าน KHYS; มี KIT Graduate Excellence Program (GradExcPro) และ doctoral programs; หุ่นยนต์อยู่ใน Informatics (IAR) และ Mechanical Engineering (IMI/MaiRo) — ภาษาทำงานของแต่ละแล็บต้องถามเอง",
+      "language": [
+        "หน้า KHYS ที่อ่านไม่ระบุคะแนนภาษาของการสมัครเอก"
+      ],
+      "academic": [
+        "หน้า KHYS ที่อ่านได้แสดงเฉพาะหัวข้อ Admission Requirements/Individual Requirements โดยไม่มีรายละเอียด — ไม่พบเกณฑ์เกรด/ปริญญาที่ยืนยันได้"
+      ],
+      "special": [
+        "ต้องมีผู้ดูแล (supervisor) — KHYS มีหน้า 'Finding a Supervisor' และเครื่องมือค้นหา supervisor ของ GradExcPro",
+        "ขั้นตอน: ลงทะเบียน KHYS → ขอรับเข้าเป็น doctoral researcher → ลงทะเบียนมหาวิทยาลัย (Immatrikulation)",
+        "รูปแบบสำหรับผู้สมัครต่างชาติ: External Doctorate, Binational Doctorate",
+        "หน้า KHYS ที่อ่านไม่ระบุเรื่องผลงานตีพิมพ์"
+      ],
+      "docs": [
+        "ไม่พบข้อมูลบนเว็บ"
+      ],
+      "deadlines": [],
+      "fees": "ปริญญาเอกที่เป็นพนักงานมีเงินเดือน (ตำแหน่ง research associate) ตามช่องทาง 'job positions' ของ KHYS — ไม่พบ TV-L/เปอร์เซ็นต์; ไม่พบข้อมูลค่าเล่าเรียนระดับเอกของ KIT/ผู้เรียนนอก EU",
+      "how": "ดูประกาศตำแหน่งที่ jobs.pse.kit.edu และเว็บแล็บ (หรืออีเมลหัวหน้าแล็บก่อน เช่น info@imi.kit.edu สำหรับ MaiRo) → ได้ supervisor/สัญญาจ้าง → สมัครรับเข้าเป็น doctoral researcher ผ่าน KHYS → ลงทะเบียน. ไม่พบหน้าทางการของ KIT ที่ระบุ anabin/uni-assist สำหรับเอก.",
+      "src": [
+        {
+          "title": "KHYS — doctoral researchers",
+          "url": "https://www.khys.kit.edu/english/index.php"
+        },
+        {
+          "title": "IMI Jobs",
+          "url": "https://www.imi.kit.edu/english/4184.php"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Research student (enrolled) หรือ Internship ที่ KIT; Visiting Scientist เฉพาะนักศึกษาเอก; IMPULSE summer research (เฉพาะมหาวิทยาลัยพันธมิตร)",
+      "language": [
+        "ไม่พบข้อมูลบนเว็บ"
+      ],
+      "academic": [
+        "นักศึกษาป.ตรี/ป.โท/ป.เอกที่ลงทะเบียนอยู่ที่มหาวิทยาลัยต้นสังกัด; internship เปิดให้ ป.ตรีและ ป.โท",
+        "ต้องได้ใบรับรอง supervisor ที่ KIT ก่อน (สำหรับ research student)"
+      ],
+      "special": [
+        "คนสัญชาติประเทศที่สามต้องมี work permit ตั้งแต่วันแรกของ internship (วีซ่าอย่างเดียวไม่พอ) — ยื่นสัญญา internship ถึง praktikanten@pse.kit.edu อย่างน้อย 6 สัปดาห์ก่อนเริ่ม (EU: 4 สัปดาห์)",
+        "KIT แทบไม่มีทุนสำหรับ research student ต่างชาติ",
+        "research student ไม่ได้ ECTS"
+      ],
+      "docs": [
+        "สัญญา internship หรือหนังสือรับรอง supervisor",
+        "ใบรับรองการลงทะเบียนมหาวิทยาลัยต้นสังกัด"
+      ],
+      "deadlines": [],
+      "fees": "ลงทะเบียน research student EUR 184 ต่อภาคเรียน (WS 2026/27); ไม่ระบุค่า internship",
+      "how": "หา supervisor ที่ KIT ก่อน → ส่งอีเมลถึง researchstudents@intl.kit.edu (research student) หรือเซ็นสัญญา internship (PSE) → ขอวีซ่า/work permit.",
+      "src": [
+        {
+          "title": "Research stay or internship at KIT",
+          "url": "https://www.intl.kit.edu/english/24342.php"
+        },
+        {
+          "title": "IMPULSE Summer Research Program",
+          "url": "https://www.intl.kit.edu/staff/22883.php"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "DAAD Research Grants in Germany (ทุนวิจัยระยะสั้นสำหรับนักศึกษาเอก/postdoc ที่ลงทะเบียนนอกเยอรมนี)",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "amount": "EUR 1,400 ต่อเดือน + เบี้ยประกันสุขภาพ/อุบัติเหตุ/ความรับผิดส่วนบุคคล; ถ้าทุนเกิน 6 เดือนมี research allowance EUR 460 และขอ travel allowance ได้",
+      "covers": "นักศึกษาเอก 2–12 เดือน, postdoc 2–6 เดือน; การรับทุนต้องเริ่มในปี 2027 และต่ออายุไม่ได้",
+      "eligibility": "ต้องทำปริญญาเอกอยู่ที่มหาวิทยาลัย/สถาบันนอกเยอรมนี (ทำเอกทั้งหมดในเยอรมนีไม่ได้) และเริ่มเอกมาไม่เกิน 3 ปี ณ วันปิดรับ; ต้องมีหลักฐานการรับเข้า/ลงทะเบียนเอก; ต้องอยู่ในเยอรมนีไม่เกิน 15 เดือน ณ วันปิดรับ; หน้าทางการไม่ระบุสัญชาติที่ถูกจำกัด; ภาษาเป็นเกณฑ์คัดเลือกไม่มีคะแนนขั้นต่ำ",
+      "special": "ใช้ได้เมื่อ Beam เป็นนักศึกษาเอกที่อื่น (เช่น เอกที่เกาหลีหลังปี 2029) แล้วมาวิจัยระยะสั้นที่เยอรมนี — ไม่ใช่ทุนเอกเต็มหลักสูตร และใช้ไม่ได้ระหว่างโท",
+      "deadline": "",
+      "deadline_note": "หน้าทางการไม่ระบุวันที่ — ประกาศอัปเดตทุกปีช่วงไตรมาส 2 และมักตรงช่วงเดียวกับปีก่อน; พอร์ทัลเปิดอย่างน้อย 6 สัปดาห์ก่อนปิดรับ",
+      "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=57742121"
+    },
+    {
+      "name": "DAAD Development-Related Postgraduate Courses (EPOS)",
+      "levels": [
+        "ms"
+      ],
+      "amount": "ไม่ระบุในหน้าที่อ่าน",
+      "covers": "ทุนรายบุคคลสำหรับหลักสูตรโทที่เกี่ยวกับการพัฒนาในมหาวิทยาลัยเยอรมันที่คัดเลือก (งบจาก BMZ); รายละเอียดสิ่งที่ครอบคลุมไม่ระบุในหน้าที่อ่าน",
+      "eligibility": "ผู้เชี่ยวชาญ/ผู้บริหารจากประเทศกำลังพัฒนาหรือเศรษฐกิจเกิดใหม่ตามรายชื่อประเทศ (PDF) — ยังไม่ได้เปิดอ่านรายชื่อว่ามีไทยหรือไม่; แต่ละหลักสูตรมีเงื่อนไขเพิ่ม",
+      "special": "หน้าทางการไม่ได้ระบุหลักสูตรหุ่นยนต์ — ต้องเช็ก PDF รายชื่อหลักสูตร 2027/28; Beam จะเรียนโทที่เกาหลีอยู่แล้ว จึงไม่น่าเกี่ยวข้อง",
+      "deadline": "",
+      "deadline_note": "ประกาศรอบปัจจุบันอยู่ในฐานข้อมูลทุน DAAD ไม่ระบุวันที่ในหน้านี้",
+      "url": "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/"
+    },
+    {
+      "name": "Deutschlandstipendium",
+      "levels": [
+        "ug",
+        "ms"
+      ],
+      "amount": "ไม่ระบุในหน้าที่อ่าน",
+      "covers": "ทุนสำหรับนักศึกษาที่มีผลการเรียนดีในมหาวิทยาลัยรัฐ/ที่รัฐรับรองในเยอรมนี",
+      "eligibility": "นักศึกษาปีแรกขึ้นไปทุกสัญชาติสมัครผ่านมหาวิทยาลัยของตนได้ตามหน้าทางการ — ต้องเป็นนักศึกษาที่นั่นอยู่แล้ว (ไม่ใช่ทุนที่ใช้สมัครเข้าเรียน)",
+      "special": "สมัครโดยตรงกับมหาวิทยาลัยหลังลงทะเบียนเรียน; ไม่ใช่ทุนสำหรับเข้ามาจากต่างประเทศ",
+      "deadline": "",
+      "deadline_note": "แต่ละมหาวิทยาลัยกำหนดเอง",
+      "url": "https://www.deutschlandstipendium.de/deutschlandstipendium/en/"
+    },
+    {
+      "name": "DAAD RISE Worldwide / RISE Germany",
+      "levels": [
+        "intern"
+      ],
+      "amount": "ไม่ระบุในหน้าที่อ่าน",
+      "covers": "ฝึกวิจัยฤดูร้อนไม่เกิน 3 เดือน",
+      "eligibility": "RISE Worldwide = นักศึกษาปริญญาตรีสัญชาติเยอรมันที่ไปฝึกต่างประเทศ; RISE Germany (ตามข่าว KIT) = นักศึกษาปริญญาตรีจากอเมริกาเหนือ ไอร์แลนด์ สหราชอาณาจักร — นักศึกษาไทยไม่เข้าเกณฑ์",
+      "special": "ไม่ใช่ทางเลือกของ Beam; ไม่พบหน้า DAAD WISE ที่ยืนยันได้",
+      "deadline": "",
+      "deadline_note": "ไม่เกี่ยวข้อง",
+      "url": "https://www.daad.de/rise/?p=1112"
+    },
+    {
+      "name": "KIT IMPULSE (เดิม MINTernship) Summer Research Program",
+      "levels": [
+        "intern"
+      ],
+      "amount": "ทุนรายเดือน (ไม่ระบุจำนวน)",
+      "covers": "ค่าที่พักและค่าครองชีพ, 3–4 เดือน เม.ย.–ส.ค.",
+      "eligibility": "นักศึกษาป.ตรี/ป.โท จาก University of Waterloo, Western Ontario, QUT, UNC Charlotte เท่านั้น",
+      "special": "Beam ไม่เข้าเกณฑ์ (ไม่ใช่มหาวิทยาลัยพันธมิตร)",
+      "deadline": "",
+      "deadline_note": "คัดเลือก ม.ค.–ก.พ.; เจ้าภาพส่งโครงการต.ค.",
+      "url": "https://www.intl.kit.edu/staff/22883.php"
+    },
+    {
+      "name": "KHYS Aspirant Grant (Doc) / Research Travel Grant",
+      "levels": [
+        "phd"
+      ],
+      "amount": "ไม่ได้อ่านรายละเอียด",
+      "covers": "ไม่ได้อ่านรายละเอียด",
+      "eligibility": "ระบุไว้ในหน้า KHYS ว่าเป็นโครงการสำหรับผู้สมัครเอกต่างชาติ — เกณฑ์ไม่ได้อ่าน",
+      "special": "",
+      "deadline": "",
+      "deadline_note": "ไม่ได้อ่าน",
+      "url": "https://www.khys.kit.edu/english/index.php"
+    }
+  ],
+  "unverified": [
+    "ทุน DAAD Research Grants สำหรับปริญญาเอกเต็มหลักสูตรในเยอรมนี (ไม่ใช่แบบระยะสั้น) — ไม่ได้เปิดหน้าทางการ มีแต่ผลค้นหา (รายงาน EUR 1,300–1,400/เดือน) จึงไม่ใส่เป็นข้อมูลยืนยัน",
+    "DAAD WISE (Working Internships in Science and Engineering) — ค้นแล้วไม่พบหน้าที่ยืนยันได้",
+    "รายชื่อประเทศ EPOS (PDF) — ไม่ได้อ่านว่าไทยอยู่ในรายชื่อหรือไม่",
+    "จำนวนเงินของ Deutschlandstipendium — หน้าที่อ่านไม่ระบุ",
+    "เกณฑ์ภาษาและเกรดของ M.Sc. Computer Science ภาคอังกฤษ และหลักสูตร Robotics ที่เป็นโปรไฟล์ — ไม่ได้เปิดหน้าหลักสูตร",
+    "ตัวเลข TV-L E13 และเปอร์เซ็นต์ของ research associate ที่ KIT — ไม่พบในประกาศที่เปิดได้ (ประกาศ postdoc 1065/2025 เปิดหน้าไม่ได้)",
+    "เกณฑ์รับเข้าปริญญาเอกของ KIT (หน้า KHYS ไม่แสดงรายละเอียด) และค่าเล่าเรียนระดับเอก",
+    "การรับรองปริญญา (anabin/uni-assist) ของ KIT — หน้าที่อ่านไม่กล่าวถึง",
+    "ภาคเรียนฤดูหนาว 2027 ของ Mechatronics & IT: หน้าเว็บให้แค่ 15 กรกฎาคม (ไม่ระบุปี)"
+  ]
+}

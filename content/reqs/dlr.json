@@ -1,0 +1,65 @@
+{
+  "inst": "dlr",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "ไม่มีหลักสูตร: DLR Institute of Robotics and Mechatronics (RMC, Oberpfaffenhofen) จ้างผู้ทำปริญญาเอกเป็นพนักงาน และปริญญาออกโดยมหาวิทยาลัยเท่านั้น (DLR ไม่มีสิทธิ์มอบปริญญา); ผู้อำนวยการ Albu-Schäffer เป็นศาสตราจารย์ที่ TUM (Chair for Sensor Based Robotic Systems and Intelligent Assistance Systems) หน้าเว็บไม่ระบุว่ามหาวิทยาลัยใดรับนักศึกษาของสถาบันบ้าง; ภาษาทำงานตามประกาศ ซึ่งตัวอย่างที่อ่านเป็นภาษาอังกฤษ",
+      "language": ["ไม่มีเกณฑ์ภาษากลาง — กำหนดในแต่ละประกาศงาน (หน้า DLR ระบุให้ตรวจ required/desired qualifications ในแต่ละประกาศ)"],
+      "academic": ["ปริญญาโทหรือ diploma ในสาขาที่เกี่ยวข้อง (ตัวอย่างประกาศวิศวกรของ DLR Oberpfaffenhofen); ไม่พบเกณฑ์ GPA/อายุในหน้าที่อ่าน", "ต้องรับเข้าเป็นนักศึกษาปริญญาเอกที่มหาวิทยาลัยผู้ให้ปริญญา (กฎของมหาวิทยาลัยนั้น เช่น TUM จะมีเกณฑ์ของตน — ไม่ได้ตรวจ)"],
+      "special": ["ไม่มีข้อกำหนดสัญชาติหรือ security check บนหน้า DLR ที่อ่าน (หน้า doctoral candidates ระบุว่าประกาศเปิดรับผู้สมัครทุกคน และหน้า International Onboarding Office ช่วยเรื่องวีซ่า/ใบอนุญาตพำนัก) — ไม่ได้หมายความว่าไม่มีในประกาศบางตำแหน่ง (เช่น งานที่เกี่ยวข้องกับความมั่นคง)", "ผู้สมัครส่งผ่านประกาศบน jobs.dlr.de หรือส่งใบสมัครเชิงรุก (speculative application) สำหรับตำแหน่งดอกเตอร์", "DLR จัดนักวิจัยพี่เลี้ยงและเครือข่ายนักศึกษา PhD; โปรแกรม DLR_Graduate_Program สามปี (ห้ากอร์สพื้นฐาน)", "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์"],
+      "docs": ["ไม่พบรายการเอกสารกลางบนหน้าที่อ่าน — ตามประกาศแต่ละตำแหน่ง"],
+      "deadlines": [],
+      "fees": "ไม่มีค่าเล่าเรียนบนหน้า DLR; ผู้ทำปริญญาเอกเป็นพนักงานได้รับเงินเดือน (ดู scholarships); ค่าธรรมเนียมของมหาวิทยาลัยผู้ให้ปริญญาไม่ได้ตรวจ",
+      "how": "หาตำแหน่ง doctoral candidate ใน jobs.dlr.de (หรือส่งใบสมัครเชิงรุกหา Institute of Robotics and Mechatronics) → ผ่านการคัดเลือกโดย DLR → ลงทะเบียน/รับการยอมรับจากมหาวิทยาลัยที่เป็นผู้ให้ปริญญา (supervisor ฝั่งมหาวิทยาลัย). ไม่พบประกาศ PhD ของ RM ที่เปิดอยู่ ณ วันที่ตรวจ",
+      "src": [
+        {"title": "Students & doctoral candidates at DLR", "url": "https://www.dlr.de/en/careers/your-entry/your-career-level/students-doctoral-candidates"},
+        {"title": "DLR RM director (TUM chair)", "url": "https://www.dlr.de/en/rm/about-us/institute/director"},
+        {"title": "International Onboarding Office", "url": "https://www.dlr.de/en/careers/dlr-as-an-employer/international-onboarding-office"},
+        {"title": "DLR RM career & education", "url": "https://www.dlr.de/en/rm/jobs"}
+      ]
+    },
+    "intern": {
+      "programmes": "ตำแหน่งนักศึกษาของสถาบัน: Master's thesis (เช่น 'Developing Methods for Energy-Efficient Gait Patterns in Quadrupedal Robots', 'Optimal Periodic Orbit Stabilization Applied to Elastic Bipedal Locomotion' ตามผลค้นหา), working student, student research project; ประกาศที่หน้า Student jobs เป็นภาษาอังกฤษ",
+      "language": ["ตามประกาศแต่ละตำแหน่ง (ไม่ได้อ่านเนื้อหา — หน้าประกาศ thesis ตอบ 401)"],
+      "academic": ["เป็นนักศึกษามหาวิทยาลัยที่ทำ thesis/โปรเจกต์ (รายละเอียดตามประกาศ)"],
+      "special": ["หน้า Student jobs ไม่ระบุค่าตอบแทน สัญชาติ หรือวีซ่า"],
+      "docs": ["ตามประกาศ (ติดต่อผ่านฟอร์มของสถาบันหรือ jobs.dlr.de)"],
+      "deadlines": [],
+      "fees": "ไม่ระบุ",
+      "how": "ดูตำแหน่งที่หน้า Student jobs ของสถาบัน แล้วสมัครตามประกาศ; มีฟอร์มติดต่อสถาบันที่ Oberpfaffenhofen",
+      "src": [{"title": "DLR RM student jobs", "url": "https://www.dlr.de/en/rm/jobs/students"}]
+    },
+    "job": {
+      "programmes": "วิศวกร/นักวิจัยที่ DLR Oberpfaffenhofen — ตัวอย่างประกาศ: Engineer for AI-based system dynamics and control engineering (Req 6202, ไม่ระบุสถาบันในหน้า ไม่แน่ว่าเป็น RM)",
+      "language": ["ไม่ระบุในประกาศตัวอย่าง"],
+      "academic": ["ปริญญาโทหรือ diploma ด้านไฟฟ้า/คอมพิวเตอร์/robotics/เครื่องกล เน้นควบคุม; ความรู้ control, optimization, ML และ Modelica/MATLAB/C/Python (ตัวอย่าง)"],
+      "special": ["ประกาศตัวอย่างไม่มีข้อความด้านสัญชาติหรือ security"],
+      "docs": ["ตามประกาศบน jobs.dlr.de"],
+      "deadlines": [],
+      "fees": "ค่าจ้างตาม TVöD-Bund; สัญญาเต็มเวลา 3 ปีในประกาศตัวอย่าง",
+      "how": "สมัครผ่านพอร์ทัล jobs.dlr.de ตามประกาศ",
+      "src": [{"title": "DLR job ad 6202 (TVöD-Bund)", "url": "https://jobs.dlr.de/job/Engineer-%28fmx%29-for-AI-based-system-dynamics-and-control-engineering/6202-en_GB/"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "DLR doctoral employment (TVöD)",
+      "levels": ["phd"],
+      "amount": "ไม่ระบุเกรดหรือจำนวนเงินบนหน้า DLR สำหรับผู้ทำปริญญาเอก; ค่าจ้างตาม TVöD (หน้า 'Why join DLR'); ตำแหน่งดอกเตอร์มักครึ่งเวลา",
+      "covers": "จ้างเป็นพนักงาน DLR ปกติสามปี ต่อได้; สวัสดิการ: ลา 30 วัน, flexitime, เงินบำนาญเพิ่มเติม, ทำงานทางไกลได้สูงสุด 80% ตามตำแหน่ง",
+      "eligibility": "ตามประกาศแต่ละตำแหน่ง; ปริญญาโทที่เกี่ยวข้อง",
+      "special": "ปริญญาออกโดยมหาวิทยาลัย; ไม่ใช่ทุนการศึกษาแต่เป็นสัญญาจ้าง",
+      "deadline": "",
+      "deadline_note": "ไม่มีเส้นตายกลาง ตามประกาศแต่ละตำแหน่ง; รับใบสมัครเชิงรุกได้",
+      "url": "https://www.dlr.de/en/careers/your-entry/your-career-level/students-doctoral-candidates"
+    }
+  ],
+  "unverified": [
+    "ตารางเงินเดือน TVöD ที่แท้จริงสำหรับ PhD ที่ RM (เกรด E13 ครึ่งเวลา?) — หน้าอย่างเป็นทางการที่อ่านไม่ระบุ; ประกาศ PhD ที่อ่านได้ (5418) ถูกถอดแล้ว",
+    "มหาวิทยาลัยที่รับนักศึกษาของ RM (TUM และอื่น ๆ) ยืนยันจากหน้าเว็บไม่ได้ นอกจากตำแหน่งศาสตราจารย์ TUM ของผู้อำนวยการ",
+    "ข้อจำกัดสัญชาติ/ security clearance สำหรับผู้สมัครนอก EU — ไม่พบข้อความบนหน้าที่อ่าน",
+    "หน้าประกาศ master's thesis ของ DLR RM ตอบ 401 จึงไม่ได้อ่านเงื่อนไข (ภาษา ค่าตอบแทน)",
+    "ระดับ ms/ug/postdoc: DLR ไม่มีหลักสูตร; หน้า doctoral candidates แค่กล่าวถึง postdoc สั้นๆ ไม่มีรายละเอียด",
+    "ค่าตอบแทนนักศึกษา (working student/intern) ไม่ระบุ"
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "inst": "bonn",
+  "directory": {
+    "title": "University of Bonn Dept. of Computer Science — Intelligent Systems and Robotics",
+    "url": "https://www.informatik.uni-bonn.de/en/research/intelligent-systems-and-robotics"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "hrl",
+      "name": "Humanoid Robots Lab",
+      "pi": "Maren Bennewitz",
+      "dept": "Department of Computer Science (Dept. VI Intelligent Systems and Robotics), University of Bonn",
+      "url": "https://www.hrl.uni-bonn.de/",
+      "fields": [
+        "humanoid",
+        "planning",
+        "perception",
+        "manipulation",
+        "hri"
+      ],
+      "fit": "medium",
+      "focus": "AI + robotics ให้หุ่นยนต์รับรู้ วางแผน และทำงานเองในสภาพแวดล้อมจริงที่รก/เปลี่ยนแปลง: active perception, mobile manipulation, motion planning/navigation, ทำนายการเคลื่อนไหวของมนุษย์; โดเมนที่ระบุคือเกษตรยั่งยืนและงานในชีวิตประจำวัน; หัวข้อ PhD ล่าสุด: uncertainty-aware active perception, VLM-based reasoning ในเรือนกระจก. ไม่เน้น legged locomotion",
+      "members": "หัวหน้ากลุ่ม 1 · PhD 10 · PhD ภายนอก 1 · ธุรการ 2 · เทคนิค 1 · นักศึกษาช่วยงาน 12 · รวม 27 คน (หน้า People; ไม่รวม visiting 5)",
+      "members_n": 27,
+      "intl": "ประกาศรับ PhD เรียกว่า 'international team' และต้องการ English ดีมาก; PhD ที่เพิ่งเข้ามีผู้จบโท EE จาก National Taiwan University",
+      "alumni": "หน้า People ระบุ alumni 16 คน (เช่น Nils Dengler, Jorge de Heuvel, Armin Hornung, Felix Burget) แต่ไม่ระบุปลายทางการทำงาน",
+      "join": "รับ PhD 2 ตำแหน่ง TV-L E13 (100%) เริ่ม ASAP — สมัครผ่านแบบฟอร์มออนไลน์ (PDF เดียว < 8 MB: CV, motivation letter 1 หน้า, transcript ป.ตรี+โท, ลิงก์วิทยานิพนธ์/paper, ผู้รับรอง 2 คน) เปิดจนกว่าจะรับครบ; ห้ามติดต่ออาจารย์/สมาชิกโดยตรง ใช้ jobs@hrl.uni-bonn.de เฉพาะปัญหาแบบฟอร์ม",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "PhD topic: uncertainty-aware active perception and mobile manipulation",
+        "PhD topic: VLM-based reasoning and robotic intervention in greenhouses"
+      ],
+      "src": [
+        {
+          "title": "HRL home",
+          "url": "https://www.hrl.uni-bonn.de/"
+        },
+        {
+          "title": "HRL people",
+          "url": "https://www.hrl.uni-bonn.de/people"
+        },
+        {
+          "title": "HRL PhD posting",
+          "url": "https://www.hrl.uni-bonn.de/jobs/application"
+        },
+        {
+          "title": "Bonn Intelligent Systems and Robotics",
+          "url": "https://www.informatik.uni-bonn.de/en/research/intelligent-systems-and-robotics"
+        }
+      ],
+      "unverified": [
+        "alumni destinations",
+        "งาน legged (ผลค้นหาพบเพียงชื่อไฟล์รูป Unitree Go1)",
+        "ระยะสัญญา PhD (ประกาศไม่ระบุ)",
+        "ความเกี่ยวข้องกับ Lamarr Institute (หน้าที่อ่านเป็นเพียงเครดิตรูปภาพ)"
+      ]
+    },
+    {
+      "id": "ais",
+      "name": "Autonomous Intelligent Systems (AIS) — NimbRo",
+      "pi": "Sven Behnke",
+      "dept": "Computer Science Institute VI, University of Bonn",
+      "url": "https://www.ais.uni-bonn.de/",
+      "fields": [
+        "humanoid",
+        "manipulation",
+        "perception",
+        "aerial",
+        "hri"
+      ],
+      "fit": "medium",
+      "focus": "cognitive robotics และ computer vision: humanoid (ทีม NimbRo humanoid soccer — ได้รางวัล Best Humanoid 2024 และชนะ AdultSize 2019/2022/2023), NimbRo@Home (ชนะ RoboCup@Home Open Platform League 2024), NimbRo Avatar (ผู้ชนะ ANA Avatar XPRIZE USD 5 ล้าน 2022), micro air vehicles; โครงการล่าสุด: robot foundation model สำหรับ mobile manipulation (2025), Robotics Institute Germany (2024)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "เว็บอังกฤษ; Behnke เป็น ELLIS Fellow (ธ.ค. 2024)",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "มีหมวด Jobs ในเว็บแต่ไม่แสดงรายการในหน้าแรก",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "NimbRo humanoid soccer — Best Humanoid Award 2024",
+        "NimbRo Avatar — ANA Avatar XPRIZE 2022",
+        "Robot foundation model for long-horizon mobile manipulation (2025)"
+      ],
+      "src": [
+        {
+          "title": "AIS home",
+          "url": "https://www.ais.uni-bonn.de/"
+        }
+      ],
+      "unverified": [
+        "จำนวนสมาชิก (หน้า members 404)",
+        "alumni",
+        "ตำแหน่งว่าง",
+        "ว่ามีงาน locomotion RL ของ humanoid ปัจจุบันหรือไม่"
+      ]
+    },
+    {
+      "id": "rpl",
+      "name": "Robot Perception and Learning",
+      "pi": "Hermann Blum",
+      "dept": "Department of Computer Science (Junior Professorship)",
+      "url": "https://www.informatik.uni-bonn.de/en/research/intelligent-systems-and-robotics",
+      "fields": [
+        "perception",
+        "slam",
+        "rl"
+      ],
+      "fit": "low",
+      "focus": "หุ่นยนต์เข้าใจสภาพแวดล้อมเชิง semantic/geometric และปรับตัวตามการเปลี่ยนแปลงด้วย self-supervised learning",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ไม่พบข้อมูลบนเว็บ",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "Bonn Intelligent Systems and Robotics",
+          "url": "https://www.informatik.uni-bonn.de/en/research/intelligent-systems-and-robotics"
+        }
+      ],
+      "unverified": [
+        "เว็บของกลุ่มเอง",
+        "สมาชิก",
+        "วิธีสมัคร"
+      ]
+    }
+  ],
+  "funding": [
+    "ตำแหน่ง PhD ของ Humanoid Robots Lab: TV-L E13 (100%) — ตามประกาศ (ไม่ระบุจำนวนเงิน/ระยะสัญญา)",
+    "Bonn Graduate Center และฐานข้อมูลทุน DAAD เป็นช่องทางหาทุนสำหรับนักศึกษาเอกต่างชาติ (หน้า International Doctoral Students); ผู้สมัครที่ไม่ใช่ EU ต้องแสดงหลักฐานการเงินเพื่อวีซ่า"
+  ],
+  "funding_src": [
+    {
+      "title": "HRL PhD posting",
+      "url": "https://www.hrl.uni-bonn.de/jobs/application"
+    },
+    {
+      "title": "International doctoral students — Bonn",
+      "url": "https://www.uni-bonn.de/en/research-and-teaching/ecrs/considering-a-doctorate/international-doctoral-students"
+    }
+  ],
+  "notes": "บอนน์แข็งด้าน humanoid ในความหมาย perception/planning/mobile manipulation และหุ่นยนต์ RoboCup (NimbRo) มากกว่า legged locomotion RL; Lamarr Institute ไม่ได้อ่านหน้าอย่างเป็นทางการ. การสมัครงานกับ HRL ห้ามติดต่ออาจารย์ตรง ๆ"
+}

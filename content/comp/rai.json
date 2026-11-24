@@ -1,0 +1,21 @@
+{
+  "inst": "rai",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "job",
+      "what": "จำนวนตำแหน่งที่เปิดอยู่บนหน้า Careers ของ RAI Institute ณ วันที่ตรวจ",
+      "value": "24 ตำแหน่ง (Research 7, Engineering 13, Master's Thesis 2, Admin 1, Finance 1)",
+      "year": "2026",
+      "official": true,
+      "note": "เป็นจำนวนตำแหน่งเปิด ไม่ใช่อัตราการรับ; ไม่มีตัวเลขผู้สมัคร",
+      "src": {"title": "RAI Institute Careers", "url": "https://rai-inst.com/careers/"}
+    }
+  ],
+  "signals": [
+    "ประกาศ Applied Scientist (locomotion) ต้องมี R&D 2 ปีขึ้นไป sim-to-real กับ legged robot และ hardware จริง จึงเป็นตำแหน่งสำหรับผู้มีประสบการณ์",
+    "Internship ที่ Zurich ระบุ 'MS and PhD students ... at a top university' และประมาณ 6 เดือน full-time"
+  ],
+  "read": "ประเมินว่า RAI Institute ตรงกับสาขา legged RL ที่สุดในกลุ่ม; internship ที่ Zurich เปิดให้นักศึกษา MS จึงเป็นเป้า intern ระหว่าง ป.โท ที่สมจริงที่สุด ถ้ามีเปเปอร์/sim-to-real บน hardware จริง แต่ไม่มีตัวเลขอัตราการรับ",
+  "unverified": ["ไม่พบจำนวนผู้สมัครหรืออัตราการรับของ internship/งานประจำ", "ไม่พบจำนวน intern ต่อปี", "ไม่พบ residency program"]
+}

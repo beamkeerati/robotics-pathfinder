@@ -1,0 +1,509 @@
+{
+  "inst": "ntu",
+  "directory": {
+    "title": "NTU Robotics Research Centre (RRC) — list of 15 groups and 20 faculty PIs",
+    "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "mars",
+      "name": "Multimodal embodied AI and Robotic Systems (MARS) Lab",
+      "pi": "Jianfei Yang",
+      "dept": "School of MAE / Robotics Research Centre",
+      "url": "https://marslab.tech",
+      "fields": [
+        "humanoid",
+        "rl",
+        "perception",
+        "manipulation"
+      ],
+      "fit": "medium",
+      "focus": "Physical AI / embodied AI: multimodal learning (VLM), robot learning and vision-language-action models, efficient AI; hardware includes 2 Unitree G1 humanoids, 3 ROKAE Human.X humanoids and 1 Galaxea R1 Lite; lab news includes real-world RL and world models for robot learning (the website does not describe humanoid locomotion work directly)",
+      "members": "PI 1 · postdoc 7 · PhD 16 · MEng 2 · MSc 14 · RA 8 · visiting scholar 1 · bachelor's 6 · 55 people in total (counted from the People page)",
+      "members_n": 55,
+      "intl": "No information on the share of international members found; the website is in English",
+      "alumni": "The People page lists 3 alumni: 1 postdoc who became Full Professor at Hunan University · 1 MSc who continued to a PhD at NTU · 1 MSc who works at XPENG Humanoid Robot",
+      "join": "Accepts PhD (needs 1 first-author paper at a top AI venue if you hold a bachelor's, or 2 if you hold a master's), postdoc, visiting graduate (at least 6 months) and summer undergrad (at least 3 months) by emailing Prof. Yang with a CV; the Master's is open only to NTU Master's students; no separate internship section; the page points to the Nanyang Research Scholarship, IGP, AISG, SINGA, NPGS scholarships",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Physics Filtering (Nature Portfolio Robotics, accepted Aug 2026)",
+        "Survey on world models for robot learning (IJRR, accepted Aug 2026, arXiv 2605.00080)",
+        "A2A (RSS 2026, arXiv 2602.07322)"
+      ],
+      "src": [
+        {
+          "title": "MARS Lab home",
+          "url": "https://marslab.tech"
+        },
+        {
+          "title": "MARS Lab people",
+          "url": "https://marslab.tech/people"
+        },
+        {
+          "title": "MARS Lab contact / recruiting",
+          "url": "https://marslab.tech/contact"
+        },
+        {
+          "title": "RRC MARS Lab page",
+          "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/mars-lab"
+        }
+      ],
+      "unverified": [
+        "Humanoid/legged locomotion work the lab actually does (search results mention a humanoid RL post, but the lab website does not state it)",
+        "The alumni list has only 3 names and may be incomplete"
+      ]
+    },
+    {
+      "id": "clear",
+      "name": "Control and Learning for Autonomous Robots (CleAR) Research Group",
+      "pi": "Erkan Kayacan",
+      "dept": "School of MAE / Robotics Research Centre",
+      "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/clear-group",
+      "fields": [
+        "control",
+        "rl",
+        "aerial",
+        "field"
+      ],
+      "fit": "medium",
+      "focus": "Learning-capable algorithms and autonomous robots that can be deployed safely in practice: optimization-based algorithms, data-based control and estimation, physics-informed neural networks; applications in security, inspection, collaborative robotics",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The group page has no admissions information; contact Prof. Kayacan by email (erkan.kayacan@ntu.edu.sg per the page)",
+      "levels": [
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "RRC CleAR group page",
+          "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/clear-group"
+        }
+      ],
+      "unverified": [
+        "Number of members",
+        "alumni",
+        "Recent work",
+        "Robots/platforms used",
+        "Levels accepted (stated according to the likelihood of the programme, not text on the page)"
+      ]
+    },
+    {
+      "id": "cri",
+      "name": "CRI Group (Pham Quang Cuong)",
+      "pi": "Pham Quang Cuong",
+      "dept": "School of MAE, NTU",
+      "url": "https://personal.ntu.edu.sg/cuong/",
+      "fields": [
+        "manipulation",
+        "planning",
+        "control",
+        "humanoid"
+      ],
+      "fit": "low",
+      "focus": "Vision, motion planning and control for industrial robots, micro-manipulation, construction robots, and 'human and humanoid locomotion' (listed as a topic, but with no project details)",
+      "members": "Coordinator 1 · PhD 2 · 3 people in total (counted from the People page)",
+      "members_n": 3,
+      "intl": "",
+      "alumni": "56 alumni (36 have a known next step): academia 19 (PhD, postdoc, research fellow, lecturer) · private sector/government 17, e.g. Eureka Robotics, SenseTime, Dyson, Intel, Motional, Shopee, HTX; another 20 not stated",
+      "join": "Contact by email cuong [at] ntu.edu.sg; the page states no open positions",
+      "levels": [
+        "intern",
+        "ms",
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "Group home",
+          "url": "https://personal.ntu.edu.sg/cuong/"
+        },
+        {
+          "title": "People / alumni",
+          "url": "https://personal.ntu.edu.sg/cuong/people.html"
+        }
+      ],
+      "unverified": [
+        "Titles of recent papers (the page has only thumbnails)",
+        "Current activity of the humanoid locomotion work",
+        "Year the People page was last updated"
+      ]
+    },
+    {
+      "id": "humanoid-ai",
+      "name": "Humanoid Robotics & AI Group",
+      "pi": "Xie Ming",
+      "dept": "School of MAE / Robotics Research Centre",
+      "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/humanoid-ai-group",
+      "fields": [
+        "humanoid",
+        "perception",
+        "hri"
+      ],
+      "fit": "low",
+      "focus": "Builds robots with human-like skills and intelligence: cognitive vision, cognitive speech and the AI loop of perception-planning-control (the NASH humanoid in the RRC gallery); focuses on social/service more than locomotion",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "Contact by email mmxie@ntu.edu.sg per the page; no information on open positions",
+      "levels": [
+        "phd"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "RRC Humanoid Robotics & AI Group",
+          "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/humanoid-ai-group"
+        },
+        {
+          "title": "RRC robotics gallery (NASH)",
+          "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-labs/robotics-gallery"
+        }
+      ],
+      "unverified": [
+        "Number of members",
+        "alumni",
+        "Recent work",
+        "Whether NASH can walk (the gallery does not explain)"
+      ]
+    },
+    {
+      "id": "humir",
+      "name": "Human Movement Intelligence and Robotics (HuMIR) Lab",
+      "pi": "Jiaen Wu",
+      "dept": "School of MAE, NTU",
+      "url": "https://humir-lab.github.io",
+      "fields": [
+        "rl",
+        "medical",
+        "control"
+      ],
+      "fit": "low",
+      "focus": "Lower-limb exoskeletons and wearable robotics to assist human movement, combining biomechanics, robotics and AI (the profile lists Reinforcement Learning as a keyword); not legged robots, but close in the biomechanics of walking; the PI started as Assistant Professor at NTU in Sep 2026",
+      "members": "Not found on the web (the lab was only just set up)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The lab website says it is recruiting postdocs, PhD students and research assistants; email jiaen.wu@ntu.edu.sg",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "HuMIR Lab home",
+          "url": "https://humir-lab.github.io"
+        },
+        {
+          "title": "NTU DR-NTU profile (Jiaen Wu)",
+          "url": "https://dr.ntu.edu.sg/entities/person/Jiaen-Wu"
+        }
+      ],
+      "unverified": [
+        "Members",
+        "alumni",
+        "Work",
+        "Whether the lab works with real legged robots (the website does not say)"
+      ]
+    },
+    {
+      "id": "automan",
+      "name": "AutoMan Lab (Human-centric Autonomous Systems)",
+      "pi": "Chen Lv",
+      "dept": "School of Mechanical and Aerospace Engineering / Robotics Research Centre",
+      "url": "https://lvchen.wixsite.com/automan",
+      "fields": [
+        "driving",
+        "humanoid",
+        "hri",
+        "rl",
+        "perception"
+      ],
+      "fit": "low",
+      "focus": "Human-centric autonomous systems: embodied/physical AI, world models, vision-language-action, autonomous cars (won the A2RL multicar race at Imola in 2026) and the IRIS humanoid robot shown at the NTU 2026 graduation ceremony",
+      "members": "Associate professor 1 · 4 named PhD students (joined Aug 2026) · 3 visiting students (counted from the news/People pages seen, not a complete list)",
+      "members_n": 8,
+      "intl": "",
+      "alumni": "No alumni page; the news mentions the 5 most recent PhD graduates (destinations not stated)",
+      "join": "No admissions page; email Prof. Lyu (lyuchen@ntu.edu.sg); apply for the PhD through the NTU (MAE) portal naming the professor",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "AutoMoT vision-language-action (ICML 2026)",
+        "Human-guided continual learning for automated vehicles (Nature Communications)",
+        "Won the A2RL multicar race, Imola 2026"
+      ],
+      "src": [
+        {
+          "title": "AutoMan Lab site",
+          "url": "https://lvchen.wixsite.com/automan"
+        },
+        {
+          "title": "RRC AutoMan Lab",
+          "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/automan-lab"
+        }
+      ],
+      "unverified": [
+        "Exact number of members (the People page was not opened)",
+        "Legged locomotion work (none found)",
+        "Where alumni go next"
+      ]
+    },
+    {
+      "id": "ntu-ic",
+      "name": "Intelligent Cybernetics Group (aerial robotics)",
+      "pi": "Mir Feroskhan",
+      "dept": "School of Mechanical and Aerospace Engineering / Robotics Research Centre",
+      "url": "http://iclab.to/",
+      "fields": [
+        "aerial",
+        "control",
+        "planning"
+      ],
+      "fit": "low",
+      "focus": "Aerial robots (drones) combining cybernetics/AI/control: intelligent flight control & navigation, drone swarms, avian-inspired morphing aerial robots, Singapore's first eVTOL control system (per the RRC page)",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "No procedure on the website; contact mir.feroskhan@ntu.edu.sg",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "Lab site (loads but shows only the page title)",
+          "url": "http://iclab.to/"
+        },
+        {
+          "title": "RRC Intelligent Cybernetics Group",
+          "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/intelligent-cybernetics-group"
+        }
+      ],
+      "unverified": [
+        "Members",
+        "alumni",
+        "Recent work",
+        "How to join (the lab website content could not be opened)"
+      ]
+    },
+    {
+      "id": "synergy",
+      "name": "Synergy Lab (Human Robotics, RRIS)",
+      "pi": "Domenico Campolo",
+      "dept": "School of Mechanical and Aerospace Engineering / Robotics Research Centre",
+      "url": "https://personal.ntu.edu.sg/d.campolo/",
+      "fields": [
+        "manipulation",
+        "hri",
+        "medical",
+        "planning"
+      ],
+      "fit": "low",
+      "focus": "Robots that help humans and learn from humans: learning from haptic demonstration, manipulation planning, haptic SLAM, healthcare assistive; Prof. Campolo is Co-Director of the Rehabilitation Research Institute of Singapore (RRIS) and co-founder of ArtiCares (rehabilitation robotics)",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "No procedure on the website; contact d.campolo@ntu.edu.sg",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "Campolo home",
+          "url": "https://personal.ntu.edu.sg/d.campolo/"
+        },
+        {
+          "title": "RRC Synergy Lab",
+          "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/synergy-lab"
+        }
+      ],
+      "unverified": [
+        "Members",
+        "alumni",
+        "Recent work (the linked People/Publications documents would not open)"
+      ]
+    },
+    {
+      "id": "ntu-rrai",
+      "name": "Reconfigurable Robotics & AI Research Group",
+      "pi": "Chen I-Ming",
+      "dept": "School of Mechanical and Aerospace Engineering / Robotics Research Centre",
+      "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/rrai",
+      "fields": [
+        "manipulation",
+        "perception",
+        "other"
+      ],
+      "fit": "low",
+      "focus": "Robots for safe and efficient work: robotic manipulation, mechanism/system development, 3D vision & perception, industrial AI, electromagnetic actuators; applications in healthcare, logistics, manufacturing",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "No procedure on the website; contact michen@ntu.edu.sg",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "RRC RRAI group",
+          "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/rrai"
+        }
+      ],
+      "unverified": [
+        "Members",
+        "alumni",
+        "Recent work",
+        "The group's own lab website (not found)"
+      ]
+    },
+    {
+      "id": "ntu-ability",
+      "name": "Ability Research Group (assistive & rehabilitation robotics)",
+      "pi": "Ang Wei Tech",
+      "dept": "School of Mechanical and Aerospace Engineering / Robotics Research Centre",
+      "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/ability-research-group",
+      "fields": [
+        "medical",
+        "hri",
+        "control"
+      ],
+      "fit": "low",
+      "focus": "Using robots/AI to enhance human balance, mobility and grasping ability: ability data, precision rehabilitation, assisted ability; surgical-assist micromanipulation and assistive robots",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "No procedure on the website; contact wtang@ntu.edu.sg",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "RRC Ability Research Group",
+          "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/ability-research-group"
+        }
+      ],
+      "unverified": [
+        "Members",
+        "alumni",
+        "Recent work",
+        "The lab website ability-research.com would not open (DNS not found)"
+      ]
+    },
+    {
+      "id": "ntu-minisoft",
+      "name": "Miniature Soft Robotics Lab",
+      "pi": "Guo Zhan Lum",
+      "dept": "School of Mechanical and Aerospace Engineering / Robotics Research Centre",
+      "url": "https://sites.google.com/site/ntuminiaturesoftroboticslab/",
+      "fields": [
+        "soft",
+        "manipulation",
+        "medical"
+      ],
+      "fit": "low",
+      "focus": "Millimetre-scale soft robots that manipulate small objects: shape-programmable robots, high-precision flexure mechanisms, gallium-based robots; biomedical applications (drug delivery, minimally invasive surgery)",
+      "members": "PI 1 · PhD 4 · Research Fellow 1 · RA 3 · 9 people in total (counted from the Team page)",
+      "members_n": 9,
+      "intl": "",
+      "alumni": "No separate alumni page: 3 former research staff + 30 FYP students (2018-2022), destinations not stated",
+      "join": "The lab website has an Openings page (content not opened); contact gzlum@ntu.edu.sg",
+      "levels": [
+        "phd",
+        "postdoc",
+        "intern"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "Lab home",
+          "url": "https://sites.google.com/site/ntuminiaturesoftroboticslab/"
+        },
+        {
+          "title": "Lab members",
+          "url": "https://sites.google.com/site/ntuminiaturesoftroboticslab/members"
+        }
+      ],
+      "unverified": [
+        "Content of the Openings and Publications pages"
+      ]
+    },
+    {
+      "id": "ntu-robmat",
+      "name": "Robotic Materials Group",
+      "pi": "Yifan Wang",
+      "dept": "School of Mechanical and Aerospace Engineering / Robotics Research Centre",
+      "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/robotic-materials-group",
+      "fields": [
+        "soft",
+        "other"
+      ],
+      "fit": "low",
+      "focus": "Soft/metamaterial materials that change shape: robotic matter, soft grippers, exoskeletons, artificial skin, additive manufacturing of stimulus-responsive materials",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "No procedure on the website; contact yifan.wang@ntu.edu.sg",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "RRC Robotic Materials Group",
+          "url": "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/robotic-materials-group"
+        }
+      ],
+      "unverified": [
+        "Members",
+        "alumni",
+        "Recent work",
+        "The lab website yifanwangntu.com (not opened)"
+      ]
+    }
+  ],
+  "funding": [
+    "NTU Research Scholarship (RSS), effective from Jan 2026: international PhD students S$3,000/month, Master's S$2,900/month (Singapore citizens S$3,800, PR PhD S$3,400 / Master's S$3,000) + full tuition; after passing the Qualifying Exam you may receive up to S$500/month more; no bond; international students must do a Graduate Assistantship (teaching/lab support); renewed annually, up to 2 years (Master's) or 4 years (PhD); you must hold at least Honours (Distinction) or equivalent; apply by ticking your interest in the admission application",
+    "SINGA: the MARS Lab page says to consider SINGA together with other NTU scholarships (Nanyang Research Scholarship, IGP, AISG, NPGS); for SINGA figures see the file astar.json (the official NTU/A*STAR pages could not yet be opened)",
+    "ASEAN: search results found only NTU's ASEAN Undergraduate Scholarship and an old version of the ASEAN Graduate Scholarship (coursework Master's); no ASEAN scholarship for NTU's current research degrees was found on the pages that could be read",
+    "Other NTU scholarships listed on the scholarships page: Nanyang President's Graduate Scholarship (NPGS), Provost Graduate Award (PGA) — the details and figures were not opened"
+  ],
+  "funding_src": [
+    {
+      "title": "NTU Research Scholarship",
+      "url": "https://ntu.edu.sg/admissions/graduate/financialmatters/scholarships/rss"
+    },
+    {
+      "title": "NTU graduate scholarships list",
+      "url": "https://www.ntu.edu.sg/admissions/graduate/scholarships"
+    },
+    {
+      "title": "MARS Lab recruiting (scholarship pointers)",
+      "url": "https://marslab.tech/contact"
+    }
+  ],
+  "notes": "The NTU RRC is a hub of robotics groups (20 faculty PIs, 15 groups) hosted by MAE; on the pages that could be read, no group doing legged locomotion / locomotion RL directly was found, and the closest is the MARS Lab (humanoid hardware + robot learning). For PhD/Master's by research applications, many groups require contacting the PI first. Fees and scholarship duration depend on the field and research budget | This round added 7 groups from the RRC list; not yet covered: EEE (ISC), CCDS, RRIS, Cable Actuated Robots, Biohybrid, Micro Sensors, Human-AI Collaborative Design, Intelligent Robotisation (the RRC page could be read but they were not entered). No confirmable legged locomotion group found."
+}

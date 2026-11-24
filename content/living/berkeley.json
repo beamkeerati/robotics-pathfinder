@@ -1,0 +1,64 @@
+{
+ "inst": "berkeley",
+ "city": "Berkeley, CA",
+ "currency": "USD",
+ "monthly": {
+  "rent": {
+   "low": 1479,
+   "high": 1972,
+   "note": "งบสายวิชาการ (Academic Track) นอกแคมปัส 2026-27 ที่พัก/สาธารณูปโภค 17,748/ปี low ÷12, high ÷9 (ในแคมปัส 18,926)"
+  },
+  "food": {
+   "low": 748,
+   "high": 997,
+   "note": "8,972/ปี"
+  },
+  "transport": {
+   "low": 274,
+   "high": 366,
+   "note": "3,292/ปี"
+  },
+  "insurance": {
+   "low": 684,
+   "high": 684,
+   "note": "Student Health Insurance Plan 8,206/ปี ÷ 12 = 684; ไม่ได้ตรวจว่าทุนจ่ายให้"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่แยก รวมใน personal"
+  },
+  "other": {
+   "low": 270,
+   "high": 360,
+   "note": "หนังสือ 446 + miscellaneous/personal 2,790 ต่อปี"
+  }
+ },
+ "official_total": "UC Berkeley Financial Aid ประเมิน 2026-27 สายวิชาการ นอกแคมปัส: 17,748+8,972+446+3,292+2,790 = 33,248 ดอลลาร์/ปี (ไม่รวมประกัน 8,206) ≈ 2,771/เดือน ÷12",
+ "official": true,
+ "tax": {
+  "stipend_taxed": true,
+  "salary_deduction_pct": null,
+  "note": "เงิน stipend ปริญญาเอกในสหรัฐฯ ต้องเสียภาษี. หน้า UCLA Finance ระบุว่านักศึกษา F-1 ระดับปริญญา ส่วนที่เป็นค่าครองชีพ/ที่พัก/เดินทาง ถูกหักภาษีรัฐบาลกลาง 14% (เว้นแต่มีสิทธิ์ตามสนธิสัญญาภาษี) ส่วนค่าเล่าเรียน/ค่าธรรมเนียม/หนังสือที่จำเป็นไม่ถูกเก็บภาษี; ถ้าเป็นเงินตอบแทนการเป็น TA/RA จะเป็นเงินเดือน (W-2) ตามอัตราก้าวหน้า. IRS ระบุอัตราทั่วไป 30% ลดเหลือ 14% ได้ตามเงื่อนไขวีซ่า F. ไม่พบหน้าทางการที่ระบุเงื่อนไขสนธิสัญญาไทย-สหรัฐเรื่องทุน จึงไม่ระบุ; ไม่ให้ตัวเลขหักรวมเป็น % เพราะไม่มีตัวอย่างคำนวณทางการ (salary_deduction_pct = null). "
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "UC Berkeley Financial Aid: Cost of attendance (graduate budgets 2026-27)",
+   "url": "https://financialaid.berkeley.edu/cost-attendance"
+  },
+  {
+   "title": "UCLA Finance: Scholarships and fellowships paid to nonresident aliens",
+   "url": "https://finance.ucla.edu/tax-records/tax-services/scholarships-fellowships-nonresident-aliens"
+  },
+  {
+   "title": "IRS: Withholding federal income tax on scholarships, fellowships and grants paid to nonresident aliens",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/withholding-federal-income-tax-on-scholarships-fellowships-and-grants-paid-to-nonresident-aliens"
+  }
+ ],
+ "unverified": [
+  "หน้าไม่ระบุจำนวนเดือน (จึงให้ช่วง ÷12 ถึง ÷9)",
+  "ไม่พบหน้าภาษีของ Berkeley เอง"
+ ],
+ "checked": "2026-11-24"
+}

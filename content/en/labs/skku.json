@@ -1,0 +1,109 @@
+{
+  "inst": "skku",
+  "directory": {"title": "SKKU Department of Intelligent Robotics: Faculty list", "url": "https://robot.skku.edu/robot_en/faculty.do"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "robotics-innovatory",
+      "name": "Robotics Innovatory",
+      "pi": "Hyouk Ryeol Choi",
+      "dept": "School of Mechanical Engineering / Department of Intelligent Robotics",
+      "url": "https://swb.skku.edu/roboticsinnovatory/People/greetings.do",
+      "fields": ["legged", "control", "rl", "manipulation", "soft", "field"],
+      "fit": "high",
+      "focus": "Large lab of Prof. Hyouk Ryeol Choi (IEEE Fellow). Quadruped work: the AiDIN I-VIII series (series elastic actuator, torque-controllable modular actuator) and MRWALLSPECT IV; current topics: torque-controllable actuators, vision-based locomotion, MPC, RL control; Hyundai Rotem project 2022-2024 (locomotion on rough terrain); also robot hands, soft sensors/actuators and artificial muscles, robot vision",
+      "members": "PhD 17 · MS 12 · total 29 people (counted from the Ph.D Candidate and Master Candidate pages); of the 29, 13 work on quadruped/legged locomotion topics (PhD 8, MS 5)",
+      "members_n": 29,
+      "intl": "Several names that look like international students appear on the members page (e.g. Bui Minh Thang, Ulan Temirlan, Marsha Haya Aqila, Nguyen Duc Hoang Anh). The website has an English version",
+      "alumni": "135 entries (1997-2026): about 109 went to companies · 9 to universities/PhD abroad (e.g. UNLV, Delft, Oregon State, Tokyo Tech, Qatar University) · 9 to research institutes (KIMM, KIST, KITECH, KETI, ADD etc.) · 7 not stated; main companies: LG total 22 (LG Electronics 16) · Hyundai group total 21 (Hyundai Motors 12) · Samsung total 15 (Samsung Electronics 13) · Aidin Robotics 12 · KNR 7 · Doosan group 3",
+      "join": "No recruiting page found on the web; email the professor first (for general applications, via the SKKU Office of International Student Services intlgrad@skku.edu)",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Large-scale parallel RL for quadruped recovery from overturning (Korea Robotics Conference 2023)",
+        "MPC-based integrated control framework for a quadruped mobile manipulator (Korea Robotics Conference 2024)",
+        "Hyundai Rotem project: rough-terrain locomotion control from 3D ground data (2022-2024)"
+      ],
+      "src": [
+        {"title": "Robotics Innovatory greetings", "url": "https://swb.skku.edu/roboticsinnovatory/People/greetings.do"},
+        {"title": "Quadruped walking robot", "url": "https://swb.skku.edu/roboticsinnovatory/quadruped.do"},
+        {"title": "Ph.D Candidates", "url": "https://swb.skku.edu/roboticsinnovatory/People/Ph.D_Candidate.do"},
+        {"title": "Master Candidates", "url": "https://swb.skku.edu/roboticsinnovatory/People/Master_Candidate.do"},
+        {"title": "Alumni", "url": "https://swb.skku.edu/roboticsinnovatory/People/Alumni.do"},
+        {"title": "SKKU Robotics faculty list", "url": "https://robot.skku.edu/robot_en/faculty.do"}
+      ],
+      "unverified": ["Postdocs/researchers", "Lab openings and how to apply", "RA funding", "Alumni figures come from summarizing the web pages (company/institute totals are approximate)"]
+    },
+    {
+      "id": "lair",
+      "name": "Lab. of Artificial Intelligence and Robotics (LAIR)",
+      "pi": "Hyeonwoo (Henry) Yu",
+      "dept": "Department of Intelligent Robotics",
+      "url": "https://lair.skku.edu/",
+      "fields": ["rl", "slam", "perception", "planning", "legged"],
+      "fit": "medium",
+      "focus": "Combines AI with robotics: robot perception, SLAM, navigation/exploration, locomotion, generative models, VLM, embodied AI / robot foundation models, reinforcement learning (the lab's keywords)",
+      "members": "Postdoc 1 · PhD 3 · MS-PhD 8 · MS 5 · total 17 people (Researcher page)",
+      "members_n": 17,
+      "intl": "",
+      "alumni": "The page lists 1 person (Jiung Yeon, MS) — destination unknown",
+      "join": "The home page accepts applicants to the integrated MS-PhD programme or the PhD who are interested in robotics, deep learning, LLM/VLM, vision, RL; contact hwyu2019 (at) gmail (dot) com",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": [],
+      "src": [
+        {"title": "LAIR home", "url": "https://lair.skku.edu/"},
+        {"title": "LAIR PI", "url": "https://lair.skku.edu/people/pi"},
+        {"title": "LAIR researchers", "url": "https://lair.skku.edu/people/researcher"}
+      ],
+      "unverified": ["Robots used", "Recent work", "Alumni and their destinations"]
+    },
+    {
+      "id": "iirlab",
+      "name": "Interactive & Intelligent Robotics Lab (IIR Lab)",
+      "pi": "Uikyum Kim",
+      "dept": "Department of Intelligent Robotics",
+      "url": "https://iirlab.skku.edu",
+      "fields": ["manipulation", "humanoid", "control", "medical"],
+      "fit": "low",
+      "focus": "Anthropomorphic robot hands, dexterous grippers, robot arms, multi-axis force/tactile sensors, interactive force control and remote surgical robots",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The website says an undergraduate research internship in the lab is required before joining as a graduate student; contact uikyum@skku.edu",
+      "levels": ["intern", "ms", "phd"],
+      "recent": [],
+      "src": [{"title": "IIR Lab", "url": "https://iirlab.skku.edu"}],
+      "unverified": ["Number of members", "Alumni", "Recent work"]
+    },
+    {
+      "id": "amrl",
+      "name": "Advanced Mobility and Robotics Lab (AMRL)",
+      "pi": "Kyunam Kim",
+      "dept": "School of Mechanical Engineering / Department of Intelligent Robotics",
+      "url": "https://sites.google.com/view/amrl-skku/members/professor",
+      "fields": ["aerial", "planning", "other"],
+      "fit": "low",
+      "focus": "Advanced Air Mobility, mobile robots and multimodal AI (the web page gives only the topic names)",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The web page has a 'WE ARE HIRING' notice asking people to contact Prof. Kim at kyunam.kim [at] skku [dot] edu",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [{"title": "AMRL professor page", "url": "https://sites.google.com/view/amrl-skku/members/professor"}],
+      "unverified": ["Number of members", "Alumni", "Recent work", "Robots used"]
+    }
+  ],
+  "funding": [
+    "GKS University Track: the NIIED 2026 guideline lists SKKU as Type A (general track) with the Office of International Student Services intlgrad@skku.edu as the contact; but SKKU's OISS scholarship page does not list graduate-level GKS (it mentions only self-sponsored undergraduate programmes) — ask OISS",
+    "SKKU STEM Scholarship (new science/engineering/medicine entrants, needs a recommendation from an SKKU professor): tuition reduction up to 100% depending on the department/college's assessment; kept with a GPA of 3.8 or above plus the professor's recommendation, or with an SCI paper during study; cannot be combined with the SKKU Scholarship",
+    "Merit-based Scholarship for International Graduate Students: previous-semester GPA of 3.8 or above, tuition reduced 20-50% (for entrants from 2023 onward)",
+    "Lab support (RA stipend): not found on the web"
+  ],
+  "funding_src": [
+    {"title": "SKKU OISS scholarships", "url": "https://oiss.skku.edu/oiss/scholarship.do"},
+    {"title": "NIIED 2026 GKS-G Application Guidelines (copy hosted on esteri.it)", "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"}
+  ],
+  "notes": "The SKKU lab that fits legged robotics best is Robotics Innovatory (Prof. Choi) — it has international students and over 100 alumni (mostly at LG/Hyundai/Samsung/Aidin Robotics). The RISE Lab (Prof. Hyung Pil Moon, rise.skku.edu) runs the Legged Robot Challenge at ICRA/IROS 2023-2026, but its website has no member/PI information, so it is not included as a full entry."
+}

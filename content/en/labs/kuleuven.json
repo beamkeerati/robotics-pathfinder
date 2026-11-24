@@ -1,0 +1,86 @@
+{
+  "inst": "kuleuven",
+  "directory": {"title": "KU Leuven Robotics Research Group (Dept. of Mechanical Engineering, division RAM) and the KU Leuven who's who for RAM", "url": "https://www.mech.kuleuven.be/en/pma/research/robotics"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "legged",
+      "name": "Legged robotics (BirdBot) — Robotics Research Group",
+      "pi": "Alexander Badri-Spröwitz",
+      "dept": "Dept. of Mechanical Engineering, division RAM (Robotics, Automation and Mechatronics)",
+      "url": "https://www.mech.kuleuven.be/en/pma/research/robotics/research/legged-robotics",
+      "fields": ["legged", "control", "other"],
+      "fit": "high",
+      "focus": "Bio-inspired legged robots that emphasise energy efficiency and simple control: BirdBot is inspired by running birds and uses a spring clutch that engages when the foot touches the ground, cable/pulley-style muscles and tendons spanning several joints, with only 2 motors per leg (hip, knee); the work was published in Science Robotics. The group moved from the Max Planck Institute for Intelligent Systems (Dynamic Locomotion Group, 2016–2023), where it also built Cheetah-cub",
+      "members": "Uses the figures for the whole Robotics Research Group: professors/seniors 9 · postdoc 5 · PhD 23 · total 37 (counted from the People page); no member count found for the legged team alone",
+      "members_n": 37,
+      "intl": "Website is in English; the member list has names of many nationalities (judged from names, unconfirmed)",
+      "alumni": "The group's overall People page lists 88 former members but does not state where they went",
+      "join": "No openings page found for the legged team specifically; the RAM page links to the department's Vacancies page (https://www.mech.kuleuven.be/en/vacancies) — email Badri-Spröwitz first and apply for a PhD through KU Leuven's process",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["BirdBot — Science Robotics (as linked from the legged robotics page; the article was not opened)", "Projects Legged robot locomotion on natural soft terrain; Design of the next generation BirdBot leg (from the project list on who's who)"],
+      "src": [
+        {"title": "Legged robotics (KU Leuven)", "url": "https://www.mech.kuleuven.be/en/pma/research/robotics/research/legged-robotics"},
+        {"title": "Robotics group people", "url": "https://www.mech.kuleuven.be/en/pma/research/robotics/people"},
+        {"title": "RAM who's who", "url": "https://www.kuleuven.be/wieiswie/en/unit/global/55376231"}
+      ],
+      "unverified": ["Member count for the legged team alone", "Alumni destinations", "Current vacancies", "The group's new website linked from Max Planck was not opened (could not be opened)"]
+    },
+    {
+      "id": "robotics-group",
+      "name": "Robotics Research Group (RAM)",
+      "pi": "Herman Bruyninckx",
+      "dept": "Dept. of Mechanical Engineering, division RAM",
+      "url": "https://www.mech.kuleuven.be/en/pma/research/robotics",
+      "fields": ["control", "manipulation", "planning", "hri", "medical"],
+      "fit": "medium",
+      "focus": "A robotics group that has done research in Europe since the mid-1970s: service robots (mobile manipulation, shared control, learning control), medical robotics, industrial robot assistants, active sensing; originators of the open-source Orocos, KDL, iTaSC; a core lab of Flanders Make; Renaud Detry (robot learning, space robotics), Wilm Decré and Benjamin Gorissen belong to the same group",
+      "members": "professors/seniors 9 · postdoc 5 · PhD 23 · total 37 (counted from the People page)",
+      "members_n": 37,
+      "intl": "Website is in English; no information found on the share of international members",
+      "alumni": "Lists 88 former members without destinations; the group has several spin-off companies (according to the home page)",
+      "join": "See the department's Vacancies page; apply through KU Leuven's process and contact a professor in the matching area",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": ["Projects AUTOCRAFT, LEARNOPTRA, SITANAV, SBO WORK_DRIVE (Flanders Make/VLAIO)", "KU Leuven project Hybrid fabrication (2024–2028)"],
+      "src": [
+        {"title": "Robotics Research Group", "url": "https://www.mech.kuleuven.be/en/pma/research/robotics"},
+        {"title": "Robotics group people", "url": "https://www.mech.kuleuven.be/en/pma/research/robotics/people"},
+        {"title": "RAM division page", "url": "https://www.mech.kuleuven.be/en/ram"}
+      ],
+      "unverified": ["Alumni destinations", "Current vacancies", "The group's latest publications overall"]
+    },
+    {
+      "id": "meco",
+      "name": "MECO Research Team (Modelling, Estimation, Control & Optimization)",
+      "pi": "Jan Swevers / Wilm Decré",
+      "dept": "Dept. of Mechanical Engineering, division RAM",
+      "url": "https://www.mech.kuleuven.be/en/pma/research/meco/home",
+      "fields": ["control", "planning", "other"],
+      "fit": "medium",
+      "focus": "Modeling, estimation, identification, analysis and optimal control of motion/mechatronic systems such as machines, mixing theory with experiments on real test set-ups and in industry; a Flanders Make member; the website does not mention legged robots",
+      "members": "professors/seniors 3 · postdoc 7 · doctoral 11 · research fellow 2 · total 23 currently (counted from the People page; there are also 51 former members)",
+      "members_n": 23,
+      "intl": "Website is in English",
+      "alumni": "The People page lists 51 former members but does not state where they went",
+      "join": "The MECO page shows no vacancies; see the department's Vacancies page",
+      "levels": ["phd", "postdoc"],
+      "recent": ["Agile and Reliable Navigation (motion planning, Swevers co-promotor)", "AUTOCRAFT (Decré, Aertbeliën; movement primitives)"],
+      "src": [
+        {"title": "MECO home", "url": "https://www.mech.kuleuven.be/en/pma/research/meco/home"},
+        {"title": "MECO people", "url": "https://www.mech.kuleuven.be/en/pma/research/meco/people"}
+      ],
+      "unverified": ["Robots/platforms used", "Alumni destinations", "Current vacancies"]
+    }
+  ],
+  "funding": [
+    "Master Mind Scholarship (KU Leuven): €10,750 covering the whole programme (1 year for 60 ECTS / 2 years for 120 ECTS); 3 awards, all nationalities; requires high grades and a degree from an institution outside Flanders; opens 15 Oct 2026, closes 15 Jan 2027 23:59 CET (preliminary information, to be confirmed by Jan 2027); the page does not confirm whether engineering is in the list of eligible programmes, so check the separate programme list",
+    "Science@Leuven Scholarship: allowance of €12,000 per academic year for up to 2 consecutive years + partial tuition reduction (non-EEA students pay €3,252.72 in 2026-2027); applicants need results of Distinction or higher; open 1 Oct 2026 – 15 Feb 2027; the eligible programmes are 10 Faculty of Science programmes (for example Geography, Geology, Sustainable Development), not Engineering's robotics programmes",
+    "KU Leuven PhD salary and the normal tuition rate for non-EEA students were not found on pages that could be opened (the tuition rules page points to a separate current-rates page)"
+  ],
+  "funding_src": [
+    {"title": "KU Leuven Master Mind Scholarship 2027-2028", "url": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship"},
+    {"title": "KU Leuven Science@Leuven Scholarship 2027-2028", "url": "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship"},
+    {"title": "KU Leuven tuition fee regulations", "url": "https://www.kuleuven.be/english/education/student/fees/regulation"}
+  ],
+  "notes": "Badri-Spröwitz's legged group moved from Max Planck (Stuttgart) to KU Leuven (according to the MPI-IS page stating it has moved); the group's page on the KU Leuven site is the Legged robotics page under the Robotics Research Group. KU Leuven is a smaller legged option than ETH/EPFL but has a clear member list and research page."
+}

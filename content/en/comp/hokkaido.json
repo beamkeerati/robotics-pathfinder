@@ -1,0 +1,67 @@
+{
+  "inst": "hokkaido",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ms",
+      "what": "MEXT (University Recommendation) through the e3 Program, master's level: number of positions, October 2027 intake",
+      "value": "3 positions (number of applicants not published)",
+      "year": "2026",
+      "official": true,
+      "note": "The guidelines say candidates for other MEXT types (e.g. General) are chosen from the same pool and positions can change each year",
+      "src": {
+        "title": "MEXT University Recommendation guidelines, October 2027 (e3)",
+        "url": "https://eprogram.eng.hokudai.ac.jp/e3/images/documents/Guidline_SS_DDP_MEXT/MEXT_Uni_guidelines2027.pdf"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "MEXT (University Recommendation) through the e3 Program, doctoral level: number of positions, October 2027 intake",
+      "value": "4 positions (number of applicants not published)",
+      "year": "2026",
+      "official": true,
+      "note": "No applicant count found, so no rate can be computed",
+      "src": {
+        "title": "MEXT University Recommendation guidelines, October 2027 (e3)",
+        "url": "https://eprogram.eng.hokudai.ac.jp/e3/images/documents/Guidline_SS_DDP_MEXT/MEXT_Uni_guidelines2027.pdf"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "e3 Special Selection: intake per division",
+      "value": "'several' master's and doctoral students per division (13 divisions); no figure and no applicant count given",
+      "year": "2026",
+      "official": true,
+      "note": "Indicates small intakes spread across supervisors",
+      "src": {
+        "title": "e3 Special Selection guidelines, April 2027 enrollment",
+        "url": "https://eprogram.eng.hokudai.ac.jp/e3/images/documents/Guidline_SS_DDP_MEXT/Guideline_SS_APR2027.pdf"
+      }
+    },
+    {
+      "level": "postdoc",
+      "what": "JSPS Postdoctoral Fellowships for Research in Japan (Standard): fellowships per round, FY2027 (usable at Hokkaido with a host)",
+      "value": "120 fellowships per round × 2 rounds (round 1 closes 28 Aug 2026, round 2 closes 23 Apr 2027); applicant numbers not given on this page",
+      "year": "2026",
+      "official": true,
+      "note": "Counts all countries and all host institutions in Japan, not only Hokkaido",
+      "src": {
+        "title": "JSPS Standard Program application schedule (FY2027)",
+        "url": "https://www.jsps.go.jp/english/e-fellow/e-ippan/appliguidelines.html"
+      }
+    }
+  ],
+  "signals": [
+    "e3 requires a Matching Check before applying, and the guidelines say matching may fail because of topic mismatch, lab capacity or insufficient academic level",
+    "The e3 site publishes a list of faculty who cannot accept new students (AY2027)",
+    "The e3 guidelines expect high grades (e.g. 80% or 3.0/4.0) and an online interview is mandatory",
+    "MEXT (University Recommendation): the region encouraged this year is Southwest Asia, which does not include Thailand",
+    "No legged locomotion/RL lab found at Hokkaido, so a supervisor would have to come from a neighbouring field or the topic would change"
+  ],
+  "read": "Assessment: for legged/RL the Hokkaido path looks narrow because no matching lab was found. On funding, university-recommended MEXT seats are few (3+4), though a master's finishing in August 2029 can still target an October intake. Applicant numbers are not published, so difficulty cannot be quantified",
+  "unverified": [
+    "Number of applicants and admits for the e3 Special Selection by level",
+    "Number of MEXT (University Recommendation) applicants and the pass rate",
+    "Lab-level figures for legged/RL (no such lab found)"
+  ]
+}

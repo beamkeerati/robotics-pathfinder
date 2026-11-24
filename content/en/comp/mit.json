@@ -1,0 +1,68 @@
+{
+  "inst": "mit",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "Number of applications to all MIT graduate programmes (master's, PhD, professional combined)",
+      "value": "About 40,000 applications in 2024 ('just over 40,000')",
+      "year": "2024",
+      "official": true,
+      "note": "Covers all programmes and all nationalities; EECS/MechE/AeroAstro not broken out",
+      "src": {
+        "title": "OGE – About MIT",
+        "url": "https://oge.mit.edu/graduate-admissions/about-mit/"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "New graduate students per year and currently enrolled",
+      "value": "~2,000 enter graduate programmes per year · ~7,344 currently enrolled",
+      "year": "2026",
+      "official": true,
+      "note": "The page does not state an acceptance rate; both figures cover all programmes (I did not compute an acceptance rate myself)",
+      "src": {
+        "title": "OGE – About MIT",
+        "url": "https://oge.mit.edu/graduate-admissions/about-mit/"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "EECS – total number of PhD students in the department",
+      "value": "About 700 (largest department in School of Engineering)",
+      "year": "2026",
+      "official": true,
+      "note": "Not the number admitted per year",
+      "src": {
+        "title": "EECS – Admission Process",
+        "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/"
+      }
+    },
+    {
+      "level": "intern",
+      "what": "MSRP 2027 – GPA criterion for typical participants",
+      "value": "GPA ≥ 3.5 'typical among admitted participants'; only undergrads enrolled in the US",
+      "year": "2027",
+      "official": true,
+      "note": "Beam does not meet the criteria; number of applicants not published",
+      "src": {
+        "title": "MSRP – FAQ",
+        "url": "https://oge.mit.edu/msrp/frequently-asked-questions/"
+      }
+    }
+  ],
+  "signals": [
+    "EECS FAQ: 'Admission is extremely competitive' and it does not accept extra materials (awards, papers, extra letters) because of the volume of applications",
+    "AeroAstro: 'will not admit more students than faculty can advise', even with an excellent record — admission depends on professors' openings",
+    "Robot Locomotion Group, Biomimetics and REx Lab say to make contact only 'after admission'; EECS forbids professors from discussing funding/advising with people not yet admitted",
+    "There is no terminal master's in EECS; anyone entering EECS must compete for the PhD directly",
+    "MIT itself states that aid for international students may be limited and RA/TA pay may not cover living costs in Boston"
+  ],
+  "read": "Assessment (not a fact): MIT is among the most competitive places and no acceptance-rate statistics for EECS/MechE/AeroAstro were found; for Beam, who will finish the master's at Kookmin, the December 2028 round is the one to apply to, which will depend mainly on research output (ICRA/IROS/RA-L) and recommendation letters. An internship during the master's would almost require an invitation from a professor, since MSRP is closed to him.",
+  "unverified": [
+    "Applicant/admit/enrolment statistics by department (EECS, MechE, AeroAstro)",
+    "PhD acceptance rate for international students only",
+    "Number of visiting students per year",
+    "Postdoc / job statistics"
+  ]
+}

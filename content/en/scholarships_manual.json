@@ -1,0 +1,169 @@
+{
+ "note": "Hand-entered awards read directly from the funder's own announcement pages (same shape as scholarships.json; src = official). Past rounds are kept on purpose: the site shows them as the latest closed round and projects the next one.",
+ "checked": "2026-11-24",
+ "scholarships": [
+  {
+   "id": "pit-ntu-2027",
+   "src": "official",
+   "title": "HRH Scholarship for a PhD at NTU, academic year 2027 (HRH–NTU Scholarship)",
+   "org": "The Foundation for the Promotion of Information Technology under the Initiative of Her Royal Highness Princess Maha Chakri Sirindhorn (princess-it.org)",
+   "cc": "SG",
+   "country": "Singapore",
+   "levels": [
+    "phd"
+   ],
+   "deadline": "2026-12-06",
+   "deadline_type": "date",
+   "open": "2026-10-05",
+   "amount": "SGD 3,000 per month, rising to SGD 3,500 after passing the Qualifying Exam",
+   "cover": "Tuition fees waived · up to 4 years · no obligation to repay the scholarship · English-taught programme",
+   "slots": "5 scholarships",
+   "fee": "",
+   "link": "https://www.princess-it.org/scholarship/ntu/2027-ntu/2027-ntu-announce-apply/",
+   "inst": [
+    "ntu"
+   ],
+   "host": "",
+   "why": "Open in 10 fields, including the School of Mechanical and Aerospace Engineering (MAE), the School of Electrical and Electronic Engineering (EEE) and the College of Computing and Data Science · For Thai nationals, selected through the Foundation"
+  },
+  {
+   "id": "pit-xjtu-2026",
+   "src": "official",
+   "title": "HRH Scholarship for a master's at XJTU, academic year 2026 (HRH–XJTU Scholarship)",
+   "org": "The Foundation for the Promotion of Information Technology under the Initiative of Her Royal Highness Princess Maha Chakri Sirindhorn (princess-it.org)",
+   "cc": "CN",
+   "country": "China",
+   "levels": [
+    "ms"
+   ],
+   "deadline": "2026-01-30",
+   "deadline_type": "date",
+   "open": "2025-12-13",
+   "amount": "CNY 3,000 per month",
+   "cover": "A China Scholarship Council (CSC) scholarship: tuition fees, on-campus housing and health insurance waived · up to 2 years (3 years in some fields) · no obligation to repay the scholarship · English-taught programme",
+   "slots": "3 scholarships",
+   "fee": "",
+   "link": "https://www.princess-it.org/scholarship/xjtu/2026-xjtu-announce-apply/",
+   "inst": [
+    "xjtu"
+   ],
+   "host": "",
+   "why": "Open in 8 fields, including Mechanical Engineering, Control Science and Engineering, Computer Science and Technology and Electrical Engineering · For Thai nationals, selected through the Foundation · The 2026 round has closed (results announced 4 Apr 2026)"
+  },
+  {
+   "id": "pit-skoltech-2026",
+   "src": "official",
+   "title": "HRH Scholarship for a master's at Skoltech, academic year 2026 (HRH–Skoltech Scholarship)",
+   "org": "The Foundation for the Promotion of Information Technology under the Initiative of Her Royal Highness Princess Maha Chakri Sirindhorn (princess-it.org)",
+   "cc": "RU",
+   "country": "Russia",
+   "levels": [
+    "ms"
+   ],
+   "deadline": "2026-04-24",
+   "deadline_type": "date",
+   "open": "2025-12-06",
+   "amount": "Monthly living costs (the announcement does not state the amount)",
+   "cover": "Tuition fees waived · health and travel insurance · life and accident insurance · international travel costs · up to 2 years · no obligation to repay the scholarship",
+   "slots": "3 scholarships",
+   "fee": "",
+   "link": "https://www.princess-it.org/scholarship/skoltech/2026-skoltech-announce-apply/",
+   "inst": [
+    "skoltech"
+   ],
+   "host": "",
+   "why": "Open in 3 fields: Energy Systems, Materials Science, Data Science — no robotics field directly · For Thai nationals, selected through the Foundation · The 2026 round has closed"
+  },
+  {
+   "id": "pit-skku-history",
+   "src": "official",
+   "title": "HRH Scholarship for a PhD and postdoctoral research at SKKU (2015–2018 rounds)",
+   "org": "The Foundation for the Promotion of Information Technology under the Initiative of Her Royal Highness Princess Maha Chakri Sirindhorn (princess-it.org)",
+   "cc": "KR",
+   "country": "South Korea",
+   "levels": [
+    "phd",
+    "postdoc"
+   ],
+   "deadline": "",
+   "deadline_type": "varies_by_faculty",
+   "open": "",
+   "amount": "Up to 5 PhD scholarships per year and up to 5 postdoctoral research scholarships per year",
+   "cover": "SKKU offered the scholarships for 4 years (2015–2018) in 3 nanotechnology fields: Graphene, Supercapacitor, Three-dimensional printing technology",
+   "slots": "",
+   "fee": "",
+   "link": "https://www.princess-it.org/scholarship/skku/",
+   "inst": [
+    "skku"
+   ],
+   "host": "",
+   "why": "The Foundation's page has no announcement for a new round — kept as a record that scholarships of this kind once existed. Ask scholarship@princess-it.org whether it is still open · Not a robotics field"
+  },
+  {
+   "id": "pit-sutd-2026t2",
+   "src": "official",
+   "title": "HRH Scholarship for a PhD at SUTD, academic year 2026, term 2 (HRH–SUTD Scholarship)",
+   "org": "The Foundation for the Promotion of Information Technology under the Initiative of Her Royal Highness Princess Maha Chakri Sirindhorn (princess-it.org)",
+   "cc": "SG",
+   "country": "Singapore",
+   "levels": [
+    "phd"
+   ],
+   "deadline": "2026-09-04",
+   "deadline_type": "date",
+   "open": "2026-07-31",
+   "amount": "SGD 3,100 per month, rising to SGD 3,600 after passing the Qualifying Exam",
+   "cover": "Tuition fees waived · up to 4 years · no obligation to repay the scholarship · English-taught programme",
+   "slots": "2 scholarships",
+   "fee": "",
+   "link": "https://www.princess-it.org/scholarship/sutd/term2-2026-sutd-announce-apply/",
+   "inst": [],
+   "host": "Singapore University of Technology and Design (SUTD)",
+   "why": "Open in 4 groups: Engineering Product Development (EPD), Engineering Systems and Design (ESD), Information Systems Technology and Design (ISTD), Science, Mathematics and Technology (SMT) · Bachelor's GPA of at least 3.25 required · Term 1 and term 2 rounds every year"
+  },
+  {
+   "id": "pit-ucd-2026",
+   "src": "official",
+   "title": "HRH Scholarship for a master's at University College Dublin, academic year 2026 (HRH–UCD Scholarship)",
+   "org": "The Foundation for the Promotion of Information Technology under the Initiative of Her Royal Highness Princess Maha Chakri Sirindhorn (princess-it.org)",
+   "cc": "IE",
+   "country": "Ireland",
+   "levels": [
+    "ms"
+   ],
+   "deadline": "2026-04-10",
+   "deadline_type": "date",
+   "open": "2026-02-02",
+   "amount": "The university covers tuition fees",
+   "cover": "1-year master's programme · The Thai side (the Office of Her Royal Highness's affairs) covers living costs including accommodation · no obligation to repay the scholarship",
+   "slots": "2 scholarships",
+   "fee": "",
+   "link": "https://www.princess-it.org/scholarship/ucd/2026-ucd-announce-apply/",
+   "inst": [],
+   "host": "University College Dublin (UCD)",
+   "why": "Open in the College of Engineering and Architecture, the College of Science and the School of Agriculture & Food Science · The 2026 round has closed"
+  },
+  {
+   "id": "pit-ustc-2027",
+   "src": "official",
+   "title": "HRH Scholarship for a master's at USTC, academic year 2027 (HRH–USTC Scholarship)",
+   "org": "The Foundation for the Promotion of Information Technology under the Initiative of Her Royal Highness Princess Maha Chakri Sirindhorn (princess-it.org)",
+   "cc": "CN",
+   "country": "China",
+   "levels": [
+    "ms"
+   ],
+   "deadline": "2027-01-10",
+   "deadline_type": "date",
+   "open": "2026-10-30",
+   "amount": "CNY 3,000 per month (about 13,500 baht) provided academic results meet the criteria",
+   "cover": "Tuition fees · health insurance · on-campus housing or a housing allowance · up to 3 years · international programme",
+   "slots": "4 scholarships",
+   "fee": "",
+   "link": "https://www.princess-it.org/scholarship/ustc/2027-ustc-announce-apply/",
+   "inst": [],
+   "host": "University of Science and Technology of China (USTC)",
+   "why": "The 2027 academic year is open in only 2 fields: Quantum Information Science and Chemistry — not a robotics field"
+  }
+ ]
+}

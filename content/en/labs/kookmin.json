@@ -1,0 +1,111 @@
+{
+  "inst": "kookmin",
+  "directory": {"title": "Kookmin University, College of Automotive Engineering / Graduate School of Automobile and Mobility, faculty & labs list (cms.kookmin.ac.kr/mobility-en)", "url": "https://cms.kookmin.ac.kr/mobility-en/research/professor.do"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "rclab",
+      "name": "Robotics & Control Lab (RC Lab / RcLab)",
+      "pi": "Baek-Kyu Cho",
+      "dept": "School of Mechanical Engineering",
+      "url": "https://rclab.kookmin.ac.kr/home",
+      "fields": ["legged", "humanoid", "rl", "control", "manipulation"],
+      "fit": "high",
+      "focus": "Lab of Prof. Baek-Kyu Cho (PhD KAIST 2009, director of the Humanoid Robot Research Center) working on legged robots: humanoid RoK-3 / RoK-Arm9, quadruped PongBot-R2 / PongBot-Q, RUBI (Segway-style self-balancing wheeled robot), MOBINN, plus wearable robots and lightweight robot arms; emphasis on control and leg mechanisms (parallel mechanisms) such as ADAPT, friction compensation for quadrupeds, and RL-based control for bipedal/balancing robots according to the publication list",
+      "members": "Postdoc 1 · PhD 5 · MS 11 · undergraduate researcher 9 · 26 in total, excluding the professor (counted from the Graduate Students page on 2026-11-24)",
+      "members_n": 26,
+      "intl": "The website is in English; names are written in roman letters and hangul; the Members page does not state nationality; there is a postdoc named Worasuchad Haomachai (only an observation from the name, not information stated on the website); the language used in the lab is not stated on the web",
+      "alumni": "24 people (MS 20 · PhD 4; 2016-2026) — Rainbow Robotics 4 · KIRO (Korea Institute of Robot & Convergence) 4 · Hyundai Motor Robotics Lab 2 · SNT Robotics 2 · ROBOTIS 2 · continued PhD at Kookmin 2 · Hyundai Rotem 1 · HD Hyundai Robotics 1 · Hyundai Doosan Infracore 1 · SWAN Robotics 1 · Shinsung Delta Tech 1 · listed only as 'collaborating researcher' 3; summary: mainly the Korean robotics/automotive industry, no one in the list went to a PhD abroad",
+      "join": "The home page announces openings for PhD, master's and year 3-4 bachelor's students / interns; contact baekkyucho@kookmin.ac.kr (Room 534 Engineering Hall) — the user has already been accepted into this lab via the GKS R&D track, Mechanical Engineering department",
+      "levels": ["intern", "ms", "phd", "postdoc"],
+      "recent": [
+        "Learning to Walk with Parallel Mechanisms: Robust Bipedal Locomotion via Topology Matrix Noise (Int. J. Precision Engineering and Manufacturing, 2026, accepted)",
+        "ADAPT: Advanced Differential and Agile Parallel Transmission Mechanism for High-Performance Humanoid Robots (IEEE RA-L, 2026)",
+        "Sim-to-Real Transfer of Learning-Based Control for a Flexible-Wheeled Balancing Robot via Physics-Informed Dynamics (IEEE Access vol. 14, 2026)"
+      ],
+      "src": [
+        {"title": "RcLab Home", "url": "https://rclab.kookmin.ac.kr/home"},
+        {"title": "RcLab Graduate Students (members)", "url": "https://rclab.kookmin.ac.kr/graduate-students/graduate-students"},
+        {"title": "RcLab Alumni", "url": "https://rclab.kookmin.ac.kr/graduate-students/almuni"},
+        {"title": "RcLab Professor", "url": "https://rclab.kookmin.ac.kr/graduate-students/professor"},
+        {"title": "RcLab Publication", "url": "https://rclab.kookmin.ac.kr/publication"}
+      ],
+      "unverified": ["nationality / number of international students", "language used inside the lab", "lab salary / RA", "details of whether RL is used in each robot's project (the Research page has some content)"]
+    },
+    {
+      "id": "arc",
+      "name": "Autonomous Robotics & Control Lab (ARC Lab)",
+      "pi": "Hyung-Tae Seo",
+      "dept": "School of Electrical Engineering",
+      "url": "https://arc.kookmin.ac.kr/people/",
+      "fields": ["control", "rl", "manipulation", "humanoid", "perception"],
+      "fit": "medium",
+      "focus": "New lab of Asst. Prof. Hyung-Tae Seo (KAIST bachelor's-master's-PhD, formerly at Samsung Advanced Institute of Technology), focusing on robust control theory, disturbance observers and learning-based control; members' topics include RL for manipulation, VLA, sim-to-real, MPC and bipedal robot control",
+      "members": "Researcher 1 · master's 2 · bachelor's 11 · 14 in total (People page)",
+      "members_n": 14,
+      "intl": "Not found on the web",
+      "alumni": "18 names (2024-2027), mostly bachelor's students who went on to graduate school (DGIST, Korea University, SKKU, Yonsei, Chungnam National) or industry (OnRobot Korea, Kortek, MDS Tech, Korea Automotive Technology Institute); not counted individually because this page gives a sample summary",
+      "join": "The website does not state vacancies or application steps; contact htseo@kookmin.ac.kr (Rm 709 Future Hall)",
+      "levels": ["intern", "ms", "phd"],
+      "recent": [],
+      "src": [{"title": "ARC Lab People", "url": "https://arc.kookmin.ac.kr/people/"}],
+      "unverified": ["robots/platforms used", "the lab's latest publications", "which department accepts GKS", "application steps and funding"]
+    },
+    {
+      "id": "ivsp",
+      "name": "Intelligent Vehicle Signal Processing Lab (IVSP Lab)",
+      "pi": "Jinwoo Yoo",
+      "dept": "College of Automotive Engineering / Graduate School of Automobile and Mobility",
+      "url": "https://ivsp.kookmin.ac.kr",
+      "fields": ["driving", "slam", "perception", "rl", "planning"],
+      "fit": "low",
+      "focus": "end-to-end autonomous driving, camera/LiDAR perception, path planning, reinforcement/imitation learning, Visual/LiDAR SLAM, HD maps; (not legged robots) according to the faculty list in the directory the PI is Jinwoo Yoo",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The home page says it is recruiting new members; graduate students can choose autonomous driving topics",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "IVSP Lab", "url": "https://ivsp.kookmin.ac.kr"},
+        {"title": "Mobility faculty directory", "url": "https://cms.kookmin.ac.kr/mobility-en/research/professor.do"}
+      ],
+      "unverified": ["PI name on the lab's own website (taken from the college directory)", "number of members", "alumni"]
+    },
+    {
+      "id": "vilab",
+      "name": "Vehicle Intelligence Lab (VILAB)",
+      "pi": "Yeonsik Kang",
+      "dept": "Graduate School of Automobile and Mobility",
+      "url": "https://vilab.kookmin.ac.kr",
+      "fields": ["driving", "control", "perception"],
+      "fit": "low",
+      "focus": "perception and control for autonomous vehicles, sensor fusion, radar tracking, nonlinear MPC (according to the college directory)",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The lab website announces openings for master's/PhD researchers regardless of bachelor's field, if interested in perception/control of self-driving vehicles",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "VILAB", "url": "https://vilab.kookmin.ac.kr"},
+        {"title": "Mobility faculty directory", "url": "https://cms.kookmin.ac.kr/mobility-en/research/professor.do"}
+      ],
+      "unverified": ["PI name on the lab's own website", "number of members", "alumni"]
+    }
+  ],
+  "funding": [
+    "GKS (Global Korea Scholarship) University Track: according to the NIIED 2026 guideline, Kookmin is Type A and is in the R&D program (Mechanical Engineering department quota 15, Electronics Engineering 15, Civil and Environmental Engineering 10); NIIED pays tuition (the university application/entrance fees are waived), airfare, 1 year of Korean language training and a monthly allowance (the 2026 guideline states 14,400,000 KRW/year during the language course and 16,560,000 KRW/year during the degree)",
+    "The Kookmin English page states GKS benefits as: master's = 1 year of Korean language + 2 years of degree, allowance 900,000 KRW/month (the figure on this page may be older than the 2026 guideline — go by the latest year's guideline); TOPIK 5-6 gets an extra 100,000 KRW/month; R&D programme students on a 100% English-taught curriculum are not paid the language training fee under the guideline",
+    "University scholarship for international students (new entrants, first semester only): Natural Science/Engineering tuition reduced 100% with TOPIK 6, 70% with TOPIK 5, 50% with TOPIK 4; Kookmin alumni get 50% — but GKS holders are not eligible to receive this scholarship in addition, and only one scholarship of this kind is allowed",
+    "Lab support (RA stipend) of RC Lab: not found on the web"
+  ],
+  "funding_src": [
+    {"title": "Kookmin English: GKS for graduate applicants", "url": "https://english.kookmin.ac.kr/admissions/scholarship"},
+    {"title": "Kookmin English: Graduate admissions (scholarships for international students)", "url": "https://english.kookmin.ac.kr/admissions/graduate"},
+    {"title": "NIIED 2026 GKS-G Application Guidelines (copy hosted on esteri.it)", "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"}
+  ],
+  "notes": "The user has already been accepted at Kookmin (GKS R&D track, RC Lab). RC Lab member and alumni numbers were counted from the web pages on 2026-11-24; some alumni (Wonsuk Ji, master's 2016) are also still PhD students in the lab, so they are counted in both lists. The Professor page does not state personal research topics. Other labs at Kookmin directly related to robotics are few: ARC Lab (electrical) and the autonomous driving group of the College of Automotive Engineering; the automotive college directory also has FMCL (Suwon Lee, path planning/guidance/UAM) and the Intelligence and Interaction Lab (Sang Hun Lee), which are not entered in full because their lab websites were not fully checked."
+}

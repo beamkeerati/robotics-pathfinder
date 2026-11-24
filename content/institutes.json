@@ -1,0 +1,2204 @@
+{
+ "institutes": [
+  {
+   "id": "kmutt",
+   "nm": "KMUTT",
+   "full": "King Mongkut's University of Technology Thonburi",
+   "cc": "TH",
+   "region": "sea",
+   "city": "กรุงเทพฯ · ไทย",
+   "lat": 13.6513,
+   "lon": 100.4964,
+   "kind": "home",
+   "site": "www.kmutt.ac.th",
+   "rank": "",
+   "labs": "",
+   "group": "home",
+   "tracks": {
+    "ug": {
+     "st": "home",
+     "pill": "ฐานปัจจุบัน · จบ ป.ตรี วิศวกรรม",
+     "ev": [
+      "ฐานปัจจุบัน (ป.ตรี วิศวกรรม)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kookmin",
+   "nm": "KMU",
+   "full": "Kookmin University",
+   "cc": "KR",
+   "region": "kr",
+   "city": "โซล · เกาหลีใต้",
+   "lat": 37.6109,
+   "lon": 126.997,
+   "kind": "institute",
+   "site": "www.kookmin.ac.kr",
+   "rank": "1001–1200",
+   "labs": "",
+   "group": "applied",
+   "tracks": {
+    "ms": {
+     "st": "won",
+     "pill": "เลือกแล้ว · กำลังเรียน (ทุน GKS)",
+     "ielts": "ไม่บังคับ",
+     "fund": "GKS-G",
+     "ev": [
+      "ตัดสินใจเรียน ป.โท ที่นี่ด้วยทุน GKS-G (R&D Track) — RC Lab ของ Prof. Baek-Kyu Cho",
+      "เรียนภาษาเกาหลีที่ Kookmin ก.ย. 2026 – ส.ค. 2027 แล้วเรียน ป.โท ก.ย. 2027 – ส.ค. 2029",
+      "อีเมล “Congratulations!” — ผ่าน GKS R&D Track",
+      "Certificate of Admission ออกแล้ว · ถึงขั้นเตรียมวีซ่า",
+      "สัมภาษณ์แล้ว (KMU interview)",
+      "ไกด์ 2026: ไม่บังคับผลภาษา — ประเมินผ่านสัมภาษณ์ · TOPIK 4–6 ได้ส่วนลดค่าเรียน 30–100%"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sjtu",
+   "nm": "SJTU",
+   "full": "Shanghai Jiao Tong University",
+   "cc": "CN",
+   "region": "cn",
+   "city": "เซี่ยงไฮ้ · จีน",
+   "lat": 31.0252,
+   "lon": 121.4337,
+   "kind": "institute",
+   "site": "www.sjtu.edu.cn",
+   "rank": "47 · C9",
+   "labs": "",
+   "group": "applied",
+   "tracks": {
+    "ms": {
+     "st": "closed",
+     "pill": "ติดแบบไม่มีทุน · ไม่ไป",
+     "ielts": "6.0",
+     "fund": "SJTU Scholarship",
+     "ev": [
+      "ผลรอบ 2026: ได้ที่เรียนแต่ไม่ได้ทุน จึงเลือก Kookmin (GKS)",
+      "ผ่าน Initial Review ของ Global College",
+      "สัมภาษณ์แล้ว · ส่งเอกสารทุนแล้ว (Commitment Letter)",
+      "ติดต่อแล็บแล้ว: RAP Lab (อีเมล Prospective Student)",
+      "แล็บสาย legged: ทีม Feng Gao (hexapod Qingzhui · skiing robot)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "skoltech",
+   "nm": "SKOLTECH",
+   "full": "Skoltech",
+   "cc": "RU",
+   "region": "eu",
+   "city": "มอสโก · รัสเซีย",
+   "lat": 55.6983,
+   "lon": 37.3597,
+   "kind": "institute",
+   "site": "www.skoltech.ru",
+   "rank": "",
+   "labs": "",
+   "group": "applied",
+   "tracks": {
+    "ms": {
+     "st": "closed",
+     "pill": "ได้ทุน · สละสิทธิ์",
+     "ielts": "มีผลแล้ว",
+     "fund": "HRH + Direct",
+     "ev": [
+      "ผลรอบ 2026: ได้ทุน แต่สละสิทธิ์เพื่อไป Kookmin (GKS)",
+      "Scholarship Confirmation ลงนามแล้ว (มิ.ย. 2026)",
+      "ยื่น 2 ช่องทาง: ทุน HRH + สมัครตรง",
+      "สัมภาษณ์แล้ว (Skoltech interview)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "xjtu",
+   "nm": "XJTU",
+   "full": "Xi'an Jiaotong University",
+   "cc": "CN",
+   "region": "cn",
+   "city": "ซีอาน · จีน",
+   "lat": 34.2473,
+   "lon": 108.9838,
+   "kind": "institute",
+   "site": "www.xjtu.edu.cn",
+   "rank": "305 · C9",
+   "labs": "",
+   "group": "applied",
+   "tracks": {
+    "ms": {
+     "st": "closed",
+     "pill": "ยื่นรอบ 2026 · จบรอบแล้ว",
+     "ielts": "6.0",
+     "fund": "HRH · CSC",
+     "ev": [
+      "รอบ 2026 จบแล้ว — เลือก Kookmin (GKS)",
+      "ยื่นผ่านระบบ XJTU + ทุน HRH + CSC",
+      "สัมภาษณ์แล้ว (XJTU interview)",
+      "ส่งเอกสารรอบ 2 แล้ว (ไปรษณีย์ + ระบบ)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dgist",
+   "nm": "DGIST",
+   "full": "DGIST",
+   "cc": "KR",
+   "region": "kr",
+   "city": "แทกู · เกาหลีใต้",
+   "lat": 35.7006,
+   "lon": 128.4586,
+   "kind": "institute",
+   "site": "www.dgist.ac.kr",
+   "rank": "370",
+   "labs": "",
+   "group": "applied",
+   "tracks": {
+    "ms": {
+     "st": "closed",
+     "pill": "ยื่นรอบ 2026 · จบรอบแล้ว",
+     "ielts": "ไม่มีขั้นต่ำ",
+     "fund": "",
+     "ev": [
+      "รอบ 2026 จบแล้ว — เลือก Kookmin (GKS)",
+      "เอกสารครบชุด (พาสปอร์ต · ทรานสคริปต์ · ใบจบ)",
+      "มีไฟล์ใบสมัครจากระบบรับสมัคร (2026 Fall)",
+      "ไกด์ 2026: ผลภาษาอังกฤษเป็น optional และไม่กำหนดขั้นต่ำ (ตรงกับ X ในโน้ต)"
+     ]
+    },
+    "postdoc": {
+     "st": "listed",
+     "pill": "ในลิสต์ · InnoCORE postdoc",
+     "fund": "USD 66,000/ปี (ฐาน)",
+     "ev": [
+      "ตรวจจากเว็บทางการ 24 พ.ย. 2026 — ข้อมูลรอบแรกจากข่าวประชาสัมพันธ์ มิ.ย. 2025",
+      "InnoCORE Postdoctoral Fellowship: โครงการของกระทรวง Science and ICT (MSIT) ร่วมกับ KAIST, GIST, DGIST และ UNIST · เปิดตัว 16 มิ.ย. 2025 · งบราว USD 222 ล้านใน 5 ปี · เป้ารับ postdoc 400 คน ใน 8 research clusters ด้าน AI-convergent S&T",
+      "เงินเดือนพื้นฐาน USD 66,000 ต่อปี (ตามข่าวปี 2025) + โอกาสทุนเพิ่มจากงานวิจัยและภาคอุตสาหกรรม · ประกาศของแล็บ KAIST แห่งหนึ่งระบุ KRW 90,000,000 ต่อปี — ตรวจตัวเลขกับกลุ่มที่สมัครอีกครั้ง",
+      "คุณสมบัติ: ต้องมี PhD สาย STEM หรือกำลังจะจบ (รอบ 2025 กำหนดจบภายใน ส.ค. 2025) — ผู้จบ ป.โท ยังสมัครไม่ได้",
+      "สมัครผ่าน innocore-jobfair.com · ติดต่อ innocore@kaist.ac.kr · มี job fair ต่างประเทศพร้อมสัมภาษณ์กับกลุ่มวิจัย",
+      "ยังไม่ยืนยัน: รายชื่อกลุ่มวิจัยรอบ 2026 (ผลค้นกล่าวถึงกลุ่ม POLAR-AI — Physical-AI Operated Locomotion and Autonomous Robotics in Extreme Environments รับ 25 คน แต่เปิดต้นฉบับไม่ได้), deadline และรอบปี 2027"
+     ],
+     "src": [
+      {
+       "title": "Korea Herald — InnoCORE launch (มิ.ย. 2025)",
+       "url": "https://www.koreaherald.com/article/10510559"
+      },
+      {
+       "title": "InnoCORE job fair (เว็บทางการ)",
+       "url": "https://www.innocore-jobfair.com"
+      },
+      {
+       "title": "Business Wire — InnoCORE 2026 (เม.ย. 2026)",
+       "url": "https://www.businesswire.com/news/home/20260422655515/en/"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "postech",
+   "nm": "POSTECH",
+   "full": "POSTECH",
+   "cc": "KR",
+   "region": "kr",
+   "city": "โพฮัง · เกาหลีใต้",
+   "lat": 36.0104,
+   "lon": 129.3217,
+   "kind": "institute",
+   "site": "www.postech.ac.kr",
+   "rank": "102",
+   "labs": "",
+   "group": "applied",
+   "tracks": {
+    "ms": {
+     "st": "closed",
+     "pill": "ยื่นรอบ 2026 · จบรอบแล้ว",
+     "ielts": "6.0",
+     "fund": "",
+     "ev": [
+      "รอบ 2026 จบแล้ว — เลือก Kookmin (GKS)",
+      "ยื่นสมัครเข้าแล็บ: Application + Research Statement",
+      "แนบ CV + Research Portfolio + IELTS",
+      "เกณฑ์อังกฤษ (ไกด์ 2026): IELTS 6.0 — waive ได้ด้วยหนังสือรับรองหลักสูตรอังกฤษ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "vistec",
+   "nm": "VISTEC",
+   "full": "VISTEC",
+   "cc": "TH",
+   "region": "sea",
+   "city": "วังจันทร์ · ระยอง",
+   "lat": 13.0019,
+   "lon": 101.4103,
+   "kind": "institute",
+   "site": "www.vistec.ac.th",
+   "rank": "",
+   "labs": "School of IST — AI/ML เด่นสุดในไทย (WangchanBERTa · BCI)",
+   "group": "ไทย",
+   "gnote": "เพิ่ม VISTEC ตามคำขอ",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "6.0",
+     "fund": "ทุนเต็ม 100% ทุกคนที่ติด — ค่าเรียน + ค่าครองชีพ + ประกัน (สถาบันกลุ่ม ปตท.)",
+     "ev": [
+      "บัณฑิตล้วน (โท-เอก) ไม่อยู่ใน QS แต่ผลงานวิจัยต่อหัวแรง · รับ TOEFL 80 / CU-TEP 80 แทนได้ ยื่นตามหลังได้ถึงวันสัมภาษณ์"
+     ]
+    }
+   }
+  },
+  {
+   "id": "snu",
+   "nm": "SNU",
+   "full": "Seoul National University",
+   "cc": "KR",
+   "region": "kr",
+   "city": "โซล",
+   "lat": 37.46,
+   "lon": 126.9519,
+   "kind": "institute",
+   "site": "www.snu.ac.kr",
+   "rank": "38",
+   "labs": "",
+   "group": "เกาหลีใต้ — กลุ่ม A",
+   "gnote": "A = ดีมาก · ดัง · อยู่ในเมือง (ตามโน้ต)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "6.0",
+     "fund": "",
+     "ev": [
+      "ยืดหยุ่น: ใช้ TOPIK 3+ หรือหนังสือรับรองหลักสูตรสอนเป็นอังกฤษแทนได้ · TOEIC ใช้ไม่ได้ (ไกด์ Fall 2026)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "koreauniv",
+   "nm": "KOREA U",
+   "full": "Korea University",
+   "cc": "KR",
+   "region": "kr",
+   "city": "โซล",
+   "lat": 37.5895,
+   "lon": 127.0323,
+   "kind": "institute",
+   "site": "www.korea.edu",
+   "rank": "61",
+   "labs": "",
+   "group": "เกาหลีใต้ — กลุ่ม A",
+   "gnote": "A = ดีมาก · ดัง · อยู่ในเมือง (ตามโน้ต)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "5.5",
+     "fund": "",
+     "ev": [
+      "เกณฑ์ต่ำสุดในกลุ่ม (ไกด์ Spring 2027) · waive ได้หลายทาง / TOPIK 3+ ก็ได้ · แต่ทุน KU ต้อง IELTS 7.0 (A) / 6.0 (B)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kaist",
+   "nm": "KAIST",
+   "full": "KAIST",
+   "cc": "KR",
+   "region": "kr",
+   "city": "แทจ็อน",
+   "lat": 36.3741,
+   "lon": 127.365,
+   "kind": "institute",
+   "site": "www.kaist.ac.kr",
+   "rank": "53 (QS25)",
+   "labs": "",
+   "group": "เกาหลีใต้ — กลุ่ม A",
+   "gnote": "A = ดีมาก · ดัง · อยู่ในเมือง (ตามโน้ต)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "6.5",
+     "fund": "",
+     "ev": [
+      "บังคับยื่นผลภาษาจริง ไม่มีทางเลือก TOPIK · TOEIC 720 แทนได้ · โดนงดจัดอันดับใน QS26 — QS27 กลับมาที่ 65"
+     ]
+    },
+    "postdoc": {
+     "st": "listed",
+     "pill": "ในลิสต์ · InnoCORE postdoc",
+     "fund": "USD 66,000/ปี (ฐาน)",
+     "ev": [
+      "ตรวจจากเว็บทางการ 24 พ.ย. 2026 — ข้อมูลรอบแรกจากข่าวประชาสัมพันธ์ มิ.ย. 2025",
+      "InnoCORE Postdoctoral Fellowship: โครงการของกระทรวง Science and ICT (MSIT) ร่วมกับ KAIST, GIST, DGIST และ UNIST · เปิดตัว 16 มิ.ย. 2025 · งบราว USD 222 ล้านใน 5 ปี · เป้ารับ postdoc 400 คน ใน 8 research clusters ด้าน AI-convergent S&T",
+      "เงินเดือนพื้นฐาน USD 66,000 ต่อปี (ตามข่าวปี 2025) + โอกาสทุนเพิ่มจากงานวิจัยและภาคอุตสาหกรรม · ประกาศของแล็บ KAIST แห่งหนึ่งระบุ KRW 90,000,000 ต่อปี — ตรวจตัวเลขกับกลุ่มที่สมัครอีกครั้ง",
+      "คุณสมบัติ: ต้องมี PhD สาย STEM หรือกำลังจะจบ (รอบ 2025 กำหนดจบภายใน ส.ค. 2025) — ผู้จบ ป.โท ยังสมัครไม่ได้",
+      "สมัครผ่าน innocore-jobfair.com · ติดต่อ innocore@kaist.ac.kr · มี job fair ต่างประเทศพร้อมสัมภาษณ์กับกลุ่มวิจัย",
+      "ยังไม่ยืนยัน: รายชื่อกลุ่มวิจัยรอบ 2026 (ผลค้นกล่าวถึงกลุ่ม POLAR-AI — Physical-AI Operated Locomotion and Autonomous Robotics in Extreme Environments รับ 25 คน แต่เปิดต้นฉบับไม่ได้), deadline และรอบปี 2027"
+     ],
+     "src": [
+      {
+       "title": "Korea Herald — InnoCORE launch (มิ.ย. 2025)",
+       "url": "https://www.koreaherald.com/article/10510559"
+      },
+      {
+       "title": "InnoCORE job fair (เว็บทางการ)",
+       "url": "https://www.innocore-jobfair.com"
+      },
+      {
+       "title": "Business Wire — InnoCORE 2026 (เม.ย. 2026)",
+       "url": "https://www.businesswire.com/news/home/20260422655515/en/"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "skku",
+   "nm": "SKKU",
+   "full": "Sungkyunkwan University",
+   "cc": "KR",
+   "region": "kr",
+   "city": "ซูว็อน",
+   "lat": 37.2936,
+   "lon": 126.9748,
+   "kind": "institute",
+   "site": "www.skku.edu",
+   "rank": "126",
+   "labs": "",
+   "group": "เกาหลีใต้ — กลุ่ม A",
+   "gnote": "A = ดีมาก · ดัง · อยู่ในเมือง (ตามโน้ต)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "แล้วแต่ภาค",
+     "fund": "",
+     "ev": [
+      "ภาควิศวะระบุแค่ Certificate of English Proficiency ไม่มีตัวเลข + ต้องติดต่ออาจารย์ที่ปรึกษาล่วงหน้า (ไกด์ Fall 2026)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gist",
+   "nm": "GIST",
+   "full": "GIST",
+   "cc": "KR",
+   "region": "kr",
+   "city": "ควังจู",
+   "lat": 35.2291,
+   "lon": 126.8435,
+   "kind": "institute",
+   "site": "www.gist.ac.kr",
+   "rank": "385",
+   "labs": "",
+   "group": "เกาหลีใต้ — กลุ่ม A",
+   "gnote": "A = ดีมาก · ดัง · อยู่ในเมือง (ตามโน้ต)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "6.5",
+     "fund": "",
+     "ev": [
+      "ขั้นต่ำแข็ง: IELTS Academic 6.5 — เข้มสุดในกลุ่ม · มีทาง conditional admission แล้วส่งผลใน 6 เดือน"
+     ]
+    },
+    "postdoc": {
+     "st": "listed",
+     "pill": "ในลิสต์ · InnoCORE postdoc",
+     "fund": "USD 66,000/ปี (ฐาน)",
+     "ev": [
+      "ตรวจจากเว็บทางการ 24 พ.ย. 2026 — ข้อมูลรอบแรกจากข่าวประชาสัมพันธ์ มิ.ย. 2025",
+      "InnoCORE Postdoctoral Fellowship: โครงการของกระทรวง Science and ICT (MSIT) ร่วมกับ KAIST, GIST, DGIST และ UNIST · เปิดตัว 16 มิ.ย. 2025 · งบราว USD 222 ล้านใน 5 ปี · เป้ารับ postdoc 400 คน ใน 8 research clusters ด้าน AI-convergent S&T",
+      "เงินเดือนพื้นฐาน USD 66,000 ต่อปี (ตามข่าวปี 2025) + โอกาสทุนเพิ่มจากงานวิจัยและภาคอุตสาหกรรม · ประกาศของแล็บ KAIST แห่งหนึ่งระบุ KRW 90,000,000 ต่อปี — ตรวจตัวเลขกับกลุ่มที่สมัครอีกครั้ง",
+      "คุณสมบัติ: ต้องมี PhD สาย STEM หรือกำลังจะจบ (รอบ 2025 กำหนดจบภายใน ส.ค. 2025) — ผู้จบ ป.โท ยังสมัครไม่ได้",
+      "สมัครผ่าน innocore-jobfair.com · ติดต่อ innocore@kaist.ac.kr · มี job fair ต่างประเทศพร้อมสัมภาษณ์กับกลุ่มวิจัย",
+      "ยังไม่ยืนยัน: รายชื่อกลุ่มวิจัยรอบ 2026 (ผลค้นกล่าวถึงกลุ่ม POLAR-AI — Physical-AI Operated Locomotion and Autonomous Robotics in Extreme Environments รับ 25 คน แต่เปิดต้นฉบับไม่ได้), deadline และรอบปี 2027"
+     ],
+     "src": [
+      {
+       "title": "Korea Herald — InnoCORE launch (มิ.ย. 2025)",
+       "url": "https://www.koreaherald.com/article/10510559"
+      },
+      {
+       "title": "InnoCORE job fair (เว็บทางการ)",
+       "url": "https://www.innocore-jobfair.com"
+      },
+      {
+       "title": "Business Wire — InnoCORE 2026 (เม.ย. 2026)",
+       "url": "https://www.businesswire.com/news/home/20260422655515/en/"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "unist",
+   "nm": "UNIST",
+   "full": "UNIST",
+   "cc": "KR",
+   "region": "kr",
+   "city": "อุลซัน",
+   "lat": 35.5719,
+   "lon": 129.1897,
+   "kind": "institute",
+   "site": "www.unist.ac.kr",
+   "rank": "310",
+   "labs": "",
+   "group": "เกาหลีใต้ — กลุ่ม A",
+   "gnote": "A = ดีมาก · ดัง · อยู่ในเมือง (ตามโน้ต)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "ไม่มีขั้นต่ำ",
+     "fund": "",
+     "ev": [
+      "บังคับยื่นผลภาษา แต่ไกด์ทางการไม่กำหนดขั้นต่ำ (TOEIC/OPIc ก็ได้ · เลข 5.5 ในเน็ตไม่ใช่ทางการ) · เก็บไกด์ไว้แล้วในโฟลเดอร์"
+     ]
+    },
+    "postdoc": {
+     "st": "listed",
+     "pill": "ในลิสต์ · InnoCORE postdoc",
+     "fund": "USD 66,000/ปี (ฐาน)",
+     "ev": [
+      "ตรวจจากเว็บทางการ 24 พ.ย. 2026 — ข้อมูลรอบแรกจากข่าวประชาสัมพันธ์ มิ.ย. 2025",
+      "InnoCORE Postdoctoral Fellowship: โครงการของกระทรวง Science and ICT (MSIT) ร่วมกับ KAIST, GIST, DGIST และ UNIST · เปิดตัว 16 มิ.ย. 2025 · งบราว USD 222 ล้านใน 5 ปี · เป้ารับ postdoc 400 คน ใน 8 research clusters ด้าน AI-convergent S&T",
+      "เงินเดือนพื้นฐาน USD 66,000 ต่อปี (ตามข่าวปี 2025) + โอกาสทุนเพิ่มจากงานวิจัยและภาคอุตสาหกรรม · ประกาศของแล็บ KAIST แห่งหนึ่งระบุ KRW 90,000,000 ต่อปี — ตรวจตัวเลขกับกลุ่มที่สมัครอีกครั้ง",
+      "คุณสมบัติ: ต้องมี PhD สาย STEM หรือกำลังจะจบ (รอบ 2025 กำหนดจบภายใน ส.ค. 2025) — ผู้จบ ป.โท ยังสมัครไม่ได้",
+      "สมัครผ่าน innocore-jobfair.com · ติดต่อ innocore@kaist.ac.kr · มี job fair ต่างประเทศพร้อมสัมภาษณ์กับกลุ่มวิจัย",
+      "ยังไม่ยืนยัน: รายชื่อกลุ่มวิจัยรอบ 2026 (ผลค้นกล่าวถึงกลุ่ม POLAR-AI — Physical-AI Operated Locomotion and Autonomous Robotics in Extreme Environments รับ 25 คน แต่เปิดต้นฉบับไม่ได้), deadline และรอบปี 2027"
+     ],
+     "src": [
+      {
+       "title": "Korea Herald — InnoCORE launch (มิ.ย. 2025)",
+       "url": "https://www.koreaherald.com/article/10510559"
+      },
+      {
+       "title": "InnoCORE job fair (เว็บทางการ)",
+       "url": "https://www.innocore-jobfair.com"
+      },
+      {
+       "title": "Business Wire — InnoCORE 2026 (เม.ย. 2026)",
+       "url": "https://www.businesswire.com/news/home/20260422655515/en/"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "pnu",
+   "nm": "PNU",
+   "full": "Pusan National University",
+   "cc": "KR",
+   "region": "kr",
+   "city": "ปูซาน",
+   "lat": 35.2335,
+   "lon": 129.079,
+   "kind": "institute",
+   "site": "www.pusan.ac.kr",
+   "rank": "473",
+   "labs": "",
+   "group": "เกาหลีใต้ — กลุ่ม B",
+   "gnote": "B = ภูมิภาค (ตามโน้ต)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "5.5",
+     "fund": "",
+     "ev": [
+      "ใช้ TOPIK 3 แทนได้ หรือ waive ทั้งหมดด้วย Form 3 (อาจารย์ที่ปรึกษาเซ็น) · วิศวะใช้เกณฑ์ทั่วไป (ไกด์ Fall 2026)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "seoultech",
+   "nm": "SEOULTECH",
+   "full": "SeoulTech",
+   "cc": "KR",
+   "region": "kr",
+   "city": "โซล",
+   "lat": 37.6324,
+   "lon": 127.0775,
+   "kind": "institute",
+   "site": "www.seoultech.ac.kr",
+   "rank": "1001–1200",
+   "labs": "",
+   "group": "เกาหลีใต้ — กลุ่ม B",
+   "gnote": "B = ภูมิภาค (ตามโน้ต)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "ไม่กำหนด",
+     "fund": "",
+     "ev": [
+      "วิศวะสายปกติไม่กำหนดคะแนนภาษา (คัดเอกสาร+สัมภาษณ์) · English-track ถึงจะขอ IELTS 5.5–6.0 (ไกด์ Fall 2026)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tsinghua",
+   "nm": "TSINGHUA",
+   "full": "Tsinghua University",
+   "cc": "CN",
+   "region": "cn",
+   "city": "ปักกิ่ง",
+   "lat": 40.0003,
+   "lon": 116.3264,
+   "kind": "institute",
+   "site": "www.tsinghua.edu.cn",
+   "rank": "17",
+   "labs": "Robot Control Lab (Mingguo Zhao — Chief Scientist ของ Booster Robotics) — biped/humanoid",
+   "group": "จีน — C9",
+   "gnote": "ทุน: CSC · ทุนเมือง · ทุนมหาลัย · จ่ายเอง — CSC ใช้ได้แค่ 1 มหาลัย (ตามโน้ต)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "6.5",
+     "fund": "CSC · Beijing Govt Scholarship",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "zju",
+   "nm": "ZJU",
+   "full": "Zhejiang University",
+   "cc": "CN",
+   "region": "cn",
+   "city": "หางโจว",
+   "lat": 30.2636,
+   "lon": 120.1219,
+   "kind": "institute",
+   "site": "www.zju.edu.cn",
+   "rank": "49",
+   "labs": "CSE College — Rong Xiong (Jueying · SLAM) + Qiuguo Zhu (legged · ผู้ร่วมก่อตั้ง DeepRobotics)",
+   "group": "จีน — C9",
+   "gnote": "ทุน: CSC · ทุนเมือง · ทุนมหาลัย · จ่ายเอง — CSC ใช้ได้แค่ 1 มหาลัย (ตามโน้ต)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "6.5",
+     "fund": "CSC · Zhejiang Provincial · ทุน ZJU",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "hit",
+   "nm": "HIT",
+   "full": "Harbin Institute of Technology",
+   "cc": "CN",
+   "region": "cn",
+   "city": "ฮาร์บิน",
+   "lat": 45.7444,
+   "lon": 126.6283,
+   "kind": "institute",
+   "site": "www.hit.edu.cn",
+   "rank": "256",
+   "labs": "State Key Lab of Robotics (Jie Zhao) — legged ของ Haitao Yu · มือ DLR-HIT",
+   "group": "จีน — C9",
+   "gnote": "ทุน: CSC · ทุนเมือง · ทุนมหาลัย · จ่ายเอง — CSC ใช้ได้แค่ 1 มหาลัย (ตามโน้ต)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "6.0",
+     "fund": "CSC · HIT President Scholarship",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "hku",
+   "nm": "HKU",
+   "full": "University of Hong Kong",
+   "cc": "HK",
+   "region": "cn",
+   "city": "ฮ่องกง",
+   "lat": 22.283,
+   "lon": 114.1371,
+   "kind": "institute",
+   "site": "www.hku.hk",
+   "rank": "11",
+   "labs": "MaRS Lab (Fu Zhang) — FAST-LIO · ตรงสาย SLAM·LiDAR ตามโน้ตเป๊ะ",
+   "group": "ฮ่องกง",
+   "gnote": "",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "6.0",
+     "fund": "MSc จ่ายเอง ~HK$180k+ · PhD มี HKPFS",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "cityu",
+   "nm": "CITYU",
+   "full": "City University of Hong Kong",
+   "cc": "HK",
+   "region": "cn",
+   "city": "ฮ่องกง",
+   "lat": 22.3364,
+   "lon": 114.1729,
+   "kind": "institute",
+   "site": "www.cityu.edu.hk",
+   "rank": "63",
+   "labs": "Peng Yin — MetaSLAM/GAIRLAB (LiDAR place recognition · ทีมแชมป์ DARPA SubT) + CRA (Dong Sun)",
+   "group": "ฮ่องกง",
+   "gnote": "",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "6.5",
+     "fund": "MSc จ่ายเอง · มี entrance scholarship จำกัด",
+     "ev": [
+      "ในโน้ตหัวข้อยังเป็น ? — จริง ๆ มีสาย SLAM ให้จับ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ntu",
+   "nm": "NTU",
+   "full": "Nanyang Technological University",
+   "cc": "SG",
+   "region": "sea",
+   "city": "สิงคโปร์",
+   "lat": 1.3483,
+   "lon": 103.6831,
+   "kind": "institute",
+   "site": "www.ntu.edu.sg",
+   "rank": "12",
+   "labs": "CARTIN (Lihua Xie) — LiDAR SLAM · multi-sensor fusion",
+   "group": "สิงคโปร์",
+   "gnote": "เพิ่มตามคำขอ",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "6.0–6.5",
+     "fund": "MSc coursework ส่วนใหญ่จ่ายเอง · สาย research มี NTU Research Scholarship",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "nus",
+   "nm": "NUS",
+   "full": "National University of Singapore",
+   "cc": "SG",
+   "region": "sea",
+   "city": "สิงคโปร์",
+   "lat": 1.2966,
+   "lon": 103.7764,
+   "kind": "institute",
+   "site": "www.nus.edu.sg",
+   "rank": "8",
+   "labs": "MARMoT Lab (Guillaume Sartoretti) — legged locomotion · multi-robot",
+   "group": "สิงคโปร์",
+   "gnote": "เพิ่มตามคำขอ",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "6.0",
+     "fund": "NUS Research Scholarship (สาย research) · coursework จ่ายเอง",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "astar",
+   "nm": "A*STAR",
+   "full": "A*STAR",
+   "cc": "SG",
+   "region": "sea",
+   "city": "สิงคโปร์",
+   "lat": 1.299,
+   "lon": 103.789,
+   "kind": "institute",
+   "site": "www.a-star.edu.sg",
+   "rank": "",
+   "labs": "I2R — Robotics & Autonomous Systems (SLAM · perception)",
+   "group": "สิงคโปร์",
+   "gnote": "เพิ่มตามคำขอ",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "",
+     "fund": "SINGA = PhD เท่านั้น (ปริญญาผ่าน NUS/NTU/SMU/SUTD) · ป.โท มี ARAP",
+     "ev": [
+      "หน่วยงานวิจัยแห่งชาติ — ไม่ได้ให้ปริญญาเอง ต้องคู่กับ NUS/NTU"
+     ]
+    }
+   }
+  },
+  {
+   "id": "eth",
+   "nm": "ETH",
+   "full": "ETH Zürich",
+   "cc": "CH",
+   "region": "eu",
+   "city": "ซือริช · สวิตเซอร์แลนด์",
+   "lat": 47.3763,
+   "lon": 8.5477,
+   "kind": "institute",
+   "site": "ethz.ch",
+   "rank": "7",
+   "labs": "Robotic Systems Lab (Marco Hutter) — ANYmal · เบอร์หนึ่งสาย legged robot",
+   "group": "ยุโรป",
+   "gnote": "เพิ่ม ETH · EPFL ตามคำขอ",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "7.0",
+     "fund": "ESOP (เต็มจำนวน แข่งสูงมาก)",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "epfl",
+   "nm": "EPFL",
+   "full": "EPFL",
+   "cc": "CH",
+   "region": "eu",
+   "city": "โลซาน · สวิตเซอร์แลนด์",
+   "lat": 46.5191,
+   "lon": 6.5668,
+   "kind": "institute",
+   "site": "www.epfl.ch",
+   "rank": "22",
+   "labs": "BioRobotics Lab (Auke Ijspeert) — locomotion/CPG · LIS (Floreano) โดรน",
+   "group": "ยุโรป",
+   "gnote": "เพิ่ม ETH · EPFL ตามคำขอ",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "ไม่บังคับ",
+     "fund": "Excellence Fellowship (CHF 10k/เทอม)",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "kuleuven",
+   "nm": "KU LEUVEN",
+   "full": "KU Leuven",
+   "cc": "BE",
+   "region": "eu",
+   "city": "เลอเฟิน · เบลเยียม",
+   "lat": 50.8777,
+   "lon": 4.7004,
+   "kind": "institute",
+   "site": "www.kuleuven.be",
+   "rank": "60",
+   "labs": "Badri-Spröwitz (อดีต MPI Dynamic Locomotion) — legged · MECO control",
+   "group": "ยุโรป",
+   "gnote": "เพิ่ม ETH · EPFL ตามคำขอ",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "7.0",
+     "fund": "ไม่มีทุนหลักฝั่งวิศวะ (Science@Leuven เฉพาะคณะวิทย์) · ค่าเรียนกลาง ๆ",
+     "ev": [
+      "IELTS 7.0 (sub ≥6.5) สำหรับคณะ Engineering Science"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kth",
+   "nm": "KTH",
+   "full": "KTH Royal Institute of Technology",
+   "cc": "SE",
+   "region": "eu",
+   "city": "สตอกโฮล์ม · สวีเดน",
+   "lat": 59.3498,
+   "lon": 18.0707,
+   "kind": "institute",
+   "site": "www.kth.se",
+   "rank": "78",
+   "labs": "RPL — SLAM/navigation (Jensfelt) · manipulation (Kragic)",
+   "group": "ยุโรป",
+   "gnote": "เพิ่ม ETH · EPFL ตามคำขอ",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์",
+     "ielts": "6.5",
+     "fund": "KTH Scholarship (ยกเว้นค่าเรียน)",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "insait",
+   "nm": "INSAIT",
+   "full": "INSAIT (Sofia University)",
+   "cc": "BG",
+   "region": "eu",
+   "city": "โซเฟีย · บัลแกเรีย",
+   "lat": 42.674,
+   "lon": 23.33,
+   "kind": "institute",
+   "site": "insait.ai",
+   "rank": "",
+   "group": "ยุโรป",
+   "labs": "Computer Vision & Robotics (Luc Van Gool · Danda Paudel) — robotics foundation models: VLA / World-Action-Models (SPEAR-1 open weights, AR-VLA RSS 2026, MotoVLA CoRL 2025), dexterous manipulation มือ 5 นิ้วสองแขน, เรียนจากวิดีโอ egocentric, imitation + RL · LADDER benchmark ร่วม NVIDIA · สปอนเซอร์ Toyota · ไม่มีระบุงาน legged/humanoid",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · PhD ทุนเต็ม rolling",
+     "fund": "€39,684 gross/ปี",
+     "ielts": "ไม่กำหนดขั้นต่ำ",
+     "ev": [
+      "ตรวจจากเว็บทางการ 24 พ.ย. 2026",
+      "มี robotics จริง: หัวข้อ PhD ของกลุ่ม vision รวม Robotics (VLAs, manipulation, sim-to-real transfer, embodied perception) — เน้น manipulation ไม่ใช่ legged",
+      "หลักสูตรสูงสุด 5 ปี: ช่วง I ไม่เกิน 2 ปี (กำหนดหัวข้อ + สอบต่อ graduate committee) + ช่วง II ไม่เกิน 3 ปี",
+      "ทุนเต็ม €39,684 gross ต่อปี",
+      "รับทั้งคนจบ ป.ตรี และ ป.โท (สาขา CS, data science, คณิต, ฟิสิกส์, สถิติ, electrical engineering) — ถ้าจบแค่ ป.ตรี จะเรียน ป.โท ให้จบในช่วง 2 ปีแรก โดยได้ทุนเต็ม",
+      "ภาษา: ต้องใช้อังกฤษได้ดี แนบ TOEFL/Cambridge/IELTS ถ้ามี (ไม่ระบุคะแนนขั้นต่ำ) · ภาษาทำงานคืออังกฤษ",
+      "รับแบบ rolling ไม่มี deadline · แจ้งผลภายใน 2 เดือน · มีสัมภาษณ์เทคนิคกับอาจารย์",
+      "เอกสาร: CV, ใบปริญญา, transcript, motivation letter ไม่เกิน 2 หน้า A4, จดหมายแนะนำ 2 ฉบับ (optional), ผลภาษาอังกฤษ",
+      "ปริญญาออกโดย INSAIT at Sofia University · ทำงาน on-site ที่โซเฟีย"
+     ],
+     "src": [
+      {
+       "title": "INSAIT — PhD programme",
+       "url": "https://insait.ai/phd/"
+      },
+      {
+       "title": "PhD — Computer Vision (opening)",
+       "url": "https://vision.insait.ai/openings/phd-computer-vision/"
+      },
+      {
+       "title": "Robotics research topics",
+       "url": "https://vision.insait.ai/research/topics/robotics/"
+      },
+      {
+       "title": "สมัคร PhD (Recruitee)",
+       "url": "https://insait.recruitee.com/o/open-phd-positions-at-insait"
+      }
+     ]
+    },
+    "postdoc": {
+     "st": "listed",
+     "pill": "ในลิสต์ · Postdoc rolling",
+     "ev": [
+      "ตรวจจากเว็บทางการ 24 พ.ย. 2026",
+      "ตำแหน่ง Postdoc — Computer Vision (on-site โซเฟีย) มีสาย robotics: VLAs, manipulation, sim-to-real",
+      "ต้องมี PhD สาขา CS, data science, คณิต, ฟิสิกส์, สถิติ หรือ electrical engineering — คนใกล้จบสมัครได้ แต่ต้องได้ปริญญาก่อนวันเริ่มงาน",
+      "รับแบบ rolling · ตอบกลับภายใน 2 เดือน",
+      "เอกสาร: หัวข้อที่สนใจ, research statement, CV, ใบปริญญา ตรี/โท/เอก, จดหมายรับรองอย่างน้อย 2 ฉบับ (PDF ภาษาอังกฤษ)",
+      "เงินเดือน: หน้าเปิดรับไม่ได้ระบุ (หน้า postdoc หลักของ INSAIT อ่านไม่ได้ตอนตรวจ — ยังไม่ยืนยัน)"
+     ],
+     "src": [
+      {
+       "title": "Postdoc — Computer Vision (opening)",
+       "url": "https://vision.insait.ai/openings/postdoc-computer-vision/"
+      },
+      {
+       "title": "Postdoc at INSAIT",
+       "url": "https://insait.ai/post-doc-at-insait/"
+      }
+     ]
+    },
+    "intern": {
+     "st": "listed",
+     "pill": "ในลิสต์ · SURF (ยังไม่ยืนยันรายละเอียด)",
+     "ev": [
+      "ตรวจจากเว็บทางการ 24 พ.ย. 2026",
+      "INSAIT มีโครงการ SURF — Summer Internships for Bachelor Students และ FAQ ของ PhD แนะนำให้นักศึกษา ป.ตรี สมัคร SURF",
+      "ยังไม่ยืนยัน: วันรับสมัคร, stipend, และคนจบ ป.ตรี แล้วสมัครได้หรือไม่ (หน้า SURF อ่านไม่ได้ตอนตรวจ) — เปิดลิงก์ทางการเพื่อดูรอบปี 2027"
+     ],
+     "src": [
+      {
+       "title": "SURF — Summer Internships",
+       "url": "https://insait.ai/surf/"
+      }
+     ]
+    },
+    "ug": {
+     "st": "listed",
+     "pill": "ในลิสต์ · EXPLORER (ยังไม่ยืนยันรายละเอียด)",
+     "ev": [
+      "ตรวจจากเว็บทางการ 24 พ.ย. 2026",
+      "มีหลักสูตร EXPLORER — AI and Deep Tech Bachelor Program อยู่ในเมนูเว็บ INSAIT",
+      "ยังไม่ได้ตรวจเนื้อหาหลักสูตร"
+     ],
+     "src": [
+      {
+       "title": "EXPLORER Bachelor Program",
+       "url": "https://explorer.insait.ai/"
+      }
+     ]
+    },
+    "ms": {
+     "st": "closed",
+     "pill": "ไม่มี ป.โท แยก",
+     "ev": [
+      "ตรวจจากเว็บทางการ 24 พ.ย. 2026",
+      "INSAIT ไม่ได้ระบุว่ามีหลักสูตร ป.โท ของตัวเอง — ทางเข้าคือ PhD ที่รับคนจบ ป.ตรี แล้วเรียน ป.โท ให้จบใน 2 ปีแรกแบบได้ทุนเต็ม"
+     ],
+     "src": [
+      {
+       "title": "INSAIT — PhD programme",
+       "url": "https://insait.ai/phd/"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "ens",
+   "nm": "ENS-PSL",
+   "full": "École normale supérieure – PSL",
+   "cc": "FR",
+   "region": "eu",
+   "city": "ปารีส · ฝรั่งเศส",
+   "lat": 48.8419,
+   "lon": 2.3444,
+   "kind": "institute",
+   "site": "www.ens.psl.eu",
+   "rank": "",
+   "group": "ยุโรป",
+   "labs": "สาขาที่ต้องเลือกใน International Selection สาย Sciences: Computing science (รวม Biology, Chemistry, Earth science, Mathematics, Physics, Cognitive sciences) — หน้าทางการไม่ได้กล่าวถึง robotics โดยตรง",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์ · International Selection 2027",
+     "deadline": "2026-12-15",
+     "fund": "€1,000/เดือน × 36 เดือน",
+     "ielts": "ไม่กำหนด (Sciences)",
+     "ev": [
+      "ตรวจจากเว็บทางการ 24 พ.ย. 2026 (หน้าทางการอัปเดต 1 ต.ค. 2026)",
+      "รับสมัคร 16 ต.ค. 2026 เวลา 14:00 ถึง 15 ธ.ค. 2026 เวลา 14:00 (เวลาปารีส) ผ่านแพลตฟอร์ม OnePSL30",
+      "สาย Sciences: ประกาศ shortlist ตั้งแต่ 27 ม.ค. 2027 · สอบปากเปล่าทาง videoconference 3–19 มี.ค. 2027 · ผลรับเข้าตั้งแต่ 26 มี.ค. 2027",
+      "ข้อจำกัดอายุ (Sciences): ต้องอายุต่ำกว่า 26 ปี ณ วันเปิดรับสมัคร",
+      "ระดับการศึกษา (Sciences): เรียน ป.ตรี ที่มหาวิทยาลัยต่างประเทศมาแล้วอย่างน้อย 1 ปี และอย่างน้อย 2 ปี ณ วันเข้าเรียน — นักศึกษาเข้าในระดับ L3 หรือ M1",
+      "คนที่จบ ป.ตรี แล้ว: หน้าทางการไม่ได้ระบุว่ารับหรือไม่รับ (ผู้อำนวยการอนุญาตพื้นหลังที่ไม่ตรงเกณฑ์ได้ \"ในบางกรณี\") — ควรอีเมลถามก่อนสมัคร",
+      "ห้ามเคยสมัคร International Selection มาก่อน · ห้ามเรียนในฝรั่งเศสรวมเกิน 6 เดือนในปีที่สมัครและปีก่อนหน้า",
+      "ทุน €1,000 ต่อเดือน 36 เดือน + ห้องพักพร้อมเฟอร์นิเจอร์ในแคมปัส ENS-PSL (ค่าเช่ายังไม่ประกาศ) · ค่าเล่าเรียนรัฐจ่าย แต่มีค่าลงทะเบียน",
+      "ได้ปริญญาโท (M1+M2) และ Diplôme de l’ENS (72 ECTS) ภายใน 3 ปี · อัตราคัดเลือกราว 5–10%",
+      "ภาษา (Sciences): ไม่มีระดับที่กำหนดอย่างเป็นทางการ · การสอนเป็นฝรั่งเศสหรืออังกฤษแล้วแต่ภาควิชา · ตอบสอบเป็นฝรั่งเศสหรืออังกฤษได้",
+      "เอกสาร (Sciences): ใบจบ ม.ปลาย, transcript มหาวิทยาลัย, CV, cover letter 1–3 หน้า (ระบุภาควิชาที่เลือก), จดหมายแนะนำ 2–4 ฉบับ (ผู้เขียนต้องถูกเชิญผ่าน OnePSL30) · ห้ามใช้อีเมล @icloud.com",
+      "การสอบ (Sciences): สอบปากเปล่าวิทยาศาสตร์ในสาขาที่เลือก (น้ำหนัก 6) + สัมภาษณ์ scientific culture และแรงจูงใจ (น้ำหนัก 3) ทั้งหมดทางออนไลน์",
+      "ติดต่อ: concours.international@ens.psl.eu · โทร +33 1 44 32 28 60",
+      "ข้อควรระวัง: หัวข้อปฏิทินบนหน้าเว็บพิมพ์ปีเป็น 2027 แต่เนื้อหาและ deadline ระบุ 15 ธ.ค. 2026"
+     ],
+     "src": [
+      {
+       "title": "ENS-PSL — International selection",
+       "url": "https://www.ens.psl.eu/en/node/1427"
+      },
+      {
+       "title": "FAQ about International selection",
+       "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection/faq-about-international-selection"
+      },
+      {
+       "title": "แพลตฟอร์มสมัคร OnePSL30",
+       "url": "https://concoursens.candidature.onepsl30.fr/"
+      }
+     ]
+    },
+    "ug": {
+     "st": "listed",
+     "pill": "International Selection รับเข้า L3 ได้",
+     "deadline": "2026-12-15",
+     "ev": [
+      "ตรวจจากเว็บทางการ 24 พ.ย. 2026",
+      "International Selection เดียวกับระดับ ป.โท — ผู้ผ่านเข้าเรียนในระดับ L3 (ปี 3 ป.ตรี) หรือ M1 · ดูเงื่อนไขอายุและรายละเอียดที่แท็บ ป.โท"
+     ],
+     "src": [
+      {
+       "title": "ENS-PSL — International selection",
+       "url": "https://www.ens.psl.eu/en/node/1427"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "monash",
+   "nm": "MONASH",
+   "full": "Monash University",
+   "cc": "AU",
+   "region": "oc",
+   "city": "เมลเบิร์น · ออสเตรเลีย",
+   "lat": -37.9105,
+   "lon": 145.1362,
+   "kind": "institute",
+   "site": "www.monash.edu",
+   "rank": "36",
+   "labs": "",
+   "group": "ออสเตรเลีย",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 จากหน้า Monash Robotics projects — รายละเอียดแล็บ ทุน และเกณฑ์อยู่ในส่วนแล็บและทุนของหน้านี้"
+     ],
+     "src": [
+      {
+       "title": "Monash Robotics — projects",
+       "url": "https://www.monash.edu/engineering/robotics/projects"
+      }
+     ]
+    },
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "ดูแล็บและทุนวิจัย (RTP) ในส่วนแล็บและทุนของหน้านี้"
+     ],
+     "src": [
+      {
+       "title": "Monash Robotics — projects",
+       "url": "https://www.monash.edu/engineering/robotics/projects"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sii",
+   "nm": "SII",
+   "full": "Shanghai Innovation Institute (上海创智学院)",
+   "cc": "CN",
+   "region": "cn",
+   "city": "เซี่ยงไฮ้ (Xuhui West Bank) · จีน",
+   "lat": 31.158,
+   "lon": 121.455,
+   "kind": "institute",
+   "site": "www.sii.edu.cn",
+   "rank": "",
+   "labs": "",
+   "group": "จีน",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เข้าผ่านมหาวิทยาลัยพันธมิตร",
+     "ev": [
+      "ตรวจจากเว็บทางการ 24 พ.ย. 2026",
+      "สถาบันฝึก ป.เอก ด้าน AI เปิด ก.ย. 2024 ร่วมสร้างโดยมหาวิทยาลัย สถาบันวิจัย และบริษัท ด้วยการสนับสนุนของกระทรวงศึกษาธิการจีนและนครเซี่ยงไฮ้",
+      "ไม่ออกปริญญาเอง — นักศึกษาได้ใบรับรองของ SII คู่กับปริญญาของมหาวิทยาลัยต้นสังกัด (มหาวิทยาลัยร่วมสร้าง 31 แห่ง เช่น SJTU, Zhejiang, USTC, Tsinghua, PKU, Fudan)",
+      "ทางเข้า ป.เอก: ต้องเป็นผู้ที่ได้/กำลังจะได้รับเข้า ป.เอก ของมหาวิทยาลัยร่วมสร้าง แล้วผ่านค่ายคัดเลือกของ SII",
+      "ยังไม่ยืนยัน: ไม่พบกติกาที่ระบุว่ารับหรือไม่รับนักศึกษาต่างชาติ — ควรอีเมลถาม admissions@sii.edu.cn"
+     ],
+     "src": [
+      {
+       "title": "SII — เกี่ยวกับสถาบัน",
+       "url": "https://www.sii.edu.cn/xygk/list.htm"
+      },
+      {
+       "title": "ประกาศค่าย Spring 2026",
+       "url": "https://www.sh-italent.com/Article/202602/202602240002.shtml"
+      },
+      {
+       "title": "China Daily — SII",
+       "url": "https://global.chinadaily.com.cn/a/202509/15/WS68c7d679a3108622abca0dad.html"
+      }
+     ]
+    },
+    "intern": {
+     "st": "listed",
+     "pill": "ในลิสต์ · Seed Program (ยังไม่ยืนยันสำหรับต่างชาติ)",
+     "ev": [
+      "Seed Program มีตำแหน่งฝึกงานสำหรับนักศึกษา ป.ตรี และ ป.โท ต้องมีหนังสือยินยอมจากต้นสังกัด",
+      "ยังไม่ยืนยันว่ารับนักศึกษาต่างชาติ"
+     ],
+     "src": [
+      {
+       "title": "SII Seed Program",
+       "url": "https://sii26.surge.sh/"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mpiis",
+   "nm": "MPI-IS",
+   "full": "Max Planck Institute for Intelligent Systems",
+   "cc": "DE",
+   "region": "eu",
+   "city": "ชตุทท์การ์ท / ทือบิงเงิน · เยอรมนี",
+   "lat": 48.7494,
+   "lon": 9.1054,
+   "kind": "lab",
+   "site": "is.mpg.de",
+   "rank": "",
+   "labs": "",
+   "group": "ยุโรป",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · ตำแหน่ง ป.เอก มีเงินเดือน/ทุน",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ: สถาบันในยุโรปที่มีตำแหน่ง ป.เอก แบบได้ทุนหรือเงินเดือน และมีงาน legged / humanoid locomotion — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "iit",
+   "nm": "IIT",
+   "full": "Istituto Italiano di Tecnologia",
+   "cc": "IT",
+   "region": "eu",
+   "city": "เจนัว · อิตาลี",
+   "lat": 44.475,
+   "lon": 8.907,
+   "kind": "lab",
+   "site": "www.iit.it",
+   "rank": "",
+   "labs": "",
+   "group": "ยุโรป",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · ตำแหน่ง ป.เอก มีเงินเดือน/ทุน",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ: สถาบันในยุโรปที่มีตำแหน่ง ป.เอก แบบได้ทุนหรือเงินเดือน และมีงาน legged / humanoid locomotion — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dlr",
+   "nm": "DLR RMC",
+   "full": "DLR Robotics and Mechatronics Center",
+   "cc": "DE",
+   "region": "eu",
+   "city": "โอเบอร์พฟาฟเฟนโฮเฟน (ใกล้มิวนิก) · เยอรมนี",
+   "lat": 48.085,
+   "lon": 11.28,
+   "kind": "lab",
+   "site": "www.dlr.de",
+   "rank": "",
+   "labs": "",
+   "group": "ยุโรป",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · ตำแหน่ง ป.เอก มีเงินเดือน/ทุน",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ: สถาบันในยุโรปที่มีตำแหน่ง ป.เอก แบบได้ทุนหรือเงินเดือน และมีงาน legged / humanoid locomotion — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kit",
+   "nm": "KIT",
+   "full": "Karlsruhe Institute of Technology",
+   "cc": "DE",
+   "region": "eu",
+   "city": "คาร์ลสรูเออ · เยอรมนี",
+   "lat": 49.0119,
+   "lon": 8.417,
+   "kind": "institute",
+   "site": "www.kit.edu",
+   "rank": "",
+   "labs": "",
+   "group": "ยุโรป",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · ตำแหน่ง ป.เอก มีเงินเดือน/ทุน",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ: สถาบันในยุโรปที่มีตำแหน่ง ป.เอก แบบได้ทุนหรือเงินเดือน และมีงาน legged / humanoid locomotion — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tuda",
+   "nm": "TU DARMSTADT",
+   "full": "Technical University of Darmstadt",
+   "cc": "DE",
+   "region": "eu",
+   "city": "ดาร์มชตัดท์ · เยอรมนี",
+   "lat": 49.877,
+   "lon": 8.656,
+   "kind": "institute",
+   "site": "www.tu-darmstadt.de",
+   "rank": "",
+   "labs": "",
+   "group": "ยุโรป",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · ตำแหน่ง ป.เอก มีเงินเดือน/ทุน",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ: สถาบันในยุโรปที่มีตำแหน่ง ป.เอก แบบได้ทุนหรือเงินเดือน และมีงาน legged / humanoid locomotion — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tum",
+   "nm": "TUM",
+   "full": "Technical University of Munich",
+   "cc": "DE",
+   "region": "eu",
+   "city": "มิวนิก · เยอรมนี",
+   "lat": 48.265,
+   "lon": 11.671,
+   "kind": "institute",
+   "site": "www.tum.de",
+   "rank": "",
+   "labs": "",
+   "group": "ยุโรป",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · ตำแหน่ง ป.เอก มีเงินเดือน/ทุน",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ: สถาบันในยุโรปที่มีตำแหน่ง ป.เอก แบบได้ทุนหรือเงินเดือน และมีงาน legged / humanoid locomotion — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bonn",
+   "nm": "BONN",
+   "full": "University of Bonn",
+   "cc": "DE",
+   "region": "eu",
+   "city": "บอนน์ · เยอรมนี",
+   "lat": 50.727,
+   "lon": 7.086,
+   "kind": "institute",
+   "site": "www.uni-bonn.de",
+   "rank": "",
+   "labs": "",
+   "group": "ยุโรป",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · ตำแหน่ง ป.เอก มีเงินเดือน/ทุน",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ: สถาบันในยุโรปที่มีตำแหน่ง ป.เอก แบบได้ทุนหรือเงินเดือน และมีงาน legged / humanoid locomotion — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dfki",
+   "nm": "DFKI RIC",
+   "full": "DFKI Robotics Innovation Center",
+   "cc": "DE",
+   "region": "eu",
+   "city": "เบรเมิน · เยอรมนี",
+   "lat": 53.11,
+   "lon": 8.855,
+   "kind": "lab",
+   "site": "robotik.dfki-bremen.de",
+   "rank": "",
+   "labs": "",
+   "group": "ยุโรป",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · ตำแหน่ง ป.เอก มีเงินเดือน/ทุน",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ: สถาบันในยุโรปที่มีตำแหน่ง ป.เอก แบบได้ทุนหรือเงินเดือน และมีงาน legged / humanoid locomotion — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "laas",
+   "nm": "LAAS-CNRS",
+   "full": "LAAS-CNRS",
+   "cc": "FR",
+   "region": "eu",
+   "city": "ตูลูส · ฝรั่งเศส",
+   "lat": 43.563,
+   "lon": 1.477,
+   "kind": "lab",
+   "site": "www.laas.fr",
+   "rank": "",
+   "labs": "",
+   "group": "ยุโรป",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · ตำแหน่ง ป.เอก มีเงินเดือน/ทุน",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ: สถาบันในยุโรปที่มีตำแหน่ง ป.เอก แบบได้ทุนหรือเงินเดือน และมีงาน legged / humanoid locomotion — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "oxford",
+   "nm": "OXFORD",
+   "full": "University of Oxford",
+   "cc": "GB",
+   "region": "eu",
+   "city": "ออกซ์ฟอร์ด · สหราชอาณาจักร",
+   "lat": 51.76,
+   "lon": -1.262,
+   "kind": "institute",
+   "site": "www.ox.ac.uk",
+   "rank": "",
+   "labs": "",
+   "group": "ยุโรป",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · ตำแหน่ง ป.เอก มีเงินเดือน/ทุน",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ: สถาบันในยุโรปที่มีตำแหน่ง ป.เอก แบบได้ทุนหรือเงินเดือน และมีงาน legged / humanoid locomotion — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "edinburgh",
+   "nm": "EDINBURGH",
+   "full": "University of Edinburgh",
+   "cc": "GB",
+   "region": "eu",
+   "city": "เอดินบะระ · สหราชอาณาจักร",
+   "lat": 55.922,
+   "lon": -3.172,
+   "kind": "institute",
+   "site": "www.ed.ac.uk",
+   "rank": "",
+   "labs": "",
+   "group": "ยุโรป",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · ตำแหน่ง ป.เอก มีเงินเดือน/ทุน",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ: สถาบันในยุโรปที่มีตำแหน่ง ป.เอก แบบได้ทุนหรือเงินเดือน และมีงาน legged / humanoid locomotion — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ucl",
+   "nm": "UCL",
+   "full": "University College London",
+   "cc": "GB",
+   "region": "eu",
+   "city": "ลอนดอน · สหราชอาณาจักร",
+   "lat": 51.5246,
+   "lon": -0.134,
+   "kind": "institute",
+   "site": "www.ucl.ac.uk",
+   "rank": "",
+   "labs": "",
+   "group": "ยุโรป",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · ตำแหน่ง ป.เอก มีเงินเดือน/ทุน",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ: สถาบันในยุโรปที่มีตำแหน่ง ป.เอก แบบได้ทุนหรือเงินเดือน และมีงาน legged / humanoid locomotion — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tudelft",
+   "nm": "TU DELFT",
+   "full": "Delft University of Technology",
+   "cc": "NL",
+   "region": "eu",
+   "city": "เดลฟต์ · เนเธอร์แลนด์",
+   "lat": 52.0,
+   "lon": 4.372,
+   "kind": "institute",
+   "site": "www.tudelft.nl",
+   "rank": "",
+   "labs": "",
+   "group": "ยุโรป",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · ตำแหน่ง ป.เอก มีเงินเดือน/ทุน",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ: สถาบันในยุโรปที่มีตำแหน่ง ป.เอก แบบได้ทุนหรือเงินเดือน และมีงาน legged / humanoid locomotion — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "qut",
+   "nm": "QUT",
+   "full": "Queensland University of Technology",
+   "cc": "AU",
+   "region": "oc",
+   "city": "บริสเบน · ออสเตรเลีย",
+   "lat": -27.4772,
+   "lon": 153.028,
+   "kind": "institute",
+   "site": "www.qut.edu.au",
+   "rank": "",
+   "labs": "",
+   "group": "ออสเตรเลีย",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ออสเตรเลีย) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "usyd",
+   "nm": "USYD",
+   "full": "The University of Sydney",
+   "cc": "AU",
+   "region": "oc",
+   "city": "ซิดนีย์ · ออสเตรเลีย",
+   "lat": -33.8886,
+   "lon": 151.1873,
+   "kind": "institute",
+   "site": "www.sydney.edu.au",
+   "rank": "25",
+   "labs": "",
+   "group": "ออสเตรเลีย",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ออสเตรเลีย) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "csiro",
+   "nm": "CSIRO",
+   "full": "CSIRO Robotics (Data61)",
+   "cc": "AU",
+   "region": "oc",
+   "city": "บริสเบน (Pullenvale) · ออสเตรเลีย",
+   "lat": -27.527,
+   "lon": 152.914,
+   "kind": "lab",
+   "site": "www.csiro.au",
+   "rank": "",
+   "labs": "",
+   "group": "ออสเตรเลีย",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ออสเตรเลีย) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "uts",
+   "nm": "UTS",
+   "full": "University of Technology Sydney",
+   "cc": "AU",
+   "region": "oc",
+   "city": "ซิดนีย์ · ออสเตรเลีย",
+   "lat": -33.8832,
+   "lon": 151.2005,
+   "kind": "institute",
+   "site": "www.uts.edu.au",
+   "rank": "96",
+   "labs": "",
+   "group": "ออสเตรเลีย",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ออสเตรเลีย) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "anu",
+   "nm": "ANU",
+   "full": "Australian National University",
+   "cc": "AU",
+   "region": "oc",
+   "city": "แคนเบอร์รา · ออสเตรเลีย",
+   "lat": -35.2777,
+   "lon": 149.1185,
+   "kind": "institute",
+   "site": "www.anu.edu.au",
+   "rank": "32",
+   "labs": "",
+   "group": "ออสเตรเลีย",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ออสเตรเลีย) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bristol",
+   "nm": "BRISTOL",
+   "full": "University of Bristol",
+   "cc": "GB",
+   "region": "eu",
+   "city": "บริสตอล · สหราชอาณาจักร",
+   "lat": 51.4584,
+   "lon": -2.603,
+   "kind": "institute",
+   "site": "www.bristol.ac.uk",
+   "rank": "51",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บ/ทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cambridge",
+   "nm": "CAMBRIDGE",
+   "full": "University of Cambridge",
+   "cc": "GB",
+   "region": "eu",
+   "city": "เคมบริดจ์ · สหราชอาณาจักร",
+   "lat": 52.2043,
+   "lon": 0.1149,
+   "kind": "institute",
+   "site": "www.cam.ac.uk",
+   "rank": "6",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บ/ทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cmu",
+   "nm": "CMU",
+   "full": "Carnegie Mellon University",
+   "cc": "US",
+   "region": "na",
+   "city": "พิตต์สเบิร์ก · สหรัฐฯ",
+   "lat": 40.4433,
+   "lon": -79.9436,
+   "kind": "institute",
+   "site": "www.cmu.edu",
+   "rank": "52",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บ/ทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mit",
+   "nm": "MIT",
+   "full": "Massachusetts Institute of Technology",
+   "cc": "US",
+   "region": "na",
+   "city": "เคมบริดจ์ MA · สหรัฐฯ",
+   "lat": 42.3601,
+   "lon": -71.0942,
+   "kind": "institute",
+   "site": "www.mit.edu",
+   "rank": "1",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บ/ทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "caltech",
+   "nm": "CALTECH",
+   "full": "California Institute of Technology",
+   "cc": "US",
+   "region": "na",
+   "city": "พาซาดีนา · สหรัฐฯ",
+   "lat": 34.1377,
+   "lon": -118.1253,
+   "kind": "institute",
+   "site": "www.caltech.edu",
+   "rank": "10",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บ/ทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "stanford",
+   "nm": "STANFORD",
+   "full": "Stanford University",
+   "cc": "US",
+   "region": "na",
+   "city": "สแตนฟอร์ด · สหรัฐฯ",
+   "lat": 37.4275,
+   "lon": -122.1697,
+   "kind": "institute",
+   "site": "www.stanford.edu",
+   "rank": "3",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บ/ทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ucla",
+   "nm": "UCLA",
+   "full": "University of California, Los Angeles",
+   "cc": "US",
+   "region": "na",
+   "city": "ลอสแอนเจลิส · สหรัฐฯ",
+   "lat": 34.0689,
+   "lon": -118.4452,
+   "kind": "institute",
+   "site": "www.ucla.edu",
+   "rank": "46",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บ/ทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "berkeley",
+   "nm": "UC BERKELEY",
+   "full": "University of California, Berkeley",
+   "cc": "US",
+   "region": "na",
+   "city": "เบิร์กลีย์ · สหรัฐฯ",
+   "lat": 37.8719,
+   "lon": -122.2585,
+   "kind": "institute",
+   "site": "www.berkeley.edu",
+   "rank": "17",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บ/ทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nvidia",
+   "nm": "NVIDIA",
+   "full": "NVIDIA",
+   "cc": "US",
+   "region": "na",
+   "city": "ซานตาคลารา · สหรัฐฯ",
+   "lat": 37.3707,
+   "lon": -121.967,
+   "kind": "company",
+   "site": "www.nvidia.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บ/ทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tesla",
+   "nm": "TESLA",
+   "full": "Tesla (Optimus)",
+   "cc": "US",
+   "region": "na",
+   "city": "พาโลอัลโต · สหรัฐฯ",
+   "lat": 37.3947,
+   "lon": -122.1503,
+   "kind": "company",
+   "site": "www.tesla.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บ/ทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "googledm",
+   "nm": "GOOGLE DM",
+   "full": "Google DeepMind",
+   "cc": "US",
+   "region": "na",
+   "city": "เมาน์เทนวิว · สหรัฐฯ",
+   "lat": 37.422,
+   "lon": -122.0841,
+   "kind": "company",
+   "site": "deepmind.google",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บ/ทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "rai",
+   "nm": "RAI",
+   "full": "RAI Institute (Robotics and AI Institute)",
+   "cc": "US",
+   "region": "na",
+   "city": "เคมบริดจ์ MA · สหรัฐฯ",
+   "lat": 42.3625,
+   "lon": -71.085,
+   "kind": "company",
+   "site": "rai-inst.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บ/ทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mobis",
+   "nm": "MOBIS",
+   "full": "Hyundai Mobis",
+   "cc": "KR",
+   "region": "kr",
+   "city": "โซล · เกาหลีใต้",
+   "lat": 37.4999,
+   "lon": 127.0374,
+   "kind": "company",
+   "site": "www.mobis.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บ/ทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bostondynamics",
+   "nm": "BOSTON DYN",
+   "full": "Boston Dynamics",
+   "cc": "US",
+   "region": "na",
+   "city": "วอลแทม MA · สหรัฐฯ",
+   "lat": 42.3765,
+   "lon": -71.2356,
+   "kind": "company",
+   "site": "bostondynamics.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์และทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "hmgrobotics",
+   "nm": "HMG ROBOTICS",
+   "full": "Hyundai Motor Group Robotics LAB",
+   "cc": "KR",
+   "region": "kr",
+   "city": "อึยวัง · เกาหลีใต้",
+   "lat": 37.3449,
+   "lon": 126.9683,
+   "kind": "company",
+   "site": "www.hyundai.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์และทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "utokyo",
+   "nm": "UTokyo",
+   "full": "The University of Tokyo",
+   "cc": "JP",
+   "region": "jp",
+   "city": "โตเกียว · ญี่ปุ่น",
+   "lat": 35.7128,
+   "lon": 139.7621,
+   "kind": "institute",
+   "site": "www.u-tokyo.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "ญี่ปุ่น",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ญี่ปุ่น) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sciencetokyo",
+   "nm": "Science Tokyo",
+   "full": "Institute of Science Tokyo",
+   "cc": "JP",
+   "region": "jp",
+   "city": "โตเกียว · ญี่ปุ่น",
+   "lat": 35.6045,
+   "lon": 139.6838,
+   "kind": "institute",
+   "site": "www.isct.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "ญี่ปุ่น",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ญี่ปุ่น) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kyoto",
+   "nm": "Kyoto U",
+   "full": "Kyoto University",
+   "cc": "JP",
+   "region": "jp",
+   "city": "เกียวโต · ญี่ปุ่น",
+   "lat": 35.0262,
+   "lon": 135.7808,
+   "kind": "institute",
+   "site": "www.kyoto-u.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "ญี่ปุ่น",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ญี่ปุ่น) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "osaka",
+   "nm": "UOsaka",
+   "full": "The University of Osaka",
+   "cc": "JP",
+   "region": "jp",
+   "city": "ซุอิตะ โอซากะ · ญี่ปุ่น",
+   "lat": 34.822,
+   "lon": 135.5245,
+   "kind": "institute",
+   "site": "www.osaka-u.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "ญี่ปุ่น",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ญี่ปุ่น) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tohoku",
+   "nm": "Tohoku U",
+   "full": "Tohoku University",
+   "cc": "JP",
+   "region": "jp",
+   "city": "เซนได · ญี่ปุ่น",
+   "lat": 38.2541,
+   "lon": 140.874,
+   "kind": "institute",
+   "site": "www.tohoku.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "ญี่ปุ่น",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ญี่ปุ่น) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "waseda",
+   "nm": "Waseda",
+   "full": "Waseda University",
+   "cc": "JP",
+   "region": "jp",
+   "city": "โตเกียว · ญี่ปุ่น",
+   "lat": 35.7087,
+   "lon": 139.7196,
+   "kind": "institute",
+   "site": "www.waseda.jp",
+   "rank": "",
+   "labs": "",
+   "group": "ญี่ปุ่น",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ญี่ปุ่น) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "oist",
+   "nm": "OIST",
+   "full": "Okinawa Institute of Science and Technology",
+   "cc": "JP",
+   "region": "jp",
+   "city": "อนนะ โอกินาวา · ญี่ปุ่น",
+   "lat": 26.463,
+   "lon": 127.83,
+   "kind": "institute",
+   "site": "www.oist.jp",
+   "rank": "",
+   "labs": "",
+   "group": "ญี่ปุ่น",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ญี่ปุ่น) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nagoya",
+   "nm": "Nagoya U",
+   "full": "Nagoya University",
+   "cc": "JP",
+   "region": "jp",
+   "city": "นาโกย่า · ญี่ปุ่น",
+   "lat": 35.154,
+   "lon": 136.967,
+   "kind": "institute",
+   "site": "www.nagoya-u.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "ญี่ปุ่น",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ญี่ปุ่น) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "keio",
+   "nm": "Keio",
+   "full": "Keio University",
+   "cc": "JP",
+   "region": "jp",
+   "city": "โยโกฮามะ · ญี่ปุ่น",
+   "lat": 35.5553,
+   "lon": 139.6544,
+   "kind": "institute",
+   "site": "www.keio.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "ญี่ปุ่น",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ญี่ปุ่น) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "hokkaido",
+   "nm": "Hokkaido U",
+   "full": "Hokkaido University",
+   "cc": "JP",
+   "region": "jp",
+   "city": "ซัปโปโร · ญี่ปุ่น",
+   "lat": 43.0742,
+   "lon": 141.3405,
+   "kind": "institute",
+   "site": "www.hokudai.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "ญี่ปุ่น",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ญี่ปุ่น) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ritsumeikan",
+   "nm": "Ritsumeikan",
+   "full": "Ritsumeikan University",
+   "cc": "JP",
+   "region": "jp",
+   "city": "คุซัตสึ ชิงะ · ญี่ปุ่น",
+   "lat": 34.9817,
+   "lon": 135.963,
+   "kind": "institute",
+   "site": "www.ritsumei.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "ญี่ปุ่น",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "ในลิสต์ · เพิ่มตามคำขอ",
+     "ev": [
+      "เพิ่มเมื่อ 24 พ.ย. 2026 ตามคำขอ (ญี่ปุ่น) — รายละเอียดอยู่ในส่วนเกณฑ์ ทุน และแล็บของหน้านี้"
+     ]
+    }
+   }
+  }
+ ]
+}

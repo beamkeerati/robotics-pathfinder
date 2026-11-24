@@ -1,0 +1,61 @@
+{
+  "inst": "nagoya",
+  "checked": "2026-11-24",
+  "city": "Nagoya",
+  "currency": "JPY",
+  "monthly": {
+    "rent": {
+      "low": 30000,
+      "high": 50000,
+      "note": "Off-campus apartment 30,000-50,000 yen (Costs page); university accommodation 42,000 yen/month including utilities; the Housing page says private single rooms typically run 35,000-60,000"
+    },
+    "food": {
+      "low": 30000,
+      "high": 30000,
+      "note": "The Costs page gives a single figure of 30,000 yen/month"
+    },
+    "transport": {
+      "low": null,
+      "high": null,
+      "note": "No transport figure on the pages read"
+    },
+    "insurance": {
+      "low": 1500,
+      "high": 1500,
+      "note": "The Costs page gives insurance as 1,500 yen/month"
+    },
+    "phone": {
+      "low": 5000,
+      "high": 5000,
+      "note": "The Costs page gives telecommunications as 5,000 yen/month (mobile plans from about 3,000)"
+    },
+    "other": {
+      "low": 20000,
+      "high": 20000,
+      "note": "Utilities 10,000 + personal expenses 10,000 yen (two lines from the Costs page combined; if you live in the 42,000-yen university housing that already includes utilities, remove 10,000)"
+    }
+  },
+  "official_total": "Nagoya estimates 86,500-106,500 yen/month (Costs page, year not stated: rent 30,000-50,000 + utilities 10,000 + food 30,000 + telecom 5,000 + insurance 1,500 + personal 10,000)",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "The Nagoya pages read give no tax status for MEXT or other stipends and no salary deduction rate, and no official worked net-salary example was found"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "Nagoya University — costs of living and fees",
+      "url": "https://en.nagoya-u.ac.jp/admissions/financial/costs/"
+    },
+    {
+      "title": "Nagoya University — housing",
+      "url": "https://en.nagoya-u.ac.jp/campus/life/housing/"
+    }
+  ],
+  "unverified": [
+    "Transport, and current dormitory entry/deposit fees (the dormitory pages were not opened)",
+    "The year of the Costs-page figures is not stated",
+    "Tax and social-security rates for postdoc/employee salaries"
+  ]
+}

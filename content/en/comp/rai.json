@@ -1,0 +1,21 @@
+{
+  "inst": "rai",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "job",
+      "what": "Number of positions open on the RAI Institute Careers page on the date checked",
+      "value": "24 positions (Research 7, Engineering 13, Master's Thesis 2, Admin 1, Finance 1)",
+      "year": "2026",
+      "official": true,
+      "note": "This is the number of open positions, not an acceptance rate; no applicant figures",
+      "src": {"title": "RAI Institute Careers", "url": "https://rai-inst.com/careers/"}
+    }
+  ],
+  "signals": [
+    "The Applied Scientist (locomotion) posting requires 2 or more years of R&D, sim-to-real with legged robots and real hardware, so it is a position for experienced people",
+    "The Zurich internship states 'MS and PhD students ... at a top university' and about 6 months full-time"
+  ],
+  "read": "Assessed that the RAI Institute is the closest match to legged RL in the group; the Zurich internship is open to MS students, so it is the most realistic internship target during the master's if you have papers/sim-to-real on real hardware, but there are no acceptance-rate figures",
+  "unverified": ["No applicant numbers or acceptance rate found for internships/full-time jobs", "No number of interns per year found", "No residency programme found"]
+}

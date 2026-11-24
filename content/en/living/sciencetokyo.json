@@ -1,0 +1,43 @@
+{
+  "inst": "sciencetokyo",
+  "checked": "2026-11-24",
+  "city": "Tokyo (Ookayama campus, Meguro-ku)",
+  "currency": "JPY",
+  "monthly": {
+    "rent": {
+      "low": 27500,
+      "high": 62500,
+      "note": "low = single room in the Shofu / Umegaoka Dormitory for international students, JPY 27,500 including utilities (only for newly enrolled international students, limited places); high = Minamishinagawa House, JPY 62,500 including utilities (both are recommended for Ookayama). The JASSO average rent in Tokyo = JPY 57,000 (2023 survey year)"
+    },
+    "food": {"low": null, "high": null, "note": "No per-category figure found on the readable official pages"},
+    "transport": {"low": null, "high": null, "note": "No per-category figure found on the readable official pages"},
+    "insurance": {"low": null, "high": null, "note": "Students must enroll in National Health Insurance themselves at the ward office; the premium depends on the ward and income, and no figure for Science Tokyo/Meguro ward was found on the readable pages"},
+    "phone": {"low": null, "high": null, "note": "No figure found"},
+    "other": {"low": null, "high": null, "note": "No figure found"}
+  },
+  "official_total": "JASSO (Study in Japan) states the national average expenditure of privately financed international students as JPY 105,000 per month (excluding study/research costs), with average housing of JPY 41,000 nationwide and JPY 57,000 in Tokyo (JASSO survey, 2023)",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "No official page was found stating whether monthly scholarships (MEXT/JASSO/Support Program) are taxed, and no salary deduction rate was found. The Science Tokyo Assistant Professor salary example is announced as a gross annual total of JPY 5,920,000 in the first year (before insurance/tax), with no net figure."
+  },
+  "one_off": [
+    {"label": "Enrollment fee (for self-funded students; MEXT recipients are exempt)", "amount": 282000, "currency": "JPY"},
+    {"label": "Master's/doctoral application fee (old Tokyo Tech page)", "amount": 30000, "currency": "JPY"}
+  ],
+  "src": [
+    {"title": "Science Tokyo Dormitories for Students", "url": "https://students.isct.ac.jp/en/012/student-life-and-support/dormitories-and-accommodation/dormitories"},
+    {"title": "Life in Japan — Cost of living (Study in Japan / JASSO)", "url": "https://studyinjapan.go.jp/en/life/cost-of-living/"},
+    {"title": "Tuition and fees (Prospective students)", "url": "https://www.titech.ac.jp/english/student-support/prospective-students/tutiton"},
+    {"title": "Preparations for IGP students (privately funded)", "url": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/preparations-igp-privately"},
+    {"title": "Job posting: Assistant Professor (Apr 2026) — salary example", "url": "https://www.jinjika.jim.titech.ac.jp/jobposting/koubo20260413-eng_en.pdf"}
+  ],
+  "unverified": [
+    "Per-category monthly costs for food, transport, phone and other items for students (JASSO has a table but the PDF could not be opened)",
+    "National Health Insurance premium for students",
+    "Private-room rents near Ookayama in 2026 (only an old 2018 page was found, which was not opened)",
+    "Tax and social-insurance deduction rates on postdoc/staff salaries",
+    "Ookayama House and Midorigaoka House are each restricted by gender (male/female) and are currently not accepting applications; the next round is after mid-January 2027"
+  ]
+}

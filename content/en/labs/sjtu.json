@@ -1,0 +1,153 @@
+{
+  "inst": "sjtu",
+  "directory": {"title": "School of Mechanical Engineering faculty profile page (no readable central lab directory was found, so labs were traced from faculty pages and each lab's own website)", "url": "https://me.sjtu.edu.cn/en/FullTimeTeacher/gaofeng.html"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "rl2lab",
+      "name": "Real Life & Real Learning Lab (RL2 Lab)",
+      "pi": "Yue Gao",
+      "dept": "AI Institute / School of Computer Science, SJTU (and Shanghai Innovation Institute)",
+      "url": "https://gaoyue.sjtu.edu.cn/",
+      "fields": ["legged", "humanoid", "rl", "perception", "manipulation", "hri"],
+      "fit": "high",
+      "focus": "A core lab for humanoid / quadruped / hexapod locomotion with reinforcement learning (sim-to-real, whole-body imitation, loco-manipulation) on the Unitree G1 and other legged robots. It also does vision-language-action for navigation/manipulation and social robotics",
+      "members": "Professor 1 · PhD 26 · MS 10 · bachelor's 6 · 43 people in total (counted from the Members page)",
+      "members_n": 43,
+      "intl": "The website is in English. The PI has a PhD from Cornell; the website does not say whether there are international students",
+      "alumni": "Not found on the web (the Members page has no alumni section)",
+      "join": "The home page announces openings for prospective PhD / Master / summer intern / bachelor's students, who should email a CV to rl2lab.sjtu@gmail.com using the subject format the page specifies: [Prospective PhD/Master/Summer Internship] Name - Field - Year. There is no separate Join page",
+      "levels": ["intern", "ms", "phd"],
+      "recent": [
+        "HiWET: Hierarchical World-Frame End-Effector Tracking for Long-Horizon Humanoid Loco-Manipulation (RSS 2026)",
+        "Coordinated Humanoid Robot Locomotion with Symmetry Equivariant Reinforcement Learning Policy (AAAI 2026)",
+        "Contrastive Forward Prediction Reinforcement Learning for Adaptive Fault-Tolerant Legged Robots (CoRL 2025)"
+      ],
+      "src": [
+        {"title": "Home", "url": "https://gaoyue.sjtu.edu.cn/"},
+        {"title": "Members", "url": "https://gaoyue.sjtu.edu.cn/members.html"},
+        {"title": "Biography", "url": "https://gaoyue.sjtu.edu.cn/biography.html"}
+      ],
+      "unverified": ["Alumni destinations", "A dedicated channel for international students / the lab's own funding", "The PI's primary affiliation (the website lists both the AI Institute and the School of Computer Science)"]
+    },
+    {
+      "id": "gaofeng",
+      "name": "Feng Gao legged-robot group (Institute of Design and Control Engineering for Heavy Equipment)",
+      "pi": "Feng Gao",
+      "dept": "School of Mechanical Engineering (head of the State Key Laboratory of Mechanical System and Vibration)",
+      "url": "https://me.sjtu.edu.cn/en/FullTimeTeacher/gaofeng.html",
+      "fields": ["legged", "control", "field"],
+      "fit": "high",
+      "focus": "Prof. Feng Gao's group works on mechanisms and mechanical legged robots (quadruped / hexapod / parallel-leg). The profile page lists an 863 Program project on a quadruped bionic robot and publications on a hexapod stepping over obstacles, quadruped quasi-passive walking, and a quadruped walking robot patent. The emphasis is on mechanism design rather than RL",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The profile page has no student recruitment information. The email listed is fengg@sjtu.edu.cn (it is not stated to be for students). Apply through SJTU's international student admission system for Mechanical Engineering; emailing the professor first is general advice, not from the web page",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Tian et al. 2016: external disturbance identification for quadruped with parallel-serial leg structure (Int. J. Mech. Mater. Des.)",
+        "Xu et al. 2016: six-legged robot stepping over obstacles by indirect force estimation (Chin. J. Mech. Eng.)",
+        "Pan and Gao 2017: position model complexity of walking robots with different parallel leg topologies (Mech. Mach. Theory)"
+      ],
+      "src": [
+        {"title": "Feng Gao faculty profile (English)", "url": "https://me.sjtu.edu.cn/en/FullTimeTeacher/gaofeng.html"},
+        {"title": "Feng Gao faculty profile (teacher_directory)", "url": "https://me.sjtu.edu.cn/teacher_directory1/gaofeng.html"}
+      ],
+      "unverified": ["The personal website gf.sjtu.edu.cn would not load, so there is no member list/alumni/recent work", "The most recent work readable is only from 2016-2017 on the profile page (news about a hexapod guide robot seen in search was not opened)", "A specific lab name for the legged group", "Admission of international students"]
+    },
+    {
+      "id": "hejun",
+      "name": "Jun He group (wheel-legged planetary rovers / space robots)",
+      "pi": "Jun He",
+      "dept": "School of Mechanical Engineering (Institute of Design and Control Engineering for Heavy Equipment)",
+      "url": "https://me.sjtu.edu.cn/en/FullTimeTeacher/hejun.html",
+      "fields": ["legged", "control", "planning", "field"],
+      "fit": "medium",
+      "focus": "Design and control of wheel-legged planetary rovers with terrain-adaptive control and MPC, motion planning, and space/satellite robots. Has a review article on multi-legged robots and legged robots for asteroid exploration",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The profile page does not mention student recruitment; it only links to the school's Job Opportunity page",
+      "levels": ["ms", "phd"],
+      "recent": [
+        "Zhu, He et al.: probabilistic path planning for a wheel-legged rover (IEEE T-RO 2025)",
+        "Stiffness optimization for wheel-legged rovers (Mechanism and Machine Theory 2024)",
+        "Terrain-adaptive wheel speed allocation for wheel-legged rover, TAWL (IEEE/ASME T-Mech 2022)"
+      ],
+      "src": [
+        {"title": "Jun He faculty profile", "url": "https://me.sjtu.edu.cn/en/FullTimeTeacher/hejun.html"}
+      ],
+      "unverified": ["Members/alumni", "The group's lab website (the Website field in the profile is empty)", "Admission of international students"]
+    },
+    {
+      "id": "raplab",
+      "name": "Robotics Autonomy and Planning Lab (RAP Lab)",
+      "pi": "Zhongqiang (Richard) Ren",
+      "dept": "Global College (UM-SJTU Joint Institute)",
+      "url": "https://rap-lab.github.io/",
+      "fields": ["planning", "control", "field"],
+      "fit": "medium",
+      "focus": "Motion planning and path planning for single and multiple robots using combinatorial search, optimal control (including Horizon-Optimal Trajectory Optimization work) and mixed integer programming. Main topics are multi-agent path finding, multi-agent motion planning, and moving-target TSP. Not legged-robot work, but close to the optimal control / planning area",
+      "members": "Professor 1 · postdoc 1 · PhD 3 · MS 3 · bachelor's 6 · staff 1 · 15 people in total (counted from the Team page opened today)",
+      "members_n": 15,
+      "intl": "The website is bilingual, English/Chinese. The website does not say how many international students there are. The PI has a PhD from CMU",
+      "alumni": "6 alumni: PhD at UC Berkeley 1 · PhD at NUS 1 · MS at NTU Singapore 1 · MS at CMU 1 · MS at JHU 1 · intern who continued at CMU 1 (mostly bachelor's-level research assistants). The direction is further study abroad; per the website nobody went to a company",
+      "join": "The home page announces openings for staff and postdocs: email Prof. Ren, and it says students applying via 保研 who receive no reply should treat it as a rejection (many emails). The Team page has no named interns, but some alumni were remote interns, so it is worth emailing to ask",
+      "levels": ["intern", "ms", "phd", "postdoc"],
+      "recent": [
+        "Horizon-Optimal Trajectory Optimization (project page, May 2026)",
+        "Moving Target TSP (IEEE T-RO 2025); ICRA 2025 Best Paper Finalist (MT-TSP 3D)",
+        "Probabilistic connectivity and ergodic optimization for multi-robot (RSS 2025)"
+      ],
+      "src": [
+        {"title": "Home (mirror archived 2026-06-03)", "url": "https://rap-lab.github.io/"},
+        {"title": "Team", "url": "https://rap-lab.github.io/team/"},
+        {"title": "Zhongqiang Ren page (mirror archived 2026-06-03)", "url": "https://rap-lab.github.io/team/zren/"}
+      ],
+      "unverified": ["Number of international students", "Alumni who went to companies", "The Team page was read live today, while the home page and work details were read from a mirror archived 2026-06-03"]
+    },
+    {
+      "id": "irmv",
+      "name": "Intelligent Robotics and Machine Vision Lab (IRMV Lab)",
+      "pi": "",
+      "dept": "School of Automation and Intelligent Sensing (Department of Automation)",
+      "url": "https://irmv.sjtu.edu.cn",
+      "fields": ["perception", "manipulation", "aerial", "driving", "medical", "soft", "rl"],
+      "fit": "low",
+      "focus": "Visual perception and visual servoing in unstructured environments: grasping, UAV, soft robots, medical robots, autonomous driving, multi-agent control and RL. Not legged-robot work",
+      "members": "Professors 10 · postdoc 9 · PhD 54 · MS 48 · 121 people in total (counted from the Team page)",
+      "members_n": 121,
+      "intl": "The website is in English and does not mention international students",
+      "alumni": "Not found on the web (there is an Alumni link but no listing)",
+      "join": "The home page announces openings for faculty, postdocs, PhD and Master students; see the open positions section on the Contact page (not opened)",
+      "levels": ["ms", "phd", "postdoc"],
+      "recent": [
+        "IEEE T-RO (news, Oct 2026)",
+        "Science Advances (news, 20 Oct 2026)",
+        "6 papers at NeurIPS 2026 (news, 25 Sep 2026)"
+      ],
+      "src": [
+        {"title": "Home", "url": "https://irmv.sjtu.edu.cn"},
+        {"title": "Team", "url": "http://irmv.sjtu.edu.cn/team/"}
+      ],
+      "unverified": ["Name of the lab head (the home page mentions Prof. Hesheng Wang only in an award news item, not confirmed as PI)", "alumni", "Legged-robot work (none found)"]
+    }
+  ],
+  "funding": [
+    "Chinese Government Scholarship (CSC): two ways to apply, through SJTU (Type B: choose Apply for Scholarship through SJTU and register with CSC using agency code 10248) or through the Chinese embassy/consulate in your own country (Type A); you can choose only one route. The SJTU page does not state the amounts for master's/PhD (see the CSC website)",
+    "Shanghai Government Scholarship: now merged into the SJTU Scholarship; graduate applicants do not apply separately, just choose Apply for scholarships through SJTU when submitting the application. The web page does not state the amount",
+    "SJTU Scholarship (international master's/PhD): the SJTU page says it covers a monthly living stipend, standard tuition, health insurance and part of the accommodation cost, but does not state amounts for master's/PhD (the figures seen on the page are for bachelor's and must not be used)",
+    "Tuition Waiver Scholarship (master's): waives standard tuition and health insurance, with no living/accommodation stipend. Some schools have separate school/college scholarships",
+    "Global College tuition per gc.sjtu.edu.cn, checked 2026-11-24: master's CNY 100,000/year, PhD CNY 90,000/year (read twice with the same values), which differs from the copy saved in Jun 2026 showing CNY 28,900/year (master's) and 45,500/year (PhD). Check the page yourself again before deciding",
+    "SJTU has no free dormitory. On-campus dormitory CNY 80-160/day, limited numbers, not guaranteed (Global College page)"
+  ],
+  "funding_src": [
+    {"title": "SJTU Chinese Government Scholarship", "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/60"},
+    {"title": "SJTU Shanghai Government Scholarship", "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/61"},
+    {"title": "SJTU Scholarship (Master's/Doctoral)", "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/62"},
+    {"title": "Global College graduate tuition fees and scholarships", "url": "https://gc.sjtu.edu.cn/admission/graduate-admission/tuition-fees-and-scholarships/"}
+  ],
+  "notes": "The tuition on the Global College page changed a lot compared with the Jun 2026 copy (master's 28,900 to 100,000 CNY/year); confirm with gc-gradadm@sjtu.edu.cn before using any figure in this file. The only directly legged-RL lab is the RL2 Lab (Yue Gao); Feng Gao's group focuses on mechanisms; IRMV is not legged-robot work, included as the user requested"
+}

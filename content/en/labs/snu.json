@@ -1,0 +1,289 @@
+{
+ "inst": "snu",
+ "directory": {
+  "title": "SNU Mechanical Engineering faculty profile (Frank Park) and each group's lab page; no SNU-wide directory that can be opened was found, so labs were found through searches and lab websites",
+  "url": "https://me.snu.ac.kr/en/?p=7705"
+ },
+ "checked": "2026-11-24",
+ "labs": [
+  {
+   "id": "dyros",
+   "name": "Dynamic Robotic Systems Lab (DYROS)",
+   "pi": "The late Prof. Jaeheung Park (the lab website carries a memorial notice; no new lab head is named yet)",
+   "dept": "Graduate School of Convergence Science and Technology",
+   "url": "https://dyros.snu.ac.kr/",
+   "fields": [
+    "humanoid",
+    "legged",
+    "rl",
+    "control",
+    "manipulation"
+   ],
+   "fit": "high",
+   "focus": "Humanoid locomotion and balance control (main robot: TOCABI), teleoperation/avatar, foundation models from teleoperation data, whole-body/compliant control, and manipulation with RL/imitation learning",
+   "members": "Not found on the web",
+   "members_n": null,
+   "intl": "Not found on the web",
+   "alumni": "Not found on the web",
+   "join": "Caution: the lab's home page carries a memorial notice that Prof. Jaeheung Park has died, and it names no successor or lab head. Ask the department/lab (email on the site: park73@snu.ac.kr) whether the lab still accepts students before planning an application",
+   "levels": [],
+   "recent": [
+    "TOCABI humanoid (the lab's main platform)"
+   ],
+   "src": [
+    {
+     "title": "DYROS home (memorial notice)",
+     "url": "https://dyros.snu.ac.kr/"
+    },
+    {
+     "title": "SNU Convergence profile",
+     "url": "https://convergence.snu.ac.kr/en/?p=7621"
+    }
+   ],
+   "unverified": [
+    "Current admission status / lab head",
+    "Members",
+    "alumni",
+    "Latest papers",
+    "Application requirements"
+   ]
+  },
+  {
+   "id": "larr",
+   "name": "Lab for Autonomous Robotics Research (LARR)",
+   "pi": "H. Jin Kim",
+   "dept": "Department of Aerospace Engineering",
+   "url": "https://larr.snu.ac.kr/",
+   "fields": [
+    "rl",
+    "humanoid",
+    "planning",
+    "control",
+    "aerial",
+    "slam",
+    "manipulation"
+   ],
+   "fit": "medium",
+   "focus": "Planning, control and navigation together with AI: robotics foundation models, imitation learning, RL for humanoid whole-body control, multi-agent RL, safe RL, SLAM/visual odometry, UAV and aerial manipulation, excavator autonomy (the website does not mention a quadruped project directly)",
+   "members": "1 professor · 2 researchers · 22 PhD · 17 MS · about 42 in total (counted from the People page)",
+   "members_n": 42,
+   "intl": "Not found on the web (the website is in English; 1 visiting researcher)",
+   "alumni": "The alumni page separates PhD/MS but the list was not read; only seen that former members went to positions at other institutes/companies (no numbers)",
+   "join": "The website has a heading for prospective students, but the page that opens shows no details. Apply through the Department of Aerospace Engineering or the Interdisciplinary Program in AI, then email the professor",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "No paper list found on the pages that could be read"
+   ],
+   "src": [
+    {
+     "title": "Home",
+     "url": "https://larr.snu.ac.kr/"
+    },
+    {
+     "title": "People",
+     "url": "https://larr.snu.ac.kr/?p=15"
+    }
+   ],
+   "unverified": [
+    "Where alumni work",
+    "Latest papers",
+    "Application steps for international students",
+    "The lab's actual legged work"
+   ]
+  },
+  {
+   "id": "rllab",
+   "name": "Robot Learning Laboratory (RLLAB)",
+   "pi": "Songhwai Oh",
+   "dept": "Department of Electrical and Computer Engineering",
+   "url": "https://rllab.snu.ac.kr/publications",
+   "fields": [
+    "rl",
+    "manipulation",
+    "planning",
+    "perception",
+    "humanoid",
+    "driving"
+   ],
+   "fit": "medium",
+   "focus": "Robot learning: RL (including safe RL), imitation learning, manipulation and object rearrangement, visual navigation, 3D vision, autonomous driving, multi-agent; robots appearing in the work include humanoid, multi-arm, micro quadrotor, acrobatic robot",
+   "members": "1 professor · 17 graduate students (MS/PhD not separated) · 18 in total (counted from the People page)",
+   "members_n": 18,
+   "intl": "Not found on the web (the website is in English)",
+   "alumni": "40 alumni (PhD 26, MS 8, bachelor's 6); 27 list a workplace: Samsung 6 (SAIT 3, Samsung Research 2, SRX 1) · Naver 3 · Tesla 2 · universities 9 (Korea University 2 etc., POSTECH, CMU) · NVIDIA 1 · Hyundai Motor 1 · Kakao Mobility 1 · LG CNS 1",
+   "join": "The website has no openings page. Apply through SNU's ECE department, then email the professor",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "LF-Former: A Multi-Agent Policy with Ordered Decision Structures for Multi-Arm Manipulation (RA-L, 2026 accepted)",
+    "SafeIL: Safety Constrained Imitation Learning for Autonomous Systems (RAS, 2026 accepted)",
+    "GAP3D (RA-L, 2026 accepted)"
+   ],
+   "src": [
+    {
+     "title": "Publications",
+     "url": "https://rllab.snu.ac.kr/publications"
+    },
+    {
+     "title": "People",
+     "url": "https://rllab.snu.ac.kr/people"
+    },
+    {
+     "title": "Alumni",
+     "url": "https://rllab.snu.ac.kr/people/alumni"
+    }
+   ],
+   "unverified": [
+    "Current MS/PhD ratio",
+    "Legged locomotion work (not found)",
+    "Application channel"
+   ]
+  },
+  {
+   "id": "inrol",
+   "name": "Interactive & Networked Robotics Laboratory (INRoL)",
+   "pi": "Dongjun Lee",
+   "dept": "Department of Mechanical & Aerospace Engineering",
+   "url": "https://www.inrol.snu.ac.kr/",
+   "fields": [
+    "control",
+    "aerial",
+    "driving",
+    "planning",
+    "legged"
+   ],
+   "fit": "medium",
+   "focus": "Control and mobility: autonomous driving/path planning, drones and aerial manipulation (f-LASDRA), telerobotics/haptics, hydraulic excavator control; legged work is 1 project, an adjustable neck for visual-inertial state estimation of legged robots (RA-L 2023)",
+   "members": "1 professor · 13 PhD · 9 MS · 21 MS/PhD · 44 in total (counted from the People page)",
+   "members_n": 44,
+   "intl": "The website is in English; no data on the share of international students found",
+   "alumni": "Not found on the web (there is an Alumni link but its content could not be read)",
+   "join": "No Openings/Join page found. Apply through the MAE department, then email the professor",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "Efficient clothoid tree-based local path planning (ICRA 2024)",
+    "Planned trajectory classification to prevent rollover and slip (RA-L 2023)",
+    "Legged robot neck design for visual-inertial state estimation (RA-L 2023)"
+   ],
+   "src": [
+    {
+     "title": "People",
+     "url": "https://www.inrol.snu.ac.kr/people"
+    },
+    {
+     "title": "Autonomous mobility",
+     "url": "https://www.inrol.snu.ac.kr/autonomous-mobility"
+    }
+   ],
+   "unverified": [
+    "alumni",
+    "Application channel",
+    "Share of international students"
+   ]
+  },
+  {
+   "id": "biorobotics",
+   "name": "Bioinspired Embodied Intelligence Robotics Laboratory (Biorobotics Lab)",
+   "pi": "Kyu-Jin Cho",
+   "dept": "Department of Mechanical & Aerospace Engineering",
+   "url": "https://www.biorobotics.snu.ac.kr/research-overview",
+   "fields": [
+    "soft",
+    "other"
+   ],
+   "fit": "medium",
+   "focus": "Bio-inspired mechanisms, soft robots, soft wearables, bionic hands and small multi-modal locomotion robots (jumping, crawling, climbing, gliding). Not dynamic quadruped legged robots directly, but the jumping work is close to the applicant's thesis",
+   "members": "Not found on the web (the staff page has only role categories)",
+   "members_n": null,
+   "intl": "Not found on the web",
+   "alumni": "76 alumni entries (PhD 37, MS 26, BS 8); 48 list a workplace: Samsung 7 · KIST 5 · ADD 3 · MIT 3 · Hyundai Motor 2 · EPFL 2 · University of Illinois 2 · Riboddis 2 · 1 each: Harvard, Stanford, UC Berkeley, CMU, TU Delft, Virginia Tech, IIT, Max Planck, LG Electronics, Naver Labs, WIRobotics etc.",
+   "join": "The website has an application page (content not opened). Apply through the MAE department, then email the professor",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "1st place at the Form & Function University Robotics Challenge 2024 (according to news found)"
+   ],
+   "src": [
+    {
+     "title": "Research overview",
+     "url": "https://www.biorobotics.snu.ac.kr/research-overview"
+    },
+    {
+     "title": "Alumni",
+     "url": "https://www.biorobotics.snu.ac.kr/alumni"
+    },
+    {
+     "title": "Staff",
+     "url": "https://www.biorobotics.snu.ac.kr/staff"
+    }
+   ],
+   "unverified": [
+    "PI name (taken from search results, not from a page that could be opened)",
+    "Current number of members",
+    "Latest papers"
+   ]
+  },
+  {
+   "id": "fcp",
+   "name": "Robotics Laboratory (Frank C. Park)",
+   "pi": "Frank C. Park",
+   "dept": "School of Mechanical & Aerospace Engineering",
+   "url": "https://sites.google.com/robotics.snu.ac.kr/fcp/people/faculty",
+   "fields": [
+    "control",
+    "planning",
+    "manipulation",
+    "other"
+   ],
+   "fit": "low",
+   "focus": "Robotics theory: mechanics, geometric planning and control, mathematical systems theory, machine learning/mathematical data science, computer vision",
+   "members": "Not found on the web",
+   "members_n": null,
+   "intl": "Not found on the web",
+   "alumni": "Not found on the web (there is an Alumni link but its content was not read)",
+   "join": "No application page found on the web. Apply through the MAE department, then email the professor",
+   "levels": [
+    "ms",
+    "phd"
+   ],
+   "recent": [
+    "Behavior-Controllable Stable Dynamics Models on Riemannian Configuration Manifolds (IEEE T-RO, 2025)"
+   ],
+   "src": [
+    {
+     "title": "Lab site",
+     "url": "https://sites.google.com/robotics.snu.ac.kr/fcp/people/faculty"
+    }
+   ],
+   "unverified": [
+    "Members",
+    "alumni",
+    "Application channel"
+   ]
+  }
+ ],
+ "funding": [
+  "GKS (Global Korea Scholarship) for SNU: tuition waived for 4 semesters (master's) or 6 semesters (PhD) + KRW 1,400,000/month + round-trip air ticket + 1 year of Korean language study (must reach TOPIK 3 within 1 year to enter a department); about 40-60 awardees/year, apply in Feb through the university or the embassy (official page updated 2023)",
+  "GSFS (Graduate Scholarship for Excellent Foreign Students): tuition waived for up to 4 semesters + living allowance of at least KRW 500,000/month (varies by department), about 20 awardees; participating countries and colleges change every semester, selection by each college/department",
+  "SNU President Fellowship (SPF): must be a university lecturer from a developing country without a PhD, entering a PhD at SNU; full tuition for up to 6 semesters + KRW 1.5-2 million/month — does not match a master's applicant, so unlikely to be usable",
+  "SNU Global Scholarship (GS): search results say it is for international students in graduate programmes, applied for after receiving an acceptance (the official page was not opened to confirm the amount, so no figure is given)",
+  "Lab salary (RA stipend): no figure found on the lab pages that were read"
+ ],
+ "funding_src": [
+  {
+   "title": "SNU Admissions / Graduate — scholarships before application",
+   "url": "https://en-cdn.snu.ac.kr/admission/graduate/scholarships/before_application"
+  }
+ ],
+ "notes": "Important: Prof. Jaeheung Park (DYROS, SNU's main humanoid/legged lab found) has died according to the notice on the lab website, so it should not be counted as an option until the lab's status is confirmed; no SNU quadruped locomotion RL lab was found in ME/ECE (the closest are H. Jin Kim's LARR for humanoid whole-body RL and INRoL for legged state estimation); SNU has no readable lab-wide directory, so the results may be incomplete"
+}

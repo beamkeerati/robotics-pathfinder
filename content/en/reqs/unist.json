@@ -1,0 +1,255 @@
+{
+  "inst": "unist",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Mechanical Engineering, Electrical Engineering, Computer Science and Engineering, Graduate School of Artificial Intelligence, Design/Industrial Engineering, Biomedical Engineering etc.; Master's, Master's-PhD Integrated and Doctoral tracks; all courses are taught 100% in English (UNIST FAQ)",
+      "language": [
+        "International students must submit an official English test result, but the guide that could be read gives no minimum score",
+        "Accepted tests: TOEIC, TOEIC S/W, TOEFL (code 8807, Home Edition accepted), IELTS Academic (IELTS Online accepted), New TEPS, G-TELP, OPIc; taken within 2 years before the closing date; Duolingo/IELTS Indicator not accepted",
+        "Exemption: holding citizenship of, or having completed a bachelor's or higher in, one of 19 countries (Australia, Canada, Ireland, NZ, UK, USA etc.)",
+        "Another exemption: a university certificate that the bachelor's or higher programme was taught in English — Beam may be able to use this if KMUTT can issue a certificate (need to check that his programme is in English)",
+        "Another exemption: graduated or expected to graduate from a regular UNIST programme",
+        "TOPIK: not required"
+      ],
+      "academic": [
+        "A bachelor's degree or expected before the first day of study (or equivalent)",
+        "The official page sets no minimum GPA, GRE or age",
+        "Working applicants must resign before the first day of study if applying for the Government/UNIST scholarship; they can apply for 'Other Scholarship' (an organisation pays tuition)"
+      ],
+      "special": [
+        "Stage 1 document screening → stage 2 interview (online or in person); passing stage 1 but not attending the interview means disqualification",
+        "Study Plan (3,000 characters) + Personal Statement (3,000 characters) + research field of interest (500 characters) in English + a table of research achievements",
+        "The official page does not say you must contact a professor first or need publications (the form has a Research Achievements field as supporting information)",
+        "You can apply to only 1 programme/1 field per round; the department may suggest changing the scholarship type/field according to the applicant's view",
+        "No recommendation letters are needed for Government/UNIST scholarship applicants (only those funded by a company/organisation under Other Scholarship need them)"
+      ],
+      "docs": [
+        "Application + Check list (Form 1) + Study Plan/Personal Statement (Form 2) printed from the system",
+        "Transcript and bachelor's certificate (or certificate of expected graduation/student status; issued within 2 months before the application period; in English or a certified translation)",
+        "English test result (or a medium-of-instruction certificate as above)",
+        "Everything combined into a single PDF of at most 32 MB in the order of the Check list; mobile phones/tablets are not allowed",
+        "Selected applicants send originals with apostille/embassy legalisation (if graduated abroad, within 15 Jan for Spring)"
+      ],
+      "deadlines": [
+        {
+          "label": "Spring 2027 round 2 (closed): apply 6–15 Oct 2026 18:00",
+          "date": "2026-10-15",
+          "note": "Documents until 16 Oct; first-stage results 24 Nov; interviews 27 Nov – 8 Dec; final results 22 Dec 2026"
+        },
+        {
+          "label": "Fall 2027 round",
+          "date": "",
+          "note": "The UNIST site describes the pattern: document screening in late April, interviews in late May, classes start 1 Sep — the application dates for the Fall 2027 round have not been announced"
+        }
+      ],
+      "fees": "Application fee for foreign nationals KRW 50,000 + system fee KRW 5,000 (non-refundable). Tuition KRW 3,840,000/semester. Government Scholarship: full tuition + stipend of at least KRW 800,000/month (master's; 9,600,000/year). UNIST Scholarship: at least KRW 17,280,000/year (master's) including tuition reimbursement; Other Scholarship: entirely self-paid, no stipend. A graduate dormitory exists but is self-paid",
+      "how": "See the Steps to Apply page at admg-intl.unist.ac.kr → apply through the U-WAY system (pay the application fee) → upload all documents as a single PDF → stage 1 results announced on the web → interview with the department → confirm registration → send apostilled documents to get the visa; contact adm-g@unist.ac.kr / +82-52-217-1190",
+      "src": [
+        {
+          "title": "Guidelines for 2027 Spring 2nd UNIST Graduate Admissions [For International Applicants]",
+          "url": "https://admg-intl.unist.ac.kr/"
+        },
+        {
+          "title": "UNIST Graduate Admissions (English) — Steps to Apply",
+          "url": "https://admg-intl.unist.ac.kr/?p=33"
+        },
+        {
+          "title": "UNIST Admissions FAQ (English)",
+          "url": "https://admu-intl.unist.ac.kr/admission-eng/contact/faq.do"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral and Integrated Master's-PhD in Mechanical Engineering, Electrical Engineering, CSE, Graduate School of AI etc., 100% in English",
+      "language": [
+        "An official English test result must be submitted (no minimum score stated); the accepted list and exemptions are the same as for the master's",
+        "Key exemption: a university certificate that the bachelor's or higher was taught in English (medium of instruction) — if the master's at Kookmin is an English-taught programme, you can request the certificate",
+        "TOPIK not required"
+      ],
+      "academic": [
+        "A master's degree or expected before the first day of study; transcripts/certificates for both bachelor's and master's must be attached",
+        "The official page sets no minimum GPA"
+      ],
+      "special": [
+        "Document screening + interview (basic knowledge, research ability, language, personality)",
+        "The official page does not say you must contact a professor first and sets no publication requirement (the form has a field for achievements)",
+        "PhD students holding a Government/UNIST Scholarship may be selected as Military Research Personnel (relevant to Koreans, not to Beam)"
+      ],
+      "docs": [
+        "Same as the master's, including the master's transcript + certificate; Study Plan + Personal Statement in English; English test result"
+      ],
+      "deadlines": [
+        {
+          "label": "Spring 2027 round 2: closes 15 Oct 2026",
+          "date": "2026-10-15",
+          "note": "The Fall 2027 round has not been announced; the 2029 round is far away"
+        }
+      ],
+      "fees": "Government Scholarship: full tuition (KRW 3,840,000/semester) + stipend of at least KRW 13,200,000/year (KRW 1,100,000/month) in engineering/science. UNIST Scholarship: at least KRW 20,880,000/year (including tuition reimbursement through the advisor). Application fee 50,000 + 5,000 KRW",
+      "how": "Same as the master's; the professor/lab actually pays the stipend, so you should choose a lab in advance (not required by the guide)",
+      "src": [
+        {
+          "title": "Guidelines for 2027 Spring 2nd UNIST Graduate Admissions [For International Applicants]",
+          "url": "https://admg-intl.unist.ac.kr/"
+        },
+        {
+          "title": "UNIST Graduate Admissions (English) — Steps to Apply",
+          "url": "https://admg-intl.unist.ac.kr/?p=33"
+        }
+      ]
+    },
+    "postdoc": {
+      "programmes": "InnoCORE Research Groups at UNIST: Intelligent Hydrogen Technology Innovation Group and AI-Space Solar Power Research Group (UNIST takes up to 100 for AI-energy); the whole programme has 8 groups, including Bio-Embodied Physical AI",
+      "language": [
+        "No language requirement found on the pages that could be opened"
+      ],
+      "academic": [
+        "The news says the target is early-career scientists in AI convergence; the within-5-years-of-PhD criterion for the programme comes from the KAIST/GIST announcements, not UNIST"
+      ],
+      "special": [
+        "No direct UNIST application announcement that could be opened was found; the news names these channels: job fairs (Boston, New York, Silicon Valley), Nature/Science, LinkedIn"
+      ],
+      "docs": [
+        "No UNIST document list found"
+      ],
+      "deadlines": [],
+      "fees": "The news states a guaranteed salary of KRW 90 million per year (the headline says KRW 100 million — the figures conflict in the same article)",
+      "how": "Follow innocore-jobfair.com and UNIST's InnoCORE group pages; contact the secretariat innocore@kaist.ac.kr",
+      "src": [
+        {
+          "title": "Asiae: UNIST Launches AI Convergence 'InnoCORE Research Group'",
+          "url": "https://www.asiae.co.kr/en/article/2025061617285501014"
+        },
+        {
+          "title": "KAIST News: InnoCORE Research Group Launched",
+          "url": "https://news.kaist.ac.kr/newsen/html/news/?mode=V&mng_no=47970&GotoPage=1&skey=keyword&sval=Jobfair"
+        }
+      ]
+    },
+    "ug": {
+      "programmes": "International bachelor's, Fall 2027: choose the broad major Engineering or Business when applying, then choose a department during study (Mechanical, Materials, Nuclear, Civil/Urban/Earth/Env, Design, Biomedical, Industrial, Biological, Electrical, CSE, Physics, Math, Chemistry, Business); entirely in English; about 50 admitted",
+      "language": [
+        "An official English test result must be submitted (TOEFL code 8807, IELTS, TEPS, TOEIC), taken within 2 years — the guide gives no minimum score",
+        "Exemption: native speakers from the US, Canada, UK, Australia, NZ, Ireland",
+        "TOPIK may be submitted as supplementary evidence (optional)"
+      ],
+      "academic": [
+        "Finished high school/equivalent by the start of Fall 2027; foreign nationals: parents must not be Korean citizens",
+        "GED, homeschool and online/distance qualifications are not accepted; standardised SAT/ACT/IB/A-Level results are supplementary documents"
+      ],
+      "special": [
+        "Online interview only for those who pass document screening (may be skipped in some cases); scoring: documents 50% + interview 50%",
+        "Personal Statement and Study Plan are entered in the studyinkorea.go.kr system"
+      ],
+      "docs": [
+        "Application, transcript for the last 3 years of high school, graduation certificate/certificate of expected graduation, English test result, passport/ID card, parents' passports, documents proving the relationship with parents",
+        "Supplementary: awards (up to 5), high-school exit exam qualifications, SAT/IB etc., TOPIK, school profile; must be submitted as 2 separate PDFs (required documents / supplementary)"
+      ],
+      "deadlines": [
+        {
+          "label": "Apply for Fall 2027: 2 Dec 2026 09:00 – 22 Jan 2027 16:00 KST",
+          "date": "2027-01-22",
+          "note": "Evaluation 8 Mar – 9 Apr 2027; interviews 29 Mar – 9 Apr; results 7 May 2027 (expected); deposit payment 7–18 May"
+        }
+      ],
+      "fees": "Application fee KRW 50,000 (non-refundable and cannot be waived). Engineering tuition KRW 3,316,500/semester (Business 2,795,500) but fully waived for everyone in the first semester, and continuing if GPA ≥2.7/4.3 (half if ≥2.0). Living allowance: Global Uni-Star Gold 630,000 / Silver 330,000 / Global Dream 130,000 KRW per month (including meals); health insurance reimbursement KRW 75,000/month",
+      "how": "Create an account at studyinkorea.go.kr → Plan your study → Online application → choose UNIST → fill in the Personal Statement/Study Plan → upload 2 PDFs → pay the application fee → check status on My page → online interview → results announced at admu-intl.unist.ac.kr",
+      "src": [
+        {
+          "title": "UNIST Fall 2027 Undergraduate Admission Guidelines for International Applicants (PDF)",
+          "url": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do"
+        },
+        {
+          "title": "UNIST Admissions — Scholarships (International)",
+          "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do"
+        },
+        {
+          "title": "UNIST Scholarship Types",
+          "url": "https://www.unist.ac.kr/unist/admissions/scholarship-type.do"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "UNIST Government Scholarship (graduate students)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Minimum stipend KRW 9,600,000/year (800,000/month) for master's and KRW 13,200,000/year (1,100,000/month) for PhD in engineering/science (Management Engineering is lower)",
+      "covers": "Full tuition KRW 3,840,000/semester; a graduate dormitory exists but is self-paid",
+      "eligibility": "Applicants who choose the Government/UNIST Scholarship type and do not work for an outside organisation; the assessment result decides the actual scholarship type",
+      "special": "This is the minimum stipend for those doing research in a lab and depends on the lab; those with outside scholarships above the minimum are excluded; UNIST Scholarship holders may be selected for conversion to Government according to internal ranking, in certain fields only",
+      "deadline": "",
+      "deadline_note": "Received with admission; the Fall 2027 round has not been announced",
+      "url": "https://admg-intl.unist.ac.kr/"
+    },
+    {
+      "name": "UNIST Scholarship (graduate students)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Including tuition: at least KRW 17,280,000/year (master's), 20,880,000/year (PhD)",
+      "covers": "Recipients must pay tuition first, then the advisor reimburses it in full during the semester (KRW 3,840,000)",
+      "eligibility": "Applicants who choose the Government/UNIST type; subject to the lab's research funding",
+      "special": "UNIST-IBS Neuroscience programme: KRW 21,600,000+/year (master's) 25,200,000+/year (PhD) (Biomedical Engineering only)",
+      "deadline": "",
+      "deadline_note": "According to the application round",
+      "url": "https://admg-intl.unist.ac.kr/"
+    },
+    {
+      "name": "UNIST Other Scholarship (company/organisation/self-paid)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "No stipend",
+      "covers": "Pay tuition of KRW 3,840,000/semester yourself",
+      "eligibility": "Those funded by a company/research institute/government or self-paid; working applicants can apply",
+      "special": "A recommendation letter from the organisation (Form 3) is needed if an organisation pays; a bank balance of more than USD 13,000 is required as financial evidence for Other Scholarship",
+      "deadline": "",
+      "deadline_note": "According to the application round",
+      "url": "https://admg-intl.unist.ac.kr/"
+    },
+    {
+      "name": "UNIST Global Uni-Star / Global Dream Scholarship (international bachelor's)",
+      "levels": [
+        "ug"
+      ],
+      "amount": "Global Uni-Star Gold KRW 630,000/month, Silver KRW 330,000/month; Global Dream KRW 130,000/month (including meals)",
+      "covers": "Full tuition waiver (GPA ≥2.7) or half (GPA ≥2.0) per semester; everyone gets a full waiver in the first semester of the first year; health insurance reimbursement KRW 75,000/month; 2 meals/day",
+      "eligibility": "Bachelor's students (the official page does not say directly that it is for international students only); must pass 12 credits the previous semester; UNIST decides the living-allowance category at admission",
+      "special": "",
+      "deadline": "2027-01-22",
+      "deadline_note": "According to the Fall 2027 application round",
+      "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do"
+    },
+    {
+      "name": "InnoCORE Global Postdoctoral Fellowship — UNIST",
+      "levels": [
+        "postdoc"
+      ],
+      "amount": "KRW 90 million per year guaranteed (per the Asiae news; the headline says KRW 100 million)",
+      "covers": "Postdoc positions in UNIST's InnoCORE groups",
+      "eligibility": "AI convergence/energy fields (the news does not state the PhD criterion as a number)",
+      "special": "",
+      "deadline": "",
+      "deadline_note": "No current announcement found",
+      "url": "https://www.asiae.co.kr/en/article/2025061617285501014"
+    }
+  ],
+  "unverified": [
+    "UNIST graduate: the programme table, documents, scholarships and language requirements were read from the PDF guide 'Guidelines for 2027 Spring 2nd' (a file the user downloaded earlier; the file URL was not opened directly this round; the admg-intl.unist.ac.kr page confirms the rounds and how to apply); no minimum English score found — the site says only that an English test report is mandatory",
+    "Graduate guide for the Fall 2027 round: not yet announced (the latest round read is Spring 2nd 2027)",
+    "Requirements on contacting professors and publications for UNIST graduate: the official pages do not mention them; department-level sites not checked",
+    "UNIST's integrated MS-PhD rules: the guide lists the programme options and scholarship table but does not state the rules for moving up",
+    "GKS at UNIST: the menu has a GKS-G entry but its details were not opened",
+    "Internships/summer research for international students at UNIST: search results found only old programmes (U-SURF in 2016, lab/AIGS pages without details), so no intern level is included",
+    "UNIST postdoc: the salary/criteria used come from news, not a UNIST application announcement; no research engineer/staff jobs found",
+    "The Fall 2027 bachelor's guide was read from a PDF downloaded via the admissions.do page (articleNo=306812); the admissions.do page URL is used as the source",
+    "Bachelor's engineering tuition KRW 3,316,500/semester comes from the scholarships page (academic year not clearly stated)"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "inst": "keio",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ms",
+      "what": "Keio 'Design the Future' Award (ป.โท/เอก ทุกคณะ): จำนวนผู้ได้รับ",
+      "value": "'A small number of students will be selected' — ไม่ระบุตัวเลข; หน้าทุนบัณฑิตระบุ 'a few recipients'",
+      "year": "2027",
+      "official": true,
+      "note": "ไม่พบจำนวนผู้สมัคร",
+      "src": {
+        "title": "Keio — Design the Future Award application guidelines (2027 academic year)",
+        "url": "https://www.ic.keio.ac.jp/en/life/scholarship/dfaward.html"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "ทุนหลังเข้าเรียนของ Keio ที่ระบุจำนวนผู้ได้รับ: Graduate School Scholarship / Yamaoka Kenichi / Goldman Sachs / Degree Completion",
+      "value": "Graduate School Scholarship ~60 คน · Yamaoka Kenichi ~40 คน (รวม ป.ตรี) · Goldman Sachs ~10 คน (รวม ป.ตรี) · Degree Completion ~100 คน (รวมนักศึกษาญี่ปุ่นและ ป.ตรี)",
+      "year": "2026",
+      "official": true,
+      "note": "จำนวนผู้รับต่อปีของทั้งมหาวิทยาลัย ไม่ใช่เฉพาะ Science and Technology และไม่ใช่อัตราการรับ",
+      "src": {
+        "title": "Keio — scholarships for graduate students",
+        "url": "https://www.keio.ac.jp/en/admissions/scholarship/grad/"
+      }
+    }
+  ],
+  "signals": [
+    "IGP ระบุว่าผู้ที่ไม่ติดต่ออาจารย์และไม่ได้รับอนุญาตก่อนสมัครมีโอกาสรับน้อยลงและอาจถูกปฏิเสธ — อาจารย์เป็นด่านคัดกรองแรก",
+    "ป.โท IGP ต้องมี GRE General Test; ป.เอกไม่ต้อง (ตามรายการเอกสาร)",
+    "Design the Future Award ต้องได้รับการเสนอชื่อจาก graduate school และสัมภาษณ์รอบสุดท้ายโดยคณะกรรมการ",
+    "MEXT University Recommendation ของ Keio ปิดตั้งแต่ AY2027 เหลือช่องทาง Embassy และทุนของ Keio เอง"
+  ],
+  "read": "(ประเมิน ไม่ใช่ข้อเท็จจริง) ไม่พบสถิติผู้สมัคร/รับเข้าของ Keio จึงประเมินอัตราไม่ได้; จุดตัดสินน่าจะเป็นการได้อาจารย์รับและทุน (Design the Future หรือ MEXT) และแล็บที่ตรงสายขาโดยตรงยังไม่ปรากฏ (Murata Lab เป็นสาย robot learning)",
+  "unverified": [
+    "จำนวนผู้สมัคร/ผู้รับเข้า IGP ป.โท/เอกของ Graduate School of Science and Technology",
+    "จำนวนผู้สมัครและผู้ได้ Design the Future Award และ ADB-JSP",
+    "ตัวเลขผู้ได้ Design the Future 235 คนในผลค้นหาไม่ได้เปิดอ่านหน้าต้นทาง จึงไม่ใส่"
+  ]
+}

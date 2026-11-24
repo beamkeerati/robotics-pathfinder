@@ -1,0 +1,89 @@
+{
+  "inst": "kaist",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ms",
+      "what": "GKS-G scholarship quota (master's/PhD, all fields), 2025, whole programme across all countries",
+      "value": "1,820 scholarships in total: Embassy Track 720 + University Track 1,100 (within the University Track: General 150 · R-GKS 465 · and other categories)",
+      "year": "2025",
+      "official": true,
+      "note": "This is a quota, not the number of applicants, so an acceptance rate cannot be calculated. The table in the guide was extracted from a PDF with mixed-up columns; check against the original file",
+      "src": {
+        "title": "2025 GKS-G Application Guidelines (English) - NIIED, program quota tables",
+        "url": "https://oia.ugm.ac.id/wp-content/uploads/sites/326/2025/03/2025-GKS-G-Application-Guidelines-English.pdf"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "GKS-G quota for Thailand, 2025 (applies to master's and PhD), by track",
+      "value": "Embassy Track: Thailand 15 scholarships · University Track: Thailand General 6 + R-GKS 11 = 17 scholarships",
+      "year": "2025",
+      "official": true,
+      "note": "This is the yearly quota for all of Thailand, not for this university specifically. KAIST takes GKS through its own University Track",
+      "src": {
+        "title": "2025 GKS-G Application Guidelines (English) - NIIED, program quota tables",
+        "url": "https://oia.ugm.ac.id/wp-content/uploads/sites/326/2025/03/2025-GKS-G-Application-Guidelines-English.pdf"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "Applicants to KAIST master's/PhD through the international track (all fields, all nationalities)",
+      "value": "902 (2021) -> 1,370 (2024); total applicants across all tracks 5,992 -> 6,783",
+      "year": "2024",
+      "official": false,
+      "note": "From an Asiae news report citing KAIST data; no number admitted. The article gives inconsistent percentages (64.5% vs 52%); the raw numbers are used",
+      "src": {
+        "title": "KAIST Sees Increase in Both Undergraduate and Graduate Applicants (Asiae)",
+        "url": "https://www.asiae.co.kr/en/article/2025021910395714491"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "KAIST international master's/PhD applicant numbers, 2021 vs 2024, from another news outlet",
+      "value": "902 -> 1,370 (about +52%)",
+      "year": "2024",
+      "official": false,
+      "note": "Kukinews confirms the same figures",
+      "src": {
+        "title": "Kukinews: KAIST foreign master's/PhD applicants",
+        "url": "https://www.kukinews.com/article/view/kuk202409120060"
+      }
+    },
+    {
+      "level": "postdoc",
+      "what": "InnoCORE programme (KAIST, GIST, DGIST, UNIST) postdoc hiring target, 2025",
+      "value": "Target of 400 positions in 8 research groups, budget about USD 222 million over 5 years",
+      "year": "2025",
+      "official": false,
+      "note": "From Korea Herald/PR Newswire news of 16 Jun 2025; no number of applicants given",
+      "src": {
+        "title": "Program InnoCORE Aims to Foster Korea's Next Generation of Science & Technology Leaders (Korea Herald)",
+        "url": "https://www.koreaherald.com/article/10510559"
+      }
+    },
+    {
+      "level": "postdoc",
+      "what": "InnoCORE 2025 hiring results (announced 29 Sep 2025), all 4 institutions",
+      "value": "All 400 hired: new domestic PhDs 116 · Koreans returning from abroad 56 · foreigners 103 (275 in total; the article does not break down the other 125)",
+      "year": "2025",
+      "official": false,
+      "note": "From an FNNews report citing the science ministry; no number of applicants, so a rate cannot be calculated",
+      "src": {
+        "title": "fnnews: InnoCORE postdoc hiring complete",
+        "url": "https://www.fnnews.com/news/202509291252264610"
+      }
+    }
+  ],
+  "signals": [
+    "International applicants keep rising (+52% in 3 years), which means competition is increasing",
+    "InnoCORE hires foreign postdocs (103 of 400 in 2025)"
+  ],
+  "read": "The author's assessment is that KAIST is highly competitive and more so every year (over 1,300 international applicants per year, number admitted unknown), so recommendation letters/publications are needed to get into a PhD.",
+  "unverified": [
+    "Actual numbers of GKS-G applicants and awardees per year/university/field (not found on the NIIED pages searched)",
+    "Applicant/acceptance statistics for master's-PhD for international students only or for robotics/mechanical fields",
+    "Number of students each lab's professor takes per year (not found on the lab pages searched)",
+    "Actual number of international applicants admitted by KAIST"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "inst": "googledm",
+  "checked": "2026-11-24",
+  "levels": {
+    "intern": {
+      "programmes": "Student Researcher Program (Google DeepMind / Google Research): paid internship สำหรับนักศึกษา BS, MS, PhD ทำงานกับทีมวิจัย/วิศวกรรม ภาษาอังกฤษ รอบ 2026-2027",
+      "language": ["หน้าโครงการไม่ระบุคะแนนภาษา"],
+      "academic": ["ต้องลงทะเบียนเรียนในหลักสูตร Bachelor's, Master's หรือ PhD", "ใบสมัครแยกตามระดับปริญญา (BS/MS/PhD) และที่ตั้ง"],
+      "special": ["ระยะเวลา 12-24 สัปดาห์ 5 วัน/สัปดาห์ ทำงาน in-person ที่สำนักงาน Google ร่วมกับทีมโฮสต์", "ได้รับการพิจารณาข้ามทีม AI ของ Google รวม Google Research", "หน้าโครงการไม่พูดถึงวีซ่า ผลงานตีพิมพ์ หรือตำแหน่งหุ่นยนต์โดยเฉพาะ"],
+      "docs": ["ไม่ระบุในหน้าที่อ่านได้"],
+      "deadlines": [],
+      "fees": "",
+      "how": "ดูหน้า Student Researcher Program แล้วสมัครผ่านเว็บ Google Careers ตามระดับ MS/PhD และสถานที่",
+      "src": [{"title": "Student Researcher Program", "url": "https://deepmind.google/student-researcher-program/"}, {"title": "Google DeepMind Careers", "url": "https://deepmind.google/about/careers/"}]
+    },
+    "phd": {
+      "programmes": "Google PhD Fellowship (ทุน PhD ด้าน computer science และสาขาใกล้เคียง รวมหัวข้อ Robotics ภายใต้ Machine Learning/Machine Perception)",
+      "language": ["ไม่ระบุ"],
+      "academic": ["นักศึกษา PhD เต็มเวลา ต้องไม่ใช่พนักงาน Google หรือครอบครัวใกล้ชิด และไม่ได้รับ industry award ที่เทียบเท่า (ทุนรัฐ/องค์กรไม่แสวงกำไรได้)", "มหาวิทยาลัยต้องเป็นสถาบันวิจัยที่ได้รับการรับรองที่มอบปริญญา PhD ด้าน CS หรือสาขาใกล้เคียง", "East Asia: นักศึกษาที่เรียน coursework ส่วนใหญ่ใน PhD เสร็จแล้วภายในปีที่ได้ทุน และมีเวลาวิจัยเหลือพอ", "ผู้เคยได้ทุน PhD Fellowship สมัครซ้ำไม่ได้"],
+      "special": ["นักศึกษาสมัครเองไม่ได้ ต้องให้มหาวิทยาลัยเสนอชื่อ; East Asia เสนอได้ไม่เกิน 3 คนต่อมหาวิทยาลัย", "East Asia: ทุน 1 ปี USD 10K (stipend, กิจกรรมวิจัย, เดินทาง)", "เอกสาร East Asia: cover sheet ที่หัวหน้าภาควิชาลงนาม, CV อาจารย์ที่ปรึกษา 1 หน้า, จดหมายแนะนำ 2-3 ฉบับ, essay 350 คำ 2 ชิ้น, transcript", "หน้าเว็บไม่ระบุว่าประเทศใดอยู่ในโซน East Asia จึงยืนยันไม่ได้ว่านักศึกษาที่มหาวิทยาลัยในเกาหลีมีสิทธิ์ ต้องถามที่ phdfellowship@google.com"],
+      "docs": ["ดู special: เอกสารของ East Asia"],
+      "deadlines": [{"label": "รอบ 2026 (ปิดแล้ว)", "date": "2026-04-30", "note": "เปิด 2026-03-05, ตัดสินภายใน 2026-08-31, ประกาศภายใน 2026-10-31; รอบถัดไปยังไม่ประกาศ"}],
+      "fees": "East Asia USD 10K ต่อ 1 ปี; Southeast Asia ถึง 3 ปี USD 10K ต่อปี; Canada/US ถึง 2 ปี USD 85K ต่อปี",
+      "how": "ผู้ที่เรียน PhD ในเกาหลีต้องให้ภาควิชา/มหาวิทยาลัยเสนอชื่อตอนรอบเปิด (มี.ค.-เม.ย.) โดยตัวแทนทางการของมหาวิทยาลัยเป็นผู้ส่งใบสมัคร ควรถามอาจารย์ที่ปรึกษาและสำนักงานวิจัยล่วงหน้า",
+      "src": [{"title": "Google PhD Fellowship", "url": "https://research.google/programs-and-events/phd-fellowship/"}]
+    },
+    "job": {
+      "programmes": "Research Scientist, Research Engineer, Software Engineer ที่ Google DeepMind (London, Bay Area, Bangalore, Cambridge US, Montreal, New York City, Paris, Tokyo, Toronto, Zurich)",
+      "language": ["ไม่ระบุ"],
+      "academic": ["Research Scientist โดยทั่วไปมี PhD (ตามหน้า careers)"],
+      "special": ["ขั้นตอนสัมภาษณ์: recruiter call 30 นาที (อาจมี hiring manager) → skills interview 2-3 ครั้ง → final กับ team lead/ผู้นำ → offer", "ไม่พบข้อความ visa sponsorship ในหน้าที่อ่านได้"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "",
+      "how": "ค้นหาตำแหน่งในเว็บ Google Careers (บริษัท DeepMind) แล้วสมัครออนไลน์; รายการตำแหน่งหุ่นยนต์ปัจจุบันอ่านไม่ได้ด้วยเครื่องมืออัตโนมัติ",
+      "src": [{"title": "Google DeepMind Careers", "url": "https://deepmind.google/about/careers/"}]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Google PhD Fellowship",
+      "levels": ["phd"],
+      "amount": "East Asia: USD 10K (1 ปี); Southeast Asia: USD 10K ต่อปี (ถึง 3 ปี); Canada/US: USD 85K ต่อปี (ถึง 2 ปี); Europe/Middle East: bursary รายปีแตกต่างตามประเทศ",
+      "covers": "stipend, กิจกรรมวิจัย, เดินทาง (ตามข้อความ East Asia)",
+      "eligibility": "นักศึกษา PhD เต็มเวลา ถูกเสนอชื่อโดยมหาวิทยาลัย; East Asia ต้องผ่าน coursework ส่วนใหญ่",
+      "special": "สมัครเองไม่ได้ ต้องมหาวิทยาลัยเสนอชื่อ (East Asia ไม่เกิน 3 คน/มหาวิทยาลัย); ห้ามถือ industry award เทียบเท่า; ไม่ระบุว่าเกาหลีใต้อยู่ในโซนไหน",
+      "deadline": "2026-04-30",
+      "deadline_note": "รอบ 2026 ปิดแล้ว (ตัดสินภายใน 2026-08-31); รอบปีถัดไปคาดว่าช่วง มี.ค.-เม.ย. ยังไม่ประกาศ",
+      "url": "https://research.google/programs-and-events/phd-fellowship/"
+    }
+  ],
+  "unverified": [
+    "หน้า Google Careers (รายการตำแหน่ง) อ่านไม่ได้ จึงไม่ทราบตำแหน่งหุ่นยนต์ที่เปิดอยู่และข้อกำหนดเฉพาะ",
+    "หน้า Student Researcher ของ google.com/about/careers ไม่แสดงรายละเอียด; ใช้หน้าของ deepmind.google แทน",
+    "ไม่พบหน้า research internship / residency (เช่น AI Residency) ที่อ่านได้ในรอบนี้ (การค้นเว็บหมดโควต้าก่อนตรวจ)",
+    "ไม่ยืนยันว่าเกาหลีใต้อยู่ในโซน East Asia ของ Google PhD Fellowship",
+    "ไม่พบข้อความ visa sponsorship"
+  ]
+}

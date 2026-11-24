@@ -1,0 +1,66 @@
+{
+ "inst": "caltech",
+ "city": "Pasadena, CA",
+ "currency": "USD",
+ "monthly": {
+  "rent": {
+   "low": 910,
+   "high": 1765,
+   "note": "ปี 2025-26: ห้อง 4 เตียงในแคมปัส (ต่อเตียง) 10,920/ปี = 910/เดือน ถึง 1 ห้องนอนในแคมปัส 21,180/ปี = 1,765/เดือน รวมค่าสาธารณูปโภค"
+  },
+  "food": {
+   "low": 742,
+   "high": 742,
+   "note": "8,904/ปี ÷ 12 = 742"
+  },
+  "transport": {
+   "low": null,
+   "high": null,
+   "note": "หน้า Caltech ระบุว่าไม่รวมค่าเดินทางในงบ"
+  },
+  "insurance": {
+   "low": 80,
+   "high": 80,
+   "note": "สุขภาพ/ทันตกรรม/สายตา 965/ปี ÷ 12 = 80 (สถาบันอุดหนุน 90%)"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่แยก รวมใน personal"
+  },
+  "other": {
+   "low": 916,
+   "high": 916,
+   "note": "personal 9,585/ปี ÷12 = 799 + หนังสือ 1,400/ปี ÷12 = 117"
+  }
+ },
+ "official_total": "Caltech Graduate Office ประเมิน 2025-26: 31,774–42,034 ดอลลาร์/ปี (≈2,648–3,503/เดือน ÷12) ตามประเภทที่พัก ไม่รวมเดินทาง; stipend ปริญญาเอก 50,000/ปี ตั้งแต่ 1 ก.ย. 2026",
+ "official": true,
+ "tax": {
+  "stipend_taxed": true,
+  "salary_deduction_pct": null,
+  "note": "เงิน stipend ปริญญาเอกในสหรัฐฯ ต้องเสียภาษี. หน้า UCLA Finance ระบุว่านักศึกษา F-1 ระดับปริญญา ส่วนที่เป็นค่าครองชีพ/ที่พัก/เดินทาง ถูกหักภาษีรัฐบาลกลาง 14% (เว้นแต่มีสิทธิ์ตามสนธิสัญญาภาษี) ส่วนค่าเล่าเรียน/ค่าธรรมเนียม/หนังสือที่จำเป็นไม่ถูกเก็บภาษี; ถ้าเป็นเงินตอบแทนการเป็น TA/RA จะเป็นเงินเดือน (W-2) ตามอัตราก้าวหน้า. IRS ระบุอัตราทั่วไป 30% ลดเหลือ 14% ได้ตามเงื่อนไขวีซ่า F. ไม่พบหน้าทางการที่ระบุเงื่อนไขสนธิสัญญาไทย-สหรัฐเรื่องทุน จึงไม่ระบุ; ไม่ให้ตัวเลขหักรวมเป็น % เพราะไม่มีตัวอย่างคำนวณทางการ (salary_deduction_pct = null). หน้างบของ Caltech ระบุตรง ๆ ว่า stipend เป็นรายได้ที่ต้องเสียภาษี (Stipends are taxable)."
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "Caltech Graduate Office: Estimated Budget",
+   "url": "https://gradoffice.caltech.edu/financialsupport/budget"
+  },
+  {
+   "title": "UCLA Finance: Scholarships and fellowships paid to nonresident aliens",
+   "url": "https://finance.ucla.edu/tax-records/tax-services/scholarships-fellowships-nonresident-aliens"
+  },
+  {
+   "title": "IRS: Withholding federal income tax on scholarships, fellowships and grants paid to nonresident aliens",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/withholding-federal-income-tax-on-scholarships-fellowships-and-grants-paid-to-nonresident-aliens"
+  }
+ ],
+ "unverified": [
+  "ตัวเลขงบเป็นปี 2025-26 (ไม่พบหน้า 2026-27)",
+  "หน้าไม่ระบุจำนวนเดือน จึงหาร 12",
+  "ไม่มีค่าเดินทางในหน้า",
+  "ไม่พบหน้าภาษีของ Caltech เรื่อง withholding/สนธิสัญญา"
+ ],
+ "checked": "2026-11-24"
+}

@@ -1,0 +1,222 @@
+{
+  "inst": "mit",
+  "directory": {
+    "title": "MIT EECS admission process page (link to the Faculty Interests Guide) + lab sites read individually",
+    "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "biomimetics",
+      "name": "Biomimetic Robotics Laboratory",
+      "pi": "Sangbae Kim",
+      "dept": "Department of Mechanical Engineering",
+      "url": "https://biomimetics.mit.edu/",
+      "fields": [
+        "legged",
+        "humanoid",
+        "control",
+        "rl",
+        "manipulation"
+      ],
+      "fit": "high",
+      "focus": "Designs and controls robots by learning from animals: MIT Mini Cheetah (quadruped), MIT Humanoid, proprioceptive manipulation; the research on the site includes whole-body MPC for legged robots, combining model-based control with RL, and actuator design",
+      "members": "1 professor · 1 postdoc · 2 PhD · 3 SM · 1 MEng · 1 visiting PhD · 9 people in total (counted from the Current status on the People page)",
+      "members_n": 9,
+      "intl": "English-language site; many alumni are Korean/international people who went on to work in Korea and around the world; currently has a visiting PhD",
+      "alumni": "From the Former list: Meta 5 · Apptronik 3 · Boston Dynamics 3 + (AI Institute 1) · The Robotics AI Institute 2 · Figure AI 1 · Intuitive Surgical 2 · NAVER Labs 2 · Hyundai Motor 2 · university faculty 7 (Korea Univ, KAIST, UIUC, Notre Dame, USC, UMass Amherst, Michigan) — counts taken from the page (degree level not stated)",
+      "join": "Email apply2biomimetics (at mit.edu) with a short description, CV and transcript, with the subject line stating the level (undergrad/grad/postgrad); undergrad and grad applicants 'must be currently enrolled at or already admitted to MIT'; the UROP programme has a page listing projects",
+      "levels": [
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "MIT Mini Cheetah (first four-legged robot to backflip, 2019)",
+        "MIT Humanoid robot",
+        "Tailoring Solution Accuracy for Fast Whole-body Model Predictive Control of Legged Robots (year/venue not read from the page)"
+      ],
+      "src": [
+        {
+          "title": "Biomimetic Robotics Lab home",
+          "url": "https://biomimetics.mit.edu/"
+        },
+        {
+          "title": "People",
+          "url": "https://biomimetics.mit.edu/people"
+        },
+        {
+          "title": "Research",
+          "url": "https://biomimetics.mit.edu/research"
+        }
+      ],
+      "unverified": [
+        "Year/venue of the research papers",
+        "Number of PhD students admitted per year"
+      ]
+    },
+    {
+      "id": "rlg",
+      "name": "Robot Locomotion Group",
+      "pi": "Russ Tedrake",
+      "dept": "EECS / CSAIL (part of Robotics @ MIT)",
+      "url": "https://groups.csail.mit.edu/locomotion/",
+      "fields": [
+        "control",
+        "planning",
+        "manipulation",
+        "humanoid",
+        "legged",
+        "rl"
+      ],
+      "fit": "medium",
+      "focus": "Uses dynamical systems, control theory and machine learning to make robots agile and robust; currently focused on manipulation (control + perception + learning), while earlier projects included humanoids, dynamic walking on rough terrain, and UAV flight control; develops the Drake toolbox",
+      "members": "1 professor · 1 postdoc · 6 PhD · 2 UROP · 1 staff (software engineer) · 11 people in total (administrative staff not counted)",
+      "members_n": 11,
+      "intl": "English-language site; alumni include a visiting PhD from TU Berlin/Max-Planck and faculty in several countries",
+      "alumni": "Boston Dynamics 7 (PhD/postdoc/MS) · Toyota Research Institute 2 · NVIDIA 2 · OpenAI 1 · Amazon Robotics 2 · university faculty 10+ (Princeton 2, UCSB, Harvard, UW, UIUC, Georgia Tech, Cambridge, Oxford, CMU CS, etc.) — counted from the Alumni list on the People page",
+      "join": "Student positions: you must 'already be admitted to an MIT graduate program' to be considered (ask the departmental graduate office to forward the admission information to Russ Tedrake); postdoc: not advertised, but strong candidates can send Tedrake a CV + 2 referees + 1–2 standout works",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Superfast Configuration-Space Convex Set Computation on GPUs for Online Motion Planning (Werner, Cheng, Stewart, Tedrake, Rus)",
+        "Drake (open-source robotics toolbox)"
+      ],
+      "src": [
+        {
+          "title": "Robot Locomotion Group home",
+          "url": "https://groups.csail.mit.edu/locomotion/"
+        },
+        {
+          "title": "People",
+          "url": "https://groups.csail.mit.edu/locomotion/people.html"
+        },
+        {
+          "title": "Positions Available",
+          "url": "https://groups.csail.mit.edu/locomotion/positions.html"
+        }
+      ],
+      "unverified": [
+        "Year of projects/papers",
+        "Number of applicants and number admitted per year"
+      ]
+    },
+    {
+      "id": "improbable",
+      "name": "Improbable AI Lab",
+      "pi": "Pulkit Agrawal",
+      "dept": "EECS / CSAIL (affiliated LIDS)",
+      "url": "https://people.csail.mit.edu/pulkitag/",
+      "fields": [
+        "rl",
+        "manipulation",
+        "legged",
+        "perception",
+        "control"
+      ],
+      "fit": "medium",
+      "focus": "Builds machines with human-like manipulation and locomotion abilities through 'computational sensorimotor learning' (perception, control, hardware, RL); notable lab work: in-hand object re-orientation (CoRL 2021 Best Paper), diffusion policy / robot learning",
+      "members": "1 professor · 2 postdoc · 12 graduate · 1 research staff · 4 MEng/UROP · 20 people in total (counted from the Research Group section)",
+      "members_n": 20,
+      "intl": "English-language site; members' nationalities not stated; the improbableai.mit.edu domain still shows 'coming soon', so the PI's personal page is used instead",
+      "alumni": "From Lab Alumni: Google 1 · OpenAI 1 · IBM 1 · Boston Dynamics 1 · startups (DexMate, Tangible, stealth) 3 · postdoc to TU Delft 1 — counted from the page (mainly PhD graduates of 2024–2025)",
+      "join": "Has openings for PhD, postdoc and MIT UROP/SuperUROP; for PhD, apply directly through MIT EECS admissions; for other positions, email with a resume",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Diffusion Policy Policy Optimization (ICLR 2025, co-author)",
+        "Efficient Diffusion Transformer Policies with Mixture of Expert Denoisers (ICLR 2025)",
+        "DEXOP — Best Paper, RSS 2025 Dexterous Manipulation Workshop"
+      ],
+      "src": [
+        {
+          "title": "Pulkit Agrawal homepage / Improbable AI Lab",
+          "url": "https://people.csail.mit.edu/pulkitag/"
+        }
+      ],
+      "unverified": [
+        "Share of legged locomotion work in the lab today (the page does not separate projects clearly)",
+        "The lab website improbableai.mit.edu is not yet open"
+      ]
+    },
+    {
+      "id": "rex",
+      "name": "Robotic Exploration Lab (REx Lab)",
+      "pi": "Zac Manchester",
+      "dept": "Department of Aeronautics and Astronautics",
+      "url": "https://roboticexplorationlab.org/",
+      "fields": [
+        "control",
+        "planning",
+        "legged",
+        "humanoid",
+        "aerial"
+      ],
+      "fit": "medium",
+      "focus": "Control, motion planning and navigation for robots that explore Earth and space; legged work includes whole-body MPC for quadrupeds (MPPI), 'linear models for whole-body MPC' on humanoids/quadrupeds, contact-rich optimization (QP with complementarity), and Sumo-style loco-manipulation",
+      "members": "1 professor · 2 postdoc · 1 visitor · 1 staff · 6 PhD · 1 MS · 12 people in total (counted from the People page)",
+      "members_n": 12,
+      "intl": "English-language site; occasionally takes visiting master's/PhD students (the People page lists a visitor from TU Delft)",
+      "alumni": "Long alumni list (the lab was previously at CMU/Stanford): The Robotics AI Institute (RAI) 5 · Google DeepMind 2 · Tesla 2 · Apptronik 1 · Boston Dynamics 1 · NVIDIA 1 · OpenAI 1 · Applied Intuition 1 · SpaceX 1 · a postdoc who became faculty at Michigan · PhD continuations (MIT, CMU, Northwestern) — counted from the People page",
+      "join": "Apply to the MIT AeroAstro graduate program, then 'contact Zac only after being admitted'; visiting master's/PhD students are taken occasionally; for undergrad summer, apply to the MIT Summer Research Program (but MSRP only takes students enrolled in the US)",
+      "levels": [
+        "intern",
+        "ms",
+        "phd",
+        "postdoc"
+      ],
+      "recent": [
+        "Sumo: Dynamic and Generalizable Whole-Body Loco-Manipulation",
+        "Whole-body Control of Legged Robots with MPPI",
+        "The Surprising Effectiveness of Linear Models for Whole-Body MPC"
+      ],
+      "src": [
+        {
+          "title": "REx Lab home",
+          "url": "https://roboticexplorationlab.org/"
+        },
+        {
+          "title": "People",
+          "url": "https://roboticexplorationlab.org/people.html"
+        },
+        {
+          "title": "Joining",
+          "url": "https://roboticexplorationlab.org/join.html"
+        }
+      ],
+      "unverified": [
+        "Year/venue of the listed research",
+        "Number admitted per year"
+      ]
+    }
+  ],
+  "funding": [
+    "MIT doctoral RA (12 months) base salary $4,269 per month ($51,226 per year; +15% range = $58,910) · master's RA $3,899/month ($46,793/year) · doctoral TA $4,369/month ($52,429/year) — per the base rates of the MIT Graduate Student Union (each department may pay more)",
+    "EECS PhD: admitted students 'receive full funding for the whole programme' (full tuition + stipend + health insurance) as long as performance meets the criteria, via RA / TA / fellowship; the department automatically considers admitted students for fellowships; in later years you must find an RA from a professor yourself",
+    "AeroAstro: most SM/PhD funding is Research Assistantships from projects (NASA, Boeing, USAF, NSF, etc.); also Diversity Scholars, TA (~20 positions per year) and MIT/external fellowships",
+    "MIT warns that aid for international students is limited and that RA/TA pay may not cover living costs in Cambridge/Boston, so it recommends seeking additional external funding"
+  ],
+  "funding_src": [
+    {
+      "title": "MIT OGE – Salaries and stipends",
+      "url": "https://oge.mit.edu/graduate-admissions/costs-funding/stipend-rates/"
+    },
+    {
+      "title": "MIT EECS Graduate Admissions FAQ (Q17 funding)",
+      "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/graduate-admissions-faqs/"
+    },
+    {
+      "title": "MIT AeroAstro Funding",
+      "url": "https://aeroastro.mit.edu/education/funding/"
+    },
+    {
+      "title": "MIT OGE – International applicants",
+      "url": "https://oge.mit.edu/graduate-admissions/applications/international-applicants/"
+    }
+  ],
+  "notes": "MIT does not accept applications to a lab directly: you must apply to a department (EECS, MechE, AeroAstro) and the professors choose students themselves; EECS states that professors 'will not discuss funding or advising with people who have not yet been admitted'. EECS admits PhD students only (no terminal master's; the MEng is for MIT students only). Visiting students have no central application; a professor must invite them, and they may not enrol in courses."
+}

@@ -1,0 +1,56 @@
+{
+  "inst": "tsinghua",
+  "checked": "2026-11-24",
+  "city": "Beijing",
+  "currency": "CNY",
+  "monthly": {
+    "rent": {
+      "low": 900,
+      "high": 1200,
+      "note": "Tsinghua (หน้า Graduate Admissions): หอ 40 หยวน/เตียง/วัน ห้องคู่ (≈1,200/เดือน ×30 วัน), 30 หยวน/เตียง/วัน ห้องสาม (≈900)"
+    },
+    "food": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "transport": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "insurance": {
+      "low": 67,
+      "high": 67,
+      "note": "ประกันอุบัติเหตุ/ผู้ป่วยใน 800 หยวน/ปี ÷12"
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "other": {
+      "low": null,
+      "high": null,
+      "note": ""
+    }
+  },
+  "official_total": "",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "ไม่พบหน้าทางการเรื่องภาษีของเงินทุน/เงินเดือนที่เกี่ยวข้อง"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "Tsinghua Graduate Admissions - Miscellaneous Expenses",
+      "url": "https://yz.tsinghua.edu.cn/en/Costs/Miscellaneous_Expenses.htm"
+    }
+  ],
+  "unverified": [
+    "ไม่พบค่าอาหาร/เดินทาง/โทรศัพท์ของปักกิ่งที่เป็นทางการ",
+    "ตารางหอไม่ระบุปี และผลค้นหาให้ตัวเลขอีกชุด (80 หยวน/วัน ห้องเดี่ยว) ที่ขัดกัน"
+  ]
+}

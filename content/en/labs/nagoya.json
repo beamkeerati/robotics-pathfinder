@@ -1,0 +1,204 @@
+{
+  "inst": "nagoya",
+  "directory": {
+    "title": "Nagoya University — Department of Mechanical and Aerospace Engineering, laboratories list",
+    "url": "https://www.mae.nagoya-u.ac.jp/en/mae_labo"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "takeuchi",
+      "name": "Data-driven Systems Laboratory",
+      "pi": "Ichiro Takeuchi",
+      "dept": "Department of Mechanical Systems Engineering, Mechanical and Aerospace Engineering, Graduate School of Engineering",
+      "url": "https://www.mae.nagoya-u.ac.jp/en/mae_labo",
+      "fields": [
+        "legged",
+        "humanoid",
+        "control"
+      ],
+      "fit": "medium",
+      "focus": "The department's list gives this lab's keywords as brain-inspired control, optimization, energy-efficient biped locomotion and humanoid whole-body control; robot models and detailed methods are not on the page read",
+      "members": "Prof. Ichiro Takeuchi · Assoc. Prof. Kouichi Taji · Asst. Prof. Shion Takeno (from the lab list page, not a full member roster)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "The lab has no website of its own that could be opened; the lab list page gives the professor's email; the G30 Automotive Engineering programme (English-taught master's) requires contacting at least one supervisor before applying and attaching the email exchange — Mechanical Systems Engineering is one of the departments in that programme, but it is not confirmed that this lab takes G30 students",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "Not found on the web"
+      ],
+      "src": [
+        {
+          "title": "Laboratories — Dept. of Mechanical and Aerospace Engineering",
+          "url": "https://www.mae.nagoya-u.ac.jp/en/mae_labo"
+        }
+      ],
+      "unverified": [
+        "The lab's own website",
+        "Member count and alumni",
+        "Recent work and the robots used",
+        "Whether the lab takes G30/international students"
+      ]
+    },
+    {
+      "id": "suzuki",
+      "name": "Mobility System Laboratory",
+      "pi": "Tatsuya Suzuki",
+      "dept": "Department of Mechanical Systems Engineering, Mechanical and Aerospace Engineering, Graduate School of Engineering",
+      "url": "https://www.mae.nagoya-u.ac.jp/en/mae_labo",
+      "fields": [
+        "legged",
+        "control",
+        "driving"
+      ],
+      "fit": "medium",
+      "focus": "Keywords on the lab list page: control systems, automated driving, cooperative vehicle control and decentralized control for multi-legged robots; the page does not mention locomotion RL",
+      "members": "Prof. Tatsuya Suzuki · Assoc. Prof. Hiroyuki Okuda · Asst. Prof. Kohei Honda (from the lab list page, not a full member roster)",
+      "members_n": null,
+      "intl": "",
+      "alumni": "Not found on the web",
+      "join": "As for Data-driven Systems: no lab website could be opened; email the professor from the lab list page before applying, as the G30 programme requires",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "Not found on the web"
+      ],
+      "src": [
+        {
+          "title": "Laboratories — Dept. of Mechanical and Aerospace Engineering",
+          "url": "https://www.mae.nagoya-u.ac.jp/en/mae_labo"
+        }
+      ],
+      "unverified": [
+        "The lab's own website",
+        "Member count and alumni",
+        "Recent work",
+        "Whether the lab takes G30/international students"
+      ]
+    },
+    {
+      "id": "hasegawa",
+      "name": "Intelligent Robotics and Biomechatronics Laboratory",
+      "pi": "Yasuhisa Hasegawa",
+      "dept": "Department of Micro-Nano Mechanical Science and Engineering, Graduate School of Engineering",
+      "url": "https://www.mein.nagoya-u.ac.jp/en/index.html",
+      "fields": [
+        "control",
+        "hri",
+        "manipulation",
+        "medical"
+      ],
+      "fit": "medium",
+      "focus": "Intelligent robots that enhance human abilities: Human Support (extra robotic finger, intelligent guiding cane, running-assistance exoskeleton, HSR), Biological Devices, Medical Robot (autonomous surgical assistant) and Motion Control — the 'Multi Locomotion Robot' is the only locomotion project, but the page gives no details of its form",
+      "members": "Faculty 3 · staff 2 · researchers 2 · PhD 5 · MS 20 · undergraduates 8 · visiting 3 · 43 people in total (counted from the Members page on 2026-11-24)",
+      "members_n": 43,
+      "intl": "The site is in English; there are 3 visiting researchers and international staff (for example Jacinto Colan is an Assistant Professor); the working language is not stated",
+      "alumni": "About 146 people from the classes of 2014-2026; the page lists destinations including Toyota Motor, Honda Motor, Panasonic and universities/institutes such as The University of Tokyo, RIKEN and Carnegie Mellon University, without counts per destination",
+      "join": "The pages read have no recruiting information or email; the department's lab list page gives the professor's contact email; contacting the professor before applying is required (G30 programme and research-student rules)",
+      "levels": [
+        "intern",
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "Multi Locomotion Robot (project on the lab's Research page)",
+        "Autonomous surgical assistant robot (project on the lab's Research page)",
+        "Running-assistance exoskeleton (project on the lab's Research page)"
+      ],
+      "src": [
+        {
+          "title": "Lab home",
+          "url": "https://www.mein.nagoya-u.ac.jp/en/index.html"
+        },
+        {
+          "title": "Members and alumni",
+          "url": "https://www.mein.nagoya-u.ac.jp/en/members.html"
+        },
+        {
+          "title": "Research",
+          "url": "https://www.mein.nagoya-u.ac.jp/en/research.html"
+        },
+        {
+          "title": "Laboratories — Dept. of Mechanical and Aerospace Engineering",
+          "url": "https://www.mae.nagoya-u.ac.jp/en/mae_labo"
+        }
+      ],
+      "unverified": [
+        "Recent publications (the Research page lists none)",
+        "The lab's own process for international students"
+      ]
+    },
+    {
+      "id": "aoyama",
+      "name": "Cyber Robotics Laboratory (Assistive Robotics)",
+      "pi": "Tadayoshi Aoyama",
+      "dept": "Department of Mechanical Systems Engineering, Graduate School of Engineering",
+      "url": "https://cyr.mae.nagoya-u.ac.jp/en/index.html",
+      "fields": [
+        "manipulation",
+        "hri",
+        "medical"
+      ],
+      "fit": "low",
+      "focus": "Develops technologies for manipulating time, space, scale and skill using robotics, intelligent media and AI, applied to healthcare, biotechnology and sports; the department list gives robotics, human-machine systems, haptics, AI-assisted sports coaching and remote micro-manipulation; the lab was established on 1 Oct 2024",
+      "members": "Professor 1 · Asst. Prof. 1 · staff 2 · PhD 3 · MS 13 · undergraduates 6 · 26 people in total (counted from the Member page on 2026-11-24)",
+      "members_n": 26,
+      "intl": "The site is in English; students from the G30 and JUACEP programmes appear in the member list",
+      "alumni": "6 people (class of 2025: 5 · class of 2024: 1); the page gives no destinations",
+      "join": "The pages read have no recruiting page; use the professor's email from the department's lab list page",
+      "levels": [
+        "intern",
+        "ms",
+        "phd"
+      ],
+      "recent": [
+        "Not found on the web"
+      ],
+      "src": [
+        {
+          "title": "Lab home",
+          "url": "https://cyr.mae.nagoya-u.ac.jp/en/index.html"
+        },
+        {
+          "title": "Members and alumni",
+          "url": "https://cyr.mae.nagoya-u.ac.jp/en/member.html"
+        },
+        {
+          "title": "Laboratories — Dept. of Mechanical and Aerospace Engineering",
+          "url": "https://www.mae.nagoya-u.ac.jp/en/mae_labo"
+        }
+      ],
+      "unverified": [
+        "Recent publications read from the Research/Publications pages",
+        "Alumni destinations"
+      ]
+    }
+  ],
+  "funding": [
+    "MEXT Embassy Recommendation: 144,000 yen/month (master's) and 145,000 yen/month (PhD) + tuition exemption (Kyoto Univ. / Kochi Univ. of Technology pages; Nagoya's MAutoE refunds the application fee and waives the registration fee for recipients)",
+    "Nagoya's Graduate School of Informatics runs a MEXT University Recommendation track (Data Science Education) for October 2027 entry, closing 2026-11-24 at 17:00 JST",
+    "JASSO Honors Scholarship 48,000 yen/month (Nagoya's page quotes 2019 figures; the current JASSO page says 48,000)",
+    "THERS (Nagoya's JST SPRING) for AY2027 is for Japanese nationals only (foreigners only if they fall under Category 1)"
+  ],
+  "funding_src": [
+    {
+      "title": "Nagoya Univ. — Japanese Government (Monbukagakusho) Scholarships / JASSO",
+      "url": "https://en.nagoya-u.ac.jp/academics/scholarship/local/index.html"
+    },
+    {
+      "title": "Nagoya Graduate School of Informatics — entrance examination (MEXT track)",
+      "url": "https://www.i.nagoya-u.ac.jp/en/gs/entranceexamination/"
+    },
+    {
+      "title": "THERS MNS Program application guidelines 2027",
+      "url": "https://dec.nagoya-u.ac.jp/phd-mns/wp/wp-content/uploads/2026/02/e02.ApplicationGuidelines_2027-1-1.pdf"
+    }
+  ],
+  "notes": "No lab with legged locomotion/RL as its clear main line was found at Nagoya University — the closest are two labs in Mechanical Systems Engineering whose department-list keywords mention biped/humanoid and multi-legged robots (not yet confirmed on lab websites); the matching English-taught master's is G30 Automotive Engineering (Mechanical Systems Engineering and Electrical Engineering departments) and applicants must contact a supervisor first"
+}

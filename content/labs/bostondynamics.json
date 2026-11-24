@@ -1,0 +1,112 @@
+{
+  "inst": "bostondynamics",
+  "directory": {
+    "title": "Boston Dynamics careers + Workday job board (ทีมดูจากชื่อตำแหน่ง ไม่มีหน้ารายชื่อแล็บ)",
+    "url": "https://bostondynamics.com/careers/"
+  },
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "spot-locomotion-rl",
+      "name": "Spot / locomotion, controls and RL roles (Spot, Stretch)",
+      "pi": "",
+      "dept": "Boston Dynamics, Waltham MA",
+      "url": "https://bostondynamics.com/careers/",
+      "fields": [
+        "legged",
+        "rl",
+        "control"
+      ],
+      "fit": "high",
+      "focus": "ในรายการ 86 ตำแหน่ง ไม่มีชื่อตำแหน่งที่ระบุ locomotion หรือ legged controls โดยตรง; ที่ใกล้ที่สุดคือ Staff Research Roboticist (R3379: ML/RL สำหรับ Spot last-mile delivery, ต้อง MS หรือ PhD, ประสบการณ์ deploy ML/RL (perception หรือ control) บนหุ่นยนต์จริง, Python/C++, PyTorch/JAX, $180,000-220,000), Senior Staff ML Engineer, Spot (R3359) และ Senior Staff Systems Engineer, Embedded Safety (R3286)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "ไม่ระบุ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "ระดับ Staff ขึ้นไปต้องมี MS/PhD และประสบการณ์ deploy จริง จึงเป็นเป้าหมายหลังจบ ป.โท 2029 ที่ต้องสะสมผลงาน legged RL sim-to-real ก่อน; ฝึกงานเปิดรอบต้นปี",
+      "levels": [
+        "job",
+        "intern"
+      ],
+      "recent": [
+        "Staff Research Roboticist (R3379)",
+        "Senior Staff ML Engineer, Spot (R3359)"
+      ],
+      "src": [
+        {
+          "title": "Boston Dynamics careers",
+          "url": "https://bostondynamics.com/careers/"
+        },
+        {
+          "title": "Boston Dynamics Workday job board (JSON API ของหน้า careers: 86 ตำแหน่งที่เปิด ณ 2026-11-24)",
+          "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
+        }
+      ],
+      "unverified": [
+        "ไม่ได้อ่านรายละเอียด R3359, R3286",
+        "ไม่ยืนยันว่า locomotion/controls ของ Atlas หรือ Spot รับผ่านชื่อตำแหน่งอื่น (ชื่อตำแหน่งเปลี่ยนตามรอบ)"
+      ]
+    },
+    {
+      "id": "atlas-learning",
+      "name": "Atlas behavior learning / VLA / ML research (Atlas humanoid)",
+      "pi": "",
+      "dept": "Boston Dynamics, Waltham MA",
+      "url": "https://bostondynamics.com/careers/",
+      "fields": [
+        "humanoid",
+        "rl",
+        "manipulation",
+        "control"
+      ],
+      "fit": "medium",
+      "focus": "ตำแหน่งที่เปิด ณ 2026-11-24 ชี้ว่าทีม Atlas เน้น behavior learning, Vision-Language-Action (VLA) models, large-scale behavior cloning, ML platform/ops, SLAM & spatial AI, tactile perception และ Controls Reliability; ตำแหน่งที่อ่านรายละเอียด: Atlas VLA Research Intern (PhD ที่ต้องการ หรือ ป.โท สายวิจัยเข้มข้น) และ Atlas Controls Reliability Senior Data Engineer (ป.ตรี + ประสบการณ์ 1 ปี)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "หน้า careers ไม่มีข้อความเรื่องผู้สมัครต่างชาติ; ประกาศเป็นภาษาอังกฤษ ทำงานที่ Waltham",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "สมัครตรงที่ Workday ของ Boston Dynamics (ไม่ผ่านเว็บ Hyundai Motor Company); ฝึกงาน/co-op เปิดรอบต้นปี; Hyundai Motor Group Global Tech Talent Recruitment 2026 (ปิดรับ 5 มิ.ย. 2026) มีสาย AI: Behavior & Reasoning และ ML Platform & Simulation ที่ Waltham",
+      "levels": [
+        "intern",
+        "job"
+      ],
+      "recent": [
+        "Research Scientist, Atlas Behavior Learning (R2550)",
+        "Atlas VLA Research Intern (R3317, $30-70/ชม.)",
+        "Atlas ML Software Engineer - Large Scale Behavior Cloning (R3020)"
+      ],
+      "src": [
+        {
+          "title": "Boston Dynamics careers",
+          "url": "https://bostondynamics.com/careers/"
+        },
+        {
+          "title": "Boston Dynamics Workday job board (JSON API ของหน้า careers: 86 ตำแหน่งที่เปิด ณ 2026-11-24)",
+          "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
+        },
+        {
+          "title": "Hyundai Motor Group Global Tech Talent Recruitment 2026",
+          "url": "https://hyundaimotorgroup-talent.com/recruitment/"
+        }
+      ],
+      "unverified": [
+        "รายละเอียดของ R2550, R3020 ไม่ได้อ่านเต็ม (Workday จำกัดอัตราการเรียก)",
+        "ไม่มีรายชื่อสมาชิกทีมหรือผลงานตีพิมพ์บนหน้า careers"
+      ]
+    }
+  ],
+  "funding": [
+    "ฝึกงานของ Boston Dynamics เป็น paid internship (10-12 สัปดาห์) หรือ co-op 6 เดือน (หน้า careers); Atlas VLA Research Intern จ่าย $30-70 ต่อชั่วโมง (ประกาศ R3317); ไม่พบทุนการศึกษา"
+  ],
+  "funding_src": [
+    {
+      "title": "Boston Dynamics careers",
+      "url": "https://bostondynamics.com/careers/"
+    },
+    {
+      "title": "Boston Dynamics Workday job board (JSON API ของหน้า careers: 86 ตำแหน่งที่เปิด ณ 2026-11-24)",
+      "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
+    }
+  ],
+  "notes": "ความเป็นเจ้าของ: Hyundai Motor Group ซื้อ Boston Dynamics จาก SoftBank เสร็จเมื่อ 2021-06-21 ถือหุ้น 80% (SoftBank 20%) มูลค่า US$1.1 พันล้าน (หน้าข่าวของ Boston Dynamics); ต่อมา SoftBank เหลือ 9.65% และ Korea Times (2026-07-16) รายงานว่า Hyundai จะถือ 100% หลัง SoftBank ใช้ put option (ข่าว ไม่ใช่หน้าทางการ). Boston Dynamics จ้างเองผ่าน Workday ไม่ใช่ผ่านเว็บ Hyundai และสมัครตรงได้; Hyundai Motor Group มีแคมเปญ Global Tech Talent Recruitment ที่รวมตำแหน่ง Boston Dynamics (Waltham) ด้วย. สำนักงาน: Waltham MA (HQ; ไม่พบเลขที่ถนนของ HQ บนหน้าทางการ; ข่าวทางการ 2026-06-24 ระบุอาคารใหม่ 1601 Trapelo Road (Reservoir Place) Waltham 323,000 sq ft ใกล้ HQ เดิม คาดสร้าง 1,250 ตำแหน่งงานใหม่ภายใน 2033); Billerica MA; Savannah; Indiana (remote) ตามรายการ Workday; ไม่พบสำนักงานในเกาหลีหรือยุโรปบนหน้า careers/ข่าวที่อ่าน"
+}

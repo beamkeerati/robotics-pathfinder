@@ -1,0 +1,61 @@
+{
+  "inst": "xjtu",
+  "checked": "2026-11-24",
+  "city": "Xi'an",
+  "currency": "CNY",
+  "monthly": {
+    "rent": {
+      "low": 500,
+      "high": 1583,
+      "note": "ตารางค่าหอ Xingqing 2024-25 ต่อปี: ห้อง 4 คน 6,000 (÷12=500), ห้องคู่ 11,000 (917), ห้องเดี่ยว 19,000 (1,583); หน้าโปรแกรม ป.โท 2027 ระบุช่วง 8,000-19,000/ปี และหอจัดโดยมหาวิทยาลัย"
+    },
+    "food": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "transport": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "insurance": {
+      "low": 67,
+      "high": 67,
+      "note": "ประกันบังคับ 800 หยวน/ปี (เอกสารปี 2022-23) ÷12"
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "other": {
+      "low": null,
+      "high": null,
+      "note": ""
+    }
+  },
+  "official_total": "",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "ไม่พบหน้าทางการเรื่องภาษีของเงินทุน/เงินเดือนที่เกี่ยวข้อง"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "XJTU International Education 2024-2025 (fee schedule)",
+      "url": "https://sie.xjtu.edu.cn/en/2024all_en.pdf"
+    },
+    {
+      "title": "XJTU International Postgraduate Programs 2027",
+      "url": "https://sie.xjtu.edu.cn/en/info/1224/3281.htm"
+    }
+  ],
+  "unverified": [
+    "ไม่พบตัวเลขค่าอาหาร/เดินทาง/โทรศัพท์ของ Xi'an ที่เป็นทางการ",
+    "ตัวเลขค่าหอมาจากเนื้อหาที่สรุปจากผลค้นหา (PDF) ควรตรวจซ้ำกับต้นฉบับ",
+    "ประกัน 800 หยวน/ปี เป็นปี 2022-23"
+  ]
+}

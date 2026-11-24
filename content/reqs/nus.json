@@ -1,0 +1,271 @@
+{
+  "inst": "nus",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "MSc in Robotics (ME, College of Design and Engineering, coursework, สอนเป็นอังกฤษ, เต็มเวลาสูงสุด 2 ปี); Graduate Certificate in Robotics Science and Engineering / Robot Design; MSc in Electrical Engineering, MSc in Computer Engineering (ECE, coursework); MSc in Mechanical Engineering; MSc (research) / MEng ที่มีทุน NUS Research Scholarship",
+      "language": [
+        "ผู้ที่ปริญญาตรีไม่ได้สอนเป็นอังกฤษ ต้องมี TOEFL iBT 85 ขึ้นไป หรือ IELTS Academic 6.0 ขึ้นไป (เกณฑ์ MSc Robotics จากผลค้นหาหน้า CDE)",
+        "ผู้จบจากมหาวิทยาลัยที่สอนเป็นอังกฤษอาจถูกขอให้สอบเพิ่มตามดุลยพินิจของหัวหน้าภาควิชา",
+        "คะแนนมีอายุ 2 ปี (TOEFL/IELTS); ไม่รับ printout/screenshot"
+      ],
+      "academic": [
+        "ปริญญาตรี Engineering, Physics, Mathematics หรือ Computer Science ระดับ Second Class Honours (NUS) หรือเทียบเท่าเป็นขั้นต่ำ ไม่การันตีการรับ",
+        "ต้องได้ 40 Units และ GPA ≥ 3.00 ภายในระยะเวลา candidature (เต็มเวลาสูงสุด 2 ปี)"
+      ],
+      "special": [
+        "MSc Robotics, MSc EE และ MSc CE เป็นหลักสูตร self-funded ไม่มี MOE subsidy สำหรับนักศึกษาต่างชาติ; ส่วนลด 40% ใช้กับศิษย์เก่า NUS เท่านั้น",
+        "ไม่พบทุนสำหรับ MSc coursework ของ CDE; ภาควิชาหนึ่งระบุว่าไม่มีทุนสำหรับ MSc by research",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ ไม่ต้องมีอาจารย์รับปากก่อนสมัคร (coursework)"
+      ],
+      "docs": [
+        "Transcript พร้อมคำอธิบายระบบเกรด และสำเนาปริญญาบัตร",
+        "สำเนาพาสปอร์ต",
+        "ผลสอบ TOEFL/IELTS (ส่งเป็นสำเนาและนำฉบับจริงมาตอนลงทะเบียน)",
+        "ค่าสมัคร S$100 (ยังไม่รวม GST) สำหรับ MSc Robotics ตามผลค้นหา"
+      ],
+      "deadlines": [
+        {"label": "MSc Robotics รอบ AY2027/28", "date": "", "note": "ไม่พบวันปิดรับที่ยืนยันได้; หน้าชี้ให้ดู CDE Application Period; ตรวจ me_pg@nus.edu.sg"}
+      ],
+      "fees": "MSc Robotics (full-time, นักศึกษาต่างชาติ) AY2026/27: S$59,950 รวม GST 9% (ผลค้นหาหน้า CDE แสดงอีกตารางหนึ่งที่ S$61,700; ไม่ได้ยืนยันว่าตัวไหนเป็นของรอบ 2027); acceptance fee S$5,450; ค่าสมัคร S$100. MSc EE/CE (ECE) AY2026/27: S$53,100 (ตารางทางการ ECE ณ 1 ต.ค. 2025). ยังไม่รวม Miscellaneous Student Fee",
+      "how": "ดูหน้าหลักสูตรของ ME/ECE -> สมัครออนไลน์ผ่านระบบรับสมัครบัณฑิตของ NUS (GDA3/พอร์ทัลเดียวกับ CDE) -> ชำระค่าสมัคร -> เมื่อรับแล้วจึงจ่าย acceptance fee. สำหรับ research degree ให้ใช้ขั้นตอนของ CDE (ดูระดับ PhD)",
+      "src": [
+        {"title": "NUS MSc in Robotics (ผลค้นหา; หน้าไม่ส่งเนื้อหาให้เครื่องมืออ่าน)", "url": "https://cde.nus.edu.sg/me/graduate/msc-robotics/"},
+        {"title": "NUS ECE MSc coursework fees (PDF ที่อ่านได้)", "url": "https://cde.nus.edu.sg/ece/wp-content/uploads/sites/3/2025/10/ECE_MScFees_appendix.pdf"},
+        {"title": "CDE graduate coursework tuition fees", "url": "https://cde.nus.edu.sg/graduate/graduate-programmes-by-coursework/tuition-fees"}
+      ]
+    },
+    "phd": {
+      "programmes": "PhD/EngD/Master by research ใน College of Design and Engineering (Mechanical Eng, ECE, BME, ISEM ฯลฯ); PhD in Computer Science (School of Computing); Integrative Sciences and Engineering Programme (ISEP, PhD 4 ปี สหสาขา); NUS Graduate School programmes. สอนและวิจัยเป็นภาษาอังกฤษ รับ 2 รอบต่อปี (Aug / Jan)",
+      "language": [
+        "ผู้จบจากมหาวิทยาลัยที่ไม่ใช้ภาษาอังกฤษสอน ต้องส่งอย่างน้อย 1 คะแนน: TOEFL iBT 85 หรือ IELTS Academic 6.0 (เกณฑ์ขั้นต่ำของ CDE)",
+        "ISEP: indicative IELTS ≥ 6 หรือ TOEFL iBT ≥ 90 (จากผลค้นหา)",
+        "ผู้จบจากมหาวิทยาลัยสอนอังกฤษที่ยังไม่มีคะแนนอาจถูกขอให้สอบหรือสัมภาษณ์",
+        "คะแนนอายุ 2 ปี; GRE อายุ 5 ปี"
+      ],
+      "academic": [
+        "GPA ดีในปริญญาตรีหรือโทสาขาที่เกี่ยวข้อง (CDE ไม่ระบุตัวเลขขั้นต่ำ); ISEP ระบุอ้างอิง CAP ≥ 4.00/5 (≥ 80%) หรือ GPA ≥ 3.2/4 (ผลค้นหา)",
+        "GRE ไม่บังคับ แต่หน้า CDE ระบุเกณฑ์อ้างอิง 320 (V+Q) และ AW 3.5; ISEP 'strongly encouraged'",
+        "หน้าทางการไม่ได้ระบุอายุสูงสุด"
+      ],
+      "special": [
+        "CDE: ต้องมี GPA, Statement of purpose, จดหมายแนะนำ, CV, TOEFL/IELTS (ข้อ 1–5 บังคับ); GRE และผลงานวิจัย/ตีพิมพ์เป็นข้อเสริม (ข้อ 6–7)",
+        "ต้องมี research proposal; แต่ละภาควิชาอาจไม่รับตรง: เช่น MARMoT Lab ระบุว่ารับผ่านกระบวนการรับของภาควิชาก่อน ห้ามอีเมลหว่าน",
+        "ทุน NUS Research Scholarship กำหนดให้ scholar ช่วยงานสอน/แล็บได้ถึง 6 ชั่วโมง/สัปดาห์โดยไม่ได้รับค่าตอบแทน และห้ามทำงานหรือรับทุนอื่นโดยไม่ได้อนุญาต",
+        "ISEP ต้องการความสามารถสหสาขาและมีสอบ Qualifying; ต้องส่งสมัครผ่านระบบเดียวกัน เลือกโปรแกรม Doctor of Philosophy (Integrative Sciences & Engineering Programme)",
+        "ไม่มีข้อกำหนด bond ใน NUS Research Scholarship; ทุน AGS สำหรับต่างชาติที่ไม่ใช่ PR มี bond 3 ปี (ดูหมวดทุน)"
+      ],
+      "docs": [
+        "สำเนาพาสปอร์ต; transcript (ปีล่าสุดได้ก่อน แล้วส่ง official transcript ในซองปิดผนึกโดยมหาวิทยาลัยตอนถูก shortlist)",
+        "สำเนาปริญญาบัตร หรือหนังสือรับรองสถานะนักศึกษา (ถ้ายังไม่จบ)",
+        "Referee report 2 ฉบับ ให้ referee ส่งออนไลน์ (ไม่ต้องส่งกระดาษ)",
+        "Research proposal, CV, Statement of Purpose, รูปถ่าย",
+        "ผลสอบ TOEFL/IELTS/GRE; สำเนาผลงานตีพิมพ์ (ถ้ามี)",
+        "ค่าสมัคร S$50 ต่อหนึ่งโปรแกรม (ไม่คืน)"
+      ],
+      "deadlines": [
+        {"label": "CDE รอบเข้า Aug 2026 (ผู้สมัครต่างชาติ) ล่าสุดที่พบ", "date": "2026-01-15", "note": "ตามผลค้นหา; รอบ Aug 2027 ยังไม่พบประกาศ คาดว่ากลางเดือน ม.ค. 2027 ยืนยันกับภาควิชา"},
+        {"label": "CDE รอบเข้า Jan 2027 (ผู้สมัครต่างชาติ)", "date": "2026-08-01", "note": "ผ่านมาแล้ว"},
+        {"label": "ISEP รอบเข้า Aug 2027", "date": "2026-12-15", "note": "สมัคร 1 ก.ย. – 15 ธ.ค. 2026 (จากผลค้นหาหน้า ISEP)"}
+      ],
+      "fees": "ค่าสมัคร S$50. ค่าเล่าเรียน PhD ของ NUS ไม่ได้อ่านจากหน้าทางการ (ผู้ที่ได้ทุน NUS Research Scholarship/PGF/ASEAN/ISEP ได้ยกเว้นค่าเล่าเรียนเต็ม และมีเงินเดือนรายเดือน; ค่า Miscellaneous Student Fee และเบี้ยประกันหักจากเงินเดือน)",
+      "how": "ดูอาจารย์ในหน้า faculty ของ ME/ECE/SoC แล้วอีเมลถามความสนใจ (หลายกลุ่มไม่รับอีเมลหว่าน) -> สมัครออนไลน์ผ่านพอร์ทัลสมัครบัณฑิตของ NUS เลือกภาควิชา/ISEP พร้อม referee 2 คน -> ติ๊กขอทุน (Research Scholarship / ASEAN Research Scholarship ฯลฯ) ในใบสมัคร; PGF และ AISG ต้องให้ภาควิชาเสนอชื่อ",
+      "src": [
+        {"title": "NUS CDE admission requirement (research programmes)", "url": "https://cde.nus.edu.sg/graduate/graduate-programmes-by-research/admission-requirement-2"},
+        {"title": "NUS CDE Graduate Research Programme Application Instructions (GDA3)", "url": "https://cde.nus.edu.sg/wp-content/uploads/2024/09/Graduate-Research-Programme-Application-Instructions_GDA3.pdf"},
+        {"title": "NUS SoC PhD scholarships", "url": "https://comp.nus.edu.sg/programmes/pg/phdcs/scholarships"},
+        {"title": "NUS ISEP prospective students", "url": "https://isep.nus.edu.sg/prospective-students/"},
+        {"title": "NUS Research Scholarship terms and conditions (PDF)", "url": "https://nusgs.nus.edu.sg/wp-content/uploads/2025/12/NUS-Research-Scholarship-Terms-Conditions-GAP-Exempted.pdf"}
+      ]
+    },
+    "intern": {
+      "programmes": "Non-Graduating (research) student ของ NUS (แบบ exchange หรือ fee-paying non-exchange); SERIUS (CDE 8 สัปดาห์, เฉพาะสหรัฐ/แคนาดา); Summer UROPS (Faculty of Science, partner universities); ผ่านอาจารย์/แล็บโดยตรง",
+      "language": ["ไม่พบเกณฑ์คะแนนภาษาอังกฤษที่หน้าทางการ"],
+      "academic": ["นักศึกษาของมหาวิทยาลัยที่ลงทะเบียนอยู่; ต้องมี Student's Pass ตลอดช่วงวิจัย (ไม่อนุญาตให้ทำงานหรือรับเงินเดือน)"],
+      "special": [
+        "ผู้มาจากมหาวิทยาลัยที่มี research exchange agreement กับ NUS จ่ายเฉพาะ miscellaneous fees; มหาวิทยาลัยอื่นสมัครแบบ fee-paying non-exchange ต้องจ่ายค่า research fee ต่อภาค + miscellaneous fees",
+        "ต้องมีอาจารย์ NUS ที่รับดูแลก่อน; ผลค้นหาไม่พบหน้า CDE ที่เป็น visiting graduate research student โดยเฉพาะ",
+        "ในระดับ graduate ให้ใช้ A*STAR Research Attachment (ดู astar.json) หรือ NTU visiting research student เป็นทางเลือกที่ยืนยันแล้วมากกว่า"
+      ],
+      "docs": ["ตามระบบ Non-Graduating ของ NUS Registrar (ไม่ได้อ่านรายละเอียด)"],
+      "deadlines": [],
+      "fees": "ผลค้นหา: ค่า Student's Pass S$30 (processing, ไม่คืน) + S$60 (issuance) + S$30 (multi-journey ถ้ามี); research fee ตามคณะ/ภาค ไม่ได้ยืนยันจำนวน",
+      "how": "ติดต่ออาจารย์ NUS ที่ตรงสาขา -> สมัครผ่านหน้า Non-Graduating (research) ของ Registrar -> ขอ Student's Pass. หน้า NUS Registrar และ GRO ไม่ส่งเนื้อหาให้เครื่องมืออ่าน ข้อมูลทั้งหมดในระดับนี้มาจากผลค้นหาจึงต้องตรวจซ้ำ",
+      "src": [
+        {"title": "NUS Registrar: Non-Graduating research (ผลค้นหา)", "url": "https://nus.edu.sg/registrar/prospective-students/non-graduating/research"},
+        {"title": "NUS CDE SERIUS (ผลค้นหา)", "url": "https://cde.nus.edu.sg/undergraduate/study-abroad-internships/incoming-students/serius"}
+      ]
+    },
+    "postdoc": {
+      "programmes": "ตำแหน่ง Research Fellow ในแล็บ (ประกาศผ่าน NUS Careers); Presidential Young Professorship (PYP) สำหรับผู้จบ PhD/postdoc ที่จะเป็น assistant professor สาย tenure-track; NUS Fellows Programme (Southeast Asia) สำหรับอาจารย์ในภูมิภาค (รอบ 2026 ปิดแล้ว)",
+      "language": ["ไม่พบเกณฑ์คะแนนภาษา"],
+      "academic": [
+        "PYP: ผู้ที่กำลังจบ PhD/postdoc หรือ assistant professor ใน contract แรก; ไม่พบข้อจำกัดสัญชาติ (ผลค้นหา)",
+        "NUS Fellows (SEA): เป็นโครงการสำหรับคณาจารย์ ไม่ใช่ postdoc ทั่วไป"
+      ],
+      "special": [
+        "PYP: start-up สูงสุด S$1m (experimental STEM) หรือ S$500k (non-experimental) + ทุน PhD + white space funding S$250,000; สมัครได้ตลอดปีโดยส่ง CV ไป PYP@nus.edu.sg",
+        "ตำแหน่ง Research Fellow ในแล็บ: ต้องติดต่ออาจารย์/ดูประกาศ; MARMoT Lab ระบุว่ารับสอบถาม postdoc",
+        "หน้า NUS ที่เกี่ยวข้องไม่ส่งเนื้อหาให้เครื่องมืออ่าน จึงยังไม่พบ NUS-wide postdoctoral fellowship ที่ยืนยันได้"
+      ],
+      "docs": ["CV และเอกสารสนับสนุน (PYP ต้องมี external reviewer letters อย่างน้อย 2 ฉบับ ตามหน้าภาควิชาหนึ่ง)"],
+      "deadlines": [
+        {"label": "NUS Fellows Programme (Southeast Asia) รอบ 2026", "date": "2026-05-29", "note": "ปิดแล้ว; เงินเดือน S$3,000 + ที่พักไม่เกิน S$1,500 (ผลค้นหา)"}
+      ],
+      "fees": "ไม่พบข้อมูลบนเว็บ",
+      "how": "ติดต่ออาจารย์ที่รับ postdoc โดยตรง หรือสมัคร PYP ผ่านอีเมล; ตำแหน่ง Research Fellow ประกาศผ่าน NUS Careers",
+      "src": [
+        {"title": "NUS Presidential Young Professorship (ผลค้นหาจาก cde.nus.edu.sg)", "url": "https://cde.nus.edu.sg/mse/presidential-young-professorship/"},
+        {"title": "NUS Careers", "url": "https://www.nus.edu.sg/careers/nus"},
+        {"title": "MARMoT Lab prospective students", "url": "https://marmotlab.org/prospective_students.html"}
+      ]
+    },
+    "job": {
+      "programmes": "Research Fellow, Research Assistant, Research Engineer ในแล็บและศูนย์ของ NUS (ME, ECE, SoC, ARC, NUS Smart Systems Institute)",
+      "language": ["ทำงานเป็นอังกฤษ"],
+      "academic": ["ขึ้นกับประกาศแต่ละตำแหน่ง"],
+      "special": ["หน้า NUS Careers บอกว่ามีการรับ Research Fellow/Assistant/Engineer และมีพอร์ทัลสมัคร แต่เนื้อหารายละเอียดไม่ถูกส่งมา"],
+      "docs": ["ตามประกาศ"],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูลบนเว็บ",
+      "how": "ดูประกาศบน NUS Careers หรือติดต่ออาจารย์; ต่างชาติต้องมีวีซ่าทำงาน (ไม่ได้ตรวจเงื่อนไข)",
+      "src": [
+        {"title": "NUS Careers", "url": "https://www.nus.edu.sg/careers/nus"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "NUS Research Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "ตั้งแต่ 1 ม.ค. 2026: นักศึกษาต่างชาติ PhD S$3,000/เดือน, Master's S$2,900/เดือน (SC S$3,800; PR PhD S$3,400 / Master's S$3,000); ผ่าน Qualifying Exam แล้วเพิ่มได้ถึง S$500/เดือน (สูงสุดถึงเดือนที่ 48 ของ candidature)",
+      "covers": "ค่าเล่าเรียน (tuition fee subsidy) + เงินรายเดือน; ปีแรก 1 ปี ต่อทีละภาค สูงสุด 2 ปี (Master's) และ 4 ปี (PhD); เบี้ยประกันและ misc fees หักจากเงินเดือน",
+      "eligibility": "full-time research degree ที่ NUS; ทุกสัญชาติ; SoC ระบุ 'strong undergraduate degree'; ไม่ระบุคะแนนภาษา",
+      "special": "ไม่มี bond; ช่วยสอน/แล็บได้ถึง 6 ชั่วโมง/สัปดาห์ไม่มีค่าตอบแทน; ห้ามทำงานหรือรับทุนอื่นโดยไม่ได้รับอนุญาต; เงินสิ้นสุดเมื่อส่งวิทยานิพนธ์ฉบับสุดท้ายหรือ 6 เดือนหลังฉบับแรกพร้อมสอบ",
+      "deadline": "",
+      "deadline_note": "ไม่มีวันปิดแยก ติ๊กขอทุนในใบสมัครเข้าเรียน (ตามรอบของภาควิชา)",
+      "url": "https://nusgs.nus.edu.sg/wp-content/uploads/2025/12/NUS-Research-Scholarship-Terms-Conditions-GAP-Exempted.pdf"
+    },
+    {
+      "name": "NUS ASEAN Research Scholarship",
+      "levels": ["phd"],
+      "amount": "S$3,000/เดือน เพิ่ม S$500 หลังผ่าน PhD Qualifying Examination (อัตราตั้งแต่ 1 ม.ค. 2026)",
+      "covers": "ยกเว้นค่าเล่าเรียนเต็มจำนวน + เงินรายเดือน ประมาณ 4 ปี",
+      "eligibility": "นักศึกษาจากประเทศ ASEAN ที่ไม่ใช่สิงคโปร์ (ไทยมีสิทธิ์); PhD เต็มเวลา (ไม่ครอบคลุม research master's); Upper second-class honours ขึ้นไป",
+      "special": "ไม่มี bond ตามผลค้นหา; ต้องทำ Graduate Assistantship; หน้านี้ไม่ส่งเนื้อหาให้เครื่องมืออ่าน ข้อมูลมาจากผลค้นหาที่สรุปหน้า NUSGS",
+      "deadline": "",
+      "deadline_note": "สมัครในใบสมัครเข้าเรียนผ่าน GradApp; ไม่มีวันปิดกลาง กำหนดตามคณะ",
+      "url": "https://nusgs.nus.edu.sg/scholarships/nus-asean-research-scholarship"
+    },
+    {
+      "name": "NUS President's Graduate Fellowship (PGF)",
+      "levels": ["phd"],
+      "amount": "นักศึกษาต่างชาติ S$3,900/เดือน (SC S$4,800 + CPF, PR S$4,400) ตามผลค้นหาหน้า NUSGS",
+      "covers": "ค่าเล่าเรียนเต็ม + NUSGS Research Incentive Award + settling allowance S$1,000 (นักศึกษาต่างชาติ) และค่าตั๋ว (ต้องยื่นเบิกภายใน 1 เดือนหลังเดินทาง); 1 ปีแรก ต่อได้ถึง 4 ปี",
+      "eligibility": "ทุกสัญชาติ; PhD เต็มเวลาที่ NUS; ผู้มี 'exceptional promise or accomplishment in research'; ไม่มีข้อกำหนด academic pre-requisite เป็นตัวเลข",
+      "special": "ต้องให้ภาควิชา/คณะเสนอชื่อ (nomination only); เลือกผู้สมัครจำนวนน้อยในแต่ละภาค; ไม่ระบุ bond",
+      "deadline": "",
+      "deadline_note": "ใช้รอบสมัครเข้าเรียน PhD (ภาควิชาเสนอชื่อ)",
+      "url": "https://nusgs.nus.edu.sg/scholarships/presidents-graduate-fellowship"
+    },
+    {
+      "name": "School of Computing PhD Research Scholarship / SoC departmental scholarships",
+      "levels": ["phd"],
+      "amount": "เงินรายเดือนไม่ระบุตัวเลขในหน้า SoC; +S$500/เดือนเป็นเวลา 2 ปีหลังผ่าน PQE",
+      "covers": "ค่าเล่าเรียนเต็ม; 1 ปีแรก ต่อรายปีได้ถึง 4 ปี; ประกันสุขภาพหักจากเงินเดือน",
+      "eligibility": "full-time PhD ที่มีปริญญาตรีที่ดีสาขา computer science, information systems หรือที่เกี่ยวข้อง; การแข่งขันสูง",
+      "special": "ไม่ระบุ bond; PGF เสนอชื่อโดย SoC; SG Digital Scholarship (IMDA) สำหรับ Master/PhD สาย AI/cybersecurity (ไม่ได้ตรวจเงื่อนไขสัญชาติ)",
+      "deadline": "",
+      "deadline_note": "หน้า SoC ไม่ระบุวันปิด; AISG ระบุ SoC ผู้สมัครต่างชาติ 15 มิ.ย. 2026 สำหรับ Jan 2027",
+      "url": "https://comp.nus.edu.sg/programmes/pg/phdcs/scholarships"
+    },
+    {
+      "name": "NUS Integrative Sciences and Engineering Programme (ISEP) PhD Scholarship",
+      "levels": ["phd"],
+      "amount": "นักศึกษาไม่ใช่สิงคโปร์ S$3,900/เดือน 4 ปี (SC S$4,800 + CPF; PR S$4,400) + research allowance หลังผ่าน QE; ตัวเลขเก่ากว่าระบุ S$3,600 (ผลค้นหาขัดแย้ง ตรวจซ้ำ)",
+      "covers": "ยกเว้นค่าเล่าเรียนเต็ม + เงินรายเดือน 4 ปี",
+      "eligibility": "ผู้มีศักยภาพวิจัยสหสาขา; CAP ≥ 4.00/5 (≥ 80%) หรือ GPA ≥ 3.2/4; IELTS ≥ 6 หรือ TOEFL iBT ≥ 90; GRE แนะนำ",
+      "special": "นักศึกษาต่างชาติต้องทำ Graduate Assistantship; ผลการเรียนมีผลต่อการต่อทุน; ไม่ระบุ bond",
+      "deadline": "2026-12-15",
+      "deadline_note": "รอบ Aug 2027 สมัคร 1 ก.ย. – 15 ธ.ค. 2026; ค่าสมัคร S$50",
+      "url": "https://isep.nus.edu.sg/prospective-students/"
+    },
+    {
+      "name": "NUS Data Science Scholarship (ผ่าน ISEP)",
+      "levels": ["phd"],
+      "amount": "นักศึกษาต่างชาติ S$3,100/เดือน (SC S$3,600, PR S$3,400) ตามผลค้นหา",
+      "covers": "PhD in Data Science; ยกเว้นค่าเล่าเรียน + เงินรายเดือน",
+      "eligibility": "CAP ≥ 3.8 ทุกภาค + Second upper honours หรือเทียบเท่า",
+      "special": "ต้องทำ Graduate Assistantship; สายข้อมูล/AI (ตรงกับ RL/learning บางส่วน)",
+      "deadline": "",
+      "deadline_note": "รอบ Jan: 1 ส.ค. – 31 ธ.ค. (ผลค้นหา)",
+      "url": "https://nusgs.nus.edu.sg/scholarships/data-science-scholarship"
+    },
+    {
+      "name": "AI Singapore (AISG) PhD Fellowship ที่ NUS",
+      "levels": ["phd"],
+      "amount": "ไม่เกิน S$6,700/เดือน (หน้า AISG); ผลค้นหาจากหน้า NUSGS ระบุ S$6,300 สำหรับต่างชาติ; ไม่เกิน S$8,000 สำหรับเงินสัมมนา",
+      "covers": "ค่าเล่าเรียน 4 ปี + เงินรายเดือน + allowance",
+      "eligibility": "ไม่จำกัดสัญชาติ (ชาว ASEAN ได้รับการส่งเสริม); PhD เต็มเวลาสาย AI; ต้องสนใจ AI fundamental research",
+      "special": "NUS เสนอชื่อให้ AISG (ไม่ได้สมัครตรง); ต้องตีพิมพ์ในเวที AI ชั้นนำที่ AISG กำหนด; หน้าไม่ระบุ bond",
+      "deadline": "2026-10-22",
+      "deadline_note": "รอบ Jan 2027 ปิดแล้ว (NUS SoC ต่างชาติ 15 มิ.ย. 2026; NUS Engineering 1 ก.ค. 2026); รอบ Aug 2027 รอประกาศ",
+      "url": "https://aisingapore.org/research/phd-fellowship/"
+    },
+    {
+      "name": "Singapore International Graduate Award (SINGA) ที่ NUS",
+      "levels": ["phd"],
+      "amount": "ตัวเลขยืนยันจากหน้าทางการไม่ได้ (404); ผลค้นหา S$2,200→S$2,700 หลัง QE หรือ S$2,700→S$3,200",
+      "covers": "PhD ประมาณ 4 ปี; ค่าเล่าเรียนเต็ม + stipend + ค่าตั๋ว (ผลค้นหา); วิจัยหลักที่ A*STAR/NTU/NUS/SMU/SUTD",
+      "eligibility": "นักศึกษาต่างชาติ (ไม่ใช่ SC/PR) สาย science & engineering; จบปริญญาตรี/โทที่ดี",
+      "special": "ผลค้นหาระบุไม่มี bond; สมัครที่พอร์ทัล SINGA ของ A*STAR",
+      "deadline": "",
+      "deadline_note": "ผลค้นหา: 1 ธ.ค. (Aug) / 1 มิ.ย. (Jan); ไม่ยืนยันจากหน้าทางการสำหรับรอบ 2027",
+      "url": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa"
+    },
+    {
+      "name": "A*STAR Graduate Scholarship (AGS) / A*STAR Computing and Information Science (ACIS) Scholarship",
+      "levels": ["phd"],
+      "amount": "AGS นักศึกษาต่างชาติ STEM S$3,600/เดือน; Specialised S$5,000; ACIS ตามผลค้นหา S$4,550 (หน้า ACIS ทางการเปิดไม่ได้)",
+      "covers": "ค่าเล่าเรียนเต็ม + stipend + allowance; ไม่เกิน 4 ปี ที่ NUS/NTU/SUTD/SMU",
+      "eligibility": "Second-Class (Upper) Honours ขึ้นไป; ได้รับรับเข้า PhD; หน้า AGS ระบุผู้สมัครต่างชาติต้องจบหรือกำลังจะจบที่มหาวิทยาลัย autonomous ในสิงคโปร์ จึงอาจไม่ครอบคลุมผู้ที่มาจากเกาหลี",
+      "special": "ผู้ไม่ใช่พลเมือง/PR ต้องทำงานบริษัทที่สิงคโปร์ 3 ปี; ต้องมี A*STAR supervisor + อาจารย์มหาวิทยาลัยร่วมกัน; สัมภาษณ์ 2 รอบ ใช้เวลาราว 5 เดือน",
+      "deadline": "",
+      "deadline_note": "ปิด 1 ก.พ. (หรือ 15 ก.พ.) และ 10 ส.ค. ทุกปี; หน้าทางการวันที่ไม่ตรงกัน",
+      "url": "https://www.a-star.edu.sg/scholarships/home/scholarships/ags--scholarship"
+    },
+    {
+      "name": "EDB Industrial Postgraduate Programme (EDB-IPP) ที่ NUS",
+      "levels": ["phd", "ms"],
+      "amount": "ตามกฎ EDB-IPP ที่อ่านจากหน้า NTU: S$4,000/เดือน (ไม่เกิน S$192,000 ต่อ PhD) และเงินเดือนบริษัทขั้นต่ำ S$4,500",
+      "covers": "ค่าเล่าเรียน + เงินเดือน + CPF นายจ้าง (ตามกฎของ EDB ในหน้า NTU; ไม่ได้อ่านหน้า NUS)",
+      "eligibility": "เฉพาะพลเมืองหรือ PR สิงคโปร์ที่เป็นพนักงานของบริษัท; ชาวไทยไม่มีสิทธิ์",
+      "special": "ใบสมัคร CDE ระบุว่าผู้สมัคร EngD/PhD-IPP และ MEng-IPP ต้องมีจดหมายสนับสนุนจากบริษัท",
+      "deadline": "",
+      "deadline_note": "ไม่ได้ตรวจวันปิดของ NUS",
+      "url": "https://cde.nus.edu.sg/wp-content/uploads/2024/09/Graduate-Research-Programme-Application-Instructions_GDA3.pdf"
+    },
+    {
+      "name": "NUS ASEAN Undergraduate Scholarship",
+      "levels": ["ug"],
+      "amount": "ผลค้นหา: ค่าเล่าเรียนอุดหนุน 100% + living allowance S$5,800/ปี + accommodation S$3,000/ปี + computer S$1,750 ครั้งเดียว",
+      "covers": "ตลอดหลักสูตรปริญญาตรีเต็มเวลา",
+      "eligibility": "พลเมืองอาเซียน (ไทยได้) ที่ไม่ใช่สิงคโปร์; ผลเรียนเด่น + กิจกรรม + ภาวะผู้นำ",
+      "special": "bond 3 ปีตาม MOE Tuition Grant (ตัวเลขข้างต้นยืนยันจากหน้า NTU ฉบับเดียวกัน ไม่ได้อ่านหน้า NUS); ไม่เกี่ยวกับ Beam ที่จบปริญญาตรีแล้ว",
+      "deadline": "",
+      "deadline_note": "ตามรอบสมัครเข้าปริญญาตรี",
+      "url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-(international-students)/asean-undergraduate-scholarship"
+    }
+  ],
+  "unverified": [
+    "หน้าที่ nusgs.nus.edu.sg, cde.nus.edu.sg, isep.nus.edu.sg, fass.nus.edu.sg และ Registrar/GRO ของ NUS ถูก firewall (Incapsula) ไม่ส่งเนื้อหาให้เครื่องมืออ่านในรอบนี้ ตัวเลขของ ASEAN Research Scholarship, PGF, ISEP, AISG (ฝั่ง NUSGS), Data Science Scholarship, MSc Robotics, Non-Graduating มาจากสรุปผลค้นหาของหน้าเหล่านั้น ต้องตรวจซ้ำก่อนใช้",
+    "ที่อ่านได้เต็มจริง: NUS Research Scholarship terms (PDF), CDE admission requirement (PDF), CDE application instructions (PDF), ECE MSc fees (PDF), หน้า SoC PhD scholarships, AISG PhD Fellowship",
+    "เส้นตายรอบ Aug 2027 ของ CDE และของ SoC PhD; MSc Robotics AY2027/28",
+    "ค่าเล่าเรียน PhD รายปีของ NUS สำหรับนักศึกษาต่างชาติ และเงื่อนไข NUS tuition grant/service obligation (ไม่ได้อ่านหน้าทางการของ NUS; หน้า NTU อธิบายแบบเดียวกัน)",
+    "คะแนน IELTS ที่ SoC PhD ใช้ (เกณฑ์ที่พบคือของ CDE: IELTS 6.0/TOEFL 85)",
+    "ทุน NUS อื่นที่พบชื่อแต่ไม่ได้เปิด: Temasek Graduate Scholarship, Commonwealth Scholarship (ไทยไม่ใช่ประเทศ Commonwealth จึงไม่มีสิทธิ์), NUS Medicine Graduate Studies Award, NUSGS Research Incentive Award (ผลค้นหา)",
+    "ISEP MSc/ทุนระดับ research master's: ภาควิชาหนึ่งระบุไม่มีทุนสำหรับ MSc by research; ไม่ได้ยืนยันสำหรับ ME/ECE",
+    "NUS Smart Systems Institute, Rehabilitation research: ไม่พบหน้าทางการที่ระบุเส้นทางรับต่างชาติ",
+    "NUS Research Fellow/Postdoc fellowship กลางมหาวิทยาลัย: ไม่พบนอกจาก PYP และ NUS Fellows (SEA); เงินเดือน postdoc ไม่ได้อ่าน"
+  ]
+}

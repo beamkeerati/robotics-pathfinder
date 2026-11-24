@@ -1,0 +1,105 @@
+{
+  "inst": "dfki",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "Doctoral studies together with DFKI RIC (thesis topics can be done through scholarships or other funding) — the PhD itself must be tied to a degree-awarding university (the Robotics Group of the University of Bremen works closely with RIC)",
+      "language": [
+        "The pages that could be read state no language score; postings on the website are mostly in German"
+      ],
+      "academic": [
+        "No degree/grade criteria found on the pages read"
+      ],
+      "special": [
+        "Doctoral Studies page: if interested, contact ric-sek@dfki.de (no Topic Offers posted yet)",
+        "Job Offers page: outstanding candidates in a matching field may send an application even without an advertisement (ric-bewerbung@dfki.de)",
+        "The official pages do not set a publication requirement"
+      ],
+      "docs": [
+        "Not found on the web"
+      ],
+      "deadlines": [],
+      "fees": "No salary/TV-L or tuition found on the pages read",
+      "how": "Email ric-sek@dfki.de (doctoral matters) or ric-bewerbung@dfki.de with your CV/research interests → get a topic and funding → register for the doctorate at the degree-awarding university (the procedure is not explained on the DFKI pages).",
+      "src": [
+        {
+          "title": "Doctoral studies at RIC",
+          "url": "https://robotik.dfki-bremen.de/en/about-us/career/doctoral-studies"
+        },
+        {
+          "title": "RIC Job offers",
+          "url": "https://robotik.dfki-bremen.de/en/about-us/career/job-offers"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Undergraduate/Master thesis at RIC (AI-REEFSHIELD, M.Sc. thesis on dynamic legged locomotion) and student assistant jobs as advertised — not a formal international research internship programme",
+      "language": [
+        "Not found on the web"
+      ],
+      "academic": [
+        "The Job Offers page (latest seen 2026-11-19) has no research internship open"
+      ],
+      "special": [
+        "Send applications to ric-bewerbung@dfki.de"
+      ],
+      "docs": [
+        "Not found on the web"
+      ],
+      "deadlines": [],
+      "fees": "Not found on the web",
+      "how": "See RIC's Undergraduate Thesis / Job Offers pages, then email a team lead (e.g. Mechanics & Control) stating the topic.",
+      "src": [
+        {
+          "title": "RIC Job offers",
+          "url": "https://robotik.dfki-bremen.de/en/about-us/career/job-offers"
+        },
+        {
+          "title": "RIC start page",
+          "url": "https://robotik.dfki-bremen.de/en/startpage.html"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "DAAD Research Grants in Germany (short-term research grants for PhD students/postdocs enrolled outside Germany)",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "amount": "EUR 1,400 per month + health/accident/personal liability insurance contribution; if the grant exceeds 6 months there is a research allowance of EUR 460 and a travel allowance can be requested",
+      "covers": "PhD students 2–12 months, postdocs 2–6 months; the grant must start in 2027 and cannot be extended",
+      "eligibility": "Must be doing a PhD at a university/institution outside Germany (cannot do the whole PhD in Germany) and have started the PhD no more than 3 years before the closing date; proof of admission/PhD enrolment required; must have been in Germany no more than 15 months at the closing date; the official page does not name restricted nationalities; language is a selection criterion with no minimum score",
+      "special": "Usable when Beam is a PhD student elsewhere (e.g. a PhD in Korea after 2029) and comes for short-term research in Germany — not a full-programme PhD scholarship, and not usable during the master's",
+      "deadline": "",
+      "deadline_note": "The official page gives no date — the announcement is updated every year in Q2 and is usually in the same period as the previous year; the portal opens at least 6 weeks before the closing date",
+      "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=57742121"
+    },
+    {
+      "name": "DAAD RISE Worldwide / RISE Germany",
+      "levels": [
+        "intern"
+      ],
+      "amount": "Not stated on the page read",
+      "covers": "Summer research internship of up to 3 months",
+      "eligibility": "RISE Worldwide = German-national bachelor's students going abroad for an internship; RISE Germany (per KIT news) = bachelor's students from North America, Ireland and the United Kingdom — Thai students do not meet the criteria",
+      "special": "Not an option for Beam; no confirmable DAAD WISE page found",
+      "deadline": "",
+      "deadline_note": "Not relevant",
+      "url": "https://www.daad.de/rise/?p=1112"
+    }
+  ],
+  "unverified": [
+    "DAAD Research Grants for a full-programme PhD in Germany (not the short-term kind) — the official page was not opened, only search results (reporting EUR 1,300–1,400/month), so it is not entered as confirmed",
+    "DAAD WISE (Working Internships in Science and Engineering) — searched, no confirmable page found",
+    "EPOS country list (PDF) — not read to see whether Thailand is on the list",
+    "Amount of the Deutschlandstipendium — not stated on the page read",
+    "Master's level: the University of Bremen M.Sc. programmes were not checked (language, tuition, uni-assist/anabin)",
+    "PhD route via the University of Bremen (admission criteria, language, degree recognition)",
+    "DFKI salary and pay scale (TV-L E13 or not)",
+    "Underactuated Lab: head and members",
+    "EPOS and Deutschlandstipendium are not put in DFKI's scholarship list because DFKI is not a university that takes master's students"
+  ]
+}

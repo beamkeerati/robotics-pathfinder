@@ -1,0 +1,12 @@
+{
+ "inst": "iit",
+ "checked": "2026-11-24",
+ "items": [],
+ "signals": [
+  "The iit.it/phd page says IIT has several hundred PhD students and has a Robotics curriculum, but gives no intake figures or applicant statistics"
+ ],
+ "read": "No figures to assess",
+ "unverified": [
+  "Number of PhD positions per curriculum and number of applicants (the iit.it programme page returned HTTP 500)"
+ ]
+}

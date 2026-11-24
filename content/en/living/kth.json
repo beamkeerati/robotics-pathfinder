@@ -1,0 +1,62 @@
+{
+ "inst": "kth",
+ "checked": "2026-11-24",
+ "city": "Stockholm",
+ "currency": "SEK",
+ "monthly": {
+  "rent": {
+   "low": 3800,
+   "high": 8200,
+   "note": "3 real KTH examples from 2026: corridor room 3,800; shared apartment 4,350; KTH Housing 8,200"
+  },
+  "food": {
+   "low": 2000,
+   "high": 3000,
+   "note": ""
+  },
+  "transport": {
+   "low": 300,
+   "high": 650,
+   "note": "SL student ticket 650 per month (another student pays 300)"
+  },
+  "insurance": {
+   "low": 0,
+   "high": 0,
+   "note": "None of the 3 students pays a separate monthly insurance; depends on student status"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "No figure found on the official pages that could be opened"
+  },
+  "other": {
+   "low": 900,
+   "high": 3000,
+   "note": "Hobbies/recreation, per the examples"
+  }
+ },
+ "official_total": "KTH publishes example budgets from 3 international students (2026) totalling SEK 7,850 / 10,000 / 13,000 per month; it states these are not an official estimate or a visa requirement (page last edited 7 Sep 2026)",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "KTH: PhD salary starts at SEK 33,000/month and can rise to 37,100 (page 'become a PhD student'); this page does not say whether it is gross or net and does not mention salary tax. Search results show Skatteverket has an e-service that calculates after-tax pay from the tax tables, but it was not opened and there is no worked example for KTH"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "KTH - Cost of living in Stockholm and student budget (2026 examples)",
+   "url": "https://www.kth.se/en/studies/student-life/cost-of-living-in-stockholm-and-student-budget-1.1341975"
+  },
+  {
+   "title": "KTH - Become a PhD student (salary)",
+   "url": "https://www.kth.se/en/studies/phd/become-a-phd-student"
+  }
+ ],
+ "unverified": [
+  "Phone: KTH's examples do not list it separately",
+  "KTH's monthly budget estimate page for master's students (SEK 9,450–12,350 per search results) could not be opened this round (the server refused the connection), so it is not included",
+  "Search results say KTH revised the salary scale (step 1 = SEK 34,300) from Oct 2026, but that page was not opened",
+  "Swedish tax withholding rate from an official source: not confirmed"
+ ]
+}

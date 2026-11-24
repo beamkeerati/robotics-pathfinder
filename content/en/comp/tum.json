@@ -1,0 +1,52 @@
+{
+  "inst": "tum",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ms",
+      "what": "Number of students starting a robotics programme at any level at TUM per year (not only RCI)",
+      "value": "More than 500 start per year · about 1,800 currently enrolled · about 3,200 graduated",
+      "year": "2025",
+      "official": true,
+      "note": "This is cohort size, not the number of applicants, so no acceptance rate can be found",
+      "src": {
+        "title": "Robotics Education at TUM: Three Master's Degree Programmes, a Graduate Programme for Doctoral Students (MIRMI)",
+        "url": "https://www.mirmi.tum.de/en/mirmi/news/article/robotics-education-at-tum-three-masters-degree-programmes-a-graduate-programme-for-doctoral-students-and-new-ideas/"
+      }
+    },
+    {
+      "level": "ms",
+      "what": "New international master's programme in robotics (RoMI), annual intake target, starting WS 2026",
+      "value": "Target intake of about 40 per year",
+      "year": "2026",
+      "official": true,
+      "src": {
+        "title": "Robotics Education at TUM: Three Master's Degree Programmes, a Graduate Programme for Doctoral Students (MIRMI)",
+        "url": "https://www.mirmi.tum.de/en/mirmi/news/article/robotics-education-at-tum-three-masters-degree-programmes-a-graduate-programme-for-doctoral-students-and-new-ideas/"
+      }
+    },
+    {
+      "level": "phd",
+      "what": "Doctoral students in the MIRMI Graduate Programme (opened October 2023)",
+      "value": "About 50 enrolled",
+      "year": "2025",
+      "official": true,
+      "note": "Number of people in the programme, not an acceptance rate",
+      "src": {
+        "title": "Robotics Education at TUM: Three Master's Degree Programmes, a Graduate Programme for Doctoral Students (MIRMI)",
+        "url": "https://www.mirmi.tum.de/en/mirmi/news/article/robotics-education-at-tum-three-masters-degree-programmes-a-graduate-programme-for-doctoral-students-and-new-ideas/"
+      }
+    }
+  ],
+  "signals": [
+    "TUM selects master's students with a scoring system (bachelor's grades + written documents). The outcome is immediate admission, rejection, or a 20-minute interview, and the score thresholds are not published (tum.de Admission Procedures page)",
+    "Master's application windows: WS: 1 Feb–31 May · SS: 1 Oct–30 Nov (RCI programme page)",
+    "DAAD Research Grants (PhD) pay 861–1,200 euros per month for up to 4 years. They require a well-planned research project and no more than 3 years into the PhD (the research-in-germany.org page gives no success-rate figure)"
+  ],
+  "read": "There are no applicant/admitted figures for the TUM master's to judge from. Assessed as: the undisclosed score thresholds make the risk unclear. For a 2029 PhD, the more realistic route is to apply directly to a chair/funded project",
+  "unverified": [
+    "Number of applicants/admitted for MSc Robotics, Cognition, Intelligence (TUM does not publish it on the pages that could be opened)",
+    "DAAD Research Grants success rate (no official figure found)",
+    "Number of PhD positions per year at chairs/MIRMI"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "inst": "ucl",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "MSc Robotics and Artificial Intelligence (Department of Computer Science) สอนเป็นอังกฤษ",
+      "language": ["ระดับภาษาอังกฤษ UCL = Level 2 (ตามหน้าหลักสูตรในผลค้นหา); คะแนน IELTS ระดับ Level 2 ของ UCL ไม่ยืนยันสำหรับ postgraduate (หน้า UCL ตอบ 403; ผลค้นหาแหล่งรองระบุ IELTS 7 รวม)"],
+      "academic": ["ปริญญาตรี upper second-class UK หรือเทียบเท่านานาชาติ (ตามผลค้นหา)"],
+      "special": ["ไม่ได้ยืนยันเรื่อง ATAS, portfolio หรือผลงานตีพิมพ์"],
+      "docs": ["ไม่ยืนยัน"],
+      "deadlines": [],
+      "fees": "ค่าเล่าเรียน Overseas GBP 42,700 สำหรับ 2026/27 (หน้ารับเข้า 2026 ตามผลค้นหา); 2027 'to be confirmed'; มี cohort guarantee ค่าเรียนไม่เพิ่มระหว่างเรียน",
+      "how": "สมัครออนไลน์ผ่านพอร์ทัลสมัครของ UCL (ไม่ได้ยืนยันรอบและขั้นตอนเพราะหน้าตอบ 403)",
+      "src": [{"title": "Robotics and Artificial Intelligence MSc (UCL)", "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/robotics-and-artificial-intelligence-msc"}]
+    },
+    "phd": {
+      "programmes": "MPhil/PhD Computer Science (รวมโปรแกรม 4 ปี) ที่ UCL สอนเป็นอังกฤษ; กลุ่มที่เกี่ยวข้อง: Humanoid Robotics Lab (Chengxu Zhou), Robot Perception and Learning Lab (Dimitrios Kanoulas)",
+      "language": ["UCL ใช้ระดับภาษาอังกฤษ Level 1/2 ตามหลักสูตร; ระดับและคะแนนสำหรับ MPhil/PhD CS ไม่ยืนยัน (หน้า UCL ตอบ 403)"],
+      "academic": ["โดยทั่วไปต้องมี upper second-class UK Bachelor's หรือ taught Master's หรือเทียบเท่า (ตามหน้า UCL Interaction Centre ในผลค้นหา ไม่ใช่หน้า CS)"],
+      "special": ["UCL รับ MPhil/PhD เฉพาะเมื่อมี academic staff ที่ supervise ได้ -- ตรวจ supervisor ก่อนสมัคร (ตามผลค้นหา)", "ATAS: หน้า UCL Mathematics ระบุว่า ATAS อาจใช้เวลาได้ถึง 6 เดือน; ไม่ยืนยันว่า CS/robotics ต้องมี", "หน้าทางการไม่ได้ยืนยันเรื่องผลงานตีพิมพ์"],
+      "docs": ["ไม่ยืนยัน"],
+      "deadlines": [
+        {"label": "UCL-RES รอบก่อนหน้า (2026/27) สมัครและ reference", "date": "2025-12-24", "note": "ตามผลค้นหา; รอบ 2027/28 ยังไม่พบ"}
+      ],
+      "fees": "ค่าเรียนนานาชาติของ CS PhD ไม่ยืนยัน (ไม่พบตัวเลขทางการ); ผู้ได้ UCL-RES ได้ค่าเรียนเต็ม (Home/Overseas) + stipend",
+      "how": "หา supervisor ใน CS ที่รับนักศึกษา (เช่น Chengxu Zhou หรือ Dimitrios Kanoulas) อีเมลสอบถาม แล้วสมัครผ่านพอร์ทัลสมัครของ UCL ล่วงหน้าอย่างน้อย 3 เดือน (โปรแกรม 4 ปีรับแบบ rolling ตามผลค้นหา) และสมัครทุน UCL-RES",
+      "src": [
+        {"title": "Computer Science MPhil/PhD (UCL)", "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-mphilphd"},
+        {"title": "RPL people (openings and contact)", "url": "https://rpl-as-ucl.github.io/people"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "UCL Research Excellence Scholarship (UCL-RES)",
+      "levels": ["phd"],
+      "amount": "stipend GBP 22,780 ในปี 2025/26 (2026/27 รอประกาศ) เพิ่มตามเงินเฟ้อ",
+      "covers": "ค่าเรียนเต็ม (Home หรือ Overseas) + stipend ช่วงวิจัย + research costs",
+      "eligibility": "ผู้สมัครจากทุกประเทศ เฉพาะ MPhil/PhD และ EngD ใหม่ รอบ 2026/27 มี 40 ทุน",
+      "special": "รอบ 2026/27 ปิดแล้ว; ข้อมูลจากผลค้นหา (หน้า UCL ตอบ 403); ต้องยื่นพร้อม reference",
+      "deadline": "2025-12-24",
+      "deadline_note": "กำหนดของรอบ 2026/27 (ตามผลค้นหา); รอบ 2027/28 ยังไม่ประกาศ",
+      "url": "https://ucl.ac.uk/scholarships/research-excellence-scholarship"
+    },
+    {
+      "name": "UCL EPSRC Doctoral Landscape Award (UELA) studentships",
+      "levels": ["phd"],
+      "amount": "stipend คาด GBP 23,466 ใน 2026/27 (ผลค้นหา)",
+      "covers": "ค่าเรียนและ stipend; สำหรับนักศึกษา overseas UCL ครอบคลุมส่วนต่างค่าเรียน (ผลค้นหา)",
+      "eligibility": "ไม่ยืนยันเงื่อนไขสัญชาติและเพดานสัดส่วนนานาชาติ",
+      "special": "ไม่ยืนยัน",
+      "deadline": "",
+      "deadline_note": "ดูหน้า UCL EPSRC doctoral funding",
+      "url": "https://www.ucl.ac.uk/study/doctoral-school/funding/epsrc-doctoral-funding/epsrc-prospective-doctoral-students/ucl-epsrc-landscape-award-uela-studentships"
+    }
+  ],
+  "unverified": [
+    "หน้า ucl.ac.uk ทุกหน้าที่ลองตอบ 403 ข้อมูลทั้งหมดของ UCL ในไฟล์นี้จึงมาจากผลค้นหา และต้องตรวจซ้ำก่อนใช้",
+    "คะแนน IELTS รายทักษะของ Level 1/2 สำหรับ MSc และ MPhil/PhD",
+    "ค่าเรียน Overseas ของ MSc 2027 และของ CS PhD",
+    "ATAS ว่า robotics/CS ที่ UCL ต้องมีหรือไม่",
+    "เพดานนักศึกษานานาชาติของ studentship EPSRC",
+    "วันปิดรับสมัครปี 2027 ของ MSc และ PhD และเอกสารสมัคร",
+    "ทุน UCL อื่นสำหรับ overseas เช่น GRS/ORS รุ่นก่อนไม่ได้ตรวจ"
+  ]
+}

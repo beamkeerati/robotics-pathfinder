@@ -1,0 +1,65 @@
+{
+ "inst": "mit",
+ "city": "Cambridge, MA",
+ "currency": "USD",
+ "monthly": {
+  "rent": {
+   "low": 1900,
+   "high": 1900,
+   "note": "MIT ประเมินที่พัก 17,100 ดอลลาร์/9 เดือน (=22,800/12 เดือน) = 1,900/เดือน; MIT ให้ตัวเลขเดียว จึงใส่ low=high"
+  },
+  "food": {
+   "low": 870,
+   "high": 870,
+   "note": "7,830/9 เดือน = 870 (10,440/12 เดือน เท่ากัน)"
+  },
+  "transport": {
+   "low": 316,
+   "high": 316,
+   "note": "2,844/9 เดือน = 316"
+  },
+  "insurance": {
+   "low": 429,
+   "high": 429,
+   "note": "เบี้ยประกัน MIT SHIP 5,148/ปี ÷ 12 = 429; ถ้าทุน/ภาควิชาจ่ายให้ ตัดออกได้ (ไม่พบหน้าที่ยืนยันว่าจ่ายให้)"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "MIT ไม่แยกค่าโทรศัพท์ รวมอยู่ใน personal"
+  },
+  "other": {
+   "low": 995,
+   "high": 995,
+   "note": "personal 7,794/9 = 866 + หนังสือ/อุปกรณ์ 1,161/9 = 129"
+  }
+ },
+ "official_total": "MIT ประเมินค่าครองชีพ (ไม่รวมค่าเล่าเรียน) 36,729 ดอลลาร์/9 เดือน ≈ 4,081/เดือน ไม่รวมประกัน (ที่พัก 17,100+อาหาร 7,830+หนังสือ 1,161+personal 7,794+เดินทาง 2,844); ประกัน 5,148/ปี; ปีการศึกษา 2026-27",
+ "official": true,
+ "tax": {
+  "stipend_taxed": true,
+  "salary_deduction_pct": null,
+  "note": "เงิน stipend ปริญญาเอกในสหรัฐฯ ต้องเสียภาษี. หน้า UCLA Finance ระบุว่านักศึกษา F-1 ระดับปริญญา ส่วนที่เป็นค่าครองชีพ/ที่พัก/เดินทาง ถูกหักภาษีรัฐบาลกลาง 14% (เว้นแต่มีสิทธิ์ตามสนธิสัญญาภาษี) ส่วนค่าเล่าเรียน/ค่าธรรมเนียม/หนังสือที่จำเป็นไม่ถูกเก็บภาษี; ถ้าเป็นเงินตอบแทนการเป็น TA/RA จะเป็นเงินเดือน (W-2) ตามอัตราก้าวหน้า. IRS ระบุอัตราทั่วไป 30% ลดเหลือ 14% ได้ตามเงื่อนไขวีซ่า F. ไม่พบหน้าทางการที่ระบุเงื่อนไขสนธิสัญญาไทย-สหรัฐเรื่องทุน จึงไม่ระบุ; ไม่ให้ตัวเลขหักรวมเป็น % เพราะไม่มีตัวอย่างคำนวณทางการ (salary_deduction_pct = null). "
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "MIT SFS: Graduate cost of attendance 2026-27",
+   "url": "https://sfs.mit.edu/graduate-students/guide/grad-cost-of-attendance"
+  },
+  {
+   "title": "UCLA Finance: Scholarships and fellowships paid to nonresident aliens",
+   "url": "https://finance.ucla.edu/tax-records/tax-services/scholarships-fellowships-nonresident-aliens"
+  },
+  {
+   "title": "IRS: Withholding federal income tax on scholarships, fellowships and grants paid to nonresident aliens",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/withholding-federal-income-tax-on-scholarships-fellowships-and-grants-paid-to-nonresident-aliens"
+  }
+ ],
+ "unverified": [
+  "ไม่พบหน้าภาษี/withholding ของ MIT เอง (ใช้หน้า UCLA และ IRS เป็นหลักทั่วไป)",
+  "ไม่ได้ค้นค่าธรรมเนียมวีซ่า F-1/เงินมัดจำบ้าน",
+  "MIT ไม่แยกค่าโทรศัพท์"
+ ],
+ "checked": "2026-11-24"
+}

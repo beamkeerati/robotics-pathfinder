@@ -1,0 +1,160 @@
+{
+  "inst": "zju",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "ป.โทนานาชาติ ZJU 2027 ส่วนใหญ่สอนจีน บางหลักสูตรสอนอังกฤษ ระยะ 2–3 ปี; แยก catalog ภาษาจีน/ภาษาอังกฤษ (PDF) — ไม่ได้อ่านรายชื่อสาขา robotics/control",
+      "language": [
+        "หลักสูตรอังกฤษ (FAQ บัณฑิต): IELTS 6.5, TOEFL iBT 90, Duolingo 120 หรือใบรับรองการสอนเป็นอังกฤษจากมหาวิทยาลัยเดิม; เจ้าของภาษาอังกฤษยกเว้น",
+        "หลักสูตรจีน: HSK 5 ≥180 หรือใบรับรองสอนเป็นจีน (บางคณะสูงกว่า)",
+        "ไกด์ 2027 ให้ดูเอกสาร 'Language Proficiency Requirements for International Applicants' + catalog (ตัวเลขข้างบนมาจาก FAQ ไม่ลงปี)"
+      ],
+      "academic": [
+        "ปริญญาตรี อายุต่ำกว่า 35 ปี (ยืดหยุ่นได้ถ้ามีประสบการณ์มาก)",
+        "ไม่ใช่สัญชาติจีน passport ธรรมดา; ประวัติดี สุขภาพดี; ต้อง 'friendly toward China'",
+        "ไม่ระบุ GPA ขั้นต่ำ"
+      ],
+      "special": [
+        "ขอ Provisional Acceptance Form จากอาจารย์ได้ล่วงหน้า (สนับสนุนให้ติดต่อ) บางคณะบังคับ ดูใน catalog",
+        "ต้องมี personal statement ~1,500 คำ + research proposal",
+        "มีสัมภาษณ์วิดีโอที่จัดโดยคณะ",
+        "ผลงานตีพิมพ์: ส่งได้ถ้ามี ไม่มีขั้นต่ำ"
+      ],
+      "docs": [
+        "passport อายุถึง ≥1 มี.ค. 2028",
+        "วุฒิฉบับจริง (CSCSE report ตอนลงทะเบียน), transcript ป.ตรี",
+        "ผลภาษา, personal statement ~1,500 คำ",
+        "จดหมายแนะนำ 2 ฉบับ (ศ./รศ.) มีลายเซ็น โทร อีเมล",
+        "Commitments for ZJU International Student Application (ลงชื่อ)",
+        "Supervisor Provisional Acceptance Form (ถ้ากำหนด)"
+      ],
+      "deadlines": [
+        {"label": "สมัครทั่วไป เข้า ก.ย. 2027", "date": "2027-02-28", "note": "บางหลักสูตรปิด 31 พ.ค. 2027"},
+        {"label": "CSC Type B (ผ่าน ZJU)", "date": "2026-12-31", "note": "agency number 10335"},
+        {"label": "Zhejiang Government Scholarship", "date": "2027-02-28", "note": ""}
+      ],
+      "fees": "ค่าสมัคร RMB 800 (ไม่คืน; ผู้สมัคร CSC Type A ไม่จ่ายตามหน้า ป.ตรี). ค่าเล่าเรียน ป.โท ไม่ระบุในไกด์ 2027 (ไกด์เก่า ประมาณ RMB 28,800/ปี สายวิศวะ และ +8,000 ถ้าสอนอังกฤษ ยังไม่ยืนยัน); ประกัน RMB 800/ปี",
+      "how": "หาอาจารย์จาก ZJU homepage และขอ acceptance form → สมัครออนไลน์ที่ระบบ International Student → จ่าย RMB 800 → ส่งตัวสัมภาษณ์วิดีโอ → ผลออกเป็นรอบ → ดาวน์โหลด admission notice (ไม่มีกระดาษ). ทุนทั้งหมดต้องเลือกในใบสมัครเดียว",
+      "src": [
+        {"title": "Application Guide for Graduate Programs 2027 (ZJU)", "url": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm"},
+        {"title": "ZJU Graduate FAQ", "url": "https://iczu.zju.edu.cn/admissionsen/95547/list.htm"}
+      ]
+    },
+    "phd": {
+      "programmes": "PhD ZJU 2027 ระยะ 3–4 ปี สอนจีนหรืออังกฤษ (catalog PDF แยกภาษา + supervisor database แยกไฟล์)",
+      "language": [
+        "หลักสูตรอังกฤษ: IELTS 6.5, TOEFL iBT 90, Duolingo 120 หรือใบรับรองภาษาที่ใช้สอน (จาก FAQ)",
+        "หลักสูตรจีน: HSK 5 ≥180",
+        "เช็ค catalog รายหลักสูตรเพิ่มเติม"
+      ],
+      "academic": [
+        "ปริญญาโท อายุต่ำกว่า 40 ปี (ยืดหยุ่นถ้ามีประสบการณ์และความสามารถสูง)",
+        "ต้องมีประวัติดี สุขภาพดี 'friendly toward China'",
+        "ผู้ยังเรียนอยู่ยื่นใบรับรองได้ แต่ต้องมีวุฒิตอนลงทะเบียน"
+      ],
+      "special": [
+        "ติดต่ออาจารย์ล่วงหน้าเพื่อขอ Form for Provisional Acceptance; catalog ระบุว่าหลักสูตรไหนบังคับอัปโหลด",
+        "personal statement ~1,500 คำ รวม research proposal",
+        "ผลงานตีพิมพ์ส่งได้ถ้ามี ไม่มีขั้นต่ำ (ตามที่หน้าระบุ)",
+        "สัมภาษณ์วิดีโอโดยคณะ"
+      ],
+      "docs": [
+        "passport อายุถึง ≥1 มี.ค. 2028",
+        "วุฒิ ป.โท ฉบับจริง, transcript ป.ตรีและ ป.โท",
+        "ผลภาษา, personal statement ~1,500 คำ",
+        "จดหมายแนะนำ 2 ฉบับ",
+        "ผลงานตีพิมพ์ (ถ้ามี), Commitments ที่ลงนามแล้ว, supervisor form (ถ้ากำหนด)"
+      ],
+      "deadlines": [
+        {"label": "PhD ทั่วไป เข้า ก.ย. 2027", "date": "2027-02-28", "note": "บางหลักสูตรปิด 31 พ.ค. 2027"},
+        {"label": "CSC Type B", "date": "2026-12-31", "note": ""}
+      ],
+      "fees": "ค่าสมัคร RMB 800 ไม่คืน. ค่าเล่าเรียน PhD ไม่พบ; หน้าไกด์ไม่ระบุ",
+      "how": "หาอาจารย์จาก supervisor database แล้วขอ provisional acceptance → สมัครออนไลน์ + จ่าย RMB 800 → สัมภาษณ์วิดีโอ → รับ admission notice; เลือกทุนทั้งหมดในใบสมัครเดียว",
+      "src": [
+        {"title": "PhD Admission Guide 2027 (ZJU)", "url": "https://iczu.zju.edu.cn/admissionsen/95468/list.htm"}
+      ]
+    },
+    "intern": {
+      "programmes": "University-wide Exchange Student (1–2 ภาคการศึกษา) สำหรับนักศึกษาจากมหาวิทยาลัยพันธมิตรของ ZJU (ป.ตรี/บัณฑิต/ภาษาจีน)",
+      "language": [
+        "อังกฤษ: IELTS 6.5, TOEFL iBT 88 หรือ CEFR B2 (หรือจดหมายรับรองจากมหาวิทยาลัยเดิม; หน้าเดียวกันมีบรรทัดขัดแย้งว่าไม่ต้องมีใบรับรอง)",
+        "จีน: โดยทั่วไป HSK 5 >180"
+      ],
+      "academic": ["ต้องเป็นนักศึกษาเต็มเวลาที่มหาวิทยาลัยพันธมิตร และได้รับ nominate"],
+      "special": ["ไม่ใช่ช่องทางวิจัยกับอาจารย์โดยเฉพาะ ต้องผ่านผู้ประสานงานมหาวิทยาลัยต้นทาง"],
+      "docs": ["passport อายุเกิน 6 เดือนหลังจบโปรแกรม", "transcript ภาษาอังกฤษล่าสุด", "ผลภาษา"],
+      "deadlines": [{"label": "Fall/Winter 2026-2027", "date": "", "note": "หน้าไม่ลงวันที่ (ผ่านผู้ประสานงานมหาวิทยาลัยต้นทาง)"}],
+      "fees": "ไม่มีค่าสมัคร; ค่าเล่าเรียนจ่ายที่มหาวิทยาลัยต้นทาง; ค่าครองชีพ ~RMB 2,000/เดือน (ไม่รวมที่พัก) ที่พัก ~RMB 1,500/เดือน",
+      "how": "ผู้ประสานงานมหาวิทยาลัยต้นทาง nominate ออนไลน์ → นักศึกษาสมัครที่ระบบ → ดาวน์โหลด admission notice; ติดต่อ zjuexchange@zju.edu.cn",
+      "src": [
+        {"title": "Exchange Student Program (ZJU)", "url": "https://www.zju.edu.cn/english/19598/list.htm"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Chinese Government Scholarship — Chinese University Program (CSC Type B)",
+      "levels": ["ms", "phd"],
+      "amount": "ไม่ระบุจำนวน ('ตามมาตรฐานที่เกี่ยวข้อง')",
+      "covers": "ยกเว้นค่าเล่าเรียน หอพักฟรีหรือเงินช่วยที่พัก เบี้ยเลี้ยง ประกันสุขภาพครบ",
+      "eligibility": "เข้าเกณฑ์สมัคร ZJU; ป.โท อายุ <35, PhD <40; สมัครผ่าน CSC (agency 10335) แล้วสมัคร ZJU; คัดโดยดู research ability ผลการเรียน ภาษา และวิดีโอสัมภาษณ์",
+      "special": "เปลี่ยนสถาบัน/สาขา/ระยะเวลาตามใบรับเข้าไม่ได้; ถ้าแก้ใบสมัคร CSC ต้องส่งฟอร์มใหม่ไปที่อีเมลรับสมัคร; ไม่พบกฎหนึ่ง nomination/การสมัครซ้ำ; ไกด์ ZJU ระบุทุนทั้งหมดต้องเลือกในใบสมัครเดียว",
+      "deadline": "2026-12-31",
+      "deadline_note": "ต้องจ่ายค่าสมัครก่อนเส้นตาย มิฉะนั้นใบสมัครไม่ถูกนับ; ประกาศ pre-admission มี.ค.–เม.ย. ผลทุน ปลาย ก.ค./ต้น ส.ค. 2027",
+      "url": "https://iczu.zju.edu.cn/admissionsen/2026/1110/c95571a3225398/page.htm"
+    },
+    {
+      "name": "Chinese Government Scholarship — Bilateral Program (CSC Type A)",
+      "levels": ["ms", "phd"],
+      "amount": "ไม่ระบุ (ดู campuschina.org)",
+      "covers": "ไม่ระบุในหน้า ZJU",
+      "eligibility": "สมัครผ่านสถานทูต/หน่วยงานของประเทศตน ระบุ ZJU อันดับแรก; ZJU ไม่รับสมัคร CSC ตรง",
+      "special": "หลังสมัครระบบ ZJU ให้ส่งอีเมลขอ Pre-admission Notice (หน้าตัวอย่างเป็นของ ป.ตรี); ผู้สมัคร Type A ไม่ต้องจ่ายค่าสมัครตามหน้า ป.ตรี",
+      "deadline": "",
+      "deadline_note": "ตามหน่วยงานประเทศ (โดยทั่วไป ม.ค.–ต้น เม.ย.)",
+      "url": "https://iczu.zju.edu.cn/admissionsen/2022/0530/c95568a3225030/page.htm"
+    },
+    {
+      "name": "Zhejiang Government Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "ไม่ระบุในหน้า (แหล่งรองระบุ RMB 30,000 สำหรับ ป.โทใหม่ของ ZIBS ยังไม่ยืนยัน)",
+      "covers": "ไม่ระบุในหน้าที่อ่าน",
+      "eligibility": "ผู้สมัครทุกคนตามตารางไกด์ 2027",
+      "special": "ทุกทุนต้องเลือกในใบสมัครเดียว; กรอกแบบฟอร์มทุนแยกแล้วอัปโหลดพร้อมเอกสาร",
+      "deadline": "2027-02-28",
+      "deadline_note": "เข้าเรียน ก.ย. 2027",
+      "url": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm"
+    },
+    {
+      "name": "China-ASEAN Marine Scholarship (Ocean College)",
+      "levels": ["ms", "phd"],
+      "amount": "ไม่ระบุ",
+      "covers": "ไม่ระบุ",
+      "eligibility": "หลักสูตร ป.โท/ป.เอกของ Ocean College",
+      "special": "เฉพาะ Ocean College",
+      "deadline": "2027-05-31",
+      "deadline_note": "เข้าเรียน ก.ย. 2027",
+      "url": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm"
+    },
+    {
+      "name": "ZJE Hai Scholarship / College of Optical Science and Engineering Scholarship / ZIBS Scholarship / Hai Scholarship / 'China Studies Program' Ph.D. in China Fellowship",
+      "levels": ["ms", "phd"],
+      "amount": "ไม่ระบุ",
+      "covers": "ไม่ระบุ",
+      "eligibility": "เฉพาะหลักสูตรที่ระบุ: ZJE (PhD), Optical Science and Engineering (PhD), ZIBS (ป.โท), China Studies Center (ป.โทอังกฤษ), ทุน Ph.D. in China (สายมนุษย์/สังคม)",
+      "special": "ไม่เกี่ยวกับสาย robotics ยกเว้น ZJE/Optical ที่อาจใกล้เคียง; ทุก ZJE/Optical/Fellowship ปิด 28 ก.พ. 2027, ZIBS/Hai ปิด 31 พ.ค. 2027",
+      "deadline": "2027-02-28",
+      "deadline_note": "บางทุนปิด 31 พ.ค. 2027",
+      "url": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm"
+    }
+  ],
+  "unverified": [
+    "ตัวเลข IELTS 6.5/TOEFL 90/Duolingo 120/HSK5 180 มาจาก FAQ ที่ไม่ลงปี; เอกสาร 'Language Proficiency Requirements for International Applicants' ฉบับ 2027 ไม่ได้อ่านโดยตรง",
+    "ค่าเล่าเรียน ป.โท/ป.เอก 2027 ไม่พบ (หน้า Fees & Bank ไม่มีตัวเลข); RMB 28,800 (+8,000 ถ้าสอนอังกฤษ) มาจากไกด์ปี 2022/2025 ผ่านผลค้นหา และ RMB 30,000 ของ Zhejiang Government Scholarship ก็เป็นแหล่งรองที่ยังไม่ยืนยัน",
+    "จำนวน stipend CSC และเงื่อนไขทุน Zhejiang Government Scholarship ระดับ ป.โท/เอก และข้อจำกัดว่าเปิดเฉพาะหลักสูตรจีนหรือไม่ — ไม่ยืนยัน (หน้า ป.ตรีระบุจำกัดเฉพาะหลักสูตรจีน)",
+    "ไม่พบกฎของ ZJU เรื่องการสมัคร CSC ซ้ำหลังไม่สำเร็จ หรือกฎหนึ่ง nomination นอกจากให้เลือกทุนในใบสมัครเดียว",
+    "Catalog PDF รายสาขา (robotics/control, ภาษาสอน, supervisor form บังคับหรือไม่) และ supervisor database (.rar) ไม่ได้เปิดอ่าน; ไม่พบข้อมูล postdoc/job",
+    "หน้าไกด์ ป.โท/ป.เอกปี 2025 ของ ZJU ถูกเปลี่ยนเส้นทางไปหน้า login จึงใช้เฉพาะหน้าไกด์ 2027"
+  ]
+}

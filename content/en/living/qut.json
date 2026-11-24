@@ -1,0 +1,82 @@
+{
+ "inst": "qut",
+ "city": "Brisbane",
+ "currency": "AUD",
+ "monthly": {
+  "rent": {
+   "low": 650,
+   "high": 1300,
+   "note": "Rented room via agent/self-arranged 150–300/week per person (QUT) ×13/3; student residence 265–500/week"
+  },
+  "food": {
+   "low": 560,
+   "high": 1500,
+   "note": "QUT estimates 560–1,500/month, outside catered accommodation"
+  },
+  "transport": {
+   "low": 40,
+   "high": 150,
+   "note": "Two QUT pages disagree: 40–100/month and 100–150/month"
+  },
+  "insurance": {
+   "low": 70,
+   "high": 70,
+   "note": "OSHC single student, 12 months, AUD 838 ÷ 12 = 70 (Allianz price shown by ANU from 1 Jul 2026; used as a national proxy, actual prices differ by provider). Count only if the scholarship does not pay it."
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "QUT does not list phone costs separately in the results that could be read"
+  },
+  "other": {
+   "low": null,
+   "high": null,
+   "note": "QUT does not list separately (the 500/week heading includes utilities, tuition/textbooks, entertainment)"
+  }
+ },
+ "official_total": "QUT estimates that after settling in you should budget about AUD 500/week (≈2,167/month) for rent, food, transport, utilities, tuition and entertainment, and need about 2,500 to get settled in the first week; Home Affairs minimum for the visa is 29,710/year",
+ "official": true,
+ "tax": {
+  "stipend_taxed": false,
+  "salary_deduction_pct": null,
+  "note": "RTP scholarship at UTS: UTS's official page states a living allowance of AUD 40,500/year and that it is tax-free; not every university uses the same figure, and no government page confirming the tax rule directly was loaded. Salary tax is not estimated (salary_deduction_pct = null)"
+ },
+ "one_off": [
+  {
+   "label": "First-week settling-in cost in Brisbane (QUT estimate)",
+   "amount": 2500,
+   "currency": "AUD"
+  }
+ ],
+ "src": [
+  {
+   "title": "QUT: Living in Brisbane (AUD ~500/week budget) (read via search-result summary; the page itself could not be loaded, HTTP 403)",
+   "url": "https://www.qut.edu.au/study/student-life/living-in-brisbane"
+  },
+  {
+   "title": "QUT International: Living in Brisbane (read via search-result summary)",
+   "url": "https://www.qut.edu.au/study/international/living-in-brisbane"
+  },
+  {
+   "title": "ANU: Overseas Student Health Cover - cost (Allianz, from 1 July 2026)",
+   "url": "https://www.anu.edu.au/students/program-administration/fees-payments/overseas-student-health-cover-duration-costs"
+  },
+  {
+   "title": "UTS: Australian Government Research Training Program Stipend (AUD 40,500 tax-free)",
+   "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/australian-government-research-training-program-stipend"
+  },
+  {
+   "title": "Home Affairs: Student visa (subclass 500) - 12-month living cost AUD 29,710 (read via search-result summary; the page itself could not be loaded, HTTP 403)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+  }
+ ],
+ "unverified": [
+  "The student visa fee rises from AUD 2,000 to 2,500 from 1 Jul 2026 per a Study Australia search-result summary (the page itself could not be loaded, 404), so it is not included in one_off",
+  "Home Affairs' AUD 29,710 is the 'minimum amount that must be shown for the visa', not an actual budget, and was read via a search-result summary",
+  "OSHC: not known whether this university's scholarship pays for it",
+  "Rent and other items are the university's estimated ranges (not guaranteed)",
+  "No QUT page could be loaded directly, so search-result summaries were used; the low-high ranges from several pages do not match",
+  "Page update date unknown"
+ ],
+ "checked": "2026-11-24"
+}

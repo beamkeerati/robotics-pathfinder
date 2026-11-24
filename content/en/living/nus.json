@@ -1,0 +1,62 @@
+{
+  "inst": "nus",
+  "checked": "2026-11-24",
+  "city": "Singapore",
+  "currency": "SGD",
+  "monthly": {
+    "rent": {
+      "low": 400,
+      "high": 600,
+      "note": "NTU NIE: on-campus graduate hall S$400-600/month (Computing: S$420-540), estimated from students' figures; off-campus is more expensive and hall places are limited"
+    },
+    "food": {
+      "low": 450,
+      "high": 630,
+      "note": "NTU NIE: food S$450-630/month"
+    },
+    "transport": {
+      "low": 150,
+      "high": 250,
+      "note": "NTU: travel within Singapore S$150-250"
+    },
+    "insurance": {
+      "low": null,
+      "high": null,
+      "note": "Not stated on the NTU page"
+    },
+    "phone": {
+      "low": 50,
+      "high": 50,
+      "note": "NTU: S$50 and up depending on the plan"
+    },
+    "other": {
+      "low": 230,
+      "high": 330,
+      "note": "NTU: personal expenses S$230-330"
+    }
+  },
+  "official_total": "NTU estimates S$1,300-1,600 per month (NIE) and S$1,200-1,500 (Computing MSc); the NIE per-category figures add up to S$1,280-1,810 - used as a stand-in for Singapore",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "No official page found on tax/CPF for scholarships or the salary of foreign researchers"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "NTU NIE - International students (monthly expenses)",
+      "url": "https://www.ntu.edu.sg/nie/admissions/graduate-education/international-students"
+    },
+    {
+      "title": "NTU Computing MSc - International students (monthly expenses)",
+      "url": "https://www.ntu.edu.sg/computing/admissions/graduate-programmes/master-of-science-programmes/international-students"
+    }
+  ],
+  "unverified": [
+    "Health insurance cost not found",
+    "The NUS Graduate Studies page (nusgs.nus.edu.sg/cost-of-living) could not be opened, so NUS figures are not used",
+    "NTU figures are estimates from student data, year not stated",
+    "NTU figures are used as a stand-in for Singapore"
+  ]
+}

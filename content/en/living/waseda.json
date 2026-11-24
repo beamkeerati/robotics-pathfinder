@@ -1,0 +1,34 @@
+{
+ "inst": "waseda",
+ "checked": "2026-11-24",
+ "city": "Tokyo",
+ "currency": "JPY",
+ "monthly": {
+  "rent": {"low": 35000, "high": 57000, "note": "low = rent at the Tokyo International Exchange Center (TIEC) dormitory, Hall A single room ¥35,000 (Waseda page gives no year; Hall B ¥52,000); high = average housing cost of international students in Tokyo ¥57,000 (JASSO 2023)"},
+  "food": {"low": null, "high": null, "note": "No figure found in the pages that could be read (the JASSO breakdown chart is an image)"},
+  "transport": {"low": null, "high": null, "note": "No figure found in the pages that could be read"},
+  "insurance": {"low": null, "high": null, "note": "No figure found in the pages that could be read"},
+  "phone": {"low": null, "high": null, "note": "No figure found in the pages that could be read (the TIEC dormitory page says phone charges are based on actual usage; LAN is included in the rent)"},
+  "other": {"low": null, "high": null, "note": "No figure found in the pages that could be read"}
+ },
+ "official_total": "JASSO (2023 Lifestyle Survey of Privately-Financed International Students) average total monthly expenditure nationwide ¥105,000 (excluding tuition and research costs); average housing nationwide ¥41,000 and in Tokyo ¥57,000",
+ "official": true,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "Not found on the web: the official pages that could be read say nothing about tax on scholarships or doctoral-student pay; the MEXT/JASSO pages that could be read do not mention deductions."
+ },
+ "one_off": [],
+ "src": [
+  {"title": "Study in Japan: cost of living (JASSO 2023 survey)", "url": "https://studyinjapan.go.jp/en/life/cost-of-living/"},
+  {"title": "Waseda Dormitory Desk (TIEC fees)", "url": "https://www.waseda.jp/inst/rlc/?p=786"}
+ ],
+ "unverified": [
+  "Per-category food/transport/insurance/phone/other figures for Tokyo or Waseda: not found as text (the ¥105,000 total is a national average, not Tokyo)",
+  "Apartment rent around Waseda and WISH dormitory rent: found only in search results, pages not opened, so not included",
+  "Move-in fee (the page says the first month's rent is charged as an entrance fee and is non-refundable); no figures for dormitories other than TIEC",
+  "Year of the TIEC rent figures (the page gives none)",
+  "Tax on salary/scholarship",
+  "The Graduate School of IPS is at the Kitakyushu campus: these figures are for Tokyo, and Kitakyushu living costs were not searched"
+ ]
+}

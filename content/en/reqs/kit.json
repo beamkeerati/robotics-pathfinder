@@ -1,0 +1,206 @@
+{
+  "inst": "kit",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "M.Sc. Mechatronics and Information Technology (taught in English, newly opened summer 2025); M.Sc. Computer Science (has an English-taught track — from search results, the programme page itself not yet opened); the Informatics faculty page shows there is a Robotics profile in the master's",
+      "language": [
+        "Mechatronics & IT: English at CEFR B2 for all nationalities: TOEFL iBT 90 or IELTS 6.5 (no section below 5.5) or Cambridge C1/C2/B2, UNIcert II, PTE Academic, TOEIC or a degree taught entirely in English",
+        "If you do not yet have a certificate by the closing date, conditional admission is possible; it must be submitted before enrolment",
+        "German-taught programmes: German B1 at application + DSH-2/TestDaF 4x4/Goethe C2/telc C1 Hochschule at enrolment"
+      ],
+      "academic": [
+        "Bachelor's in Mechatronics/IT or a related field, ≥ 3 years and ≥ 180 ECTS",
+        "Minimum subjects: 6 CP electrical/IT, 6 CP mechanics/thermodynamics, 21 CP advanced mathematics, 6 CP control (can be waived with GATE)",
+        "Graduates from outside Europe/Lisbon-convention countries: must have GATE or GRE ≥ 151 Verbal, 164 Quantitative, 4 Analytical Writing"
+      ],
+      "special": [
+        "The official page does not require finding a professor before applying for the master's; applicants from China/Vietnam/India need APS (Thailand is not on the list)",
+        "Some programmes ask for a motivation letter/recommendation/internship certificate"
+      ],
+      "docs": [
+        "Bachelor's degree certificate with an official translation (or a certificate of enrolment showing expected graduation)",
+        "transcript + diploma supplement",
+        "module handbook / descriptions of required courses",
+        "Language evidence",
+        "Upload as PDF via KIT's online portal (International Students Office)"
+      ],
+      "deadlines": [
+        {
+          "label": "Summer semester 2027 (non-EU, Mechatronics & IT programme)",
+          "date": "2027-01-15",
+          "note": "Portal opens 1 Dec 2026; for non-EU the winter semester (WS) closes 15 July"
+        }
+      ],
+      "fees": "Non-EU students: tuition EUR 1,500 per semester for a consecutive master's (per the International Students Office page; applies since WS 2017/18); the application fee is not stated on the page read; no mention of uni-assist/anabin found on KIT's pages (KIT uses its own portal)",
+      "how": "Choose the programme and check the minimum subject requirements → prepare documents and language scores → apply via the KIT online portal before 15 Jan (summer semester) or 15 Jul (winter semester) for non-EU.",
+      "src": [
+        {
+          "title": "Application for a Master's degree course (KIT IStO)",
+          "url": "https://www.intl.kit.edu/istudies/9074.php"
+        },
+        {
+          "title": "M.Sc. Mechatronics and Information Technology",
+          "url": "https://www.sle.kit.edu/english/vorstudium/master-mechatronics-information-technology.php"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "A doctorate at KIT is registered via KHYS; there are the KIT Graduate Excellence Program (GradExcPro) and doctoral programs; robotics sits in Informatics (IAR) and Mechanical Engineering (IMI/MaiRo) — the working language of each lab must be asked about directly",
+      "language": [
+        "The KHYS page that was read does not state a language score for doctoral applications"
+      ],
+      "academic": [
+        "The KHYS page that could be read shows only the headings Admission Requirements/Individual Requirements with no details — no confirmable grade/degree criteria found"
+      ],
+      "special": [
+        "You need a supervisor — KHYS has a 'Finding a Supervisor' page and the GradExcPro supervisor search tool",
+        "Steps: register with KHYS → request admission as a doctoral researcher → enrol at the university (Immatrikulation)",
+        "Formats for international applicants: External Doctorate, Binational Doctorate",
+        "The KHYS page that was read says nothing about publications"
+      ],
+      "docs": [
+        "Not found on the web"
+      ],
+      "deadlines": [],
+      "fees": "Employed PhDs get a salary (research associate positions) via KHYS's 'job positions' route — no TV-L/percentage found; no information found on KIT doctoral tuition/for non-EU students",
+      "how": "See the postings at jobs.pse.kit.edu and the lab websites (or email the lab head first, e.g. info@imi.kit.edu for MaiRo) → get a supervisor/employment contract → apply for admission as a doctoral researcher via KHYS → enrol. No official KIT page stating anabin/uni-assist for doctorates was found.",
+      "src": [
+        {
+          "title": "KHYS — doctoral researchers",
+          "url": "https://www.khys.kit.edu/english/index.php"
+        },
+        {
+          "title": "IMI Jobs",
+          "url": "https://www.imi.kit.edu/english/4184.php"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Research student (enrolled) or Internship at KIT; Visiting Scientist for doctoral students only; IMPULSE summer research (partner universities only)",
+      "language": [
+        "Not found on the web"
+      ],
+      "academic": [
+        "Bachelor's/master's/PhD students enrolled at their home university; internships are open to bachelor's and master's students",
+        "You need a supervisor's confirmation at KIT first (for a research student)"
+      ],
+      "special": [
+        "Third-country nationals need a work permit from the first day of the internship (a visa alone is not enough) — submit the internship contract to praktikanten@pse.kit.edu at least 6 weeks before the start (EU: 4 weeks)",
+        "KIT has almost no funding for international research students",
+        "Research students do not get ECTS"
+      ],
+      "docs": [
+        "Internship contract or supervisor's confirmation",
+        "Certificate of enrolment at the home university"
+      ],
+      "deadlines": [],
+      "fees": "Research student registration EUR 184 per semester (WS 2026/27); no internship fee stated",
+      "how": "Find a supervisor at KIT first → email researchstudents@intl.kit.edu (research student) or sign an internship contract (PSE) → apply for the visa/work permit.",
+      "src": [
+        {
+          "title": "Research stay or internship at KIT",
+          "url": "https://www.intl.kit.edu/english/24342.php"
+        },
+        {
+          "title": "IMPULSE Summer Research Program",
+          "url": "https://www.intl.kit.edu/staff/22883.php"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "DAAD Research Grants in Germany (short-term research grants for doctoral students/postdocs enrolled outside Germany)",
+      "levels": [
+        "intern",
+        "phd",
+        "postdoc"
+      ],
+      "amount": "EUR 1,400 per month + health/accident/personal liability insurance contribution; if the grant exceeds 6 months there is a research allowance of EUR 460 and a travel allowance can be requested",
+      "covers": "Doctoral students 2–12 months, postdocs 2–6 months; the grant must start in 2027 and cannot be extended",
+      "eligibility": "Must be doing a PhD at a university/institution outside Germany (cannot do the whole PhD in Germany) and have started the PhD no more than 3 years before the closing date; must have proof of admission/PhD enrolment; must have been in Germany for no more than 15 months at the closing date; the official page does not state restricted nationalities; language is a selection criterion with no minimum score",
+      "special": "Usable when Beam is a PhD student elsewhere (e.g. a PhD in Korea after 2029) and comes to do short-term research in Germany — it is not a full-programme PhD scholarship and cannot be used during the master's",
+      "deadline": "",
+      "deadline_note": "The official page gives no date — the call is updated every year in the second quarter and usually falls in the same period as the previous year; the portal opens at least 6 weeks before the closing date",
+      "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=57742121"
+    },
+    {
+      "name": "DAAD Development-Related Postgraduate Courses (EPOS)",
+      "levels": [
+        "ms"
+      ],
+      "amount": "Not stated in the page read",
+      "covers": "Individual scholarships for development-related master's programmes at selected German universities (funded by BMZ); what is covered is not detailed in the page read",
+      "eligibility": "Professionals/managers from developing or emerging-economy countries according to a country list (PDF) — the list has not been opened to see whether Thailand is on it; each programme has additional conditions",
+      "special": "The official page does not name a robotics programme — the 2027/28 programme list PDF must be checked; Beam will already be doing his master's in Korea, so it is probably not relevant",
+      "deadline": "",
+      "deadline_note": "The current round's call is in the DAAD scholarship database; this page gives no date",
+      "url": "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/"
+    },
+    {
+      "name": "Deutschlandstipendium",
+      "levels": [
+        "ug",
+        "ms"
+      ],
+      "amount": "Not stated in the page read",
+      "covers": "Scholarship for students with good grades at state/state-recognised universities in Germany",
+      "eligibility": "Students from the first year onward of any nationality can apply through their own university according to the official page — you must already be a student there (it is not a scholarship you apply with for admission)",
+      "special": "Apply directly to the university after enrolling; not a scholarship for coming in from abroad",
+      "deadline": "",
+      "deadline_note": "Each university sets its own",
+      "url": "https://www.deutschlandstipendium.de/deutschlandstipendium/en/"
+    },
+    {
+      "name": "DAAD RISE Worldwide / RISE Germany",
+      "levels": [
+        "intern"
+      ],
+      "amount": "Not stated in the page read",
+      "covers": "Summer research internship of up to 3 months",
+      "eligibility": "RISE Worldwide = German-national bachelor's students going abroad for an internship; RISE Germany (per KIT news) = bachelor's students from North America, Ireland and the United Kingdom — Thai students do not meet the criteria",
+      "special": "Not an option for Beam; no confirmable DAAD WISE page found",
+      "deadline": "",
+      "deadline_note": "Not relevant",
+      "url": "https://www.daad.de/rise/?p=1112"
+    },
+    {
+      "name": "KIT IMPULSE (formerly MINTernship) Summer Research Program",
+      "levels": [
+        "intern"
+      ],
+      "amount": "Monthly grant (amount not stated)",
+      "covers": "Accommodation and living costs, 3–4 months Apr–Aug",
+      "eligibility": "Bachelor's/master's students from the University of Waterloo, Western Ontario, QUT and UNC Charlotte only",
+      "special": "Beam does not meet the criteria (not a partner university)",
+      "deadline": "",
+      "deadline_note": "Selection Jan–Feb; hosts submit projects in Oct",
+      "url": "https://www.intl.kit.edu/staff/22883.php"
+    },
+    {
+      "name": "KHYS Aspirant Grant (Doc) / Research Travel Grant",
+      "levels": [
+        "phd"
+      ],
+      "amount": "Details not read",
+      "covers": "Details not read",
+      "eligibility": "The KHYS page describes it as a programme for international doctoral applicants — criteria not read",
+      "special": "",
+      "deadline": "",
+      "deadline_note": "Not read",
+      "url": "https://www.khys.kit.edu/english/index.php"
+    }
+  ],
+  "unverified": [
+    "DAAD Research Grants for a full-programme PhD in Germany (not the short-term kind) — the official page was not opened, only search results (reporting EUR 1,300–1,400/month), so it is not entered as confirmed information",
+    "DAAD WISE (Working Internships in Science and Engineering) — searched and no confirmable page found",
+    "EPOS country list (PDF) — not read whether Thailand is on the list",
+    "Amount of the Deutschlandstipendium — the page read does not state it",
+    "Language and grade requirements of the English-track M.Sc. Computer Science and the Robotics profile programme — the programme pages were not opened",
+    "TV-L E13 figures and percentage for research associates at KIT — not found in the postings that could be opened (the postdoc posting 1065/2025 could not be opened)",
+    "KIT's PhD admission requirements (the KHYS page shows no details) and doctoral tuition",
+    "KIT's degree recognition (anabin/uni-assist) — not mentioned in the pages read",
+    "Winter semester 2027 for Mechatronics & IT: the website gives only 15 July (no year stated)"
+  ]
+}

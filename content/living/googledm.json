@@ -1,0 +1,67 @@
+{
+ "inst": "googledm",
+ "city": "Mountain View, CA",
+ "currency": "USD",
+ "monthly": {
+  "rent": {
+   "low": 3075,
+   "high": 4100,
+   "note": "Stanford ให้ค่า rent+food+personal รวมก้อนเดียว 36,900/ปีการศึกษา (3 ควอร์เตอร์; หน้าไม่ระบุจำนวนเดือน) low = ÷12, high = ÷9; ตัวเลขนี้รวมอาหารและของใช้ส่วนตัวแล้ว"
+  },
+  "food": {
+   "low": null,
+   "high": null,
+   "note": "รวมอยู่ในช่อง rent"
+  },
+  "transport": {
+   "low": 528,
+   "high": 703,
+   "note": "6,330/ปี low ÷12, high ÷9"
+  },
+  "insurance": {
+   "low": 734,
+   "high": 734,
+   "note": "Cardinal Care 8,808/ปี ÷ 12 = 734; ไม่พบหน้าที่บอกว่าทุนจ่ายให้ ถ้าจ่ายให้ตัดออก"
+  },
+  "phone": {
+   "low": null,
+   "high": null,
+   "note": "ไม่แยก รวมใน personal"
+  },
+  "other": {
+   "low": 49,
+   "high": 65,
+   "note": "หนังสือและอุปกรณ์ 585/ปี (personal รวมอยู่ในช่อง rent แล้ว)"
+  }
+ },
+ "official_total": "[ไม่มีตัวเลขของ Google DeepMind เอง อ้างอิง Stanford] Stanford ประเมิน 2026-27: ค่าครองชีพ (rent/food/personal) 36,900 + เดินทาง 6,330 + หนังสือ 585 + ประกัน Cardinal Care 8,808 ดอลลาร์/ปีการศึกษา; ÷12 ≈ 4,052/เดือน รวมประกัน",
+ "official": false,
+ "tax": {
+  "stipend_taxed": null,
+  "salary_deduction_pct": null,
+  "note": "เป็นหน่วยงานที่จ่ายเงินเดือน: ไม่ประมาณภาษีเงินเดือน จึงตั้ง salary_deduction_pct เป็น null (ไม่มีหน้าทางการที่ให้ตัวอย่างคำนวณ)"
+ },
+ "one_off": [],
+ "src": [
+  {
+   "title": "Stanford Financial Aid: Graduate (STEP) student budget 2026-27",
+   "url": "https://financialaid.stanford.edu/grad/step/index.html"
+  },
+  {
+   "title": "UCLA Finance: Scholarships and fellowships paid to nonresident aliens",
+   "url": "https://finance.ucla.edu/tax-records/tax-services/scholarships-fellowships-nonresident-aliens"
+  },
+  {
+   "title": "IRS: Withholding federal income tax on scholarships, fellowships and grants paid to nonresident aliens",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/withholding-federal-income-tax-on-scholarships-fellowships-and-grants-paid-to-nonresident-aliens"
+  }
+ ],
+ "unverified": [
+  "หน้าไม่ระบุจำนวนเดือนที่งบครอบคลุม (3 ควอร์เตอร์ ≈ 9 เดือน) จึงให้ช่วง ÷12 ถึง ÷9",
+  "หน้าไม่แยก rent/food/personal",
+  "ไม่พบหน้าภาษีของ Stanford เอง",
+  "Google DeepMind ไม่มีหน้าค่าครองชีพ ใช้งบนักศึกษาบัณฑิต Stanford (Bay Area) เป็นตัวแทน; ค่าเช่าจริงของพนักงานอาจสูงกว่า",
+  "ไม่ประมาณภาษีเงินเดือน (salary_deduction_pct = null)"
+ ],
+ "checked": "2026-11-24"
+}

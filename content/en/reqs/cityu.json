@@ -1,0 +1,71 @@
+{
+  "inst": "cityu",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "MPhil and PhD (research track, taught in English) in the College of Engineering, such as Electrical Engineering (you must choose a research topic from the department's list), Mechanical Engineering, etc.; the taught track (taught MSc) is not covered in this file",
+      "language": [
+        "Applies when the language of instruction of the bachelor's was not English",
+        "IELTS not lower than 6.5 (overall)",
+        "TOEFL iBT 79 (taken before 21 Jan 2026) or 4.5 (taken from 21 Jan 2026)",
+        "Test results are valid for 2 years from the test date and must not have expired when you submit the application",
+        "An outstanding applicant may use CET-6 of at least 490, but CET cannot be used to apply for HKPFS (the EE page was updated 16 Oct 2023 and may be out of date)"
+      ],
+      "academic": [
+        "MPhil: a bachelor's degree in a relevant field with First or Second Class Honours from a recognised university",
+        "PhD: a bachelor's with First Class Honours or a master's degree; CityU MPhil students can transfer to the PhD",
+        "The official page uses honours level and does not state a numeric GPA"
+      ],
+      "special": [
+        "The EE department page says contacting a professor before applying is not required, but you must name at least 1 research topic of interest from the department's list (other departments may differ; search results show Mechanical Engineering recommends contacting a professor first — that page was not opened)",
+        "The official pages that could be read do not require publications",
+        "HKPFS awardees use only the IELTS/TOEFL English criteria"
+      ],
+      "docs": [
+        "The pages that could be read do not list documents (the main site cityu.edu.hk blocks automatic reading); English results must be sent through the e-delivery system to Graduate Studies per search results"
+      ],
+      "deadlines": [
+        { "label": "HKPFS round for entry 2027/28 — RGC (same date for all universities)", "date": "2026-12-01", "note": "Per the HKU page that could be read, not a CityU page; CityU's own deadline was not read from official pages; normally open year-round for those not applying for scholarships" }
+      ],
+      "fees": "The pages that could be read do not state tuition or application fee; HKPFS awardees get an entrance scholarship covering first-year tuition and hall (worth HK$81,096 per an old CityU Business page)",
+      "how": "Choose a research topic/department and contact a professor (recommended) → send English results → apply online through CityU's School of Graduate Studies system → if applying for HKPFS, apply to RGC first (1 Dec of the year before entry) then apply to CityU quoting the reference number",
+      "src": [
+        { "title": "CityU EE — Research degree admissions", "url": "https://www.ee.cityu.edu.hk/current_students/research_degree/admissions" },
+        { "title": "CityU Business — Research degree scholarships", "url": "https://www.cb.cityu.edu.hk/ms/research_degree/scholarship/" },
+        { "title": "HKU — Hong Kong PhD Fellowship Scheme (RGC deadline)", "url": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Hong Kong PhD Fellowship Scheme (HKPFS) — through CityU",
+      "levels": ["phd"],
+      "amount": "The CityU Business page (year not stated) gives HK$26,600/month + travel HK$13,300/year; the rate for the 2027/28 round per the HKU page is HK$28,700/month + HK$14,400/year (the same RGC rate for all universities)",
+      "covers": "Awardees who apply through CityU receive the Chow Yei Ching School of Graduate Studies Entrance Scholarship worth HK$81,096 covering first-year tuition and hall; the RGC award lasts up to 3 years per the HKU page",
+      "eligibility": "New full-time PhD applicants of any nationality; outstanding academic results (HKU page); IELTS/TOEFL per the criteria, CET not accepted",
+      "special": "You must apply to RGC first and then to the university quoting the reference number; one application can choose 2 programmes; CityU's own HKPFS page could not be read (blocked)",
+      "deadline": "2026-12-01",
+      "deadline_note": "Round for entry 2027/28 per the HKU page, which states the same date across Hong Kong; for the 2029 round about Sep–Dec 2028",
+      "url": "https://www.cb.cityu.edu.hk/ms/research_degree/scholarship/"
+    },
+    {
+      "name": "UGC Scholarship (CityU)",
+      "levels": ["phd"],
+      "amount": "About HK$17,000 per month + HK$42,000 tuition waiver for PhD students with outstanding results (figures from the CityU Business page, year not stated, may be out of date)",
+      "covers": "Per the page read, there is support for research activities and international conferences for eligible students; the duration is not stated",
+      "eligibility": "General PhD students for the salary; the tuition waiver for outstanding students; other criteria not stated",
+      "special": "It is not stated whether international students are eligible, and publications are not mentioned; scholarship details are on the scholarships-financial-aid-and-fees page, which could not be opened",
+      "deadline": "",
+      "deadline_note": "Not stated",
+      "url": "https://www.cb.cityu.edu.hk/ms/research_degree/scholarship/"
+    }
+  ],
+  "unverified": [
+    "The main site cityu.edu.hk (Graduate Studies, apply-now, entrance-requirements, scholarships-financial-aid-and-fees, HKPFS about-the-scheme) blocks automatic reading with Incapsula, so only the EE department page (updated 16 Oct 2023) and the CityU Business page (year not stated) were read; scholarship figures may be out of date",
+    "CityU Presidential PhD Scholarship (STEM; search results say HK$26,900/month for 4 years and previously a 50% tuition grant) and the current Entrance Scholarship/top-up: the official pages could not be opened, so they are not listed as scholarships; check at phd.scholarship@cityu.edu.hk",
+    "Annual PhD/MPhil tuition and application fee of CityU: not found",
+    "Required documents, number of referees and CityU's own application deadline (outside HKPFS): not found",
+    "Taught master's programmes (MSc Mechanical Engineering etc.), intern, postdoc, job: official pages not read, so the levels ms/intern/postdoc/job are not included",
+    "The Mechanical Engineering department recommends contacting a professor before applying (information from search results, page not opened) — the EE department says it is not required"
+  ]
+}

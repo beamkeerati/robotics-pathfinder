@@ -1,0 +1,130 @@
+{
+  "inst": "utokyo",
+  "directory": {"title": "UTokyo Graduate School of Information Science and Technology (IST) — Department of Mechano-Informatics: Faculty and Labs (教員と研究室)", "url": "https://www.i.u-tokyo.ac.jp/edu/course/m-i/members.shtml"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "jsk",
+      "name": "JSK Robotics Laboratory (Jouhou System Kougaku)",
+      "pi": "Kei Okada",
+      "dept": "Department of Mechano-Informatics, Graduate School of Information Science and Technology (IST)",
+      "url": "https://www.jsk.t.u-tokyo.ac.jp/",
+      "fields": ["humanoid", "control", "manipulation", "aerial", "legged"],
+      "fit": "medium",
+      "focus": "The humanoid lab closest to the student's field at UTokyo: several HRP-2 platforms, JAXON (high-power humanoid), a Biped Robot Platform, musculoskeletal robots (Kojiro, Kenshiro, Kengoro) and multi-rotor/multi-link aerial robots. Lecturer Kunio Kojima works on high-output humanoids and motion control. The research page does not mention RL or leg locomotion directly.",
+      "members": "Professor 1 · lecturer 2 · assistant professor 5 · cooperating chair 1 · technical staff 1 · PhD 23 (D1 4 · D2 9 · D3 10) · MS 26 (M1 11 · M2 15) · B4 7 · 66 in total (counted from the Members page)",
+      "members_n": 66,
+      "intl": "The site is in English (with a link to Japanese); proportion of international students not found on the web",
+      "alumni": "Not found on the web (search results say Junichi Urata and Yuto Nakanishi left to found SCHAFT, but this was not read from the lab's official page)",
+      "join": "The lab site has no join page; the information page gives only the address (Engineering Bldg. 2, Hongo) and phone number. Apply through the IST Mechano-Informatics programme (see reqs/utokyo) and ask the lab beforehand, as the IST FAQ advises contacting the department before applying.",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "JSK Lab home", "url": "https://www.jsk.t.u-tokyo.ac.jp/"},
+        {"title": "JSK Members", "url": "https://www.jsk.t.u-tokyo.ac.jp/members.html"},
+        {"title": "JSK Research", "url": "https://www.jsk.t.u-tokyo.ac.jp/research.html"},
+        {"title": "JSK Information", "url": "https://www.jsk.t.u-tokyo.ac.jp/information.html"}
+      ],
+      "unverified": ["Recent publications (the Papers page was not opened, and the latest news on the site stops in 2021)", "alumni destinations", "How to apply / intern openings", "Proportion of international students", "Whether the lab does RL for legged locomotion (the research page does not mention it)"]
+    },
+    {
+      "id": "isi",
+      "name": "Laboratory for Intelligent Systems and Informatics (ISI Lab, Kuniyoshi Lab)",
+      "pi": "Yasuo Kuniyoshi",
+      "dept": "Department of Mechano-Informatics, IST",
+      "url": "https://www.isi.imi.i.u-tokyo.ac.jp/",
+      "fields": ["humanoid", "rl", "soft", "other"],
+      "fit": "medium",
+      "focus": "Intelligent systems with a physical body (embodiment): a baby robot, brain simulation, global dynamics and a standing-up humanoid, using machine learning together with new sensors and actuators. Co-director Kohei Nakajima works on reservoir computing and soft robotics.",
+      "members": "Faculty 5 · postdoc/researchers 8 · PhD 16 · MS 17 · B4 6 · others 6 · 58 entries in total (57 people if the two Koki Nakagawa entries are the same person)",
+      "members_n": 58,
+      "intl": "The site is bilingual (Japanese/English); one research student from Università di Genova; proportion of international students not found",
+      "alumni": "The Member page lists alumni for 2003-2026 by year and level (PhD/MS/bachelor's) but destinations were not counted; examples who became faculty: Ryuma Niiyama (Meiji University), Satoshi Nishikawa (Kyushu University)",
+      "join": "The Contact page does not describe application steps; it links to a separate 'For Prospective Members' page (not opened). Apply through the IST Mechano-Informatics programme.",
+      "levels": ["ms", "phd"],
+      "recent": ["A Nature Communications paper with a press release (Nov 2026, lab home page)", "IROS 2026 Outstanding WiRA Student Paper Award (finalist)"],
+      "src": [
+        {"title": "ISI Lab home", "url": "https://www.isi.imi.i.u-tokyo.ac.jp/"},
+        {"title": "ISI Lab Member", "url": "https://www.isi.imi.i.u-tokyo.ac.jp/member/"},
+        {"title": "ISI Lab Contact", "url": "https://www.isi.imi.i.u-tokyo.ac.jp/contact/"}
+      ],
+      "unverified": ["Clear work on legged locomotion / RL (the home page does not state it)", "Alumni counts by destination", "The For Prospective Members page"]
+    },
+    {
+      "id": "trail",
+      "name": "TRAIL (Tokyo Robotics and AI Lab) — Matsuo-Iwasawa Lab",
+      "pi": "",
+      "dept": "Matsuo-Iwasawa Lab, The University of Tokyo (robot learning subgroup)",
+      "url": "https://trail.t.u-tokyo.ac.jp/ja",
+      "fields": ["rl", "manipulation", "planning", "other"],
+      "fit": "medium",
+      "focus": "A subgroup of the Matsuo-Iwasawa Lab doing robot learning to realise intelligence in the real world: robot navigation with continual learning, learning from offline data, quantifying RL policies and environments, a grape-pruning robot (DEMETER) and a home robot system. RL is a main topic, but the web page does not mention legged robots or humanoids.",
+      "members": "The home page lists 10 faculty and researchers (no overall student count); Yutaka Matsuo (professor) and Yusuke Iwasawa (associate professor) appear in the list",
+      "members_n": null,
+      "intl": "An English site exists, but the main text is in Japanese; no information on international students found",
+      "alumni": "Not found on the web",
+      "join": "Recruitment for 2026 was announced for UTokyo undergraduate students (announced 24 May 2026); contact trail@weblab.t.u-tokyo.ac.jp. No route for international master's/PhD students found.",
+      "levels": [],
+      "recent": [],
+      "src": [
+        {"title": "TRAIL home (ja)", "url": "https://trail.t.u-tokyo.ac.jp/ja"}
+      ],
+      "unverified": ["Head of the TRAIL group", "Total number of members", "Levels at which international students are accepted", "alumni", "Recent publications", "Department/programme to apply through"]
+    },
+    {
+      "id": "ynl",
+      "name": "Dynamics Control Systems Lab (Fukao Lab)",
+      "pi": "Takanori Fukao",
+      "dept": "Department of Mechano-Informatics, IST",
+      "url": "https://www.ynl.t.u-tokyo.ac.jp/wp/",
+      "fields": ["control", "field", "driving", "aerial", "humanoid"],
+      "fit": "low",
+      "focus": "Field robotics: autonomous driving/platooning of small trucks and agricultural vehicles, harvesting robots for cabbage, onion and apples using deep learning, an autonomous forklift, drones and blimps. The site menu also has humanoid robotics and sports robotics sections (the faculty page lists Takuzumi Nishio under field robotics, flying robots and humanoids).",
+      "members": "Not found on the web (the members page that was tried returned 404)",
+      "members_n": null,
+      "intl": "The menu has Japanese-language links; no information on international students found",
+      "alumni": "The site has an alumni menu but it was not opened far enough to count",
+      "join": "Not found on the web; apply through the IST Mechano-Informatics programme",
+      "levels": ["ms", "phd"],
+      "recent": [],
+      "src": [
+        {"title": "Dynamics Control Systems Lab", "url": "https://www.ynl.t.u-tokyo.ac.jp/wp/"},
+        {"title": "IST Mechano-Informatics — Faculty and Labs", "url": "https://www.i.u-tokyo.ac.jp/edu/course/m-i/members.shtml"}
+      ],
+      "unverified": ["Number of members", "alumni", "The lab's own application route", "Recent publications", "Scope of Nishio's humanoid work"]
+    },
+    {
+      "id": "harada",
+      "name": "Harada Lab (Machine Intelligence Laboratory)",
+      "pi": "Tatsuya Harada",
+      "dept": "Department of Mechano-Informatics, IST",
+      "url": "https://www.mi.t.u-tokyo.ac.jp/",
+      "fields": ["manipulation", "perception", "rl"],
+      "fit": "low",
+      "focus": "The IST faculty page lists intelligent robots and real-world image recognition; the lab home page emphasises video recognition, content generation and causal inference, with news of Prof. Harada's dexterous-manipulation project and a team win in a robotics foundation model post-training competition at RSS 2026.",
+      "members": "Not found on the web (the home page links to /members but it was not opened)",
+      "members_n": null,
+      "intl": "An English site exists (/en)",
+      "alumni": "Not found on the web",
+      "join": "The home page has no application information; contact staff(at)mi.t.u-tokyo.ac.jp",
+      "levels": ["ms", "phd"],
+      "recent": ["Team won a robotics foundation model post-training competition at RSS 2026 (lab home page)"],
+      "src": [
+        {"title": "Harada Lab home", "url": "https://www.mi.t.u-tokyo.ac.jp/"},
+        {"title": "IST Mechano-Informatics — Faculty and Labs", "url": "https://www.i.u-tokyo.ac.jp/edu/course/m-i/members.shtml"}
+      ],
+      "unverified": ["Number of members", "alumni", "Application steps for international students", "The lab's main robotics publications"]
+    }
+  ],
+  "funding": [
+    "MEXT Scholarship (Embassy Recommendation) via the Embassy of Japan: living allowance 143,000-145,000 yen/month, tuition exemption and round-trip airfare (per the Study in Japan page)",
+    "UTokyo SPRING GX (PhD only): international students receive 180,000 yen/month (Oct 2026-Mar 2027), reduced to 90,000 yen/month from Apr 2027, plus a research grant of 360,000 yen/year (Oct 2026 round)",
+    "UTokyo Fellowship: 200,000 yen/month for self-funded international students, applied for through the graduate school of affiliation"
+  ],
+  "funding_src": [
+    {"title": "SPRING GX application guideline (Oct 2026 enrollment)", "url": "https://spring-gx.adm.s.u-tokyo.ac.jp/en/pdf/overview_202610.pdf"},
+    {"title": "UTokyo Fellowship", "url": "https://www.u-tokyo.ac.jp/en/prospective-students/fellowship.html"},
+    {"title": "Study in Japan — MEXT scholarships", "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"}
+  ],
+  "notes": "Things to know: (1) No prominent legged locomotion/RL group could be read from the web in UTokyo's Dept. of Mechano-Informatics; the closest are JSK (humanoid) and ISI. (2) Ko Yamamoto (humanoid control) was an associate professor in UTokyo Mechano-Informatics, but search results say the appointment ended 2026-04 and he moved to the University of Tsukuba (H2R-Lab), so he is not listed as a UTokyo lab. (3) The IST FAQ says whether to contact a professor before applying depends on the department, and that lab visits are not allowed after submitting an application. (4) IST says Japanese is not required for the exams or to complete the programme, but some courses are taught only in Japanese. (5) No lab in the Graduate School of Engineering (e.g. Mechanical Engineering) doing legged RL was found in the search, so coverage is incomplete."
+}

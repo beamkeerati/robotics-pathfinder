@@ -1,0 +1,49 @@
+{
+  "inst": "sciencetokyo",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "ug",
+      "what": "GSEP (Global Scientists and Engineers Program) bachelor's: applicants admitted for April 2025 entry (the number counted from the list of application numbers in the results announcement)",
+      "value": "23 admitted (counted from the 23 application numbers announced) · number of applicants not published",
+      "year": "2025",
+      "official": true,
+      "note": "The figure 23 is our own count of the application numbers in the announcement, not a number the institute states as text. The number of applicants was not found, so no rate can be computed.",
+      "src": {"title": "Announcement of successful applicants of GSEP commencing April 2025", "url": "https://www.titech.ac.jp/english/admissions/pdf/announcement-finalsuccessfulapplicantsgsep2025.pdf"}
+    },
+    {
+      "level": "ug",
+      "what": "MEXT scholarship for GSEP (University Recommendation): number of applicants nominated by Science Tokyo — April 2027 entry",
+      "value": "8 nominated",
+      "year": "2027",
+      "official": true,
+      "note": "The number of scholarship applicants was not found",
+      "src": {"title": "The Global Scientists and Engineers Program (GSEP)", "url": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep"}
+    },
+    {
+      "level": "phd",
+      "what": "Tsubame Scholarship for Doctoral Students: share of recipients who get the special award (JPY 635,400) among 2nd–3rd-year recipients",
+      "value": "About 20% of 2nd- and 3rd-year recipients get the special award · total recipients and applicants not stated",
+      "year": "2026",
+      "official": true,
+      "note": "This is a share within the group of recipients, not the success rate among all applicants",
+      "src": {"title": "Tsubame Scholarship for Doctoral Students", "url": "https://www.titech.ac.jp/english/student-support/students/tuition/tsubame-scholarship"}
+    }
+  ],
+  "signals": [
+    "Every IGP applicant must get a consent letter from a professor before receiving the application URL, which makes the professor the first gatekeeper (IGP FAQ and IGP pages)",
+    "The MEXT University Recommendation (IGP(A) Priority) has slots only for some programs, and at least 75% of nominees must come from MEXT-designated countries. The General scheme has been suspended since 2026.",
+    "MEXT Embassy Recommendation: the embassy can only nominate, MEXT decides, and not everyone nominated receives the scholarship (as stated on Science Tokyo's MEXT page)",
+    "The JASSO scholarship post-enrollment route depends on JASSO inviting students, and Science Tokyo says invitations have been rare recently, so the pre-arrival route when applying to IGP should be used",
+    "The Support Program for Doctoral Students (successor to SPRING) automatically transfers existing students and those with advance offers, and the announcement does not say that international students can apply, so it is unclear whether places exist for new entrants in 2029",
+    "The IGP(C) and IGP(B) pages are closed and say the next rounds open in Jan 2027 and Aug 2027 respectively"
+  ],
+  "read": "An assessment by the checker, not a fact: Science Tokyo does not publish graduate admission rates, so difficulty cannot be measured numerically. For a PhD in 2029 the main hurdles are likely to be getting a consent letter from a professor and winning funding (MEXT via the embassy, or the Support Program) rather than the admission criteria themselves. An internship here means being a visiting student who pays tuition with no scholarship, which is fairly straightforward once a professor agrees to host.",
+  "unverified": [
+    "Number of applicants and admits for IGP(A)/(B)/(C) each year (no page found that publishes them)",
+    "MEXT success rate for Thai applicants and Thailand's quota (the Thai embassy page returned 403)",
+    "Yearly number of recipients of the Support Program for Doctoral Students / BOOST and Tsubame",
+    "Admission statistics of individual robotics labs (the readable lab sites do not state how many they accept or how many emails they receive)",
+    "Postdoc and robotics research hiring data for the institute"
+  ]
+}

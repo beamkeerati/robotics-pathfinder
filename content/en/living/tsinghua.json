@@ -1,0 +1,56 @@
+{
+  "inst": "tsinghua",
+  "checked": "2026-11-24",
+  "city": "Beijing",
+  "currency": "CNY",
+  "monthly": {
+    "rent": {
+      "low": 900,
+      "high": 1200,
+      "note": "Tsinghua (Graduate Admissions page): dormitory 40 yuan/bed/day for a double room (≈1,200/month × 30 days), 30 yuan/bed/day for a triple room (≈900)"
+    },
+    "food": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "transport": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "insurance": {
+      "low": 67,
+      "high": 67,
+      "note": "Accident/inpatient insurance 800 yuan/year ÷12"
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "other": {
+      "low": null,
+      "high": null,
+      "note": ""
+    }
+  },
+  "official_total": "",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "No official page found on tax for scholarships/related salaries"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "Tsinghua Graduate Admissions - Miscellaneous Expenses",
+      "url": "https://yz.tsinghua.edu.cn/en/Costs/Miscellaneous_Expenses.htm"
+    }
+  ],
+  "unverified": [
+    "No official food/transport/phone costs for Beijing found",
+    "The dormitory table gives no year, and search results gave another set of figures (80 yuan/day single room) that conflicts with it"
+  ]
+}

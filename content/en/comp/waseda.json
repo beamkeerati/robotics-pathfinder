@@ -1,0 +1,29 @@
+{
+ "inst": "waseda",
+ "checked": "2026-11-24",
+ "items": [
+  {
+   "level": "ms",
+   "what": "MEXT International Priority Graduate Program (PGP) scholarship at the Graduate School of IPS, September 2025 intake: number of places offered",
+   "value": "6 places offered (master's level) · number of applicants not published",
+   "year": "2025",
+   "official": true,
+   "note": "No applicant count, so no rate can be calculated; the PGP scheme period is stated as 2023–2025",
+   "src": {"title": "IPS MEXT PGP Application Guide (Sep 2025)", "url": "https://www.waseda.jp/fsci/gips/assets/uploads/2024/08/MEXT_IPS_2024.08_ApplicationGuide_ENG.docx"}
+  }
+ ],
+ "signals": [
+  "Waseda's CIE page advises not to rely on scholarships, because winning one right after entry is very difficult, and funding is limited and changes every year",
+  "MEXT embassy recommendation: the embassy only recommends; MEXT makes the final selection, and a Letter of Acceptance does not guarantee a place",
+  "Waseda has suspended recruitment for MEXT University Recommendation (General Program) from AY2027",
+  "JST SPRING living-expense support is limited to Japanese students from AY2027 (W-SPRING Category 2 gets research funds of ¥500,000 per year only)",
+  "The Hashimoto lab has about 31 current members (PhD 11) and no application page explaining how to join; you must email the professor"
+ ],
+ "read": "Assessment: there are no applicant/offer statistics at Waseda graduate-school level to measure difficulty directly. A realistic 2029 PhD route is to apply through IPS or the FSE English-based AO after contacting a supervisor, and to find funding outside Waseda (MEXT, JSPS DC after entry), because Waseda's own awards are small.",
+ "unverified": [
+  "Acceptance rate / number of applicants for the science and engineering graduate schools and IPS (the search found only undergraduate English-based programme statistics, which are not this level and were not opened)",
+  "Success rate of MEXT embassy recommendation on the Thai side",
+  "Success rate of JSPS DC1/DC2 and the number Waseda obtains",
+  "Number of applicants/recipients of the Overseas Researcher Program (Research Intern)"
+ ]
+}

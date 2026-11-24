@@ -1,0 +1,66 @@
+{
+  "inst": "ucl",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "MSc Robotics and Artificial Intelligence (Department of Computer Science), taught in English",
+      "language": ["UCL English level = Level 2 (according to the programme page in search results); the IELTS score for UCL Level 2 is unconfirmed for postgraduate (UCL page returned 403; a secondary source in search results says IELTS 7 overall)"],
+      "academic": ["UK upper second-class bachelor's or international equivalent (according to search results)"],
+      "special": ["ATAS, portfolio or publications not confirmed"],
+      "docs": ["Unconfirmed"],
+      "deadlines": [],
+      "fees": "Overseas tuition GBP 42,700 for 2026/27 (2026 admissions page, according to search results); 2027 'to be confirmed'; there is a cohort guarantee that tuition does not increase during the programme",
+      "how": "Apply online through UCL's application portal (rounds and steps not confirmed because the page returned 403)",
+      "src": [{"title": "Robotics and Artificial Intelligence MSc (UCL)", "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/robotics-and-artificial-intelligence-msc"}]
+    },
+    "phd": {
+      "programmes": "MPhil/PhD Computer Science (including the 4-year programme) at UCL, taught in English; relevant groups: Humanoid Robotics Lab (Chengxu Zhou), Robot Perception and Learning Lab (Dimitrios Kanoulas)",
+      "language": ["UCL uses English level Level 1/2 depending on the programme; the level and score for the CS MPhil/PhD are unconfirmed (UCL page returned 403)"],
+      "academic": ["Generally an upper second-class UK bachelor's or a taught master's or equivalent (according to the UCL Interaction Centre page in search results, not a CS page)"],
+      "special": ["UCL takes MPhil/PhD students only when an academic staff member can supervise -- check for a supervisor before applying (according to search results)", "ATAS: the UCL Mathematics page says ATAS can take up to 6 months; not confirmed whether CS/robotics requires it", "Official pages do not confirm whether publications are required"],
+      "docs": ["Unconfirmed"],
+      "deadlines": [
+        {"label": "UCL-RES previous round (2026/27) application and reference", "date": "2025-12-24", "note": "According to search results; the 2027/28 round not yet found"}
+      ],
+      "fees": "International tuition for the CS PhD is unconfirmed (no official figure found); UCL-RES awardees get full tuition (Home/Overseas) + stipend",
+      "how": "Find a CS supervisor who is taking students (for example Chengxu Zhou or Dimitrios Kanoulas), email them, then apply through UCL's application portal at least 3 months ahead (the 4-year programme takes applications on a rolling basis, according to search results) and apply for the UCL-RES scholarship",
+      "src": [
+        {"title": "Computer Science MPhil/PhD (UCL)", "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-mphilphd"},
+        {"title": "RPL people (openings and contact)", "url": "https://rpl-as-ucl.github.io/people"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "UCL Research Excellence Scholarship (UCL-RES)",
+      "levels": ["phd"],
+      "amount": "stipend GBP 22,780 in 2025/26 (2026/27 to be announced), rising with inflation",
+      "covers": "Full tuition (Home or Overseas) + stipend during the research period + research costs",
+      "eligibility": "Applicants from all countries, new MPhil/PhD and EngD only; 40 awards in the 2026/27 round",
+      "special": "The 2026/27 round has closed; information from search results (UCL page returned 403); must be submitted with a reference",
+      "deadline": "2025-12-24",
+      "deadline_note": "Deadline of the 2026/27 round (according to search results); the 2027/28 round not yet announced",
+      "url": "https://ucl.ac.uk/scholarships/research-excellence-scholarship"
+    },
+    {
+      "name": "UCL EPSRC Doctoral Landscape Award (UELA) studentships",
+      "levels": ["phd"],
+      "amount": "stipend expected GBP 23,466 in 2026/27 (search results)",
+      "covers": "Tuition and stipend; for overseas students UCL covers the tuition difference (search results)",
+      "eligibility": "Nationality conditions and the cap on the international share are unconfirmed",
+      "special": "Unconfirmed",
+      "deadline": "",
+      "deadline_note": "See the UCL EPSRC doctoral funding page",
+      "url": "https://www.ucl.ac.uk/study/doctoral-school/funding/epsrc-doctoral-funding/epsrc-prospective-doctoral-students/ucl-epsrc-landscape-award-uela-studentships"
+    }
+  ],
+  "unverified": [
+    "Every ucl.ac.uk page tried returned 403, so all UCL information in this file comes from search results and must be re-checked before use",
+    "Per-skill IELTS scores for Level 1/2 for the MSc and MPhil/PhD",
+    "Overseas tuition for the 2027 MSc and for the CS PhD",
+    "Whether ATAS is required for robotics/CS at UCL",
+    "Cap on international students for EPSRC studentships",
+    "2027 application deadlines for the MSc and PhD and application documents",
+    "Other UCL scholarships for overseas students, such as the earlier GRS/ORS, were not checked"
+  ]
+}

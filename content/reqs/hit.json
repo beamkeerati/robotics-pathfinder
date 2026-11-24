@@ -1,0 +1,117 @@
+{
+  "inst": "hit",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "ป.โทนานาชาติ HIT ระยะ 2–3 ปี (ส่วนใหญ่ 3 ปี; School of Management/Business School/Instrumentation 2 ปี; Faculty of Computing 2.5 ปี) สอนจีนหรืออังกฤษ ต้องมีนักเรียนอย่างน้อย 20 คนจึงเปิดหลักสูตรอังกฤษ; รายชื่อสาขา (เช่น control/robotics) อยู่ใน major list ที่ดาวน์โหลดจากหน้า (ไม่ได้อ่าน)",
+      "language": [
+        "หลักสูตรอังกฤษ: IELTS 6.0 ขึ้นไป (ไม่มี band ต่ำกว่า 5.5) หรือ TOEFL iBT 80 ขึ้นไป หรือเทียบเท่า",
+        "ยกเว้นเจ้าของภาษาอังกฤษ หรือมี medium-of-instruction certificate จากมหาวิทยาลัยสอนอังกฤษ",
+        "หลักสูตรจีน: HSK 4 คะแนน ≥210 (อายุ 2 ปี) หรือใบรับรองภาษาที่ใช้สอนเป็นจีน",
+        "HSK ไม่บังคับสำหรับหลักสูตรอังกฤษ"
+      ],
+      "academic": [
+        "ปริญญาตรี อายุต่ำกว่า 35 ปี (ผู้สมัคร HIT Scholarship ต้องต่ำกว่า 30 ปี)",
+        "ไม่ใช่สัญชาติจีน ตามประกาศ MOE No.12 (2020); สุขภาพดี",
+        "ไม่ระบุ GPA ขั้นต่ำ"
+      ],
+      "special": [
+        "Supervisor acceptance letter เป็นทางเลือก แต่หน้าสนับสนุนให้ติดต่ออาจารย์ล่วงหน้า (หาอาจารย์ทาง homepage.hit.edu.cn)",
+        "ต้องมี study plan ≥1,500 คำ",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ ระบุ research achievements เป็นทางเลือก"
+      ],
+      "docs": [
+        "passport (หมดอายุหลัง ก.ย. 2027), วุฒิปริญญา, transcript ฉบับเต็ม",
+        "ผลภาษา, study plan ≥1,500 คำ",
+        "จดหมายแนะนำ 2 ฉบับ (ศ./รศ.)",
+        "ผลตรวจร่างกายต่างชาติ (อายุ 6 เดือน), ใบรับรองไม่มีประวัติอาชญากรรม (ภายใน 6 เดือน)",
+        "อัปโหลดออนไลน์เท่านั้น ไม่รับเอกสารกระดาษ"
+      ],
+      "deadlines": [
+        {"label": "ทุน CSC (Type B) เข้าเรียนปี 2027", "date": "2027-02-20", "note": "เปิดรับ 1 พ.ย. 2026"},
+        {"label": "ทุน HIT International Students Scholarship", "date": "2027-04-20", "note": "เปิดรับ 1 พ.ย. 2026"},
+        {"label": "self-funded", "date": "2027-05-31", "note": "เปิดรับ 1 พ.ย. 2026"}
+      ],
+      "fees": "ค่าเล่าเรียน ป.โท: สอนจีน RMB 28,000/ปี, สอนอังกฤษ RMB 34,000/ปี; ประกัน RMB 1,000; ที่พัก RMB 800–1,000/เดือน/เตียง. ค่าสมัคร RMB 500 (self-funded) / RMB 600 (สมัครทุน) ไม่คืน",
+      "how": "ค้นอาจารย์ที่ homepage.hit.edu.cn และขอ acceptance letter (ถ้ามี) → สมัครออนไลน์ที่ apply.hit.edu.cn เลือกประเภทโปรแกรม อัปโหลดเอกสาร จ่ายค่าสมัคร → สมัครได้เพียงโปรแกรมทุนเดียว",
+      "src": [
+        {"title": "HIT Master (studyathit)", "url": "https://studyathit.hit.edu.cn/18359/list.htm"},
+        {"title": "HIT Chinese Government Scholarship (2027 intake)", "url": "https://studyathit.hit.edu.cn/18366/list.htm"}
+      ]
+    },
+    "phd": {
+      "programmes": "PhD HIT ระยะ 4 ปี สอนจีนหรืออังกฤษ (ใช้ 2027 PhD major list ที่ดาวน์โหลดจากหน้า — ไม่ได้อ่าน)",
+      "language": [
+        "หลักสูตรอังกฤษ: IELTS 6.0 (ไม่มี band ต่ำกว่า 5.5) หรือ TOEFL iBT 80 หรือเทียบเท่า; ยกเว้นเจ้าของภาษา/มี medium-of-instruction certificate",
+        "หลักสูตรจีน: HSK 4 ≥210 (อายุ 2 ปี)",
+        "HSK ไม่บังคับสำหรับหลักสูตรอังกฤษ"
+      ],
+      "academic": [
+        "ปริญญาโท อายุต่ำกว่า 40 ปี (ผู้สมัคร HIT Scholarship ต่ำกว่า 35)",
+        "ไม่ระบุ GPA ขั้นต่ำ"
+      ],
+      "special": [
+        "Supervisor acceptance letter เป็นทางเลือก แต่สนับสนุนให้ติดต่อก่อน",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ (ผลงานวิจัยเป็นทางเลือก)",
+        "study plan ≥1,500 คำ; จดหมายแนะนำ 2 ฉบับ"
+      ],
+      "docs": [
+        "passport, วุฒิ ป.ตรี/โท, transcript ทุกระดับ",
+        "ผลภาษา, study plan ≥1,500 คำ, จดหมายแนะนำ 2 ฉบับ",
+        "ผลตรวจร่างกาย + ใบรับรองไม่มีประวัติอาชญากรรม"
+      ],
+      "deadlines": [
+        {"label": "ทุน CSC เข้าเรียนปี 2027", "date": "2027-02-20", "note": ""},
+        {"label": "HIT International Students Scholarship", "date": "2027-04-20", "note": ""},
+        {"label": "self-funded", "date": "2027-05-31", "note": ""}
+      ],
+      "fees": "ค่าเล่าเรียน PhD: สอนจีน RMB 36,000/ปี, สอนอังกฤษ RMB 42,000/ปี; ประกัน RMB 1,000/ปี. ค่าสมัคร RMB 500/600. ถ้าได้ CSC ได้เบี้ยเลี้ยง RMB 3,500/เดือน (ไม่ใช่เงินเดือนจ้าง)",
+      "how": "ติดต่ออาจารย์ → สมัครที่ apply.hit.edu.cn → จ่ายค่าสมัคร; เลือกได้โปรแกรมทุนเดียว",
+      "src": [
+        {"title": "HIT PhD (studyathit)", "url": "https://studyathit.hit.edu.cn/18360/list.htm"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Chinese Government Scholarship (CSC) Type B — HIT",
+      "levels": ["ms", "phd"],
+      "amount": "ป.โท RMB 3,000/เดือน; PhD RMB 3,500/เดือน (ไม่จ่ายก่อนมาถึงมหาวิทยาลัย)",
+      "covers": "ค่าเล่าเรียน หอพักในมหาวิทยาลัย ประกันสุขภาพ RMB 800/ปี และเบี้ยเลี้ยง",
+      "eligibility": "ป.โท ต่ำกว่า 35, PhD ต่ำกว่า 40 ตามหน้าทุน; เข้าเรียนปี 2027",
+      "special": "สมัครได้ทุนเดียวเท่านั้น ถ้าสมัครซ้ำจะยกเลิกการรับเข้า; ไม่พบกฎสมัคร CSC ซ้ำ",
+      "deadline": "2027-02-20",
+      "deadline_note": "เปิดรับ 1 พ.ย. 2026; เข้าเรียน ก.ย. 2027",
+      "url": "https://studyathit.hit.edu.cn/18366/list.htm"
+    },
+    {
+      "name": "Chinese Government Scholarship (CSC) Type A — HIT",
+      "levels": ["ms", "phd"],
+      "amount": "ป.โท/PhD RMB 3,000–3,500/เดือน (ตามหน้า PhD/Master)",
+      "covers": "ค่าเล่าเรียน ที่พัก ประกัน เบี้ยเลี้ยง",
+      "eligibility": "ขึ้นกับประกาศจากหน่วยงานส่งนักเรียนของประเทศตน",
+      "special": "สมัครช่องทางสถานทูต กำหนดวันตามสถานทูต",
+      "deadline": "",
+      "deadline_note": "ตามสถานทูต/กงสุลจีน",
+      "url": "https://studyathit.hit.edu.cn/18360/list.htm"
+    },
+    {
+      "name": "HIT International Students Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "ยกเว้นค่าเล่าเรียน: Elite 100%, First 50%, Second 30%, Third 20% (ไม่มีเงินเบี้ยเลี้ยงในหน้า)",
+      "covers": "ลดค่าเล่าเรียน (ทบทวนผลทุกเดือน ก.ค.)",
+      "eligibility": "ป.โท ต่ำกว่า 30, PhD ต่ำกว่า 35; ผลการเรียนดี; IELTS 6.0/TOEFL 80 หรือ HSK4 ≥210",
+      "special": "ห้ามสมัครหลายโปรแกรมทุน; ถูกประเมินประจำปี ผู้ไม่ผ่านอาจเสียสิทธิ์ปีถัดไป",
+      "deadline": "2027-04-20",
+      "deadline_note": "1 พ.ย. 2026 – 20 เม.ย. 2027",
+      "url": "https://studyathit.hit.edu.cn/18367/list.htm"
+    }
+  ],
+  "unverified": [
+    "ทุนรัฐบาลมณฑลเฮยหลงเจียง (Heilongjiang Provincial Government Scholarship) หาหน้าทางการของ HIT ไม่พบ จึงไม่ใส่",
+    "2027 major list (รายชื่อสาขา ป.โท/ป.เอก) และแม่แบบ supervisor letter เป็นไฟล์แนบ ไม่ได้อ่าน จึงไม่ยืนยันว่ามีสาขา robotics/control สอนอังกฤษ",
+    "ไม่พบกฎทางการเรื่องสมัคร CSC ซ้ำหลังไม่ได้ทุน (ผู้ใช้เคยสมัครไม่สำเร็จปี 2026) และไม่มีหน้าที่พูดถึงกฎหนึ่ง nomination นอกจากห้ามสมัครหลายทุน",
+    "ไม่พบเกณฑ์ผลงานตีพิมพ์, intern/visiting, postdoc, job ของ HIT; ค่าสมัครของ ป.โท/เอกอ่านจากหน้า studyathit (500/600) ไม่ใช่หน้าที่ระบุว่า 2027 โดยเฉพาะ",
+    "หน้าทุน HIT ปี 2025 (en.hit.edu.cn) ระบุ IELTS 6/TOEFL 80 หรือ 78 และเงินมัดจำ ≥CNY 30,000 ซึ่งเป็นรอบ 2025 และขัดกับหน้า 2027 — ไม่ได้ใช้"
+  ]
+}

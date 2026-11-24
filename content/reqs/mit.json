@@ -1,0 +1,309 @@
+{
+  "inst": "mit",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "SM ใน MechE (อาจารย์: Sangbae Kim) และ AeroAstro (REx Lab, SPARK Lab); MEng เฉพาะ manufacturing ของ MechE; EECS 'ไม่มี terminal master's' (MEng ให้เฉพาะ undergraduate ของ MIT); AeroAstro รับปริญญาตรีเข้า Master's แล้วผ่าน Qualifying Process ปีที่ 2 เพื่อเข้า PhD; สอนภาษาอังกฤษ",
+      "language": [
+        "MIT ให้ผู้สมัครต่างชาติส่งคะแนน IELTS Academic / TOEFL iBT / Duolingo / Cambridge C1–C2 ผู้ที่ภาษาแม่ไม่ใช่อังกฤษ",
+        "EECS: TOEFL iBT ≥ 100 · IELTS ≥ 7 · Duolingo ≥ 130 (ส่ง TOEFL code 3514 dept 66/78)",
+        "MechE: IELTS ≥ 7.0 (แนะนำ, Academic เท่านั้น) · TOEFL iBT ≥ 100 · Duolingo ≥ 135; ยกเว้นผู้จบจากสถาบันในสหรัฐ",
+        "AeroAstro: TOEFL iBT ≥ 100 · IELTS ≥ 7.0 · Cambridge ≥ 190; ผู้ต่ำกว่าเกณฑ์ 'ไม่มีสิทธิ์ได้รับเข้า'; ต้องสอบภายใน 15 Nov เพื่อให้ทันปิดรับ 1 Dec",
+        "ยกเว้นอัตโนมัติ (ระดับสถาบัน): ภาษาแม่เป็นอังกฤษ หรือจบปริญญาตรีภายใน 5 ปีจากมหาวิทยาลัยใน Australia/Canada/Ireland/NZ/UK/US; MIT ไม่รับคำขอ exemption เพิ่ม และ medium-of-instruction ภาษาอังกฤษในประเทศอื่นหรือปริญญาโทไม่นับ",
+        "นักศึกษาต่างชาติที่เข้าเรียนต้องสอบ English Evaluation Test (EET) ที่ MIT ก่อนเปิดเทอม"
+      ],
+      "academic": [
+        "ต้องมีปริญญาตรี (EECS: 'strong background in math, physics, CS or engineering')",
+        "MechE: GRE ไม่บังคับ (ยกเว้นโปรแกรม 2N/2N6); AeroAstro: ไม่รับ GRE ตั้งแต่ 1 Jun 2020; EECS: ไม่ใช้ GRE",
+        "MIT ไม่รับ transfer credit ระดับ graduate จากมหาวิทยาลัยอื่น (AeroAstro FAQ)"
+      ],
+      "special": [
+        "admission ตัดสินโดยภาควิชา ไม่ใช่แล็บ; AeroAstro 'จะไม่รับนักศึกษามากกว่าที่อาจารย์รับเป็นที่ปรึกษาได้'",
+        "ไม่พบเกณฑ์ผลงานตีพิมพ์; หน้าของ MechE/AeroAstro เน้น Statement of Objectives และจดหมายแนะนำที่เน้นงานวิจัย",
+        "ไม่มี spring admission (AeroAstro)",
+        "MIT แจ้งว่า program 'self-funded' หรือ 'fully-funded' ต่างกันตามโปรแกรม — SM ใน MechE ไม่พบข้อความรับรองทุนเต็ม ต้องตรวจเอง"
+      ],
+      "docs": [
+        "application ผ่าน apply.mit.edu ของแต่ละ department",
+        "Statement of Objectives (AeroAstro แบ่ง Research & Technical / Professional / Personal)",
+        "จดหมายแนะนำ 3 ฉบับ (MechE ≥ 3; AeroAstro ไม่เกิน 3; EECS 3)",
+        "transcript ทุกสถาบัน (unofficial ตอนสมัคร; official เมื่อรับเข้า)",
+        "ผลภาษาอังกฤษ"
+      ],
+      "deadlines": [
+        {
+          "label": "MechE / AeroAstro – เข้าเรียน Fall 2027",
+          "date": "2026-12-01",
+          "note": "AeroAstro: 11:59 p.m. ET, ไม่มี spring; MechE ระบุ Dec 1, 2026 สำหรับผู้เข้า Sept 2027"
+        }
+      ],
+      "fees": "ไม่พบจำนวนค่าสมัครบนหน้าที่อ่าน (มี fee waiver ผ่านหน้า OGE สูงสุด 3 ใบต่อคน, ต้องขอก่อน submit); tuition SM ไม่พบตัวเลขจากหน้าที่อ่าน",
+      "how": "เลือก department (MechE หรือ AeroAstro) → สมัครออนไลน์ก่อน 1 Dec → ส่งจดหมาย/transcript ภายในต้น Jan (ระบบจดหมายเปิดต่อ) → ผลผ่านระบบ MIT Application Management; หลังรับเข้าค่อยติดต่ออาจารย์",
+      "src": [
+        {
+          "title": "MechE – Applying for Admission",
+          "url": "https://meche.mit.edu/education/prospective-students/graduate/apply"
+        },
+        {
+          "title": "AeroAstro – Graduate Admission",
+          "url": "https://aeroastro.mit.edu/education/graduate"
+        },
+        {
+          "title": "EECS – Admission Process",
+          "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/"
+        },
+        {
+          "title": "OGE – International applicants",
+          "url": "https://oge.mit.edu/graduate-admissions/applications/international-applicants/"
+        },
+        {
+          "title": "OGE – ELP exemptions",
+          "url": "https://oge.mit.edu/graduate-admissions/admissions-policies/elp-test-requirement/elp-exemptions/"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "PhD ใน EECS (Robotics / AI+Decision-making / Systems Theory, Control & Autonomy; ~700 นักศึกษา PhD) · PhD/ScD ใน Mechanical Engineering (Biomimetics Lab) · PhD ใน AeroAstro (REx Lab, SPARK Lab); ทั้งหมดสอนภาษาอังกฤษ",
+      "language": [
+        "MIT ให้ผู้สมัครต่างชาติส่งคะแนน IELTS Academic / TOEFL iBT / Duolingo / Cambridge C1–C2 ผู้ที่ภาษาแม่ไม่ใช่อังกฤษ",
+        "EECS: TOEFL iBT ≥ 100 · IELTS ≥ 7 · Duolingo ≥ 130 (ส่ง TOEFL code 3514 dept 66/78)",
+        "MechE: IELTS ≥ 7.0 (แนะนำ, Academic เท่านั้น) · TOEFL iBT ≥ 100 · Duolingo ≥ 135; ยกเว้นผู้จบจากสถาบันในสหรัฐ",
+        "AeroAstro: TOEFL iBT ≥ 100 · IELTS ≥ 7.0 · Cambridge ≥ 190; ผู้ต่ำกว่าเกณฑ์ 'ไม่มีสิทธิ์ได้รับเข้า'; ต้องสอบภายใน 15 Nov เพื่อให้ทันปิดรับ 1 Dec",
+        "ยกเว้นอัตโนมัติ (ระดับสถาบัน): ภาษาแม่เป็นอังกฤษ หรือจบปริญญาตรีภายใน 5 ปีจากมหาวิทยาลัยใน Australia/Canada/Ireland/NZ/UK/US; MIT ไม่รับคำขอ exemption เพิ่ม และ medium-of-instruction ภาษาอังกฤษในประเทศอื่นหรือปริญญาโทไม่นับ",
+        "นักศึกษาต่างชาติที่เข้าเรียนต้องสอบ English Evaluation Test (EET) ที่ MIT ก่อนเปิดเทอม"
+      ],
+      "academic": [
+        "ต้องมีปริญญาตรีเมื่อลงทะเบียน; EECS รับตรงจากปริญญาตรี (ได้ปริญญา master's ระหว่างทาง) หรือจากปริญญาโท (เริ่มสอบ qualifiers ได้เลย; ยอมรับปริญญาโทจากที่อื่นเข้าข้อกำหนด PhD แต่ไม่ transfer credit)",
+        "ผู้ที่มี PhD แล้วไม่รับสมัคร PhD ซ้ำใน EECS",
+        "GRE: EECS ไม่ใช้ (ไม่ว่าสัญชาติ); MechE ไม่บังคับ; AeroAstro ไม่รับ",
+        "EECS ระบุ 'admission is extremely competitive'; ไม่พบ GPA ขั้นต่ำ"
+      ],
+      "special": [
+        "ต้องสมัคร department ไม่ใช่แล็บ; EECS: 'faculty จะไม่คุยเรื่องทุนหรือ thesis supervision กับผู้ที่ยังไม่ได้รับเข้า'; หลังรับเข้ามีสัมภาษณ์/เยี่ยมชมเพื่อจับคู่",
+        "Tedrake / Sangbae Kim / Manchester (REx) ให้ติดต่อ 'หลังรับเข้า' เท่านั้น; Pulkit Agrawal: สมัคร EECS โดยตรง",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์; EECS ขอ essay 2 ข้อ (Research Activities and Goals / Academic and Intellectual Journey) และไม่ให้ส่งเอกสารเสริมเพิ่ม",
+        "ต่างชาติต้องแสดงเงินตามงบ MIT ก่อนออก I-20/DS-2019 (F-1/J-1) แม้มีทุน; J-1 ต้องมีประกันสุขภาพ"
+      ],
+      "docs": [
+        "EECS application 4 ส่วน: ประวัติ, จดหมายแนะนำ 3 ฉบับ, Record of Subjects พร้อมเกรด, essay 2 ข้อ",
+        "CV/resume, transcript (unofficial ตอนสมัคร)",
+        "ผลภาษาอังกฤษ (ส่งหลังกำหนดได้สำหรับ EECS)"
+      ],
+      "deadlines": [
+        {
+          "label": "EECS PhD – เข้าเรียน Fall 2027",
+          "date": "2026-12-01",
+          "note": "หน้า EECS เขียนปี 2026 ในประโยคปิดรับ ส่วน MechE ระบุเข้าเรียน Sept 2027; จดหมายและ transcript ส่งได้ถึงต้น Jan"
+        },
+        {
+          "label": "MechE / AeroAstro PhD – เข้าเรียน Fall 2027",
+          "date": "2026-12-01",
+          "note": "สำหรับ Fall 2029 คาดว่ารอบเดียวกันคือ 1 Dec 2028 (ประมาณจากรอบนี้)"
+        }
+      ],
+      "fees": "PhD ได้ทุนเต็ม: tuition + stipend + ประกัน; RA doctoral ฐาน $4,269/เดือน ($51,226/ปี) ตาม OGE; ค่าสมัครไม่พบจำนวน; fee waiver ได้สูงสุด 3 ใบ",
+      "how": "สมัครผ่าน apply.mit.edu ของ department → ต้นธันวาคมปิด → ส่งจดหมายต่อได้ถึงต้นมกราคม → ผลผ่าน MIT Application Management → หลังรับเข้าจึงติดต่ออาจารย์/มีการจับคู่; ต่างชาติรับ I-20/DS-2019 จาก International Students Office",
+      "src": [
+        {
+          "title": "EECS – Admission Process",
+          "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/"
+        },
+        {
+          "title": "EECS – Graduate Admissions FAQs",
+          "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/graduate-admissions-faqs/"
+        },
+        {
+          "title": "EECS – Graduate Funding",
+          "url": "https://www.eecs.mit.edu/academics/graduate-programs/funding/"
+        },
+        {
+          "title": "MechE – Applying for Admission",
+          "url": "https://meche.mit.edu/education/prospective-students/graduate/apply"
+        },
+        {
+          "title": "AeroAstro – Graduate Admission",
+          "url": "https://aeroastro.mit.edu/education/graduate"
+        },
+        {
+          "title": "OGE – Salaries and stipends",
+          "url": "https://oge.mit.edu/graduate-admissions/costs-funding/stipend-rates/"
+        },
+        {
+          "title": "OGE – GRE",
+          "url": "https://oge.mit.edu/graduate-admissions/applications/standardized-tests/graduate-record-examination-gre/"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "Visiting student (non-degree) ทำวิจัยในแล็บ ไม่ลงวิชา; MIT Summer Research Program (MSRP) 7 Jun – 7 Aug 2027 สำหรับ undergraduate; UROP/SuperUROP สำหรับนักศึกษา MIT เท่านั้น",
+      "language": [
+        "ไม่พบเกณฑ์ภาษาของ visiting student"
+      ],
+      "academic": [
+        "Visiting student: ไม่มี application กลาง ต้องให้ 'faculty เชิญ' เข้าแล็บ (OGE)",
+        "MSRP: เฉพาะ undergraduate ที่ลงทะเบียนเต็มเวลาในสถาบันสหรัฐ (นอก MIT), GPA ≥ 3.5; ไม่รับนักศึกษา graduate, ไม่รับผู้เรียนนอกสหรัฐ/exchange",
+        "Biomimetics: undergrad/grad positions ต้องเรียนหรือได้รับเข้า MIT แล้ว"
+      ],
+      "special": [
+        "Beam (นักศึกษาโทที่เกาหลี) ไม่เข้า MSRP",
+        "ทางที่พอเป็นไปได้: REx Lab ระบุ 'บางครั้งมี opening สำหรับ visiting Masters/PhD students' — ต้องอีเมลหาอาจารย์; Biomimetics visiting PhD ปัจจุบันมี 1 คน",
+        "ประเภทวีซ่าสำหรับ visiting ไม่พบบนหน้าที่อ่าน (OGE ระบุเพียงว่า F-1/J-1 ออกโดย ISO หลังมี offer)"
+      ],
+      "docs": [
+        "MSRP: personal statement, CV, transcript, จดหมายแนะนำ 2 ฉบับ (ไม่เกี่ยวกับ Beam)"
+      ],
+      "deadlines": [
+        {
+          "label": "MSRP 2027 (7 Jun – 7 Aug 2027)",
+          "date": "2027-01-19",
+          "note": "11:59 p.m. ET; Beam ไม่เข้าเกณฑ์"
+        }
+      ],
+      "fees": "ไม่พบข้อมูลค่าใช้จ่าย/เงินสนับสนุน visiting student",
+      "how": "อ่านหน้า Join ของแล็บ (REx, Biomimetics) แล้วอีเมลอาจารย์พร้อม CV/ข้อเสนอสั้นๆ ตามที่แล็บระบุ",
+      "src": [
+        {
+          "title": "OGE – Exchange, special & visiting students",
+          "url": "https://oge.mit.edu/graduate-admissions/programs/exchange-special-visiting-students/"
+        },
+        {
+          "title": "MSRP – Eligibility & Application",
+          "url": "https://oge.mit.edu/msrp/application/"
+        },
+        {
+          "title": "MSRP – FAQ",
+          "url": "https://oge.mit.edu/msrp/frequently-asked-questions/"
+        },
+        {
+          "title": "REx Lab – Joining",
+          "url": "https://roboticexplorationlab.org/join.html"
+        },
+        {
+          "title": "Biomimetics Lab home",
+          "url": "https://biomimetics.mit.edu/"
+        }
+      ]
+    },
+    "postdoc": {
+      "programmes": "postdoc ตามแล็บ: Robot Locomotion Group (ไม่ได้ประกาศแต่รับผู้สมัครเก่ง), Improbable AI Lab (ประกาศ opening), Biomimetics Lab (postgrad ผ่านอีเมล), REx Lab (มี postdoc 2 คน)",
+      "language": [],
+      "academic": [
+        "ต้องจบ PhD (ไม่ได้ระบุเพิ่ม)"
+      ],
+      "special": [
+        "RLG: ส่ง CV, referee 2 คน, ผลงานเด่น 1–2 ชิ้นถึง Tedrake โดยตรง; ต้องการคนที่มีทักษะ/แนวคิดที่แล็บยังไม่มี",
+        "ไม่พบหน้า MIT กลางที่ประกาศจำนวนหรือเงินเดือน postdoc"
+      ],
+      "docs": [
+        "CV, referee, สิ่งพิมพ์เด่น (ตามที่แล็บขอ)"
+      ],
+      "deadlines": [],
+      "fees": "ไม่พบข้อมูลเงินเดือน",
+      "how": "อีเมลถึง PI ตามคำแนะนำในหน้า Positions/Openings ของแต่ละแล็บ",
+      "src": [
+        {
+          "title": "RLG – Positions Available",
+          "url": "https://groups.csail.mit.edu/locomotion/positions.html"
+        },
+        {
+          "title": "Pulkit Agrawal – Openings",
+          "url": "https://people.csail.mit.edu/pulkitag/"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Research Assistantship (RA) – MIT",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "doctoral RA ฐาน $4,269/เดือน ($51,226 ต่อปี 12 เดือน; +15% = $58,910); master's RA $3,899/เดือน ($46,793/ปี)",
+      "covers": "เงินเดือน + MIT จ่าย tuition ส่วนใหญ่ให้ RA (ตาม OGE); ประกันสุขภาพตามประเภทการแต่งตั้ง",
+      "eligibility": "เลือกโดยอาจารย์ที่หา RA หลังนักศึกษาได้รับเข้า; ไม่จำกัดสัญชาติตามหน้าที่อ่าน",
+      "special": "ปีแรกมักจัดโดย department; ต่ออายุตามผลงานและงบของอาจารย์ ไม่รับประกัน; 9-month appointment ต้องหาเงินช่วงฤดูร้อนเอง",
+      "deadline": "2026-12-01",
+      "deadline_note": "พิจารณาอัตโนมัติพร้อมใบสมัคร (ไม่ต้องยื่นแยก)",
+      "url": "https://oge.mit.edu/graduate-admissions/costs-funding/stipend-rates/"
+    },
+    {
+      "name": "Teaching Assistantship (TA) – MIT",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "doctoral/master's TA ฐาน $4,369/เดือน ($52,429 ต่อปี)",
+      "covers": "เงินเดือน + tuition ตามการแต่งตั้ง",
+      "eligibility": "เลือกตามความสามารถในการสอน/สื่อสาร",
+      "special": "AeroAstro มีประมาณ 20 ตำแหน่งต่อปีและแต่งตั้งรายวิชา",
+      "deadline": "2026-12-01",
+      "deadline_note": "ผูกกับใบสมัคร",
+      "url": "https://oge.mit.edu/graduate-admissions/costs-funding/stipend-rates/"
+    },
+    {
+      "name": "EECS Department fellowships / first-year assistantships",
+      "levels": [
+        "phd"
+      ],
+      "amount": "ไม่ระบุจำนวนบนหน้า",
+      "covers": "full tuition + monthly stipend + health insurance ตามหน้า EECS",
+      "eligibility": "ผู้ได้รับเข้า EECS ได้รับการพิจารณาอัตโนมัติ",
+      "special": "ตัดสินหลังรับเข้า; ปีหลังต้องหา RA/TA เอง",
+      "deadline": "2026-12-01",
+      "deadline_note": "ผูกกับใบสมัครเข้า EECS",
+      "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/graduate-admissions-faqs/"
+    },
+    {
+      "name": "AeroAstro Diversity Scholars",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "ไม่ระบุ",
+      "covers": "full tuition, health insurance, monthly stipend; มัก 1 ปี ต่อได้สูงสุด 3 ปี",
+      "eligibility": "ผู้มีพื้นฐานหลากหลาย (เงื่อนไขละเอียดไม่ได้อ่าน)",
+      "special": "",
+      "deadline": "2026-12-01",
+      "deadline_note": "ผูกกับใบสมัคร AeroAstro",
+      "url": "https://aeroastro.mit.edu/education/funding/"
+    },
+    {
+      "name": "MIT-sponsored fellowship (internal)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "ไม่ระบุ",
+      "covers": "full tuition, health insurance, stipend; มัก 1 ปีและไม่บังคับทำ RA/TA",
+      "eligibility": "ให้ตามผลการเรียนยอดเยี่ยม",
+      "special": "ต้องหาทุนปีถัดไปเอง",
+      "deadline": "",
+      "deadline_note": "ไม่ต้องยื่นแยก",
+      "url": "https://aeroastro.mit.edu/education/funding/"
+    },
+    {
+      "name": "External fellowships (ทุนภายนอกที่นักศึกษาสมัครเอง)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "ขึ้นกับผู้ให้ทุน",
+      "covers": "ตั้งแต่บางส่วนจนครบทั้งค่าเล่าเรียนและค่าครองชีพ",
+      "eligibility": "ขึ้นกับผู้ให้ทุน (ไม่ได้ตรวจว่าทุนใดที่ Thai citizen ถือได้)",
+      "special": "MIT และ EECS แนะนำให้ผู้รับเข้าสมัครทุนภายนอก/รัฐบาลเพื่อเสริม",
+      "deadline": "",
+      "deadline_note": "ไม่มีวันปิดเดียว",
+      "url": "https://oge.mit.edu/graduate-admissions/applications/international-applicants/"
+    }
+  ],
+  "unverified": [
+    "ค่าสมัคร (application fee) ของ EECS / MechE / AeroAstro",
+    "Tuition ของ SM (MechE/AeroAstro) และว่า SM ได้ทุนเต็มหรือไม่",
+    "ทุนที่ Thai citizen ถือที่ MIT ได้โดยเฉพาะ และทุนที่เฉพาะพลเมืองสหรัฐ (หน้าที่อ่านไม่ระบุ)",
+    "ประเภทวีซ่า visiting student และเงื่อนไขทางการของ visiting graduate researcher",
+    "เกณฑ์ SM ของ MechE ในด้านจำนวนจดหมาย/อายุ/GPA (หน้า MechE ระบุขั้นต่ำเพียง 3 จดหมาย)",
+    "ข้อมูล job / research staff ของ MIT (ไม่ได้เปิดหน้าสมัครงาน)",
+    "ข้อความ EECS ปิดรับ 'Dec 1, 2026' ระบุปีเข้าเรียนเป็น 2026 อาจเป็นข้อความที่ยังไม่ได้อัปเดต; MechE ระบุเข้าเรียน Sept 2027"
+  ]
+}

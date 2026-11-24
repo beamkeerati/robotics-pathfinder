@@ -1,0 +1,39 @@
+{
+  "inst": "googledm",
+  "directory": {"title": "Google DeepMind - Gemini Robotics and Careers pages", "url": "https://deepmind.google/models/gemini-robotics/"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "gemini-robotics",
+      "name": "Google DeepMind Robotics (Gemini Robotics)",
+      "pi": "",
+      "dept": "Google DeepMind",
+      "url": "https://deepmind.google/models/gemini-robotics/",
+      "fields": ["manipulation", "humanoid", "perception", "rl", "other"],
+      "fit": "medium",
+      "focus": "Google DeepMind's robotics team develops Gemini Robotics: a vision-language-action model (Gemini Robotics 2.5), embodied reasoning (Gemini Robotics ER 2) and On-Device 2, which runs on the robot itself, with hardware partners Agile Robots, Apptronik and Boston Dynamics. The web pages do not name sub-teams or mention legged locomotion directly",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "DeepMind has offices in London, Bay Area, Bangalore, Cambridge (US), Montreal, New York City, Paris, Tokyo, Toronto, Zurich (list from the careers page; it does not say where the robotics team is based)",
+      "alumni": "Not found on the web",
+      "join": "Jobs are applied for through the Google Careers site (DeepMind company); students apply to the Student Researcher Program (BS/MS/PhD level, 12-24 weeks, applied for by degree level and location, considered across Google's AI teams including Google Research)",
+      "levels": ["intern", "job", "phd"],
+      "recent": ["Gemini Robotics 2.5 (VLA)", "Gemini Robotics ER 2 (embodied reasoning)", "Gemini Robotics On-Device 2"],
+      "src": [
+        {"title": "Gemini Robotics", "url": "https://deepmind.google/models/gemini-robotics/"},
+        {"title": "Google DeepMind Careers", "url": "https://deepmind.google/about/careers/"},
+        {"title": "Student Researcher Program", "url": "https://deepmind.google/student-researcher-program/"}
+      ],
+      "unverified": ["Names of robotics sub-teams, team lead, number of members", "Currently open robotics positions (the Google Careers page job list could not be read)", "Visa wording of the Student Researcher Program", "Location of the robotics team (not stated on the official pages)", "Residency programme: no readable official page found this round"]
+    }
+  ],
+  "funding": [
+    "The Student Researcher Program is a paid internship (per the programme page, amount not stated)",
+    "Google PhD Fellowship: East Asia zone 1 year USD 10K, Southeast Asia up to 3 years USD 10K per year, etc.; the university must nominate you; it is unconfirmed which zone South Korea falls in"
+  ],
+  "funding_src": [
+    {"title": "Google PhD Fellowship", "url": "https://research.google/programs-and-events/phd-fellowship/"},
+    {"title": "Student Researcher Program", "url": "https://deepmind.google/student-researcher-program/"}
+  ],
+  "notes": "In 2026 the DeepMind careers page lists Research Scientist (generally with a PhD), Research Engineer and Software Engineer positions and a 4-stage interview process. No text on visa sponsorship was found on the pages that could be read; check each job posting. The Gemini Robotics page does not say the team does legged locomotion; it suits RL/control in the sense of robot learning and foundation models more"
+}

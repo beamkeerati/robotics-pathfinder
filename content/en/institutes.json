@@ -1,0 +1,2204 @@
+{
+ "institutes": [
+  {
+   "id": "kmutt",
+   "nm": "KMUTT",
+   "full": "King Mongkut's University of Technology Thonburi",
+   "cc": "TH",
+   "region": "sea",
+   "city": "Bangkok · Thailand",
+   "lat": 13.6513,
+   "lon": 100.4964,
+   "kind": "home",
+   "site": "www.kmutt.ac.th",
+   "rank": "",
+   "labs": "",
+   "group": "home",
+   "tracks": {
+    "ug": {
+     "st": "home",
+     "pill": "Current base · bachelor's in engineering completed",
+     "ev": [
+      "Current base (bachelor's in engineering)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kookmin",
+   "nm": "KMU",
+   "full": "Kookmin University",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Seoul · South Korea",
+   "lat": 37.6109,
+   "lon": 126.997,
+   "kind": "institute",
+   "site": "www.kookmin.ac.kr",
+   "rank": "1001–1200",
+   "labs": "",
+   "group": "applied",
+   "tracks": {
+    "ms": {
+     "st": "won",
+     "pill": "Chosen · currently enrolled (GKS scholarship)",
+     "ielts": "Not required",
+     "fund": "GKS-G",
+     "ev": [
+      "Decided to do the master's here with the GKS-G scholarship (R&D Track) — RC Lab of Prof. Baek-Kyu Cho",
+      "Korean language study at Kookmin Sep 2026 – Aug 2027, then master's Sep 2027 – Aug 2029",
+      "“Congratulations!” email — passed the GKS R&D Track",
+      "Certificate of Admission issued · now at the visa preparation stage",
+      "Interview done (KMU interview)",
+      "2026 guide: no language score required — assessed through the interview · TOPIK 4–6 gets a 30–100% tuition discount"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sjtu",
+   "nm": "SJTU",
+   "full": "Shanghai Jiao Tong University",
+   "cc": "CN",
+   "region": "cn",
+   "city": "Shanghai · China",
+   "lat": 31.0252,
+   "lon": 121.4337,
+   "kind": "institute",
+   "site": "www.sjtu.edu.cn",
+   "rank": "47 · C9",
+   "labs": "",
+   "group": "applied",
+   "tracks": {
+    "ms": {
+     "st": "closed",
+     "pill": "Admitted without a scholarship · not going",
+     "ielts": "6.0",
+     "fund": "SJTU Scholarship",
+     "ev": [
+      "2026 round result: got a place but no scholarship, so chose Kookmin (GKS)",
+      "Passed the Global College Initial Review",
+      "Interview done · scholarship documents submitted (Commitment Letter)",
+      "Contacted the lab: RAP Lab (Prospective Student email)",
+      "Legged lab: Feng Gao's team (hexapod Qingzhui · skiing robot)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "skoltech",
+   "nm": "SKOLTECH",
+   "full": "Skoltech",
+   "cc": "RU",
+   "region": "eu",
+   "city": "Moscow · Russia",
+   "lat": 55.6983,
+   "lon": 37.3597,
+   "kind": "institute",
+   "site": "www.skoltech.ru",
+   "rank": "",
+   "labs": "",
+   "group": "applied",
+   "tracks": {
+    "ms": {
+     "st": "closed",
+     "pill": "Got the scholarship · declined it",
+     "ielts": "Result received",
+     "fund": "HRH + Direct",
+     "ev": [
+      "2026 round result: got the scholarship but declined it to go to Kookmin (GKS)",
+      "Scholarship Confirmation signed (Jun 2026)",
+      "Applied through 2 channels: HRH scholarship + direct application",
+      "Interview done (Skoltech interview)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "xjtu",
+   "nm": "XJTU",
+   "full": "Xi'an Jiaotong University",
+   "cc": "CN",
+   "region": "cn",
+   "city": "Xi'an · China",
+   "lat": 34.2473,
+   "lon": 108.9838,
+   "kind": "institute",
+   "site": "www.xjtu.edu.cn",
+   "rank": "305 · C9",
+   "labs": "",
+   "group": "applied",
+   "tracks": {
+    "ms": {
+     "st": "closed",
+     "pill": "Applied in the 2026 round · round ended",
+     "ielts": "6.0",
+     "fund": "HRH · CSC",
+     "ev": [
+      "2026 round ended — chose Kookmin (GKS)",
+      "Applied through the XJTU system + HRH scholarship + CSC",
+      "Interview done (XJTU interview)",
+      "Round 2 documents submitted (by post + online system)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dgist",
+   "nm": "DGIST",
+   "full": "DGIST",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Daegu · South Korea",
+   "lat": 35.7006,
+   "lon": 128.4586,
+   "kind": "institute",
+   "site": "www.dgist.ac.kr",
+   "rank": "370",
+   "labs": "",
+   "group": "applied",
+   "tracks": {
+    "ms": {
+     "st": "closed",
+     "pill": "Applied in the 2026 round · round ended",
+     "ielts": "No minimum",
+     "fund": "",
+     "ev": [
+      "2026 round ended — chose Kookmin (GKS)",
+      "Full document set (passport · transcript · degree certificate)",
+      "Has the application file from the application system (2026 Fall)",
+      "2026 guide: English score is optional with no minimum (matches the X in my notes)"
+     ]
+    },
+    "postdoc": {
+     "st": "listed",
+     "pill": "On the list · InnoCORE postdoc",
+     "fund": "USD 66,000/year (base)",
+     "ev": [
+      "Checked on the official site 24 Nov 2026 — first-round information comes from a press release of Jun 2025",
+      "InnoCORE Postdoctoral Fellowship: a programme of the Ministry of Science and ICT (MSIT) with KAIST, GIST, DGIST and UNIST · launched 16 Jun 2025 · budget of about USD 222 million over 5 years · target of recruiting 400 postdocs in 8 research clusters in AI-convergent S&T",
+      "Base salary USD 66,000 per year (per 2025 news) + chance of extra funding from research and industry · an announcement from one KAIST lab states KRW 90,000,000 per year — check the figure again with the group you apply to",
+      "Eligibility: must hold a STEM PhD or be about to finish (the 2025 round required finishing by Aug 2025) — master's graduates cannot apply yet",
+      "Apply via innocore-jobfair.com · contact innocore@kaist.ac.kr · there are overseas job fairs with interviews with research groups",
+      "Unconfirmed: list of research groups for the 2026 round (search results mention the POLAR-AI group — Physical-AI Operated Locomotion and Autonomous Robotics in Extreme Environments, recruiting 25 people, but the original could not be opened), the deadline and the 2027 round"
+     ],
+     "src": [
+      {
+       "title": "Korea Herald — InnoCORE launch (Jun 2025)",
+       "url": "https://www.koreaherald.com/article/10510559"
+      },
+      {
+       "title": "InnoCORE job fair (official site)",
+       "url": "https://www.innocore-jobfair.com"
+      },
+      {
+       "title": "Business Wire — InnoCORE 2026 (Apr 2026)",
+       "url": "https://www.businesswire.com/news/home/20260422655515/en/"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "postech",
+   "nm": "POSTECH",
+   "full": "POSTECH",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Pohang · South Korea",
+   "lat": 36.0104,
+   "lon": 129.3217,
+   "kind": "institute",
+   "site": "www.postech.ac.kr",
+   "rank": "102",
+   "labs": "",
+   "group": "applied",
+   "tracks": {
+    "ms": {
+     "st": "closed",
+     "pill": "Applied in the 2026 round · round ended",
+     "ielts": "6.0",
+     "fund": "",
+     "ev": [
+      "2026 round ended — chose Kookmin (GKS)",
+      "Apply to a lab: Application + Research Statement",
+      "Attach CV + Research Portfolio + IELTS",
+      "English requirement (2026 guide): IELTS 6.0 — can be waived with a certificate that the programme was in English"
+     ]
+    }
+   }
+  },
+  {
+   "id": "vistec",
+   "nm": "VISTEC",
+   "full": "VISTEC",
+   "cc": "TH",
+   "region": "sea",
+   "city": "Wangchan · Rayong",
+   "lat": 13.0019,
+   "lon": 101.4103,
+   "kind": "institute",
+   "site": "www.vistec.ac.th",
+   "rank": "",
+   "labs": "School of IST — the strongest AI/ML in Thailand (WangchanBERTa · BCI)",
+   "group": "Thailand",
+   "gnote": "Added on request: VISTEC",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "6.0",
+     "fund": "100% full scholarship for everyone admitted — tuition + living costs + insurance (PTT Group institute)",
+     "ev": [
+      "Graduate-only (master's–PhD) institute, not in QS but strong research output per head · accepts TOEFL 80 / CU-TEP 80 instead; may be submitted later, up to the interview date"
+     ]
+    }
+   }
+  },
+  {
+   "id": "snu",
+   "nm": "SNU",
+   "full": "Seoul National University",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Seoul",
+   "lat": 37.46,
+   "lon": 126.9519,
+   "kind": "institute",
+   "site": "www.snu.ac.kr",
+   "rank": "38",
+   "labs": "",
+   "group": "South Korea — Group A",
+   "gnote": "A = very good · famous · in the city (per my notes)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "6.0",
+     "fund": "",
+     "ev": [
+      "Flexible: TOPIK 3+ or a certificate that the programme was taught in English can be used instead · TOEIC not accepted (Fall 2026 guide)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "koreauniv",
+   "nm": "KOREA U",
+   "full": "Korea University",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Seoul",
+   "lat": 37.5895,
+   "lon": 127.0323,
+   "kind": "institute",
+   "site": "www.korea.edu",
+   "rank": "61",
+   "labs": "",
+   "group": "South Korea — Group A",
+   "gnote": "A = very good · famous · in the city (per my notes)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "5.5",
+     "fund": "",
+     "ev": [
+      "Lowest requirement in the group (Spring 2027 guide) · can be waived in several ways / TOPIK 3+ also works · but the KU scholarship requires IELTS 7.0 (A) / 6.0 (B)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kaist",
+   "nm": "KAIST",
+   "full": "KAIST",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Daejeon",
+   "lat": 36.3741,
+   "lon": 127.365,
+   "kind": "institute",
+   "site": "www.kaist.ac.kr",
+   "rank": "53 (QS25)",
+   "labs": "",
+   "group": "South Korea — Group A",
+   "gnote": "A = very good · famous · in the city (per my notes)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "6.5",
+     "fund": "",
+     "ev": [
+      "A real language score is mandatory, no TOPIK option · TOEIC 720 accepted instead · unranked in QS26 — back at 65 in QS27"
+     ]
+    },
+    "postdoc": {
+     "st": "listed",
+     "pill": "On the list · InnoCORE postdoc",
+     "fund": "USD 66,000/year (base)",
+     "ev": [
+      "Checked on the official site 24 Nov 2026 — first-round information comes from a press release of Jun 2025",
+      "InnoCORE Postdoctoral Fellowship: a programme of the Ministry of Science and ICT (MSIT) with KAIST, GIST, DGIST and UNIST · launched 16 Jun 2025 · budget of about USD 222 million over 5 years · target of recruiting 400 postdocs in 8 research clusters in AI-convergent S&T",
+      "Base salary USD 66,000 per year (per 2025 news) + chance of extra funding from research and industry · an announcement from one KAIST lab states KRW 90,000,000 per year — check the figure again with the group you apply to",
+      "Eligibility: must hold a STEM PhD or be about to finish (the 2025 round required finishing by Aug 2025) — master's graduates cannot apply yet",
+      "Apply via innocore-jobfair.com · contact innocore@kaist.ac.kr · there are overseas job fairs with interviews with research groups",
+      "Unconfirmed: list of research groups for the 2026 round (search results mention the POLAR-AI group — Physical-AI Operated Locomotion and Autonomous Robotics in Extreme Environments, recruiting 25 people, but the original could not be opened), the deadline and the 2027 round"
+     ],
+     "src": [
+      {
+       "title": "Korea Herald — InnoCORE launch (Jun 2025)",
+       "url": "https://www.koreaherald.com/article/10510559"
+      },
+      {
+       "title": "InnoCORE job fair (official site)",
+       "url": "https://www.innocore-jobfair.com"
+      },
+      {
+       "title": "Business Wire — InnoCORE 2026 (Apr 2026)",
+       "url": "https://www.businesswire.com/news/home/20260422655515/en/"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "skku",
+   "nm": "SKKU",
+   "full": "Sungkyunkwan University",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Suwon",
+   "lat": 37.2936,
+   "lon": 126.9748,
+   "kind": "institute",
+   "site": "www.skku.edu",
+   "rank": "126",
+   "labs": "",
+   "group": "South Korea — Group A",
+   "gnote": "A = very good · famous · in the city (per my notes)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "Varies by department",
+     "fund": "",
+     "ev": [
+      "The engineering department states only a Certificate of English Proficiency with no number + you must contact an adviser in advance (Fall 2026 guide)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gist",
+   "nm": "GIST",
+   "full": "GIST",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Gwangju",
+   "lat": 35.2291,
+   "lon": 126.8435,
+   "kind": "institute",
+   "site": "www.gist.ac.kr",
+   "rank": "385",
+   "labs": "",
+   "group": "South Korea — Group A",
+   "gnote": "A = very good · famous · in the city (per my notes)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "6.5",
+     "fund": "",
+     "ev": [
+      "Hard minimum: IELTS Academic 6.5 — strictest in the group · there is a conditional admission route, submitting the score within 6 months"
+     ]
+    },
+    "postdoc": {
+     "st": "listed",
+     "pill": "On the list · InnoCORE postdoc",
+     "fund": "USD 66,000/year (base)",
+     "ev": [
+      "Checked on the official site 24 Nov 2026 — first-round information comes from a press release of Jun 2025",
+      "InnoCORE Postdoctoral Fellowship: a programme of the Ministry of Science and ICT (MSIT) with KAIST, GIST, DGIST and UNIST · launched 16 Jun 2025 · budget of about USD 222 million over 5 years · target of recruiting 400 postdocs in 8 research clusters in AI-convergent S&T",
+      "Base salary USD 66,000 per year (per 2025 news) + chance of extra funding from research and industry · an announcement from one KAIST lab states KRW 90,000,000 per year — check the figure again with the group you apply to",
+      "Eligibility: must hold a STEM PhD or be about to finish (the 2025 round required finishing by Aug 2025) — master's graduates cannot apply yet",
+      "Apply via innocore-jobfair.com · contact innocore@kaist.ac.kr · there are overseas job fairs with interviews with research groups",
+      "Unconfirmed: list of research groups for the 2026 round (search results mention the POLAR-AI group — Physical-AI Operated Locomotion and Autonomous Robotics in Extreme Environments, recruiting 25 people, but the original could not be opened), the deadline and the 2027 round"
+     ],
+     "src": [
+      {
+       "title": "Korea Herald — InnoCORE launch (Jun 2025)",
+       "url": "https://www.koreaherald.com/article/10510559"
+      },
+      {
+       "title": "InnoCORE job fair (official site)",
+       "url": "https://www.innocore-jobfair.com"
+      },
+      {
+       "title": "Business Wire — InnoCORE 2026 (Apr 2026)",
+       "url": "https://www.businesswire.com/news/home/20260422655515/en/"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "unist",
+   "nm": "UNIST",
+   "full": "UNIST",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Ulsan",
+   "lat": 35.5719,
+   "lon": 129.1897,
+   "kind": "institute",
+   "site": "www.unist.ac.kr",
+   "rank": "310",
+   "labs": "",
+   "group": "South Korea — Group A",
+   "gnote": "A = very good · famous · in the city (per my notes)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "No minimum",
+     "fund": "",
+     "ev": [
+      "A language score must be submitted but the official guide sets no minimum (TOEIC/OPIc also accepted · the 5.5 figure online is not official) · the guide is already saved in the folder"
+     ]
+    },
+    "postdoc": {
+     "st": "listed",
+     "pill": "On the list · InnoCORE postdoc",
+     "fund": "USD 66,000/year (base)",
+     "ev": [
+      "Checked on the official site 24 Nov 2026 — first-round information comes from a press release of Jun 2025",
+      "InnoCORE Postdoctoral Fellowship: a programme of the Ministry of Science and ICT (MSIT) with KAIST, GIST, DGIST and UNIST · launched 16 Jun 2025 · budget of about USD 222 million over 5 years · target of recruiting 400 postdocs in 8 research clusters in AI-convergent S&T",
+      "Base salary USD 66,000 per year (per 2025 news) + chance of extra funding from research and industry · an announcement from one KAIST lab states KRW 90,000,000 per year — check the figure again with the group you apply to",
+      "Eligibility: must hold a STEM PhD or be about to finish (the 2025 round required finishing by Aug 2025) — master's graduates cannot apply yet",
+      "Apply via innocore-jobfair.com · contact innocore@kaist.ac.kr · there are overseas job fairs with interviews with research groups",
+      "Unconfirmed: list of research groups for the 2026 round (search results mention the POLAR-AI group — Physical-AI Operated Locomotion and Autonomous Robotics in Extreme Environments, recruiting 25 people, but the original could not be opened), the deadline and the 2027 round"
+     ],
+     "src": [
+      {
+       "title": "Korea Herald — InnoCORE launch (Jun 2025)",
+       "url": "https://www.koreaherald.com/article/10510559"
+      },
+      {
+       "title": "InnoCORE job fair (official site)",
+       "url": "https://www.innocore-jobfair.com"
+      },
+      {
+       "title": "Business Wire — InnoCORE 2026 (Apr 2026)",
+       "url": "https://www.businesswire.com/news/home/20260422655515/en/"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "pnu",
+   "nm": "PNU",
+   "full": "Pusan National University",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Busan",
+   "lat": 35.2335,
+   "lon": 129.079,
+   "kind": "institute",
+   "site": "www.pusan.ac.kr",
+   "rank": "473",
+   "labs": "",
+   "group": "South Korea — Group B",
+   "gnote": "B = regional (per my notes)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "5.5",
+     "fund": "",
+     "ev": [
+      "TOPIK 3 can be used instead, or fully waived with Form 3 (signed by the adviser) · engineering uses the general criteria (Fall 2026 guide)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "seoultech",
+   "nm": "SEOULTECH",
+   "full": "SeoulTech",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Seoul",
+   "lat": 37.6324,
+   "lon": 127.0775,
+   "kind": "institute",
+   "site": "www.seoultech.ac.kr",
+   "rank": "1001–1200",
+   "labs": "",
+   "group": "South Korea — Group B",
+   "gnote": "B = regional (per my notes)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "Not specified",
+     "fund": "",
+     "ev": [
+      "Regular engineering track sets no language score (document screening + interview) · only the English track asks for IELTS 5.5–6.0 (Fall 2026 guide)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tsinghua",
+   "nm": "TSINGHUA",
+   "full": "Tsinghua University",
+   "cc": "CN",
+   "region": "cn",
+   "city": "Beijing",
+   "lat": 40.0003,
+   "lon": 116.3264,
+   "kind": "institute",
+   "site": "www.tsinghua.edu.cn",
+   "rank": "17",
+   "labs": "Robot Control Lab (Mingguo Zhao — Chief Scientist of Booster Robotics) — biped/humanoid",
+   "group": "China — C9",
+   "gnote": "Funding: CSC · city scholarships · university scholarships · self-funded — CSC can be used for only 1 university (per my notes)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "6.5",
+     "fund": "CSC · Beijing Govt Scholarship",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "zju",
+   "nm": "ZJU",
+   "full": "Zhejiang University",
+   "cc": "CN",
+   "region": "cn",
+   "city": "Hangzhou",
+   "lat": 30.2636,
+   "lon": 120.1219,
+   "kind": "institute",
+   "site": "www.zju.edu.cn",
+   "rank": "49",
+   "labs": "CSE College — Rong Xiong (Jueying · SLAM) + Qiuguo Zhu (legged · co-founder of DeepRobotics)",
+   "group": "China — C9",
+   "gnote": "Funding: CSC · city scholarships · university scholarships · self-funded — CSC can be used for only 1 university (per my notes)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "6.5",
+     "fund": "CSC · Zhejiang Provincial · ZJU scholarship",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "hit",
+   "nm": "HIT",
+   "full": "Harbin Institute of Technology",
+   "cc": "CN",
+   "region": "cn",
+   "city": "Harbin",
+   "lat": 45.7444,
+   "lon": 126.6283,
+   "kind": "institute",
+   "site": "www.hit.edu.cn",
+   "rank": "256",
+   "labs": "State Key Lab of Robotics (Jie Zhao) — legged robots by Haitao Yu · DLR-HIT hand",
+   "group": "China — C9",
+   "gnote": "Funding: CSC · city scholarships · university scholarships · self-funded — CSC can be used for only 1 university (per my notes)",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "6.0",
+     "fund": "CSC · HIT President Scholarship",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "hku",
+   "nm": "HKU",
+   "full": "University of Hong Kong",
+   "cc": "HK",
+   "region": "cn",
+   "city": "Hong Kong",
+   "lat": 22.283,
+   "lon": 114.1371,
+   "kind": "institute",
+   "site": "www.hku.hk",
+   "rank": "11",
+   "labs": "MaRS Lab (Fu Zhang) — FAST-LIO · exactly the SLAM·LiDAR direction in my notes",
+   "group": "Hong Kong",
+   "gnote": "",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "6.0",
+     "fund": "MSc self-funded ~HK$180k+ · PhD has HKPFS",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "cityu",
+   "nm": "CITYU",
+   "full": "City University of Hong Kong",
+   "cc": "HK",
+   "region": "cn",
+   "city": "Hong Kong",
+   "lat": 22.3364,
+   "lon": 114.1729,
+   "kind": "institute",
+   "site": "www.cityu.edu.hk",
+   "rank": "63",
+   "labs": "Peng Yin — MetaSLAM/GAIRLAB (LiDAR place recognition · DARPA SubT winning team) + CRA (Dong Sun)",
+   "group": "Hong Kong",
+   "gnote": "",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "6.5",
+     "fund": "MSc self-funded · limited entrance scholarships available",
+     "ev": [
+      "The topic is still ? in my notes — there is in fact a SLAM direction to pick up"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ntu",
+   "nm": "NTU",
+   "full": "Nanyang Technological University",
+   "cc": "SG",
+   "region": "sea",
+   "city": "Singapore",
+   "lat": 1.3483,
+   "lon": 103.6831,
+   "kind": "institute",
+   "site": "www.ntu.edu.sg",
+   "rank": "12",
+   "labs": "CARTIN (Lihua Xie) — LiDAR SLAM · multi-sensor fusion",
+   "group": "Singapore",
+   "gnote": "Added on request",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "6.0–6.5",
+     "fund": "MSc coursework mostly self-funded · research track has the NTU Research Scholarship",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "nus",
+   "nm": "NUS",
+   "full": "National University of Singapore",
+   "cc": "SG",
+   "region": "sea",
+   "city": "Singapore",
+   "lat": 1.2966,
+   "lon": 103.7764,
+   "kind": "institute",
+   "site": "www.nus.edu.sg",
+   "rank": "8",
+   "labs": "MARMoT Lab (Guillaume Sartoretti) — legged locomotion · multi-robot",
+   "group": "Singapore",
+   "gnote": "Added on request",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "6.0",
+     "fund": "NUS Research Scholarship (research track) · coursework self-funded",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "astar",
+   "nm": "A*STAR",
+   "full": "A*STAR",
+   "cc": "SG",
+   "region": "sea",
+   "city": "Singapore",
+   "lat": 1.299,
+   "lon": 103.789,
+   "kind": "institute",
+   "site": "www.a-star.edu.sg",
+   "rank": "",
+   "labs": "I2R — Robotics & Autonomous Systems (SLAM · perception)",
+   "group": "Singapore",
+   "gnote": "Added on request",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "",
+     "fund": "SINGA = PhD only (degree awarded through NUS/NTU/SMU/SUTD) · master's has ARAP",
+     "ev": [
+      "National research agency — does not award PhDs itself, must be paired with NUS/NTU"
+     ]
+    }
+   }
+  },
+  {
+   "id": "eth",
+   "nm": "ETH",
+   "full": "ETH Zürich",
+   "cc": "CH",
+   "region": "eu",
+   "city": "Zurich · Switzerland",
+   "lat": 47.3763,
+   "lon": 8.5477,
+   "kind": "institute",
+   "site": "ethz.ch",
+   "rank": "7",
+   "labs": "Robotic Systems Lab (Marco Hutter) — ANYmal · number one in legged robots",
+   "group": "Europe",
+   "gnote": "Added on request: ETH · EPFL",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "7.0",
+     "fund": "ESOP (full funding, extremely competitive)",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "epfl",
+   "nm": "EPFL",
+   "full": "EPFL",
+   "cc": "CH",
+   "region": "eu",
+   "city": "Lausanne · Switzerland",
+   "lat": 46.5191,
+   "lon": 6.5668,
+   "kind": "institute",
+   "site": "www.epfl.ch",
+   "rank": "22",
+   "labs": "BioRobotics Lab (Auke Ijspeert) — locomotion/CPG · LIS (Floreano) drones",
+   "group": "Europe",
+   "gnote": "Added on request: ETH · EPFL",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "Not required",
+     "fund": "Excellence Fellowship (CHF 10k/semester)",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "kuleuven",
+   "nm": "KU LEUVEN",
+   "full": "KU Leuven",
+   "cc": "BE",
+   "region": "eu",
+   "city": "Leuven · Belgium",
+   "lat": 50.8777,
+   "lon": 4.7004,
+   "kind": "institute",
+   "site": "www.kuleuven.be",
+   "rank": "60",
+   "labs": "Badri-Spröwitz (formerly MPI Dynamic Locomotion) — legged · MECO control",
+   "group": "Europe",
+   "gnote": "Added on request: ETH · EPFL",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "7.0",
+     "fund": "No main engineering scholarship (Science@Leuven is for the science faculty only) · mid-range tuition",
+     "ev": [
+      "IELTS 7.0 (sub ≥6.5) for the Faculty of Engineering Science"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kth",
+   "nm": "KTH",
+   "full": "KTH Royal Institute of Technology",
+   "cc": "SE",
+   "region": "eu",
+   "city": "Stockholm · Sweden",
+   "lat": 59.3498,
+   "lon": 18.0707,
+   "kind": "institute",
+   "site": "www.kth.se",
+   "rank": "78",
+   "labs": "RPL — SLAM/navigation (Jensfelt) · manipulation (Kragic)",
+   "group": "Europe",
+   "gnote": "Added on request: ETH · EPFL",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list",
+     "ielts": "6.5",
+     "fund": "KTH Scholarship (tuition waiver)",
+     "ev": []
+    }
+   }
+  },
+  {
+   "id": "insait",
+   "nm": "INSAIT",
+   "full": "INSAIT (Sofia University)",
+   "cc": "BG",
+   "region": "eu",
+   "city": "Sofia · Bulgaria",
+   "lat": 42.674,
+   "lon": 23.33,
+   "kind": "institute",
+   "site": "insait.ai",
+   "rank": "",
+   "group": "Europe",
+   "labs": "Computer Vision & Robotics (Luc Van Gool · Danda Paudel) — robotics foundation models: VLA / World-Action-Models (SPEAR-1 open weights, AR-VLA RSS 2026, MotoVLA CoRL 2025), dexterous manipulation with two five-fingered hands, learning from egocentric video, imitation + RL · LADDER benchmark with NVIDIA · Toyota sponsor · no legged/humanoid work stated",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · fully funded PhD, rolling",
+     "fund": "€39,684 gross/year",
+     "ielts": "No minimum",
+     "ev": [
+      "Checked on the official site 24 Nov 2026",
+      "Real robotics: the vision group's PhD topics include Robotics (VLAs, manipulation, sim-to-real transfer, embodied perception) — focused on manipulation, not legged",
+      "Programme of up to 5 years: Phase I up to 2 years (fix the topic + exam before the graduate committee) + Phase II up to 3 years",
+      "Full funding of €39,684 gross per year",
+      "Accepts both bachelor's and master's graduates (CS, data science, mathematics, physics, statistics, electrical engineering) — if you have only a bachelor's, you complete a master's within the first 2 years, with full funding",
+      "Language: good English required; attach TOEFL/Cambridge/IELTS if you have it (no minimum score stated) · working language is English",
+      "Rolling admission with no deadline · results within 2 months · technical interview with professors",
+      "Documents: CV, degree certificate, transcript, motivation letter of at most 2 A4 pages, 2 recommendation letters (optional), English test result",
+      "Degree awarded by INSAIT at Sofia University · on-site work in Sofia"
+     ],
+     "src": [
+      {
+       "title": "INSAIT — PhD programme",
+       "url": "https://insait.ai/phd/"
+      },
+      {
+       "title": "PhD — Computer Vision (opening)",
+       "url": "https://vision.insait.ai/openings/phd-computer-vision/"
+      },
+      {
+       "title": "Robotics research topics",
+       "url": "https://vision.insait.ai/research/topics/robotics/"
+      },
+      {
+       "title": "Apply for the PhD (Recruitee)",
+       "url": "https://insait.recruitee.com/o/open-phd-positions-at-insait"
+      }
+     ]
+    },
+    "postdoc": {
+     "st": "listed",
+     "pill": "On the list · Postdoc rolling",
+     "ev": [
+      "Checked on the official site 24 Nov 2026",
+      "Postdoc position — Computer Vision (on-site in Sofia) with a robotics direction: VLAs, manipulation, sim-to-real",
+      "Must hold a PhD in CS, data science, mathematics, physics, statistics or electrical engineering — people close to finishing can apply but must have the degree before the start date",
+      "Rolling admission · reply within 2 months",
+      "Documents: topics of interest, research statement, CV, degree certificates (bachelor's/master's/PhD), at least 2 recommendation letters (English PDF)",
+      "Salary: not stated on the opening page (INSAIT's main postdoc page could not be read at the time of checking — unconfirmed)"
+     ],
+     "src": [
+      {
+       "title": "Postdoc — Computer Vision (opening)",
+       "url": "https://vision.insait.ai/openings/postdoc-computer-vision/"
+      },
+      {
+       "title": "Postdoc at INSAIT",
+       "url": "https://insait.ai/post-doc-at-insait/"
+      }
+     ]
+    },
+    "intern": {
+     "st": "listed",
+     "pill": "On the list · SURF (details unconfirmed)",
+     "ev": [
+      "Checked on the official site 24 Nov 2026",
+      "INSAIT has the SURF programme — Summer Internships for Bachelor Students — and the PhD FAQ recommends that bachelor's students apply to SURF",
+      "Unconfirmed: application dates, stipend, and whether bachelor's graduates can apply (the SURF page could not be read at the time of checking) — open the official link to see the 2027 round"
+     ],
+     "src": [
+      {
+       "title": "SURF — Summer Internships",
+       "url": "https://insait.ai/surf/"
+      }
+     ]
+    },
+    "ug": {
+     "st": "listed",
+     "pill": "On the list · EXPLORER (details unconfirmed)",
+     "ev": [
+      "Checked on the official site 24 Nov 2026",
+      "The EXPLORER — AI and Deep Tech Bachelor Program appears in the INSAIT website menu",
+      "Programme content not yet checked"
+     ],
+     "src": [
+      {
+       "title": "EXPLORER Bachelor Program",
+       "url": "https://explorer.insait.ai/"
+      }
+     ]
+    },
+    "ms": {
+     "st": "closed",
+     "pill": "No separate master's",
+     "ev": [
+      "Checked on the official site 24 Nov 2026",
+      "INSAIT does not state that it has its own master's programme — the way in is the PhD, which accepts bachelor's graduates who finish a master's within the first 2 years with full funding"
+     ],
+     "src": [
+      {
+       "title": "INSAIT — PhD programme",
+       "url": "https://insait.ai/phd/"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "ens",
+   "nm": "ENS-PSL",
+   "full": "École normale supérieure – PSL",
+   "cc": "FR",
+   "region": "eu",
+   "city": "Paris · France",
+   "lat": 48.8419,
+   "lon": 2.3444,
+   "kind": "institute",
+   "site": "www.ens.psl.eu",
+   "rank": "",
+   "group": "Europe",
+   "labs": "Fields to choose in the International Selection, Sciences track: Computing science (including Biology, Chemistry, Earth science, Mathematics, Physics, Cognitive sciences) — the official page does not mention robotics directly",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list · International Selection 2027",
+     "deadline": "2026-12-15",
+     "fund": "€1,000/month × 36 months",
+     "ielts": "Not specified (Sciences)",
+     "ev": [
+      "Checked on the official site 24 Nov 2026 (official page updated 1 Oct 2026)",
+      "Applications open 16 Oct 2026 at 14:00 until 15 Dec 2026 at 14:00 (Paris time) through the OnePSL30 platform",
+      "Sciences track: shortlist announced from 27 Jan 2027 · oral exams by videoconference 3–19 Mar 2027 · admission results from 26 Mar 2027",
+      "Age limit (Sciences): must be under 26 on the date applications open",
+      "Education level (Sciences): at least 1 year of bachelor's study at a foreign university completed, and at least 2 years by the start date — students enter at L3 or M1 level",
+      "People who have already finished a bachelor's: the official page does not say whether they are accepted (the director allows non-matching backgrounds \"in some cases\") — email to ask before applying",
+      "You must not have applied to the International Selection before · you must not have studied in France for more than 6 months in total in the application year and the year before",
+      "Scholarship of €1,000 per month for 36 months + a furnished room on the ENS-PSL campus (rent not yet announced) · tuition is paid by the state, but there are registration fees",
+      "Earns a master's (M1+M2) and the Diplôme de l’ENS (72 ECTS) within 3 years · selection rate about 5–10%",
+      "Language (Sciences): no officially set level · teaching is in French or English depending on the department · exams can be answered in French or English",
+      "Documents (Sciences): high school diploma, university transcript, CV, cover letter of 1–3 pages (stating the chosen department), 2–4 recommendation letters (writers must be invited through OnePSL30) · @icloud.com emails not allowed",
+      "Exams (Sciences): oral science exam in the chosen field (weight 6) + scientific culture and motivation interview (weight 3), all online",
+      "Contact: concours.international@ens.psl.eu · tel. +33 1 44 32 28 60",
+      "Caution: the calendar heading on the web page prints the year as 2027 but the content and deadline say 15 Dec 2026"
+     ],
+     "src": [
+      {
+       "title": "ENS-PSL — International selection",
+       "url": "https://www.ens.psl.eu/en/node/1427"
+      },
+      {
+       "title": "FAQ about International selection",
+       "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection/faq-about-international-selection"
+      },
+      {
+       "title": "OnePSL30 application platform",
+       "url": "https://concoursens.candidature.onepsl30.fr/"
+      }
+     ]
+    },
+    "ug": {
+     "st": "listed",
+     "pill": "International Selection accepts entry into L3",
+     "deadline": "2026-12-15",
+     "ev": [
+      "Checked on the official site 24 Nov 2026",
+      "The same International Selection as the master's level — successful candidates enter at L3 (3rd year of the bachelor's) or M1 · see the age requirement and details on the master's tab"
+     ],
+     "src": [
+      {
+       "title": "ENS-PSL — International selection",
+       "url": "https://www.ens.psl.eu/en/node/1427"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "monash",
+   "nm": "MONASH",
+   "full": "Monash University",
+   "cc": "AU",
+   "region": "oc",
+   "city": "Melbourne · Australia",
+   "lat": -37.9105,
+   "lon": 145.1362,
+   "kind": "institute",
+   "site": "www.monash.edu",
+   "rank": "36",
+   "labs": "",
+   "group": "Australia",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 from the Monash Robotics projects page — lab details, scholarships and criteria are in the labs and scholarships sections of this page"
+     ],
+     "src": [
+      {
+       "title": "Monash Robotics — projects",
+       "url": "https://www.monash.edu/engineering/robotics/projects"
+      }
+     ]
+    },
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "See labs and research scholarships (RTP) in the labs and scholarships sections of this page"
+     ],
+     "src": [
+      {
+       "title": "Monash Robotics — projects",
+       "url": "https://www.monash.edu/engineering/robotics/projects"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sii",
+   "nm": "SII",
+   "full": "Shanghai Innovation Institute (上海创智学院)",
+   "cc": "CN",
+   "region": "cn",
+   "city": "Shanghai (Xuhui West Bank) · China",
+   "lat": 31.158,
+   "lon": 121.455,
+   "kind": "institute",
+   "site": "www.sii.edu.cn",
+   "rank": "",
+   "labs": "",
+   "group": "China",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · entry through partner universities",
+     "ev": [
+      "Checked on the official site 24 Nov 2026",
+      "A PhD training institute in AI opened Sep 2024, co-built by universities, research institutes and companies with the support of China's Ministry of Education and Shanghai municipality",
+      "Does not award the PhD itself — students receive an SII certificate alongside the degree of their home university (31 co-building universities, e.g. SJTU, Zhejiang, USTC, Tsinghua, PKU, Fudan)",
+      "PhD entry: you must be admitted, or about to be admitted, to a PhD at a co-building university, then pass SII's selection camp",
+      "Unconfirmed: no rule was found saying whether international students are accepted — email admissions@sii.edu.cn to ask"
+     ],
+     "src": [
+      {
+       "title": "SII — about the institute",
+       "url": "https://www.sii.edu.cn/xygk/list.htm"
+      },
+      {
+       "title": "Spring 2026 camp announcement",
+       "url": "https://www.sh-italent.com/Article/202602/202602240002.shtml"
+      },
+      {
+       "title": "China Daily — SII",
+       "url": "https://global.chinadaily.com.cn/a/202509/15/WS68c7d679a3108622abca0dad.html"
+      }
+     ]
+    },
+    "intern": {
+     "st": "listed",
+     "pill": "On the list · Seed Program (not confirmed for international students)",
+     "ev": [
+      "The Seed Program has internship positions for bachelor's and master's students; consent from the home institution is required",
+      "Not confirmed whether international students are accepted"
+     ],
+     "src": [
+      {
+       "title": "SII Seed Program",
+       "url": "https://sii26.surge.sh/"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mpiis",
+   "nm": "MPI-IS",
+   "full": "Max Planck Institute for Intelligent Systems",
+   "cc": "DE",
+   "region": "eu",
+   "city": "Stuttgart / Tübingen · Germany",
+   "lat": 48.7494,
+   "lon": 9.1054,
+   "kind": "lab",
+   "site": "is.mpg.de",
+   "rank": "",
+   "labs": "",
+   "group": "Europe",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · PhD positions with salary/funding",
+     "ev": [
+      "Added 24 Nov 2026 on request: European institutes with funded or salaried PhD positions and legged / humanoid locomotion work — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "iit",
+   "nm": "IIT",
+   "full": "Istituto Italiano di Tecnologia",
+   "cc": "IT",
+   "region": "eu",
+   "city": "Genoa · Italy",
+   "lat": 44.475,
+   "lon": 8.907,
+   "kind": "lab",
+   "site": "www.iit.it",
+   "rank": "",
+   "labs": "",
+   "group": "Europe",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · PhD positions with salary/funding",
+     "ev": [
+      "Added 24 Nov 2026 on request: European institutes with funded or salaried PhD positions and legged / humanoid locomotion work — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dlr",
+   "nm": "DLR RMC",
+   "full": "DLR Robotics and Mechatronics Center",
+   "cc": "DE",
+   "region": "eu",
+   "city": "Oberpfaffenhofen (near Munich) · Germany",
+   "lat": 48.085,
+   "lon": 11.28,
+   "kind": "lab",
+   "site": "www.dlr.de",
+   "rank": "",
+   "labs": "",
+   "group": "Europe",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · PhD positions with salary/funding",
+     "ev": [
+      "Added 24 Nov 2026 on request: European institutes with funded or salaried PhD positions and legged / humanoid locomotion work — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kit",
+   "nm": "KIT",
+   "full": "Karlsruhe Institute of Technology",
+   "cc": "DE",
+   "region": "eu",
+   "city": "Karlsruhe · Germany",
+   "lat": 49.0119,
+   "lon": 8.417,
+   "kind": "institute",
+   "site": "www.kit.edu",
+   "rank": "",
+   "labs": "",
+   "group": "Europe",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · PhD positions with salary/funding",
+     "ev": [
+      "Added 24 Nov 2026 on request: European institutes with funded or salaried PhD positions and legged / humanoid locomotion work — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tuda",
+   "nm": "TU DARMSTADT",
+   "full": "Technical University of Darmstadt",
+   "cc": "DE",
+   "region": "eu",
+   "city": "Darmstadt · Germany",
+   "lat": 49.877,
+   "lon": 8.656,
+   "kind": "institute",
+   "site": "www.tu-darmstadt.de",
+   "rank": "",
+   "labs": "",
+   "group": "Europe",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · PhD positions with salary/funding",
+     "ev": [
+      "Added 24 Nov 2026 on request: European institutes with funded or salaried PhD positions and legged / humanoid locomotion work — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tum",
+   "nm": "TUM",
+   "full": "Technical University of Munich",
+   "cc": "DE",
+   "region": "eu",
+   "city": "Munich · Germany",
+   "lat": 48.265,
+   "lon": 11.671,
+   "kind": "institute",
+   "site": "www.tum.de",
+   "rank": "",
+   "labs": "",
+   "group": "Europe",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · PhD positions with salary/funding",
+     "ev": [
+      "Added 24 Nov 2026 on request: European institutes with funded or salaried PhD positions and legged / humanoid locomotion work — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bonn",
+   "nm": "BONN",
+   "full": "University of Bonn",
+   "cc": "DE",
+   "region": "eu",
+   "city": "Bonn · Germany",
+   "lat": 50.727,
+   "lon": 7.086,
+   "kind": "institute",
+   "site": "www.uni-bonn.de",
+   "rank": "",
+   "labs": "",
+   "group": "Europe",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · PhD positions with salary/funding",
+     "ev": [
+      "Added 24 Nov 2026 on request: European institutes with funded or salaried PhD positions and legged / humanoid locomotion work — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dfki",
+   "nm": "DFKI RIC",
+   "full": "DFKI Robotics Innovation Center",
+   "cc": "DE",
+   "region": "eu",
+   "city": "Bremen · Germany",
+   "lat": 53.11,
+   "lon": 8.855,
+   "kind": "lab",
+   "site": "robotik.dfki-bremen.de",
+   "rank": "",
+   "labs": "",
+   "group": "Europe",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · PhD positions with salary/funding",
+     "ev": [
+      "Added 24 Nov 2026 on request: European institutes with funded or salaried PhD positions and legged / humanoid locomotion work — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "laas",
+   "nm": "LAAS-CNRS",
+   "full": "LAAS-CNRS",
+   "cc": "FR",
+   "region": "eu",
+   "city": "Toulouse · France",
+   "lat": 43.563,
+   "lon": 1.477,
+   "kind": "lab",
+   "site": "www.laas.fr",
+   "rank": "",
+   "labs": "",
+   "group": "Europe",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · PhD positions with salary/funding",
+     "ev": [
+      "Added 24 Nov 2026 on request: European institutes with funded or salaried PhD positions and legged / humanoid locomotion work — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "oxford",
+   "nm": "OXFORD",
+   "full": "University of Oxford",
+   "cc": "GB",
+   "region": "eu",
+   "city": "Oxford · United Kingdom",
+   "lat": 51.76,
+   "lon": -1.262,
+   "kind": "institute",
+   "site": "www.ox.ac.uk",
+   "rank": "",
+   "labs": "",
+   "group": "Europe",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · PhD positions with salary/funding",
+     "ev": [
+      "Added 24 Nov 2026 on request: European institutes with funded or salaried PhD positions and legged / humanoid locomotion work — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "edinburgh",
+   "nm": "EDINBURGH",
+   "full": "University of Edinburgh",
+   "cc": "GB",
+   "region": "eu",
+   "city": "Edinburgh · United Kingdom",
+   "lat": 55.922,
+   "lon": -3.172,
+   "kind": "institute",
+   "site": "www.ed.ac.uk",
+   "rank": "",
+   "labs": "",
+   "group": "Europe",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · PhD positions with salary/funding",
+     "ev": [
+      "Added 24 Nov 2026 on request: European institutes with funded or salaried PhD positions and legged / humanoid locomotion work — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ucl",
+   "nm": "UCL",
+   "full": "University College London",
+   "cc": "GB",
+   "region": "eu",
+   "city": "London · United Kingdom",
+   "lat": 51.5246,
+   "lon": -0.134,
+   "kind": "institute",
+   "site": "www.ucl.ac.uk",
+   "rank": "",
+   "labs": "",
+   "group": "Europe",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · PhD positions with salary/funding",
+     "ev": [
+      "Added 24 Nov 2026 on request: European institutes with funded or salaried PhD positions and legged / humanoid locomotion work — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tudelft",
+   "nm": "TU DELFT",
+   "full": "Delft University of Technology",
+   "cc": "NL",
+   "region": "eu",
+   "city": "Delft · Netherlands",
+   "lat": 52.0,
+   "lon": 4.372,
+   "kind": "institute",
+   "site": "www.tudelft.nl",
+   "rank": "",
+   "labs": "",
+   "group": "Europe",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · PhD positions with salary/funding",
+     "ev": [
+      "Added 24 Nov 2026 on request: European institutes with funded or salaried PhD positions and legged / humanoid locomotion work — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "qut",
+   "nm": "QUT",
+   "full": "Queensland University of Technology",
+   "cc": "AU",
+   "region": "oc",
+   "city": "Brisbane · Australia",
+   "lat": -27.4772,
+   "lon": 153.028,
+   "kind": "institute",
+   "site": "www.qut.edu.au",
+   "rank": "",
+   "labs": "",
+   "group": "Australia",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Australia) — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "usyd",
+   "nm": "USYD",
+   "full": "The University of Sydney",
+   "cc": "AU",
+   "region": "oc",
+   "city": "Sydney · Australia",
+   "lat": -33.8886,
+   "lon": 151.1873,
+   "kind": "institute",
+   "site": "www.sydney.edu.au",
+   "rank": "25",
+   "labs": "",
+   "group": "Australia",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Australia) — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "csiro",
+   "nm": "CSIRO",
+   "full": "CSIRO Robotics (Data61)",
+   "cc": "AU",
+   "region": "oc",
+   "city": "Brisbane (Pullenvale) · Australia",
+   "lat": -27.527,
+   "lon": 152.914,
+   "kind": "lab",
+   "site": "www.csiro.au",
+   "rank": "",
+   "labs": "",
+   "group": "Australia",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Australia) — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "uts",
+   "nm": "UTS",
+   "full": "University of Technology Sydney",
+   "cc": "AU",
+   "region": "oc",
+   "city": "Sydney · Australia",
+   "lat": -33.8832,
+   "lon": 151.2005,
+   "kind": "institute",
+   "site": "www.uts.edu.au",
+   "rank": "96",
+   "labs": "",
+   "group": "Australia",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Australia) — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "anu",
+   "nm": "ANU",
+   "full": "Australian National University",
+   "cc": "AU",
+   "region": "oc",
+   "city": "Canberra · Australia",
+   "lat": -35.2777,
+   "lon": 149.1185,
+   "kind": "institute",
+   "site": "www.anu.edu.au",
+   "rank": "32",
+   "labs": "",
+   "group": "Australia",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Australia) — details are in the criteria, scholarships and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bristol",
+   "nm": "BRISTOL",
+   "full": "University of Bristol",
+   "cc": "GB",
+   "region": "eu",
+   "city": "Bristol · United Kingdom",
+   "lat": 51.4584,
+   "lon": -2.603,
+   "kind": "institute",
+   "site": "www.bristol.ac.uk",
+   "rank": "51",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request — details are in the criteria, scholarships and labs/teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cambridge",
+   "nm": "CAMBRIDGE",
+   "full": "University of Cambridge",
+   "cc": "GB",
+   "region": "eu",
+   "city": "Cambridge · United Kingdom",
+   "lat": 52.2043,
+   "lon": 0.1149,
+   "kind": "institute",
+   "site": "www.cam.ac.uk",
+   "rank": "6",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request — details are in the criteria, scholarships and labs/teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cmu",
+   "nm": "CMU",
+   "full": "Carnegie Mellon University",
+   "cc": "US",
+   "region": "na",
+   "city": "Pittsburgh · USA",
+   "lat": 40.4433,
+   "lon": -79.9436,
+   "kind": "institute",
+   "site": "www.cmu.edu",
+   "rank": "52",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request — details are in the criteria, scholarships and labs/teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mit",
+   "nm": "MIT",
+   "full": "Massachusetts Institute of Technology",
+   "cc": "US",
+   "region": "na",
+   "city": "Cambridge, MA · USA",
+   "lat": 42.3601,
+   "lon": -71.0942,
+   "kind": "institute",
+   "site": "www.mit.edu",
+   "rank": "1",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request — details are in the criteria, scholarships and labs/teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "caltech",
+   "nm": "CALTECH",
+   "full": "California Institute of Technology",
+   "cc": "US",
+   "region": "na",
+   "city": "Pasadena · USA",
+   "lat": 34.1377,
+   "lon": -118.1253,
+   "kind": "institute",
+   "site": "www.caltech.edu",
+   "rank": "10",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request — details are in the criteria, scholarships and labs/teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "stanford",
+   "nm": "STANFORD",
+   "full": "Stanford University",
+   "cc": "US",
+   "region": "na",
+   "city": "Stanford · USA",
+   "lat": 37.4275,
+   "lon": -122.1697,
+   "kind": "institute",
+   "site": "www.stanford.edu",
+   "rank": "3",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request — details are in the criteria, scholarships and labs/teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ucla",
+   "nm": "UCLA",
+   "full": "University of California, Los Angeles",
+   "cc": "US",
+   "region": "na",
+   "city": "Los Angeles · USA",
+   "lat": 34.0689,
+   "lon": -118.4452,
+   "kind": "institute",
+   "site": "www.ucla.edu",
+   "rank": "46",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request — details are in the criteria, scholarships and labs/teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "berkeley",
+   "nm": "UC BERKELEY",
+   "full": "University of California, Berkeley",
+   "cc": "US",
+   "region": "na",
+   "city": "Berkeley · USA",
+   "lat": 37.8719,
+   "lon": -122.2585,
+   "kind": "institute",
+   "site": "www.berkeley.edu",
+   "rank": "17",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request — details are in the criteria, scholarships and labs/teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nvidia",
+   "nm": "NVIDIA",
+   "full": "NVIDIA",
+   "cc": "US",
+   "region": "na",
+   "city": "Santa Clara · USA",
+   "lat": 37.3707,
+   "lon": -121.967,
+   "kind": "company",
+   "site": "www.nvidia.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request — details are in the criteria, scholarships and labs/teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tesla",
+   "nm": "TESLA",
+   "full": "Tesla (Optimus)",
+   "cc": "US",
+   "region": "na",
+   "city": "Palo Alto · USA",
+   "lat": 37.3947,
+   "lon": -122.1503,
+   "kind": "company",
+   "site": "www.tesla.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request — details are in the criteria, scholarships and labs/teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "googledm",
+   "nm": "GOOGLE DM",
+   "full": "Google DeepMind",
+   "cc": "US",
+   "region": "na",
+   "city": "Mountain View · USA",
+   "lat": 37.422,
+   "lon": -122.0841,
+   "kind": "company",
+   "site": "deepmind.google",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request — details are in the criteria, scholarships and labs/teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "rai",
+   "nm": "RAI",
+   "full": "RAI Institute (Robotics and AI Institute)",
+   "cc": "US",
+   "region": "na",
+   "city": "Cambridge, MA · USA",
+   "lat": 42.3625,
+   "lon": -71.085,
+   "kind": "company",
+   "site": "rai-inst.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request — details are in the criteria, scholarships and labs/teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mobis",
+   "nm": "MOBIS",
+   "full": "Hyundai Mobis",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Seoul · South Korea",
+   "lat": 37.4999,
+   "lon": 127.0374,
+   "kind": "company",
+   "site": "www.mobis.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request — details are in the criteria, scholarships and labs/teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bostondynamics",
+   "nm": "BOSTON DYN",
+   "full": "Boston Dynamics",
+   "cc": "US",
+   "region": "na",
+   "city": "Waltham, MA · USA",
+   "lat": 42.3765,
+   "lon": -71.2356,
+   "kind": "company",
+   "site": "bostondynamics.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request — details are in the criteria and teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "hmgrobotics",
+   "nm": "HMG ROBOTICS",
+   "full": "Hyundai Motor Group Robotics LAB",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Uiwang · South Korea",
+   "lat": 37.3449,
+   "lon": 126.9683,
+   "kind": "company",
+   "site": "www.hyundai.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request — details are in the criteria and teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "utokyo",
+   "nm": "UTokyo",
+   "full": "The University of Tokyo",
+   "cc": "JP",
+   "region": "jp",
+   "city": "Tokyo · Japan",
+   "lat": 35.7128,
+   "lon": 139.7621,
+   "kind": "institute",
+   "site": "www.u-tokyo.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "Japan",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Japan) — details are in the requirements, funding and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sciencetokyo",
+   "nm": "Science Tokyo",
+   "full": "Institute of Science Tokyo",
+   "cc": "JP",
+   "region": "jp",
+   "city": "Tokyo · Japan",
+   "lat": 35.6045,
+   "lon": 139.6838,
+   "kind": "institute",
+   "site": "www.isct.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "Japan",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Japan) — details are in the requirements, funding and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kyoto",
+   "nm": "Kyoto U",
+   "full": "Kyoto University",
+   "cc": "JP",
+   "region": "jp",
+   "city": "Kyoto · Japan",
+   "lat": 35.0262,
+   "lon": 135.7808,
+   "kind": "institute",
+   "site": "www.kyoto-u.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "Japan",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Japan) — details are in the requirements, funding and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "osaka",
+   "nm": "UOsaka",
+   "full": "The University of Osaka",
+   "cc": "JP",
+   "region": "jp",
+   "city": "Suita, Osaka · Japan",
+   "lat": 34.822,
+   "lon": 135.5245,
+   "kind": "institute",
+   "site": "www.osaka-u.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "Japan",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Japan) — details are in the requirements, funding and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tohoku",
+   "nm": "Tohoku U",
+   "full": "Tohoku University",
+   "cc": "JP",
+   "region": "jp",
+   "city": "Sendai · Japan",
+   "lat": 38.2541,
+   "lon": 140.874,
+   "kind": "institute",
+   "site": "www.tohoku.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "Japan",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Japan) — details are in the requirements, funding and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "waseda",
+   "nm": "Waseda",
+   "full": "Waseda University",
+   "cc": "JP",
+   "region": "jp",
+   "city": "Tokyo · Japan",
+   "lat": 35.7087,
+   "lon": 139.7196,
+   "kind": "institute",
+   "site": "www.waseda.jp",
+   "rank": "",
+   "labs": "",
+   "group": "Japan",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Japan) — details are in the requirements, funding and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "oist",
+   "nm": "OIST",
+   "full": "Okinawa Institute of Science and Technology",
+   "cc": "JP",
+   "region": "jp",
+   "city": "Onna, Okinawa · Japan",
+   "lat": 26.463,
+   "lon": 127.83,
+   "kind": "institute",
+   "site": "www.oist.jp",
+   "rank": "",
+   "labs": "",
+   "group": "Japan",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Japan) — details are in the requirements, funding and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nagoya",
+   "nm": "Nagoya U",
+   "full": "Nagoya University",
+   "cc": "JP",
+   "region": "jp",
+   "city": "Nagoya · Japan",
+   "lat": 35.154,
+   "lon": 136.967,
+   "kind": "institute",
+   "site": "www.nagoya-u.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "Japan",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Japan) — details are in the requirements, funding and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "keio",
+   "nm": "Keio",
+   "full": "Keio University",
+   "cc": "JP",
+   "region": "jp",
+   "city": "Yokohama · Japan",
+   "lat": 35.5553,
+   "lon": 139.6544,
+   "kind": "institute",
+   "site": "www.keio.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "Japan",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Japan) — details are in the requirements, funding and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "hokkaido",
+   "nm": "Hokkaido U",
+   "full": "Hokkaido University",
+   "cc": "JP",
+   "region": "jp",
+   "city": "Sapporo · Japan",
+   "lat": 43.0742,
+   "lon": 141.3405,
+   "kind": "institute",
+   "site": "www.hokudai.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "Japan",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Japan) — details are in the requirements, funding and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ritsumeikan",
+   "nm": "Ritsumeikan",
+   "full": "Ritsumeikan University",
+   "cc": "JP",
+   "region": "jp",
+   "city": "Kusatsu, Shiga · Japan",
+   "lat": 34.9817,
+   "lon": 135.963,
+   "kind": "institute",
+   "site": "www.ritsumei.ac.jp",
+   "rank": "",
+   "labs": "",
+   "group": "Japan",
+   "tracks": {
+    "phd": {
+     "st": "listed",
+     "pill": "On the list · added on request",
+     "ev": [
+      "Added 24 Nov 2026 on request (Japan) — details are in the requirements, funding and labs sections of this page"
+     ]
+    }
+   }
+  }
+ ]
+}

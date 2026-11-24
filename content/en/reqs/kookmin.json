@@ -1,0 +1,158 @@
+{
+  "inst": "kookmin",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "General Graduate School (Master's / PhD / Combined MA-PhD) programmes related to robotics: Mechanical Engineering, Mechanical Systems Engineering (in older guides, not in the 2026-1 round list), Electronics Engineering, Computer Science / Department of Artificial Intelligence and Software, Intelligent Semiconductor and Display Engineering. Taught mainly in Korean, except Electronics Engineering which is taught more than 50% in English (Global Management is taught in Chinese)",
+      "language": [
+        "TOPIK is not required when applying: you can apply without TOPIK and language is assessed in the interview (2026-1 guide and the FAQ of the English guide)",
+        "TOPIK holders can submit the result to request the new-student tuition reduction scholarship (excluding the Global Management department)",
+        "Only Electronics Engineering applicants must submit an English test result (the guide gives no minimum score)",
+        "Graduation requirement: pass TOPIK level 3 or above for science-engineering-arts-sports (humanities-social sciences need 4), or complete the Korean course set by the KMU language centre, then pass the Comprehensive exam",
+        "GKS holders admitted through the Korean government (NIIED) quota must get TOPIK 3 in the language year to enter the degree, and some departments may require TOPIK 4 (see the GKS scholarship entry)"
+      ],
+      "academic": [
+        "Must hold a bachelor's degree (or be expected to graduate) by Feb 2026 for the 2026-1 round; changing field from the bachelor's is allowed",
+        "The guide sets no minimum GPA for admission (assessed from bachelor's grades + interview)",
+        "The round guide that was read is the one for 'applicant and parents are all foreign nationals', a condition Beam meets; Beam himself has already entered through the GKS quota"
+      ],
+      "special": [
+        "Everyone must submit a Research Plan (form from the IAT GRA website); the guide does not require contacting a professor before applying (the official page sets no publications; you may submit research work/employment certificates if you have them)",
+        "Recommendation letter: may be submitted if you have one, free format, English or Korean, not required",
+        "Interview by the department (applicants abroad are interviewed via Zoom and must request the link); assesses field knowledge, aptitude, language, study plan and grades",
+        "Master's graduation requirements: 4 semesters and 24 credits + TOPIK/Comprehensive exam + submit a thesis (written in Korean or English) that passes review"
+      ],
+      "docs": [
+        "Online application (UWAY: uwayapply.com) + Research Plan",
+        "Transcript and bachelor's degree certificate with Apostille or Consular verification (original in English)",
+        "TOPIK (if any), English test result (Electronics Eng. only), recommendation letter/employment certificate (if any)",
+        "Proof of nationality (birth certificate or house registration with certified translation), passport copies of the applicant and parents, ID card",
+        "Successful applicants must send originals + a bank balance certificate of at least KRW 20,000,000 (GKS holders may be replaced/exempted; contact GRA@kookmin.ac.kr)"
+      ],
+      "deadlines": [
+        {"label": "Spring 2027 round (first semester 2027) — online application", "date": "2026-10-30", "note": "19 Oct 09:00 – 30 Oct 2026 17:00; the announcement wrongly gives the year as 2025 in some places"},
+        {"label": "Spring 2027 round — interview", "date": "2026-11-27", "note": "27–28 Nov 2026"},
+        {"label": "Spring 2027 round — results announced", "date": "2026-12-11", "note": "Send original documents 11–31 Dec 2026"},
+        {"label": "General Fall intake schedule", "date": "", "note": "Round 1 mid-May, round 2 early July (general guide, no 2027 dates given)"}
+      ],
+      "fees": "Application fee KRW 110,000 (music 140,000). Tuition per semester for academic year 2025, Engineering: entrance fee 1,029,000 + tuition 6,814,000 = KRW 7,843,000 (academic year 2026 may change). Beam uses the GKS scholarship, which covers tuition.",
+      "how": "GKS holders go on to the master's from the language year through the NIIED/department procedure; document certification and registration as notified by GRA@kookmin.ac.kr. Regular applicants apply through uwayapply.com, upload documents as colour PDFs, are interviewed, see the result on the website, then pay tuition, get the CoA and apply for a D-2 visa",
+      "src": [
+        {"title": "Kookmin University Graduate Admission Guidelines for International Students (2026-1)", "url": "https://iat.kookmin.ac.kr/admission/community/notice/668"},
+        {"title": "Kookmin IAT admission page", "url": "https://iat.kookmin.ac.kr/admission"},
+        {"title": "Kookmin Graduate Admission (English) — graduate guide PDF", "url": "https://iat.kookmin.ac.kr/images/admission/program/graduate_en.pdf"}
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral / Combined MA-PhD in the same departments as the master's (Mechanical Engineering, Electronics Engineering, Computer Science / AI and Software, etc.). A continuation from the master's at Kookmin in Sep 2029",
+      "language": [
+        "TOPIK is not required when applying; language is assessed in the interview (same as the master's)",
+        "PhD graduation requirement: Qualifying exam including TOPIK + Comprehensive exam; minimum TOPIK by field group (engineering/science level 3; humanities-social sciences level 4)",
+        "TOPIK 4–6 holders are eligible for a first-semester tuition reduction (engineering 50% / 70% / 100%), but GKS holders and holders of their own government's scholarship do not meet this scholarship's criteria"
+      ],
+      "academic": [
+        "Must hold both a bachelor's and a master's by Feb 2026 (for the 2026-1 round) or be expected to graduate — Beam will finish the master's in Aug 2029",
+        "The guide sets no minimum GPA",
+        "Which fields offer a PhD must be checked in that round's department table (some fields offer master's only)"
+      ],
+      "special": [
+        "Research Plan required; the guide does not require contacting a professor beforehand, but in practice GRA/lab funding is tied to the supervising professor (the guide does not state this)",
+        "The official page sets no publications (submit research work if you have it)",
+        "Department interview; the goal of continuing directly from the master's at the same place can apply in the Fall round (round 1 mid-May 2029 following the current pattern)",
+        "Important: the GKS scholarship is a 3-year master's scholarship (language 1 + degree 2), and the GKS-G 2026 document states that those who previously entered a degree with a GKS scholarship cannot apply again — so PhD funding has to be found separately (lab/university funding)"
+      ],
+      "docs": [
+        "Application + Research Plan",
+        "Transcripts and certificates for the bachelor's and master's with Apostille/Consular verification",
+        "TOPIK (if any), recommendation letter (if any), research work/employment certificate (if any)",
+        "Nationality documents, passport, ID card (per the guide) + bank balance certificate when accepted"
+      ],
+      "deadlines": [
+        {"label": "Latest guide (Spring 2027) — application closes", "date": "2026-10-30", "note": "Fall intake pattern: round 1 mid-May / round 2 early Jul; the 2029 rounds have not been announced"}
+      ],
+      "fees": "Application fee KRW 110,000. Tuition per semester for the Engineering PhD level is the same as the master's per the 2025 table: entrance fee 1,029,000 + tuition 6,814,000. The guide does not state a PhD student stipend (depends on lab funding/GRA)",
+      "how": "After finishing the master's in 2029, apply for the Fall 2029 round through uwayapply.com (round 1 around mid-May) with a Research Plan and an interview with the department; start talking to the supervising professor/lab and asking for a GRA well in advance",
+      "src": [
+        {"title": "Kookmin University Graduate Admission Guidelines for International Students (2026-1)", "url": "https://iat.kookmin.ac.kr/admission/community/notice/668"},
+        {"title": "Kookmin IAT admission page", "url": "https://iat.kookmin.ac.kr/admission"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Global Korea Scholarship – Graduate Degrees (GKS-G) — NIIED",
+      "levels": ["ms", "phd"],
+      "amount": "Allowance (the GKS-G 2026 handbook gives yearly figures for the Monthly Allowance): language period KRW 14,400,000/year, degree period KRW 16,560,000/year (Research program 20,880,000/year); depends on budget",
+      "covers": "Inbound flight ticket (economy, actual cost), tuition up to KRW 5 million (university entrance fee is paid), Korean language course KRW 5.2 million (4 instalments), monthly allowance. Duration: master's 3 years (language 1 + degree 2), PhD 4 years (language 1 + degree 3)",
+      "eligibility": "Citizen of an invited country, under 40 years old (born after 1 Sep 1986 for the 2026 round), GPA 2.64/4.0 or in the top 20%/score of 80%, graduated/expected to graduate by 31 Jul of the year of admission; must get TOPIK 3 in the language year to enter the degree (some departments need TOPIK 4); TOPIK 5-6 at application allows skipping the language year",
+      "special": "Cannot change universities, and those who previously entered a degree with GKS cannot apply again (2026 rule), so it cannot automatically be used for a PhD; if you withdraw within the first 3 months after enrolment you must repay everything; no rule found in the documents on extending the scholarship from master's to PhD",
+      "deadline": "2026-02-25",
+      "deadline_note": "2026 round: embassy track online application 12–25 Feb 2026; the university track is set by each university (reaches NIIED by 1 May). The GKS-G 2027 guide has not been found on the official site.",
+      "url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1"
+    },
+    {
+      "name": "Kookmin TOPIK Scholarship (tuition reduction by TOPIK level, first semester)",
+      "levels": ["ms", "phd"],
+      "amount": "Engineering/science/arts/sports: TOPIK 4 = 50% off, TOPIK 5 = 70% off, TOPIK 6 = 100% off tuition (excluding entrance fee); humanities-social sciences 30% / 50% / 70%",
+      "covers": "First-semester tuition only",
+      "eligibility": "Must submit a TOPIK that has not expired by the application closing date; excluding the Global Management department",
+      "special": "Only one type of scholarship can be received; GKS holders, holders of their own government's scholarship and the Overseas Manpower Research Scholarship are not eligible",
+      "deadline": "2026-10-30",
+      "deadline_note": "Submit the TOPIK result during the application period (Spring 2027 round closes 30 Oct 2026)",
+      "url": "https://iat.kookmin.ac.kr/admission/community/notice/668"
+    },
+    {
+      "name": "Kookmin Academic Excellence Scholarship (current students, from semester 2)",
+      "levels": ["ms", "phd"],
+      "amount": "Tuition reduced 20%–50% by GPA and TOPIK: GPA ≥4.0 = 50% (TOPIK 4+) / 30% (TOPIK 3 or none); GPA ≥3.75 = 30% / 20%; GPA ≥3.5 = 20% / not eligible",
+      "covers": "Part of tuition, from the 2nd semester",
+      "eligibility": "Registered for ≥6 credits, GPA ≥3.5, no F, submit TOPIK",
+      "special": "GKS holders, holders of their own government's scholarship, the music department and Global Management do not meet the criteria",
+      "deadline": "",
+      "deadline_note": "Considered after each semester ends; no fixed closing date in the guide",
+      "url": "https://iat.kookmin.ac.kr/admission/community/notice/668"
+    },
+    {
+      "name": "Kookmin Alumni Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "Tuition reduced 50% (excluding entrance fee)",
+      "covers": "First semester",
+      "eligibility": "Those who graduated with a degree from Kookmin University",
+      "special": "Only one type of scholarship can be received; Beam will finish a master's at Kookmin so he may meet the criteria when applying for the PhD (the guide says 'graduates of Kookmin University degree program'), but GKS holders are excluded while they are on GKS",
+      "deadline": "",
+      "deadline_note": "Submit with each round's application",
+      "url": "https://iat.kookmin.ac.kr/admission/community/notice/668"
+    },
+    {
+      "name": "Overseas Manpower Research Scholarship",
+      "levels": ["ms", "phd"],
+      "amount": "The guide does not state an amount",
+      "covers": "The guide does not state",
+      "eligibility": "Outstanding foreign researchers selected by the Dean of Industry-Academic Cooperation",
+      "special": "Must be selected by the university; you cannot apply yourself",
+      "deadline": "",
+      "deadline_note": "No application date in the guide",
+      "url": "https://iat.kookmin.ac.kr/admission"
+    },
+    {
+      "name": "KMU Assistant Scholarships (research/teaching assistant scholarships)",
+      "levels": ["ms", "phd"],
+      "amount": "The guide does not state an amount",
+      "covers": "For students who are university assistants (research assistants)",
+      "eligibility": "KMU (research) assistants",
+      "special": "Depends on the professor/lab",
+      "deadline": "",
+      "deadline_note": "No closing date in the guide",
+      "url": "https://iat.kookmin.ac.kr/admission"
+    }
+  ],
+  "unverified": [
+    "Exact monthly GKS allowance: the table in the 2026 guide gives yearly figures (14.4 / 16.56 / 20.88 million KRW), not monthly",
+    "The GKS-G 2027 guide (embassy/university application period) has not been found on the official site; all figures come from the 2026 round",
+    "No official rule found on extending GKS from master's to PhD; the 2026 guide bars those who previously entered a degree with GKS from applying again and bars changing universities — ask GRA@kookmin.ac.kr / NIIED (gksniied@korea.kr)",
+    "The guide does not state: minimum GPA, publications, whether to contact a professor before applying, GRA salary/BK21 funding of the engineering departments (the guide says BK21 exists only for Chemistry and Financial Information Security)",
+    "The older English guide says a PhD takes 5 semesters/36 credits while the 2026-1 guide says 4 semesters/36 credits — the information conflicts",
+    "The Kookmin intern / postdoc / job / ug routes were not read in this round",
+    "Details of the interview documents for the 2027-1 round (interview schedule PDF) cannot be read from the web"
+  ]
+}

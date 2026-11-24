@@ -1,0 +1,61 @@
+{
+  "inst": "rai",
+  "checked": "2026-11-24",
+  "levels": {
+    "intern": {
+      "programmes": "Internship (Research, Intern/Co-op) in Zurich; Master's Thesis (Zurich), 2 topics: Physical Recursive Self Improvement (P-RSI) and Learning-based World Representation; there are also engineering interns (Autonomous Agent, Software, Sensor Calibration). In English",
+      "language": ["No language score stated"],
+      "academic": ["MS or PhD students in a robotics-related field at a 'top university' (wording in the posting)"],
+      "special": [
+        "Broad knowledge of state/world estimation, active control of dynamic systems, planning",
+        "Proficiency in at least one language (Python, C++, C) or a track record in electronics/hardware design",
+        "Experience with systems with complex physical interaction (locomotion and manipulation)",
+        "Top-tier publications are a bonus, not mandatory",
+        "About 6 months full-time in Zurich; the posting has no visa/work permit text"
+      ],
+      "docs": ["CV", "Motivation letter (skills, interests, availability)", "Complete transcript"],
+      "deadlines": [],
+      "fees": "No compensation stated in the posting",
+      "how": "Apply through the Apply link of the Internship posting on the Careers page (Lever system), sending a CV, motivation letter and transcript",
+      "src": [{"title": "RAI Institute Internship (Zurich)", "url": "https://jobs.lever.co/rai/c121ffe1-e462-4902-a32f-d4f4aec02bc0"}, {"title": "Careers", "url": "https://rai-inst.com/careers/"}]
+    },
+    "job": {
+      "programmes": "Applied Scientist - Learning-Based Navigation and Locomotion (Zurich); Research Engineer - Robotics (Zurich); Sim2Real Robotics Research Scientist - Manipulation (Cambridge); Robotics Software Engineer (Interactive Mobility, Cambridge) etc. In English, all positions on-site",
+      "language": ["Not stated"],
+      "academic": [
+        "Applied Scientist: MS/PhD or equivalent industry experience in robotics/CS and at least 2 years of R&D",
+        "Research Engineer - Robotics: BS/MS/PhD in robotics, CS, engineering, mathematics, physics or equivalent experience; should have more than 2 years of experience"
+      ],
+      "special": [
+        "Applied Scientist: must have sim-to-real with a legged robot or highly dynamic mobile vehicle, RL/control/imitation learning, perception-based control, advanced Python or C++, PyTorch and simulators, hardware experience 'essential'",
+        "Preferred: MPC, Isaac Lab, ROS/ROS2, CUDA, publications at a top venue (not mandatory)",
+        "Research Engineer: strong C++/Python/Linux, real hardware is an advantage, focus on RL for robotic control with zero-shot sim-to-real",
+        "The postings have no visa sponsorship / work permit text"
+      ],
+      "docs": ["Apply through Lever per the posting (documents are not detailed on the pages that could be read)"],
+      "deadlines": [],
+      "fees": "",
+      "how": "Choose a position on the Careers page (location Cambridge MA or Zurich) and click Apply on Lever",
+      "src": [{"title": "Applied Scientist, Learning-Based Navigation and Locomotion", "url": "https://jobs.lever.co/rai/bc686db9-9b82-42aa-ba65-b086f8a423d4"}, {"title": "Research Engineer - Robotics", "url": "https://jobs.lever.co/rai/da2d4ddb-0391-4ac6-bc73-1092a083bdb6"}]
+    },
+    "postdoc": {
+      "programmes": "Visiting Fellows (visiting researchers/professors from top universities such as CMU, ETH Zurich, Olin) — according to the website this is not a postdoc programme open for general application",
+      "language": [],
+      "academic": [],
+      "special": ["The website states no qualifications, duration or application method"],
+      "docs": [],
+      "deadlines": [],
+      "fees": "",
+      "how": "No application method found; contact the institute directly",
+      "src": [{"title": "Visiting Fellows", "url": "https://rai-inst.com/about/visiting-fellows-overview/"}]
+    }
+  },
+  "scholarships": [],
+  "unverified": [
+    "No residency programme found on the Careers page",
+    "No visa sponsorship / work permit text found in any posting that could be read",
+    "Unknown whether positions are closed or open after the date checked (the Careers page on 2026-11-24 showed 24 positions)",
+    "No intern salary/compensation figure found",
+    "No RAI Institute scholarship or fellowship for PhD students found"
+  ]
+}

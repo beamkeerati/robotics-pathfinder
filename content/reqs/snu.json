@@ -1,0 +1,184 @@
+{
+  "inst": "snu",
+  "checked": "2026-11-24",
+  "levels": {
+    "ms": {
+      "programmes": "Global Talent Special Admission ระดับบัณฑิต (International Admission I = ผู้สมัครและบิดามารดาเป็นชาวต่างชาติ): College of Engineering — Mechanical Engineering (รวม Multiscale Mechanical Design), Electrical and Computer Engineering, Computer Science and Engineering, Aerospace Engineering (รวม Intelligent Aerospace Systems), Materials ฯลฯ; Graduate School of Data Science. มี Master's, Combined Master's & Doctoral, Doctoral. ภาษาสอนขึ้นกับภาควิชา — ไกด์ให้สอบถามแต่ละภาควิชาว่ามีวิชาภาษาอังกฤษหรือไม่",
+      "language": [
+        "ต้องมีหลักฐานภาษาเกาหลีหรืออังกฤษอย่างใดอย่างหนึ่ง: TOEFL iBT 80 (4.0 ถ้าสอบตั้งแต่ 21 ม.ค. 2026), IELTS Academic 6.0, TEPS 269",
+        "หรือ TOPIK 3 (หรือจบระดับ 4 จากสถาบันภาษามหาวิทยาลัยในเกาหลี)",
+        "หรือเอกสารทางการ/school profile ยืนยันว่าเรียนป.ตรีหรือป.โททั้งหลักสูตรเป็นภาษาอังกฤษ/เกาหลี (ไม่มีฟอร์มบังคับ)",
+        "รับ TOEFL MyBest, iBT Home Edition, IELTS Online และ One Skill Retake; ไม่รับ TOEFL ITP และ IELTS Indicator; คะแนนต้องออกก่อนปิดรับ",
+        "TOPIK บังคับเฉพาะ Business Administration (ระดับ 6), Art Management (6) และสาขาออกแบบ (5) — วิศวกรรมไม่บังคับ",
+        "ผู้ได้รับเข้าที่ถูกแจ้งต้องสอบ Korean Proficiency Test (ผลมีผลต่อการเลือกวิชา)"
+      ],
+      "academic": [
+        "ป.โท/Combined: ปริญญาตรีหรือคาดว่าจะได้ภายใน 31 ส.ค. ของปีนั้น (รอบ Fall) — ตัวอย่างไกด์ Fall 2026",
+        "ไม่รับวุฒิจากการสอบเทียบ/homeschool/online (ยกเว้นเรียนออนไลน์ช่วงโควิดพร้อมหลักฐาน)",
+        "หน้าทางการไม่ได้กำหนด GPA ขั้นต่ำ GRE หรืออายุ"
+      ],
+      "special": [
+        "หน้าทางการไม่ได้ระบุว่าต้องติดต่ออาจารย์ก่อนสมัคร; FAQ ให้สอบถามภาควิชา",
+        "SoP/Study Plan ไม่เกิน 3,000 bytes (≈600 คำอังกฤษ) และจดหมายแนะนำ 2 ฉบับ ฉบับละไม่เกิน 3,000 bytes ส่งผ่านเว็บเท่านั้น",
+        "ภาควิชาอาจสัมภาษณ์/สอบ/ทดสอบ (แจ้งรายบุคคลเมื่อจำเป็น)",
+        "หน้าทางการไม่ได้กำหนดผลงานตีพิมพ์ (มีช่อง 'degree thesis' เป็น optional และ 'เอกสารอ้างอิง' เช่นรางวัล)",
+        "ตัวเลือก Combined Master's & Doctoral มี แต่ไกด์ไม่ระบุกฎรายละเอียด"
+      ],
+      "docs": [
+        "ใบสมัคร + Personal Statement/Study Plan กรอกออนไลน์ (อังกฤษหรือเกาหลี)",
+        "ใบปริญญา/ใบคาดว่าจะจบ + transcript ทุกภาคเรียน (สแกนอัปโหลด; ผู้จบต่างประเทศต้อง apostille/รับรองโดยสถานทูตเกาหลีก่อนส่งฉบับจริงหลังผ่านเบื้องต้น)",
+        "หลักฐานสัญชาติผู้สมัครและบิดามารดา (พาสปอร์ต) + เอกสารแสดงความสัมพันธ์",
+        "หลักฐานภาษา; ไฟล์ต่อรายการ ≤8 MB (JPG/PNG/PDF)",
+        "ค่าสมัคร 90,000 KRW (ไม่คืน ไม่ยกเว้น)"
+      ],
+      "deadlines": [
+        { "label": "รอบ Spring 2027 (ปิดแล้ว): สมัคร 6–9 ก.ค. 2026 17:00", "date": "2026-07-09", "note": "จดหมายแนะนำถึง 10 ก.ค.; ประกาศผลเบื้องต้น 16 ต.ค.; ผลสุดท้าย 20 พ.ย. 2026" },
+        { "label": "รอบ Fall 2026 (ปิดแล้ว): สมัคร 3–5 มี.ค. 2026 17:00", "date": "2026-03-05", "note": "ผลสุดท้าย 26 มิ.ย. 2026 — รอบ Fall 2027 ยังไม่ประกาศ คาดช่วงต้นเดือนมีนาคม 2027 ตามรูปแบบปีก่อน" }
+      ],
+      "fees": "ค่าสมัคร 90,000 KRW (ไม่คืน ไม่ยกเว้น). ค่าเล่าเรียนภาคแรกของ College of Engineering 3,997,000 KRW (ตารางปี 2026; ภาคอื่น ๆ 3,278,000–5,363,000 KRW ตามคณะ). ทุน GSFS (ฟรีค่าเล่าเรียน 4 ภาค + ≥500,000 KRW/เดือน) ใช้ไม่ได้กับผู้ที่เคยเรียนในสถาบันในเกาหลี — Beam จบ Kookmin จึงไม่เข้าเกณฑ์",
+      "how": "ดูไกด์ International Admission I และหน้า Announcements → สมัครออนไลน์ผ่านระบบ UwayApply ภายในช่วง 3–4 วัน → ระบบส่งอีเมลให้ผู้แนะนำ 2 คนหลังชำระค่าสมัคร → ประกาศผลเบื้องต้น แล้วส่งฉบับจริงทางไปรษณีย์ → ผลสุดท้าย → ลงทะเบียน/วีซ่า/สอบภาษาเกาหลี",
+      "src": [
+        { "title": "SNU 2027 Spring Graduate Admissions Guide for International Students (PDF)", "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf" },
+        { "title": "SNU Admissions — Announcement: Online Application for 2027 Spring Graduate International Admissions", "url": "https://en.snu.ac.kr/admission/overview/notice?md=v&bbsidx=172490" },
+        { "title": "SNU Admissions — Graduate Application", "url": "https://en.snu.ac.kr/admission/graduate/application" },
+        { "title": "SNU Admissions FAQ", "url": "https://en.snu.ac.kr/admission/overview/faq/admission" }
+      ]
+    },
+    "phd": {
+      "programmes": "Doctoral และ Combined Master's & Doctoral ที่ College of Engineering (Mechanical, Electrical and Computer, CSE, Aerospace ฯลฯ) และ Graduate School of Data Science",
+      "language": [
+        "เกณฑ์เดียวกับป.โท: TOEFL iBT 80 (4.0), IELTS 6.0, TEPS 269, TOPIK 3, หรือเอกสารว่าเรียนทั้งหลักสูตรเป็นอังกฤษ/เกาหลี",
+        "ถ้าปริญญาโทที่ Kookmin เรียนเป็นภาษาอังกฤษ/เกาหลีทั้งหลักสูตร ใช้เอกสารสถาบันแทนคะแนนได้",
+        "ต้องสอบ Korean Proficiency Test ถ้าถูกแจ้งหลังรับเข้า"
+      ],
+      "academic": [
+        "ปริญญาโทหรือคาดว่าจะได้ภายใน 31 ส.ค. ของรอบ Fall (ตัวอย่างไกด์ 2026)",
+        "ผู้ที่เคยเรียนในเกาหลีสมัครได้ (ผู้จบมหาวิทยาลัยเกาหลีสมัคร Admission I ได้ แต่ GSFS ใช้ไม่ได้)"
+      ],
+      "special": [
+        "หน้าทางการไม่ได้กำหนดการติดต่ออาจารย์ก่อนสมัคร หรือผลงานตีพิมพ์ — ถามภาควิชาเอง",
+        "ผู้สมัคร PhD สามารถสมัครทุน SPF ได้ถ้าเป็นอาจารย์มหาวิทยาลัยในประเทศกำลังพัฒนาที่ยังไม่มี PhD (Beam ไม่เข้าเกณฑ์)",
+        "ภาควิชาอาจสัมภาษณ์/สอบ"
+      ],
+      "docs": [
+        "เหมือนป.โท รวม transcript+ปริญญาป.ตรีและป.โท; จดหมายแนะนำ 2 ฉบับ; หลักฐานภาษา; สัญชาติผู้สมัครและบิดามารดา"
+      ],
+      "deadlines": [
+        { "label": "รอบ Spring 2027 (ปิดแล้ว): ปิด 9 ก.ค. 2026", "date": "2026-07-09", "note": "รอบ Fall 2027 ยังไม่ประกาศ; ปี 2029 ยังไม่เกี่ยวข้อง" }
+      ],
+      "fees": "ค่าสมัคร 90,000 KRW; ค่าเล่าเรียนภาคแรก College of Engineering 3,997,000 KRW (ปี 2026). GKS: ยกเว้นค่าเล่าเรียน 6 ภาค (PhD) + 1,400,000 KRW/เดือน (ตามหน้าทุน ปรับปรุงปี 2023). ไม่ได้ระบุว่านักศึกษาปริญญาเอกที่ SNU ได้เงินเดือนทุกคน — แล็บมีทุนวิจัยต่างกัน",
+      "how": "เหมือนป.โท: ติดต่อภาควิชาเรื่องที่ปรึกษา/วิชาภาษาอังกฤษ → สมัครออนไลน์ → จดหมายแนะนำ → ผลเบื้องต้น → ส่งเอกสารจริง → ผลสุดท้าย",
+      "src": [
+        { "title": "SNU 2027 Spring Graduate Admissions Guide for International Students (PDF)", "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf" },
+        { "title": "SNU Graduate Scholarships (before application)", "url": "https://en.snu.ac.kr/admission/graduate/scholarships/before_application" }
+      ]
+    },
+    "intern": {
+      "programmes": "(1) Visiting Fellow Program ของ SNU Office of Global Affairs — Visiting Student Researcher (วีซ่า D-2-5) วิจัยระยะสั้นกับอาจารย์ SNU; (2) College of Engineering Visiting Program สำหรับนักศึกษาจากสถาบันที่ไม่ใช่คู่ เรียน 1–2 ภาคเรียนและโอนหน่วยกิตกลับ",
+      "language": [
+        "Visiting Student Researcher: ต้องมีภาษาอังกฤษหรือเกาหลีเพียงพอสำหรับงานวิจัย ถ้าหน่วยที่รับกำหนด (ไม่ระบุคะแนน)",
+        "Engineering Visiting: หน้าเว็บไม่ระบุคะแนนภาษา"
+      ],
+      "academic": [
+        "Visiting Student Researcher: ลงทะเบียนในหลักสูตรป.ตรี/ป.โท/เอกของมหาวิทยาลัยหรือสถาบันวิจัยต่างประเทศ เรียนมาแล้วอย่างน้อย 1 ภาคเรียน และได้รับเชิญจากอาจารย์ SNU",
+        "Engineering Visiting: นักศึกษาจากสถาบันที่ไม่ใช่คู่ความร่วมมือ"
+      ],
+      "special": [
+        "ต้องหาอาจารย์ SNU ผู้เป็น Host Professor ที่ตกลงก่อน — OGA ไม่จับคู่ให้ (บังคับติดต่ออาจารย์ก่อน)",
+        "ต้องผ่านขั้นตอนของหน่วยงานต้นสังกัดของอาจารย์ แล้วส่งเอกสารผ่าน Host Unit ถึง OGA",
+        "เกณฑ์ 'มหาวิทยาลัยต่างประเทศ' — Beam กำลังเรียนที่ Kookmin ในเกาหลี ต้องถาม OGA ว่านับหรือไม่"
+      ],
+      "docs": [
+        "แบบฟอร์มวีซ่า, สำเนาพาสปอร์ตอายุ ≥6 เดือน, รูปถ่าย, Research Student Confirmation Form, ใบปริญญา (ป.โทหรือสูงกว่า ตามหน้า) พร้อม apostille/รับรองสถานทูต, หลักฐานฐานะการเงิน, ใบรับรอง TB (ถ้าเกี่ยวข้อง)"
+      ],
+      "deadlines": [
+        { "label": "Visiting Student Researcher", "date": "", "note": "ไม่มีรอบตายตัว: ยื่นอย่างน้อย 2 เดือนก่อนเริ่ม" }
+      ],
+      "fees": "Campus usage fee: สาย Science/Engineering/Medicine 6,000 KRW/วัน (ต่ำกว่า 30 วัน ขั้นต่ำ 200,000 KRW); จ่ายครบก่อนเริ่มวิจัย ไม่คืน; ไม่มีเงินเดือนในหน้าทางการ. Engineering Visiting: จ่ายค่าเล่าเรียนให้ SNU โดยตรง",
+      "how": "ติดต่ออาจารย์ SNU ให้ตกลงเป็น Host → ภาควิชา/Host Unit ดำเนินขั้นตอนภายใน → ส่งเอกสารถึง OGA → รับเอกสารทางการ → ขอวีซ่า D-2-5 → ลงทะเบียน/orientation. Engineering Visiting: ติดต่อ incoming@snu.ac.kr / +82-2-880-8634",
+      "src": [
+        { "title": "SNU OGA — Visiting Fellow Program (Visiting Student Researcher)", "url": "https://oga.snu.ac.kr/?p=13095" },
+        { "title": "SNU College of Engineering — Exchange/Visiting Program", "url": "https://eng.snu.ac.kr/en/prospective-students/exchnage-visiting-program" }
+      ]
+    },
+    "ug": {
+      "programmes": "Global Talent Division ป.ตรีนานาชาติ — เริ่มรับรุ่นแรกเข้า Fall 2027 (ยังเป็นแผน): ไม่ต้องเลือกสาขาตอนเข้า เรียนภาษาเกาหลีเข้มข้นและวิชาพื้นฐาน 2–3 ภาคเรียน แล้วไปสาขาใน 10 คณะ; รับประมาณ 36 คน (ไม่มี quota ตายตัว)",
+      "language": [
+        "หน้าทางการที่เปิดไม่ระบุคะแนนภาษา/วันรับสมัคร (ข่าวไม่ครอบคลุมเรื่องนี้)"
+      ],
+      "academic": [
+        "ไม่ได้อ่านเกณฑ์ของ Global Talent Division จากหน้าทางการ"
+      ],
+      "special": [
+        "ข้อมูลทั้งหมดมาจากรายงานข่าว Korea Herald ณ ปี 2026: สัดส่วนทุนและค่าเล่าเรียนยังไม่ถูกกำหนดเป็นทางการ"
+      ],
+      "docs": [
+        "ไม่ได้อ่านรายการเอกสาร"
+      ],
+      "deadlines": [],
+      "fees": "ข่าวระบุข้อเสนอ: ยกเว้นค่าเล่าเรียนเต็ม + 1,000,000 KRW/เดือน ค่าครองชีพ ประมาณ 3 ภาคเรียนแรก (ยังไม่ final; SNU อาจเก็บค่าเล่าเรียนนักศึกษาต่างชาติสูงกว่านักศึกษาเกาหลี)",
+      "how": "รอประกาศ Global Talent Division ที่ en.snu.ac.kr/admission (ยังไม่พบประกาศรอบ Fall 2027)",
+      "src": [
+        { "title": "Korea Herald: SNU Global Talent Division (fall 2027 intake)", "url": "https://www.koreaherald.com/article/10930755" },
+        { "title": "SNU Admissions (English)", "url": "https://en.snu.ac.kr/admission" }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Graduate Scholarship for Foreign Students (GSFS)",
+      "levels": ["ms", "phd"],
+      "amount": "อย่างน้อย 500,000 KRW ต่อเดือน (ตามไกด์เขียน 'per year' แต่หน้าทุนเขียนต่อเดือน; จำนวนและระยะเวลาต่างกันตามคณะ)",
+      "covers": "ยกเว้นค่าเล่าเรียนเต็มสูงสุด 4 ภาคเรียน (หน้าทุนระบุประมาณ 20 คน)",
+      "eligibility": "ผู้สมัคร International Admission I ที่ไม่เคยลงทะเบียนหรือจบจากสถาบันการศึกษาใดในเกาหลีมาก่อน; คณะ/ประเทศที่เข้าเกณฑ์เปลี่ยนทุกภาคเรียน",
+      "special": "Beam ไม่เข้าเกณฑ์สำหรับ ป.โท/เอก เพราะจบหรือเรียนที่ Kookmin; ติ๊กขอทุนในช่องสมัครออนไลน์",
+      "deadline": "2026-07-09",
+      "deadline_note": "ภายในช่วงสมัครของแต่ละภาคเรียน (รอบ Spring 2027 ปิด 9 ก.ค. 2026)",
+      "url": "https://en.snu.ac.kr/admission/graduate/scholarships/before_application"
+    },
+    {
+      "name": "SNU President Fellowship Program (SPF)",
+      "levels": ["phd"],
+      "amount": "1,500,000–2,000,000 KRW ต่อเดือน นาน 3–4 ปี",
+      "covers": "ยกเว้นค่าเล่าเรียนเต็มสูงสุด 6 ภาคเรียน + ตั๋วเครื่องบินไป-กลับ + ประกันสุขภาพ + เรียนภาษาเกาหลี + ค่าเลี้ยงดูบุตร",
+      "eligibility": "ผู้สมัคร PhD แบบ Admission I ที่เป็นอาจารย์สอนในมหาวิทยาลัยของประเทศกำลังพัฒนาโดยยังไม่มี PhD; ลำดับความสำคัญเอเชีย แอฟริกา อเมริกาใต้ (~8 คน/ภาคเรียน)",
+      "special": "Beam ไม่น่าเข้าเกณฑ์ (ไม่ใช่อาจารย์มหาวิทยาลัยที่ไม่มี PhD)",
+      "deadline": "2026-07-09",
+      "deadline_note": "ภายในช่วงรับสมัครของแต่ละภาคเรียน",
+      "url": "https://en.snu.ac.kr/admission/graduate/scholarships/before_application"
+    },
+    {
+      "name": "Global Korea Scholarship (GKS) — ที่ SNU",
+      "levels": ["ms", "phd"],
+      "amount": "1,400,000 KRW ต่อเดือน (รวมค่าครองชีพ ตำรา ประกัน ฯลฯ)",
+      "covers": "ยกเว้นค่าเล่าเรียน 4 ภาคเรียน (ป.โท) / 6 ภาคเรียน (PhD) + ตั๋วเครื่องบินไป-กลับชั้นประหยัด 1 ครั้ง + เรียนภาษาเกาหลี 1 ปี",
+      "eligibility": "นักศึกษาต่างชาติสมัครบัณฑิตศึกษา SNU; ต้องได้ TOPIK 3 ภายใน 1 ปีเพื่อเข้าหลักสูตรปริญญา (ผ่านมหาวิทยาลัยหรือสถานทูต; หน้าทุนปรับปรุงปี 2023 อาจเปลี่ยน)",
+      "special": "Beam เป็น GKS อยู่แล้ว — หน้าไม่ระบุกฎสำหรับผู้เคยรับ GKS สมัคร GKS ซ้ำสำหรับ PhD; จำนวน ~40–60 คนต่อปี",
+      "deadline": "",
+      "deadline_note": "รับสมัครเดือนกุมภาพันธ์ของทุกปี",
+      "url": "https://en.snu.ac.kr/admission/graduate/scholarships/before_application"
+    },
+    {
+      "name": "SNU Visiting Fellow Program — Visiting Student Researcher",
+      "levels": ["intern"],
+      "amount": "ไม่มีเงินสนับสนุนในหน้าทางการ (นักศึกษาจ่าย campus usage fee 6,000 KRW/วัน สายวิทย์/วิศวะ)",
+      "covers": "สถานะ D-2-5 และสิทธิ์ใช้พื้นที่/ห้องแล็บตามที่ Host Professor ตกลง",
+      "eligibility": "นักศึกษาป.ตรี/ป.โท/เอกที่ต่างประเทศ เรียนมา ≥1 ภาคเรียน ได้รับเชิญจากอาจารย์ SNU",
+      "special": "ต้องมี Host Professor เอง ไม่มีระบบจับคู่",
+      "deadline": "",
+      "deadline_note": "ยื่นอย่างน้อย 2 เดือนก่อนเริ่ม",
+      "url": "https://oga.snu.ac.kr/?p=13095"
+    }
+  ],
+  "unverified": [
+    "ไกด์ Fall 2027 ของบัณฑิต SNU ยังไม่ประกาศ; ตัวอย่างเกณฑ์ 'ภายใน 31 ส.ค.' และวันสมัครช่วงต้น มี.ค. อ้างอิงไกด์ Fall 2026 (3–5 มี.ค. 2026) ไม่ใช่ปี 2027",
+    "GSFS: ไกด์เขียน 'KRW 500,000 per year' ส่วนหน้า scholarships เขียนต่อเดือน (ขัดกัน); สิทธิ์ GSFS สำหรับผู้เคยเรียนในเกาหลี: ไกด์ระบุชัดว่าไม่เข้าเกณฑ์",
+    "ไม่ทราบกฎของ GKS ที่ห้ามหรืออนุญาตให้ผู้เคยรับ GKS-G สมัครซ้ำเมื่อไปเรียนระดับเอก — ต้องถาม NIIED/SNU",
+    "ข้อกำหนดติดต่ออาจารย์ก่อนสมัคร ผลงานตีพิมพ์ research proposal และกฎ Combined Master's & Doctoral ของแต่ละภาควิชาวิศวกรรม: ไม่ได้เปิดหน้าภาควิชา (ไกด์และ FAQ ไม่กล่าวถึง)",
+    "ค่าเล่าเรียน 3,997,000 KRW ในตารางเป็นปี 2026 และไกด์ภาษาอังกฤษไม่แยกค่าแรกเข้าใหม่",
+    "Postdoc และงาน research engineer/staff ที่ SNU: ผลค้นหาพบเฉพาะประกาศรายแล็บ (ไม่ใช่หน้าทางการระดับมหาวิทยาลัย) จึงไม่ใส่ level postdoc/job; SNU ไม่ใช่หนึ่งใน 4 สถาบันหลักของ InnoCORE",
+    "ป.ตรี SNU Global Talent Division: มีเฉพาะข่าว Korea Herald ที่ SNU เองกล่าวว่ายังไม่ final; ไม่พบประกาศรับสมัครทางการ",
+    "Summer/International Summer Program ของ SNU: ผลค้นหาเจอเอกสารปี 2024 ที่ไม่ได้เปิดอ่าน จึงไม่ใส่",
+    "FAQ ที่เปิดอ่านเน้นป.ตรี ปรับปรุงปี 2021; ใช้เฉพาะข้อเรื่องค่าสมัคร 90,000 KRW ไม่ยกเว้น และเกณฑ์ภาษาที่ตรงกับไกด์"
+  ]
+}

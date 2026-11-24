@@ -1,0 +1,21 @@
+{
+  "inst": "googledm",
+  "checked": "2026-11-24",
+  "items": [
+    {
+      "level": "phd",
+      "what": "Google PhD Fellowship โซน East Asia: จำนวนผู้ถูกเสนอชื่อสูงสุดต่อมหาวิทยาลัย",
+      "value": "มหาวิทยาลัยเสนอชื่อได้ไม่เกิน 3 คน; ทุน 1 ปี USD 10K",
+      "year": "2026",
+      "official": true,
+      "note": "ไม่ใช่อัตราการรับ; หน้าทางการไม่ระบุจำนวนผู้ได้รับทุนรวมหรือจำนวนผู้สมัคร",
+      "src": {"title": "Google PhD Fellowship", "url": "https://research.google/programs-and-events/phd-fellowship/"}
+    }
+  ],
+  "signals": [
+    "Google PhD Fellowship ต้องผ่านการเสนอชื่อจากมหาวิทยาลัย (ด่านแรกคือภาควิชาของคุณเลือกคุณ)",
+    "Student Researcher Program ระบุว่าพิจารณาข้ามทีม AI ของ Google ตามระดับปริญญาและที่ตั้ง ไม่การันตีทีมหุ่นยนต์"
+  ],
+  "read": "ประเมินว่า Google PhD Fellowship เกาหลีเป็นไปได้หากเข้า PhD ปี 2029 และอาจารย์เสนอชื่อ แต่จำนวนเงิน USD 10K เป็นเงินเสริม ไม่ใช่ทุนเต็ม; Student Researcher ระดับ MS/PhD เป็นเส้นทาง intern ที่ชัดที่สุดแต่ไม่มีตัวเลขการแข่งขันที่เปิดเผย",
+  "unverified": ["ไม่พบจำนวนผู้สมัคร/ผู้ได้รับทุน PhD Fellowship หรืออัตราการรับ Student Researcher อย่างเป็นทางการ", "ไม่ได้ตรวจบล็อกประกาศผู้ได้รับทุน (โควต้าการค้นเว็บหมด)"]
+}

@@ -1,0 +1,79 @@
+{
+  "inst": "mpiis",
+  "checked": "2026-11-24",
+  "levels": {
+    "phd": {
+      "programmes": "International Max Planck Research School for Intelligent Systems (IMPRS-IS) — an interdisciplinary doctorate run by MPI-IS together with the University of Stuttgart and the University of Tübingen (part of Cyber Valley). Fields announced: AI, Machine Learning, Control Systems and Optimization, Robotics and Human-Robot Interaction, Soft Robotics and Materials, Computer Vision, etc. Entirely in English; another option: the Max Planck ETH Center for Learning Systems (CLS) doctoral fellowship",
+      "language": [
+        "IMPRS-IS: non-native speakers must show evidence of English — TOEFL or other evidence such as having studied/worked in an English-language environment, or having written a thesis/papers in English; the official page states no minimum score",
+        "IMPRS-IS: GRE is optional",
+        "CLS: must speak and write English well; TOEFL/GRE not required, other evidence may replace them (studying/working in English or an English thesis)"
+      ],
+      "academic": [
+        "Must have a master's degree (already obtained or expected soon) in Engineering, Computer Science, Cognitive Science, Mathematics, Control Theory, Neuroscience, Materials Science, Physics or a related field",
+        "CLS: must have an 'excellent' master's degree (obtained or expected); those with only a bachelor's are not eligible; the master's must be completed before the contract starts",
+        "The official pages state no minimum grade, age limit or ranking of the previous university"
+      ],
+      "special": [
+        "IMPRS-IS: no need to contact professors before applying — list the faculty you are interested in on the portal; faculty can be main or co-supervisors while associated faculty can only be co-supervisors",
+        "IMPRS-IS: the official page sets no publication requirement (the CV should list publications if any; work/portfolio is a supplementary document)",
+        "IMPRS-IS: a 2-page motivation letter and an interview in Stuttgart/Tübingen — IMPRS-IS pays interview travel costs",
+        "IMPRS-IS: AI policy — AI may be used to polish language/style but not to generate ideas or original content",
+        "CLS: requires a 12-month exchange at the partner on the other side (ETH Zurich or Max Planck); per the 2025 call, you register at ETH and receive the degree from ETH"
+      ],
+      "docs": [
+        "CV (education, experience, publications, presentations, awards) and unofficial transcripts from every university",
+        "2-page motivation letter (why IMPRS-IS, topics of interest) and a list of faculty you want to work with",
+        "3 referees (names and emails) — they submit their letters themselves through the system before the deadline; emphasise current/former research supervisors",
+        "Evidence of English (if needed); optional: GRE, thesis/papers/portfolio",
+        "CLS: degree certificate and transcript, motivation letter, CV, 2-3 references through the online system (not accepted by email or post)"
+      ],
+      "deadlines": [
+        {"label": "IMPRS-IS 2027 intake (starting February 2027 or later)", "date": "2026-11-15", "note": "Once a year; the portal reopens in September (the following year); the deadline is end of day AoE"},
+        {"label": "CLS 2026 intake (announced 2025)", "date": "2025-11-05", "note": "23:59 CET; the 2027 intake is closed (the web page gives no date), the next round is Fall 2027, which normally opens September-October"}
+      ],
+      "fees": "No application fee or tuition found on the pages read; students are employees and receive a salary under an employment contract (see scholarships)",
+      "how": "Choose faculty matching legged/RL/control (e.g. C. David Remy, Georg Martius, who are on the 2025 faculty list) → submit the online application on the IMPRS-IS portal before the mid-November deadline → professors/staff select → interview in Stuttgart/Tübingen → receive an employment contract. For the autumn 2029 intake, apply in November 2028 (once-a-year cycle)",
+      "src": [
+        {"title": "IMPRS-IS application", "url": "https://imprs.is.mpg.de/application"},
+        {"title": "IMPRS-IS FAQ", "url": "https://imprs.is.mpg.de/faqs"},
+        {"title": "IMPRS-IS 2025 recruitment ad", "url": "https://www.isa.uni-stuttgart.de/dokumente/IMPRS-IS_2025_Recruitment_Ad.pdf"},
+        {"title": "CLS doctoral programme", "url": "https://learning-systems.org/apply"},
+        {"title": "CLS 2025 call (connectionists)", "url": "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/2025-September/043549.html"}
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "IMPRS-IS doctoral employment contract",
+      "levels": ["phd"],
+      "amount": "At least 75% of E13 on the TVöD/TV-L scale (current FAQ page); no euro amount stated",
+      "covers": "A full-time employment contract for the first three years, renewable; Max Planck states in general that doctoral research contracts run 3 years, extendable by 1 year, with a minimum pay of nearly 2,700 euros gross/month per the mpg.de page (a general Max Planck figure, not specific to IMPRS-IS)",
+      "eligibility": "Master's in a related field; competitive selection; no nationality restriction on the pages read",
+      "special": "An employment contract under Max Planck and partner university rules; no bond/service obligation found; no visa requirement found on the IMPRS-IS pages",
+      "deadline": "2026-11-15",
+      "deadline_note": "2027 intake; once a year",
+      "url": "https://imprs.is.mpg.de/faqs"
+    },
+    {
+      "name": "Max Planck ETH Center for Learning Systems (CLS) doctoral fellowship",
+      "levels": ["phd"],
+      "amount": "Not stated on the pages read (announced as 'fully funded')",
+      "covers": "Full funding; requires a 12-month exchange between ETH Zurich and Max Planck; start as early as about 1 April and as late as November",
+      "eligibility": "An excellent master's (obtained or expected) in a related field, interest in fundamental research in ML, robotics, computer vision; good English",
+      "special": "Requires a co-supervisor on the other side (ETH and Max Planck/ELLIS); online application only",
+      "deadline": "",
+      "deadline_note": "The 2027 round is closed, date not stated on the page; the next round is Fall 2027 (normally Sep-Oct; the previous round was 5 Nov 2025)",
+      "url": "https://learning-systems.org/apply"
+    }
+  ],
+  "unverified": [
+    "IMPRS-IS salary amount in euros: the current FAQ says 75% of E13 but earlier search results had a figure of 65% (a different version) — confirm with imprs@is.mpg.de",
+    "Minimum English requirement (TOEFL/IELTS score) not stated",
+    "Application fee, tuition, visa and special conditions for applicants from outside the EU/Thai nationals are not stated on the IMPRS-IS pages (contact imprs@is.mpg.de)",
+    "MPI-IS internships (RIGI internship) and postdocs: the is.mpg.de website has a bot check and the cyber-valley page cannot be opened, so conditions were not confirmed",
+    "ms/ug/job levels: MPI-IS is a research institute; no readable official route found",
+    "The IMPRS-IS advertisement page (2027 PDF) could not be read; the 2025 call was used to confirm the faculty list and general content",
+    "Minimum grade/age/university ranking not stated"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "inst": "hit",
+  "checked": "2026-11-24",
+  "city": "Harbin",
+  "currency": "CNY",
+  "monthly": {
+    "rent": {
+      "low": 800,
+      "high": 800,
+      "note": "HIT (หน้าอัปเดต 2025-07-10): ที่พัก 800 หยวน/เตียง/เดือน ไม่รวมไฟ น้ำ อินเทอร์เน็ต; หน้าเก่าอีกหน้าระบุ 600"
+    },
+    "food": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "transport": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "insurance": {
+      "low": 67,
+      "high": 67,
+      "note": "ประกัน 400 หยวนต่อภาคเรียน ÷6 เดือน (สมมติ 6 เดือน)"
+    },
+    "phone": {
+      "low": null,
+      "high": null,
+      "note": ""
+    },
+    "other": {
+      "low": null,
+      "high": null,
+      "note": ""
+    }
+  },
+  "official_total": "",
+  "official": true,
+  "tax": {
+    "stipend_taxed": null,
+    "salary_deduction_pct": null,
+    "note": "ไม่พบหน้าทางการเรื่องภาษีของเงินทุน/เงินเดือนที่เกี่ยวข้อง"
+  },
+  "one_off": [],
+  "src": [
+    {
+      "title": "Harbin Institute of Technology - Accommodation / insurance",
+      "url": "https://en.hit.edu.cn/2025/0710/c11960a238526/page.htm"
+    }
+  ],
+  "unverified": [
+    "ไม่พบค่าอาหาร/เดินทาง/โทรศัพท์ที่เป็นทางการ",
+    "ช่วงค่าหอ 800-1,000 พบเฉพาะในผลค้นหาของโบรชัวร์ปริญญาตรี ไม่ได้ใช้"
+  ]
+}

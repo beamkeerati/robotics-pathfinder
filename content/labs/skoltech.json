@@ -1,0 +1,63 @@
+{
+  "inst": "skoltech",
+  "directory": {"title": "Skoltech – Center for Engineering Systems and Sciences (รายชื่อ laboratories)", "url": "https://skoltech.ru/en/center/engineering"},
+  "checked": "2026-11-24",
+  "labs": [
+    {
+      "id": "isrlab",
+      "name": "Intelligent Space Robotics Laboratory (ISR Lab)",
+      "pi": "Dzmitry Tsetserukou",
+      "dept": "Center for Engineering Systems and Sciences",
+      "url": "https://skoltech.ru/en/laboratories/intelligent-space-robotics-laboratory",
+      "fields": ["humanoid", "manipulation", "aerial", "hri", "rl", "driving"],
+      "fit": "medium",
+      "focus": "แล็บหุ่นยนต์ที่กว้างมาก: ควบคุมและนำทาง UAV, หุ่นยนต์ล้อและหุ่นยนต์เดิน, humanoid และหุ่นยนต์สุนัข, cobot, haptic/VR, heterogeneous swarm และโมเดล LLM/VLA สำหรับหุ่นยนต์ (เช่น Prometheus teleoperation สำหรับ manipulator/humanoid, UAV-VLA, RaceVLA, CognitiveOS) ข่าวของ Skoltech ไม่ได้ระบุว่ามีกลุ่ม legged locomotion โดยเฉพาะ",
+      "members": "ไม่พบข้อมูลบนเว็บ (หน้าแล็บมีแท็บ Faculty/Research Scientists/Students แต่ไม่แสดงรายชื่อหรือจำนวน เห็นแค่หัวหน้าแล็บ)",
+      "members_n": null,
+      "intl": "เว็บไซต์เป็นภาษาอังกฤษ; มีความร่วมมือกับ IISER Bhopal และ Hamad bin Khalifa University (จากข่าว Skoltech)",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "หน้าแล็บมีหัวข้อ 'MSc and PhD studies' แต่เนื้อหาไม่ปรากฏ; ช่องทางเดียวที่ระบุคืออีเมลหัวหน้าแล็บ d.tsetserukou@skoltech.ru ควรสมัครผ่านโปรแกรม MSc/PhD ของ Skoltech แล้วเขียนหาอาจารย์ก่อน",
+      "levels": ["ms", "phd"],
+      "recent": ["Intelligent Space Robotics Lab: 2 papers at ICRA 2026 (ข่าว Skoltech)", "4 papers accepted at IROS 2026 (ข่าว Skoltech)", "UAV-VLA / RaceVLA / METDrive / HoverAI / GuideTouch (โครงการที่ระบุในข่าว Skoltech)"],
+      "src": [
+        {"title": "ISR Lab page", "url": "https://skoltech.ru/en/laboratories/intelligent-space-robotics-laboratory"},
+        {"title": "Skoltech news: swarm robotics, UAV control, autonomous driving", "url": "https://skoltech.ru/en/news/swarm-robotics-simplified-uav-control-and-autonomous-driving-research-and-projects-skoltech-roboticists"},
+        {"title": "Center for Engineering Systems and Sciences", "url": "https://skoltech.ru/en/center/engineering"}
+      ],
+      "unverified": ["จำนวนสมาชิกและรายชื่อ", "alumni ไปไหน", "รายละเอียดการรับ MSc/PhD ของแล็บ", "มี legged locomotion จริงหรือไม่ (หน้าแล็บบอกแค่ 'humanoid robots and robotic dogs')"]
+    },
+    {
+      "id": "mobilerobotics",
+      "name": "Mobile Robotics Lab (Skoltech)",
+      "pi": "Gonzalo Ferrer",
+      "dept": "Skoltech (Center for Engineering Systems and Sciences)",
+      "url": "https://sites.skoltech.ru/mobilerobotics/",
+      "fields": ["slam", "planning", "perception", "rl"],
+      "fit": "low",
+      "focus": "มุ่งสู่ความเป็นอัตโนมัติเต็มรูปแบบของหุ่นยนต์เคลื่อนที่: sensor fusion, point cloud alignment, 3D mapping / localization / SLAM, visual odometry, path planning, human motion prediction, RL และ uncertainty estimation; โครงการ เช่น EgoWalk (dataset นำทางหุ่นยนต์), social robot navigation แบบ constrained optimization",
+      "members": "หัวหน้า/faculty 1 · researcher 2 · PhD 13 · MS 13 · รวม 29 คน (นับจากหน้า People); PhD จบแล้ว 6 คน",
+      "members_n": 29,
+      "intl": "เว็บเป็นภาษาอังกฤษ; รายชื่อนักศึกษามีชื่อต่างชาติหลายคน แต่ไม่ได้ระบุสัญชาติ",
+      "alumni": "หน้า People นับ PhD graduates 6 คน (2022–2025) และ past members ราว 46 คน (MSc/วิศวกร/นักวิจัย/intern ปี 2019–2025) แต่ไม่ระบุว่าไปทำงานที่ไหน",
+      "join": "ส่งอีเมลหาศาสตราจารย์ Ferrer พร้อมสรุปความสนใจและ CV (สำหรับ MSc/ปริญญาตรีของ Skoltech) หรือส่ง motivation letter + CV เพื่อเข้าร่วมแล็บ; ไม่มีตำแหน่งเปิดเฉพาะ; รายชื่อนักศึกษา MS มีสาขา AI Robotics",
+      "levels": ["ms", "phd"],
+      "recent": ["EgoWalk: A Multimodal Dataset for Robot Navigation in the Wild", "Unified Promptable Panoptic Mapping with Dynamic Labeling Using Foundation Models", "Social robot navigation through constrained optimization (uncertainty-based objectives, sim and real)"],
+      "src": [
+        {"title": "Lab home", "url": "https://sites.skoltech.ru/mobilerobotics/"},
+        {"title": "People page", "url": "https://sites.skoltech.ru/mobilerobotics/people/"},
+        {"title": "Positions page", "url": "https://sites.skoltech.ru/mobilerobotics/positions/"},
+        {"title": "Research page", "url": "https://sites.skoltech.ru/mobilerobotics/research/"}
+      ],
+      "unverified": ["ตำแหน่งงานของ alumni", "หุ่นยนต์/แพลตฟอร์มที่ใช้ (หน้าเว็บไม่ระบุ)", "ตำแหน่งหัวหน้าแล็บ (หน้าเว็บไม่ระบุตรง ๆ; Ferrer เป็น faculty คนเดียวและเป็นผู้รับอีเมลสมัคร)"]
+    }
+  ],
+  "funding": [
+    "ทุนเรียน MSc: ค่าครองชีพ 'เริ่มต้นที่ 40,000 รูเบิล/เดือน' (หน้า admissions ทางการของ Skoltech; ได้จากการคัดเลือกแข่งขัน)",
+    "ทุนเรียน PhD: ค่าครองชีพ 'เริ่มต้นที่ 75,000 รูเบิล/เดือน' (หน้า admissions ทางการ)",
+    "นักศึกษาต่างชาติมีประกันตามนโยบายของ Skoltech (หน้า admissions); ผลค้นหาระบุว่า FAQ บอกว่าผู้ที่ได้รับเข้าเรียน MSc/PhD ได้ค่าเล่าเรียนเต็มจำนวน และไม่ต้องสมัครทุนแยก แต่ยังเปิดอ่านหน้า FAQ โดยตรงไม่ได้ จึงยังไม่ยืนยันเรื่องค่าเล่าเรียน"
+  ],
+  "funding_src": [
+    {"title": "Skoltech admissions", "url": "https://skoltech.ru/en/admissions"}
+  ],
+  "notes": "หน้า admissions ระบุว่ารอบรับสมัคร MSc/PhD ปัจจุบันปิดแล้ว ให้กลับมาดูช่วงฤดูใบไม้ร่วงสำหรับการเข้าเรียนปี 2027; มีหลักสูตร 'MSc: AI Robotics' และ 'MSc: Engineering Systems: Aerospace, Robotics, and Digital Engineering' แต่ไม่มี PhD เฉพาะ robotics ที่ลิสต์ไว้; ไม่พบแล็บ legged locomotion/RL locomotion โดยตรงที่ Skoltech จึงเหมาะเป็นตัวเลือกเสริม; สถาบันตั้งอยู่ในรัสเซีย ควรตรวจเรื่องวีซ่า/การเดินทาง/ข้อจำกัดความร่วมมือระหว่างประเทศแยกต่างหาก (ไม่ได้ตรวจในงานนี้)"
+}

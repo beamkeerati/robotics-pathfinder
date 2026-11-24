@@ -1,0 +1,14 @@
+{
+  "inst": "nus",
+  "checked": "2026-11-24",
+  "items": [],
+  "signals": [
+    "One research group at NUS (Sartoretti) does not take students directly; entry goes through the department's admission process (merit-based) and mass-emailing is not allowed (from content/labs/nus.json)"
+  ],
+  "read": "No figures found, so this cannot be assessed, but the lab's signals say applicants must go through the department first rather than contacting a professor directly",
+  "unverified": [
+    "Number of President's Graduate Fellowships per year (the web page says only that it is limited)",
+    "Applicant-to-admit ratio for PhD at the College of Design and Engineering",
+    "AISG PhD Fellowship statistics (a university-nomination system; cohort size not found)"
+  ]
+}
