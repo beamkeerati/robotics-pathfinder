@@ -1,3 +1,6 @@
+<!-- v15c (2026-11-25): globe style F gets close-up detail — 10° OSM patches near institutes (gp_*.webp, 128 px/°) draped over the sphere when the camera is near -->
+<!-- v15b (2026-11-25): globe style F · OpenStreetMap (globe_osm_{8k,4k}.webp from scripts/build_osm.py globe); globe buttons list only styles whose texture exists (map.js globes) -->
+<!-- v15 (2026-11-25): OpenStreetMap base for the แผนที่ style — OSM data (OpenFreeMap vector tiles, Liberty layers in OSM Carto colours, no text) rendered by scripts/build_osm.py into osm_*.webp in the Natural Earth projection; three levels (world · regions · near institutes) loaded by zoom; terrain base loads only in terrain style; attribution on the map -->
 <!-- v13 (2026-11-24): responsive pass tested at 2560, 1920, 1366, iPad landscape/portrait, 390 and 360 px — fluid root font + column (clamp), rem sizes, map markers scale with it, touch-sized controls under pointer:coarse, 5 compact view tiles on phones, sticky first table column -->
 <!-- v12 (2026-11-24): globe styles A Atlas · B Street · C Night · D Political · E Terrain HD (scripts/build_globe.py -> globe_<style>_{8k,4k}.webp + globe_lines.js); flat styles are unlit, coast/border/graticule are 3D line segments so they stay sharp -->
 <!-- v11 (2026-11-24): globe map style (three.js r128 loaded on demand from cdnjs; globe.webp equirectangular texture; drag to rotate with inertia, slow idle spin, great-circle arcs, logo pins that become dots when zoomed out, shared popup); map style is a 3-way switch แผนที่ / ภูมิประเทศ / ลูกโลก -->
@@ -26,6 +29,7 @@
   --shadow-2:0 4px 14px -4px rgba(23,38,60,.14),0 16px 36px -16px rgba(23,38,60,.22);
   /* the map is a picture of the Earth in both themes; these tune what is drawn over it */
   --ms-water:#a9d4f0; --ms-land:#f6f4ee; --ms-coast:#7fb4dc; --ms-border:#b9b2cc;
+  --osm-sea:#aad3df; --osm-land:#f2efe9; --osm-filter:none;
   --m-ink:#14263a; --m-halo:rgba(255,255,255,.85); --m-coast:rgba(24,58,92,.5); --m-border:rgba(74,52,84,.55); --m-label:rgba(24,40,62,.72); --m-bright:1; --m-sat:1.06;
 }
 @media (prefers-color-scheme: dark){
@@ -37,6 +41,7 @@
     --shadow:0 12px 34px rgba(0,0,0,.45); --shadow-s:0 1px 2px rgba(0,0,0,.35),0 2px 8px -2px rgba(0,0,0,.3); color-scheme:dark;
     --shadow-2:0 4px 14px -4px rgba(0,0,0,.5),0 16px 36px -16px rgba(0,0,0,.6);
     --ms-water:#0d1a2c; --ms-land:#222e3f; --ms-coast:#35557c; --ms-border:#4a566b;
+    --osm-sea:#304146; --osm-land:#24231f; --osm-filter:invert(.9) hue-rotate(180deg) saturate(.55) brightness(.92);
     --m-ink:#EAF2FF; --m-halo:rgba(6,14,26,.88); --m-coast:rgba(170,205,240,.42); --m-border:rgba(226,206,236,.42); --m-label:rgba(226,236,250,.78); --m-bright:.5; --m-sat:.82;
   }
 }
@@ -48,6 +53,7 @@
   --shadow:0 12px 34px rgba(0,0,0,.45); --shadow-s:0 1px 2px rgba(0,0,0,.35),0 2px 8px -2px rgba(0,0,0,.3); color-scheme:dark;
     --shadow-2:0 4px 14px -4px rgba(0,0,0,.5),0 16px 36px -16px rgba(0,0,0,.6);
     --ms-water:#0d1a2c; --ms-land:#222e3f; --ms-coast:#35557c; --ms-border:#4a566b;
+    --osm-sea:#304146; --osm-land:#24231f; --osm-filter:invert(.9) hue-rotate(180deg) saturate(.55) brightness(.92);
     --m-ink:#EAF2FF; --m-halo:rgba(6,14,26,.88); --m-coast:rgba(170,205,240,.42); --m-border:rgba(226,206,236,.42); --m-label:rgba(226,236,250,.78); --m-bright:.5; --m-sat:.82;
 }
 *{box-sizing:border-box}
@@ -234,6 +240,17 @@ h1{font-size:clamp(1.7rem,3.6vw,2.4rem); line-height:1.2; margin:0 0 8px; font-w
 .mappanel[data-style="map"] .lake{fill:var(--ms-water); stroke:var(--ms-coast)}
 .mappanel[data-style="map"] .maphint{color:var(--muted); text-shadow:none}
 .mappanel[data-style="map"] .arc{filter:none}
+/* "map" style on the OpenStreetMap base (content/map/osm_*.webp, scripts/build_osm.py) */
+#gOsm{filter:var(--osm-filter)} .mappanel[data-style="terrain"] #gOsm{display:none}
+.mappanel[data-osm][data-style="map"]{background:var(--osm-sea)}
+.mappanel[data-osm][data-style="map"] .water{fill:var(--osm-sea)} .mappanel[data-osm][data-style="map"] .landfill{fill:var(--osm-land)}
+.mappanel[data-osm][data-style="map"] .earth,.mappanel[data-osm][data-style="map"] .coast,.mappanel[data-osm][data-style="map"] .border,
+.mappanel[data-osm][data-style="map"] .lake,.mappanel[data-osm][data-style="map"] .river{display:none}
+.mappanel[data-osm][data-style="map"] .maphint,.osmattr ~ .maphint{bottom:76px}
+.osmattr{position:absolute; right:12px; bottom:50px; z-index:2; font-size:.62rem; line-height:1.35; padding:2px 8px; border-radius:999px; white-space:nowrap;
+  background:color-mix(in srgb,var(--panel) 82%,transparent); color:var(--muted)}
+.osmattr a{color:inherit; text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
+@media (max-width:640px){ .osmattr{position:static; display:block; width:fit-content; max-width:calc(100% - 24px); margin:6px 12px 0 auto; padding:0; background:none; white-space:normal; text-align:right} }
 .city text{font-family:var(--f); font-size:9.5px; font-weight:500; fill:var(--m-label); paint-order:stroke; stroke:var(--m-halo); stroke-width:2.4px; stroke-linejoin:round; pointer-events:none}
 .city.cap text{font-weight:700} .city circle{fill:var(--m-halo); stroke:var(--m-label); stroke-width:1; vector-effect:non-scaling-stroke}
 @keyframes pinin{from{opacity:0}}
@@ -254,7 +271,7 @@ h1{font-size:clamp(1.7rem,3.6vw,2.4rem); line-height:1.2; margin:0 0 8px; font-w
 .gpin:focus-visible{outline:2px solid #fff; outline-offset:2px; border-radius:10px}
 .globe .maphint{color:rgba(226,236,250,.8); text-shadow:0 1px 3px rgba(0,0,0,.6); background:none}
 .globe[data-ink="dark"] .gpin span{color:#14263a; text-shadow:0 0 3px #fff,0 0 2px #fff,0 0 1px #fff}
-.globe[data-ink="dark"] .maphint{color:#3d5068; text-shadow:none}
+.globe[data-ink="dark"] ~ .maphint{color:#3d5068; text-shadow:none}   /* the hint is a sibling of .globe, not inside it */
 .gstyles{position:absolute; left:12px; bottom:12px; display:flex; flex-wrap:wrap; gap:5px; align-items:center; max-width:calc(100% - 300px); padding:6px 8px; border-radius:14px; border:1px solid var(--line); background:color-mix(in srgb,var(--panel) 90%,transparent); backdrop-filter:blur(6px)}
 .gstyles b{font-size:.68rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-right:2px}
 .gstyles button{border:1px solid var(--line); background:var(--chipbg); border-radius:999px; padding:3px 10px; font-size:.72rem; font-weight:600; color:var(--muted); cursor:pointer}
@@ -702,7 +719,18 @@ function makeEngine(svg, panel, tipEl, popEl, onSel) {
   let sel = null, wasWorld = true;
   /* sharper terrain crops, fetched the first time the view reaches them */
   const tiles = arr(MAP.earth && MAP.earth.tiles).map(([file, x, y, w, h]) => ({ file, x, y, w, h, on: false }));
-  const loadTiles = () => { if (vb[2] > 1100) return; tiles.forEach(t => { if (t.on || vb[0] > t.x + t.w || vb[0] + vb[2] < t.x || vb[1] > t.y + t.h || vb[1] + vb[3] < t.y) return;
+  /* OpenStreetMap base: levels w < r < c, each sharper; a level loads once the screen shows more device pixels per map unit than the level below holds */
+  const OP = (MAP.osm && MAP.osm.p) || {}, OLV = Object.keys(OP).sort((a, b) => OP[a] - OP[b]);
+  const osm = arr(MAP.osm && MAP.osm.tiles).map(([file, x, y, w, h, lv]) => ({ file, x, y, w, h, lv, on: false }));
+  const inView = t => !(vb[0] > t.x + t.w || vb[0] + vb[2] < t.x || vb[1] > t.y + t.h || vb[1] + vb[3] < t.y);
+  const baseEarth = svg.querySelector('image[data-href]');
+  const loadTiles = () => {
+    if (osm.length && panel.getAttribute('data-style') === 'map') { const need = scaleK() * (window.devicePixelRatio || 1);
+      osm.forEach(t => { const i = OLV.indexOf(t.lv); if (t.on || !inView(t) || (i > 0 && need <= OP[OLV[i - 1]] * 1.15)) return;
+        t.on = true; g('gOsm_' + t.lv).appendChild(el('image', { class: 'osm', href: t.file, x: t.x, y: t.y, width: t.w, height: t.h, preserveAspectRatio: 'none' })); });
+      return; }
+    if (baseEarth && !baseEarth.getAttribute('href')) baseEarth.setAttribute('href', baseEarth.getAttribute('data-href'));
+    if (vb[2] > 1100) return; tiles.forEach(t => { if (t.on || !inView(t)) return;
     t.on = true; g('gTiles').appendChild(el('image', { class: 'earth', href: t.file, x: t.x, y: t.y, width: t.w, height: t.h, preserveAspectRatio: 'none' })); }); };
   const scaleK = () => { const r = svg.getBoundingClientRect(); return Math.min(r.width / vb[2], r.height / vb[3]) || 1; };
   const U = () => (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16) / 16;   /* markers grow with the page's fluid scale */
@@ -826,10 +854,10 @@ function makeEngine(svg, panel, tipEl, popEl, onSel) {
   svg.addEventListener('pointerup', endDrag); svg.addEventListener('pointercancel', endDrag);
   svg.addEventListener('dblclick', e => { if (e.target.closest('.pin,.mchip')) return; const [x, y] = toUser(e); zoom(.5, x, y); });
   svg.addEventListener('wheel', e => { if (!e.ctrlKey && !e.metaKey) return; e.preventDefault(); const [x, y] = toUser(e); zoom(e.deltaY > 0 ? 1.25 : .8, x, y, 0); }, { passive: false });
-  const onResize = () => { relax(); layout(); };
+  const onResize = () => { relax(); layout(); loadTiles(); };
   addEventListener('resize', onResize);
   applyVB();
-  return { build, setView, zoom, select, destroy() { removeEventListener('resize', onResize); if (anim) cancelAnimationFrame(anim); } };
+  return { build, setView, zoom, select, restyle: loadTiles, destroy() { removeEventListener('resize', onResize); if (anim) cancelAnimationFrame(anim); } };
 }
 /* ------------------------------------------------------------------ globe: three.js from cdnjs, loaded the first time the globe is opened */
 let threeP = null;
@@ -845,9 +873,12 @@ const GSTYLE = {
   street:    { th: 'B · Street',     coast: 0x4f93c8, coastO: 1,   border: 0x8f88a8, borderO: .9, grat: 0x6fb0dc, gratO: .22, atm: [.45, .7, 1],    bg: LIGHTBG, ink: 'dark' },
   night:     { th: 'C · Night',      coast: 0x55e3f2, coastO: 1,   border: 0x2f86ad, borderO: .9, grat: 0x23486f, gratO: .7,  atm: [.15, .75, 1],   bg: 'radial-gradient(90% 90% at 50% 45%,#0b1c38 0%,#050c1a 55%,#01040a 100%)', ink: 'light' },
   political: { th: 'D · Political',  coast: 0x55748e, coastO: 1,   border: 0x6d6e80, borderO: .9, grat: 0x7fa4c2, gratO: .28, atm: [.5, .7, .95],   bg: LIGHTBG, ink: 'dark' },
-  terrain:   { th: 'E · Terrain HD', coast: 0x1f3c58, coastO: .7,  border: 0x4b2f55, borderO: .75, grat: 0xffffff, gratO: .16, atm: [.36, .64, 1],  bg: SPACEBG, ink: 'light', lit: true }
+  terrain:   { th: 'E · Terrain HD', coast: 0x1f3c58, coastO: .7,  border: 0x4b2f55, borderO: .75, grat: 0xffffff, gratO: .16, atm: [.36, .64, 1],  bg: SPACEBG, ink: 'light', lit: true },
+  /* OpenStreetMap data drawn by scripts/build_osm.py: coasts and borders are in the picture, so the 3D lines stay off */
+  osm:       { th: 'F · OpenStreetMap', coast: 0x8d618b, coastO: 0, border: 0x8d618b, borderO: 0, grat: 0x9aabbc, gratO: .2, atm: [.42, .72, .96], bg: LIGHTBG, ink: 'dark', osm: true }
 };
-const globeStyle = signal(GSTYLE[store.get('gstyle', 'atlas')] ? store.get('gstyle', 'atlas') : 'atlas');
+const GKEYS = Object.keys(GSTYLE).filter(k => !(MAP && MAP.globes) || MAP.globes.includes(k));   /* only styles whose texture was built */
+const globeStyle = signal(GKEYS.includes(store.get('gstyle', 'atlas')) ? store.get('gstyle', 'atlas') : 'atlas');
 const GVIEW = { world: [100, 18, 3.3], kr: [127.8, 36.2, 1.36], jp: [137.5, 36.5, 1.5], cn: [113, 33, 1.72], sea: [102, 8, 1.6], eu: [9, 50, 1.62], na: [-98, 39, 1.9], oc: [141, -30, 1.75] };
 const ll2v = (lon, lat, r) => { const ph = (lon + 180) * Math.PI / 180, la = lat * Math.PI / 180; return [-Math.cos(ph) * Math.cos(la) * r, Math.sin(la) * r, Math.sin(ph) * Math.cos(la) * r]; };
 function makeGlobe(T, host, ov, popEl, onSel) {
@@ -880,9 +911,26 @@ function makeGlobe(T, host, ov, popEl, onSel) {
       if (T.sRGBEncoding) t.encoding = T.sRGBEncoding; t.anisotropy = aniso; const m = g.lit ? lit : flat, old = [flat.map, lit.map]; flat.map = lit.map = null; m.map = t; m.needsUpdate = true; earth.material = m; old.forEach(o => o && o.dispose()); });
     coastL.material.color.copy(lin(g.coast)); coastL.material.opacity = g.coastO; borderL.material.color.copy(lin(g.border)); borderL.material.opacity = g.borderO;
     gratL.material.color.copy(lin(g.grat)); gratL.material.opacity = g.gratO; atmo.uniforms.c.value.set(g.atm[0], g.atm[1], g.atm[2]); atmo.uniforms.k.value = g.ink === 'dark' ? .55 : 1;
-    host.style.background = g.bg; host.dataset.ink = g.ink;
+    host.style.background = g.bg; host.dataset.ink = g.ink; gpGroup.visible = !!g.osm;
   }
   const arcs = new T.Group(); scene.add(arcs);
+  /* style F detail: 10° OpenStreetMap patches near institutes (128 px per degree, scripts/build_osm.py globe), draped just above the sphere
+     when the camera comes close; at most 16 stay in memory and the one needed least recently goes first */
+  const GP = arr(MAP && MAP.osm && MAP.osm.gpatch).map(([file, lon0, lat0, d]) => ({ file, lon0, lat0, d, c: new T.Vector3(...ll2v(lon0 + d / 2, lat0 + d / 2, 1)), mesh: null, busy: false, bad: false, seen: 0 }));
+  const gpGroup = new T.Group(); gpGroup.visible = false; scene.add(gpGroup); let gpN = 0;
+  const gpDrop = p => { gpGroup.remove(p.mesh); p.mesh.geometry.dispose(); p.mesh.material.map.dispose(); p.mesh.material.dispose(); p.mesh = null; };
+  const gpLoad = p => { p.busy = true; new T.TextureLoader().load(p.file, t => { p.busy = false; if (dead || p.mesh) { t.dispose(); return; }
+      if (T.sRGBEncoding) t.encoding = T.sRGBEncoding; t.anisotropy = aniso; const r = Math.PI / 180;
+      p.mesh = new T.Mesh(new T.SphereGeometry(1.0006, 24, 24, (p.lon0 + 180) * r, p.d * r, (90 - p.lat0 - p.d) * r, p.d * r), new T.MeshBasicMaterial({ map: t })); gpGroup.add(p.mesh); },
+    undefined, () => { p.busy = false; p.bad = true; }); };
+  function gpTick() {
+    if (!gpGroup.visible || !GP.length) return; gpN++;
+    const near = dist < 1.8, cosR = Math.cos(Math.min(Math.acos(1 / dist), (dist - 1) * .29 * Math.max(1, W / H) + .17));   /* the part of the globe on screen, plus half a patch */
+    let loading = GP.filter(p => p.busy).length;
+    GP.forEach(p => { const on = near && p.c.dot(camDir) > cosR; if (on) p.seen = gpN; if (p.mesh) p.mesh.visible = on;
+      if (on && !p.mesh && !p.busy && !p.bad && loading < 3) { loading++; gpLoad(p); } });
+    const live = GP.filter(p => p.mesh); if (live.length > 16) live.sort((a, b) => a.seen - b.seen).slice(0, live.length - 16).forEach(gpDrop);
+  }
   let lon = GVIEW.world[0], lat = GVIEW.world[1], dist = GVIEW.world[2], tLon = lon, tLat = lat, tDist = dist, vLon = 0, vLat = 0, sel = null, raf = 0, W = 1, H = 1, idle = 0, dead = false, view = 'world';
   const pins = INST.map(u => { const b = document.createElement('button'); b.type = 'button'; b.className = 'gpin'; b.title = `${u.full} — ${u.city}`; b.setAttribute('aria-label', u.full);
     const d = document.createElement('div'); d.className = 'd'; if (LOGOS[u.id]) { const im = document.createElement('img'); im.src = LOGOS[u.id]; im.alt = ''; d.appendChild(im); } else { const i = document.createElement('i'); i.style.fontStyle = 'normal'; i.textContent = u.nm.slice(0, 4); d.appendChild(i); }
@@ -905,7 +953,7 @@ function makeGlobe(T, host, ov, popEl, onSel) {
       else if (!reduce && !sel && view === 'world' && ++idle > 240) tLon += .035; }
     tLat = Math.max(-80, Math.min(80, tLat)); const e = reduce ? 1 : .14;
     lon += (tLon - lon) * e; lat += (tLat - lat) * e; dist += (tDist - dist) * e;
-    cam.position.set(...ll2v(lon, lat, dist)); cam.lookAt(0, 0, 0); camDir.copy(cam.position).normalize();
+    cam.position.set(...ll2v(lon, lat, dist)); cam.lookAt(0, 0, 0); camDir.copy(cam.position).normalize(); gpTick();
     renderer.render(scene, cam);
     const dots = dist > 2.25, vis = [];
     pins.forEach(p => { const facing = p.v.dot(camDir); p.on = facing > (1 / dist) + .04;
@@ -936,7 +984,7 @@ function makeGlobe(T, host, ov, popEl, onSel) {
   cv.addEventListener('wheel', e => { if (!e.ctrlKey && !e.metaKey) return; e.preventDefault(); zoom(e.deltaY > 0 ? 1.12 : .89); }, { passive: false });
   const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(size) : null; if (ro) ro.observe(host); size(); frame();
   return { build, setView, select, zoom, setStyle, setDark(d) { amb.intensity = d ? .5 : .8; sun.intensity = d ? .5 : .62; },
-    destroy() { dead = true; cancelAnimationFrame(raf); if (ro) ro.disconnect(); pins.forEach(p => p.el.remove()); [flat.map, lit.map].forEach(o => o && o.dispose()); renderer.dispose(); cv.remove(); } };
+    destroy() { dead = true; cancelAnimationFrame(raf); if (ro) ro.disconnect(); GP.forEach(p => p.mesh && gpDrop(p)); pins.forEach(p => p.el.remove()); [flat.map, lit.map].forEach(o => o && o.dispose()); renderer.dispose(); cv.remove(); } };
 }
 const MAP_STYLES = [['map', 'แผนที่'], ['terrain', 'ภูมิประเทศ'], ['globe', 'ลูกโลก']];
 function StyleSwitch() {
@@ -961,11 +1009,16 @@ function GlobeMap() {
     <div class="zoom" role="group" aria-label="ซูมลูกโลก"><button type="button" aria-label="ซูมเข้า" onClick=${() => eng.current && eng.current.zoom(.72)}>+</button>
       <button type="button" aria-label="ซูมออก" onClick=${() => eng.current && eng.current.zoom(1.38)}>−</button>
       <button type="button" aria-label="กลับมุมมองทั้งโลก" onClick=${() => { mapSel.value = null; go(''); eng.current && eng.current.setView('world'); }}>⟲</button></div>
+    ${GSTYLE[gs] && GSTYLE[gs].osm ? html`<${OsmAttr} />` : null}
     <div class="maphint">ลากเพื่อหมุนโลก · กดหมุดเพื่อดูสรุป · ดับเบิลคลิกเพื่อซูม</div>
-    <div class="gstyles" role="group" aria-label="สไตล์ลูกโลก"><b>สไตล์</b>${Object.keys(GSTYLE).map(id => html`<button type="button" aria-pressed=${String(gs === id)} onClick=${() => { globeStyle.value = id; store.put('gstyle', id); }}>${GSTYLE[id].th}</button>`)}</div>
+    <div class="gstyles" role="group" aria-label="สไตล์ลูกโลก"><b>สไตล์</b>${GKEYS.map(id => html`<button type="button" aria-pressed=${String(gs === id)} onClick=${() => { globeStyle.value = id; store.put('gstyle', id); }}>${GSTYLE[id].th}</button>`)}</div>
     <${StyleSwitch} />
     <div class="mpop" ref=${pop}><${MapPopup} /></div>
   </div>`;
+}
+/* ODbL credit, shown whenever an OpenStreetMap picture is on screen */
+function OsmAttr() {
+  return html`<div class="osmattr">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors · <a href="https://openmaptiles.org/" target="_blank" rel="noopener">© OpenMapTiles</a> · <a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a></div>`;
 }
 function MapPanel() { return mapStyle.value === 'globe' ? html`<${GlobeMap} key="globe" />` : html`<${FlatMap} key="flat" />`; }
 class MapSvg extends Component {
@@ -975,8 +1028,9 @@ class MapSvg extends Component {
     <path class="aura" d=${MAP.outline} filter="url(#soft)" />
     <g clip-path="url(#clipSheet)">
       <path class="water" d=${MAP.outline} /><path class="landfill" d=${MAP.land} />
-      ${E ? html`<image class="earth" href=${E.base[0]} x=${E.base[1]} y=${E.base[2]} width=${E.base[3]} height=${E.base[4]} preserveAspectRatio="none" />` : html`<path d=${MAP.outline} fill="#b9d3ea" /><path d=${MAP.land} fill="#e9e6d8" />`}
+      ${E ? html`<image class="earth" data-href=${E.base[0]} x=${E.base[1]} y=${E.base[2]} width=${E.base[3]} height=${E.base[4]} preserveAspectRatio="none" />` : html`<path d=${MAP.outline} fill="#b9d3ea" /><path d=${MAP.land} fill="#e9e6d8" />`}
       <g id="gTiles"></g>
+      ${MAP.osm ? html`<g id="gOsm">${Object.keys(MAP.osm.p).sort((a, b) => MAP.osm.p[a] - MAP.osm.p[b]).map(l => html`<g id=${'gOsm_' + l}></g>`)}</g>` : null}
       <path class="grat" d=${MAP.grat} /><path class="river" d=${MAP.rivers} /><path class="lake" d=${MAP.lakes} /><path class="coast" d=${MAP.land} /><path class="border" d=${MAP.borders} />
     </g>
     <path class="sheet-edge" d=${MAP.outline} />
@@ -1002,9 +1056,12 @@ function FlatMap() {
   useEffect(() => { eng.current && eng.current.build(lv); }, [lv]);
   useEffect(() => { eng.current && eng.current.setView(mv); }, [mv]);
   useEffect(() => { eng.current && eng.current.select(ms); }, [ms]);
+  const st = mapStyle.value, osm = !!(MAP && MAP.osm && MAP.osm.tiles.length);
+  useEffect(() => { eng.current && eng.current.restyle(); }, [st]);
   if (!MAP) return null;
-  return html`<div class="mappanel" data-style=${mapStyle.value} ref=${ref}>
+  return html`<div class="mappanel" data-style=${st} data-osm=${osm ? '' : undefined} ref=${ref}>
     <${MapSvg} />
+    ${osm && st === 'map' ? html`<${OsmAttr} />` : null}
     <div class="tabs" role="group" aria-label="เลือกภูมิภาค">${REGIONS.filter(([id]) => id === 'world' || INST.some(u => u.region === id)).map(([id, lab]) =>
       html`<button type="button" class="tab" aria-pressed=${String(mv === id)} onClick=${() => go(id === 'world' ? '' : id)}>${lab}</button>`)}</div>
     <div class="legend"><span><i style="background:var(--won)"></i>ติด / ได้ทุนแล้ว</span><span><i style="background:var(--active)"></i>ผ่านรอบแรก</span>
@@ -1456,7 +1513,7 @@ function Home() {
         ${fetchOpen.value ? html`<div style="margin-top:10px"><${FetchPanel} inst="all" title="อัปเดตข้อมูลทุกสถาบัน" /></div>` : null}</div>
     </main>
     <footer class="wrap"><p>ข้อมูลตั้งต้น (ป.โท) รวบรวมจากหลักฐานในโฟลเดอร์ Master และโน้ตเขียนมือ · อันดับ = QS World University Rankings 2026 (KAIST ใช้ QS25) · เกณฑ์ IELTS ฝั่งเกาหลีตรวจจากไกด์รับสมัครทางการรอบ 2026–2027
-      · ผล "Claude ตอบ" มาจากความรู้ของโมเดล ไม่ใช่การอ่านเว็บสด ให้ยืนยันกับลิงก์ทางการทุกครั้ง · ข้อมูลแล็บรวบรวมจากเว็บของแต่ละแล็บ · รายการทุนคัดจากทุนนะจ๊ะ (thunnaja.com) ให้ยืนยันกับหน้าทางการของทุนก่อนสมัคร · ภาพแผนที่จาก Natural Earth · โลโก้เป็นเครื่องหมายการค้าของแต่ละสถาบัน ใช้เพื่ออ้างอิงส่วนตัวเท่านั้น · ข้อมูลชุดนี้สร้างเมื่อ ${dateTh(A.built)}</p></footer>
+      · ผล "Claude ตอบ" มาจากความรู้ของโมเดล ไม่ใช่การอ่านเว็บสด ให้ยืนยันกับลิงก์ทางการทุกครั้ง · ข้อมูลแล็บรวบรวมจากเว็บของแต่ละแล็บ · รายการทุนคัดจากทุนนะจ๊ะ (thunnaja.com) ให้ยืนยันกับหน้าทางการของทุนก่อนสมัคร · แผนที่วาดจากข้อมูล © OpenStreetMap contributors (ODbL) ผ่าน OpenMapTiles · OpenFreeMap และภาพภูมิประเทศจาก Natural Earth · โลโก้เป็นเครื่องหมายการค้าของแต่ละสถาบัน ใช้เพื่ออ้างอิงส่วนตัวเท่านั้น · ข้อมูลชุดนี้สร้างเมื่อ ${dateTh(A.built)}</p></footer>
   </div>`;
 }
 

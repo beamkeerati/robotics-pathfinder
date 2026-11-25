@@ -9,3 +9,5 @@ _test.html
 .claude/settings.local.json
 # full third-party list (descriptions are thunnaja.com content) - re-download, do not redistribute
 source/thunnaja/
+# OpenFreeMap vector-tile cache for scripts/build_osm.py (re-downloadable; never commit)
+source/osm/

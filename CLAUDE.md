@@ -17,6 +17,7 @@ content/      SOURCE OF TRUTH — edit here, never in output/
 source/map/   land50.json + ne_50m_*.geojson (Natural Earth vectors: coast, borders, lakes, rivers, country label points)
 content/map/  earth.webp + earth_<view>.webp + earth.json — terrain imagery made by scripts/build_earth.py from the Natural Earth II
               raster NE2_50M_SR_W.tif (89 MB download from naciscdn.org, NOT kept here); rerun only if VIEWS in build.py change
+              osm_*.webp + osm.json — OpenStreetMap base of the แผนที่ style, made by scripts/build_osm.py (see v15)
 scripts/      build.py (validate + build) · app/app.html (the app shell) · app/vendor.js (Preact + Signals + htm, do not edit)
 output/       GENERATED: index.html · vendor.js · data.js · map.js · logos.js · earth*.webp
 docs/         SPEC_data.md (content schema + cloud collections)
@@ -82,6 +83,22 @@ docs/         SPEC_data.md (content schema + cloud collections)
 - v14 money: display currency switch (original / THB / KRW; `dcur`, `D()`); rates refresh daily in the browser from
   `cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@<Y.M.D>/v1/currencies/thb.min.json/+esm` (a JS module — plain JSON fetches are blocked by the
   artifact CSP), falling back to content/rates.json. No income found -> savings show "—" instead of a negative number.
+- v15 (2026-11-25): **OpenStreetMap base map** for the flat map's แผนที่ style. Live OSM tiles cannot work (the artifact CSP blocks images from
+  other hosts, and the OSMF tile policy forbids pre-downloading tile.openstreetmap.org), so `scripts/build_osm.py` renders OSM *data*:
+  OpenFreeMap vector tiles (OpenMapTiles schema), the Liberty style recoloured to OSM Carto with every text/icon layer removed (the page keeps
+  its own upright labels), drawn by MapLibre in headless Chrome (Playwright) and reprojected into the Natural Earth projection ->
+  content/map/osm_*.webp + osm.json. Levels: w = world · r = around region views · c = within 22 units of an institute; makeEngine loads a level
+  once the screen needs more pixels per map unit than the level below holds. Terrain base (earth.webp) now downloads only when terrain is shown.
+  OpenFreeMap terms: one download <= 3,000 tiles and <= 50 MB, <= 4 parallel, unique User-Agent, and each download STARTED BY THE USER — so ask
+  the user to run `python scripts/build_osm.py <area>` (areas: world kr jp cn sea eu na oc; `plan` prints tile counts, nothing downloaded);
+  never chain several areas yourself. Tiles are cached for good in source/osm/ (git-ignored), so re-renders (`--force`) download nothing.
+  New institute somewhere uncovered -> `plan`, then the user runs that area. Keep the attribution line visible (ODbL). Test: scripts/tests/osm.py.
+  Globe style F · OpenStreetMap = `build_osm.py globe` -> globe_osm_{8k,4k}.webp (style zoom 4 = all 256 zoom-4 tiles). map.js `globes`
+  lists the globe textures that exist; the globe offers only those styles (so a style appears once its texture is built).
+  Globe close-ups: the same command also writes gp_<lon>_<lat>.webp (10° patches, 128 px/°, style zoom 6) wherever all zoom-6 tiles are
+  cached — cache only, never downloads, so Claude may run it; open-sea patches are skipped. osm.json `gpatch` lists them; makeGlobe drapes them
+  over the sphere when dist < 1.8 (max 16 in memory). Publish gp_*.webp in `files` when they change.
+  Publish osm_*.webp in `files` when they change.
 - v14 Japan: region `jp` (utokyo, sciencetokyo, kyoto, osaka, tohoku, waseda, oist, nagoya, keio, hokkaido, ritsumeikan); thunnaja Japan awards are
   attached through PICK in scripts/import_thunnaja.py (the list JSON must be re-downloaded to re-run it). Logos still missing: dfki, hmgrobotics,
   oist, nagoya, ritsumeikan. Adding a region = REGIONS + VIEWS in build.py, REGIONS/GVIEW (+ English name) in app.html, then build_earth.py.

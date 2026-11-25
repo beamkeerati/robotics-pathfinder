@@ -9,7 +9,8 @@ Output (same pattern as KMU_Korean's practice site: one app shell + data files, 
     index.html  the app shell (copy of scripts/app/app.html; publish THIS file's source, scripts/app/app.html)
     vendor.js   Preact + Signals + htm (UMD)
     data.js     window.ATLAS = {institutes, routes, routepins, built}
-    map.js      window.ATLAS_MAP = {w, h, land, grat, pj, views}   (Natural Earth projection, land path)
+    map.js      window.ATLAS_MAP = {w, h, land, grat, pj, views, earth, osm}   (Natural Earth projection, land path; earth = terrain
+                images from build_earth.py, osm = OpenStreetMap base images from build_osm.py)
     logos.js    window.ATLAS_LOGOS = {id: dataURI}
 """
 import base64, datetime, json, math, os, re, shutil, sys
@@ -445,6 +446,10 @@ def main():
         m.update(build_overlays())
         ej = os.path.join(CONTENT, 'map', 'earth.json')
         if os.path.exists(ej): m['earth'] = json.load(open(ej))
+        oj = os.path.join(CONTENT, 'map', 'osm.json')                 # scripts/build_osm.py
+        if os.path.exists(oj): m['osm'] = json.load(open(oj, encoding='utf-8'))
+        md = os.path.join(CONTENT, 'map')                                 # globe styles whose texture exists (app.html hides the rest)
+        m['globes'] = sorted({fn.split('_')[1] for fn in os.listdir(md) if fn.startswith('globe_') and fn.endswith(('_8k.webp', '_4k.webp'))}) if os.path.isdir(md) else []
         f.write('window.ATLAS_MAP = ' + js(m) + ';\n')
     mapdir = os.path.join(CONTENT, 'map')
     imgs = sorted(fn for fn in os.listdir(mapdir) if fn.endswith(('.webp', '.js')) and fn != 'globe.webp') if os.path.isdir(mapdir) else []   # globe.webp = the old single texture
@@ -453,8 +458,10 @@ def main():
         f.write('window.ATLAS_LOGOS = ' + js(logos) + ';\n')
     shutil.copyfile(os.path.join(APP, 'vendor.js'), os.path.join(OUT, 'vendor.js'))
     shutil.copyfile(os.path.join(APP, 'app.html'), os.path.join(OUT, 'index.html'))
-    for fn in ['index.html', 'vendor.js', 'data.js', 'data_en.js', 'map.js', 'logos.js'] + imgs:
+    osm = [fn for fn in imgs if fn.startswith(('osm_', 'gp_'))]
+    for fn in ['index.html', 'vendor.js', 'data.js', 'data_en.js', 'map.js', 'logos.js'] + [fn for fn in imgs if fn not in osm]:
         print(f'  {fn:11s} {os.path.getsize(os.path.join(OUT, fn)) / 1024:8.0f} KB')
+    if osm: print(f'  osm_*/gp_*  {sum(os.path.getsize(os.path.join(OUT, fn)) for fn in osm) / 1024:8.0f} KB in {len(osm)} images (OpenStreetMap flat map + globe patches, loaded by zoom)')
 
 
 if __name__ == '__main__':
