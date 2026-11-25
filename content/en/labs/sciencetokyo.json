@@ -4,7 +4,7 @@
     "title": "Robotics Society of Japan (robogaku.jp) — list of 34 robotics labs at Institute of Science Tokyo + the Department of Mechanical Engineering robotics labs page",
     "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"
   },
-  "checked": "2026-11-24",
+  "checked": "2026-11-25",
   "labs": [
     {
       "id": "endo",
@@ -19,7 +19,7 @@
       "members_n": 20,
       "intl": "The website is available in English and Japanese. No information on the share of international students was found on the site.",
       "alumni": "Not found on the web (the Members page has no alumni section)",
-      "join": "The lab website does not describe how students are accepted. Under Science Tokyo rules, international applicants need a consent letter from a professor before applying to IGP. The Nabae Lab page (which shares a lab room with Endo Lab) announces an online info session on 19 May 2026 for people who want to join the lab.",
+      "join": "The lab website does not describe how students are accepted. Under Science Tokyo rules, international applicants need a consent letter from a professor before applying to IGP. The Nabae Lab page (which shares a lab room with Endo Lab) announces an online info session on 19 May 2026 for people who want to join the lab — The professor is on the IGP(A) IPSSS List of Faculty (Department of Mechanical Engineering) for Fall 2027 entry, so you can apply through IGP(A) as an integrated master's+doctoral student (consent letter by 15 Nov of the year before entry; IPSSS has 8 MEXT nomination slots).",
       "levels": ["ms", "phd"],
       "recent": [
         "TITAN-E1, the latest quadruped (JSME ROBOMECH 2022, Sapporo)",
@@ -31,7 +31,8 @@
         {"title": "G. Endo Laboratory — Walking Robot", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/?p=57"},
         {"title": "G. Endo Laboratory — Members", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/members"},
         {"title": "G. Endo Laboratory — About Lab", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/about_lab"},
-        {"title": "G. Endo Laboratory — Links", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/links"}
+        {"title": "G. Endo Laboratory — Links", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/links"},
+        {"title": "Application Guide — IGP(A) commencing Fall 2027: List of Faculty (PDF, Sep 2026)", "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=6209&contentsId=&contentsDataId=&prevId=&key=dc9a7fe9209122106ae26a29bf81b85e.pdf&fileName=Application%20Guide_IGP%28A%29_2027%20fall"}
       ],
       "unverified": [
         "Recent publications (the Publications page did not load; the Research page returned HTTP 500)",
@@ -54,12 +55,13 @@
       "members_n": null,
       "intl": "",
       "alumni": "Not found on the web",
-      "join": "The website announces an online info session for prospective graduate students on 19 May 2026 (register through a form) and joint lab info sessions for 4th-year undergraduates on 18 and 25 March 2026. The Contact page shows no email address in the readable text.",
+      "join": "The website announces an online info session for prospective graduate students on 19 May 2026 (register through a form) and joint lab info sessions for 4th-year undergraduates on 18 and 25 March 2026. The Contact page shows no email address in the readable text — The professor is on the IGP(A) IPSSS List of Faculty (Department of Mechanical Engineering) for Fall 2027 entry, so you can apply through IGP(A) as an integrated master's+doctoral student (consent letter by 15 Nov of the year before entry; IPSSS has 8 MEXT nomination slots).",
       "levels": ["ms", "phd"],
       "recent": [],
       "src": [
         {"title": "Nabae Lab — Home", "url": "https://sites.google.com/view/nabaelab/home"},
-        {"title": "Robotics labs of Dept. of Mechanical Engineering (Endo / Nabae / Suzumori)", "url": "https://www.robotics.mech.e.titech.ac.jp/"}
+        {"title": "Robotics labs of Dept. of Mechanical Engineering (Endo / Nabae / Suzumori)", "url": "https://www.robotics.mech.e.titech.ac.jp/"},
+        {"title": "Application Guide — IGP(A) commencing Fall 2027: List of Faculty (PDF, Sep 2026)", "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=6209&contentsId=&contentsDataId=&prevId=&key=dc9a7fe9209122106ae26a29bf81b85e.pdf&fileName=Application%20Guide_IGP%28A%29_2027%20fall"}
       ],
       "unverified": [
         "Number of members",
@@ -82,12 +84,13 @@
       "members_n": null,
       "intl": "The website is in English and lists links to Tokyo Tech, JSPS and international program scholarships/applications. No information on the share of international students was found.",
       "alumni": "Not found on the web",
-      "join": "The site says to apply through the Department of Mechanical Engineering admissions page and says it welcomes visits from interested people.",
+      "join": "The site says to apply through the Department of Mechanical Engineering admissions page and says it welcomes visits from interested people — The professor is on the IGP(A) IPSSS List of Faculty (Department of Mechanical Engineering) for Fall 2027 entry, so you can apply through IGP(A) as an integrated master's+doctoral student (consent letter by 15 Nov of the year before entry; IPSSS has 8 MEXT nomination slots).",
       "levels": ["ms", "phd"],
       "recent": [],
       "src": [
         {"title": "Maeda Lab — Home", "url": "https://sites.google.com/view/maedalab/home"},
-        {"title": "robogaku.jp — Science Tokyo robotics labs", "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"}
+        {"title": "robogaku.jp — Science Tokyo robotics labs", "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"},
+        {"title": "Application Guide — IGP(A) commencing Fall 2027: List of Faculty (PDF, Sep 2026)", "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=6209&contentsId=&contentsDataId=&prevId=&key=dc9a7fe9209122106ae26a29bf81b85e.pdf&fileName=Application%20Guide_IGP%28A%29_2027%20fall"}
       ],
       "unverified": [
         "Number of members",
@@ -110,12 +113,13 @@
       "members_n": null,
       "intl": "",
       "alumni": "Not found on the web (the news gives only the number of graduates, not where they went)",
-      "join": "The home page does not describe an application procedure or contact details.",
+      "join": "The home page does not describe an application procedure or contact details — The professor is on the IGP(A) IPSSS List of Faculty (Department of Systems and Control Engineering) for Fall 2027 entry, so you can apply through IGP(A) as an integrated master's+doctoral student (consent letter by 15 Nov of the year before entry; IPSSS has 8 MEXT nomination slots).",
       "levels": ["ms", "phd"],
       "recent": [],
       "src": [
         {"title": "Hatanaka Lab — Home", "url": "https://hatanakalab.wixsite.com/website"},
-        {"title": "robogaku.jp — Science Tokyo robotics labs", "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"}
+        {"title": "robogaku.jp — Science Tokyo robotics labs", "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"},
+        {"title": "Application Guide — IGP(A) commencing Fall 2027: List of Faculty (PDF, Sep 2026)", "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=6209&contentsId=&contentsDataId=&prevId=&key=dc9a7fe9209122106ae26a29bf81b85e.pdf&fileName=Application%20Guide_IGP%28A%29_2027%20fall"}
       ],
       "unverified": [
         "Current number of members",
@@ -137,11 +141,12 @@
       "members_n": null,
       "intl": "The home page states that international master's/doctoral applicants can apply through IGP, YSEP or AOTULE.",
       "alumni": "Not found on the web",
-      "join": "Contact through the site's Contact page. The lab holds an info session every spring.",
+      "join": "Contact through the site's Contact page. The lab holds an info session every spring — The professor is on the IGP(A) IPSSS List of Faculty (Department of Mechanical Engineering) for Fall 2027 entry, so you can apply through IGP(A) as an integrated master's+doctoral student (consent letter by 15 Nov of the year before entry; IPSSS has 8 MEXT nomination slots).",
       "levels": ["ms", "phd"],
       "recent": [],
       "src": [
-        {"title": "Miura Lab — Home", "url": "https://www.miuralab.org/"}
+        {"title": "Miura Lab — Home", "url": "https://www.miuralab.org/"},
+        {"title": "Application Guide — IGP(A) commencing Fall 2027: List of Faculty (PDF, Sep 2026)", "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=6209&contentsId=&contentsDataId=&prevId=&key=dc9a7fe9209122106ae26a29bf81b85e.pdf&fileName=Application%20Guide_IGP%28A%29_2027%20fall"}
       ],
       "unverified": [
         "The PI's full name in Latin letters (the home page writes it in kanji)",

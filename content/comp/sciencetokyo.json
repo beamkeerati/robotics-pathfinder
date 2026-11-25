@@ -1,6 +1,6 @@
 {
   "inst": "sciencetokyo",
-  "checked": "2026-11-24",
+  "checked": "2026-11-25",
   "items": [
     {
       "level": "ug",
@@ -21,6 +21,15 @@
       "src": {"title": "The Global Scientists and Engineers Program (GSEP)", "url": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep"}
     },
     {
+      "level": "ms",
+      "what": "IGP(A) หลักสูตร IPSSS (School of Engineering) รอบเข้า Fall 2027: จำนวนรับและโควตาเสนอชื่อทุน MEXT",
+      "value": "รับภาควิชาละ 'several students' (ไม่ระบุตัวเลข) · เสนอชื่อทุน MEXT Priority ได้ 8 คน",
+      "year": "2027",
+      "official": true,
+      "note": "ไม่เผยแพร่จำนวนผู้สมัคร จึงคำนวณอัตราไม่ได้; 8 คนคือจำนวนที่ Science Tokyo เสนอชื่อได้ ไม่ใช่จำนวนผู้ได้ทุนสุดท้าย (MEXT ตัดสิน); คำว่า 'several students' มาจาก Application Guide IGP(A) Fall 2027",
+      "src": {"title": "Allocation of MEXT Scholarships for IGP(A) commencing Fall 2027 (PDF)", "url": "https://www.titech.ac.jp/english/international-student-exchange/pdf/the-allocation-of-mext-scholarships-for-international-graduate-program--a--commencing-in-fall-2027.pdf"}
+    },
+    {
       "level": "phd",
       "what": "Tsubame Scholarship for Doctoral Students: สัดส่วนผู้ได้ทุนแบบ special (JPY 635,400) ในหมู่ผู้ได้ทุนปี 2–3",
       "value": "ประมาณ 20% ของผู้ได้ทุนปีที่ 2 และ 3 ได้แบบ special · จำนวนผู้ได้ทุนรวมและผู้สมัครไม่ระบุ",
@@ -32,7 +41,7 @@
   ],
   "signals": [
     "ผู้สมัคร IGP ทุกรอบต้องได้ consent letter จากอาจารย์ก่อนจึงจะได้ URL สมัคร ซึ่งทำให้อาจารย์เป็นด่านคัดกรองแรก (IGP FAQ และหน้า IGP)",
-    "ทุน MEXT แบบ University Recommendation (IGP(A) Priority) มีโควตาเฉพาะบางหลักสูตร และผู้ถูกเสนอชื่ออย่างน้อย 75% ต้องมาจากประเทศที่ MEXT กำหนด สกีม General ถูกระงับตั้งแต่ปี 2026",
+    "ทุน MEXT แบบ University Recommendation (IGP(A) Priority) รอบ Fall 2027 มีโควตาเสนอชื่อ IPSSS 8 คน (หลักสูตรที่มี Mechanical / Systems and Control) และผู้ถูกเสนอชื่ออย่างน้อย 75% ต้องมาจากประเทศที่ MEXT กำหนด ซึ่งมีไทยอยู่ในรายชื่อ; สกีม General ถูกระงับตั้งแต่ปี 2026",
     "ทุน MEXT แบบ Embassy Recommendation: สถานทูตเสนอชื่อได้ แต่ MEXT เป็นผู้ตัดสินสุดท้าย ผู้ได้รับการเสนอชื่อไม่ได้ทุนทุกคน (ตามที่ Science Tokyo ระบุในหน้า MEXT)",
     "ทุน JASSO ช่องทางหลังเข้าเรียนต้องรอ JASSO เชิญ และ Science Tokyo ระบุว่าช่วงหลังมานี้ผู้ได้รับเชิญหายาก จึงควรใช้ช่องทาง pre-arrival ตอนสมัคร IGP",
     "Support Program for Doctoral Students (ต่อจาก SPRING) ย้ายนักศึกษาเดิมและผู้ได้ advance offer เข้าอัตโนมัติ และหน้าประกาศไม่ระบุว่าต่างชาติสมัครได้ จึงไม่ชัดว่ามีที่ว่างสำหรับผู้เข้าใหม่ปี 2029",

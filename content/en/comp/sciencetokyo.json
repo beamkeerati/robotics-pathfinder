@@ -1,6 +1,6 @@
 {
   "inst": "sciencetokyo",
-  "checked": "2026-11-24",
+  "checked": "2026-11-25",
   "items": [
     {
       "level": "ug",
@@ -21,6 +21,15 @@
       "src": {"title": "The Global Scientists and Engineers Program (GSEP)", "url": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep"}
     },
     {
+      "level": "ms",
+      "what": "IGP(A) IPSSS program (School of Engineering), Fall 2027 entry: intake and MEXT nomination slots",
+      "value": "'Several students for each department' (no number given) · 8 MEXT Priority nomination slots",
+      "year": "2027",
+      "official": true,
+      "note": "No applicant numbers are published, so no rate can be computed; 8 is how many Science Tokyo may nominate, not the final number of awards (MEXT decides); the 'several students' wording is from the IGP(A) Fall 2027 Application Guide",
+      "src": {"title": "Allocation of MEXT Scholarships for IGP(A) commencing Fall 2027 (PDF)", "url": "https://www.titech.ac.jp/english/international-student-exchange/pdf/the-allocation-of-mext-scholarships-for-international-graduate-program--a--commencing-in-fall-2027.pdf"}
+    },
+    {
       "level": "phd",
       "what": "Tsubame Scholarship for Doctoral Students: share of recipients who get the special award (JPY 635,400) among 2nd–3rd-year recipients",
       "value": "About 20% of 2nd- and 3rd-year recipients get the special award · total recipients and applicants not stated",
@@ -32,7 +41,7 @@
   ],
   "signals": [
     "Every IGP applicant must get a consent letter from a professor before receiving the application URL, which makes the professor the first gatekeeper (IGP FAQ and IGP pages)",
-    "The MEXT University Recommendation (IGP(A) Priority) has slots only for some programs, and at least 75% of nominees must come from MEXT-designated countries. The General scheme has been suspended since 2026.",
+    "The MEXT University Recommendation (IGP(A) Priority) for Fall 2027 has 8 nomination slots for IPSSS (the program with Mechanical / Systems and Control), and at least 75% of nominees must come from MEXT-designated countries, a list that includes Thailand. The General scheme has been suspended since 2026.",
     "MEXT Embassy Recommendation: the embassy can only nominate, MEXT decides, and not everyone nominated receives the scholarship (as stated on Science Tokyo's MEXT page)",
     "The JASSO scholarship post-enrollment route depends on JASSO inviting students, and Science Tokyo says invitations have been rare recently, so the pre-arrival route when applying to IGP should be used",
     "The Support Program for Doctoral Students (successor to SPRING) automatically transfers existing students and those with advance offers, and the announcement does not say that international students can apply, so it is unclear whether places exist for new entrants in 2029",

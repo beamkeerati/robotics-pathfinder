@@ -4,7 +4,7 @@
     "title": "Robotics Society of Japan (robogaku.jp) — รายชื่อ 34 แล็บหุ่นยนต์ของ Institute of Science Tokyo + หน้ารวมแล็บหุ่นยนต์ของภาควิชา Mechanical Engineering",
     "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"
   },
-  "checked": "2026-11-24",
+  "checked": "2026-11-25",
   "labs": [
     {
       "id": "endo",
@@ -19,7 +19,7 @@
       "members_n": 20,
       "intl": "เว็บไซต์มีทั้งภาษาอังกฤษและญี่ปุ่น ไม่พบข้อมูลสัดส่วนนักศึกษาต่างชาติบนหน้าเว็บ",
       "alumni": "ไม่พบข้อมูลบนเว็บ (หน้า Members ไม่มีส่วน alumni)",
-      "join": "หน้าเว็บของแล็บไม่ระบุขั้นตอนรับนักศึกษา; ตามกติกาของ Science Tokyo ผู้สมัครต่างชาติต้องได้ consent letter จากอาจารย์ก่อนสมัคร IGP หน้าของ Nabae Lab (ใช้ห้องแล็บร่วมกับ Endo Lab) ประกาศ info session ออนไลน์ 19 พ.ค. 2026 สำหรับคนที่อยากเข้าแล็บ",
+      "join": "หน้าเว็บของแล็บไม่ระบุขั้นตอนรับนักศึกษา; ตามกติกาของ Science Tokyo ผู้สมัครต่างชาติต้องได้ consent letter จากอาจารย์ก่อนสมัคร IGP หน้าของ Nabae Lab (ใช้ห้องแล็บร่วมกับ Endo Lab) ประกาศ info session ออนไลน์ 19 พ.ค. 2026 สำหรับคนที่อยากเข้าแล็บ — อาจารย์อยู่ใน List of Faculty ของ IGP(A) หลักสูตร IPSSS (ภาควิชา Mechanical Engineering) รอบเข้า Fall 2027 จึงสมัครผ่าน IGP(A) แบบโท+เอกต่อเนื่องได้ (ขอ consent letter ภายใน 15 พ.ย. ของปีก่อนเข้าเรียน; IPSSS มีโควตาเสนอชื่อทุน MEXT 8 คน)",
       "levels": ["ms", "phd"],
       "recent": [
         "TITAN-E1 หุ่นสี่ขารุ่นล่าสุด (JSME ROBOMECH 2022, Sapporo)",
@@ -31,7 +31,8 @@
         {"title": "G. Endo Laboratory — Walking Robot", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/?p=57"},
         {"title": "G. Endo Laboratory — Members", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/members"},
         {"title": "G. Endo Laboratory — About Lab", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/about_lab"},
-        {"title": "G. Endo Laboratory — Links", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/links"}
+        {"title": "G. Endo Laboratory — Links", "url": "https://www.robotics.mech.e.titech.ac.jp/gendo/en/links"},
+        {"title": "Application Guide — IGP(A) commencing Fall 2027: List of Faculty (PDF, Sep 2026)", "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=6209&contentsId=&contentsDataId=&prevId=&key=dc9a7fe9209122106ae26a29bf81b85e.pdf&fileName=Application%20Guide_IGP%28A%29_2027%20fall"}
       ],
       "unverified": [
         "ผลงานตีพิมพ์ล่าสุด (หน้า Publications โหลดไม่ขึ้น หน้า Research ตอบ HTTP 500)",
@@ -54,12 +55,13 @@
       "members_n": null,
       "intl": "",
       "alumni": "ไม่พบข้อมูลบนเว็บ",
-      "join": "หน้าเว็บประกาศ info session ออนไลน์สำหรับผู้สนใจเข้าบัณฑิตวิทยาลัย วันที่ 19 พ.ค. 2026 (ลงทะเบียนผ่านฟอร์ม) และ info session ร่วมของแล็บสำหรับนักศึกษาปี 4 วันที่ 18 และ 25 มี.ค. 2026; หน้า Contact ไม่แสดงอีเมลในข้อความที่อ่านได้",
+      "join": "หน้าเว็บประกาศ info session ออนไลน์สำหรับผู้สนใจเข้าบัณฑิตวิทยาลัย วันที่ 19 พ.ค. 2026 (ลงทะเบียนผ่านฟอร์ม) และ info session ร่วมของแล็บสำหรับนักศึกษาปี 4 วันที่ 18 และ 25 มี.ค. 2026; หน้า Contact ไม่แสดงอีเมลในข้อความที่อ่านได้ — อาจารย์อยู่ใน List of Faculty ของ IGP(A) หลักสูตร IPSSS (ภาควิชา Mechanical Engineering) รอบเข้า Fall 2027 จึงสมัครผ่าน IGP(A) แบบโท+เอกต่อเนื่องได้ (ขอ consent letter ภายใน 15 พ.ย. ของปีก่อนเข้าเรียน; IPSSS มีโควตาเสนอชื่อทุน MEXT 8 คน)",
       "levels": ["ms", "phd"],
       "recent": [],
       "src": [
         {"title": "Nabae Lab — Home", "url": "https://sites.google.com/view/nabaelab/home"},
-        {"title": "Robotics labs of Dept. of Mechanical Engineering (Endo / Nabae / Suzumori)", "url": "https://www.robotics.mech.e.titech.ac.jp/"}
+        {"title": "Robotics labs of Dept. of Mechanical Engineering (Endo / Nabae / Suzumori)", "url": "https://www.robotics.mech.e.titech.ac.jp/"},
+        {"title": "Application Guide — IGP(A) commencing Fall 2027: List of Faculty (PDF, Sep 2026)", "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=6209&contentsId=&contentsDataId=&prevId=&key=dc9a7fe9209122106ae26a29bf81b85e.pdf&fileName=Application%20Guide_IGP%28A%29_2027%20fall"}
       ],
       "unverified": [
         "จำนวนสมาชิก",
@@ -82,12 +84,13 @@
       "members_n": null,
       "intl": "หน้าเว็บเป็นภาษาอังกฤษ และลิสต์ลิงก์ทุน/การสมัครของ Tokyo Tech, JSPS และโปรแกรมนานาชาติ ไม่พบข้อมูลสัดส่วนนักศึกษาต่างชาติ",
       "alumni": "ไม่พบข้อมูลบนเว็บ",
-      "join": "เว็บระบุให้สมัครผ่านหน้า admissions ของภาควิชา Mechanical Engineering และบอกว่ายินดีต้อนรับผู้ที่สนใจมาเยี่ยมชมแล็บ",
+      "join": "เว็บระบุให้สมัครผ่านหน้า admissions ของภาควิชา Mechanical Engineering และบอกว่ายินดีต้อนรับผู้ที่สนใจมาเยี่ยมชมแล็บ — อาจารย์อยู่ใน List of Faculty ของ IGP(A) หลักสูตร IPSSS (ภาควิชา Mechanical Engineering) รอบเข้า Fall 2027 จึงสมัครผ่าน IGP(A) แบบโท+เอกต่อเนื่องได้ (ขอ consent letter ภายใน 15 พ.ย. ของปีก่อนเข้าเรียน; IPSSS มีโควตาเสนอชื่อทุน MEXT 8 คน)",
       "levels": ["ms", "phd"],
       "recent": [],
       "src": [
         {"title": "Maeda Lab — Home", "url": "https://sites.google.com/view/maedalab/home"},
-        {"title": "robogaku.jp — Science Tokyo robotics labs", "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"}
+        {"title": "robogaku.jp — Science Tokyo robotics labs", "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"},
+        {"title": "Application Guide — IGP(A) commencing Fall 2027: List of Faculty (PDF, Sep 2026)", "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=6209&contentsId=&contentsDataId=&prevId=&key=dc9a7fe9209122106ae26a29bf81b85e.pdf&fileName=Application%20Guide_IGP%28A%29_2027%20fall"}
       ],
       "unverified": [
         "จำนวนสมาชิก",
@@ -110,12 +113,13 @@
       "members_n": null,
       "intl": "",
       "alumni": "ไม่พบข้อมูลบนเว็บ (ข่าวบอกเฉพาะจำนวนผู้จบ ไม่บอกที่ทำงาน)",
-      "join": "หน้าแรกไม่ระบุขั้นตอนสมัครหรือช่องทางติดต่อ",
+      "join": "หน้าแรกไม่ระบุขั้นตอนสมัครหรือช่องทางติดต่อ — อาจารย์อยู่ใน List of Faculty ของ IGP(A) หลักสูตร IPSSS (ภาควิชา Systems and Control Engineering) รอบเข้า Fall 2027 จึงสมัครผ่าน IGP(A) แบบโท+เอกต่อเนื่องได้ (ขอ consent letter ภายใน 15 พ.ย. ของปีก่อนเข้าเรียน; IPSSS มีโควตาเสนอชื่อทุน MEXT 8 คน)",
       "levels": ["ms", "phd"],
       "recent": [],
       "src": [
         {"title": "Hatanaka Lab — Home", "url": "https://hatanakalab.wixsite.com/website"},
-        {"title": "robogaku.jp — Science Tokyo robotics labs", "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"}
+        {"title": "robogaku.jp — Science Tokyo robotics labs", "url": "https://robogaku.jp/en/rij/univ/tokyo-institute-of-technology.html"},
+        {"title": "Application Guide — IGP(A) commencing Fall 2027: List of Faculty (PDF, Sep 2026)", "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=6209&contentsId=&contentsDataId=&prevId=&key=dc9a7fe9209122106ae26a29bf81b85e.pdf&fileName=Application%20Guide_IGP%28A%29_2027%20fall"}
       ],
       "unverified": [
         "จำนวนสมาชิกปัจจุบัน",
@@ -137,11 +141,12 @@
       "members_n": null,
       "intl": "หน้าแรกระบุว่าผู้สมัครต่างชาติระดับ ป.โท/ป.เอก สมัครผ่าน IGP, YSEP หรือ AOTULE ได้",
       "alumni": "ไม่พบข้อมูลบนเว็บ",
-      "join": "ติดต่อผ่านหน้า Contact ของเว็บ แล็บจัด info session ทุกฤดูใบไม้ผลิ",
+      "join": "ติดต่อผ่านหน้า Contact ของเว็บ แล็บจัด info session ทุกฤดูใบไม้ผลิ — อาจารย์อยู่ใน List of Faculty ของ IGP(A) หลักสูตร IPSSS (ภาควิชา Mechanical Engineering) รอบเข้า Fall 2027 จึงสมัครผ่าน IGP(A) แบบโท+เอกต่อเนื่องได้ (ขอ consent letter ภายใน 15 พ.ย. ของปีก่อนเข้าเรียน; IPSSS มีโควตาเสนอชื่อทุน MEXT 8 คน)",
       "levels": ["ms", "phd"],
       "recent": [],
       "src": [
-        {"title": "Miura Lab — Home", "url": "https://www.miuralab.org/"}
+        {"title": "Miura Lab — Home", "url": "https://www.miuralab.org/"},
+        {"title": "Application Guide — IGP(A) commencing Fall 2027: List of Faculty (PDF, Sep 2026)", "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=6209&contentsId=&contentsDataId=&prevId=&key=dc9a7fe9209122106ae26a29bf81b85e.pdf&fileName=Application%20Guide_IGP%28A%29_2027%20fall"}
       ],
       "unverified": [
         "ชื่อเต็มของ PI เป็นอักษรโรมัน (หน้าแรกเขียนเป็นคันจิ)",
