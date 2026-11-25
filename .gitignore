@@ -11,3 +11,4 @@ _test.html
 source/thunnaja/
 # OpenFreeMap vector-tile cache for scripts/build_osm.py (re-downloadable; never commit)
 source/osm/
+/.vscode
