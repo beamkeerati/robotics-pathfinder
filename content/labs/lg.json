@@ -1,0 +1,76 @@
+{
+  "inst": "lg",
+  "directory": {
+    "title": "LG Careers",
+    "url": "https://careers.lg.com/"
+  },
+  "checked": "2026-12-17",
+  "labs": [
+    {
+      "id": "innotek-robotics",
+      "name": "LG Innotek — 로보틱스 (Robotics H/W)",
+      "pi": "",
+      "dept": "LG Innotek",
+      "url": "https://oia.hanyang.ac.kr/notice/1815568",
+      "fields": [
+        "control",
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "พัฒนาฮาร์ดแวร์หุ่นยนต์: กลไก/ระบบควบคุมของหุ่นยนต์ และการควบคุม actuator (ตามชื่อตำแหน่งในประกาศปี 2026)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "มี intern เฉพาะนักศึกษาต่างชาติในเกาหลี (TOPIK 4–6)",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "Global Internship ช่วง ก.ค.–ส.ค. สมัคร เม.ย.–พ.ค. ที่ careers.lg.com",
+      "levels": [
+        "intern",
+        "job"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "Hanyang Univ.: LG이노텍 2026년 채용 연계형 Global Internship – 외국인 유학생",
+          "url": "https://oia.hanyang.ac.kr/notice/1815568"
+        },
+        {
+          "title": "KATCHUP: LG이노텍 2026년 해외 R&D 우수인재 채용",
+          "url": "https://katchup.world/student/events/20"
+        }
+      ],
+      "unverified": [
+        "รายละเอียดงานของทีม"
+      ]
+    },
+    {
+      "id": "lgair-physical-ai",
+      "name": "LG AI Research — Physical AI Lab",
+      "pi": "",
+      "dept": "LG AI Research, Yangjae office (Umyeon-dong)",
+      "url": "https://freehire.me/jobs/data-engineer-internship-physical-ai-lg-ai-research-anyasddz",
+      "fields": [
+        "perception",
+        "other"
+      ],
+      "fit": "low",
+      "focus": "ข้อมูลและโมเดล vision AI (VLM, embodied reasoning) เพื่อหุ่นยนต์และความเข้าใจเชิงพื้นที่",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "ไม่พบข้อมูลบนเว็บ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "Data Engineer Internship ปี 2026 รับเฉพาะ ป.ตรี (ปิด 1 ต.ค. 2026)",
+      "levels": [],
+      "recent": [],
+      "src": [
+        {
+          "title": "freehire: LG AI Research — Data Engineer Internship, Physical AI",
+          "url": "https://freehire.me/jobs/data-engineer-internship-physical-ai-lg-ai-research-anyasddz"
+        }
+      ],
+      "unverified": []
+    }
+  ],
+  "funding": [],
+  "funding_src": [],
+  "notes": ""
+}

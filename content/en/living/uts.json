@@ -39,7 +39,7 @@
  "tax": {
   "stipend_taxed": false,
   "salary_deduction_pct": null,
-  "note": "RTP scholarship at UTS: the official UTS page states a living allowance of 40,500 dollars/year and says it is tax-free; not every university uses the same figure, and no government page confirming the tax rule directly was loaded. Salary tax is not estimated (salary_deduction_pct = null)"
+  "note": "RTP scholarship at UTS: the official UTS page states a living allowance of 40,500 dollars/year and says it is tax-free; not every university uses the same figure, and no government page confirming the tax rule directly was loaded. Salary tax is not estimated"
  },
  "one_off": [],
  "src": [

@@ -97,12 +97,14 @@
     }
   ],
   "funding": [
+    "KIST joint programme (학연): Kookmin is a partner of the KIST Seoul campus — research at KIST, a Kookmin degree and a research wage; the notice does not say whether GKS scholars can join (see the KIST page)",
     "GKS (Global Korea Scholarship) University Track: according to the NIIED 2026 guideline, Kookmin is Type A and is in the R&D program (Mechanical Engineering department quota 15, Electronics Engineering 15, Civil and Environmental Engineering 10); NIIED pays tuition (the university application/entrance fees are waived), airfare, 1 year of Korean language training and a monthly allowance (the 2026 guideline states 14,400,000 KRW/year during the language course and 16,560,000 KRW/year during the degree)",
     "The Kookmin English page states GKS benefits as: master's = 1 year of Korean language + 2 years of degree, allowance 900,000 KRW/month (the figure on this page may be older than the 2026 guideline — go by the latest year's guideline); TOPIK 5-6 gets an extra 100,000 KRW/month; R&D programme students on a 100% English-taught curriculum are not paid the language training fee under the guideline",
     "University scholarship for international students (new entrants, first semester only): Natural Science/Engineering tuition reduced 100% with TOPIK 6, 70% with TOPIK 5, 50% with TOPIK 4; Kookmin alumni get 50% — but GKS holders are not eligible to receive this scholarship in addition, and only one scholarship of this kind is allowed",
     "Lab support (RA stipend) of RC Lab: not found on the web"
   ],
   "funding_src": [
+    {"title": "KIST: 학·연협동연구 석·박사과정", "url": "https://www.kist.re.kr/ko/notice/cooperative-research.do"},
     {"title": "Kookmin English: GKS for graduate applicants", "url": "https://english.kookmin.ac.kr/admissions/scholarship"},
     {"title": "Kookmin English: Graduate admissions (scholarships for international students)", "url": "https://english.kookmin.ac.kr/admissions/graduate"},
     {"title": "NIIED 2026 GKS-G Application Guidelines (copy hosted on esteri.it)", "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"}

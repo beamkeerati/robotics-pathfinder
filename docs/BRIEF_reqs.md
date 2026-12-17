@@ -33,6 +33,8 @@ research engineer / staff hiring route). LEVEL:
   "how": "Thai, 2–4 sentences: the steps in order (contact professor → online application → …) and where to apply",
   "src": [ {"title": "page title", "url": "https://…"} ] }
 ```
+Optional in a LEVEL, when a posting states a wage: `"pay": {"low": 48, "high": 63, "cur": "USD", "per": "hour"}` (per = hour | day | month | year); the savings
+calculator offers it as income. Keep the sentence in `fees` too.
 `deadlines[].date` must be a real ISO date read from a page (the most recent cycle published, even if it has just passed — say which
 intake it is in `label`); if only a month is given put the month in `note` and leave `date` "".
 
@@ -44,7 +46,8 @@ schemes, industry programmes, ASEAN / Thailand-specific ones, and those for PhD 
   "eligibility": "Thai: nationality, degree, GPA, language scores, age — as stated",
   "special": "Thai: bond / service obligation, must be nominated by the university, cannot combine with other awards, publications expected, etc.; '' if none stated",
   "deadline": "2027-01-15", "deadline_note": "Thai: which intake; or how the deadline works when there is no fixed date",
-  "url": "https://… the official page you read" }
+  "url": "https://… the official page you read",
+  "src": [ {"title": "…", "url": "https://…"} ] }   ← optional: when the facts come from more than one page (shown as "แหล่งที่มา N หน้า")
 ```
 
 ## Rules

@@ -1,0 +1,46 @@
+{
+  "inst": "sra",
+  "directory": {
+    "title": "SRA Careers",
+    "url": "https://sra.samsung.com/careers/"
+  },
+  "checked": "2026-12-17",
+  "labs": [
+    {
+      "id": "robotics-lab",
+      "name": "Robotics Lab (Robot eXperience / Robot Intelligence)",
+      "pi": "",
+      "dept": "Samsung Research America, Mountain View",
+      "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002",
+      "fields": [
+        "manipulation",
+        "rl",
+        "control",
+        "humanoid"
+      ],
+      "fit": "medium",
+      "focus": "Robot AI that generalises to real tasks: robotics foundation models, real2sim2real, self-improvement; looks for contact-rich manipulation, RL, imitation learning or full-body motion control (per the intern posting)",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "Not found on the web",
+      "alumni": "Not found on the web",
+      "join": "Apply for the internship through Greenhouse (PhD students only)",
+      "levels": [
+        "intern"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "SRA: 2027 Spring Intern, Robotics Lab (Greenhouse)",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002"
+        }
+      ],
+      "unverified": [
+        "Team lead and head count"
+      ]
+    }
+  ],
+  "funding": [],
+  "funding_src": [],
+  "notes": ""
+}

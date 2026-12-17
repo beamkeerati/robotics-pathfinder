@@ -39,7 +39,7 @@
  "tax": {
   "stipend_taxed": true,
   "salary_deduction_pct": null,
-  "note": "A PhD stipend in the US is taxable. The UCLA Finance page says that for degree-seeking F-1 students, the part for living/housing/travel is subject to 14% federal withholding (unless eligible under a tax treaty), while required tuition/fees/books are not taxed; if it is pay for being a TA/RA it is wages (W-2) at progressive rates. The IRS states a general rate of 30%, reducible to 14% under F visa conditions. No official page was found stating the Thailand-US treaty terms on scholarships, so none is stated; no overall deduction % is given because there is no official worked example (salary_deduction_pct = null). "
+  "note": "A PhD stipend in the US is taxable. The UCLA Finance page says that for degree-seeking F-1 students, the part for living/housing/travel is subject to 14% federal withholding (unless eligible under a tax treaty), while required tuition/fees/books are not taxed; if it is pay for being a TA/RA it is wages (W-2) at progressive rates. The IRS states a general rate of 30%, reducible to 14% under F visa conditions. No official page was found stating the Thailand-US treaty terms on scholarships, so none is stated; no overall deduction % is given because there is no official worked example. "
  },
  "one_off": [],
  "src": [

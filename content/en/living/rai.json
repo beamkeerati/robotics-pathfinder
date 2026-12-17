@@ -39,7 +39,7 @@
  "tax": {
   "stipend_taxed": null,
   "salary_deduction_pct": null,
-  "note": "It is an employer that pays a salary: payroll tax is not estimated, so salary_deduction_pct is set to null (no official page gives a calculation example)"
+  "note": "It is an employer that pays a salary: payroll tax is not estimated, so it starts at 0% (no official page gives a calculation example)"
  },
  "one_off": [],
  "src": [
@@ -60,7 +60,7 @@
   "No tax/withholding page of MIT itself found (the UCLA and IRS pages are used as general guidance)",
   "F-1 visa fees/housing deposits were not searched",
   "The RAI Institute has no living-cost page of its own, so the MIT graduate student budget is used, as it is in the same city; it is a student budget, not for full-time employees",
-  "Payroll tax is not estimated (salary_deduction_pct = null)"
+  "Payroll tax is not estimated"
  ],
  "checked": "2026-11-24"
 }

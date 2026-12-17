@@ -1,0 +1,118 @@
+{
+  "inst": "sra",
+  "checked": "2026-12-17",
+  "levels": {
+    "intern": {
+      "programmes": "2027 Spring Intern, Robotics Lab (Robot eXperience / Robot Intelligence, requisition 402943) — research on robotics foundation models, real2sim2real and self-improvement for embodied intelligence; on site at 665 Clyde Avenue, Mountain View · a related posting: 2027 Spring/Summer Intern, Computer Vision (PhD students only, not robotics)",
+      "language": [
+        "No test score stated; excellent verbal and written communication required"
+      ],
+      "academic": [
+        "Must be currently pursuing a PhD in EECS or Robotics — master's students do not qualify"
+      ],
+      "special": [
+        "Demonstrated research experience in robot foundation models or agentic robotics",
+        "Strong research in at least one of: contact-rich manipulation, reinforcement learning, imitation learning or full-body motion control",
+        "Extensive experience with simulators such as MuJoCo and Isaac Sim (models, scenes, assets)",
+        "Deep understanding of 3D representations, coordinate frames, forward/inverse kinematics and dynamics; experience with detection, segmentation, tracking and 3D pose estimation",
+        "Python, PyTorch, C++ and ROS2",
+        "Must be legally authorized to work in the United States, and the form asks whether visa sponsorship is needed; the posting does not mention CPT/OPT or J-1"
+      ],
+      "docs": [
+        "Resume/CV (required), cover letter and LinkedIn (optional)"
+      ],
+      "deadlines": [
+        {
+          "label": "2027 Spring Intern, Robotics Lab — no closing date given",
+          "date": "",
+          "note": "Published 4 Nov 2026, still listed on 17 Dec 2026; the form offers Jan–Apr 2027, May–Aug 2027, Sep–Dec 2027 or Jan–Apr 2028"
+        }
+      ],
+      "pay": {
+        "low": 48,
+        "high": 63,
+        "cur": "USD",
+        "per": "hour"
+      },
+      "fees": "Pay 48–63 USD per hour; the posting describes a full-time Intern Scholar category of 6–12 months; housing and relocation are not mentioned",
+      "how": "Not open during the master's because it takes PhD students only; treat it as a target during a PhD (after 2029), and use this skill list to prepare during the master's. Apply through SRA's Greenhouse page",
+      "src": [
+        {
+          "title": "SRA: 2027 Spring Intern, Robotics Lab (Greenhouse)",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002"
+        },
+        {
+          "title": "SRA Careers: 2027 Spring Intern, Robotics Lab",
+          "url": "https://sra.samsung.com/careers/detail/?id=8927812002&type=intern"
+        },
+        {
+          "title": "SRA: 2027 Spring/Summer Intern, Computer Vision (Greenhouse)",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002"
+        }
+      ]
+    },
+    "job": {
+      "programmes": "SRA Robot Intelligence lists 7 full-time Robotics postings on 17 Dec 2026 in Mountain View: Research Engineer, Researcher, Senior Robotics Engineer, Senior Simulation Software Engineer, Staff Robotics Engineer, Principal Research Scientist and Senior Technical Program Manager",
+      "language": [
+        "No language score stated"
+      ],
+      "academic": [
+        "The lowest bar is Research Engineer: a master's or PhD + 2 or more years of robotics R&D",
+        "Senior Robotics Engineer: master's + 3 years · Senior Simulation: master's + 5 years · Staff: master's + 6 years",
+        "Researcher: PhD + 2 years and publications at ICRA, RSS, CVPR etc. · Principal: PhD + 11 years"
+      ],
+      "special": [
+        "Research Engineer asks for experience such as MPC, large-scale RL, whole-body control, VLA or TAMP on real robots",
+        "Uses PyTorch, C++, ROS and CUDA; the simulation role uses Isaac Sim, MuJoCo, Gazebo",
+        "The form asks whether you are already authorized to work in the US and whether you need sponsorship (e.g. H-1B); the posting does not say the company sponsors visas"
+      ],
+      "docs": [
+        "Resume/CV through Greenhouse"
+      ],
+      "deadlines": [],
+      "fees": "Research Engineer and Researcher: 163,600–324,500 USD per year · Senior Robotics Engineer: 163,300–224,600 USD per year (before tax)",
+      "how": "Not open straight after the master's, because every role needs experience; the realistic target is Research Engineer after the master's + 2 years of robotics R&D (around 2031), or after a PhD",
+      "src": [
+        {
+          "title": "SRA Careers — Robotics",
+          "url": "https://sra.samsung.com/careers/#filter=init&category=Robotics"
+        },
+        {
+          "title": "SRA: Research Engineer, Robot Intelligence",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8648301002"
+        },
+        {
+          "title": "SRA: Researcher, Robot Intelligence",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8648288002"
+        },
+        {
+          "title": "SRA: Senior Robotics Engineer",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8886718002"
+        },
+        {
+          "title": "SRA: Senior Simulation Software Engineer",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8908942002"
+        },
+        {
+          "title": "SRA: Staff Robotics Engineer Software Architect",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8881004002"
+        },
+        {
+          "title": "SRA: Principal Research Scientist, Robotics",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8648284002"
+        }
+      ],
+      "pay": {
+        "low": 163600,
+        "high": 324500,
+        "cur": "USD",
+        "per": "year"
+      }
+    }
+  },
+  "scholarships": [],
+  "unverified": [
+    "The posting does not say whether students doing a PhD outside the US are accepted, or on which visa",
+    "No closing date found"
+  ]
+}

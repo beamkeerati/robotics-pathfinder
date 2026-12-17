@@ -39,7 +39,7 @@
  "tax": {
   "stipend_taxed": null,
   "salary_deduction_pct": null,
-  "note": "CSIRO pays specific salaries/scholarships and does not estimate tax, so salary_deduction_pct is set to null; the CSIRO tax page was not checked"
+  "note": "CSIRO pays specific salaries/scholarships and does not estimate tax, so it starts at 0%; the CSIRO tax page was not checked"
  },
  "one_off": [
   {

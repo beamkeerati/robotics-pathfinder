@@ -1,0 +1,144 @@
+{
+  "inst": "kist",
+  "directory": {
+    "title": "KIST: 휴머노이드연구단 (Center for Humanoid Research)",
+    "url": "https://www.kist.re.kr/ko/research/advanced-materials-humanoidgreeting.do"
+  },
+  "checked": "2026-12-17",
+  "labs": [
+    {
+      "pi": "이이수 (Yisoo Lee)",
+      "dept": "KIST AI·로봇연구소 · Center for Humanoid Research",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "Not found on the web",
+      "alumni": "Not found on the web",
+      "recent": [],
+      "unverified": [],
+      "id": "arc",
+      "name": "Advanced Robot Control Lab",
+      "url": "https://sites.google.com/view/kist-arc/home/",
+      "fields": [
+        "legged",
+        "humanoid",
+        "control",
+        "rl"
+      ],
+      "fit": "high",
+      "focus": "Control of humanoids and mobile articulated robots: locomotion, whole-body control, RL and MPC, with an emphasis on real-robot experiments",
+      "join": "학연 (Kookmin included), apply Jan and Aug; 연구인턴 for graduates only, 9+ months; Post-Doc open now — contact yisoo.lee@kist.re.kr",
+      "levels": [
+        "ms",
+        "phd",
+        "intern",
+        "postdoc"
+      ],
+      "src": [
+        {
+          "title": "KIST Advanced Robot Control Lab",
+          "url": "https://sites.google.com/view/kist-arc/home/"
+        },
+        {
+          "title": "김박사넷: KIST 이이수 (Advanced Robot Control Lab.)",
+          "url": "https://phdkim.net/professor/9413/info"
+        }
+      ]
+    },
+    {
+      "pi": "이종원 (Director)",
+      "dept": "KIST AI·로봇연구소",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "Not found on the web",
+      "alumni": "Not found on the web",
+      "recent": [
+        "KAPEX, a humanoid developed with LG (news headline on the centre page)"
+      ],
+      "unverified": [
+        "The member list on the website is not displayed correctly"
+      ],
+      "id": "humanoid-center",
+      "name": "휴머노이드연구단 (Center for Humanoid Research)",
+      "url": "https://www.kist.re.kr/ko/research/advanced-materials-humanoidgreeting.do",
+      "fields": [
+        "humanoid",
+        "legged",
+        "rl",
+        "manipulation"
+      ],
+      "fit": "high",
+      "focus": "Four teams: next-generation humanoid platform, robust walking (including RL walking control), manipulation and whole-body work with RL/IL, planning and interaction",
+      "join": "Has a standing talent-pool registration (상시인재풀) on the centre page",
+      "levels": [
+        "job",
+        "intern",
+        "postdoc"
+      ],
+      "src": [
+        {
+          "title": "KIST: 휴머노이드연구단 (Center for Humanoid Research)",
+          "url": "https://www.kist.re.kr/ko/research/advanced-materials-humanoidgreeting.do"
+        },
+        {
+          "title": "KIST: 휴머노이드연구단 — 연구분야",
+          "url": "https://www.kist.re.kr/ko/research/advanced-materials-humanoidresearcherpart.do"
+        }
+      ]
+    },
+    {
+      "pi": "박주연 (Juyoun Park)",
+      "dept": "KIST Center for Humanoid Research",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "Not found on the web",
+      "alumni": "Not found on the web",
+      "recent": [
+        "2026.08 arXiv: Policy-Induced Hand Priors in Humanoid Dual-Arm Manipulation"
+      ],
+      "unverified": [],
+      "id": "harilab",
+      "name": "HARILAB (Human-like AI for Robotic Intelligence Lab)",
+      "url": "https://sites.google.com/view/harilab",
+      "fields": [
+        "humanoid",
+        "manipulation",
+        "perception",
+        "medical"
+      ],
+      "fit": "medium",
+      "focus": "Robot AI: humanoid manipulation, visual perception and surgical robots",
+      "join": "학연, Post-Doc or 연구인턴 (1+ years) — juyounpark@kist.re.kr",
+      "levels": [
+        "ms",
+        "phd",
+        "intern",
+        "postdoc"
+      ],
+      "src": [
+        {
+          "title": "KIST HARILAB",
+          "url": "https://sites.google.com/view/harilab"
+        },
+        {
+          "title": "김박사넷: KIST 박주연 (HARILAB)",
+          "url": "https://phdkim.net/professor/10458/info"
+        }
+      ]
+    }
+  ],
+  "funding": [
+    "학연: a research wage from KIST projects (amount not stated)",
+    "KIST School PhD: at least 1,900,000 KRW per month"
+  ],
+  "funding_src": [
+    {
+      "title": "KIST: 2027년 전기 학·연 협동연구 석·박사과정 모집",
+      "url": "https://www.kist.re.kr/ko/notice/recruiting-students.do?mode=view&articleNo=18097"
+    },
+    {
+      "title": "UST: Tuition & Financial support",
+      "url": "https://www.ust.ac.kr/admission_eng/sub02_03.do"
+    }
+  ],
+  "notes": ""
+}

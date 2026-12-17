@@ -39,7 +39,7 @@
  "tax": {
   "stipend_taxed": null,
   "salary_deduction_pct": null,
-  "note": "This is an employer paying a salary: salary tax is not estimated, so salary_deduction_pct is set to null (no official page gives a worked example)"
+  "note": "This is an employer paying a salary: salary tax is not estimated, so it starts at 0% (no official page gives a worked example)"
  },
  "one_off": [],
  "src": [
@@ -60,7 +60,7 @@
   "MIT's own tax/withholding page not found (the UCLA and IRS pages are used as the general rule)",
   "F-1 visa fees/housing deposits were not searched",
   "Boston Dynamics has no cost-of-living page, so MIT (Cambridge) figures are used as a proxy for the Boston area; rent in Waltham may differ slightly; this is a student budget, not for a full-time employee",
-  "Salary tax is not estimated (salary_deduction_pct = null)"
+  "Salary tax is not estimated"
  ],
  "checked": "2026-11-24"
 }

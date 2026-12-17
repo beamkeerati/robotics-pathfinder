@@ -1,0 +1,244 @@
+{
+  "inst": "kist",
+  "checked": "2026-12-17",
+  "levels": {
+    "ms": {
+      "programmes": "Joint programme 학·연협동연구: you enrol in and graduate from a partner university, but do the research and thesis at KIST with a supervisor on each side — Kookmin University is on the partner list of the Seoul campus",
+      "language": [
+        "English score: TOEFL iBT 79, TOEIC 730, New TEPS 277 or IELTS 6 (waived for a degree from an English-speaking country)"
+      ],
+      "academic": [
+        "Must be admissible to a master's/PhD at the partner university and not be employed",
+        "Master's students do at least 2 semesters of research at KIST"
+      ],
+      "special": [
+        "The Advanced Robot Control Lab requires C++ and prefers a robot-control background",
+        "The notice does not mention foreign students, GKS scholars or people already admitted by the university; ask before applying"
+      ],
+      "docs": [
+        "Transcript, English score, certificate of (expected) graduation and a self-introduction"
+      ],
+      "deadlines": [
+        {
+          "label": "학연 round for spring 2027 entry",
+          "date": "2026-08-18",
+          "note": "Open 7–18 Aug 2026, 17:00 KST"
+        },
+        {
+          "label": "학연 round for autumn entry (matches a master's starting Sep 2027)",
+          "date": "",
+          "note": "The lab page says applications open every Jan and Aug — no notice for the Jan 2027 round found yet"
+        }
+      ],
+      "fees": "A research wage (학생인건비) from KIST projects, amount not stated; tuition per the home university",
+      "how": "Ask the Kookmin supervisor and the 학연 team first whether a GKS scholar who already has a place can join, ideally before the Jan 2027 round; then contact 이이수 (yisoo.lee@kist.re.kr) for locomotion / RL / MPC",
+      "src": [
+        {
+          "title": "KIST: 학·연협동연구 석·박사과정",
+          "url": "https://www.kist.re.kr/ko/notice/cooperative-research.do"
+        },
+        {
+          "title": "KIST: 2027년 전기 학·연 협동연구 석·박사과정 모집",
+          "url": "https://www.kist.re.kr/ko/notice/recruiting-students.do?mode=view&articleNo=18097"
+        },
+        {
+          "title": "김박사넷: KIST 이이수 (Advanced Robot Control Lab.)",
+          "url": "https://phdkim.net/professor/9413/info"
+        }
+      ]
+    },
+    "phd": {
+      "programmes": "KIST School (part of UST), AI-Robotics major in Seoul — a PhD with research at KIST; the other route is a 학연 PhD with a partner university, Kookmin included",
+      "language": [
+        "KIST School: TOEFL iBT 79, New TEPS 277, IELTS 6.0 or TOPIK 4"
+      ],
+      "academic": [
+        "A master's, or one expected before the semester starts — Beam, graduating Aug 2029, qualifies for Sep 2029 entry"
+      ],
+      "special": [
+        "Admits international students directly, with a separate International Admission round",
+        "No multiple applications",
+        "The 학연 PhD needs 2 SCIE papers to graduate"
+      ],
+      "docs": [
+        "The Proposal for Study questionnaire and the master's thesis form"
+      ],
+      "deadlines": [
+        {
+          "label": "KIST School international admission, Sep 2026 entry",
+          "date": "2026-04-24",
+          "note": "Open 13–24 Apr 2026; interviews 4–10 Jun; results 26 Jun"
+        }
+      ],
+      "fees": "UST tuition 2,500,000 KRW per semester; PhD support of at least 1,900,000 KRW per month before deductions",
+      "how": "Aim for the spring 2029 round (in 2026 it was announced in late Mar and open in Apr) for Sep 2029 entry; talk to the target lab early, and ask KIST School Academic Affairs",
+      "src": [
+        {
+          "title": "KIST School: Degree programs — eligibility",
+          "url": "https://www.kist.re.kr/kist_school_eng/admissionDegree.do"
+        },
+        {
+          "title": "KIST School: International Admission Guideline, Fall 2026",
+          "url": "https://www.kist.re.kr/kist_school_eng/aboutusNoticeList.do?mode=view&articleNo=17464"
+        },
+        {
+          "title": "UST: Tuition & Financial support",
+          "url": "https://www.ust.ac.kr/admission_eng/sub02_03.do"
+        },
+        {
+          "title": "KIST: 학·연협동연구 석·박사과정",
+          "url": "https://www.kist.re.kr/ko/notice/cooperative-research.do"
+        }
+      ]
+    },
+    "job": {
+      "programmes": "Post-master's researcher (석사후연구원) at KIST — full-time research, including humanoids",
+      "language": [
+        "No language score stated"
+      ],
+      "academic": [
+        "Master's obtained within the last 5 years, or expected within 3 months — no work experience required",
+        "On the start date you must not be enrolled as a student or belong to another organisation"
+      ],
+      "special": [
+        "Foreigners can apply if they hold or can obtain an E-3 visa; the contract is signed after the visa is issued",
+        "Contracts of up to 1 year, 2 years at most, 40 hours a week",
+        "Two routes: the open round (planned for Jan and Jul) or a monthly nomination by the lab head"
+      ],
+      "docs": [
+        "By nomination: a recommendation signed by the lab head, a research plan, degree certificate and transcript"
+      ],
+      "deadlines": [
+        {
+          "label": "연수직 open round, Jul 2026",
+          "date": "2026-07-30",
+          "note": "15–30 Jul 2026, 18:00 KST; this round took Post-Doc and 연구인턴"
+        }
+      ],
+      "fees": "Pay per KIST rules, amount not stated, with the 4 social insurances",
+      "how": "After graduating in Aug 2029: contact the lab head first, then apply by nomination or in the Jan/Jul round",
+      "src": [
+        {
+          "title": "KIST: 연수직 추천선발 안내 (28 Sep 2026)",
+          "url": "https://www.kist.re.kr/ko/notice/employment-announcement.do?mode=view&articleNo=18422"
+        },
+        {
+          "title": "KIST: 연수직 선발방식 및 지원방법 안내 (18 Nov 2026)",
+          "url": "https://www.kist.re.kr/ko/notice/employment-announcement.do?mode=view&articleNo=18604"
+        },
+        {
+          "title": "JinhakPro: KIST 2026년 7월 연수직 공개채용",
+          "url": "https://www.jinhakpro.com/recruit/44869"
+        }
+      ]
+    },
+    "intern": {
+      "programmes": "연구인턴 (research intern) for people who already hold a bachelor's or master's",
+      "language": [
+        "No language score stated"
+      ],
+      "academic": [
+        "Degree obtained, or expected within 3 months",
+        "The robot control lab states that enrolled students cannot intern, so this does not work during the master's"
+      ],
+      "special": [
+        "Foreigners can apply if they hold or can obtain an E-3 visa; the contract is signed after the visa is issued",
+        "Contracts of up to 9 months, 22 at most; the robot control lab wants 9+ months"
+      ],
+      "docs": [],
+      "deadlines": [
+        {
+          "label": "연수직 open round, Jul 2026",
+          "date": "2026-07-30",
+          "note": "The next planned round is Jan 2027"
+        }
+      ],
+      "fees": "Per KIST rules, amount not stated",
+      "how": "Suits a gap after graduation; with a master's, 석사후연구원 (Jobs level) is the better deal, since 연구인턴 does not credit the master's as experience",
+      "src": [
+        {
+          "title": "KIST: 연수직 추천선발 안내 (28 Sep 2026)",
+          "url": "https://www.kist.re.kr/ko/notice/employment-announcement.do?mode=view&articleNo=18422"
+        },
+        {
+          "title": "JinhakPro: KIST 2026년 7월 연수직 공개채용",
+          "url": "https://www.jinhakpro.com/recruit/44869"
+        },
+        {
+          "title": "김박사넷: KIST 이이수 (Advanced Robot Control Lab.)",
+          "url": "https://phdkim.net/professor/9413/info"
+        }
+      ]
+    },
+    "postdoc": {
+      "programmes": "Post-Doc at the Center for Humanoid Research — the Advanced Robot Control Lab is hiring in humanoid control (locomotion, whole-body control), RL and MPC",
+      "language": [],
+      "academic": [
+        "PhD within the last 7 years, or expected within 3 months"
+      ],
+      "special": [
+        "Foreigners can apply if they hold or can obtain an E-3 visa; the contract is signed after the visa is issued",
+        "Contracts of up to 1 year, 5 years at most"
+      ],
+      "docs": [],
+      "deadlines": [
+        {
+          "label": "연수직 open round, Jul 2026",
+          "date": "2026-07-30",
+          "note": ""
+        }
+      ],
+      "fees": "Per KIST rules, amount not stated",
+      "how": "Contact yisoo.lee@kist.re.kr",
+      "src": [
+        {
+          "title": "KIST Advanced Robot Control Lab",
+          "url": "https://sites.google.com/view/kist-arc/home/"
+        },
+        {
+          "title": "KIST: 연수직 추천선발 안내 (28 Sep 2026)",
+          "url": "https://www.kist.re.kr/ko/notice/employment-announcement.do?mode=view&articleNo=18422"
+        },
+        {
+          "title": "JinhakPro: KIST 2026년 7월 연수직 공개채용",
+          "url": "https://www.jinhakpro.com/recruit/44869"
+        }
+      ]
+    }
+  },
+  "scholarships": [
+    {
+      "name": "KIST School (UST) — Doctoral financial support, AI-Robotics",
+      "levels": [
+        "phd"
+      ],
+      "amount": "At least 1,900,000 KRW per month before deductions (Mar 2025 – Feb 2028)",
+      "covers": "Monthly support; UST tuition is 2,500,000 KRW per semester, and the page does not say who pays it",
+      "eligibility": "KIST School PhD students; a master's; TOEFL iBT 79, IELTS 6.0 or TOPIK 4",
+      "special": "This figure applies until Feb 2028, so it may change before Sep 2029 entry",
+      "deadline": "2026-04-24",
+      "deadline_note": "Comes with admission, Sep 2026 entry",
+      "url": "https://www.ust.ac.kr/admission_eng/sub02_03.do",
+      "src": [
+        {
+          "title": "UST: Tuition & Financial support",
+          "url": "https://www.ust.ac.kr/admission_eng/sub02_03.do"
+        },
+        {
+          "title": "KIST School: Degree programs — eligibility",
+          "url": "https://www.kist.re.kr/kist_school_eng/admissionDegree.do"
+        },
+        {
+          "title": "KIST School: International Admission Guideline, Fall 2026",
+          "url": "https://www.kist.re.kr/kist_school_eng/aboutusNoticeList.do?mode=view&articleNo=17464"
+        }
+      ]
+    }
+  ],
+  "unverified": [
+    "The 학연 notice does not say whether foreign students or GKS scholars may join — ask the KIST 학연 team (jyyou@kist.re.kr) and the GKS office",
+    "No pay figures for 석사후연구원 or 연구인턴 on the pages read",
+    "No notice for the Jan 2027 연수직 and 학연 rounds found yet",
+    "The 김박사넷 page of 이이수 was last updated in Oct 2025"
+  ]
+}

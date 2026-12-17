@@ -39,7 +39,7 @@
  "tax": {
   "stipend_taxed": null,
   "salary_deduction_pct": null,
-  "note": "CSIRO จ่ายเงินเดือน/ทุนเฉพาะ ไม่ประมาณภาษี จึงตั้ง salary_deduction_pct เป็น null; ไม่ได้ตรวจหน้า CSIRO เรื่องภาษี"
+  "note": "CSIRO จ่ายเงินเดือน/ทุนเฉพาะ ไม่ประมาณภาษี จึงเริ่มที่ 0%; ไม่ได้ตรวจหน้า CSIRO เรื่องภาษี"
  },
  "one_off": [
   {

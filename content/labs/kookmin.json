@@ -97,12 +97,14 @@
     }
   ],
   "funding": [
+    "หลักสูตรร่วม KIST (학연): Kookmin เป็นคู่สัญญาของ KIST วิทยาเขตโซล ทำวิจัยที่ KIST ได้ปริญญา Kookmin และได้ค่าจ้างนักวิจัย; ประกาศไม่บอกว่าผู้รับทุน GKS เข้าร่วมได้หรือไม่ (ดูหน้า KIST)",
     "GKS (Global Korea Scholarship) University Track: ตาม NIIED 2026 guideline Kookmin อยู่ใน Type A และอยู่ใน R&D program (ภาควิชา Mechanical Engineering โควตา 15, Electronics Engineering 15, Civil and Environmental Engineering 10); NIIED จ่ายค่าเรียน (ค่าสมัคร/ค่าแรกเข้ามหาวิทยาลัยยกเว้น) ค่าเครื่องบิน ค่าฝึกภาษาเกาหลี 1 ปี และเบี้ยเลี้ยงรายเดือน (2026 guideline ระบุ 14,400,000 KRW/ปี ช่วงเรียนภาษา และ 16,560,000 KRW/ปี ช่วงเรียนปริญญา)",
     "หน้า Kookmin English ระบุสิทธิ์ GKS ว่า ป.โท = เรียนภาษาเกาหลี 1 ปี + เรียนปริญญา 2 ปี, เบี้ยเลี้ยง 900,000 KRW/เดือน (ตัวเลขในหน้านี้อาจเก่ากว่า guideline 2026 — ให้ยึด guideline ปีล่าสุด); TOPIK 5-6 รับเพิ่ม 100,000 KRW/เดือน; R&D program ที่เรียนหลักสูตรสอนภาษาอังกฤษ 100% ไม่จ่ายค่าฝึกภาษาตาม guideline",
     "ทุนมหาวิทยาลัยสำหรับนักศึกษาต่างชาติ (ผู้เข้าใหม่ ภาคแรกเท่านั้น): สาย Natural Science/Engineering ลดค่าเรียน 100% ถ้า TOPIK 6, 70% ถ้า TOPIK 5, 50% ถ้า TOPIK 4; ศิษย์เก่า Kookmin ลด 50% — แต่ผู้ถือ GKS ไม่มีสิทธิ์รับทุนนี้ซ้ำ และทุนจำกัดแบบเดียว",
     "เงินช่วยเหลือจากแล็บ (RA stipend) ของ RC Lab: ไม่พบข้อมูลบนเว็บ"
   ],
   "funding_src": [
+    {"title": "KIST: 학·연협동연구 석·박사과정", "url": "https://www.kist.re.kr/ko/notice/cooperative-research.do"},
     {"title": "Kookmin English: GKS for graduate applicants", "url": "https://english.kookmin.ac.kr/admissions/scholarship"},
     {"title": "Kookmin English: Graduate admissions (scholarships for international students)", "url": "https://english.kookmin.ac.kr/admissions/graduate"},
     {"title": "NIIED 2026 GKS-G Application Guidelines (copy hosted on esteri.it)", "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"}

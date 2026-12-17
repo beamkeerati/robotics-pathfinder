@@ -140,12 +140,15 @@ def load_reqs(by):
                      'special': _strs(v.get('special')), 'docs': _strs(v.get('docs')), 'fees': str(v.get('fees') or '').strip(), 'how': str(v.get('how') or '').strip(),
                      'deadlines': [{'label': str(x.get('label') or ''), 'date': _iso(x.get('date')), 'note': str(x.get('note') or '')}
                                    for x in (v.get('deadlines') or []) if isinstance(x, dict)][:8], 'src': _src(v.get('src'))}
+            pay = v.get('pay')                                     # published wage range, a starting income for the savings calculator
+            if isinstance(pay, dict) and _num(pay.get('low')) and pay.get('cur') and pay.get('per') in ('hour', 'day', 'month', 'year'):
+                lv[k]['pay'] = {'low': _num(pay['low']), 'high': _num(pay.get('high')) or _num(pay['low']), 'cur': str(pay['cur']).upper(), 'per': pay['per']}
         sch = []
         for s in rj.get('scholarships') or []:
             if not isinstance(s, dict) or not s.get('name'): continue
             g = lambda k: str(s.get(k) or '').strip()
             sch.append({'name': g('name'), 'levels': [x for x in (s.get('levels') or []) if x in LEVELS], 'amount': g('amount'), 'covers': g('covers'),
-                        'eligibility': g('eligibility'), 'special': g('special'), 'deadline': _iso(s.get('deadline')), 'deadline_note': g('deadline_note'), 'url': _https(s.get('url')),
+                        'eligibility': g('eligibility'), 'special': g('special'), 'deadline': _iso(s.get('deadline')), 'deadline_note': g('deadline_note'), 'url': _https(s.get('url')), 'src': _src(s.get('src')),
                         'money': parse_money(g('amount')) or parse_money(g('covers'))})
         u['reqs'] = {'checked': str(rj.get('checked') or ''), 'levels': lv, 'scholarships': sch, 'unverified': _strs(rj.get('unverified'), 20)}
         n += 1
@@ -413,6 +416,8 @@ def same_money(th, en):
     for u in th['institutes']:
         v = eb.get(u['id'])
         if not v or not u.get('reqs') or not v.get('reqs'): continue
+        for k, l in u['reqs']['levels'].items():
+            if l.get('pay') and k in v['reqs']['levels']: v['reqs']['levels'][k]['pay'] = l['pay']
         A, B = u['reqs']['scholarships'], v['reqs']['scholarships']
         if len(A) != len(B):
             print(f'  en/reqs/{u["id"]}.json: {len(B)} scholarships vs {len(A)} in Thai — using the Thai list'); v['reqs']['scholarships'] = A; continue

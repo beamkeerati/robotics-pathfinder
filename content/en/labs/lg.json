@@ -1,0 +1,76 @@
+{
+  "inst": "lg",
+  "directory": {
+    "title": "LG Careers",
+    "url": "https://careers.lg.com/"
+  },
+  "checked": "2026-12-17",
+  "labs": [
+    {
+      "id": "innotek-robotics",
+      "name": "LG Innotek — 로보틱스 (Robotics H/W)",
+      "pi": "",
+      "dept": "LG Innotek",
+      "url": "https://oia.hanyang.ac.kr/notice/1815568",
+      "fields": [
+        "control",
+        "other"
+      ],
+      "fit": "medium",
+      "focus": "Robot hardware development: robot mechanics/control and actuator control (per the role names in the 2026 postings)",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "Has an internship only for international students in Korea (TOPIK 4–6)",
+      "alumni": "Not found on the web",
+      "join": "Global Internship in Jul–Aug, apply Apr–May at careers.lg.com",
+      "levels": [
+        "intern",
+        "job"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "Hanyang Univ.: LG이노텍 2026년 채용 연계형 Global Internship – 외국인 유학생",
+          "url": "https://oia.hanyang.ac.kr/notice/1815568"
+        },
+        {
+          "title": "KATCHUP: LG이노텍 2026년 해외 R&D 우수인재 채용",
+          "url": "https://katchup.world/student/events/20"
+        }
+      ],
+      "unverified": [
+        "The team's work in detail"
+      ]
+    },
+    {
+      "id": "lgair-physical-ai",
+      "name": "LG AI Research — Physical AI Lab",
+      "pi": "",
+      "dept": "LG AI Research, Yangjae office (Umyeon-dong)",
+      "url": "https://freehire.me/jobs/data-engineer-internship-physical-ai-lg-ai-research-anyasddz",
+      "fields": [
+        "perception",
+        "other"
+      ],
+      "fit": "low",
+      "focus": "Data and vision-AI models (VLM, embodied reasoning) for robotics and spatial understanding",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "Not found on the web",
+      "alumni": "Not found on the web",
+      "join": "The 2026 Data Engineer Internship took only bachelor's students (closed 1 Oct 2026)",
+      "levels": [],
+      "recent": [],
+      "src": [
+        {
+          "title": "freehire: LG AI Research — Data Engineer Internship, Physical AI",
+          "url": "https://freehire.me/jobs/data-engineer-internship-physical-ai-lg-ai-research-anyasddz"
+        }
+      ],
+      "unverified": []
+    }
+  ],
+  "funding": [],
+  "funding_src": [],
+  "notes": ""
+}

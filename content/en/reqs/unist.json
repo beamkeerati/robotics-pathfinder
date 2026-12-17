@@ -239,6 +239,38 @@
       "deadline": "",
       "deadline_note": "No current announcement found",
       "url": "https://www.asiae.co.kr/en/article/2025061617285501014"
+    },
+    {
+      "name": "Global Korea Scholarship – Graduate Degrees (GKS-G) at UNIST",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Allowance during the degree: KRW 16,560,000 per year (÷ 12 = KRW 1,380,000 per month) · Korean language year: KRW 14,400,000 per year · Research program: KRW 20,880,000 per year — yearly figures from the NIIED 2026 GKS-G guidelines, which say they are subject to budget",
+      "covers": "Economy-class airfare (actual cost) · tuition up to KRW 5 million (the admission fee is covered by the university) · Korean language training KRW 5.2 million (4 quarters) · period: master's 3 years (1 language + 2 degree) / doctoral 4 years (1 language + 3 degree)",
+      "eligibility": "Applicant and both parents must not hold Korean citizenship · under 40 (2026 round: born after 1 Sep 1986) · CGPA ≥ 2.64/4.0 (2.80/4.3, 2.91/4.5, 3.23/5.0) or ≥ 80% or top 20% of the class · graduated or expected to graduate by 31 July of the intake year · graduates of a Korean university cannot apply · TOPIK 3 needed after the language year to start the degree (some departments ask for TOPIK 4) · TOPIK 5–6 holders are exempt from the language year · UNIST also asks for an English Test Report (TOEIC, TOEFL, IELTS, TEPS, G-TELP or OPIC, within 2 years); its FAQ says that from GKS-G 2027 this applies to both the embassy and the university track",
+      "special": "UNIST is a Type A university · not in the R&D track · the Korean language year is taken at another designated university (exception in the guidelines) · Thailand quota, 2026 round: Embassy track 16 · University track General 6 + R-GKS 11 (R-GKS is for Type B universities only) · one track only, and whoever passes the embassy first round cannot re-apply through a university · a former GKS scholar who enrolled in a degree programme cannot apply again — Beam is already a GKS scholar, so under the 2026 rules this cannot fund his PhD · withdrawing within the first 3 months after enrolment means repaying everything",
+      "deadline": "2026-03-30",
+      "deadline_note": "2026 round at UNIST (University Track): hard copies by post, arriving 16–30 Mar 2026 · document result 15 Apr · interview result 29 Apr 2026 · Embassy track online application 12–25 Feb 2026 · final result by 30 Jun 2026 · the 2027 guidelines are not out yet (NIIED announces in February) · checked 26 Nov 2026",
+      "url": "https://admg-intl.unist.ac.kr/admg-eng/admission/gks-g-eng.do",
+      "src": [
+        {
+          "title": "Study in Korea — GKS graduate programme: Type A/B universities and tracks",
+          "url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1"
+        },
+        {
+          "title": "NIIED 2026 GKS-G Application Guidelines (PDF, Feb 2026; copy on the Italian foreign ministry site)",
+          "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"
+        },
+        {
+          "title": "2026 GKS-G notice — Consulate General of Korea in Boston (Korean Ministry of Foreign Affairs)",
+          "url": "https://www.mofa.go.kr/us-boston-en/brd/m_4558/view.do?seq=761392"
+        },
+        {
+          "title": "UNIST Graduate Admissions GKS-G page (2026 University Track schedule)",
+          "url": "https://admg-intl.unist.ac.kr/admg-eng/admission/gks-g-eng.do"
+        }
+      ]
     }
   ],
   "unverified": [
@@ -246,10 +278,11 @@
     "Graduate guide for the Fall 2027 round: not yet announced (the latest round read is Spring 2nd 2027)",
     "Requirements on contacting professors and publications for UNIST graduate: the official pages do not mention them; department-level sites not checked",
     "UNIST's integrated MS-PhD rules: the guide lists the programme options and scholarship table but does not state the rules for moving up",
-    "GKS at UNIST: the menu has a GKS-G entry but its details were not opened",
     "Internships/summer research for international students at UNIST: search results found only old programmes (U-SURF in 2016, lab/AIGS pages without details), so no intern level is included",
     "UNIST postdoc: the salary/criteria used come from news, not a UNIST application announcement; no research engineer/staff jobs found",
     "The Fall 2027 bachelor's guide was read from a PDF downloaded via the admissions.do page (articleNo=306812); the admissions.do page URL is used as the source",
-    "Bachelor's engineering tuition KRW 3,316,500/semester comes from the scholarships page (academic year not clearly stated)"
+    "Bachelor's engineering tuition KRW 3,316,500/semester comes from the scholarships page (academic year not clearly stated)",
+    "GKS-G: the 2027 guidelines were not out on 26 Nov 2026 — the amounts, quotas, university and department lists recorded here are those of the 2026 round",
+    "GKS-G at UNIST: the department table on the UNIST page could not be read reliably — not confirmed that Mechanical Engineering was open in 2026"
   ]
 }

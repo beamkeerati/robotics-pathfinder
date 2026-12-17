@@ -2199,6 +2199,141 @@
      ]
     }
    }
+  },
+  {
+   "id": "sra",
+   "nm": "SRA",
+   "full": "Samsung Research America",
+   "cc": "US",
+   "region": "na",
+   "city": "Mountain View · USA",
+   "lat": 37.4005,
+   "lon": -122.053,
+   "kind": "company",
+   "site": "sra.samsung.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {"st": "listed", "pill": "Master's + 2 years or more", "ev": ["Added 17 Dec 2026 on request — details are in the requirements and labs sections of this page"]},
+    "intern": {
+     "st": "listed",
+     "pill": "PhD students only",
+     "ev": [
+      "Added 17 Dec 2026 on request — details are in the requirements and teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "samsung",
+   "nm": "SAMSUNG",
+   "full": "Samsung Electronics DX · Samsung Research",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Seoul (Umyeon-dong) · South Korea",
+   "lat": 37.465,
+   "lon": 127.025,
+   "kind": "company",
+   "site": "research.samsung.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "intern": {
+     "st": "listed",
+     "pill": "No robotics internship open",
+     "ev": [
+      "Added 17 Dec 2026 on request — details are in the requirements and teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "lg",
+   "nm": "LG",
+   "full": "LG Innotek · LG Electronics",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Seoul (Magok) · South Korea",
+   "lat": 37.562,
+   "lon": 126.83,
+   "kind": "company",
+   "site": "careers.lg.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "intern": {
+     "st": "listed",
+     "pill": "Robotics internship for foreigners",
+     "ev": [
+      "Added 17 Dec 2026 on request — details are in the requirements and teams sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kist",
+   "nm": "KIST",
+   "full": "Korea Institute of Science and Technology",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Seoul · South Korea",
+   "lat": 37.6026,
+   "lon": 127.047,
+   "kind": "institute",
+   "site": "www.kist.re.kr",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "Joint research via Kookmin (학연)",
+     "ev": [
+      "Added 17 Dec 2026 on request — details are in the requirements and labs sections of this page"
+     ]
+    },
+    "phd": {
+     "st": "listed",
+     "pill": "KIST School · with a stipend",
+     "ev": [
+      "Added 17 Dec 2026 on request — details are in the requirements and labs sections of this page"
+     ]
+    },
+    "job": {
+     "st": "listed",
+     "pill": "Post-master's researcher · foreigners accepted",
+     "ev": [
+      "Added 17 Dec 2026 on request — details are in the requirements and labs sections of this page"
+     ]
+    }
+   }
+  },
+  {
+   "id": "rainbow",
+   "nm": "RAINBOW",
+   "full": "Rainbow Robotics",
+   "cc": "KR",
+   "region": "kr",
+   "city": "Pangyo · South Korea",
+   "lat": 37.402,
+   "lon": 127.1087,
+   "kind": "company",
+   "site": "rainbow-robotics.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "Open now · no experience needed",
+     "ev": [
+      "Added 17 Dec 2026 on request — details are in the requirements and labs sections of this page"
+     ]
+    }
+   }
   }
  ]
 }

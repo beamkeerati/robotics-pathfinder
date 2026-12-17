@@ -1,0 +1,89 @@
+{
+  "inst": "lg",
+  "checked": "2026-12-17",
+  "levels": {
+    "intern": {
+      "programmes": "LG Innotek hiring-linked Global Internship for international students; the 2026 round had H/W development (robotics), H/W development (mechanics/control/circuits), S/W development (autonomous driving sensors) and AI / Big Data · LG AI Research: Data Engineer Internship – Physical AI (undergraduates only, closed)",
+      "language": [
+        "LG Innotek: a valid (2 years) TOPIK 4–6; the level needed depends on the role",
+        "Preferred: GKS scholars, KIIP level 5 completers, or business-level language skills (English, Vietnamese, Chinese, Spanish, Polish, Indonesian)"
+      ],
+      "academic": [
+        "LG Innotek: foreigners at a Korean university, 3rd-year bachelor's or above, or current master's/PhD students, or graduates — Beam qualifies once the master's starts in Sep 2027",
+        "LG AI Research (Physical AI): only bachelor's students, enrolled or on leave"
+      ],
+      "special": [
+        "Full-time in Korea for 5 weeks in Jul–Aug",
+        "Must hold or be able to obtain a status of stay that allows the internship",
+        "Steps: documents (May) → first job interview with a presentation in Korean or English (May–Jun) → internship → aptitude test / executive interview"
+      ],
+      "docs": [
+        "Apply only through LG Careers (careers.lg.com)"
+      ],
+      "deadlines": [
+        {
+          "label": "LG Innotek Global Internship for international students, summer 2026 round",
+          "date": "2026-05-07",
+          "note": "Closed 16:00 KST; the university posted it on 30 Apr 2026, so the window is short"
+        }
+      ],
+      "fees": "An internship allowance and housing support (amounts not stated)",
+      "how": "The best match during the master's: aim for the summer 2028 round (apply around Apr–May 2028 if the timing stays the same), get TOPIK 4 first and state the GKS scholarship; watch careers.lg.com and the university international office",
+      "src": [
+        {
+          "title": "Hanyang Univ.: LG이노텍 2026년 채용 연계형 Global Internship – 외국인 유학생",
+          "url": "https://oia.hanyang.ac.kr/notice/1815568"
+        },
+        {
+          "title": "freehire: LG AI Research — Data Engineer Internship, Physical AI",
+          "url": "https://freehire.me/jobs/data-engineer-internship-physical-ai-lg-ai-research-anyasddz"
+        }
+      ]
+    },
+    "job": {
+      "programmes": "LG Electronics new-graduate hiring, second half of 2026 — includes robotics (로봇 직무), permanent posts · LG Innotek overseas R&D talent: robotics (mechanics/control), actuator (control) — for students of overseas universities · LG CNS Global MS/PhD: Robot SW Engineer, Physical AI Engineer — for students of overseas universities",
+      "language": [
+        "LG Electronics: OPIc or TOEIC Speaking within 2 years (waived for a 4-year degree from an English-speaking country); TOPIK not stated"
+      ],
+      "academic": [
+        "LG Electronics 2026: graduated or graduating in Feb 2027 with a bachelor's, master's or PhD, able to start in Dec 2026"
+      ],
+      "special": [
+        "Robotics applicants may get an extra coding test",
+        "Carries a completed-or-exempt military service condition; does not mention visas or foreigners"
+      ],
+      "docs": [],
+      "deadlines": [
+        {
+          "label": "LG Electronics new graduates, second half of 2026",
+          "date": "2026-09-13",
+          "note": "Open 24 Aug – 13 Sep 2026, 23:00 KST"
+        }
+      ],
+      "fees": "",
+      "how": "After the master's: the LG Innotek internship leads on to hiring; for LG Electronics ask HR about the visa and the military condition before applying",
+      "src": [
+        {
+          "title": "LG전자 2026 하반기 신입사원 채용",
+          "url": "https://lge-recruit.com/"
+        },
+        {
+          "title": "KATCHUP: LG이노텍 2026년 해외 R&D 우수인재 채용",
+          "url": "https://katchup.world/student/events/20"
+        },
+        {
+          "title": "OSU KGSA: [LG CNS] 2026년 하반기 Global 석/박사 채용 안내",
+          "url": "https://osukgsa.com/%EC%B7%A8%EC%97%85%EC%A0%95%EB%B3%B4/?mod=document&uid=466"
+        }
+      ]
+    }
+  },
+  "scholarships": [],
+  "unverified": [
+    "The LG postings were read from copies on university, job-board and student-association pages, because the originals on the company site are closed or unreadable",
+    "Duties and skills of the H/W development (robotics) role are on an LG Careers page that could not be read",
+    "No LG Electronics robotics internship for foreigners in Korea found; the LG AI Research summer 2026 internship page could not be read",
+    "No dates for the 2027 round found",
+    "Internship rights on a D-2 visa and the GKS rules were not checked on an official page — ask the Kookmin international office before applying"
+  ]
+}

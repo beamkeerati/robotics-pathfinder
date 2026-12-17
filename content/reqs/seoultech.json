@@ -125,6 +125,38 @@
       "deadline": "",
       "deadline_note": "ไม่ระบุวันที่; คัดเลือกหลังสัมภาษณ์ของภาควิชา",
       "url": "https://global.seoultech.ac.kr/storage/irt2/ckfinder/files/EBB35718E5664CCCA435391B09F75F16.pdf"
+    },
+    {
+      "name": "Global Korea Scholarship – Graduate Degrees (GKS-G) ที่ SeoulTech",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "เบี้ยเลี้ยงช่วงเรียนปริญญา 16,560,000 KRW ต่อปี (หาร 12 = 1,380,000 KRW ต่อเดือน) · ช่วงเรียนภาษาเกาหลีปีแรก 14,400,000 KRW ต่อปี · Research program 20,880,000 KRW ต่อปี — ตัวเลขรายปีตามคู่มือ GKS-G 2026 ของ NIIED ซึ่งระบุว่าขึ้นกับงบประมาณ",
+      "covers": "ตั๋วเครื่องบินชั้นประหยัด (จ่ายตามจริง) · ค่าเล่าเรียนสูงสุด 5 ล้าน KRW (ค่าแรกเข้ามหาวิทยาลัยเป็นผู้รับผิดชอบ) · ค่าเรียนภาษาเกาหลี 5.2 ล้าน KRW (4 ควอเตอร์) · ระยะทุน ป.โท 3 ปี (ภาษา 1 ปี + ปริญญา 2 ปี) / ป.เอก 4 ปี (ภาษา 1 ปี + ปริญญา 3 ปี)",
+      "eligibility": "ผู้สมัครและบิดามารดาต้องไม่ถือสัญชาติเกาหลี · อายุไม่ถึง 40 ปี (รอบ 2026: เกิดหลัง 1 ก.ย. 1986) · CGPA ≥ 2.64/4.0 (2.80/4.3, 2.91/4.5, 3.23/5.0) หรือคะแนน ≥ 80% หรืออยู่ใน 20% แรกของรุ่น · จบหรือคาดว่าจะจบภายใน 31 ก.ค. ของปีที่รับ · ผู้ที่จบจากมหาวิทยาลัยในเกาหลีสมัครไม่ได้ · ต้องได้ TOPIK 3 หลังปีภาษาจึงเข้าเรียนปริญญาได้ (บางภาควิชากำหนด TOPIK 4) · ผู้มี TOPIK 5–6 ได้ยกเว้นปีภาษา",
+      "special": "SeoulTech เป็นมหาวิทยาลัย Type A (เลือกได้ทั้งรอบสถานทูตและรอบมหาวิทยาลัย) และอยู่ในแทร็ก R&D รอบ 2026: Mechanical Design and Robot Engineering 3 ทุน · Data Science 3 · Materials Science and Engineering 10 · Electrical and Information Engineering 16 · Environmental Engineering 6 (แทร็ก R&D เปิดรับทุกประเทศ มหาวิทยาลัยคัดเลือกเอง) · สมัคร University Track กับ R&D Track พร้อมกันไม่ได้ · โควตาไทยรอบ 2026: รอบสถานทูต 16 ทุน · รอบมหาวิทยาลัย General 6 ทุน + R-GKS 11 ทุน (R-GKS ใช้ได้เฉพาะมหาวิทยาลัย Type B) · สมัครได้แทร็กเดียว และผู้ที่ผ่านรอบแรกของสถานทูตแล้วสมัครรอบมหาวิทยาลัยซ้ำไม่ได้ · ผู้ที่เคยเข้าเรียนปริญญาด้วยทุน GKS สมัครอีกไม่ได้ — Beam เป็นนักเรียนทุน GKS อยู่แล้ว จึงใช้ทุนนี้ต่อ ป.เอก ไม่ได้ตามกฎรอบ 2026 · ถอนตัวภายใน 3 เดือนแรกหลังเข้าเรียนต้องคืนเงินทั้งหมด",
+      "deadline": "2026-04-01",
+      "deadline_note": "รอบ 2026 ที่ SeoulTech (University Track และ R&D Track): ยื่นเอกสารตัวจริงที่ International Office 3 มี.ค. – 1 เม.ย. 2026 เวลา 18:00 น. ไม่รับออนไลน์หรืออีเมล และต้องกรอก Google Form ก่อนยื่น · รอบสถานทูตสมัครออนไลน์ 12–25 ก.พ. 2026 · ประกาศผลสุดท้ายภายใน 30 มิ.ย. 2026 · คู่มือรอบ 2027 ยังไม่ประกาศ (NIIED ประกาศเดือน ก.พ.) · ตรวจ 26 พ.ย. 2026",
+      "url": "https://global.seoultech.ac.kr/notice/notice?do=view&profboardidx=0&bnum=58432&bidx=886499&cate=7&allboard=false&nowpage=1",
+      "src": [
+        {
+          "title": "Study in Korea — GKS ระดับบัณฑิตศึกษา: รายชื่อมหาวิทยาลัย Type A/B และแทร็ก",
+          "url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1"
+        },
+        {
+          "title": "2026 GKS-G Application Guidelines ของ NIIED (PDF, ก.พ. 2026; สำเนาบนเว็บกระทรวงการต่างประเทศอิตาลี)",
+          "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"
+        },
+        {
+          "title": "ประกาศ GKS-G 2026 — สถานกงสุลใหญ่เกาหลี ณ บอสตัน (กระทรวงการต่างประเทศเกาหลี)",
+          "url": "https://www.mofa.go.kr/us-boston-en/brd/m_4558/view.do?seq=761392"
+        },
+        {
+          "title": "ประกาศ SeoulTech: 2026 GKS 정부초청외국인 대학원 장학생 선발 안내 (9 ก.พ. 2026)",
+          "url": "https://global.seoultech.ac.kr/notice/notice?do=view&profboardidx=0&bnum=58432&bidx=886499&cate=7&allboard=false&nowpage=1"
+        }
+      ]
     }
   ],
   "unverified": [
@@ -132,7 +164,7 @@
     "ไม่ชัดเจนในข้อความ PDF ว่าคอลัมน์รอบรับสมัครของบัณฑิตวิทยาลัย (20 เม.ย.–15 พ.ค. 2026) เป็นของ ป.โท/เอกทั้งหมดหรือไม่ และเส้นตายส่งเอกสารฉบับจริงของ ป.โท/เอก",
     "ค่าสมัครระดับ ป.โท/เอก KRW 120,000 อ่านจากตารางค่าสมัคร (Graduate Single Application)",
     "ไม่พบข้อกำหนดของภาควิชา Mechanical Design and Robot Engineering เรื่องการติดต่ออาจารย์ก่อน/ผลงาน/ภาษา; ไม่พบเงินเดือนห้องปฏิบัติการหรือ BK21 ของ SeoulTech; หน้า /apply/scholar ยังไม่ได้โหลด",
-    "SeoulTech เป็นมหาวิทยาลัย GKS-G ที่กำหนดหรือไม่ ไม่ได้ตรวจ",
-    "ไม่พบเส้นทาง intern / postdoc / job ของ SeoulTech ในหน้าที่อ่าน"
+    "ไม่พบเส้นทาง intern / postdoc / job ของ SeoulTech ในหน้าที่อ่าน",
+    "GKS-G: คู่มือรอบ 2027 ยังไม่ประกาศ ณ 26 พ.ย. 2026 — เงินทุน โควตา รายชื่อมหาวิทยาลัยและภาควิชาที่บันทึกไว้เป็นของรอบ 2026"
   ]
 }

@@ -1,0 +1,61 @@
+{
+  "inst": "samsung",
+  "directory": {
+    "title": "Samsung Research",
+    "url": "https://research.samsung.com/careers"
+  },
+  "checked": "2026-12-17",
+  "labs": [
+    {
+      "id": "rx",
+      "name": "RX사업추진실 (Robot eXperience Business Promotion Office)",
+      "pi": "",
+      "dept": "Samsung Electronics DX · Seoul R&D Campus (Umyeon-dong)",
+      "url": "https://mbiz.heraldcorp.com/article/10847084",
+      "fields": [
+        "humanoid",
+        "control",
+        "manipulation",
+        "legged"
+      ],
+      "fit": "high",
+      "focus": "หน่วยหุ่นยนต์ของ Samsung DX: ประกาศรับคนปี 2026 มีงานควบคุมทั้งตัวหุ่นยนต์ (whole-body control), มือหุ่นยนต์, กลไก และระบบไฟฟ้าของหุ่นยนต์; รอบก่อนหน้าใช้ชื่อหน่วย 미래로봇추진단 และมีงานควบคุมการเดิน",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "มีรอบรับสมัครเฉพาะชาวต่างชาติ (TOPIK 3 หรือ KIIP 4)",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "รอบ R&D สำหรับชาวต่างชาติ ก.พ.–มี.ค. และ ส.ค.–ก.ย. ที่ samsungcareers.com; ไม่พบ intern",
+      "levels": [
+        "job"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "Herald Business (2026-08-20): Samsung DX division launches global robot R&D hiring push",
+          "url": "https://mbiz.heraldcorp.com/article/10847084"
+        },
+        {
+          "title": "Linkareer: [삼성전자] R&D분야 외국인 경력사원 채용(DX부문)",
+          "url": "https://linkareer.com/activity/304411"
+        },
+        {
+          "title": "JobKorea: [DX부문] 외국인 경력사원 - SW개발(로봇 전신 제어)",
+          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49859335"
+        }
+      ],
+      "unverified": [
+        "หัวหน้าทีมและจำนวนสมาชิกจากหน้าทางการ"
+      ]
+    }
+  ],
+  "funding": [
+    "SSRT (서울대-삼성전자 로봇공학 교육트랙): ทุนค่าเทอมและค่าครองชีพสำหรับนักศึกษา ป.โท ของ SNU ที่จบแล้วเข้าทำงานหน่วยหุ่นยนต์ Samsung DX โดยไม่ต้องคัดเลือกเพิ่ม — เป็นโครงการของ SNU ใช้กับ Kookmin ไม่ได้; มีเงื่อนไข 병역필/면제 และไม่ระบุเรื่องสัญชาติ"
+  ],
+  "funding_src": [
+    {
+      "title": "SNU CSE: 서울대-삼성전자 로봇공학 교육트랙(SSRT) 2026년 후기",
+      "url": "https://cse.snu.ac.kr/en/community/notice/25319"
+    }
+  ],
+  "notes": ""
+}

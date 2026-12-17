@@ -1,0 +1,119 @@
+{
+  "inst": "samsung",
+  "checked": "2026-12-17",
+  "levels": {
+    "intern": {
+      "programmes": "No robotics internship open on 17 Dec 2026 (the Samsung Careers home page shows 0 intern and 3 experienced postings) · the 2026 rounds were: (1) DX undergraduate internship — no robotics role listed (2) DX global internship — S/W R&D and Circuit R&D at the VD division and Samsung Research",
+      "language": [
+        "Undergraduate internship: OPIc or TOEIC Speaking required; TOPIK not mentioned",
+        "Global internship: no language score stated"
+      ],
+      "academic": [
+        "2026 undergraduate internship: students graduating Dec 2026 – Aug 2027, and master's students are explicitly excluded (석사 제외)",
+        "2026 global internship: bachelor's/master's students graduating Dec 2026 – Jun 2027 in Computer Science or Electrical/Electronic; circulated through a Korean student association in the US"
+      ],
+      "special": [
+        "Global internship: 6 weeks, late Jun – Aug, at Suwon Digital City and the Seoul R&D Center, with GSAT and an SW test during it, then a final interview for a job after graduation",
+        "Both postings carry a completed-or-exempt military service condition for men and do not say how it applies to foreigners"
+      ],
+      "docs": [
+        "Apply only at samsungcareers.com"
+      ],
+      "deadlines": [
+        {
+          "label": "DX global internship, summer 2026 round",
+          "date": "2026-03-04",
+          "note": "Open 24 Feb – 4 Mar 2026, 11:00 KST"
+        },
+        {
+          "label": "DX undergraduate internship 2026 (no master's students)",
+          "date": "2026-03-17",
+          "note": "Open 10–17 Mar 2026, 17:00 KST; internship Jul–Aug"
+        }
+      ],
+      "fees": "Global internship: an allowance (amount not stated) + return airfare + housing + 3 meals a day",
+      "how": "Watch samsungcareers.com from late Feb to mid Mar; for robotics the closer route is the R&D round for foreigners (see the Jobs level), which counts master's study as experience",
+      "src": [
+        {
+          "title": "Linkareer: [삼성전자 DX부문] 2026년 대학생 인턴 모집 안내",
+          "url": "https://linkareer.com/activity/307282"
+        },
+        {
+          "title": "Princeton KGSA: 삼성전자 DX부문 글로벌인턴십 (학/석사 대상)",
+          "url": "https://kgsa.princeton.edu/tag/internship/"
+        },
+        {
+          "title": "Samsung Careers (삼성채용)",
+          "url": "https://www.samsungcareers.com/"
+        }
+      ]
+    },
+    "job": {
+      "programmes": "R&D experienced hire for foreigners (DX division) — opened twice in 2026 (Feb and Aug) · the Aug 2026 round had robotics roles in the RX Business Promotion Office: whole-body control software, robot hand control circuits, robot mechanics, robot electrical systems; and in the Production Technology Research Institute: manipulation AI, actuators, adaptive control · the Feb 2026 round had robot walking control (로봇 보행제어) as a circuit role",
+      "language": [
+        "Aug 2026 round, R&D: TOPIK 3 or higher, or KIIP level 4 or higher; those without it could submit by Feb 2027",
+        "No English score requirement found"
+      ],
+      "academic": [
+        "2+ years of experience after a bachelor's is preferred (우대), and for those who hold or are about to receive a master's or PhD the study period counts as experience (수학기간을 경력기간으로 인정)",
+        "The Samsung Research Talent Pool (open until 31 Dec 2030) has a Robot section, but asks for a master's + 6 years or a bachelor's + 8 years; a PhD needs no experience"
+      ],
+      "special": [
+        "A foreigner with no bar to obtaining a visa and working in Korea",
+        "The news report names Isaac Sim and MuJoCo; master's/PhD holders with research results are preferred",
+        "Steps: documents → interview → medical check → result (Feb 2026 round)"
+      ],
+      "docs": [
+        "Feb 2026 round: self-introduction of 1,000 Korean characters (1,400 in English) and motivation of 500 Korean characters (2,000 in English)"
+      ],
+      "deadlines": [
+        {
+          "label": "Foreigner R&D round, second half of 2026 (robotics roles)",
+          "date": "2026-09-02",
+          "note": "Open 20 Aug – 2 Sep 2026, 17:00 KST"
+        },
+        {
+          "label": "Foreigner R&D round, first half of 2026 (robotics roles)",
+          "date": "2026-03-09",
+          "note": "Open 24 Feb – 9 Mar 2026"
+        }
+      ],
+      "fees": "Pay per company rules, amount not stated",
+      "how": "The closest route after the master's: graduate Aug 2029 → aim for the Feb–Mar 2029 or Aug–Sep 2029 round (if the timing stays the same), with TOPIK 3 and whole-body control / RL work on Isaac Sim or MuJoCo; apply at samsungcareers.com, Samsung Research contact: career.sr@samsung.com",
+      "src": [
+        {
+          "title": "Hanyang Univ.: 삼성전자 DX부문 2026년 하반기 외국인 유학생 대상 온라인 채용 설명회",
+          "url": "https://oia.hanyang.ac.kr/notice/1819020"
+        },
+        {
+          "title": "Herald Business (2026-08-20): Samsung DX division launches global robot R&D hiring push",
+          "url": "https://mbiz.heraldcorp.com/article/10847084"
+        },
+        {
+          "title": "Linkareer: [삼성전자] R&D분야 외국인 경력사원 채용(DX부문)",
+          "url": "https://linkareer.com/activity/304411"
+        },
+        {
+          "title": "JobKorea: [DX부문] 외국인 경력사원 - SW개발(로봇 전신 제어)",
+          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49859335"
+        },
+        {
+          "title": "Samsung Research Talent Pool (Workday)",
+          "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Suggestion/job/----Samsung-Research-Talent-Pool_R4479"
+        },
+        {
+          "title": "Samsung Research — Careers",
+          "url": "https://research.samsung.com/careers"
+        }
+      ]
+    }
+  },
+  "scholarships": [],
+  "unverified": [
+    "The Samsung postings were read from copies on university, job-board and student-association pages, because the originals on the company site are closed or unreadable",
+    "The posting list on samsungcareers.com could not be read — only the counts (intern 0, experienced 3), so what the 3 experienced postings are is unknown",
+    "The role-specific requirements of 로봇 전신 제어 were not read (the JobKorea page shows only dates and place)",
+    "No master's/PhD robotics internship at Samsung Research found; no dates for the 2027 rounds found",
+    "Internship rights on a D-2 visa and the GKS rules were not checked on an official page — ask the Kookmin international office before applying"
+  ]
+}

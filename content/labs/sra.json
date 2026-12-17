@@ -1,0 +1,46 @@
+{
+  "inst": "sra",
+  "directory": {
+    "title": "SRA Careers",
+    "url": "https://sra.samsung.com/careers/"
+  },
+  "checked": "2026-12-17",
+  "labs": [
+    {
+      "id": "robotics-lab",
+      "name": "Robotics Lab (Robot eXperience / Robot Intelligence)",
+      "pi": "",
+      "dept": "Samsung Research America, Mountain View",
+      "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002",
+      "fields": [
+        "manipulation",
+        "rl",
+        "control",
+        "humanoid"
+      ],
+      "fit": "medium",
+      "focus": "พัฒนา AI ให้หุ่นยนต์ทำงานจริงได้หลากหลาย: robotics foundation models, real2sim2real, self-improvement; รับประสบการณ์ด้าน contact-rich manipulation, RL, imitation learning หรือ full-body motion control (ตามประกาศ intern)",
+      "members": "ไม่พบข้อมูลบนเว็บ",
+      "members_n": null,
+      "intl": "ไม่พบข้อมูลบนเว็บ",
+      "alumni": "ไม่พบข้อมูลบนเว็บ",
+      "join": "สมัคร intern ผ่าน Greenhouse (เฉพาะนักศึกษา PhD)",
+      "levels": [
+        "intern"
+      ],
+      "recent": [],
+      "src": [
+        {
+          "title": "SRA: 2027 Spring Intern, Robotics Lab (Greenhouse)",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002"
+        }
+      ],
+      "unverified": [
+        "หัวหน้าทีมและจำนวนสมาชิก"
+      ]
+    }
+  ],
+  "funding": [],
+  "funding_src": [],
+  "notes": ""
+}

@@ -39,7 +39,7 @@
  "tax": {
   "stipend_taxed": null,
   "salary_deduction_pct": null,
-  "note": "This is an employer that pays a salary: salary tax is not estimated, so salary_deduction_pct is set to null (no official page gives a worked example)"
+  "note": "This is an employer that pays a salary: salary tax is not estimated, so it starts at 0% (no official page gives a worked example)"
  },
  "one_off": [],
  "src": [
@@ -61,7 +61,7 @@
   "The page does not separate rent/food/personal",
   "No Stanford tax page found",
   "Tesla has no cost-of-living page, so the Stanford graduate student budget (Bay Area) is used as a proxy; actual rent for employees may be higher",
-  "Salary tax is not estimated (salary_deduction_pct = null)"
+  "Salary tax is not estimated"
  ],
  "checked": "2026-11-24"
 }

@@ -1,0 +1,118 @@
+{
+  "inst": "sra",
+  "checked": "2026-12-17",
+  "levels": {
+    "intern": {
+      "programmes": "2027 Spring Intern, Robotics Lab (Robot eXperience / Robot Intelligence, เลขที่ 402943) — วิจัย robotics foundation models, real2sim2real และ self-improvement ของ embodied intelligence; ทำงานที่ออฟฟิศ 665 Clyde Avenue, Mountain View · ประกาศใกล้เคียง: 2027 Spring/Summer Intern, Computer Vision (รับเฉพาะ PhD, ไม่ใช่งานหุ่นยนต์)",
+      "language": [
+        "ไม่ระบุคะแนนภาษา; ต้องสื่อสารทั้งพูดและเขียนได้ดีมาก"
+      ],
+      "academic": [
+        "ต้องกำลังเรียน PhD ด้าน EECS หรือ Robotics — นักศึกษา ป.โท ไม่เข้าเกณฑ์"
+      ],
+      "special": [
+        "มีประสบการณ์วิจัย robot foundation models หรือ agentic robotics",
+        "วิจัยเชิงลึกอย่างน้อยหนึ่งด้าน: contact-rich manipulation, reinforcement learning, imitation learning หรือ full-body motion control",
+        "ใช้ simulator เช่น MuJoCo และ Isaac Sim ได้คล่อง (จัดการโมเดล ฉาก และ asset)",
+        "เข้าใจ 3D representation, coordinate frame, forward/inverse kinematics และ dynamics; เคยทำ detection, segmentation, tracking และ 3D pose estimation",
+        "Python, PyTorch, C++ และ ROS2",
+        "ต้องมีสิทธิ์ทำงานในสหรัฐฯ ตามกฎหมาย (legally authorized to work in the United States) และแบบฟอร์มถามว่าต้องการ visa sponsorship หรือไม่; ประกาศไม่พูดถึง CPT/OPT หรือ J-1"
+      ],
+      "docs": [
+        "Resume/CV (บังคับ), cover letter และ LinkedIn (ไม่บังคับ)"
+      ],
+      "deadlines": [
+        {
+          "label": "2027 Spring Intern, Robotics Lab — ไม่ระบุวันปิดรับ",
+          "date": "",
+          "note": "ประกาศ 4 พ.ย. 2026 ยังแสดงอยู่ ณ 17 ธ.ค. 2026; แบบฟอร์มให้เลือกช่วง ม.ค.–เม.ย. 2027, พ.ค.–ส.ค. 2027, ก.ย.–ธ.ค. 2027 หรือ ม.ค.–เม.ย. 2028"
+        }
+      ],
+      "pay": {
+        "low": 48,
+        "high": 63,
+        "cur": "USD",
+        "per": "hour"
+      },
+      "fees": "ค่าตอบแทน 48–63 USD ต่อชั่วโมง; ประกาศพูดถึงหมวด Intern Scholar แบบเต็มเวลา 6–12 เดือน; ไม่ระบุที่พักหรือค่าย้าย",
+      "how": "ยังสมัครไม่ได้ระหว่าง ป.โท เพราะรับเฉพาะ PhD; ใช้เป็นเป้าหมายระหว่าง ป.เอก (หลังปี 2029) และใช้รายการทักษะนี้เตรียมตัวระหว่าง ป.โท ได้เลย สมัครผ่าน Greenhouse ของ SRA",
+      "src": [
+        {
+          "title": "SRA: 2027 Spring Intern, Robotics Lab (Greenhouse)",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002"
+        },
+        {
+          "title": "SRA Careers: 2027 Spring Intern, Robotics Lab",
+          "url": "https://sra.samsung.com/careers/detail/?id=8927812002&type=intern"
+        },
+        {
+          "title": "SRA: 2027 Spring/Summer Intern, Computer Vision (Greenhouse)",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002"
+        }
+      ]
+    },
+    "job": {
+      "programmes": "SRA Robot Intelligence มีงานประจำหมวด Robotics 7 ประกาศ ณ 17 ธ.ค. 2026 ที่ Mountain View: Research Engineer, Researcher, Senior Robotics Engineer, Senior Simulation Software Engineer, Staff Robotics Engineer, Principal Research Scientist และ Senior Technical Program Manager",
+      "language": [
+        "ไม่ระบุคะแนนภาษา"
+      ],
+      "academic": [
+        "ต่ำสุดคือ Research Engineer: ป.โท หรือ ป.เอก + ประสบการณ์วิจัยหุ่นยนต์ 2 ปีขึ้นไป",
+        "Senior Robotics Engineer: ป.โท + 3 ปี · Senior Simulation: ป.โท + 5 ปี · Staff: ป.โท + 6 ปี",
+        "Researcher: ป.เอก + 2 ปี และผลงานใน ICRA, RSS, CVPR ฯลฯ · Principal: ป.เอก + 11 ปี"
+      ],
+      "special": [
+        "Research Engineer ต้องการประสบการณ์อย่าง MPC, large-scale RL, whole-body control, VLA หรือ TAMP กับหุ่นยนต์จริง",
+        "ใช้ PyTorch, C++, ROS และ CUDA; สาย simulation ใช้ Isaac Sim, MuJoCo, Gazebo",
+        "แบบฟอร์มถามว่ามีสิทธิ์ทำงานในสหรัฐฯ แล้วหรือยัง และต้องการ sponsorship (เช่น H-1B) หรือไม่; ประกาศไม่บอกว่าบริษัทออกวีซ่าให้"
+      ],
+      "docs": [
+        "Resume/CV ผ่าน Greenhouse"
+      ],
+      "deadlines": [],
+      "fees": "Research Engineer และ Researcher: 163,600–324,500 USD ต่อปี · Senior Robotics Engineer: 163,300–224,600 USD ต่อปี (ก่อนภาษี)",
+      "how": "ยังสมัครไม่ได้ตอนจบ ป.โท ทันที เพราะทุกตำแหน่งต้องมีประสบการณ์; เป้าที่เป็นไปได้คือ Research Engineer หลัง ป.โท + ทำงานวิจัยหุ่นยนต์ 2 ปี (ราวปี 2031) หรือหลัง ป.เอก",
+      "src": [
+        {
+          "title": "SRA Careers — Robotics",
+          "url": "https://sra.samsung.com/careers/#filter=init&category=Robotics"
+        },
+        {
+          "title": "SRA: Research Engineer, Robot Intelligence",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8648301002"
+        },
+        {
+          "title": "SRA: Researcher, Robot Intelligence",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8648288002"
+        },
+        {
+          "title": "SRA: Senior Robotics Engineer",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8886718002"
+        },
+        {
+          "title": "SRA: Senior Simulation Software Engineer",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8908942002"
+        },
+        {
+          "title": "SRA: Staff Robotics Engineer Software Architect",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8881004002"
+        },
+        {
+          "title": "SRA: Principal Research Scientist, Robotics",
+          "url": "https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8648284002"
+        }
+      ],
+      "pay": {
+        "low": 163600,
+        "high": 324500,
+        "cur": "USD",
+        "per": "year"
+      }
+    }
+  },
+  "scholarships": [],
+  "unverified": [
+    "ประกาศไม่บอกว่ารับนักศึกษาที่เรียน PhD นอกสหรัฐฯ หรือไม่ และใช้วีซ่าประเภทใด",
+    "ไม่พบวันปิดรับ"
+  ]
+}

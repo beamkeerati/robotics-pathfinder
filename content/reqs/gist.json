@@ -187,6 +187,38 @@
       "deadline": "",
       "deadline_note": "Rolling ไม่มีวันปิด",
       "url": "https://sites.google.com/view/ignite-gist-innocore-en/innocore-fellowship"
+    },
+    {
+      "name": "Global Korea Scholarship – Graduate Degrees (GKS-G) ที่ GIST",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "เบี้ยเลี้ยงช่วงเรียนปริญญา 16,560,000 KRW ต่อปี (หาร 12 = 1,380,000 KRW ต่อเดือน) · ช่วงเรียนภาษาเกาหลีปีแรก 14,400,000 KRW ต่อปี · Research program 20,880,000 KRW ต่อปี — ตัวเลขรายปีตามคู่มือ GKS-G 2026 ของ NIIED ซึ่งระบุว่าขึ้นกับงบประมาณ",
+      "covers": "ตั๋วเครื่องบินชั้นประหยัด (จ่ายตามจริง) · ค่าเล่าเรียนสูงสุด 5 ล้าน KRW (ค่าแรกเข้ามหาวิทยาลัยเป็นผู้รับผิดชอบ) · ค่าเรียนภาษาเกาหลี 5.2 ล้าน KRW (4 ควอเตอร์) · ระยะทุน ป.โท 3 ปี (ภาษา 1 ปี + ปริญญา 2 ปี) / ป.เอก 4 ปี (ภาษา 1 ปี + ปริญญา 3 ปี)",
+      "eligibility": "ผู้สมัครและบิดามารดาต้องไม่ถือสัญชาติเกาหลี · อายุไม่ถึง 40 ปี (รอบ 2026: เกิดหลัง 1 ก.ย. 1986) · CGPA ≥ 2.64/4.0 (2.80/4.3, 2.91/4.5, 3.23/5.0) หรือคะแนน ≥ 80% หรืออยู่ใน 20% แรกของรุ่น · จบหรือคาดว่าจะจบภายใน 31 ก.ค. ของปีที่รับ · ผู้ที่จบจากมหาวิทยาลัยในเกาหลีสมัครไม่ได้ · ต้องได้ TOPIK 3 หลังปีภาษาจึงเข้าเรียนปริญญาได้ (บางภาควิชากำหนด TOPIK 4) · ผู้มี TOPIK 5–6 ได้ยกเว้นปีภาษา · GIST กำหนดผลภาษาอังกฤษเพิ่ม: TOEFL iBT 80 / IELTS 6.5 / TOEIC 750 / NEW TEPS 285 (สอบไม่เกิน 2 ปีก่อนวันปิดรับ)",
+      "special": "GIST เป็นมหาวิทยาลัย Type A · University Track โปรแกรม General · ภาควิชาที่เปิดรับรอบ 2026 (ป.โท และ ป.เอก สอนภาษาอังกฤษ 100%): Mechanical and Robotics Engineering, Electrical Engineering and Computer Science, AI Convergence, Materials Science and Engineering, Semiconductor Engineering, Environment and Energy Engineering, Biomedical Science and Engineering, Life Sciences, Physics and Photon Science, Chemistry, AI Policy and Strategy · GIST ไม่อยู่ในแทร็ก R&D · โควตาไทยรอบ 2026: รอบสถานทูต 16 ทุน · รอบมหาวิทยาลัย General 6 ทุน + R-GKS 11 ทุน (R-GKS ใช้ได้เฉพาะมหาวิทยาลัย Type B) · สมัครได้แทร็กเดียว และผู้ที่ผ่านรอบแรกของสถานทูตแล้วสมัครรอบมหาวิทยาลัยซ้ำไม่ได้ · ผู้ที่เคยเข้าเรียนปริญญาด้วยทุน GKS สมัครอีกไม่ได้ — Beam เป็นนักเรียนทุน GKS อยู่แล้ว จึงใช้ทุนนี้ต่อ ป.เอก ไม่ได้ตามกฎรอบ 2026 · ถอนตัวภายใน 3 เดือนแรกหลังเข้าเรียนต้องคืนเงินทั้งหมด",
+      "deadline": "2026-03-20",
+      "deadline_note": "รอบ 2026 ที่ GIST (รอบแรกของ University Track): เอกสารต้องถึง GIST Admissions Office ภายใน 20 มี.ค. 2026 · รอบสถานทูตสมัครออนไลน์ 12–25 ก.พ. 2026 · ประกาศผลสุดท้ายภายใน 30 มิ.ย. 2026 · คู่มือรอบ 2027 ยังไม่ประกาศ (NIIED ประกาศเดือน ก.พ.) · ตรวจ 26 พ.ย. 2026",
+      "url": "https://www.gist.ac.kr/iadm/html/sub05/0502.html?mode=V&no=220487&GotoPage=1",
+      "src": [
+        {
+          "title": "Study in Korea — GKS ระดับบัณฑิตศึกษา: รายชื่อมหาวิทยาลัย Type A/B และแทร็ก",
+          "url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1"
+        },
+        {
+          "title": "2026 GKS-G Application Guidelines ของ NIIED (PDF, ก.พ. 2026; สำเนาบนเว็บกระทรวงการต่างประเทศอิตาลี)",
+          "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"
+        },
+        {
+          "title": "ประกาศ GKS-G 2026 — สถานกงสุลใหญ่เกาหลี ณ บอสตัน (กระทรวงการต่างประเทศเกาหลี)",
+          "url": "https://www.mofa.go.kr/us-boston-en/brd/m_4558/view.do?seq=761392"
+        },
+        {
+          "title": "ประกาศ GIST: 2026 Global Korea Scholarship for Graduate Degrees (GKS-G) (4 ก.พ. 2026) + ไฟล์ Available Departments",
+          "url": "https://www.gist.ac.kr/iadm/html/sub05/0502.html?mode=V&no=220487&GotoPage=1"
+        }
+      ]
     }
   ],
   "unverified": [
@@ -194,10 +226,10 @@
     "ข้อกำหนดการติดต่ออาจารย์ก่อนสมัคร ผลงานตีพิมพ์ research plan ของบัณฑิตศึกษา: หน้า Procedure/Documents/FAQ ไม่ได้กล่าวถึง; ไม่ได้เปิดหน้าเฉพาะของแต่ละ school",
     "กฎ integrated M.S./Ph.D. (ระยะเวลา คุณสมบัติเลื่อนระดับ): หน้าที่เปิดระบุเพียงว่ามีหลักสูตร",
     "อัตราเบี้ยเลี้ยง/ค่าหอพักเป็นตัวเลขจากหน้า GIST Scholarship ซึ่งใช้อัตราหอพักปี 2022 และ RA เฉลี่ยปี 2022",
-    "GKS ที่ GIST: หน้าทุนของ GIST ไม่กล่าวถึง GKS/ทุนภายนอก",
     "GIP: ไม่พบ benefits (ค่าตั๋ว/ที่พัก/เบี้ยเลี้ยง) ในหน้าที่เปิดได้; มีโปรแกรมฝึกงานระดับภาควิชา (เช่น EECS summer internship เงื่อนไข GPA 3.5/4.5) ที่ปรากฏเฉพาะในผลค้นหา ยังไม่ได้เปิดอ่านหน้าจริง",
     "InnoCORE: กลุ่มวิจัยหุ่นยนต์/AI robotics ของ GIST ไม่พบ; ตัวเลขเงินเดือน 90 ล้านวอนมาจากหน้าเว็บกลุ่ม IGNITE (Google Sites ของกลุ่ม) ไม่ใช่โดเมน gist.ac.kr; ใช้เวลา 2026 เท่านั้น",
     "GIST ป.ตรี: ค่าเล่าเรียน ค่าสมัคร จำนวนเงินทุนไม่ระบุในไกด์; จำนวนรับ 'ประมาณ 15 คน' (รอบ Fall 2027)",
-    "งาน research engineer/staff ที่ GIST: ไม่พบหน้าทางการ"
+    "งาน research engineer/staff ที่ GIST: ไม่พบหน้าทางการ",
+    "GKS-G: คู่มือรอบ 2027 ยังไม่ประกาศ ณ 26 พ.ย. 2026 — เงินทุน โควตา รายชื่อมหาวิทยาลัยและภาควิชาที่บันทึกไว้เป็นของรอบ 2026"
   ]
 }

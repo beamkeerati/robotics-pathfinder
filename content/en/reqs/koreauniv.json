@@ -102,14 +102,35 @@
     },
     {
       "name": "Global Korea Scholarship (GKS) at Korea University",
-      "levels": ["ms", "phd"],
-      "amount": "Per the NIIED GKS-G guide; the KU page states a bonus of KRW 100,000/month for TOPIK 5 or 6 holders",
-      "covers": "Per the GKS-G guide (1 year of language + 2 years of degree for master's / 3 years for PhD)",
-      "eligibility": "Under 40 years old, GPA >=80%; former GKS holders who resigned or were cancelled and reapply must score higher (the KU page states >=90%)",
-      "special": "Cannot change universities; the KU page has 2026 round information",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Allowance during the degree: KRW 16,560,000 per year (÷ 12 = KRW 1,380,000 per month) · Korean language year: KRW 14,400,000 per year · Research program: KRW 20,880,000 per year — yearly figures from the NIIED 2026 GKS-G guidelines, which say they are subject to budget",
+      "covers": "Economy-class airfare (actual cost) · tuition up to KRW 5 million (the admission fee is covered by the university) · Korean language training KRW 5.2 million (4 quarters) · period: master's 3 years (1 language + 2 degree) / doctoral 4 years (1 language + 3 degree)",
+      "eligibility": "Applicant and both parents must not hold Korean citizenship · under 40 (2026 round: born after 1 Sep 1986) · CGPA ≥ 2.64/4.0 (2.80/4.3, 2.91/4.5, 3.23/5.0) or ≥ 80% or top 20% of the class · graduated or expected to graduate by 31 July of the intake year · graduates of a Korean university cannot apply · TOPIK 3 needed after the language year to start the degree (some departments ask for TOPIK 4) · TOPIK 5–6 holders are exempt from the language year",
+      "special": "Korea University is a Type A university · not in the R&D track · the KU page states a KRW 100,000/month bonus for TOPIK 5 or 6 holders, and that former GKS scholars who withdrew or were cancelled need ≥ 90% to re-apply · no transfer · Thailand quota, 2026 round: Embassy track 16 · University track General 6 + R-GKS 11 (R-GKS is for Type B universities only) · one track only, and whoever passes the embassy first round cannot re-apply through a university · a former GKS scholar who enrolled in a degree programme cannot apply again — Beam is already a GKS scholar, so under the 2026 rules this cannot fund his PhD · withdrawing within the first 3 months after enrolment means repaying everything",
       "deadline": "",
-      "deadline_note": "See the NIIED GKS round in kookmin.json",
-      "url": "https://graduate2.korea.ac.kr/scholarship/gkscholarships.html"
+      "deadline_note": "the KU page covers the 2026 round; KU's own university-track dates were not checked · Embassy track online application 12–25 Feb 2026 · final result by 30 Jun 2026 · the 2027 guidelines are not out yet (NIIED announces in February) · checked 26 Nov 2026",
+      "url": "https://graduate2.korea.ac.kr/scholarship/gkscholarships.html",
+      "src": [
+        {
+          "title": "Study in Korea — GKS graduate programme: Type A/B universities and tracks",
+          "url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1"
+        },
+        {
+          "title": "NIIED 2026 GKS-G Application Guidelines (PDF, Feb 2026; copy on the Italian foreign ministry site)",
+          "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"
+        },
+        {
+          "title": "2026 GKS-G notice — Consulate General of Korea in Boston (Korean Ministry of Foreign Affairs)",
+          "url": "https://www.mofa.go.kr/us-boston-en/brd/m_4558/view.do?seq=761392"
+        },
+        {
+          "title": "The university's GKS page",
+          "url": "https://graduate2.korea.ac.kr/scholarship/gkscholarships.html"
+        }
+      ]
     }
   ],
   "unverified": [

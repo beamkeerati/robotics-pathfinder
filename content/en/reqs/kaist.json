@@ -206,14 +206,35 @@
     },
     {
       "name": "Global Korea Scholarship (GKS) — University Track / Embassy Track at KAIST",
-      "levels": ["ms", "phd"],
-      "amount": "Full tuition + monthly allowance + 1 economy round-trip airfare (the KAIST page gives no amounts; see studyinkorea.go.kr)",
-      "covers": "As stated above; those without TOPIK level 5 or above must study Korean for 1 year first (not required for those entering a Global Network program)",
-      "eligibility": "International students who meet KAIST's and NIIED's GKS criteria; apply through KAIST (University Track) or the embassy (Embassy Track)",
-      "special": "Beam is already a GKS scholar — the official page does not say whether someone who received GKS before can apply again at the PhD level (check with NIIED)",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Allowance during the degree: KRW 16,560,000 per year (÷ 12 = KRW 1,380,000 per month) · Korean language year: KRW 14,400,000 per year · Research program: KRW 20,880,000 per year — yearly figures from the NIIED 2026 GKS-G guidelines, which say they are subject to budget",
+      "covers": "Economy-class airfare (actual cost) · tuition up to KRW 5 million (the admission fee is covered by the university) · Korean language training KRW 5.2 million (4 quarters) · period: master's 3 years (1 language + 2 degree) / doctoral 4 years (1 language + 3 degree)",
+      "eligibility": "Applicant and both parents must not hold Korean citizenship · under 40 (2026 round: born after 1 Sep 1986) · CGPA ≥ 2.64/4.0 (2.80/4.3, 2.91/4.5, 3.23/5.0) or ≥ 80% or top 20% of the class · graduated or expected to graduate by 31 July of the intake year · graduates of a Korean university cannot apply · TOPIK 3 needed after the language year to start the degree (some departments ask for TOPIK 4) · TOPIK 5–6 holders are exempt from the language year",
+      "special": "KAIST is a Type A university and is in the 2026 R&D track: Cho Chun Shik Graduate School of Mobility 5 places · Aerospace Engineering 3 · Graduate School of Culture Technology 3 · Biological Sciences 3 · Chemical and Biomolecular Engineering 3 · Nuclear and Quantum Engineering 3 · Chemistry 3 (the R&D track is open to all countries and selected by the university itself) · the Korean language year is taken at another designated university (exception in the guidelines) · KAIST is not on the Global Network list of the 2026 guidelines · Thailand quota, 2026 round: Embassy track 16 · University track General 6 + R-GKS 11 (R-GKS is for Type B universities only) · one track only, and whoever passes the embassy first round cannot re-apply through a university · a former GKS scholar who enrolled in a degree programme cannot apply again — Beam is already a GKS scholar, so under the 2026 rules this cannot fund his PhD · withdrawing within the first 3 months after enrolment means repaying everything",
       "deadline": "",
-      "deadline_note": "Opens in February each year (the page gives no date)",
-      "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/GKS"
+      "deadline_note": "KAIST page: opens around February every year (no dates given) · Embassy track online application 12–25 Feb 2026 · final result by 30 Jun 2026 · the 2027 guidelines are not out yet (NIIED announces in February) · checked 26 Nov 2026",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/GKS",
+      "src": [
+        {
+          "title": "Study in Korea — GKS graduate programme: Type A/B universities and tracks",
+          "url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1"
+        },
+        {
+          "title": "NIIED 2026 GKS-G Application Guidelines (PDF, Feb 2026; copy on the Italian foreign ministry site)",
+          "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"
+        },
+        {
+          "title": "2026 GKS-G notice — Consulate General of Korea in Boston (Korean Ministry of Foreign Affairs)",
+          "url": "https://www.mofa.go.kr/us-boston-en/brd/m_4558/view.do?seq=761392"
+        },
+        {
+          "title": "The university's GKS page",
+          "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/GKS"
+        }
+      ]
     },
     {
       "name": "KAIST Collaborative Excellence Scholarship — Global Educational Program for Samsung Semiconductor (Global EPSS)",

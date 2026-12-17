@@ -2199,6 +2199,141 @@
      ]
     }
    }
+  },
+  {
+   "id": "sra",
+   "nm": "SRA",
+   "full": "Samsung Research America",
+   "cc": "US",
+   "region": "na",
+   "city": "เมาน์เทนวิว · สหรัฐฯ",
+   "lat": 37.4005,
+   "lon": -122.053,
+   "kind": "company",
+   "site": "sra.samsung.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {"st": "listed", "pill": "ต้องมี ป.โท + 2 ปีขึ้นไป", "ev": ["เพิ่มเมื่อ 17 ธ.ค. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์และแล็บของหน้านี้"]},
+    "intern": {
+     "st": "listed",
+     "pill": "รับเฉพาะนักศึกษา PhD",
+     "ev": [
+      "เพิ่มเมื่อ 17 ธ.ค. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์และทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "samsung",
+   "nm": "SAMSUNG",
+   "full": "Samsung Electronics DX · Samsung Research",
+   "cc": "KR",
+   "region": "kr",
+   "city": "โซล (Umyeon-dong) · เกาหลีใต้",
+   "lat": 37.465,
+   "lon": 127.025,
+   "kind": "company",
+   "site": "research.samsung.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "intern": {
+     "st": "listed",
+     "pill": "ไม่มี intern หุ่นยนต์เปิดอยู่",
+     "ev": [
+      "เพิ่มเมื่อ 17 ธ.ค. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์และทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "lg",
+   "nm": "LG",
+   "full": "LG Innotek · LG Electronics",
+   "cc": "KR",
+   "region": "kr",
+   "city": "โซล (Magok) · เกาหลีใต้",
+   "lat": 37.562,
+   "lon": 126.83,
+   "kind": "company",
+   "site": "careers.lg.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "intern": {
+     "st": "listed",
+     "pill": "มี intern หุ่นยนต์สำหรับชาวต่างชาติ",
+     "ev": [
+      "เพิ่มเมื่อ 17 ธ.ค. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์และทีมของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kist",
+   "nm": "KIST",
+   "full": "Korea Institute of Science and Technology",
+   "cc": "KR",
+   "region": "kr",
+   "city": "โซล · เกาหลีใต้",
+   "lat": 37.6026,
+   "lon": 127.047,
+   "kind": "institute",
+   "site": "www.kist.re.kr",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "ms": {
+     "st": "listed",
+     "pill": "ทำวิจัยร่วมผ่าน Kookmin (학연)",
+     "ev": [
+      "เพิ่มเมื่อ 17 ธ.ค. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์และแล็บของหน้านี้"
+     ]
+    },
+    "phd": {
+     "st": "listed",
+     "pill": "KIST School · มีเงินเดือน",
+     "ev": [
+      "เพิ่มเมื่อ 17 ธ.ค. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์และแล็บของหน้านี้"
+     ]
+    },
+    "job": {
+     "st": "listed",
+     "pill": "นักวิจัยหลัง ป.โท · รับชาวต่างชาติ",
+     "ev": [
+      "เพิ่มเมื่อ 17 ธ.ค. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์และแล็บของหน้านี้"
+     ]
+    }
+   }
+  },
+  {
+   "id": "rainbow",
+   "nm": "RAINBOW",
+   "full": "Rainbow Robotics",
+   "cc": "KR",
+   "region": "kr",
+   "city": "พันกโย · เกาหลีใต้",
+   "lat": 37.402,
+   "lon": 127.1087,
+   "kind": "company",
+   "site": "rainbow-robotics.com",
+   "rank": "",
+   "labs": "",
+   "group": "",
+   "tracks": {
+    "job": {
+     "st": "listed",
+     "pill": "เปิดรับอยู่ · ไม่ต้องมีประสบการณ์",
+     "ev": [
+      "เพิ่มเมื่อ 17 ธ.ค. 2026 ตามคำขอ — รายละเอียดอยู่ในส่วนเกณฑ์และแล็บของหน้านี้"
+     ]
+    }
+   }
   }
  ]
 }

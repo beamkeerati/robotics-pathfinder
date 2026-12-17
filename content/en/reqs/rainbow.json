@@ -1,0 +1,54 @@
+{
+  "inst": "rainbow",
+  "checked": "2026-12-17",
+  "levels": {
+    "job": {
+      "programmes": "Open on 17 Dec 2026 until filled: (1) 로봇 AI SW 개발자 in Pangyo — permanent, building simulation for robot AI training and ROS 2 control software (2) 전장 시스템/펌웨어 in Sejong — circuits and firmware of a quadruped robot",
+      "language": [
+        "No language score stated, but the posting and process are in Korean"
+      ],
+      "academic": [
+        "Robot AI SW: bachelor's or above, or about to graduate; no work experience needed (경력 무관)",
+        "Quadruped firmware: a new master's graduate, or a bachelor's + 3 years"
+      ],
+      "special": [
+        "Foreigners can apply if they meet the requirements and have a visa that allows work in Korea (company FAQ)",
+        "Robot AI SW requires: Python or C++, Linux, Git, and at least one project in robot software, AI models or simulation",
+        "Preferred: ROS 2, MoveIt 2, Nav2, Isaac Sim/Lab, Gazebo, PyTorch, RGB-D/LiDAR, research or competition results",
+        "Firmware requires: STM32/MCU, circuits and PCB"
+      ],
+      "docs": [
+        "Application, self-introduction and portfolio (no fixed form)"
+      ],
+      "deadlines": [
+        {
+          "label": "로봇 AI SW 개발자 (Pangyo)",
+          "date": "",
+          "note": "Posted 18 Nov 2026, open until filled"
+        }
+      ],
+      "fees": "Pay agreed after the interviews, amount not stated",
+      "how": "By the posted requirements you could apply now, but the GKS scholarship ties you to study until Aug 2029, so treat it as a target after the master's and look again in early 2029; send through the site or career@rainbow-robotics.com → documents → online interview → in-person interview → pay agreement",
+      "src": [
+        {
+          "title": "Rainbow Robotics: 로봇 AI SW 개발자 (18 Nov 2026)",
+          "url": "https://rainbow-robotics.com/%EC%B1%84%EC%9A%A9/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0/?mod=document&uid=179"
+        },
+        {
+          "title": "Rainbow Robotics: 채용공고 + FAQ",
+          "url": "https://rainbow-robotics.com/%EC%B1%84%EC%9A%A9/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0/"
+        },
+        {
+          "title": "Wanted: 레인보우로보틱스 — 전장 시스템(회로)/펌웨어 (사족보행로봇)",
+          "url": "https://www.wanted.co.kr/wd/396927"
+        }
+      ]
+    }
+  },
+  "scholarships": [],
+  "unverified": [
+    "Whether the company sponsors an E-7 visa is not stated",
+    "The Wanted header of the firmware posting says 3 years of experience, while the text accepts new master's graduates",
+    "No walking-control posting open to new graduates found"
+  ]
+}

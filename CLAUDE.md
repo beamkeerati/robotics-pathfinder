@@ -99,6 +99,47 @@ docs/         SPEC_data.md (content schema + cloud collections)
   cached — cache only, never downloads, so Claude may run it; open-sea patches are skipped. osm.json `gpatch` lists them; makeGlobe drapes them
   over the sphere when dist < 1.8 (max 16 in memory). Publish gp_*.webp in `files` when they change.
   Publish osm_*.webp in `files` when they change.
+- v16 (2026-11-26): **search** — the top bar IS the search box of the whole page (`#q-input`, signal `fText`, `setQ()`); a non-empty query replaces
+  the home page with `SearchPage` (one ranked list over institutes · labs · awards · admission requirements; awards and labs open in place,
+  institutes / requirements open the sheet, whose first crumb then says "← ผลการค้นหา"). Engine in app.html ("search (v16)"): `sIndex()` builds
+  the documents lazily (fields: name 10 · other names 9 · P = parent institute + lab field tags 9 · key facts 4 · text 1.5), `qParse()` cuts the
+  query into terms (Thai via Intl.Segmenter + TH_DICT), `SYN` = Thai/English synonym groups, `INTENT` = words that only name a kind of result
+  (ทุน · แล็บ · เกณฑ์ · เดดไลน์ → lift that kind, not matched as text), level words (ป.เอก …) act as filters, unknown Latin words fall back to the
+  closest spelling in the data (`editD`), score = Σ idf × best field × coverage², documents under `SCOV` of the query are dropped.
+  User's rule: search must behave like Google — relevant results must come up (typos, Thai/English, any word order). To tune: add a group to
+  `SYN`, a name to `INST_AKA` (Thai / short names of institutes) or `CC_AKA`, then add the query to CASES in scripts/tests/search.py and run it
+  (`-v` prints the top results of every query). New content types must be added to `sIndex()` or they cannot be found.
+  The old "คีย์เวิร์ด" box is now `KwBox` inside the "ค้นสด" block of an institute sheet (signal `kw`: topic for search links, ask-Claude and
+  web-check requests) — it is not a search. The home views no longer filter by text.
+- v16b (2026-11-26): **savings view** (`MoneyView`, table `.mtbl`): three groups — comparable (income + rent AND food costs; ranked) ·
+  living costs incomplete (shown as "≤", not ranked) · cannot be worked out (folded `<details>`); rank + logo, an income bar split into cost and
+  saving, sort switch (`msort`), cards instead of a table at <= 640px. **CSS class names: `.r` is taken by right-aligned table cells
+  (`.tbl td.r`) — a generic `.r{…}` rule once broke every money table; the search result card is `.sr`.** Give new components specific class
+  names and grep app.html for the name first. money_view.py asserts the number columns are still table cells.
+- GKS-G (2026-11-26): every Korean university (11) has a `Global Korea Scholarship … (GKS-G)` entry in content/reqs/<id>.json, written from
+  the NIIED **2026 GKS-G Application Guidelines** (amounts, eligibility, Thailand quota, Type A/B, R&D-track departments and quotas), the
+  studyinkorea GKS page (https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1) and each university's own GKS notice (university-track
+  dates). A scholarship may now carry `src: [{title, url}]` (build.py keeps it, the card shows "แหล่งที่มา N หน้า"). NIIED publishes the next
+  guidelines every February: when the 2027 ones are out, update all 11 entries together (amounts, quotas, department lists, dates) — the
+  common text is identical across them. A national award that universities do not mention on their own pages is still owed on each page:
+  check the funder's list of designated universities, not only the university site. The user is a GKS scholar already, so under the 2026
+  rules GKS-G cannot fund his PhD (former GKS degree scholars cannot re-apply) — the entries say so.
+  Formatting: content/reqs files are hand-compact JSON; change them with targeted edits, not json.dump of the whole file.
+- Company internships (2026-12-17): `sra` (Samsung Research America), `samsung` (Samsung Electronics DX / Samsung Research, Seoul), `lg` (LG Innotek ·
+  LG Electronics) added with reqs/labs/comp/living. SK hynix was checked and removed on the user's request: it has no robotics work — companies
+  without robotics do not belong on the site. Yearly rhythm seen in 2026: Samsung DX global internship late Feb–early Mar, foreigner R&D rounds Feb–Mar and Aug–Sep · LG Innotek Global Internship late
+  Apr–early May. Re-check them in those months. Originals on samsungcareers.com / careers.lg.com are JavaScript pages: read the copies posted by
+  university international offices (oia.hanyang.ac.kr) and linkareer.com. SRA postings: boards-api.greenhouse.io/v1/boards/samsungresearchamericainternship/jobs.
+- Publishing since 2026-12: the old Artifact tool is replaced by the `claude-artifacts` server — `get_artifact` / `list_files` (compare sha256 with
+  output/), then `publish_files` with slug, base_version, shared_live `public`, artifact_title `Robotics Pathfinder` and only the changed files.
+- v16c (2026-12-17): calculator periods hour / day / month / year / semester (`perMonth()`, default 8 h × 5 days, 52/12 weeks). A stated wage goes in
+  reqs `levels.<level>.pay` (`{low, high, cur, per}`; the build copies it to English) and shows on the institute's own page only (`paysOf`), not in the
+  savings ranking. Content notes are shown to the user: never write field names such as salary_deduction_pct in them.
+- KIST, Rainbow Robotics, SRA jobs (2026-12-17). **User's rule for jobs in Korea: list one only if he can apply — the posting or company FAQ accepts
+  foreigners, and a new master's graduate without experience qualifies.** Checked and left out: Doosan Robotics (military service / US-university
+  only), Samsung GTR pool (experience), NAVER Global Internship (overseas universities only); ROBOTIS (humanoid RL, hires new graduates) says nothing
+  about foreigners — add it once confirmed. KIST rounds to watch: 연수직 open round Jan and Jul; 학연 (Kookmin is a partner) Jan and Aug; KIST
+  School international Mar–Apr and Sep. SRA full-time board: boards-api.greenhouse.io/v1/boards/samsungresearchamerica/jobs?content=true.
 - v14 Japan: region `jp` (utokyo, sciencetokyo, kyoto, osaka, tohoku, waseda, oist, nagoya, keio, hokkaido, ritsumeikan); thunnaja Japan awards are
   attached through PICK in scripts/import_thunnaja.py (the list JSON must be re-downloaded to re-run it). Logos still missing: dfki, hmgrobotics,
   oist, nagoya, ritsumeikan. Adding a region = REGIONS + VIEWS in build.py, REGIONS/GVIEW (+ English name) in app.html, then build_earth.py.

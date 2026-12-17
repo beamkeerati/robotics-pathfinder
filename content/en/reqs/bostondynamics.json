@@ -58,6 +58,7 @@
         "Resume via Workday"
       ],
       "deadlines": [],
+      "pay": {"low": 30, "high": 70, "cur": "USD", "per": "hour"},
       "fees": "Pay of $30-70 per hour (R3317)",
       "how": "Apply via Workday when the early-year round opens; as a full-time master's student at Kookmin you fit the full-time student definition on the careers page, but check the US visa question with the recruiter",
       "src": [

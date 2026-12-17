@@ -58,6 +58,7 @@
         "resume ผ่าน Workday"
       ],
       "deadlines": [],
+      "pay": {"low": 30, "high": 70, "cur": "USD", "per": "hour"},
       "fees": "ค่าตอบแทน $30-70 ต่อชั่วโมง (R3317)",
       "how": "สมัครผ่าน Workday เมื่อเปิดรอบต้นปี; เป็นนักศึกษา ป.โท เต็มเวลาที่ Kookmin จึงเข้านิยาม full-time student ในหน้า careers แต่ต้องตรวจเรื่อง visa ในสหรัฐกับผู้สรรหา",
       "src": [

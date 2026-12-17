@@ -125,6 +125,38 @@
       "deadline": "",
       "deadline_note": "No date stated; selected after the department interview",
       "url": "https://global.seoultech.ac.kr/storage/irt2/ckfinder/files/EBB35718E5664CCCA435391B09F75F16.pdf"
+    },
+    {
+      "name": "Global Korea Scholarship – Graduate Degrees (GKS-G) at SeoulTech",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Allowance during the degree: KRW 16,560,000 per year (÷ 12 = KRW 1,380,000 per month) · Korean language year: KRW 14,400,000 per year · Research program: KRW 20,880,000 per year — yearly figures from the NIIED 2026 GKS-G guidelines, which say they are subject to budget",
+      "covers": "Economy-class airfare (actual cost) · tuition up to KRW 5 million (the admission fee is covered by the university) · Korean language training KRW 5.2 million (4 quarters) · period: master's 3 years (1 language + 2 degree) / doctoral 4 years (1 language + 3 degree)",
+      "eligibility": "Applicant and both parents must not hold Korean citizenship · under 40 (2026 round: born after 1 Sep 1986) · CGPA ≥ 2.64/4.0 (2.80/4.3, 2.91/4.5, 3.23/5.0) or ≥ 80% or top 20% of the class · graduated or expected to graduate by 31 July of the intake year · graduates of a Korean university cannot apply · TOPIK 3 needed after the language year to start the degree (some departments ask for TOPIK 4) · TOPIK 5–6 holders are exempt from the language year",
+      "special": "SeoulTech is a Type A university (open to both the embassy and the university track) and is in the 2026 R&D track: Mechanical Design and Robot Engineering 3 places · Data Science 3 · Materials Science and Engineering 10 · Electrical and Information Engineering 16 · Environmental Engineering 6 (the R&D track is open to all countries and selected by the university itself) · University Track and R&D Track cannot both be applied for · Thailand quota, 2026 round: Embassy track 16 · University track General 6 + R-GKS 11 (R-GKS is for Type B universities only) · one track only, and whoever passes the embassy first round cannot re-apply through a university · a former GKS scholar who enrolled in a degree programme cannot apply again — Beam is already a GKS scholar, so under the 2026 rules this cannot fund his PhD · withdrawing within the first 3 months after enrolment means repaying everything",
+      "deadline": "2026-04-01",
+      "deadline_note": "2026 round at SeoulTech (University Track and R&D Track): original documents handed in at the International Office 3 Mar – 1 Apr 2026, 18:00; no online or e-mail submission, and a Google Form must be filled in first · Embassy track online application 12–25 Feb 2026 · final result by 30 Jun 2026 · the 2027 guidelines are not out yet (NIIED announces in February) · checked 26 Nov 2026",
+      "url": "https://global.seoultech.ac.kr/notice/notice?do=view&profboardidx=0&bnum=58432&bidx=886499&cate=7&allboard=false&nowpage=1",
+      "src": [
+        {
+          "title": "Study in Korea — GKS graduate programme: Type A/B universities and tracks",
+          "url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1"
+        },
+        {
+          "title": "NIIED 2026 GKS-G Application Guidelines (PDF, Feb 2026; copy on the Italian foreign ministry site)",
+          "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"
+        },
+        {
+          "title": "2026 GKS-G notice — Consulate General of Korea in Boston (Korean Ministry of Foreign Affairs)",
+          "url": "https://www.mofa.go.kr/us-boston-en/brd/m_4558/view.do?seq=761392"
+        },
+        {
+          "title": "SeoulTech notice: 2026 GKS Graduate Program under NIIED (9 Feb 2026)",
+          "url": "https://global.seoultech.ac.kr/notice/notice?do=view&profboardidx=0&bnum=58432&bidx=886499&cate=7&allboard=false&nowpage=1"
+        }
+      ]
     }
   ],
   "unverified": [
@@ -132,7 +164,7 @@
     "The PDF text does not make clear whether the Graduate School application round column (20 Apr–15 May 2026) applies to all master's/PhD programmes, nor the deadline for sending original master's/PhD documents",
     "The master's/PhD application fee of KRW 120,000 was read from the application fee table (Graduate Single Application)",
     "No requirement of the Dept. of Mechanical Design and Robot Engineering on contacting a professor first / publications / language was found; no lab salary or SeoulTech BK21 found; the /apply/scholar page has not been loaded",
-    "Whether SeoulTech is a designated GKS-G university was not checked",
-    "No SeoulTech intern / postdoc / job route found on the pages read"
+    "No SeoulTech intern / postdoc / job route found on the pages read",
+    "GKS-G: the 2027 guidelines were not out on 26 Nov 2026 — the amounts, quotas, university and department lists recorded here are those of the 2026 round"
   ]
 }

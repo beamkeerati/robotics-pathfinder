@@ -81,14 +81,31 @@
   "scholarships": [
     {
       "name": "Global Korea Scholarship – Graduate Degrees (GKS-G) — NIIED",
-      "levels": ["ms", "phd"],
-      "amount": "Allowance (the GKS-G 2026 handbook gives yearly figures for the Monthly Allowance): language period KRW 14,400,000/year, degree period KRW 16,560,000/year (Research program 20,880,000/year); depends on budget",
-      "covers": "Inbound flight ticket (economy, actual cost), tuition up to KRW 5 million (university entrance fee is paid), Korean language course KRW 5.2 million (4 instalments), monthly allowance. Duration: master's 3 years (language 1 + degree 2), PhD 4 years (language 1 + degree 3)",
-      "eligibility": "Citizen of an invited country, under 40 years old (born after 1 Sep 1986 for the 2026 round), GPA 2.64/4.0 or in the top 20%/score of 80%, graduated/expected to graduate by 31 Jul of the year of admission; must get TOPIK 3 in the language year to enter the degree (some departments need TOPIK 4); TOPIK 5-6 at application allows skipping the language year",
-      "special": "Cannot change universities, and those who previously entered a degree with GKS cannot apply again (2026 rule), so it cannot automatically be used for a PhD; if you withdraw within the first 3 months after enrolment you must repay everything; no rule found in the documents on extending the scholarship from master's to PhD",
+      "levels": [
+        "ms",
+        "phd"
+      ],
+      "amount": "Allowance during the degree: KRW 16,560,000 per year (÷ 12 = KRW 1,380,000 per month) · Korean language year: KRW 14,400,000 per year · Research program: KRW 20,880,000 per year — yearly figures from the NIIED 2026 GKS-G guidelines, which say they are subject to budget",
+      "covers": "Economy-class airfare (actual cost) · tuition up to KRW 5 million (the admission fee is covered by the university) · Korean language training KRW 5.2 million (4 quarters) · period: master's 3 years (1 language + 2 degree) / doctoral 4 years (1 language + 3 degree)",
+      "eligibility": "Applicant and both parents must not hold Korean citizenship · under 40 (2026 round: born after 1 Sep 1986) · CGPA ≥ 2.64/4.0 (2.80/4.3, 2.91/4.5, 3.23/5.0) or ≥ 80% or top 20% of the class · graduated or expected to graduate by 31 July of the intake year · graduates of a Korean university cannot apply · TOPIK 3 needed after the language year to start the degree (some departments ask for TOPIK 4) · TOPIK 5–6 holders are exempt from the language year",
+      "special": "Kookmin is a Type A university and is in the 2026 R&D track: Mechanical Engineering 15 places · Electronics Engineering 15 · Civil and Environmental Engineering 10 (the R&D track is open to all countries and selected by the university itself) · no transfer to another university · no rule for extending the award from a master's to a PhD was found in the guidelines · Thailand quota, 2026 round: Embassy track 16 · University track General 6 + R-GKS 11 (R-GKS is for Type B universities only) · one track only, and whoever passes the embassy first round cannot re-apply through a university · a former GKS scholar who enrolled in a degree programme cannot apply again — Beam is already a GKS scholar, so under the 2026 rules this cannot fund his PhD · withdrawing within the first 3 months after enrolment means repaying everything",
       "deadline": "2026-02-25",
-      "deadline_note": "2026 round: embassy track online application 12–25 Feb 2026; the university track is set by each university (reaches NIIED by 1 May). The GKS-G 2027 guide has not been found on the official site.",
-      "url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1"
+      "deadline_note": "university-track dates are set by each university (documents at NIIED by 1 May 2026) · Embassy track online application 12–25 Feb 2026 · final result by 30 Jun 2026 · the 2027 guidelines are not out yet (NIIED announces in February) · checked 26 Nov 2026",
+      "url": "https://www.studyinkorea.go.kr/en/plan/scholarship.do?tab=gks-tab1",
+      "src": [
+        {
+          "title": "Study in Korea — GKS graduate programme: Type A/B universities and tracks",
+          "url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1"
+        },
+        {
+          "title": "NIIED 2026 GKS-G Application Guidelines (PDF, Feb 2026; copy on the Italian foreign ministry site)",
+          "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"
+        },
+        {
+          "title": "2026 GKS-G notice — Consulate General of Korea in Boston (Korean Ministry of Foreign Affairs)",
+          "url": "https://www.mofa.go.kr/us-boston-en/brd/m_4558/view.do?seq=761392"
+        }
+      ]
     },
     {
       "name": "Kookmin TOPIK Scholarship (tuition reduction by TOPIK level, first semester)",

@@ -1,0 +1,56 @@
+{
+  "inst": "rainbow",
+  "directory": {
+    "title": "Rainbow Robotics: 채용공고 + FAQ",
+    "url": "https://rainbow-robotics.com/%EC%B1%84%EC%9A%A9/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0/"
+  },
+  "checked": "2026-12-17",
+  "labs": [
+    {
+      "pi": "",
+      "dept": "Rainbow Robotics, Pangyo",
+      "members": "Not found on the web",
+      "members_n": null,
+      "intl": "Not found on the web",
+      "alumni": "4 alumni of Kookmin's RC Lab went to work here (the lab's alumni page)",
+      "recent": [],
+      "unverified": [],
+      "id": "robot-ai",
+      "name": "Rainbow Robotics — Robot AI",
+      "url": "https://rainbow-robotics.com/",
+      "fields": [
+        "rl",
+        "manipulation",
+        "control",
+        "legged"
+      ],
+      "fit": "medium",
+      "focus": "Robot AI software and simulation in Pangyo; the company also builds dual-arm and quadruped robots (per its postings)",
+      "join": "Watch the company site; postings stay open until filled",
+      "levels": [
+        "job"
+      ],
+      "src": [
+        {
+          "title": "Rainbow Robotics: 로봇 AI SW 개발자 (18 Nov 2026)",
+          "url": "https://rainbow-robotics.com/%EC%B1%84%EC%9A%A9/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0/?mod=document&uid=179"
+        },
+        {
+          "title": "Rainbow Robotics: 채용공고 + FAQ",
+          "url": "https://rainbow-robotics.com/%EC%B1%84%EC%9A%A9/%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0/"
+        },
+        {
+          "title": "Wanted: 레인보우로보틱스 — 전장 시스템(회로)/펌웨어 (사족보행로봇)",
+          "url": "https://www.wanted.co.kr/wd/396927"
+        },
+        {
+          "title": "Wikipedia: Rainbow Robotics",
+          "url": "https://en.wikipedia.org/wiki/Rainbow_Robotics"
+        }
+      ]
+    }
+  ],
+  "funding": [],
+  "funding_src": [],
+  "notes": "Acquired by Samsung Electronics in 2025"
+}
